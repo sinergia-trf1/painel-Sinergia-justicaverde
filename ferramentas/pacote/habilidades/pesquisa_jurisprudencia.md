@@ -21,4 +21,5 @@ A base está em `sistema/base/`: STJ e TRF1, um arquivo por tema e período, e `
 ## Formato
 Para cada julgado: uma ou duas linhas dizendo por que se relaciona com a questão; o trecho literal entre aspas; a CITAÇÃO entre parênteses; o endereço de consulta.
 
-Lembre a pessoa de conferir o inteiro teor no endereço de consulta antes de citar em decisão.
+## Inteiro teor
+A base traz a ementa; o inteiro teor está no endereço da linha CONSULTA. Endereço de arquivo.trf1.jus.br ou do STJ abre o processo direto. Endereço da consulta pública do PJe (ConsultaPublica/listView.seam) abre a página de pesquisa: diga à pessoa que cole ali o número do processo. Lembre sempre de conferir o inteiro teor antes de citar em decisão.
