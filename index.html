@@ -18,7 +18,7 @@ a{color:var(--blue)}
 header.top{background:var(--card);border-bottom:1px solid var(--line)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .brandbar{display:flex;align-items:center;gap:16px;padding:14px 0}
-.brandbar img{height:54px;width:auto}
+.brandbar img{height:54px;width:auto;flex:none}
 .brand{flex:1;min-width:0}
 .brand b{display:block;font-size:22px;font-weight:800;color:var(--blue2);line-height:1.15}
 .brand span{color:var(--mute);font-size:13px}
@@ -63,6 +63,9 @@ input[type=text],select{font:15px Inter,sans-serif;padding:10px 12px;border:1px 
 .res .meta{color:var(--mute);font-size:13px}
 .res .em{margin:10px 0 8px;text-align:justify}
 .res .acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn.modo.on{background:var(--blue2);border-color:var(--blue2);color:#fff}
+.passo{display:flex;gap:12px;align-items:flex-start;margin:0 0 14px}.passo i{flex:none;font:800 15px Montserrat,sans-serif;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--teal2);color:var(--teal);display:flex;align-items:center;justify-content:center}
+textarea{width:100%;min-height:120px;font:16px/1.5 Inter,sans-serif;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);resize:vertical}
 .tag{font-size:12px;background:var(--green2);color:var(--green);border-radius:999px;padding:2px 9px}
 mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 .pag{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:16px}
@@ -84,24 +87,11 @@ svg.ic{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;strok
   <button class="btn sm" id="tema-btn" title="Alternar claro e escuro"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Escuro</span></button>
 </div></header>
 <nav class="tabs"><div class="wrap">
-  <button data-p="inicio" class="on">Início</button><button data-p="temas">Temas</button><button data-p="buscar">Buscar</button><button data-p="repetitivos">Repetitivos</button><button data-p="prompts">Prompts</button><button data-p="sobre">Sobre</button>
+  <button data-p="ia" class="on">Assistente de IA</button><button data-p="buscar">Buscar</button><button data-p="temas">Temas</button><button data-p="repetitivos">Repetitivos</button><button data-p="prompts">Prompts</button><button data-p="sobre">Sobre</button>
 </div></nav>
 <main><div class="wrap">
 
-<section class="page on" id="inicio">
-  <h1>Pesquisa ambiental do Projeto Sinergia</h1>
-  <div class="card resumo"><small>Em resumo</small><p id="resumo-txt" style="margin:6px 0 0;font-size:17px">Carregando a base.</p></div>
-  <div class="grid" id="kpis"></div>
-  <h2>Comece por aqui</h2>
-  <div class="grid">
-    <button class="card go" data-ir="prompts" style="border-top-color:var(--green)"><span class="rot teal">Pesquisa pela IA</span><h3>Quero que a IA pesquise nesta base</h3><p>Copie o prompt 0, cole no Claude ou no ChatGPT e descreva a questão. A ferramenta lê a base pelo endereço público.</p></button>
-    <button class="card go" data-ir="temas"><span class="rot teal">Temas do mutirão</span><h3>Quero ver por assunto</h3><p>Prescrição, cumprimento de sentença, dano ambiental, desmatamento, multas e outros.</p></button>
-    <button class="card go" data-ir="buscar"><span class="rot teal">Buscador</span><h3>Quero pesquisar por palavra</h3><p>Busca nas ementas, com filtro por órgão julgador, tema e ano.</p></button>
-    <button class="card go" data-ir="repetitivos"><span class="rot teal">Precedentes qualificados</span><h3>Quero os temas repetitivos</h3><p>Questão submetida e tese firmada, no texto oficial.</p></button>
-    <button class="card go" data-ir="prompts"><span class="rot teal">Prompts</span><h3>Quero analisar um processo com IA</h3><p>Extração de dados, marcos de prescrição, questões controvertidas e relatório.</p></button>
-  </div>
-  <div class="card aviso"><b>Uso responsável.</b> A seleção por tema foi feita por vocabulário e deve ser conferida. O texto das ementas é o do Portal de Dados Abertos do STJ. As respostas de inteligência artificial apoiam o trabalho, devem ser conferidas nos autos e não vinculam o juízo natural.</div>
-</section>
+
 
 <section class="page" id="temas">
   <h1>Temas</h1>
@@ -113,14 +103,34 @@ svg.ic{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;strok
 <section class="page" id="buscar">
   <h1>Buscar na jurisprudência</h1>
   <div class="filtros">
-    <div class="linha"><input type="text" id="q" placeholder="Palavras da ementa, classe ou número do processo" autocomplete="off"><button class="btn gold" id="b-buscar">Buscar</button><button class="btn" id="b-limpar">Limpar</button></div>
+    <div class="linha"><input type="text" id="q" placeholder="ex.: dano moral coletivo desmatamento" autocomplete="off"><button class="btn gold" id="b-buscar">Buscar</button><button class="btn" id="b-limpar">Limpar</button></div>
     <div class="linha"><select id="f-orgao"><option value="">Todos os órgãos</option></select><select id="f-tema"><option value="">Todos os temas</option></select><select id="f-de"></select><select id="f-ate"></select></div>
   </div>
-  <p class="dica">Todas as palavras digitadas precisam estar na ementa. Use <b>ou</b> entre alternativas e aspas para expressão exata, como "dano moral coletivo". Acentos e maiúsculas não importam.</p>
+  <div class="linha modos" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="btn sm modo on" data-m="todos">Todos os termos</button><button class="btn sm modo" data-m="prox">Termos próximos</button><button class="btn sm modo" data-m="frase">Frase exata</button></div>
+  <p class="dica">Digite as palavras e a lista se atualiza. Todos os termos, em qualquer ordem. O "e" e as palavras de ligação não contam. Use <b>ou</b> entre alternativas e aspas para expressão exata. Acentos e maiúsculas não importam.</p>
   <div id="carga" class="carga"></div>
   <div class="linha" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px"><div id="contagem" class="dica" style="margin:0"></div><button class="btn sm" id="b-baixar" style="display:none">Baixar estes resultados para usar na IA (.txt)</button></div>
   <div id="lista"></div>
   <div class="pag" id="pag"></div>
+</section>
+
+<section class="page on" id="ia">
+  <h1>Assistente de IA do Justiça Verde</h1>
+  <p class="dica" style="font-size:15px">A ferramenta conversa com você. Ela pesquisa na base de jurisprudência deste painel, ajuda a analisar o processo e a minutar a partir do seu modelo.</p>
+  <div class="card" style="border-top:5px solid var(--green)">
+    <span class="rot teal">Jeito mais rápido</span><h2 style="margin:6px 0 12px">Abrir e começar a conversar</h2>
+    <p style="margin:0 0 8px">Se quiser, já escreva o que precisa. Pode deixar em branco, e a ferramenta pergunta.</p>
+    <textarea id="ia-q" style="min-height:90px" placeholder="ex.: preciso de julgados sobre prescrição retroativa em crime ambiental com pena de um ano"></textarea>
+    <div class="acoes" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn gold" id="ia-claude">Abrir no Claude</button><button class="btn gold" id="ia-gpt">Abrir no ChatGPT</button><button class="btn" id="ia-copiar">Copiar para colar em outra ferramenta</button></div>
+    <p class="dica" style="margin:10px 0 0">A ferramenta abre em nova aba com o pedido já escrito. É só enviar. O acesso à internet da ferramenta precisa estar ligado para ela ler a base. Não informe nomes de partes nem dados de processo sigiloso.</p>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <span class="rot teal">Para usar todos os dias</span><h2 style="margin:6px 0 12px">Criar um projeto com as instruções prontas</h2>
+    <div class="passo"><i>1</i><div><b>Copie as instruções.</b><div style="margin-top:8px"><button class="btn gold" id="ia-instr">Copiar as instruções do assistente</button></div></div></div>
+    <div class="passo"><i>2</i><div><b>Crie um projeto</b> no Claude ou no ChatGPT, com o nome Justiça Verde, e cole o texto no campo de instruções do projeto.</div></div>
+    <div class="passo" style="margin:0"><i>3</i><div><b>Abra uma conversa dentro do projeto</b> e diga o que precisa. A partir daí, toda conversa nova já começa com o assistente pronto.</div></div>
+  </div>
+  <div class="card aviso"><b>Uso responsável.</b> As respostas de inteligência artificial apoiam o trabalho, devem ser conferidas nos autos e não vinculam o juízo natural. Processo sigiloso ou em segredo de justiça não deve ser enviado a ferramenta externa sem anonimização prévia.</div>
 </section>
 
 <section class="page" id="repetitivos">
@@ -132,13 +142,16 @@ svg.ic{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;strok
 <section class="page" id="prompts">
   <h1>Prompts</h1>
   <div class="card alerta"><b>Antes de colar peças em ferramenta de IA.</b> Processo sigiloso ou em segredo de justiça não deve ser enviado a ferramenta externa sem anonimização prévia (Resolução CNJ n. 615/2025). O que a ferramenta devolve é insumo sujeito a conferência integral nos autos.</div>
-  <p class="dica">O prompt 0 manda a ferramenta pesquisar na base deste painel. Para analisar um processo, a ordem é 1, depois 2 nas ações penais, depois 3 e 4. Copie o prompt, cole na ferramenta e junte as peças. O prompt 5 serve para pesquisar e citar jurisprudência a partir do arquivo baixado na página Buscar.</p>
+  <p class="dica">O prompt A é o assistente da primeira aba. O prompt 0 faz só a pesquisa na base. Para analisar um processo, a ordem é 1, depois 2 nas ações penais, depois 3 e 4. Copie o prompt, cole na ferramenta e junte as peças. O prompt 5 serve para pesquisar e citar jurisprudência a partir do arquivo baixado na página Buscar.</p>
   <div id="prompts-lista"></div>
 </section>
 
 <section class="page" id="sobre">
   <h1>Sobre o painel</h1>
+  <div class="card resumo"><small>Em resumo</small><p id="resumo-txt" style="margin:6px 0 0;font-size:17px"></p></div>
+  <div class="grid" id="kpis" style="margin-bottom:16px"></div>
   <div class="card" id="sobre-txt"></div>
+  <div class="card aviso"><b>Uso responsável.</b> A seleção por tema foi feita por vocabulário e deve ser conferida. O texto das ementas é o do Portal de Dados Abertos do STJ.</div>
 </section>
 
 </div></main>
@@ -211,22 +224,32 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   else if(b.dataset.mais!=null){const d=b.closest('.res').querySelector('.em');const a=resultado[+b.dataset.mais];d.innerHTML=marca(femen(a.e));b.remove();}
 });
 
-/* busca */
-let termos=[];
-function analisar(q){return norm(q).split(/\s+ou\s+/).map(alt=>{const t=[];alt.replace(/"([^"]+)"|(\S+)/g,(m,a,b)=>{const v=(a||b).trim();if(v)t.push(v);});return t;}).filter(t=>t.length);}
+/* busca: todos os termos em qualquer ordem; palavras de ligação não contam */
+let termos=[], modo='todos';
+const PARAR={e:1,de:1,da:1,do:1,das:1,dos:1,a:1,o:1,as:1,os:1,em:1,no:1,na:1,nos:1,nas:1,que:1,por:1,para:1,com:1,um:1,uma:1,ao:1,aos:1,se:1,à:1,às:1};
+const rxe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function analisar(q){return norm(q).split(/\s+ou\s+/).map(alt=>{const t=[];alt.replace(/"([^"]+)"|(\S+)/g,(m,a,b)=>{if(a){const v=a.trim().replace(/\s+/g,' ');if(v)t.push({f:1,v});}else{const v=b.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g,'');if(v&&!PARAR[v])t.push({f:0,v});}});
+  t.forEach(x=>x.re=new RegExp('(?:^|[^a-z0-9])'+rxe(x.v).replace(/ /g,'\\s+')+(x.f?'(?![a-z0-9])':'')));
+  t.frase=alt.replace(/"/g,' ').trim().replace(/\s+/g,' ');return t;}).filter(t=>t.length);}
+function perto(s,g){const ws=g.filter(x=>!x.f);if(ws.length<2)return true;const w=s.split(/[^a-z0-9]+/);const pos=ws.map(x=>{const p=[];for(let i=0;i<w.length;i++)if(w[i].indexOf(x.v)===0)p.push(i);return p;});
+  return pos[0].some(p=>pos.every(l=>l.some(q=>Math.abs(q-p)<=15)));}
+function casa(a,g){if(modo==='frase'){return new RegExp('(?:^|[^a-z0-9])'+rxe(g.frase).replace(/ /g,'\\s+')).test(a._s);}
+  if(!g.every(x=>x.re.test(a._s)))return false;return modo==='prox'?perto(a._s,g):true;}
 const CL={a:'[aáàâã]',e:'[eéèê]',i:'[iíï]',o:'[oóòôõ]',u:'[uúü]',c:'[cç]'};
-function marca(txt){let h=esc(txt);if(!termos.length)return h;const re=new RegExp('('+termos.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/[aeiouc]/g,c=>CL[c]).replace(/\s+/g,'\\s+')).join('|')+')','gi');return h.replace(re,'<mark>$1</mark>');}
+const L='A-Za-zÀ-ÖØ-öø-ÿ0-9';
+function marca(txt){let h=esc(txt);if(!termos.length)return h;const pad=t=>rxe(t).replace(/[aeiouc]/g,c=>CL[c]).replace(/ /g,'\\s+');
+  const re=new RegExp('(?<!['+L+'])(?:'+termos.map(pad).join('|')+')['+L+']*','gi');return h.replace(re,m=>'<mark>'+m+'</mark>');}
 const PEN={'Quinta Turma':1,'Sexta Turma':1,'Terceira Seção':1};
 function buscar(){
   if(!pronto){$('#contagem').textContent='A base ainda está carregando.';return;}
   const alts=analisar($('#q').value), o=$('#f-orgao').value, t=$('#f-tema').value, de=$('#f-de').value, ate=$('#f-ate').value;
-  termos=[...new Set([].concat(...alts))];
+  termos=modo==='frase'?alts.map(g=>g.frase):[...new Set([].concat(...alts.map(g=>g.map(x=>x.v))))];
   resultado=window.JV.acordaos.filter(a=>{
     if(o==='__penal'){if(!PEN[a.o])return false;}else if(o==='__civel'){if(PEN[a.o])return false;}else if(o&&a.o!==o)return false;
     if(t&&a.h.indexOf(t)<0)return false;
     const y=a.d.slice(0,4);if(de&&y<de)return false;if(ate&&y>ate)return false;
     if(!alts.length)return true;
-    return alts.some(g=>g.every(w=>a._s.indexOf(w)>=0));
+    return alts.some(g=>casa(a,g));
   });
   pagina=0;mostrar();
 }
@@ -242,17 +265,24 @@ function mostrar(){
 $('#b-baixar').onclick=()=>{const LIM=300,sel=resultado.slice(0,LIM);const cab='JURISPRUDÊNCIA AMBIENTAL DO STJ · PAINEL SINERGIA · JUSTIÇA VERDE\nFonte: Portal de Dados Abertos do STJ. Ementas no texto do portal.\nCritérios: '+($('#q').value||'sem palavras')+' | '+($('#f-orgao').selectedOptions[0].text)+' | '+($('#f-tema').selectedOptions[0].text)+'\nJulgados neste arquivo: '+sel.length+(resultado.length>LIM?' (os '+LIM+' mais recentes de '+resultado.length+')':'')+'\n';
   const corpo=sel.map((a,i)=>'\n==================== JULGADO '+(i+1)+' ====================\nIDENTIFICAÇÃO: '+a.c+' n. '+fnum(a.n)+' | '+a.o+' | Rel. Min. '+fnome(a.m)+' | julgado em '+fdata(a.d)+' | '+fpub(a.p)+'\nCITAÇÃO: '+cita(a)+'\nCONSULTA: '+link(a)+'\nEMENTA:\n'+femen(a.e)+'\n').join('');
   const u=URL.createObjectURL(new Blob(['\ufeff'+cab+corpo],{type:'text/plain;charset=utf-8'}));const l=document.createElement('a');l.href=u;l.download='jurisprudencia_ambiental_STJ_'+($('#f-tema').value||'busca')+'.txt';document.body.appendChild(l);l.click();l.remove();};
-$('#b-buscar').onclick=buscar;$('#q').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});
+$('#b-buscar').onclick=buscar;$('#q').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});let tq;$('#q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(buscar,280);});
+$$('.modo').forEach(b=>b.onclick=()=>{modo=b.dataset.m;$$('.modo').forEach(x=>x.classList.toggle('on',x===b));buscar();});
 ['#f-orgao','#f-tema','#f-de','#f-ate'].forEach(s=>$(s).onchange=buscar);
 $('#b-limpar').onclick=()=>{$('#q').value='';['#f-orgao','#f-tema','#f-de','#f-ate'].forEach(s=>$(s).value='');buscar();};
 
+/* pesquisar com IA */
+function pedidoIA(){const q=$('#ia-q').value.trim();const p=window.JV_PROMPTS.find(x=>x.id==='assistente').texto;return p+(q?'\n\nMINHA PRIMEIRA MENSAGEM:\n'+q:'\n\nComece agora pela saudação.');}
+$('#ia-claude').onclick=()=>{const p=pedidoIA();if(p)window.open('https://claude.ai/new?q='+encodeURIComponent(p),'_blank','noopener');};
+$('#ia-gpt').onclick=()=>{const p=pedidoIA();if(p)window.open('https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener');};
+$('#ia-copiar').onclick=e=>{copiar(pedidoIA(),e.currentTarget);};
+$('#ia-instr').onclick=e=>{copiar(window.JV_PROMPTS.find(x=>x.id==='assistente').texto,e.currentTarget);};
 /* carga dos dados depois da primeira pintura */
 function carregar(lista,fim){if(!lista.length)return fim();const s=document.createElement('script');s.src='dados/'+lista[0];s.onload=s.onerror=()=>{$('#carga').textContent='Carregando a base: '+window.JV.acordaos.length.toLocaleString('pt-BR')+' acórdãos.';carregar(lista.slice(1),fim);};document.body.appendChild(s);}
 inicio();prompts();
 if(location.hash&&document.getElementById(location.hash.slice(1)))ir(location.hash.slice(1));
 $('#carga').textContent='Carregando a base.';
 setTimeout(()=>carregar(['repetitivos.js'].concat(ARQ.map(a=>'acordaos_'+a+'.js')),()=>{
-  window.JV.acordaos.forEach(a=>{a._s=norm(a.e+' '+a.c+' '+a.n+' '+a.c+' '+fnum(a.n)+' '+a.m);});
+  window.JV.acordaos.forEach(a=>{a._s=norm(femen(a.e)+' '+a.c+' '+a.n+' '+a.c+' '+fnum(a.n)+' '+a.m);});
   window.JV.acordaos.sort((x,y)=>x.d<y.d?1:x.d>y.d?-1:0);
   pronto=true;$('#carga').textContent='';repetitivos();buscar();
 }),30);
