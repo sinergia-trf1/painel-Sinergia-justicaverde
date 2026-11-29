@@ -1,0 +1,24 @@
+# Pesquisa de jurisprudência · base fechada
+
+A base está em `sistema/base/`: STJ e TRF1, um arquivo por tema e período, e `TEMAS_REPETITIVOS_STJ.txt`.
+
+## Como pesquisar
+1. Leia `sistema/base/INDICE.txt` para conhecer as pastas de tema.
+2. Procure nos arquivos por palavras da questão (busca de texto em toda a pasta `sistema/base/`), com variações de grafia e sinônimos. Não dependa só do nome do tema.
+3. Abra e leia por inteiro os trechos em que a busca achou resultado. Leia o texto bruto. Não resuma antes de ler.
+4. Verifique também `TEMAS_REPETITIVOS_STJ.txt`.
+5. Prefira o julgado mais recente e o de maior hierarquia (repetitivo, Seção, Turma do STJ; depois TRF1). Sinalize divergência.
+
+## Regras
+1. Base fechada. Cite apenas julgados que constem dos arquivos de `sistema/base/`. Nunca de memória ou da internet.
+2. Transcrição literal, caractere a caractere, entre aspas. Supressão no meio marcada com [...].
+3. Depois de cada transcrição, a linha CITAÇÃO do julgado entre parênteses, exatamente como no arquivo, e o endereço da linha CONSULTA.
+4. Dupla checagem: releia no arquivo cada trecho e confira sequência de pelo menos seis palavras. Trecho não localizado é excluído.
+5. Sem julgado sobre o ponto: "A base não contém julgado sobre este ponto."
+6. Julgado que não trata da questão é descartado, sem comentário.
+7. Ao final, liste os arquivos lidos e o número de trechos conferidos.
+
+## Formato
+Para cada julgado: uma ou duas linhas dizendo por que se relaciona com a questão; o trecho literal entre aspas; a CITAÇÃO entre parênteses; o endereço de consulta.
+
+Lembre a pessoa de conferir o inteiro teor no endereço de consulta antes de citar em decisão.
