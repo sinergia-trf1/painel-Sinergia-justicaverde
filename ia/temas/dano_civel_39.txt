@@ -1,0 +1,109 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Dano ambiental e responsabilidade civil (matéria cível)
+ARQUIVO 39 DE 39 · julgados de 16/12/1991 a 24/08/1999
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: REsp n. 218.120 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 24/08/1999 | DJ de 11/10/1999 PG:00048
+CITAÇÃO: (REsp n. 218.120, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 24/08/1999, DJ de 11/10/1999 PG:00048.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900493311
+EMENTA:
+DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso improvido.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp n. 214.714 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/08/1999 | DJ de 27/09/1999 PG:00059
+CITAÇÃO: (REsp n. 214.714, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/08/1999, DJ de 27/09/1999 PG:00059.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900428870
+EMENTA:
+DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso provido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp n. 198.827 | Primeira Turma | Rel. Min. José Delgado | julgado em 04/03/1999 | DJ de 26/04/1999 PG:00066
+CITAÇÃO: (REsp n. 198.827, Rel. Min. José Delgado, Primeira Turma, julgado em 04/03/1999, DJ de 26/04/1999 PG:00066.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800954120
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DANOS AMBIENTAIS. MINISTÉRIO PÚBLICO FIGURANDO COMO AUTOR DA DEMANDA. PROCEDÊNCIA PARCIAL DO PEDIDO. PRETENSÃO À SUCUMBÊNCIA PELO PARQUET. IMPOSSIBILIDADE. INTELIGÊNCIA DA LEI Nº 7.437/85, ART. 18. 1- É descabido fazer com que o órgão ministerial experimente a sucumbência em se tratando de ação civil pública pelo fato de a mesma haver sido julgada parcialmente procedente, tendo em vista que, em relação a um dos réus, o processo foi julgado extinto sem julgamento de mérito, face à sua ilegitimidade para figurar na demanda. 2 - A teor do art. 18 da Lei nº 7.347/85, a regra é que "Nas ações de que trata esta lei, não haverá adiantamento de custas, emolumentos, honorários periciais e quaisquer outras despesas, nem condenação da associação autora, salvo comprovada má-fé, em honorários de advogado, custas e despesas processuais". 3 - Para que o acórdão prosperasse seria necessário provar cabalmente a má-fé do Ministério Público, o que não ocorreu in casu. 4 - Recurso provido.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 15/06/1998 | DJ de 08/09/1998 PG:00029
+CITAÇÃO: (EDcl no REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 15/06/1998, DJ de 08/09/1998 PG:00029.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+DANO AO MEIO AMBIENTE - REFLORESTAMENTO - PODER PÚBLICO - LEI Nº 4.771/65. O artigo 18, "caput" da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar a sua propriedade, podendo o Poder Público fazê-lo, não tendo havido comprovação do nexo causal entre a conduta da recorrida e o dano ambiental. Embargos rejeitados.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp n. 168.569 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 08/06/1998 | DJ de 24/08/1998 PG:00026
+CITAÇÃO: (REsp n. 168.569, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 08/06/1998, DJ de 24/08/1998 PG:00026.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800210571
+EMENTA:
+AÇÃO CIVIL PÚBLICA - DANOS AMBIENTAIS - MINISTÉRIO PÚBLICO - VERBAS DE SUCUMBÊNCIA. O Ministério Público não responde por honorários de advogado, custos e despesas processuais, a não ser em caso de comprovada má-fé. Recurso provido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/03/1998 | DJ de 04/05/1998 PG:00103
+CITAÇÃO: (REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/03/1998, DJ de 04/05/1998 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+AÇÃO CIVIL PUBLICA - DANO AMBIENTAL - OBRIGAÇÃO DE REPARAR - PARTICULAR QUE ADQUIRIU TERRA JA DESMATADA - IMPOSSIBILIDADE. NÃO SE PODE IMPOR A OBRIGAÇÃO DE REPARAR DANO AMBIENTAL, ATRAVES DE RESTAURAÇÃO DE COBERTURA ARBOREA, A PARTICULAR QUE ADQUIRIU A TERRA JA DESMATADA. RECURSO IMPROVIDO.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: REsp n. 134.220 | Primeira Turma | Rel. Min. José Delgado | julgado em 03/11/1997 | DJ de 15/12/1997 PG:66264
+CITAÇÃO: (REsp n. 134.220, Rel. Min. José Delgado, Primeira Turma, julgado em 03/11/1997, DJ de 15/12/1997 PG:66264.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700377709
+EMENTA:
+AÇÃO CIVIL PUBLICA. OBRA DE TERRAPLANAGEM. DANO AMBIENTAL. AREA DE PRESERVAÇÃO PERMANENTE. ALEGAÇÃO DE CONTRARIEDADE A DISPOSITIVOS CONSTITUCIONAIS. 1. NÃO SE CONHECE DE RECURSO ESPECIAL CUJO FUNDAMENTO SE ASSENTA EM CONTRARIEDADE A DISPOSITIVOS CONSTITUCIONAIS. 2. RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp n. 61.618 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 22/05/1997 | DJ de 01/09/1997 PG:40745
+CITAÇÃO: (REsp n. 61.618, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 22/05/1997, DJ de 01/09/1997 PG:40745.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500102200
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PUBLICA. ADMISSIBILIDADE E CONHECIMENTO. LIMITES DO PEDIDO. CPC, ARTS. 5., 128, 267, VI E PAR. 3., 289, 295, II, 301, X E PAR. 4., 460 E 469, III. LEI 7.347/1985 (ART. 1.). 1. ABORDADOS OS PONTOS CONTROVERSOS, SUPERADAS AS DIFICULDADES PARA A SOLUÇÃO DO MERITO, NAS PRIMICIAS DA ADMISSIBILIDADE, O RECURSO MERECE CONHECIMENTO. 2. NÃO E POSSIVEL CUSTODIAR-SE DANOS AMBIENTAIS ARGUMENTANDO-SE COM BASE EM QUESTÃO PREJUDICIAL NÃO EXPLICITADA NA INICIAL, SIMPLESMENTE FINCANDO-SE O RESULTADO NA ILEGALIDADE DO ALVARA, DESBORDANDO-SE QUESTÃO ADSTRITA AO MERITO. NESSE CONTEXTO, A VISTA DA NATUREZA E FINALIDADE JURIDICAS DA AÇÃO PROPOSTA, A DECISÃO NÃO PODERIA CONSIDERAR SUBSTANCIALMENTE O ALVARA, QUE NÃO CONSTITUIU OBJETO DO PEDIDO. 3. RECURSO PROVIDO.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.863 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 26/06/1996 | DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035
+CITAÇÃO: (CC
+ n. 16.863, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 26/06/1996, DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600211442
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. VAZAMENTO DE OLEO DE "BANKER". DANO AMBIENTAL. INTERESSE DA UNIÃO. CONVENÇÃO INTERNACIONAL. COMPETENCIA DA JUSTIÇA FEDERAL. COMPETE A JUSTIÇA FEDERAL PROCESSAR E JULGAR A AÇÃO CIVIL PUBLICA MOVIDA COM A FINALIDADE DE REPARAR OS DANOS AO MEIO AMBIENTE OCASIONADOS PELO VAZAMENTO DE OLEO NO MAR TERRITORIAL, BEM DE PROPRIEDADE DA UNIÃO. CONSOLIDA-SE AINDA A COMPETENCIA DO JUIZO FEDERAL POR TRATAR-SE DE CAUSA FUNDADA EM CONVENÇÃO INTERNACIONAL. CONHECIDO O CONFLITO, PARA DECLARAR COMPETENTE O JUIZO FEDERAL, PRIMEIRO SUSCITADO. DECISÃO UNANIME.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: CC
+ n. 10.445 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 13/09/1994 | DJ de 10/10/1994 PG:27058 RT VOL.:00712 PG:00265
+CITAÇÃO: (CC
+ n. 10.445, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 13/09/1994, DJ de 10/10/1994 PG:27058 RT VOL.:00712 PG:00265.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400261020
+EMENTA:
+CONSTITUCIONAL E PROCESSUAL CIVIL. AÇÃO CAUTELAR CONTRA EMPRESA DE NAVEGAÇÃO. APURAÇÃO DE DANOS ECOLOGICOS PROVOCADOS PELO VAZAMENTO DE OLEO COMBUSTIVEL DO NAVIO MERCANTE TANIA. CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO. APROVAÇÃO PELO DECRETO LEGISLATIVO N. 74, DE 1976, PROMULGADO PELO DECRETO 79.437/77 E REGULAMENTO PELO DECRETO 83.540/79. COMPETENCIA DO JUIZO FEDERAL. NA HIPOTESE EM QUE A CONTROVERSIA VERSADA NA DEMANDA E REGIDA PELA CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO, APROVADA PELO DECRETO LEGISLATIVO 74/76, PROMULGADO PELO DECRETO 79.437/77, E REGULAMENTO PELO DECRETO 83.540/77, FIGURANDO AINDA O MINISTERIO PUBLICO FEDERAL NO POLO ATIVO DA AÇÃO, A COMPETENCIA PARA JULGA-LA E DO JUIZO FEDERAL (ARTIGO 109, III, DA CONSTITUIÇÃO FEDERAL). CONFLITO DE QUE SE CONHECE, PARA DECLARAR COMPETENTE O JUIZO FEDERAL DA 2. VARA EM SANTOS SJ/SP, SUSCITANTE. DECISÃO UNANIME.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: REsp
+ n. 20.401 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 10/12/1993 | DJ de 21/03/1994 PG:05467 LEXSTJ VOL.:00063 PG:00154 RSTJ VOL.:00059 PG:00246 RT VOL.:00706 PG:00185
+CITAÇÃO: (REsp
+ n. 20.401, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 10/12/1993, DJ de 21/03/1994 PG:05467 LEXSTJ VOL.:00063 PG:00154 RSTJ VOL.:00059 PG:00246 RT VOL.:00706 PG:00185.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200067697
+EMENTA:
+DANO ECOLOGICO. REPARAÇÃO. ROMPIMENTO DE DUTO. POLUIÇÃO AMBIENTAL. ARTIGO 14, PARAGRAFO 1. DA LEI N. 6.938/81. COBRANÇA DAS DESPESAS FEITAS PELA COMPANHIA DE SANEAMENTO. PROCEDENCIA. É O POLUIDOR OBRIGADO, INDEPENDENTEMENTE DE CULPA, A INDENIZAR OU REPARAR OS DANOS CAUSADOS AO MEIO AMBIENTE E A TERCEIROS, AFETADOS POR SUA ATIVIDADE. TENDO A COMPANHIA DE SANEAMENTO, ENCARREGADA DE ZELAR PELO MEIO AMBIENTE E GUARDIÃ DE UM INTERESSE DIFUSO DA COMUNIDADE, TOMADO AS MEDIDAS NECESSARIAS PARA O COMBATE A POLUIÇÃO OCASIONADA PELO ROMPIMENTO DE UM DUTO, DEVE SER RESSARCIDA, COMO TERCEIRA, DAS DESPESAS CORRESPONDENTES.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: CC n. 3.389 | Primeira Seção | Rel. Min. Hélio Mosimann | julgado em 25/05/1993 | DJ de 21/06/1993 PG:12330 RSTJ VOL.:00050 PG:00030
+CITAÇÃO: (CC n. 3.389, Rel. Min. Hélio Mosimann, Primeira Seção, julgado em 25/05/1993, DJ de 21/06/1993 PG:12330 RSTJ VOL.:00050 PG:00030.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200196853
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. DANO AMBIENTAL. VAZAMENTO DE GASOLINA NO ESTUARIO DE SANTOS. COMARCA SEDE DE VARA FEDERAL. INTERESSE DA UNIÃO. CONTROVERSIA REGIDA POR CONVENÇÃO INTERNACIONAL. COMPETENCIA DOS JUIZES FEDERAIS. A AÇÃO CIVIL PUBLICA, PROPOSTA COM BASE NA LEI N. 7347, DE 24 DE JULHO DE 1985, DEVE SER AJUIZADA NO FORO DO LOCAL ONDE OCORREU O DANO (ART. 2.). TRATANDO-SE DE COMARCA EM QUE NÃO HA JUIZ FEDERAL, SERA COMPETENTE O JUIZ DE DIREITO DO ESTADO, EM PRIMEIRO GRAU, PARA PROCESSAR E JULGAR A AÇÃO, CONFORME A REGRA EXCEPCIONAL DO ARTIGO 109, PAR-3., DA CARTA MAGNA. SENDO O LOCAL SEDE DE VARA FEDERAL, AOS JUIZES FEDERAIS COMPETE O PROCESSO E JULGAMENTO, NÃO SO PELO INTERESSE DA UNIÃO NA CAUSA, COMO PORQUE ASSIM SE PROCEDE EM TODAS AS CAUSAS FUNDADAS EM TRATADO OU CONTRATO DA UNIÃO COM ESTADO ESTRANGEIRO OU ORGANISMO INTERNACIONAL (ART. 109, I E III, C.F.).
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: RMS n. 602 | Segunda Turma | Rel. Min. Américo Luz | julgado em 16/12/1991 | DJ de 23/03/1992 PG:03466 RDA VOL.:00188 PG:00290 RSTJ VOL.:00030 PG:00194 RT VOL.:00685 PG:00160
+CITAÇÃO: (RMS n. 602, Rel. Min. Américo Luz, Segunda Turma, julgado em 16/12/1991, DJ de 23/03/1992 PG:03466 RDA VOL.:00188 PG:00290 RSTJ VOL.:00030 PG:00194 RT VOL.:00685 PG:00160.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199000091802
+EMENTA:
+EMPREENDIMENTO IMOBILIARIO. LOTEAMENTO. APROVAÇÃO. INTERDIÇÃO TEMPORARIA. DANO AO MEIO AMBIENTE NÃO CONFIGURADO. DESAPROPRIAÇÃO INDIRETA. DANOS PATRIMONIAIS. ATO ADMINISTRATIVO. DIREITO ADQUIRIDO. - NÃO TEM DIREITO A ADMINISTRAÇÃO PUBLICA DE INTERDITAR EMPREENDIMENTO IMOBILIARIO APROVADO HA MAIS DE TRINTA ANOS, AO ARGUMENTO DE AS OBRAS E SERVIÇOS DANIFICAREM O MEIO AMBIENTE. INTERDIÇÃO TEMPORARIA, COM EXIGENCIAS VAGAS E GENERICAS DA FEEMA, E O MESMO QUE DESAPROPRIAÇÃO INDIRETA SEM INDENIZAÇÃO, PORQUE RESULTA INVIABILIZAÇÃO DE UM EMPREENDIMENTO CONSTITUIDO DENTRO DOS PARAMETROS LEGAIS. - E INADMISSIVEL NÃO PERTENCER AO PATRIMONIO DA RECORRENTE UM LOTEAMENTO APROVADO NOS IDOS DO ANO DE 1958. SE A ADMINISTRAÇÃO ERROU EM TODOS ESSES ANOS, URGE CORRIGIR O ERRO, MAS SEM OLVIDAR O DEVER DE REPARAR OS DANOS PATRIMONIAIS CAUSADOS A RECORRENTE. - A LEI QUE DISPÕE SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE, CONFERE PODERES AOS GOVERNADORES DE ESTADO (E NÃO AOS SECRETARIOS) COMPETENCIA PARA PARALISAR ATIVIDADES POLUIDORAS PELO PRAZO MAXIMO DE 15 DIAS. ENTRETANTO, CONFORME SUSTENTA A RECORRENTE, A ATIVIDADE LOTEADORA VEM SENDO DESENVOLVIDA NORMALMENTE HA QUASE 30 ANOS, COM AUTORIZAÇÃO PLENA DOS PODERES COMPETENTES. - RECURSO PROVIDO.

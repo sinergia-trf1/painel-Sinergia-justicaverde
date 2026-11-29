@@ -1,0 +1,115 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Área de preservação permanente e reserva legal (matéria penal)
+ARQUIVO 3 DE 3 · julgados de 08/08/1994 a 02/05/2006
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: HC
+ n. 48.749 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 02/05/2006 | DJ de 29/05/2006 PG:00274 LEXSTJ VOL.:00202 PG:00340
+CITAÇÃO: (HC
+ n. 48.749, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 02/05/2006, DJ de 29/05/2006 PG:00274 LEXSTJ VOL.:00202 PG:00340.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200501681719
+EMENTA:
+CRIMINAL. HC. CRIME AMBIENTAL. TRANCAMENTO DA AÇÃO PENAL. FALTA DE JUSTA CAUSA. ATIPICIDADE DA CONDUTA. AUSÊNCIA DE DANO EFETIVO A ÁREA DE PRESERVAÇÃO PERMANENTE. ELEMENTO ESSENCIAL AO TIPO. CONSTRANGIMENTO ILEGAL EVIDENCIADO. ORDEM CONCEDIDA. Hipótese na qual o paciente, processado pela suposta prática de crime contra o meio ambiente, alega falta de justa causa para a ação penal, sustentando a atipicidade da conduta praticada, pela não caracterização de dano efetivo à fauna ou à flora. A falta de justa causa para a ação penal só pode ser reconhecida quando, de pronto, sem a necessidade de exame valorativo do conjunto fático ou probatório, evidenciar-se a atipicidade do fato, a ausência de indícios a fundamentarem a acusação ou, ainda, a extinção da punibilidade. A caracterização do tipo previsto no art. 40 da Lei n.º 9.605/98 depende da ocorrência de efetivo dano à unidade de preservação permanente. Evidenciada, pelo laudo pericial realizado, a inexistência de impacto ambiental negativo, causador de dano efetivo atual ou de repercussão futura à fauna, flora ou cursos de água da região na qual ocorreu o desmatamento, verifica-se a atipicidade da conduta do paciente. Deve ser cassado o acórdão recorrido, determinando-se o trancamento da ação penal instaurada em desfavor do paciente. VI. Ordem concedida, nos termos do voto do Relator.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: HC
+ n. 45.548 | Quinta Turma | Rel. Min. Laurita Vaz | julgado em 07/03/2006 | DJ de 22/05/2006 PG:00222
+CITAÇÃO: (HC
+ n. 45.548, Rel. Min. Laurita Vaz, Quinta Turma, julgado em 07/03/2006, DJ de 22/05/2006 PG:00222.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200501120121
+EMENTA:
+HABEAS CORPUS. PROCESSUAL PENAL. CRIME AMBIENTAL. TRANCAMENTO DA AÇÃO PENAL. AUSÊNCIA DE JUSTA CAUSA NÃO-EVIDENCIADA DE PLANO. ANÁLISE SOBRE A MATERIALIDADE DOS DELITOS QUE NÃO PODE SER FEITA NA VIA ELEITA. IMPOSSIBILIDADE, NA ESPÉCIE, DE TRANSAÇÃO PENAL. LIMITE DA PENA MÁXIMA SUPERIOR A DOIS ANOS. 1. Narrando a denúncia fatos configuradores de crime em tese, de modo a possibilitar a defesa do acusado, não é possível o trancamento da ação penal na via do habeas corpus, mormente quando a alegação de falta de justa causa demanda o reexame do material cognitivo constante nos autos. 2. A versão de inocência apresentada pelo réu é contraposta por elementos indiciários apresentados pela acusação, razão pela qual o reconhecimento da falta de justa causa somente seria possível durante a realização da instrução criminal, garantidos, ao paciente, o devido processo legal, o contraditório e a ampla defesa. 3. Não é aplicável, na hipótese, o benefício da transação penal, pois o crime de danificar floresta de preservação permanente não é considerado crime de menor potencial ofensivo, em razão de sua pena máxima, abstratamente cominada, ser superior a dois anos. 4. Writ denegado.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp n. 485.740 | Quinta Turma | Rel. Min. Arnaldo Esteves Lima | julgado em 19/04/2005 | DJ de 06/06/2005 PG:00360
+CITAÇÃO: (REsp n. 485.740, Rel. Min. Arnaldo Esteves Lima, Quinta Turma, julgado em 19/04/2005, DJ de 06/06/2005 PG:00360.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201690083
+EMENTA:
+PENAL. RECURSO ESPECIAL. CRIME AMBIENTAL. COMPETÊNCIA PARA O PROCESSO E O JULGAMENTO. NÃO-CONHECIMENTO PELO FUNDAMENTO DA VIOLAÇÃO DE LEI FEDERAL (ART. 19 DA LEI 4.771/65). CONHECIMENTO PELO FUNDAMENTO DA EXISTÊNCIA DE DISSÍDIO JURISPRUDENCIAL. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO IMPROVIDO. 1. É incabível recurso especial quando a alegada ofensa é oblíqua, tal como ocorre na alegação de violação ao disposto no art. 19 da Lei 4.771/65, pois referida norma não trata de competência jurisdicional. 2. De acordo com a jurisprudência deste Tribunal Superior, não mais se aplica o enunciado sumular nº 91/STJ, editado com base na Lei 5.197/67, em face da superveniência da Lei 9.605/98. 3. Recurso conhecido em parte e, nessa, improvido.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: REsp
+ n. 439.105 | Quinta Turma | Rel. Min. Arnaldo Esteves Lima | julgado em 12/04/2005 | DJ de 20/06/2005 PG:00331
+CITAÇÃO: (REsp
+ n. 439.105, Rel. Min. Arnaldo Esteves Lima, Quinta Turma, julgado em 12/04/2005, DJ de 20/06/2005 PG:00331.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200696581
+EMENTA:
+PENAL. RECURSO ESPECIAL. CRIME AMBIENTAL. COMPETÊNCIA PARA O PROCESSO E JULGAMENTO. ÁREA DE PRESERVAÇÃO PERMANENTE. DISSÍDIO JURISPRUDENCIAL. 1. De acordo com a jurisprudência deste Tribunal Superior, não mais se aplica o enunciado sumular nº 91/STJ, editado com base na Lei 5.197/67, em face da superveniência da Lei 9.605/98. 2. A simples circunstância de se tratar de área de preservação permanente não tem o condão de deslocar a competência para a Justiça Federal, pois, constituindo propriedade particular, não há interesse direto e específico da União. 3. Recurso conhecido e improvido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp n. 592.009 | Quinta Turma | Rel. Min. Arnaldo Esteves Lima | julgado em 12/04/2005 | DJ de 20/06/2005 PG:00344
+CITAÇÃO: (REsp n. 592.009, Rel. Min. Arnaldo Esteves Lima, Quinta Turma, julgado em 12/04/2005, DJ de 20/06/2005 PG:00344.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301697590
+EMENTA:
+PENAL. RECURSO ESPECIAL. CRIME AMBIENTAL. COMPETÊNCIA PARA O PROCESSO E O JULGAMENTO. NÃO-CONHECIMENTO PELO FUNDAMENTO DA VIOLAÇÃO DE LEI FEDERAL (ARTS. 19 DA LEI 4.771/65 E 18 DA LEI 6.938/81). CONHECIMENTO PELO FUNDAMENTO DA EXISTÊNCIA DE DISSÍDIO JURISPRUDENCIAL. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO IMPROVIDO. 1. É impertinente a alegação de ofensa ao disposto no art. 18 da Lei 6.938/81, haja vista que tal norma foi expressamente revogada pelo art. 60 da Lei 9.985/00. 2. É incabível recurso especial quando a alegada ofensa é oblíqua, tal como ocorre na alegação de violação ao disposto no art. 19 da Lei 4.771/65, pois referida norma não trata de competência jurisdicional. 3. De acordo com a jurisprudência deste Tribunal Superior, não mais se aplica o enunciado sumular nº 91/STJ, editado com base na Lei 5.197/67, em face da superveniência da Lei 9.605/98. 4. A simples circunstância de se tratar de área de preservação permanente não tem o condão de deslocar a competência para a Justiça Federal, pois, constituindo propriedade particular, não há interesse direto e específico da União. 5. Recurso conhecido em parte e, nessa, improvido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: REsp n. 592.012 | Quinta Turma | Rel. Min. Arnaldo Esteves Lima | julgado em 12/04/2005 | DJ de 20/06/2005 PG:00344
+CITAÇÃO: (REsp n. 592.012, Rel. Min. Arnaldo Esteves Lima, Quinta Turma, julgado em 12/04/2005, DJ de 20/06/2005 PG:00344.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301698652
+EMENTA:
+PENAL. RECURSO ESPECIAL. CRIME AMBIENTAL. COMPETÊNCIA PARA O PROCESSO E O JULGAMENTO. NÃO-CONHECIMENTO PELO FUNDAMENTO DA VIOLAÇÃO DE LEI FEDERAL (ART. 19 DA LEI 4.771/65). CONHECIMENTO PELO FUNDAMENTO DA EXISTÊNCIA DE DISSÍDIO JURISPRUDENCIAL. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO IMPROVIDO. 1. É incabível recurso especial quando a alegada ofensa é oblíqua, tal como ocorre na alegação de violação ao disposto no art. 19 da Lei 4.771/65, pois referida norma não trata de competência jurisdicional. 2. De acordo com a jurisprudência deste Tribunal Superior, não mais se aplica o enunciado sumular nº 91/STJ, editado com base na Lei 5.197/67, em face da superveniência da Lei 9.605/98. 3. A simples circunstância de se tratar de área de preservação permanente não tem o condão de deslocar a competência para a Justiça Federal, pois, constituindo propriedade particular, não há interesse direto e específico da União. 4. Recurso conhecido em parte e, nessa, improvido.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: HC n. 35.048 | Sexta Turma | Rel. Min. Hélio Quaglia Barbosa | julgado em 16/11/2004 | DJ de 13/12/2004 PG:00461
+CITAÇÃO: (HC n. 35.048, Rel. Min. Hélio Quaglia Barbosa, Sexta Turma, julgado em 16/11/2004, DJ de 13/12/2004 PG:00461.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200400567780
+EMENTA:
+HABEAS CORPUS. INÉPCIA DA DENÚNCIA. NÃO OCORRÊNCIA. SUSPENSÃO CONDICIONAL DO PROCESSO. ENUNCIADO N.º 243 DESTA CORTE. APURAÇÃO DE CRIMES PRATICADOS POR FUNCIONÁRIOS PÚBLICOS. APLICAÇÃO SOMENTE AOS DELITOS PREVISTOS NOS ARTIGOS 312 A 326 DO CP. PRINCÍPIO DA IRRETROATIVIDADE. OFENSA. PRESCRIÇÃO. CONCESSÃO PARCIAL. 1. Preenchendo, a denúncia, os requisitos do artigo 41 do Código de Processo Penal, não há que se falar em inépcia. 2. Sendo flagrante a inaplicabilidade da suspensão condicional do processo, por aplicação do enunciado n.º 243 da súmula desta Corte, não há obrigatoriedade de justificação da ausência de propositura do benefício por parte do Ministério Público. 3. O rito previsto para apuração de crimes praticados por funcionários públicos só é aplicável aos delitos previstos nos artigos 312 a 326 do Código Penal. 4. A tipificação de condutas anteriores por leis supervenientes fere o princípio da irretroatividade da lei penal mais severa. Substituição da capitulação do artigo 38 da Lei n.º 9.605/98 pelo artigo 26, alínea "a", da Lei n.º 4.771/65. 5. Concessão parcial da ordem apenas para reconhecer a prescrição da pretensão punitiva de Raimundo Mendes Dias no tocante ao delito tipificado no artigo 26, alínea "a", da Lei n.º 4.771/65.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp
+ n. 602.373 | Sexta Turma | Rel. Min. Hamilton Carvalhido | julgado em 27/04/2004 | DJ de 28/06/2004 PG:00442
+CITAÇÃO: (REsp
+ n. 602.373, Rel. Min. Hamilton Carvalhido, Sexta Turma, julgado em 27/04/2004, DJ de 28/06/2004 PG:00442.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301970093
+EMENTA:
+RECURSO ESPECIAL. COMPETÊNCIA. ARTIGO 19 DA LEI Nº 4.771/65. SÚMULAS Nº 282 E 356 DO STF. CRIMES CONTRA A FAUNA. SÚMULA Nº 91/STJ. INAPLICABILIDADE APÓS O ADVENTO DA LEI Nº 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. 1. "É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada." (Súmula do STF, Enunciado nº 282). 2. "O ponto omisso da decisão, sobre o qual não foram opostos embargos declaratórios, não pode ser objeto de recurso extraordinário, por faltar o requisito do prequestionamento." (Súmula do STF, Enunciado nº 356). 3. "(...) 2. Em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados, do Distrito Federal e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais é de competência da Justiça Comum Estadual. 3. Inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (artigo 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora. 4. Inaplicabilidade da Súmula nº 91/STJ, editada com base na Lei 5.197/67, após o advento da Lei nº 9.605, de fevereiro de 1998." (CC 27.848/SP, da minha Relatoria, in DJ 19/2/2001). 4. Recurso especial não conhecido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: HC n. 18.836 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 26/02/2002 | DJ de 03/06/2002 PG:00223 JBC VOL.:00044 PG:00179 RSTJ VOL.:00162 PG:00403
+CITAÇÃO: (HC n. 18.836, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 26/02/2002, DJ de 03/06/2002 PG:00223 JBC VOL.:00044 PG:00179 RSTJ VOL.:00162 PG:00403.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101282690
+EMENTA:
+PROCESSUAL PENAL ? ATIVIDADE LESIVA AO MEIO AMBIENTE - REGISTRO DE IMPORTAÇÃO DE MATÉRIA-PRIMA ? INEXISTÊNCIA DE REGULAMENTAÇÃO ESPECÍFICA - INQUÉRITO POLICIAL ? TRANCAMENTO ? AUSÊNCIA DE JUSTA CAUSA. Em Direito Penal tem vigência o princípio da reserva legal, princípio este que, na ordem jurídica brasileira, tem status constitucional (c.f art. 5º, XXXIX, da Constituição): "não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal". A fortiori, não há como considerar criminosa a ausência de registro do Glifosato Ácido, junto ao Ministério da Agricultura, em razão da inexistência, reconhecida pelo próprio Ministério e IBAMA, de legislação específica a determinar tal procedimento. Aliás, ressalte-se, por oportuno, que o v. acórdão atacado reconheceu a ausência de regulamentação da correta classificação do produto. Desta forma, observo a ausência de justa causa a ensejar a instauração de inquérito policial. Os princípios de garantia e da legalidade estrita em matéria criminal exigem adequação específica da conduta proibida, sob pena de se atentar contra a segurança jurídica. Ordem concedida para determinar o trancamento dos inquéritos policiais (186/00 e 294/00) instaurados contra o paciente.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: REsp
+ n. 96.350 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 09/06/1998 | DJ de 29/06/1998 PG:00334
+CITAÇÃO: (REsp
+ n. 96.350, Rel. Min. Vicente Leal, Sexta Turma, julgado em 09/06/1998, DJ de 29/06/1998 PG:00334.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600324360
+EMENTA:
+PENAL. EXTINÇÃO DA PUNIBILIDADE. PRESCRIÇÃO DA PRETENSÃO PUNITIVA. RECURSO ESPECIAL. JULGAMENTO PREJUDICADO. - EM TEMA DE PRESCRIÇÃO DAS CONTRAVENÇÕES PREVISTAS NO CODIGO FLORESTAL - LEI NUM. 4.771/65 -, O PRAZO E REGULADO PELAS REGRAS GERAIS PREVISTAS NOS ARTS. 109, 110 E SEGUINTES, DO CODIGO PENAL. - REJEITADA A DENUNCIA, O PRAZO DO PRESCRIÇÃO E CONTADO A PARTIR DA DATA DO FATO DELITUOSO, A MINGUA DE OCORRENCIA DE OUTRA CAUSA INTERRUPTIVA DO LAPSO PRESCRICIONAL. - EXTINTA A PUNIBILIDADE, EXAURE-SE O OBJETO DA AÇÃO PENAL, RESULTANDO PREJUDICADO O EXAME DO MERITO DO RECURSO. - PRESCRIÇÃO DA PRETENSÃO PUNITIVA DECLARADA. RECURSO ESPECIAL PREJUDICADO.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: HC
+ n. 6.455 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 27/10/1997 | DJ de 15/12/1997 PG:66465
+CITAÇÃO: (HC
+ n. 6.455, Rel. Min. Felix Fischer, Quinta Turma, julgado em 27/10/1997, DJ de 15/12/1997 PG:66465.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700752984
+EMENTA:
+PROCESSUAL PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO ORDINARIO. TRANCAMENTO DA 'PERSECUTIO CRIMINIS'. FIANÇA. LEI N. 9.099/95. ART. 26, ALINEA 'G' DO CODIGO FLORESTAL. I - O 'WRIT' E O MEIO INADEQUADO PARA SE PRETENDER O VEDADO COTEJO ANALITICO DO MATERIAL COGNITIVO. II - INEXISTINDO SITUAÇÃO QUE TENHA O CONDÃO DE CONSTRANGER A LIBERDADE DE LOCOMOÇÃO, NÃO HA QUE SE FALAR DE ILEGALIDADE REPARAVEL PELA VIA DO 'WRIT'. HABEAS CORPUS INDEFERIDO.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: REsp n. 58.322 | Quinta Turma | Rel. Min. Jesus Costa Lima | julgado em 05/04/1995 | DJ de 08/05/1995 PG:12407
+CITAÇÃO: (REsp n. 58.322, Rel. Min. Jesus Costa Lima, Quinta Turma, julgado em 05/04/1995, DJ de 08/05/1995 PG:12407.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400402457
+EMENTA:
+PENAL. PENA DE MULTA. LEI GERAL E ESPECIAL. INCIDENCIA. AS PENAS DE MULTA ESTABELECIDAS PELO CODIGO FLORESTAL SÃO CALCULADAS TENDO COMO PARAMETRO O VALOR DO SALARIO-MINIMO, SISTEMA QUE NÃO SOFREU MODIFICAÇÃO, ATENTANDO-SE PARA OS TERMOS DOS ARTIGOS 2. DA LEI N. 7.209/84 E 12 DO CODIGO PENAL. A NORMA ESPECIAL PREVALECE SOBRE A GERAL PELO SEU PROPRIO CONTEUDO. PORTANTO, NÃO TEM INCIDENCIA O SISTEMA DE DIAS-MULTA, MAS O DE SALARIO-MINIMO.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: RHC n. 2.977 | Sexta Turma | Rel. Min. Adhemar Maciel | julgado em 08/08/1994 | DJ de 29/08/1994 PG:22218
+CITAÇÃO: (RHC n. 2.977, Rel. Min. Adhemar Maciel, Sexta Turma, julgado em 08/08/1994, DJ de 29/08/1994 PG:22218.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300214489
+EMENTA:
+PROCESSUAL PENAL. DESMATAMENTO DE VEGETAÇÃO RASTEIRA. ILICITO PENAL, EM TESE (LEI N. 4.771/65, ART. 26, G). IMPRESTABILIDADE DO HABEAS-CORPUS PARA APURAR-SE O DEDUZIDO NA INICIAL PELO IMPETRANTE. RECURSO CONHECIDO E IMPROVIDO.

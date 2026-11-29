@@ -1,0 +1,325 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Desmatamento, flora e madeira (matéria penal)
+ARQUIVO 10 DE 10 · julgados de 04/06/1991 a 28/06/2005
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: RHC
+ n. 17.429 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 28/06/2005 | DJ de 01/08/2005 PG:00476
+CITAÇÃO: (RHC
+ n. 17.429, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 28/06/2005, DJ de 01/08/2005 PG:00476.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200500406192
+EMENTA:
+CRIMINAL. RHC. CRIME AMBIENTAL. POLUIÇÃO HÍDRICA. TRANCAMENTO DA AÇÃO PENAL. FALTA DE JUSTA CAUSA. ATIPICIDADE DA CONDUTA. AUSÊNCIA DE PERIGO OU DANO À SAÚDE HUMANA, À FAUNA OU À FLORA. ELEMENTO ESSENCIAL AO TIPO. CONSTRANGIMENTO ILEGAL EVIDENCIADO. RECURSO PROVIDO. Hipótese na qual os recorrentes, processados pela suposta prática de crime contra o meio ambiente, alegam falta de justa causa para a ação penal, sustentando a atipicidade da conduta praticada pelos pacientes, pela não caracterização do perigo ou dano à saúde humana, à fauna ou à flora. A falta de justa causa para a ação penal só pode ser reconhecida quando, de pronto, sem a necessidade de exame valorativo do conjunto fático ou probatório, evidenciar-se a atipicidade do fato, a ausência de indícios a fundamentarem a acusação ou, ainda, a extinção da punibilidade. Só é punível a emissão de poluentes efetivamente perigosa ou danosa para a saúde humana, ou que provoque a matança de animais ou a destruição significativa da flora, não se adequando ao tipo penal a conduta de poluir, em níveis incapazes de gerar prejuízos aos bens juridicamente tutelados, como no presente caso. Não resta configurada a poluição hídrica, pois mesmo que o rompimento do talude da lagoa de decantação tenha gerado a poluição dos córregos referidos na denúncia, não se pode ter como ilícita a conduta praticada, pois o ato não foi capaz de gerar efetivo perigo ou dano para a saúde humana, ou provocar a matança de animais ou a destruição significativa da flora, elementos essenciais ao tipo penal. Deve ser cassado o acórdão recorrido, determinando-se o trancamento da ação penal instaurada em desfavor dos pacientes VI. Recurso provido, nos termos do voto do Relator.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: RHC
+ n. 17.504 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 17/05/2005 | DJ de 06/06/2005 PG:00347
+CITAÇÃO: (RHC
+ n. 17.504, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 17/05/2005, DJ de 06/06/2005 PG:00347.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200500503093
+EMENTA:
+CRIMINAL. RHC. CRIME CONTRA O MEIO AMBIENTE. REMESSA DOS AUTOS DO JUIZADO ESPECIAL PARA A JUSTIÇA COMUM. LEGALIDADE. COMPLEXIDADE DO FEITO. NECESSIDADE DE REALIZAÇÃO DE PROVA PERICIAL. AUSÊNCIA DE PREJUÍZO. RETORNO DOS AUTOS À ESFERA POLICIAL. DESNECESSIDADE. PRESCINDIBILIDADE DO INQUÉRITO POLICIAL. PERÍCIA QUE PODE SER REALIZADA NO CURSO DO PROCEDIMENTO JUDICIAL. RECURSO DESPROVIDO. I. Hipótese em que os recorrentes foram apontados, em termo circunstanciado encaminhado ao Juizado Especial Criminal Federal, como incursos nas sanções do artigo 46 da Lei 9.605/98 e, posteriormente, foi determinada a remessa dos autos à Justiça Federal diante de indícios de crime mais grave e da complexidade probatória necessária à apuração dos fatos. II. Se o termo circunstanciado não oferece elementos suficientes para o imediato oferecimento da denúncia, fazendo-se necessárias outras investigações e diligências, as peças deverão ser remetidas ao Juízo Criminal comum, na forma preconizada pelo art. 77, § 2o, da Lei 9.099/95. III. Não há constrangimento ilegal pelo fato de terem sido transcritos pelo Ministério Público trechos de depoimento prestado por índio já falecido, para reforçar o pedido de remessa dos autos ao Juízo comum, tendo em vista que tal depoimento não é prova, mas sim indício de que se trata de crime de receptação ilegal de madeira extraída de reserva indígena, fato que terá de ser devidamente comprovado durante a instrução criminal, pelo dominus litis. IV. O retorno dos autos à esfera policial, no caso de a complexidade do feito ensejar a remessa dos autos à Justiça Comum, é uma faculdade do Ministério Público, até porque este prescinde da instauração de inquérito para propor a ação penal. V. Se for requerida pelo Parquet na denúncia, a perícia técnica poderá ser realizada durante o procedimento judicial. VI. Recurso desprovido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp
+ n. 697.585 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 22/03/2005 | DJ de 18/04/2005 PG:00383 REVFOR VOL.:00381 PG:00412
+CITAÇÃO: (REsp
+ n. 697.585, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 22/03/2005, DJ de 18/04/2005 PG:00383 REVFOR VOL.:00381 PG:00412.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200400994002
+EMENTA:
+CRIMINAL. RESP. COMPETÊNCIA. INTIMAÇÃO DO DENUNCIADO. DESNECESSIDADE. RELAÇÃO JURÍDICA NÃO CONSOLIDADA. CRIME AMBIENTAL. TRANSPORTE DE MADEIRA SEM AUTORIZAÇÃO. COMPETÊNCIA CONCORRENTE PARA LEGISLAR E FISCALIZAR O CUMPRIMENTO DE NORMAS AMBIENTAIS PELA UNIÃO, ESTADOS E MUNICÍPIOS. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO DESPROVIDO. I. Não tendo sido recebida a denúncia, desnecessária a intimação do acusado para se manifestar sobre recurso interposto com vistas à fixação da competência. II. Tendo em vista que a competência para legislar acerca de matéria ambiental ? bem como de exercer o poder de polícia com o fim de assegurar do cumprimento das normas ? é concorrente, sendo repartida entre a União, os Estados e os Municípios, somente a lesão específica aos interesses da União é capaz de atrair a competência da Justiça Federal, para o julgamento de eventuais crimes ambientais. III. Existência de eventual lesão a bens, serviços ou interesses da União, a ensejar a competência da Justiça Federal não-demonstrada. IV. Cancelamento da Súmula n.º 91 por esta Corte. V. Recurso desprovido.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: HC
+ n. 33.278 | Sexta Turma | Rel. Min. Paulo Medina | julgado em 22/06/2004 | DJ de 28/02/2005 PG:00371 REVJUR VOL.:00330 PG:00146
+CITAÇÃO: (HC
+ n. 33.278, Rel. Min. Paulo Medina, Sexta Turma, julgado em 22/06/2004, DJ de 28/02/2005 PG:00371 REVJUR VOL.:00330 PG:00146.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200400090391
+EMENTA:
+PENAL E PROCESSUAL. ROUBO. CONSUMAÇÃO. POSSE TRANQÜILA DA RES FURTIVA. DESNECESSIDADE. SIMULACRO DE ARMA. PEDAÇO DE MADEIRA. CIRCUNSTÂNCIA LEGAL DE AUMENTO DE PENA. IMPOSSIBILIDADE. REGIME INICIAL FECHADO. FUNDAMENTAÇÃO. INEXISTÊNCIA. CIRCUNSTÂNCIAS JUDICIAIS FAVORÁVEIS. REGIME SEMI-ABERTO. CABIMENTO. O crime de roubo próprio consuma-se no momento ? ainda que breve ? em que o agente torna-se possuidor da res furtiva, mediante grave ameaça ou violência, sendo desnecessário que o bem saia da esfera de vigilância da vítima, bastando que cessem a clandestinidade ou a violência. Entendimento firmado pela Terceira Seção do STJ. O porte de um pedaço de pau, escondido sob a camisa, não autoriza a incidência da causa de aumento de pena prevista no art. 157, § 2º, I, do Código Penal, tanto porque não é arma, como pela ausência de potencialidade lesiva (perigo real) para a vítima. Afirmadas favoráveis as circunstâncias judiciais do art. 59 do Código Penal, incabível a imposição de regime inicial fechado, quando a lei permite regime mais favorável, sem fundamentação objetivamente motivada. A gravidade do crime de roubo, em si mesma, não é capaz de determinar a imposição do regime inicial fechado, posto que ínsita ao tipo penal. Ordem concedida para expungir a circunstância legal de aumento de pena (art. 157, § 2º, inciso I, do CP) e, DE OFÍCIO, determinar a imposição de regime inicial semi-aberto.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp
+ n. 620.819 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 17/06/2004 | DJ de 02/08/2004 PG:00554
+CITAÇÃO: (REsp
+ n. 620.819, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 17/06/2004, DJ de 02/08/2004 PG:00554.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200302358483
+EMENTA:
+CRIMINAL. RESP. CRIME AMBIENTAL. DESMATAMENTO DE ÁREA DE CERRADO SEM AUTORIZAÇÃO. COMPETÊNCIA CONCORRENTE PARA LEGISLAR E FISCALIZAR O CUMPRIMENTO DE NORMAS AMBIENTAIS PELA UNIÃO, ESTADOS E MUNICÍPIOS. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO DESPROVIDO. Tendo em vista que a competência para legislar acerca de matéria ambiental ? bem como de exercer o poder de polícia com o fim de assegurar do cumprimento das normas ? é concorrente, sendo repartida entre a União, os Estados e os Municípios, somente a lesão específica aos interesses da União é capaz de atrair a competência da Justiça Federal, para o julgamento de eventuais crimes ambientais. Compete à Justiça Estadual o processo e julgamento de feito que visa à apuração de possível crime ambiental, consistente no desmatamento, sem autorização, de área de cerrado, quando não restar demonstrada a existência de eventual lesão a bens, serviços ou interesses da União a ensejar a competência da Justiça Federal. III. Cancelamento da Súmula n.º 91 por esta Corte. IV. Recurso desprovido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: REsp
+ n. 610.220 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 25/05/2004 | DJ de 01/07/2004 PG:00271 LEXSTJ VOL.:00181 PG:00321
+CITAÇÃO: (REsp
+ n. 610.220, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 25/05/2004, DJ de 01/07/2004 PG:00271 LEXSTJ VOL.:00181 PG:00321.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301970260
+EMENTA:
+CRIMINAL. RESP. CRIME AMBIENTAL. TRANSPORTE DE MADEIRA SERRADA DA ESSÊNCIA DA CASTANHEIRA. COMPETÊNCIA CONCORRENTE PARA LEGISLAR E FISCALIZAR O CUMPRIMENTO DE NORMAS AMBIENTAIS PELA UNIÃO, ESTADOS E MUNICÍPIOS. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO DESPROVIDO. Tendo em vista que a competência para legislar acerca de matéria ambiental ? bem como de exercer o poder de polícia com o fim de assegurar do cumprimento das normas ? é concorrente, sendo repartida entre a União, os Estados e os Municípios, somente a lesão específica aos interesses da União é capaz de atrair a competência da Justiça Federal, para o julgamento de eventuais crimes ambientais. Existência de eventual lesão a bens, serviços ou interesses da União, a ensejar a competência da Justiça Federal não-demonstrada. Cancelamento da Súmula n.º 91 por esta Corte. Recurso desprovido.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: REsp
+ n. 610.015 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 06/05/2004 | DJ de 14/06/2004 PG:00274
+CITAÇÃO: (REsp
+ n. 610.015, Rel. Min. Felix Fischer, Quinta Turma, julgado em 06/05/2004, DJ de 14/06/2004 PG:00274.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301697565
+EMENTA:
+PROCESSUAL PENAL. RECURSO ESPECIAL. CRIME CONTRA A FLORA. ARTIGO 50 DA LEI Nº 9.605/98. MATA ATLÂNTICA. NÃO-DEMONSTRAÇÃO DE LESÃO A BEM, INTERESSE OU SERVIÇO DA UNIÃO. COMPETÊNCIA DA JUSTIÇA ESTADUAL. I - A competência da Justiça Federal, expressa no art. 109, IV, da Constituição Federal, restringe-se às hipóteses em que os crimes ambientais são perpetrados em detrimento de bens, serviços ou interesses da União, ou de suas autarquias ou empresas públicas. II - Não restando configurada, na espécie, a ocorrência de lesão a bens, serviços ou interesses da União, a competência para processar e julgar o feito é da Justiça Estadual (Precedentes). Recurso desprovido.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: RHC n. 14.218 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 28/04/2004 | DJ de 28/06/2004 PG:00340 RSDPPP VOL.:00027 PG:00083
+CITAÇÃO: (RHC n. 14.218, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 28/04/2004, DJ de 28/06/2004 PG:00340 RSDPPP VOL.:00027 PG:00083.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200300387109
+EMENTA:
+PROCESSO PENAL - QUEIMA DE PALHA DE CANA DE AÇÚCAR - CRIME AMBIENTAL - POSSIBILIDADE - CESSAÇÃO DA INVESTIGAÇÃO CRIMINAL E TRANCAMENTO DE INQUÉRITO POLICIAL - IMPOSSIBILIDADE - MEDIDA EXCEPCIONAL - RECURSO DESPROVIDO. - O emprego controlado de fogo para as práticas agropastoris e florestais está regulamentado pelo Decreto Federal 2.661/98. No entanto, a queima descontrolada e ilegal da lavoura canavieira pode configurar infração penal ambiental, caso provoque poluição atmosférica prejudicial à saúde humana, ex vi do art. 54, § 2º, II, e § 3º, da Lei 9.605/98. - Impossibilidade de concessão de salvo-conduto a fim de impedir diligências policiais, visto que as mesmas foram requisitadas para apurar fatos em tese delituosos. - A cessação da investigação criminal e o trancamento de inquérito policial, por ausência de justa causa, somente é possível, conforme entendimento desta Corte e do Pretório Excelso, quando prontamente desponta a atipicidade da conduta, a extinção da punibilidade ou a inexistência de indícios de autoria ou materialidade, circunstâncias que não são evidenciadas in casu. - Recurso desprovido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp
+ n. 602.373 | Sexta Turma | Rel. Min. Hamilton Carvalhido | julgado em 27/04/2004 | DJ de 28/06/2004 PG:00442
+CITAÇÃO: (REsp
+ n. 602.373, Rel. Min. Hamilton Carvalhido, Sexta Turma, julgado em 27/04/2004, DJ de 28/06/2004 PG:00442.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301970093
+EMENTA:
+RECURSO ESPECIAL. COMPETÊNCIA. ARTIGO 19 DA LEI Nº 4.771/65. SÚMULAS Nº 282 E 356 DO STF. CRIMES CONTRA A FAUNA. SÚMULA Nº 91/STJ. INAPLICABILIDADE APÓS O ADVENTO DA LEI Nº 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. 1. "É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada." (Súmula do STF, Enunciado nº 282). 2. "O ponto omisso da decisão, sobre o qual não foram opostos embargos declaratórios, não pode ser objeto de recurso extraordinário, por faltar o requisito do prequestionamento." (Súmula do STF, Enunciado nº 356). 3. "(...) 2. Em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados, do Distrito Federal e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais é de competência da Justiça Comum Estadual. 3. Inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (artigo 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora. 4. Inaplicabilidade da Súmula nº 91/STJ, editada com base na Lei 5.197/67, após o advento da Lei nº 9.605, de fevereiro de 1998." (CC 27.848/SP, da minha Relatoria, in DJ 19/2/2001). 4. Recurso especial não conhecido.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: REsp
+ n. 601.154 | Sexta Turma | Rel. Min. Hamilton Carvalhido | julgado em 27/04/2004 | DJ de 28/06/2004 PG:00442
+CITAÇÃO: (REsp
+ n. 601.154, Rel. Min. Hamilton Carvalhido, Sexta Turma, julgado em 27/04/2004, DJ de 28/06/2004 PG:00442.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301897783
+EMENTA:
+RECURSO ESPECIAL. COMPETÊNCIA. CRIMES CONTRA A FAUNA. SÚMULA Nº 91/STJ. INAPLICABILIDADE APÓS O ADVENTO DA LEI Nº 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. 1. "(...) 2. Em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados, do Distrito Federal e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais é de competência da Justiça Comum Estadual. 3. Inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (artigo 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora. 4. Inaplicabilidade da Súmula nº 91/STJ, editada com base na Lei 5.197/67, após o advento da Lei nº 9.605, de fevereiro de 1998." (CC 27.848/SP, da minha Relatoria, in DJ 19/2/2001). 2. Recurso especial não conhecido.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: HC
+ n. 33.582 | Quinta Turma | Rel. Min. José Arnaldo da Fonseca | julgado em 15/04/2004 | DJ de 17/05/2004 PG:00264
+CITAÇÃO: (HC
+ n. 33.582, Rel. Min. José Arnaldo da Fonseca, Quinta Turma, julgado em 15/04/2004, DJ de 17/05/2004 PG:00264.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200400158382
+EMENTA:
+HABEAS CORPUS. LESÃO CORPORAL E AMEAÇA. CRIMES PRATICADOS POR POLICIAL MILITAR EM SERVIÇO E LOTADO NO BATALHÃO FLORESTAL. CONDUTAS PREVISTAS NO CÓDIGO PENAL MILITAR. ATUAÇÃO SUJEITA À DISCIPLINA CASTRENSE. COMPETÊNCIA DA JUSTIÇA MILITAR. A atuação do policial militar no âmbito dos batalhões florestais se mantém inalterada em relação a sua função pública, porquanto ele segue a mesma disciplina da caserna e a proteção do patrimônio ambiental reclama a atividade preventiva, que lhe é peculiar, contra condutas penalmente relevantes. Portanto, compete à Justiça Militar o julgamento dos crimes de lesão corporal e ameaça, praticados por policial militar em serviço, contra detido em área de proteção ambiental. Ordem concedida para determinar o julgamento pela Auditoria Militar.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: REsp
+ n. 599.052 | Quinta Turma | Rel. Min. José Arnaldo da Fonseca | julgado em 23/03/2004 | DJ de 26/04/2004 PG:00215
+CITAÇÃO: (REsp
+ n. 599.052, Rel. Min. José Arnaldo da Fonseca, Quinta Turma, julgado em 23/03/2004, DJ de 26/04/2004 PG:00215.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301551308
+EMENTA:
+RECURSO ESPECIAL. PENAL. COMPETÊNCIA. CRIMES CONTRA A FLORA. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. Esta Colenda Corte Superior de Justiça já decidiu que inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (art. 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora (CC 27.848/SP, 3ª Seção, Rel. Min. Hamilton Carvalhido, DJ de 19/02/2001). A razão de ser de tal entendimento é que, em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais são de competência da Justiça Comum Estadual. Recurso desprovido.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: AgRg no REsp
+ n. 480.166 | Sexta Turma | Rel. Min. Hamilton Carvalhido | julgado em 23/03/2004 | DJ de 17/05/2004 PG:00296
+CITAÇÃO: (AgRg no REsp
+ n. 480.166, Rel. Min. Hamilton Carvalhido, Sexta Turma, julgado em 23/03/2004, DJ de 17/05/2004 PG:00296.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201641149
+EMENTA:
+RECURSO ESPECIAL. CRIMES CONTRA A FAUNA. SÚMULA 91/STJ. INAPLICABILIDADE APÓS O ADVENTO DA LEI 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. 1. "(...) 2. Em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados, do Distrito Federal e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais é de competência da Justiça Comum Estadual. 3. Inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (artigo 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora. 4. Inaplicabilidade da Súmula nº 91/STJ, editada com base na Lei 5.197/67, após o advento da Lei nº 9.605, de fevereiro de 1998." (CC 27.848/SP, da minha Relatoria, in DJ 19/2/2001). 2. Agravo regimental improvido.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: REsp
+ n. 591.091 | Quinta Turma | Rel. Min. José Arnaldo da Fonseca | julgado em 16/03/2004 | REPDJ de 19/04/2004 PG:00236 DJ de 12/04/2004 PG:00235
+CITAÇÃO: (REsp
+ n. 591.091, Rel. Min. José Arnaldo da Fonseca, Quinta Turma, julgado em 16/03/2004, REPDJ de 19/04/2004 PG:00236 DJ de 12/04/2004 PG:00235.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301697945
+EMENTA:
+RECURSO ESPECIAL. PENAL. COMPETÊNCIA. CRIMES CONTRA A FLORA. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. Esta Colenda Corte Superior de Justiça já decidiu que inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (art. 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora (CC 27.848/SP, 3ª Seção, Rel. Min. Hamilton Carvalhido, DJ de 19/02/2001). A razão de ser de tal entendimento é que, em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais são de competência da Justiça Comum Estadual. Recurso parcialmente conhecido e, nesta parte, desprovido.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: REsp
+ n. 591.998 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 10/02/2004 | DJ de 08/03/2004 PG:00330
+CITAÇÃO: (REsp
+ n. 591.998, Rel. Min. Felix Fischer, Quinta Turma, julgado em 10/02/2004, DJ de 08/03/2004 PG:00330.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301698967
+EMENTA:
+PROCESSUAL PENAL. RECURSO ESPECIAL. CRIME CONTRA A FLORA. ART. 48 DA LEI Nº 9.605/98. NÃO-DEMONSTRAÇÃO DE LESÃO A BEM, INTERESSE OU SERVIÇO DA UNIÃO. COMPETÊNCIA DA JUSTIÇA ESTADUAL. I - A competência da Justiça Federal, expressa no art. 109, IV, da Constituição Federal, restringe-se às hipóteses em que os crimes ambientais são perpetrados em detrimento de bens, serviços ou interesses da União, ou de suas autarquias ou empresas públicas. II - Não restando configurada, na espécie, a ocorrência de lesão a bens, serviços ou interesses da União, a competência para processar e julgar o feito é da Justiça Estadual (Precedentes). Recurso desprovido.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: REsp
+ n. 585.680 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 10/02/2004 | DJ de 08/03/2004 PG:00327 RT VOL.:00826 PG:00561
+CITAÇÃO: (REsp
+ n. 585.680, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 10/02/2004, DJ de 08/03/2004 PG:00327 RT VOL.:00826 PG:00561.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301551256
+EMENTA:
+CRIMINAL. RECURSO ESPECIAL. ARMAZENAMENTO IRREGULAR DE MADEIRA. COMPETÊNCIA CONCORRENTE PARA LEGISLAR E FISCALIZAR O CUMPRIMENTO DE NORMAS AMBIENTAIS PELA UNIÃO, ESTADOS E MUNICÍPIOS. POSSÍVEL CRIME AMBIENTAL. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. SÚMULA 91/STJ. CANCELAMENTO. RECURSO DESPROVIDO. Tendo em vista que a competência para legislar acerca de matéria ambiental ? bem como de exercer o poder de polícia com o fim de assegurar do cumprimento das normas ? é concorrente, sendo repartida entre a União, os Estados e os Municípios, somente a lesão específica aos interesses da União é capaz de atrair a competência da Justiça Federal, para o julgamento de eventuais crimes ambientais. Não há ilegalidade no acórdão que confirma a decisão monocrática que declinou da competência para que a Justiça Comum Estadual processe e julgue feito que visa à apuração de possível crime ambiental, consistente, em tese, no armazenamento irregular de madeira. Existência de eventual lesão a bens, serviços ou interesses da União, a ensejar a competência da Justiça Federal não-demonstrada. Cancelamento da Súmula n.º 91 por esta Corte. Recurso desprovido.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: REsp
+ n. 592.017 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 10/02/2004 | DJ de 08/03/2004 PG:00330
+CITAÇÃO: (REsp
+ n. 592.017, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 10/02/2004, DJ de 08/03/2004 PG:00330.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301697629
+EMENTA:
+CRIMINAL. RESP. CRIME AMBIENTAL. DESMATAMENTO DE ÁREA NATIVA SEM AUTORIZAÇÃO. COMPETÊNCIA CONCORRENTE PARA LEGISLAR E FISCALIZAR O CUMPRIMENTO DE NORMAS AMBIENTAIS PELA UNIÃO, ESTADOS E MUNICÍPIOS. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO DESPROVIDO. Tendo em vista que a competência para legislar acerca de matéria ambiental ? bem como de exercer o poder de polícia com o fim de assegurar do cumprimento das normas ? é concorrente, sendo repartida entre a União, os Estados e os Municípios, somente a lesão específica aos interesses da União é capaz de atrair a competência da Justiça Federal, para o julgamento de eventuais crimes ambientais. Não há ilegalidade no acórdão que confirma a decisão monocrática que declinou da competência para que a Justiça Comum Estadual processe e julgue feito que visa à apuração de possível crime ambiental, consistente, em tese, na queimada de área de vegetação nativa, sem autorização legal. Existência de eventual lesão a bens, serviços ou interesses da União, a ensejar a competência da Justiça Federal não-demonstrada. IV. Cancelamento da Súmula n.º 91 por esta Corte. V. Recurso desprovido.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: REsp
+ n. 592.003 | Quinta Turma | Rel. Min. José Arnaldo da Fonseca | julgado em 05/02/2004 | DJ de 08/03/2004 PG:00330
+CITAÇÃO: (REsp
+ n. 592.003, Rel. Min. José Arnaldo da Fonseca, Quinta Turma, julgado em 05/02/2004, DJ de 08/03/2004 PG:00330.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301699006
+EMENTA:
+RECURSO ESPECIAL. PENAL. COMPETÊNCIA. CRIMES CONTRA A FAUNA. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA ESTADUAL. O simples fato de existirem entes públicos federais encarregados de fiscalizar a preservação do meio ambiente, não indica, por si só, que exista interesse direto da União para atrair a competência da Justiça Federal. Destarte, inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (art. 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora (CC 27.848/SP - 3ª Seção - Rel. Min. Hamilton Carvalhido ? DJ de 19/02/2001). Recurso conhecido, mas desprovido.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp
+ n. 480.406 | Quinta Turma | Rel. Min. Laurita Vaz | julgado em 18/12/2003 | DJ de 16/02/2004 PG:00296
+CITAÇÃO: (REsp
+ n. 480.406, Rel. Min. Laurita Vaz, Quinta Turma, julgado em 18/12/2003, DJ de 16/02/2004 PG:00296.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201641667
+EMENTA:
+RECURSO ESPECIAL. PENAL. CRIME CONTRA O MEIO AMBIENTE. ARMAZENAMENTO DE MADEIRA SEM A DEVIDA LICENÇA. ART. 46, PARÁGRAFO ÚNICO, DA LEI N.º 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA JUSTIÇA COMUM ESTADUAL. 1. Esta Corte já firmou o entendimento de que compete à Justiça Comum Estadual, de regra, o processamento e o julgamento dos feitos que visem à apuração de crimes ambientais. 2. A competência da Justiça Federal será atraída, tão-somente, naqueles casos em que se evidenciar a existência de eventual lesão a bens, serviços ou interesses da União, o que não ocorre no caso em tela. 3. Recurso não conhecido.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: REsp
+ n. 592.932 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 18/12/2003 | DJ de 08/03/2004 PG:00330
+CITAÇÃO: (REsp
+ n. 592.932, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 18/12/2003, DJ de 08/03/2004 PG:00330.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301551120
+EMENTA:
+CRIMINAL. RECURSO ESPECIAL. UTILIZAÇÃO DE MOTOSSERRA PARA CORTAR MADEIRA SEM AUTORIZAÇÃO DA AUTORIDADE COMPETENTE. POSSÍVEL CRIME AMBIENTAL. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. SÚMULA 91/STJ. CANCELAMENTO. RECURSO DESPROVIDO. Não há ilegalidade no acórdão que confirma a decisão monocrática que declinou da competência para que a Justiça Comum Estadual processe e julgue feito que visa à apuração de possível crime ambiental, consistente, em tese, na utilização de motosserra, para cortar madeira, sem a competente autorização. Existência de eventual lesão a bens, serviços ou interesses da União, a ensejar a competência da Justiça Federal não-demonstrada. Cuidando-se de competência concorrente da União, dos Estados e dos Municípios, para legislar sobre normas relativas à proteção do meio ambiente - criação e administração de áreas de proteção ambiental e, principalmente, para exercer o poder de polícia para a fiscalização do cumprimento destas normas - seria necessário, para fins de fixação da competência da Justiça Federal, que os interesses do IBAMA sejam afetados de forma específica e, não, genérica. Cancelamento da Súmula n.º 91 por esta Corte. Recurso desprovido.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: HC n. 29.570 | Sexta Turma | Rel. Min. Paulo Medina | julgado em 16/12/2003 | DJ de 16/02/2004 PG:00351
+CITAÇÃO: (HC n. 29.570, Rel. Min. Paulo Medina, Sexta Turma, julgado em 16/12/2003, DJ de 16/02/2004 PG:00351.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301341786
+EMENTA:
+PENAL E PROCESSUAL. CRIME AMBIENTAL. AUTORIZAÇÃO PARA TRANSPORTE DE PRODUTO FLORESTAL. MADEIRA SERRADA IMPRESTÁVEL PARA COMÉRCIO. ATIPICIDADE. TERMO CIRCUNSTANCIADO. TRANCAMENTO. Não comete o crime previsto no art. 46, parágrafo único, da Lei nº 9.605/98, quem está a transportar restos de madeira beneficiada, imprestável para o comércio, doada com o objetivo de ensejar a construção de moradia para empregado da empresa doadora. Faltam à subsunção da conduta ao tipo penal, além de elementar normativa, a proibição legal, mercê de excepcional autorização (art. 1º, § 1º, da PN 44/1993 art. 12, inciso I, da PN 44/1993). Ordem concedida, para trancar o Termo Circunstanciado de Ocorrência nº 2002.037753, em curso perante a 6ª Pretoria Criminal da Comarca de Belém - PA.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp
+ n. 579.726 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 09/12/2003 | DJ de 19/12/2003 PG:00621
+CITAÇÃO: (REsp
+ n. 579.726, Rel. Min. Felix Fischer, Quinta Turma, julgado em 09/12/2003, DJ de 19/12/2003 PG:00621.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301551080
+EMENTA:
+PROCESSUAL PENAL. RECURSO ESPECIAL. CRIME CONTRA A FLORA. ART. 46 DA LEI Nº 9.605/98. NÃO-DEMONSTRAÇÃO DE LESÃO A BEM, INTERESSE OU SERVIÇO DA UNIÃO. COMPETÊNCIA DA JUSTIÇA ESTADUAL. I - A competência da Justiça Federal, expressa no art. 109, IV, da Constituição Federal, restringe-se às hipóteses em que os crimes ambientais são perpetrados em detrimento de bens, serviços ou interesses da União, ou de suas autarquias ou empresas públicas. II - Não restando configurada, na espécie, a ocorrência de lesão a bens, serviços ou interesses da União, a competência para processar e julgar o feito é da Justiça Estadual (Precedentes). Recurso desprovido.
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: REsp n. 480.411 | Quinta Turma | Rel. Min. José Arnaldo da Fonseca | julgado em 04/09/2003 | DJ de 13/10/2003 PG:00416 RJTAMG VOL.:00093 PG:00349
+CITAÇÃO: (REsp n. 480.411, Rel. Min. José Arnaldo da Fonseca, Quinta Turma, julgado em 04/09/2003, DJ de 13/10/2003 PG:00416 RJTAMG VOL.:00093 PG:00349.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201641720
+EMENTA:
+RECURSO ESPECIAL. PENAL. COMPETÊNCIA. CRIMES CONTRA A FAUNA. SÚMULA 91/STJ. INAPLICABILIDADE APÓS O ADVENTO DA LEI N.º 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA ESTADUAL. Esta Colenda Corte Superior de Justiça já decidiu que inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (art. 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora ( CC 27.848/SP - 3ª Seção - Rel. Min. Hamilton Carvalhido ? DJ de 19/02/2001). O fato de o IBAMA ser responsável pela fiscalização das áreas e pela expedição de autorização de desmatamento não indica, por si só, que exista interesse direto da Autarquia, se o crime é cometido em terra particular e, principalmente, fora de Unidade de Conservação da Natureza (Lei n.º 9.985/00). Recurso conhecido, mas desprovido.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: HC n. 27.093 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 26/08/2003 | DJ de 28/10/2003 PG:00314
+CITAÇÃO: (HC n. 27.093, Rel. Min. Felix Fischer, Quinta Turma, julgado em 26/08/2003, DJ de 28/10/2003 PG:00314.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200300256871
+EMENTA:
+PROCESSUAL PENAL. HABEAS CORPUS. CRIME CONTRA A FAUNA E A FLORA. ART. 46, CAPUT, C/C PARÁGRAFO ÚNICO; ART. 29, CAPUT, C/C § 1º, III, AMBOS DA LEI Nº 9.605/98. MATA ATLÂNTICA. NÃO-DEMONSTRAÇÃO DE LESÃO A BEM, INTERESSE OU SERVIÇO DA UNIÃO. COMPETÊNCIA DA JUSTIÇA ESTADUAL. I - A competência da Justiça Federal, expressa no art. 109, IV, da Constituição Federal, restringe-se às hipóteses em que os crimes ambientais são perpetrados em detrimento de bens, serviços ou interesses da União, ou de suas autarquias ou empresas públicas. II - Não restando configurada, na espécie, a ocorrência de lesão a bens, serviços ou interesses da União, a competência para processar e julgar o feito é da Justiça Estadual (Precedentes). Habeas corpus denegado.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: REsp n. 506.181 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 05/08/2003 | DJ de 29/09/2003 PG:00331
+CITAÇÃO: (REsp n. 506.181, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 05/08/2003, DJ de 29/09/2003 PG:00331.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200300111661
+EMENTA:
+CRIMINAL. RESP. RECEBIMENTO DE MADEIRA SERRADA, IRREGULARMENTE TRANSPORTADA. CRIME AMBIENTAL. LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO NÃO-DEMONSTRADA. COMPETÊNCIA DA JUSTIÇA ESTADUAL. RECURSO DESPROVIDO. Compete à Justiça Estadual o processo e julgamento de feito que visa à apuração de possível crime ambiental, consistente no recebimento de madeira transportada de forma irregular, quando não restar demonstrada a existência de eventual lesão a bens, serviços ou interesses da União, a ensejar a competência da Justiça Federal, até porque não há nos autos qualquer menção quanto à origem da madeira. Recurso desprovido.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: REsp n. 446.432 | Quinta Turma | Rel. Min. José Arnaldo da Fonseca | julgado em 15/05/2003 | DJ de 09/06/2003 PG:00289
+CITAÇÃO: (REsp n. 446.432, Rel. Min. José Arnaldo da Fonseca, Quinta Turma, julgado em 15/05/2003, DJ de 09/06/2003 PG:00289.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200848713
+EMENTA:
+RECURSO ESPECIAL. PENAL. COMPETÊNCIA. CRIMES CONTRA A FAUNA. SÚMULA 91/STJ. INAPLICABILIDADE APÓS O ADVENTO DA LEI 9.605/98. INEXISTÊNCIA DE LESÃO A BENS, SERVIÇOS OU INTERESSES DA UNIÃO. COMPETÊNCIA DA JUSTIÇA COMUM ESTADUAL. Esta Colenda Corte Superior de Justiça já decidiu que inexistindo, em princípio, qualquer lesão a bens, serviços ou interesses da União (art. 109 da CF), afasta-se a competência da Justiça Federal para o processo e o julgamento de crimes cometidos contra o meio ambiente, aí compreendidos os delitos praticados contra a fauna e a flora ( CC 27.848/SP - 3ª Seção - Rel. Min. Hamilton Carvalhido ? DJ de 19/02/2001). A razão de ser de tal entendimento é que, em sendo a proteção ao meio ambiente matéria de competência comum da União, dos Estados e dos Municípios, e inexistindo, quanto aos crimes ambientais, dispositivo constitucional ou legal expresso sobre qual a Justiça competente para o seu julgamento, tem-se que, em regra, o processo e o julgamento dos crimes ambientais é de competência da Justiça Comum Estadual. Recurso conhecido, mas desprovido.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: RHC
+ n. 12.185 | Quinta Turma | Rel. Min. Edson Vidigal | julgado em 26/03/2002 | DJ de 29/04/2002 PG:00260
+CITAÇÃO: (RHC
+ n. 12.185, Rel. Min. Edson Vidigal, Quinta Turma, julgado em 26/03/2002, DJ de 29/04/2002 PG:00260.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101775716
+EMENTA:
+PROCESSUAL PENAL. FURTO DE MADEIRA EM TERRAS INDÍGENAS E FORMAÇÃO DE QUADRILHA. PRISÃO PREVENTIVA. AUSÊNCIA DE JUSTA CAUSA. 1. Devidamente fundamentado o decreto de prisão preventiva, nos termos do Código de Processo Penal, art. 312, para assegurar a ordem pública, em virtude da periculosidade do acusado, constatada na reiteração da prática delitiva, não há falar-se em constrangimento ilegal. 2. Habeas Corpus conhecido, mas indeferido.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: HC
+ n. 18.366 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 05/03/2002 | DJ de 01/04/2002 PG:00224 JBC VOL.:00044 PG:00184 LEXSTJ VOL.:00152 PG:00319 RJADCOAS VOL.:00038 PG:00548
+CITAÇÃO: (HC
+ n. 18.366, Rel. Min. Vicente Leal, Sexta Turma, julgado em 05/03/2002, DJ de 01/04/2002 PG:00224 JBC VOL.:00044 PG:00184 LEXSTJ VOL.:00152 PG:00319 RJADCOAS VOL.:00038 PG:00548.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101064312
+EMENTA:
+PENAL. CRIME AMBIENTAL. COMPETÊNCIA DA JUSTIÇA FEDERAL. POSSÍVEL LESÃO A INTERESSE DE AUTARQUIA FEDERAL. - Este Superior Tribunal de Justiça já consolidou o entendimento no sentido de que os crimes ambientais devem ser julgados, em regra, pela Justiça Estadual, surgindo a competência da Justiça Federal apenas quando houver configurado, em tese, violação a bens, serviços e interesses da União ou de suas entidades autárquicas ou empresas públicas. - Instaurada a ação penal com base em auto de apreensão lavrado por agentes do IBAMA, sendo autuados o paciente e sua empresa pelo transporte de madeira sem a devida autorização da autarquia federal, resulta presente a possível ofensa a interesse da mesma entidade pública, o que atrai a competência da Justiça Federal para processamento do feito. - Habeas-corpus denegado. Liminar revogada.
+
+==================== JULGADO 29 ====================
+IDENTIFICAÇÃO: HC n. 18.365 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 16/10/2001 | DJ de 19/11/2001 PG:00298 LEXSTJ VOL.:00150 PG:00339
+CITAÇÃO: (HC n. 18.365, Rel. Min. Felix Fischer, Quinta Turma, julgado em 16/10/2001, DJ de 19/11/2001 PG:00298 LEXSTJ VOL.:00150 PG:00339.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101059543
+EMENTA:
+PROCESSUAL PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO ORDINÁRIO. CRIME AMBIENTAL. COMPETÊNCIA. Ainda que se trate de possível crime contra o meio ambiente, indispensável, para atrair a competência da Justiça Federal, que se demonstre a lesão a bens, serviços ou interesses da União. A ausência de comprovação da origem da madeira, em tese, ilegalmente extraída e transportada, faz competente pois, a Justiça Estadual para o processo e julgamento do feito. Habeas corpus concedido.
+
+==================== JULGADO 30 ====================
+IDENTIFICAÇÃO: REsp
+ n. 234.853 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 02/08/2001 | DJ de 01/10/2001 PG:00232
+CITAÇÃO: (REsp
+ n. 234.853, Rel. Min. Felix Fischer, Quinta Turma, julgado em 02/08/2001, DJ de 01/10/2001 PG:00232.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900939433
+EMENTA:
+PENAL. RECURSO ESPECIAL. DANO. FUGA DE PRESO. I ? Não se configura crime de dano se a ação do preso, mormente de conseqüências ínfimas, foi realizada exclusivamente para a consecução de fuga. II ? A evasão, com ou sem danos materiais, ganha relevância, basicamente, em sede de execução da pena. (Precedente: REsp nº 156.782/DF, 5ª Turma, DJU de 18/05/98, p. 135). III ? Absolvição com extensão, via writ de ofício, ao co-réu Joel Viana Madeira. Recurso provido. Concessão de writ de ofício.
+
+==================== JULGADO 31 ====================
+IDENTIFICAÇÃO: HC
+ n. 12.865 | Quinta Turma | Rel. Min. Edson Vidigal | julgado em 13/02/2001 | DJ de 26/03/2001 PG:00440 JBC VOL.:00040 PG:00309 LEXSTJ VOL.:00143 PG:00328
+CITAÇÃO: (HC
+ n. 12.865, Rel. Min. Edson Vidigal, Quinta Turma, julgado em 13/02/2001, DJ de 26/03/2001 PG:00440 JBC VOL.:00040 PG:00309 LEXSTJ VOL.:00143 PG:00328.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000343412
+EMENTA:
+PROCESSUAL PENAL. HOMICÍDIO CULPOSO. QUEDA DE PESSOA CLANDESTINA NO POÇO DO ELEVADOR DA OBRA. DEVER DE CUIDADO POR PARTE DO ENGENHEIRO RESPONSÁVEL. CLT, ART. 173. CP, ART. 121, § 3º. 1. Constatado que a morte da vítima decorreu da precariedade do madeirame utilizado no andaime sobre o poço do elevador, mostra-se inequívoca a negligência por parte do engenheiro responsável pela obra, sendo irrelevante o fato da vítima ter entrado na construção clandestinamente. 2. Habeas Corpus conhecido; pedido indeferido.
+
+==================== JULGADO 32 ====================
+IDENTIFICAÇÃO: REsp
+ n. 96.350 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 09/06/1998 | DJ de 29/06/1998 PG:00334
+CITAÇÃO: (REsp
+ n. 96.350, Rel. Min. Vicente Leal, Sexta Turma, julgado em 09/06/1998, DJ de 29/06/1998 PG:00334.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600324360
+EMENTA:
+PENAL. EXTINÇÃO DA PUNIBILIDADE. PRESCRIÇÃO DA PRETENSÃO PUNITIVA. RECURSO ESPECIAL. JULGAMENTO PREJUDICADO. - EM TEMA DE PRESCRIÇÃO DAS CONTRAVENÇÕES PREVISTAS NO CODIGO FLORESTAL - LEI NUM. 4.771/65 -, O PRAZO E REGULADO PELAS REGRAS GERAIS PREVISTAS NOS ARTS. 109, 110 E SEGUINTES, DO CODIGO PENAL. - REJEITADA A DENUNCIA, O PRAZO DO PRESCRIÇÃO E CONTADO A PARTIR DA DATA DO FATO DELITUOSO, A MINGUA DE OCORRENCIA DE OUTRA CAUSA INTERRUPTIVA DO LAPSO PRESCRICIONAL. - EXTINTA A PUNIBILIDADE, EXAURE-SE O OBJETO DA AÇÃO PENAL, RESULTANDO PREJUDICADO O EXAME DO MERITO DO RECURSO. - PRESCRIÇÃO DA PRETENSÃO PUNITIVA DECLARADA. RECURSO ESPECIAL PREJUDICADO.
+
+==================== JULGADO 33 ====================
+IDENTIFICAÇÃO: HC
+ n. 6.455 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 27/10/1997 | DJ de 15/12/1997 PG:66465
+CITAÇÃO: (HC
+ n. 6.455, Rel. Min. Felix Fischer, Quinta Turma, julgado em 27/10/1997, DJ de 15/12/1997 PG:66465.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700752984
+EMENTA:
+PROCESSUAL PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO ORDINARIO. TRANCAMENTO DA 'PERSECUTIO CRIMINIS'. FIANÇA. LEI N. 9.099/95. ART. 26, ALINEA 'G' DO CODIGO FLORESTAL. I - O 'WRIT' E O MEIO INADEQUADO PARA SE PRETENDER O VEDADO COTEJO ANALITICO DO MATERIAL COGNITIVO. II - INEXISTINDO SITUAÇÃO QUE TENHA O CONDÃO DE CONSTRANGER A LIBERDADE DE LOCOMOÇÃO, NÃO HA QUE SE FALAR DE ILEGALIDADE REPARAVEL PELA VIA DO 'WRIT'. HABEAS CORPUS INDEFERIDO.
+
+==================== JULGADO 34 ====================
+IDENTIFICAÇÃO: RHC
+ n. 4.685 | Quinta Turma | Rel. Min. Jesus Costa Lima | julgado em 02/08/1995 | DJ de 28/08/1995 PG:26644
+CITAÇÃO: (RHC
+ n. 4.685, Rel. Min. Jesus Costa Lima, Quinta Turma, julgado em 02/08/1995, DJ de 28/08/1995 PG:26644.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500301580
+EMENTA:
+PROCESSUAL PENAL. TRANCAMENTO DA AÇÃO. PRISÃO PREVENTIVA. MOTIVAÇÃO SUFICIENTE. I. A JUNTADA DA DECLARAÇÃO UNILATERAL, PORQUE NÃO SUJEITA AO CONTRADITORIO, NÃO PODE SER ELEVADA A FATOR DETERMINANTE DO TRANCAMENTO DA AÇÃO PENAL RELATIVAMENTE AO PACIENTE, SE A DENUNCIA FINCA-SE EM OUTROS ELEMENTOS TRAZIDOS PELO INQUERITO. II. O DECRETO DE PRISÃO PREVENTIVA EXAMINA A SITUAÇÃO REINANTE NA COMARCA DE FLORESTA-PE, EM CONSTANTE SOBRESSALTO COM AS DESAVENÇAS, LUTAS E MORTES ENTRE DUAS FAMILIAS, MOTIVANDO DE FORMA CONVINCENTE A NECESSIDADE DA PRISÃO CAUTELAR DO ACUSADO.
+
+==================== JULGADO 35 ====================
+IDENTIFICAÇÃO: REsp n. 58.322 | Quinta Turma | Rel. Min. Jesus Costa Lima | julgado em 05/04/1995 | DJ de 08/05/1995 PG:12407
+CITAÇÃO: (REsp n. 58.322, Rel. Min. Jesus Costa Lima, Quinta Turma, julgado em 05/04/1995, DJ de 08/05/1995 PG:12407.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400402457
+EMENTA:
+PENAL. PENA DE MULTA. LEI GERAL E ESPECIAL. INCIDENCIA. AS PENAS DE MULTA ESTABELECIDAS PELO CODIGO FLORESTAL SÃO CALCULADAS TENDO COMO PARAMETRO O VALOR DO SALARIO-MINIMO, SISTEMA QUE NÃO SOFREU MODIFICAÇÃO, ATENTANDO-SE PARA OS TERMOS DOS ARTIGOS 2. DA LEI N. 7.209/84 E 12 DO CODIGO PENAL. A NORMA ESPECIAL PREVALECE SOBRE A GERAL PELO SEU PROPRIO CONTEUDO. PORTANTO, NÃO TEM INCIDENCIA O SISTEMA DE DIAS-MULTA, MAS O DE SALARIO-MINIMO.
+
+==================== JULGADO 36 ====================
+IDENTIFICAÇÃO: RHC n. 2.977 | Sexta Turma | Rel. Min. Adhemar Maciel | julgado em 08/08/1994 | DJ de 29/08/1994 PG:22218
+CITAÇÃO: (RHC n. 2.977, Rel. Min. Adhemar Maciel, Sexta Turma, julgado em 08/08/1994, DJ de 29/08/1994 PG:22218.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300214489
+EMENTA:
+PROCESSUAL PENAL. DESMATAMENTO DE VEGETAÇÃO RASTEIRA. ILICITO PENAL, EM TESE (LEI N. 4.771/65, ART. 26, G). IMPRESTABILIDADE DO HABEAS-CORPUS PARA APURAR-SE O DEDUZIDO NA INICIAL PELO IMPETRANTE. RECURSO CONHECIDO E IMPROVIDO.
+
+==================== JULGADO 37 ====================
+IDENTIFICAÇÃO: REsp n. 175 | Sexta Turma | Rel. Min. Paulo Costa Leite | julgado em 04/06/1991 | DJ de 05/08/1991 PG:10013 RSTJ VOL.:00023 PG:00213 RT VOL.:00689 PG:00400
+CITAÇÃO: (REsp n. 175, Rel. Min. Paulo Costa Leite, Sexta Turma, julgado em 04/06/1991, DJ de 05/08/1991 PG:10013 RSTJ VOL.:00023 PG:00213 RT VOL.:00689 PG:00400.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=198900084097
+EMENTA:
+PENAL. GUIA. FALSIFICAÇÃO. A FALSIFICAÇÃO DE GUIA FLORESTAL NÃO APERFEIÇOA O DELITO DO ART. 293, V, DO CODIGO PENAL. A GUIA A QUE O DISPOSITIVO ALUDE E A QUE SE DESTINA AO FIM DE RECOLHIMENTO OU DEPOSITO DE DINHEIROS OU VALORES EX VI LEGIS. A GUIA FLORESTAL NÃO TEM ESSA DESTINAÇÃO, SERVINDO AO CONTROLE DO TRANSPORTE DE MADEIRA. RECURSO NÃO CONHECIDO.
