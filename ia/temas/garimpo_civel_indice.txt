@@ -1,0 +1,71 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Garimpo, mineração e usurpação de bem da União (matéria cível) · 972 julgados
+ÍNDICE GERAL: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+TEMAS REPETITIVOS: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/repetitivos.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+ARQUIVOS DESTE TEMA, do mais recente para o mais antigo. Abra nessa ordem e prossiga enquanto não houver julgado pertinente à questão.
+
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_01.txt  (julgados de 19/08/2026 a 22/10/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_02.txt  (julgados de 18/03/2026 a 19/08/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_03.txt  (julgados de 18/03/2025 a 11/02/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_04.txt  (julgados de 28/10/2024 a 12/03/2025)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_05.txt  (julgados de 24/06/2024 a 21/10/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_06.txt  (julgados de 08/04/2024 a 24/06/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_07.txt  (julgados de 30/10/2023 a 08/04/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_08.txt  (julgados de 29/08/2023 a 25/10/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_09.txt  (julgados de 25/04/2023 a 29/08/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_10.txt  (julgados de 09/11/2022 a 25/04/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_11.txt  (julgados de 19/09/2022 a 09/11/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_12.txt  (julgados de 16/08/2022 a 19/09/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_13.txt  (julgados de 27/06/2022 a 16/08/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_14.txt  (julgados de 03/05/2022 a 22/06/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_15.txt  (julgados de 05/04/2022 a 03/05/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_16.txt  (julgados de 21/03/2022 a 29/03/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_17.txt  (julgados de 22/11/2021 a 15/03/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_18.txt  (julgados de 29/06/2021 a 10/11/2021)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_19.txt  (julgados de 12/04/2021 a 23/06/2021)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_20.txt  (julgados de 09/03/2021 a 12/04/2021)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_21.txt  (julgados de 13/10/2020 a 02/03/2021)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_22.txt  (julgados de 01/06/2020 a 06/10/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_23.txt  (julgados de 10/03/2020 a 01/06/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_24.txt  (julgados de 21/11/2019 a 03/03/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_25.txt  (julgados de 17/10/2019 a 21/11/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_26.txt  (julgados de 03/09/2019 a 17/10/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_27.txt  (julgados de 20/08/2019 a 03/09/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_28.txt  (julgados de 12/06/2019 a 20/08/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_29.txt  (julgados de 19/03/2019 a 12/06/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_30.txt  (julgados de 18/09/2018 a 12/03/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_31.txt  (julgados de 07/06/2018 a 11/09/2018)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_32.txt  (julgados de 21/11/2017 a 05/06/2018)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_33.txt  (julgados de 09/03/2017 a 21/11/2017)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_34.txt  (julgados de 22/09/2016 a 08/02/2017)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_35.txt  (julgados de 10/11/2015 a 22/09/2016)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_36.txt  (julgados de 26/05/2015 a 10/11/2015)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_37.txt  (julgados de 17/09/2013 a 13/05/2015)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_38.txt  (julgados de 12/04/2012 a 11/09/2013)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_39.txt  (julgados de 07/12/2010 a 11/04/2012)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_40.txt  (julgados de 16/03/2010 a 07/12/2010)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_41.txt  (julgados de 25/03/2009 a 09/03/2010)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_42.txt  (julgados de 09/04/2008 a 05/02/2009)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_43.txt  (julgados de 18/12/2007 a 08/04/2008)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_44.txt  (julgados de 27/11/2007 a 18/12/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_45.txt  (julgados de 09/10/2007 a 20/11/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_46.txt  (julgados de 04/09/2007 a 26/09/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_47.txt  (julgados de 22/08/2006 a 21/08/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_48.txt  (julgados de 09/03/2006 a 17/08/2006)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_49.txt  (julgados de 09/11/2005 a 15/12/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_50.txt  (julgados de 25/10/2005 a 09/11/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_51.txt  (julgados de 11/10/2005 a 11/10/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_52.txt  (julgados de 14/09/2005 a 11/10/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_53.txt  (julgados de 16/08/2005 a 13/09/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_54.txt  (julgados de 07/06/2005 a 02/08/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_55.txt  (julgados de 10/04/2002 a 17/05/2005)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/garimpo_civel_56.txt  (julgados de 29/08/1989 a 04/09/2001)

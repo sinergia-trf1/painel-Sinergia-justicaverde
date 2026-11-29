@@ -1,0 +1,37 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Insignificância e tipicidade nos crimes ambientais (matéria penal) · 634 julgados
+ÍNDICE GERAL: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+TEMAS REPETITIVOS: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/repetitivos.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+ARQUIVOS DESTE TEMA, do mais recente para o mais antigo. Abra nessa ordem e prossiga enquanto não houver julgado pertinente à questão.
+
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_01.txt  (julgados de 08/10/2025 a 18/08/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_02.txt  (julgados de 17/12/2024 a 16/09/2025)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_03.txt  (julgados de 20/02/2024 a 04/12/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_04.txt  (julgados de 28/11/2023 a 06/02/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_05.txt  (julgados de 07/11/2023 a 07/11/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_06.txt  (julgados de 07/06/2022 a 24/10/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_07.txt  (julgados de 06/04/2021 a 24/05/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_08.txt  (julgados de 02/06/2020 a 16/03/2021)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_09.txt  (julgados de 03/09/2019 a 02/06/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_10.txt  (julgados de 12/02/2019 a 03/09/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_11.txt  (julgados de 14/08/2018 a 12/02/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_12.txt  (julgados de 14/11/2017 a 02/08/2018)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_13.txt  (julgados de 28/03/2017 a 24/10/2017)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_14.txt  (julgados de 09/08/2016 a 16/03/2017)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_15.txt  (julgados de 17/09/2015 a 21/06/2016)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_16.txt  (julgados de 09/09/2014 a 01/09/2015)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_17.txt  (julgados de 11/06/2013 a 12/08/2014)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_18.txt  (julgados de 11/10/2011 a 28/05/2013)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_19.txt  (julgados de 18/08/2010 a 11/10/2011)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_20.txt  (julgados de 16/10/2007 a 18/08/2010)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_21.txt  (julgados de 19/05/2005 a 09/10/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/insignif_penal_22.txt  (julgados de 09/03/1999 a 17/05/2005)

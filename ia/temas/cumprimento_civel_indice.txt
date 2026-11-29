@@ -1,0 +1,52 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Cumprimento de sentença, obrigação de fazer e astreintes (matéria cível) · 722 julgados
+ÍNDICE GERAL: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+TEMAS REPETITIVOS: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/repetitivos.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+ARQUIVOS DESTE TEMA, do mais recente para o mais antigo. Abra nessa ordem e prossiga enquanto não houver julgado pertinente à questão.
+
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_01.txt  (julgados de 26/08/2026 a 22/10/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_02.txt  (julgados de 03/06/2026 a 26/08/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_03.txt  (julgados de 25/03/2026 a 03/06/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_04.txt  (julgados de 26/02/2025 a 11/03/2026)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_05.txt  (julgados de 20/08/2024 a 26/02/2025)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_06.txt  (julgados de 08/04/2024 a 20/08/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_07.txt  (julgados de 30/10/2023 a 08/04/2024)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_08.txt  (julgados de 13/09/2023 a 25/10/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_09.txt  (julgados de 19/06/2023 a 13/09/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_10.txt  (julgados de 23/11/2022 a 12/06/2023)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_11.txt  (julgados de 08/11/2022 a 23/11/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_12.txt  (julgados de 08/08/2022 a 25/10/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_13.txt  (julgados de 05/04/2022 a 28/06/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_14.txt  (julgados de 25/05/2021 a 29/03/2022)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_15.txt  (julgados de 30/11/2020 a 24/05/2021)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_16.txt  (julgados de 29/06/2020 a 24/11/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_17.txt  (julgados de 09/03/2020 a 29/06/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_18.txt  (julgados de 10/12/2019 a 05/03/2020)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_19.txt  (julgados de 05/11/2019 a 10/12/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_20.txt  (julgados de 05/09/2019 a 05/11/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_21.txt  (julgados de 20/08/2019 a 03/09/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_22.txt  (julgados de 11/06/2019 a 20/08/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_23.txt  (julgados de 11/12/2018 a 11/06/2019)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_24.txt  (julgados de 19/06/2018 a 11/12/2018)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_25.txt  (julgados de 06/03/2018 a 13/06/2018)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_26.txt  (julgados de 05/09/2017 a 06/03/2018)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_27.txt  (julgados de 13/12/2016 a 17/08/2017)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_28.txt  (julgados de 18/08/2016 a 06/12/2016)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_29.txt  (julgados de 24/02/2016 a 18/08/2016)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_30.txt  (julgados de 10/02/2015 a 18/02/2016)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_31.txt  (julgados de 18/10/2012 a 02/12/2014)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_32.txt  (julgados de 05/05/2011 a 09/10/2012)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_33.txt  (julgados de 10/11/2009 a 03/05/2011)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_34.txt  (julgados de 07/02/2008 a 10/11/2009)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_35.txt  (julgados de 08/08/2007 a 18/12/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_36.txt  (julgados de 14/02/2005 a 26/06/2007)
+  https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/temas/cumprimento_civel_37.txt  (julgados de 02/05/1994 a 07/10/2004)

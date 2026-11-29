@@ -116,13 +116,14 @@ svg.ic{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;strok
 
 <section class="page on" id="ia">
   <h1>Assistente de IA do Justiça Verde</h1>
-  <p class="dica" style="font-size:15px">A ferramenta conversa com você. Ela pesquisa na base de jurisprudência deste painel, ajuda a analisar o processo e a minutar a partir do seu modelo.</p>
+  <p class="dica" style="font-size:15px">A ferramenta lê as peças do processo, extrai os dados, organiza as questões controvertidas e traz, para cada questão, os julgados da base deste painel, com o trecho literal e a fonte.</p>
   <div class="card" style="border-top:5px solid var(--green)">
-    <span class="rot teal">Jeito mais rápido</span><h2 style="margin:6px 0 12px">Abrir e começar a conversar</h2>
-    <p style="margin:0 0 8px">Se quiser, já escreva o que precisa. Pode deixar em branco, e a ferramenta pergunta.</p>
+    <span class="rot teal">Jeito mais rápido</span><h2 style="margin:6px 0 12px">Copiar, abrir e começar</h2>
+    <p style="margin:0 0 8px">Para analisar um processo, deixe em branco e junte as peças na conversa. Para pesquisar só um ponto de direito, escreva a questão aqui.</p>
     <textarea id="ia-q" style="min-height:90px" placeholder="ex.: preciso de julgados sobre prescrição retroativa em crime ambiental com pena de um ano"></textarea>
-    <div class="acoes" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn gold" id="ia-claude">Abrir no Claude</button><button class="btn gold" id="ia-gpt">Abrir no ChatGPT</button><button class="btn" id="ia-copiar">Copiar para colar em outra ferramenta</button></div>
-    <p class="dica" style="margin:10px 0 0">A ferramenta abre em nova aba com o pedido já escrito. É só enviar. O acesso à internet da ferramenta precisa estar ligado para ela ler a base. Não informe nomes de partes nem dados de processo sigiloso.</p>
+    <div class="acoes" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn gold" id="ia-claude">Copiar e abrir o Claude</button><button class="btn gold" id="ia-gpt">Copiar e abrir o ChatGPT</button><button class="btn" id="ia-copiar">Só copiar</button></div>
+    <p id="ia-aviso" class="card resumo" style="display:none;margin:12px 0 0"><b>Texto copiado.</b> Na ferramenta que abriu, toque no campo de mensagem, cole e envie. Depois junte as peças do processo.</p>
+    <p class="dica" style="margin:10px 0 0">O botão copia as instruções e abre a ferramenta em nova aba. Você cola, envia e junta as peças. O acesso à internet da ferramenta precisa estar ligado para ela ler a base. Não informe nomes de partes nem dados de processo sigiloso.</p>
   </div>
   <div class="card" style="margin-top:16px">
     <span class="rot teal">Para usar todos os dias</span><h2 style="margin:6px 0 12px">Criar um projeto com as instruções prontas</h2>
@@ -142,7 +143,7 @@ svg.ic{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;strok
 <section class="page" id="prompts">
   <h1>Prompts</h1>
   <div class="card alerta"><b>Antes de colar peças em ferramenta de IA.</b> Processo sigiloso ou em segredo de justiça não deve ser enviado a ferramenta externa sem anonimização prévia (Resolução CNJ n. 615/2025). O que a ferramenta devolve é insumo sujeito a conferência integral nos autos.</div>
-  <p class="dica">O prompt A é o assistente da primeira aba. O prompt 0 faz só a pesquisa na base. Para analisar um processo, a ordem é 1, depois 2 nas ações penais, depois 3 e 4. Copie o prompt, cole na ferramenta e junte as peças. O prompt 5 serve para pesquisar e citar jurisprudência a partir do arquivo baixado na página Buscar.</p>
+  <p class="dica">O prompt A é o fluxo completo da primeira aba, com extração, questões controvertidas e jurisprudência aplicada ao caso. Os demais são as etapas avulsas. O prompt 0 faz só a pesquisa na base. Para analisar um processo por etapas, a ordem é 1, depois 2 nas ações penais, depois 3 e 4. Copie o prompt, cole na ferramenta e junte as peças. O prompt 5 serve para pesquisar e citar jurisprudência a partir do arquivo baixado na página Buscar.</p>
   <div id="prompts-lista"></div>
 </section>
 
@@ -271,9 +272,10 @@ $$('.modo').forEach(b=>b.onclick=()=>{modo=b.dataset.m;$$('.modo').forEach(x=>x.
 $('#b-limpar').onclick=()=>{$('#q').value='';['#f-orgao','#f-tema','#f-de','#f-ate'].forEach(s=>$(s).value='');buscar();};
 
 /* pesquisar com IA */
-function pedidoIA(){const q=$('#ia-q').value.trim();const p=window.JV_PROMPTS.find(x=>x.id==='assistente').texto;return p+(q?'\n\nMINHA PRIMEIRA MENSAGEM:\n'+q:'\n\nComece agora pela saudação.');}
-$('#ia-claude').onclick=()=>{const p=pedidoIA();if(p)window.open('https://claude.ai/new?q='+encodeURIComponent(p),'_blank','noopener');};
-$('#ia-gpt').onclick=()=>{const p=pedidoIA();if(p)window.open('https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener');};
+function copiarJa(txt,btn){const t=document.createElement('textarea');t.value=txt;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();t.setSelectionRange(0,txt.length);let ok=false;try{ok=document.execCommand('copy');}catch(e){}t.remove();if(!ok&&navigator.clipboard)navigator.clipboard.writeText(txt);const o=btn.textContent;btn.textContent='Copiado';setTimeout(()=>btn.textContent=o,1400);}
+function pedidoIA(){const q=$('#ia-q').value.trim();const p=window.JV_PROMPTS.find(x=>x.id==='assistente').texto;return p+(q?'\n\nMINHA PRIMEIRA MENSAGEM:\n'+q:'\n\nComece agora pela ABERTURA.');}
+$('#ia-claude').onclick=e=>{copiarJa(pedidoIA(),e.currentTarget);$('#ia-aviso').style.display='';window.open('https://claude.ai/new','_blank','noopener');};
+$('#ia-gpt').onclick=e=>{copiarJa(pedidoIA(),e.currentTarget);$('#ia-aviso').style.display='';window.open('https://chatgpt.com/','_blank','noopener');};
 $('#ia-copiar').onclick=e=>{copiar(pedidoIA(),e.currentTarget);};
 $('#ia-instr').onclick=e=>{copiar(window.JV_PROMPTS.find(x=>x.id==='assistente').texto,e.currentTarget);};
 /* carga dos dados depois da primeira pintura */
