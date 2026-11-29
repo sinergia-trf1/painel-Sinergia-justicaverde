@@ -63,6 +63,7 @@ h1{font-size:clamp(24px,5.6vw,32px);font-weight:800;line-height:1.2;margin:4px 0
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font:600 14px Inter,sans-serif;border:1px solid rgba(47,184,160,.5);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer}.chip:hover{border-color:var(--g3)}
 #aj-res .linha-op{margin:12px 0 0}#aj-res p{margin:14px 0 0;color:var(--mute)}
 .bb-ind .atalho{padding:16px 12px}.bb-ind .atalho b{font-size:16px}
+.obra{display:inline-flex;align-items:center;gap:6px;font:700 11.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9A6A00;background:var(--amber2,#FFF4DB);border:1px solid #F3D48A;border-radius:999px;padding:4px 10px}
 .chip.on{background:var(--navy);border-color:var(--navy);color:#fff}.norma .big{display:block;font:800 24px Inter,sans-serif;line-height:1.15;margin:2px 0 4px;background:linear-gradient(90deg,var(--g1),var(--g2) 45%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}.norma .lit{display:block;margin-top:6px;color:var(--txt);font-size:15px;font-style:italic}.norma .cat{display:inline-block;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--g2);margin-bottom:2px}
 .norma{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit}.norma:hover{border-color:var(--g2)}.norma>div{flex:1}.norma b{display:block;color:var(--ink);font-size:16px;line-height:1.3}.norma span{color:var(--mute);font-size:14px}.norma svg{color:var(--mute);flex:none}
 .marca-ext{display:flex;align-items:center;gap:12px}.marca-ext .cx{width:48px;height:48px;border-radius:14px;background:var(--soft);color:var(--g3);display:flex;align-items:center;justify-content:center;flex:none}.marca-ext .cx svg{width:26px;height:26px}.marca-ext b{display:block;color:var(--ink);font-size:20px;line-height:1.2}
@@ -144,7 +145,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <button class="atalho" data-ir="buscar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><b>Buscador</b><span>STJ e TRF1</span></button>
     <button class="atalho" data-ir="pesquisar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg></div><b>Caderno ambiental</b><span>no Gemini Notebook</span></button>
     <button class="atalho" data-ir="analisar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><b>Analisar processo</b><span>penal, cível, cumprimento</span></button>
-    <button class="atalho" data-ir="modelos"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3zM15.5 5.5l3-.8 3.2 14.5-3 .8z"/></svg></div><b>Modelos</b><span>sentenças da equipe</span></button>
+    <button class="atalho" data-ir="modelos"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3zM15.5 5.5l3-.8 3.2 14.5-3 .8z"/></svg></div><b>Modelos</b><span>em construção</span></button>
     <button class="atalho" data-ir="normas"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l7-7"/></svg></div><b>Biblioteca</b><span>normas, súmulas, estudos</span></button>
     <button class="atalho" data-bib="Estatísticas"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><b>Estatísticas</b><span>desmatamento, garimpo, multas</span></button>
     <button class="atalho" data-bib="Notícias"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg></div><b>Notícias</b><span>por estado do TRF1</span></button>
@@ -171,6 +172,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="analisar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <h1>Analisar um processo</h1>
+  <p style="margin:-4px 0 12px"><span class="obra">Prompts em validação</span></p>
   <div class="card alerta"><b>Antes de anexar peças.</b> Processo sigiloso ou em segredo de justiça não deve ser enviado a ferramenta externa sem anonimização prévia (Resolução CNJ n. 615/2025).</div>
   <div id="fluxo-escolha">
     <h2 style="margin-top:6px">Qual é o processo?</h2>
@@ -193,7 +195,8 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <div class="atalho" style="text-align:left;cursor:default"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><b>Base fechada e segura</b><span>Jurisprudência do STJ e do TRF1 com citação pronta e link do inteiro teor, normas, CONAMA, estatísticas oficiais e notícias.</span></div>
     <div class="atalho" style="text-align:left;cursor:default"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M14 4v16M17 8h1M17 12h1"/></svg></div><b>Cabine editável</b><span>A minuta chega pronta, com o checklist de conferência ao lado. Você edita, o texto é salvo sozinho, e depois é só copiar para o PJe.</span></div>
   </div>
-  <div class="acoes" style="margin:18px 0 6px"><a class="btn prim grande" href="baixar/pacote-justica-verde-ia.zip" download><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Baixar o pacote <span id="pac-tam">(37 MB)</span></a></div>
+  <p style="margin:16px 0 0"><span class="obra">Versão de teste</span> <span class="dica">As instruções de análise estão em validação e os modelos do projeto ainda não entraram.</span></p>
+  <div class="acoes" style="margin:10px 0 6px"><a class="btn prim grande" href="baixar/pacote-justica-verde-ia.zip" download><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Baixar o pacote <span id="pac-tam">(37 MB)</span></a></div>
   <p class="dica">Os arquivos e as minutas ficam no seu computador. Só a conversa com a IA passa pela internet.</p>
   <h2>Como começar</h2>
   <div class="card">
@@ -242,6 +245,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="modelos">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <h1>Modelos de sentença</h1>
+  <div class="card alerta" style="margin-bottom:14px"><span class="obra">Em construção</span><p style="margin:8px 0 0">O banco de modelos está sendo montado com as sentenças do projeto. O formulário de envio e a lista de modelos entram aqui assim que os primeiros textos forem recebidos e conferidos.</p></div>
   <div class="card">
     <div class="marca-ext"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></div><div><span class="rot">Para a equipe</span><b>Enviar uma sentença</b></div></div>
     <p>Sentença assinada que possa servir de modelo para os colegas. O envio é feito pelo formulário do TRF1, com a sua conta do tribunal, e o arquivo fica guardado no próprio tribunal. Aceita PDF e Word.</p>
