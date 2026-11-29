@@ -28,7 +28,7 @@ TEMAS=[
 RX=[(i,r,re.compile(x)) for i,_,r,x in TEMAS]
 # expressoes de direito previdenciario e do trabalho que usam a palavra ambiental sem tratar de meio ambiente
 LABORAL=re.compile(r"condicoes ambientais|riscos ambientais|agentes? (nocivos? |agressivos? )?ambientais|laudo (tecnico )?(pericial )?ambiental|meio ambiente d[eo] trabalho|ambiente d[eo] trabalho|ltcat|ppra")
-NUCLEO=re.compile(r"ambienta(l|is)|meio ambiente|desmat|ibama|icmbio|codigo florestal|preservacao permanente|unidade(s)? de conservacao|9\.?605|12\.?651|6\.?938|floresta|area de reserva legal|ecologic|garimp|usurpacao de (bem|materia|patrimonio)|8\.?176|madeira|\bfauna\b|\bflora\b|pesca ")
+NUCLEO=re.compile(r"ambienta(l|is)|meio ambiente|desmat|ibama|icmbio|codigo florestal|preservacao permanente|unidade(s)? de conservacao|9\.?605|12\.?651|6\.?938|floresta|area de reserva legal|ecologic|usurpacao de (bem|materia|patrimonio)|8\.?176|\bfauna\b|\bflora\b|pesca |bioma|cerrado|pantanal|mata atlantica|caatinga|risco integral|poluidor|recursos hidricos|agrotoxic|terra(s)? indigena(s)?|quilombol|comunidade(s)? tradiciona|garimp|\blavra\b|barragem|residuos solidos|queimada|incendio florestal|area degradada|reflorest|vegetacao nativa|manguez|restinga|manancia|anima(l|is) silvestres?|fauna silvestre|pesca predatoria|periodo de defeso|madeira|carvao vegetal|patrimonio genetico|zona costeira|aterro sanitario|lixao|derramamento de oleo")
 def dataiso(s):
     s=str(s or ''); return s if re.fullmatch(r'\d{8}',s) else ''
 fora=[0]; cont={i:0 for i,_,_,_ in TEMAS}; total=0; pororg={}; anos={}
@@ -37,7 +37,6 @@ for org in NOME:
     if not os.path.exists(p): continue
     saida=[]; vistos=set()
     for x in json.load(open(p,encoding='utf-8')):
-        if not x.get('_nucleo_ementa'): continue
         r=x['registro']; k=r.get('id') or (r.get('numeroRegistro'),r.get('dataDecisao'))
         if k in vistos: continue
         vistos.add(k)

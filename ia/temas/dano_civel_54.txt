@@ -1,0 +1,306 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Dano ambiental e responsabilidade civil (matéria cível)
+ARQUIVO 54 DE 55 · julgados de 10/12/1993 a 18/03/2004
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: AgRg no REsp n. 170.958 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 18/03/2004 | DJ de 30/06/2004 PG:00282
+CITAÇÃO: (AgRg no REsp n. 170.958, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 18/03/2004, DJ de 30/06/2004 PG:00282.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800255982
+EMENTA:
+AGRAVO REGIMENTAL EM RECURSO ESPECIAL. AÇÃO RESCISÓRIA. AFASTAMENTO DA INCIDÊNCIA DA SÚMULA 126/STJ E DA AUSÊNCIA DE PREQUESTIONAMENTO. AÇÃO CIVIL PÚBLICA. MEIO AMBIENTE. INTERESSE DIFUSO. LEGITIMIDADE AD CAUSAM DO MINISTÉRIO PÚBLICO. INCIDÊNCIA DA SÚMULA 13/STJ. Afastada a aplicação da Súmula 126/STJ, porquanto carecia a recorrente de interesse recursal para a interposição do recurso extraordinário. A alegada vulneração do artigo 11 da Lei n. 7.347/85, pertinente à legitimidade ad causam do Ministério Público, foi efetivamente objeto de análise pela Corte Regional, inclusive de modo explícito, de maneira que resta preenchido o requisito do prequestionamento. Esta Corte Superior de Justiça firmou o entendimento segundo o qual, nos termos dos artigos 129, III, da Constituição Federal, 1º e 5º da Lei n. 7.347/85, o Ministério Público tem legitimidade para propor ação civil pública contra empresa poluidora do ambiente, emissora de ruídos acima dos níveis permitidos. Precedentes: RESP 216.269/MG, DJ 28/08/2000, Relator Min. Humberto Gomes de Barros e REsp 97.684/SP, DJU 03/02/1997, Rel. Min. Ruy Rosado Aguiar. No que concerne à alínea "c", tampouco logra êxito o recurso, uma vez que é consabido que "a divergência jurisprudencial entre julgados do mesmo Tribunal não enseja recurso especial" (Súmula n. 13 do STJ). Agravo regimental a que se nega provimento.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp n. 584.701 | Primeira Turma | Rel. Min. José Delgado | julgado em 02/12/2003 | DJ de 08/03/2004 PG:00180
+CITAÇÃO: (REsp n. 584.701, Rel. Min. José Delgado, Primeira Turma, julgado em 02/12/2003, DJ de 08/03/2004 PG:00180.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301582143
+EMENTA:
+PROCESSUAL CIVIL. INDENIZAÇÃO. RESPONSABILIDADE CIVIL. DENUNCIAÇÃO À LIDE DE SERVIDOR DA RECORRENTE. DESNECESSIDADE, EM FACE DOS PRINCÍPIOS DA ECONOMIA E CELERIDADE PROCESSUAIS. AÇÃO REGRESSIVA GARANTIDA. PRECEDENTES. 1. Recurso especial ofertado contra v. acórdão que indeferiu a denunciação da lide em ação de indenização em virtude de seqüelas decorrentes de cirurgia ginecológica realizada na recorrida. 2. A responsabilidade pelos atos dos servidores públicos quando em serviço ativo é imputada ao Poder Público do qual são agentes, dado o princípio da despersonalização dos atos administrativos. Tem-se, pois, por incabível a denunciação à lide, uma vez que, sendo a responsabilidade do recorrente objetiva, independe da aferição de existência de culpa ou não, por parte de seus agentes. 3. A jurisprudência do Superior Tribunal de Justiça envereda no sentido de que ?embora cabível e até mesmo recomendável a denunciação à lide de servidor público causador de dano decorrente de acidente de veículo, uma vez indeferido tal pedido, injustificável se torna, em sede de recurso especial, a anulação do processo para conversão do rito sumário em ordinário e admissão da denunciação, em atenção aos princípios da economia e celeridade processuais? (REsp nº 197374/MG, Rel. Min. Garcia Vieira), além de que ?em nome da celeridade e da economia processual, admite-se e se recomenda que o servidor público, causador do acidente, integre, desde logo, a relação processual. Entretanto, o indeferimento da denunciação da lide não justifica a anulação do processo? (REsp nº 165411/ES, Rel. Min. Garcia Vieira) e, por fim, que ?os princípios da economia e da celeridade podem justificar a não anulação parcial do processo onde indevidamente não se admitiu denunciação da lide (CPC, art. 70, III), ressalvado ao denunciante postular seus eventuais interesses na via autônoma.? (REsp nº 11599/RJ, Rel. Min. Sálvio de Figueiredo Teixeira). 4. Precedentes das 1ª, 2ª, 3ª e 4ª Turmas desta Corte Superior. 5. Recurso não provido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp n. 467.212 | Primeira Turma | Rel. Min. Luiz Fux | julgado em 28/10/2003 | DJ de 15/12/2003 PG:00193
+CITAÇÃO: (REsp n. 467.212, Rel. Min. Luiz Fux, Primeira Turma, julgado em 28/10/2003, DJ de 15/12/2003 PG:00193.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201066716
+EMENTA:
+ADMINISTRATIVO. DANO AMBIENTAL. SANÇÃO ADMINISTRATIVA. IMPOSIÇÃO DE MULTA. AÇÃO ANULATÓRIA DE DÉBITO FISCAL. DERRAMAMENTO DE ÓLEO DE EMBARCAÇÃO ESTRANGEIRA CONTRATADA PELA PETROBRÁS. COMPETÊNCIA DOS ÓRGÃOS ESTADUAIS DE PROTEÇÃO AO MEIO AMBIENTE PARA IMPOR SANÇÕES. RESPONSABILIDADE OBJETIVA. LEGITIMIDADE DA EXAÇÃO. 1."(...)O meio ambiente, ecologicamente equilibrado, é direito de todos, protegido pela própria Constituição Federal, cujo art. 225 o considera "bem de uso comum do povo e essencial à sadia qualidade de vida". (...) Além das medidas protetivas e preservativas previstas no § 1º, incs. I-VII do art. 225 da Constituição Federal, em seu § 3º ela trata da responsabilidade penal, administrativa e civil dos causadores de dano ao meio ambiente, ao dispor: "As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados". Neste ponto a Constituição recepcionou o já citado art. 14, § 1º da Lei n. 6.938/81, que estabeleceu responsabilidade objetiva para os causadores de dano ao meio ambiente, nos seguintes termos: "sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente de existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade." " [grifos nossos] (Sergio Cavalieri Filho, in "Programa de Responsabilidade Civil") 2. As penalidades da Lei n.° 6.938/81 incidem sem prejuízo de outras previstas na legislação federal, estadual ou municipal (art. 14, caput) e somente podem ser aplicadas por órgão federal de proteção ao meio ambiente quando omissa a autoridade estadual ou municipal (art. 14, § 2°). A ratio do dispositivo está em que a ofensa ao meio ambiente pode ser bifronte atingindo as diversas unidades da federação 3. À Capitania dos Portos, consoante o disposto no § 4°, do art. 14, da Lei n.° 6.938/81, então vigente à época do evento, competia aplicar outras penalidades, previstas na Lei n.° 5.357/67, às embarcações estrangeiras ou nacionais que ocasionassem derramamento de óleo em águas brasileiras. 4. A competência da Capitania dos Portos não exclui, mas complementa, a legitimidade fiscalizatória e sancionadora dos órgãos estaduais de proteção ao meio ambiente. 5. Para fins da Lei nº 6.938, de 31 de agosto de 1981, art 3º, qualifica-se como poluidor a pessoa física ou jurídica, de direito público ou privado, responsável, direta ou indiretamente, por atividade causadora de degradação ambiental. 6.Sob essa ótica, o fretador de embarcação que causa dano objetivo ao meio ambiente é responsável pelo mesmo, sem prejuízo de preservar o seu direito regressivo e em demanda infensa à administração, inter partes, discutir a culpa e o regresso pelo evento. 7. O poluidor (responsável direto ou indireto), por seu turno, com base na mesma legislação, art. 14 - "sem obstar a aplicação das penalidades administrativas" é obrigado, "independentemente da existência de culpa", a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, "afetados por sua atividade". 8. Merecem tratamento diverso os danos ambientais provocados por embarcação de bandeira estrangeira contratada por empresa nacional cuja atividade, ainda que de forma indireta, seja a causadora do derramamento de óleo, daqueles danos perpetrados por navio estrangeiro a serviço de empresa estrangeira, quando então resta irretorquível a aplicação do art. 2°, do Decreto n.° 83.540/79 9.De toda sorte, em ambos os casos há garantia de regresso, porquanto, mesmo na responsabilidade objetiva, o imputado, após suportar o impacto indenizatório não está inibido de regredir contra o culpado. 10. In casu, discute-se tão-somente a aplicação da multa, vedada a incursão na questão da responsabilidade fática por força da Súmula 07/STJ. 11. Recurso especial improvido.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: REsp n. 524.057 | Primeira Turma | Rel. Min. José Delgado | julgado em 02/10/2003 | DJ de 19/12/2003 PG:00353
+CITAÇÃO: (REsp n. 524.057, Rel. Min. José Delgado, Primeira Turma, julgado em 02/10/2003, DJ de 19/12/2003 PG:00353.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200300091209
+EMENTA:
+ADMINISTRATIVO. RESPONSABILIDADE CIVIL DO ESTADO. OUTORGA DE CONCESSÃO PARA LAVRA MINERAL. LOCAL INVADIDO POR GARIMPEIROS. AÇÃO DE INDENIZAÇÃO CONTRA A UNIÃO. PRESCRIÇÃO COMPUTADA DO FATO LESIVO RECONHECIDA PELA SENTENÇA E ACÓRDÃO. RAZÕES DO ESPECIAL QUE SE LIMITAM A PLEITEAR, UNICAMENTE, A ANULAÇÃO DO ARESTO. 1. O acórdão recorrido, apoiado no material fático-probatório constante dos autos, resolveu a lide sob o fundamento de que restou configurado o lapso prescricional da ação de indenização (ajuizada em 1991 contra a União), contando-se cinco anos da data em que exauriu o fato lesivo (a invasão dos garimpeiros que impossibilitaram a pesquisa se deu no ano de 1985). A recorrente, por sua vez, manifestou o especial pleiteando, tão-somente, a nulidade do julgamento de segundo grau. 2. Tratando-se de julgado que analisou todos os aspectos fundamentais da demanda, não há que se falar na existência de vício a maculá-lo, repelindo-se, conseqüentemente, a alegativa de afronta ao art. 535, II, do CPC. 3. Recurso especial improvido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp n. 418.713 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 20/05/2003 | DJ de 08/09/2003 PG:00280 RDR VOL.:00027 PG:00346
+CITAÇÃO: (REsp n. 418.713, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 20/05/2003, DJ de 08/09/2003 PG:00280 RDR VOL.:00027 PG:00346.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200271290
+EMENTA:
+RECURSO ESPECIAL - ALÍNEAS "A" E "C" - RESPONSABILIDADE CIVIL DO ESTADO - ATO OMISSIVO - RESPONSABILIDADE SUBJETIVA - NEGLIGÊNCIA NA SEGURANÇA DE BALNEÁRIO PÚBLICO - MERGULHO EM LOCAL PERIGOSO - CONSEQÜENTE TETRAPLEGIA - IMPRUDÊNCIA DA VÍTIMA - CULPA RECÍPROCA - INDENIZAÇÃO DEVIDA PROPORCIONALMENTE. O infortúnio ocorreu quando o recorrente, aos 14 anos, após penetrar, por meio de pagamento de ingresso, em balneário público, mergulhou de cabeça em ribeirão de águas rasas, o que lhe causou lesão medular cervical irreversível. Para a responsabilização subjetiva do Estado por ato omissivo, ?é necessário, que o Estado haja incorrido em ilicitude, por não ter acorrido para impedir o dano ou por haver sido insuficiente neste mister, em razão de comportamento inferior ao padrão legal exigível? (Celso Antônio Bandeira de Mello, "Curso de Direito Administrativo", Malheiros Editores, São Paulo, 2002, p. 855). Ao mesmo tempo em que se exige da vítima, em tais circunstâncias, prudência e discernimento - já que pelo senso comum não se deve mergulhar em local desconhecido -, imperioso reconhecer, também, que, ao franquear a entrada de visitantes em balneário público, sejam eles menores ou não, deve o Estado proporcionar satisfatórias condições de segurança, mormente nos finais de semana, quando, certamente, a freqüência ao local é mais intensa e aumenta a possibilidade de acidentes. "Não há resposta a priori quanto ao que seria o padrão normal tipificador da obrigação a que estaria legalmente adstrito. Cabe indicar, no entanto, que a normalidade da eficiência há de ser apurada em função do meio social, do estágio de desenvolvimento tecnológico, cultural, econômico e da conjuntura da época, isto é, das possibilidades reais médias dentro do ambiente em que se produziu o fato danoso? (Celso Antônio Bandeira de Mello, op. cit., loc. cit.). Há, na hipótese dos autos, cuidados que, se observados por parte da Administração Pública Estadual, em atuação diligente, poderiam ter evitado a lesão. A simples presença de salva-vidas em locais de banho e lazer movimentados é exigência indispensável e, no particular, poderia ter coibido a conduta da vítima. Nem se diga quanto à necessidade de isolamento das zonas de maior risco, por exemplo, por meio de grades de madeira, cordas, corrimãos etc. Em passeios dessa natureza, amplamente difundidos nos dias atuais sob a denominação de ?turismo ecológico?, não somente para as crianças, como para jovens e adultos, é de se esperar, conforme as circunstâncias peculiares do local, a presença de cabos de isolamento e a orientação permanente de guias turísticos e funcionários que conheçam o ambiente visitado. Segundo a lição do notável Aguiar Dias, doutrinador de escol no campo da responsabilidade civil, ?a culpa da vítima, quando concorre para a produção do dano, influi na indenização, contribuindo para a repartição proporcional dos prejuízos? (in ?Da responsabilidade civil?, Forense, Rio de Janeiro, 1960, Tomo II, p. 727). Recurso especial provido em parte para reconhecer a culpa recíproca e, como tal, o rateio das verbas condenatórias e das despesas e custas processuais meio a meio, arcando cada parte com a verba honorária advocatícia do respectivo patrono.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: EDcl no AgRg no REsp n. 255.170 | Primeira Turma | Rel. Min. Luiz Fux | julgado em 01/04/2003 | DJ de 22/04/2003 PG:00197
+CITAÇÃO: (EDcl no AgRg no REsp n. 255.170, Rel. Min. Luiz Fux, Primeira Turma, julgado em 01/04/2003, DJ de 22/04/2003 PG:00197.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000366277
+EMENTA:
+EMBARGOS DE DECLARAÇÃO CONTRA ACÓRDÃO PROFERIDO EM AGRAVO REGIMENTAL. DANOS AMBIENTAIS. AÇÃO CIVIL PÚBLICA. RESPONSABILIDADE. ADQUIRENTE. TERRAS RURAIS. RECOMPOSIÇÃO. MATAS. 1. A Medida Provisória 1.736-33 de 11/02/99, que revogou o art. 99 da lei 8.171/99, foi revogada pela MP 2.080-58, de 17/12/2000. 2. Em matéria de dano ambiental a responsabilidade é objetiva. O adquirente das terras rurais é responsável pela recomposição das matas nativas. 3. A Constituição Federal consagra em seu art. 186 que a função social da propriedade rural é cumprida quando atende, seguindo critérios e graus de exigência estabelecidos em lei, a requisitos certos, entre os quais o de "utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente" 4. A lei 8.171/91 vigora para todos os proprietários rurais, ainda que não sejam eles os responsáveis por eventuais desmatamentos anteriores. Na verdade, a referida norma referendou o próprio Código Florestal (lei 4.771/65) que estabelecia uma limitação administrativa às propriedades rurais, obrigando os seus proprietários a instituírem áreas de reservas legais, de no mínimo 20% de cada propriedade, em prol do interesse coletivo. 5. Embargos de Declaração parcialmente acolhidos para negar provimento ao Recurso Especial.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: REsp
+ n. 77.721 | Segunda Turma | Rel. Min. João Otávio de Noronha | julgado em 25/02/2003 | DJ de 24/03/2003 PG:00164
+CITAÇÃO: (REsp
+ n. 77.721, Rel. Min. João Otávio de Noronha, Segunda Turma, julgado em 25/02/2003, DJ de 24/03/2003 PG:00164.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500551802
+EMENTA:
+PROCESSUAL CIVIL. ADMINISTRATIVO. ÁREA DESTINADA AO USO COMUM DO POVO. DESAFETAÇÃO. SÚMULA 7/STJ. 1. Concluindo o Tribunal a quo, com base nas provas dos autos, a ocorrência de desvio de finalidade do ato impugnado e de possíveis danos ambientais em conseqüência da desafetação do bem público, impossível, em sede de recurso especial, proceder o reexame desta questão. 2. Por força do verbete sumular 7/STJ, cabe às instâncias ordinárias o exame da matéria fática, reexame vedado em sede de Recurso Especial. 3. Recurso não conhecido.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp n. 436.166 | Primeira Turma | Rel. Min. José Delgado | julgado em 26/11/2002 | DJ de 19/12/2002 PG:00342
+CITAÇÃO: (REsp n. 436.166, Rel. Min. José Delgado, Primeira Turma, julgado em 26/11/2002, DJ de 19/12/2002 PG:00342.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200588434
+EMENTA:
+RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. DANO AO MEIO AMBIENTE. LEGITIMIDADE ATIVA DO MINISTÉRIO PÚBLICO. LEGITIMIDADE DAS HERDEIRAS PARA INTEGRAREM O PÓLO PASSIVO DA RELAÇÃO JURÍDICA. REGULARIZAÇÃO DE LOTEAMENTO. INEXISTÊNCIA DE VIOLAÇÃO AO ART. 29, DA LEI 6766/79. AUSÊNCIA DE PREQUESTIONAMENTO DO ART. 928, DO CÓDIGO CIVIL. ACÓRDÃO QUE AO ANALISAR A EXISTÊNCIA DO DANO AMBIENTAL BASEOU-SE NOS FATOS CONSTANTES DO AUTOS. APLICAÇÃO DA SÚMULA 07/STJ. 1. O Ministério Público é parte legítima para propor Ação Civil Pública para discutir a regularização de loteamento relacionada ao desenvolvimento urbano, pois neste caso trata-se de interesses difusos e coletivos não referentes a pessoas determinadas e sobre bens não disponíveis. 2. Não viola o art. 29, da Lei 6766/79 o decisório recorrido ao afirmar a legitimidade passiva "ad causam" das ora recorrentes, devendo ser confirmado. 3. Não ocorreu debate pelo aresto impugnado, sobre o artigo 928, do Código Civil, motivo que deságua na incidência da Súmula 282/STF. 4. A apontada vulneração aos artigos 6º, da LICC e 1º, dessa mesma lei c/c o 54, da Lei 6766/79, não pode ser analisada em face de que o "decisum" atacado, ao considerar o Município de Cajamar área de proteção ambiental, fê-lo fundado nos fatos constantes dos autos. Aplica-se o teor do verbete sumular 07/STJ. 5. Recurso especial parcialmente conhecido e, na parte conhecida, desprovido. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. DANO AO MEIO AMBIENTE. MUNICÍPIO. ILEGITIMIDADE PASSIVA. AUSÊNCIA DE VULNERAÇÃO DOS ARTS. 40, DA LEI 6766/79, 159, CC, 3º, IV E 14, § 1º, LEI 6938/91. RECURSO NÃO CONHECIDO. 1. Não se conhece de Recurso Especial quando a alegada vulneração a dispositivo de lei federal encontra-se lastreado no argumento de que ao referido dispositivo se sobrepõe norma constitucional. 2. In casu, o acórdão recorrido excluiu o Município do pólo passivo ao fundamento de que o art. 40, da Lei 6766/79 estipula mera faculdade e não dever de regularizar o loteamento. O Ministério Público afirma que acima desse dispositivo encontra-se o comando do art. 30, VIII, CF. Como se percebe, o Ministério Público recorrente sustenta a integração do Município à lide, com base em comando constitucional, o que inviabiliza o conhecimento do presente recurso especial. 3. Recurso especial não conhecido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp n. 442.586 | Primeira Turma | Rel. Min. Luiz Fux | julgado em 26/11/2002 | DJ de 24/02/2003 PG:00196
+CITAÇÃO: (REsp n. 442.586, Rel. Min. Luiz Fux, Primeira Turma, julgado em 26/11/2002, DJ de 24/02/2003 PG:00196.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200756023
+EMENTA:
+ADMINISTRATIVO. DANO AMBIENTAL. SANÇÃO ADMINISTRATIVA. IMPOSIÇÃO DE MULTA. EXECUÇÃO FISCAL. 1. Para fins da Lei nº 6.938, de 31 de agosto de 1981, art 3º, entende-se por: I - meio ambiente, o conjunto de condições, leis, influências e interações de ordem física, química e biológica, que permite, abriga e rege a vida em todas as suas formas; II - degradação da qualidade ambiental, a alteração adversa das características do meio ambiente; III - poluição, a degradação da qualidade ambiental resultante de atividades que direta ou indiretamente: a) prejudiquem a saúde, a segurança e o bem-estar da população; b) criem condições adversas às atividades sociais e econômicas; c) afetem desfavoravelmente a biota; d) afetem as condições estéticas ou sanitárias do meio ambiente; e) lançem matérias ou energia em desacordo com os padrões ambientais estabelecidos; 2. Destarte, é poluidor a pessoa física ou jurídica, de direito público ou privado, responsável, direta ou indiretamente, por atividade causadora de degradação ambiental; 3. O poluidor, por seu turno, com base na mesma legislação, art. 14 - "sem obstar a aplicação das penalidades administrativas" é obrigado, "independentemente da existência de culpa", a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, "afetados por sua atividade". 4. Depreende-se do texto legal a sua responsabilidade pelo risco integral, por isso que em demanda infensa a administração, poderá, inter partes, discutir a culpa e o regresso pelo evento. 5. Considerando que a lei legitima o Ministério Público da União e do Estados terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente, é inequívoco que o Estado não pode inscrever sel-executing, sem acesso à justiça, quantum indenizatório, posto ser imprescindível ação de cognição, mesmo para imposição de indenização, o que não se confunde com a multa, em obediência aos cânones do devido processo legal e da inafastabilidade da jurisdição. 6. In casu, discute-se tão-somente a aplicação da multa, vedada a incursão na questão da responsabilidade fática por força da Súmula 07/STJ. 5. Recurso improvido.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: REsp n. 343.741 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 04/06/2002 | DJ de 07/10/2002 PG:00225
+CITAÇÃO: (REsp n. 343.741, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 04/06/2002, DJ de 07/10/2002 PG:00225.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101036608
+EMENTA:
+RECURSO ESPECIAL. FAIXA CILIAR. ÁREA DE PRESERVAÇÃO PERMANENTE. RESERVA LEGAL. TERRENO ADQUIRIDO PELO RECORRENTE JÁ DESMATADO. IMPOSSIBILIDADE DE EXPLORAÇÃO ECONÔMICA. RESPONSABILIDADE OBJETIVA. OBRIGAÇÃO PROPTER REM. AUSÊNCIA DE PREQUESTIONAMENTO. DIVERGÊNCIA JURISPRUDENCIAL NÃO CONFIGURADA. As questões relativas à aplicação dos artigos 1º e 6º da LICC, e, bem assim, à possibilidade de aplicação da responsabilidade objetiva em ação civil pública, não foram enxergadas, sequer vislumbradas, pelo acórdão recorrido. Tanto a faixa ciliar quanto a reserva legal, em qualquer propriedade, incluída a da recorrente, não podem ser objeto de exploração econômica, de maneira que, ainda que se não dê o reflorestamento imediato, referidas zonas não podem servir como pastagens. Não há cogitar, pois, de ausência de nexo causal, visto que aquele que perpetua a lesão ao meio ambiente cometida por outrem está, ele mesmo, praticando o ilícito. A obrigação de conservação é automaticamente transferida do alienante ao adquirente, independentemente deste último ter responsabilidade pelo dano ambiental. Recurso especial não conhecido.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: REsp n. 194.617 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 16/04/2002 | DJ de 01/07/2002 PG:00278 RSTJ VOL.:00168 PG:00182
+CITAÇÃO: (REsp n. 194.617, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 16/04/2002, DJ de 01/07/2002 PG:00278 RSTJ VOL.:00168 PG:00182.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800835121
+EMENTA:
+RECURSO ESPECIAL. PEDIDO DE REGISTRO DE LOTEAMENTO ÀS MARGENS DE HIDRELÉTRICA. AUTORIZAÇÃO DA MUNICIPALIDADE. IMPUGNAÇÃO OFERECIDA PELO MINISTÉRIO PÚBLICO. ÁREA DE PROTEÇÃO AMBIENTAL. RESOLUÇÃO N. 4/85-CONAMA. INTERESSE NACIONAL. SUPERIORIDADE DAS NORMAS FEDERAIS. No que tange à proteção ao meio ambiente, não se pode dizer que há predominância do interesse do Município. Pelo contrário, é escusado afirmar que o interesse à proteção ao meio ambiente é de todos e de cada um dos habitantes do país e, certamente, de todo o mundo. Possui o CONAMA autorização legal para editar resoluções que visem à proteção das reservas ecológicas, entendidas como as áreas de preservação permanentes existentes às margens dos lagos formados por hidrelétricas. Consistem elas normas de caráter geral, às quais devem estar vinculadas as normas estaduais e municipais, nos termos do artigo 24, inciso VI e §§ 1º e 4º, da Constituição Federal e do artigo 6º, incisos IV e V, e § § 1º e 2º, da Lei n. 6.938/81. Uma vez concedida a autorização em desobediência às determinações legais, tal ato é passível de anulação pelo Judiciário e pela própria Administração Pública, porque dele não se originam direitos. A área de 100 metros em torno dos lagos formados por hidrelétricas, por força de lei, é considerada de preservação permanente e, como tal, caso não esteja coberta por floresta natural ou qualquer outra forma de vegetação natural, deve ser reflorestada, nos termos do artigo 18, caput, do Código Florestal. Qualquer discussão a respeito do eventual prejuízo sofrido pelos proprietários deve ser travada em ação própria, e jamais para garantir o registro, sob pena de irreversível dano ambiental. Segundo as disposições da Lei 6.766/79, "não será permitido o parcelamento do solo em áreas de preservação ecológica (...)" (art. 3º, inciso V). Recurso especial provido.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: AgRg no Ag n. 402.332 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 06/12/2001 | DJ de 11/03/2002 PG:00214
+CITAÇÃO: (AgRg no Ag n. 402.332, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 06/12/2001, DJ de 11/03/2002 PG:00214.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200100917728
+EMENTA:
+AGRAVO REGIMENTAL ? DANO AO MEIO AMBIENTE ? AUSÊNCIA DE PROVA ? SÚMULA Nº 07 DO STJ. O julgado é baseado unicamente na falta de prova do dano ambiental, portanto, aplicável a Súmula nº 07 do STJ. Agravo improvido.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: REsp n. 295.797 | Segunda Turma | Rel. Min. Eliana Calmon | julgado em 18/09/2001 | DJ de 12/11/2001 PG:00140 LEXSTJ VOL.:00149 PG:00203 RSTJ VOL.:00170 PG:00195
+CITAÇÃO: (REsp n. 295.797, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 18/09/2001, DJ de 12/11/2001 PG:00140 LEXSTJ VOL.:00149 PG:00203 RSTJ VOL.:00170 PG:00195.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200001402749
+EMENTA:
+PROCESSO CIVIL - AÇÃO CIVIL PÚBLICA - DANO AMBIENTAL. 1. É parte legítima para figurar no pólo passivo da ação civil pública, solidariamente, o responsável direto pela violação às normas de preservação do meio-ambiente, bem assim a pessoa jurídica que aprova o projeto danoso. 2. Na realização de obras e loteamentos, é o município responsável solidário pelos danos ambientais que possam advir do empreendimento, juntamente com o dono do imóvel. 3. Se o imóvel causador do dano é adquirido por terceira pessoa, esta ingressa na solidariedade, como responsável. 4. Recurso especial improvido.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: CC
+ n. 26.367 | Primeira Seção | Rel. Min. Francisco Falcão | julgado em 22/08/2001 | DJ de 18/02/2002 PG:00222
+CITAÇÃO: (CC
+ n. 26.367, Rel. Min. Francisco Falcão, Primeira Seção, julgado em 22/08/2001, DJ de 18/02/2002 PG:00222.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900557255
+EMENTA:
+AÇÃO CIVIL PÚBLICA PROMOVIDA PELO MINISTÉRIO PÚBLICO ESTADUAL. DANOS AO MEIO AMBIENTE. COMPETÊNCIA DA JUSTIÇA ESTADUAL. Não havendo intervenção da União ou de órgãos da administração federal, nem notícia da repercussão de possível dano ambiental no território ou em outro Estado da Federação, somado-se ao fato de que a ação civil pública partiu do Ministério Público Estadual, verifica-se a falta de interesse da União, exsurgindo a competência da Justiça Estadual. Conflito positivo conhecido, declarando-se a competência da Justiça Estadual.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: REsp n. 148.641 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 21/06/2001 | DJ de 22/10/2001 PG:00266
+CITAÇÃO: (REsp n. 148.641, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 21/06/2001, DJ de 22/10/2001 PG:00266.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700657329
+EMENTA:
+Administrativo - Responsabilidade Civil - Mercado de Capitais - Prejuízos Causados pelo Grupo Coroa-Brastel - Lei nº 4.595/65 - Lei nº 6.024/74. 1. Afastada a teorização do extremado risco integral ou do risco administrativo, não é possível amoldar-se a obrigação de indenizar, se a lesividade teria ocorrido por omissão, que pode condicionar sua ocorrência, mas não a causou. Assim, se a indenização, no caso, só poderia ser inculcada com a prova de culpa ou dolo (responsabilidade subjetiva), hipóteses descogitadas no julgado, inaceitável a acenada responsabilidade objetiva. 2. Não se deve flagelar a Administração Pública com reclamados danos patrimoniais sofridos por investidores atraídos ao mercado financeiro por altas taxas dos juros e expectativa de avultados lucros sobre o capital investido, por si, sinalização dos vigorosos riscos que rodeam essas operações. Se reconhecido o direito à socialização dos prejuízos, seria judicialmente assegurar lucros ao capital, eliminando-se o risco nas aplicações especulativas. 3. Precedentes jurisprudenciais. 4. Recurso provido.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: REsp n. 175.644 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 21/06/2001 | DJ de 06/05/2002 PG:00244
+CITAÇÃO: (REsp n. 175.644, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 21/06/2001, DJ de 06/05/2002 PG:00244.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800389245
+EMENTA:
+Administrativo. Responsabilidade Civil. Mercado de Capitais. Prejuízos Causados pelo Grupo Coroa-Brastel. Lei nº 4.595/65. Lei nº 6.024/74. 1. Afastada a teorização do extremado risco integral ou do risco administrativo, não é possível amoldar-se a obrigação de indenizar, se a lesividade teria ocorrido por omissão, que pode condicionar sua ocorrência, mas não a causou. Assim, se a indenização, no caso, só poderia ser inculcada com a prova de culpa ou dolo (responsabilidade subjetiva), hipóteses descogitadas no julgado, inaceitável a acenada responsabilidade objetiva. 2. Não se deve flagelar a Administração Pública com reclamados danos patrimoniais sofridos por investidores atraídos ao mercado financeiro por altas taxas dos juros e expectativa de avultados lucros sobre o capital investido, por si, sinalização dos vigorosos riscos que rodeam essas operações. Se reconhecido o direito à socialização dos prejuízos, seria judicialmente assegurar lucros ao capital, eliminando-se o risco nas aplicações especulativas. 3. Precedentes jurisprudenciais. 4. Recurso sem provimento.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: REsp n. 206.757 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 03/05/2001 | DJ de 25/06/2001 PG:00158 JBCC VOL.:00192 PG:00445 LEXSTJ VOL.:00147 PG:00126 RJADCOAS VOL.:00028 PG:00028 RSTJ VOL.:00146 PG:00197
+CITAÇÃO: (REsp n. 206.757, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 03/05/2001, DJ de 25/06/2001 PG:00158 JBCC VOL.:00192 PG:00445 LEXSTJ VOL.:00147 PG:00126 RJADCOAS VOL.:00028 PG:00028 RSTJ VOL.:00146 PG:00197.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900204344
+EMENTA:
+PROCESSUAL CIVIL ? AÇÃO CIVIL PÚBLICA ? DANOS CAUSADOS AO MEIO AMBIENTE ? JUSTIÇA ESTADUAL ? COMPETÊNCIA ? LOCAL DO DANO ? AUSÊNCIA DE INTERESSE DA AUTARQUIA FEDERAL ? CF, ART. 109, I E § 3º - PRECEDENTES. É competente o Juízo Estadual do foro onde ocorreu o fato criminoso que deu origem à lide, desde que não seja sede de Vara da Justiça Federal e constatado o desinteresse da autarquia federal (IBAMA). Na hipótese dos autos, o Município onde ocorreu o dano não integra o foro das Varas Federais, mas tão-só o foro estadual da Comarca local (Nova Prata), de ocorrência do dano ambiental. E, apesar de intimado o Instituto Brasileiro de Desenvolvimento Florestal ? IBDF, hoje IBAMA, para intervir no feito, não houve qualquer manifestação nos autos quanto ao tema em debate. Reconhecido o Juízo estadual da Comarca de Nova Prata para processar e julgar o feito. Recurso especial não conhecido.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: AgRg no Ag n. 337.631 | Primeira Turma | Rel. Min. José Delgado | julgado em 20/03/2001 | DJ de 11/06/2001 PG:00150
+CITAÇÃO: (AgRg no Ag n. 337.631, Rel. Min. José Delgado, Primeira Turma, julgado em 20/03/2001, DJ de 11/06/2001 PG:00150.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200001062697
+EMENTA:
+TRIBUTÁRIO E PROCESSUAL CIVIL. AGRAVO REGIMENTAL CONTRA DECISÃO QUE NEGOU PROVIMENTO A AGRAVO DE INSTRUMENTO PARA FAZER SUBIR RECURSO ESPECIAL. AUSÊNCIA DE PREQUESTIONAMENTO. REEXAME DE PROVA ? SÚMULA Nº 07/STJ. IMPOSSIBILIDADE NA VIA EXCEPCIONAL. 1. Agravo Regimental interposto contra decisão que, com base no art. 544, § 2º, do CPC, negou provimento ao agravo de instrumento interposto pelo agravante. 2. Acórdão a quo que julgou improcedente ação civil pública proposta com a finalidade de fazer cessar a utilização do fogo ("queimada") na limpeza do solo, preparo do plantio e colheita da cana-de-açúcar, nas áreas desta cultura, além de recebimento de uma indenização por danos ambientais daí decorrentes. 3. Ausência do necessário prequestionamento, visto que os dispositivos legais indicados como afrontados não foram abordados, em nenhum momento, no âmbito do voto-condutor do aresto hostilizado. 4. Demonstrado, de modo evidente, que a procedência do pedido está rigorosamente vinculada ao exame das provas depositadas nos autos. 5. Em sede de recurso especial, como é elementarmente sabido, não há campo para se revisar entendimento de segundo grau assentado em prova, haja vista que a missão de tal recurso é apenas, unificar a aplicação do direito federal, conforme está sedimentado na Súmula nº 7, desta Colenda Casa Julgadora: "a pretensão de simples reexame de prova não enseja recurso especial". 6. Agravo regimental improvido.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp n. 264.173 | Primeira Turma | Rel. Min. José Delgado | julgado em 15/02/2001 | DJ de 02/04/2001 PG:00259
+CITAÇÃO: (REsp n. 264.173, Rel. Min. José Delgado, Primeira Turma, julgado em 15/02/2001, DJ de 02/04/2001 PG:00259.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000618209
+EMENTA:
+ADMINISTRATIVO. RESERVA FLORESTAL. NOVO PROPRIETÁRIO. LEGITIMIDADE PASSIVA. 1. O novo adquirente do imóvel é parte legítima passiva para responder por ação de dano ambiental, pois assume a propriedade do bem rural com a imposição das limitações ditadas pela Lei Federal. 2. Recurso provido.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: AgRg no Ag n. 325.660 | Primeira Turma | Rel. Min. Francisco Falcão | julgado em 07/12/2000 | DJ de 26/03/2001 PG:00409
+CITAÇÃO: (AgRg no Ag n. 325.660, Rel. Min. Francisco Falcão, Primeira Turma, julgado em 07/12/2000, DJ de 26/03/2001 PG:00409.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000819425
+EMENTA:
+PROCESSUAL CIVIL - AGRAVO REGIMENTAL NO AGRAVO DE INSTRUMENTO - AÇÃO CIVIL PÚBLICA - QUEIMADA DE CANA-DE-AÇÚCAR - AUSÊNCIA DE PREQUESTIONAMENTO - SÚMULA 7/STJ. Nega-se provimento ao agravo regimental, em face das razões que sustentam a decisão recorrida, sendo certo que os dispositivos legais concernentes à matéria dita controvertida não foram objeto de análise, sequer implícita, pelo Tribunal a quo, restando ausente o necessário prequestionamento viabilizador da abertura das instâncias extraordinárias. Incidência, in casu, das Súmulas nº 282 e 356/STF. Ademais, embasando-se o acórdão recorrido em aspectos fáticos para concluir que não há provas de dano ambiental quando da queimada de cana-de-açúcar, impossível em sede de recurso especial reabrir tal discussão (Súmula nº 07/STJ).
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: AgRg no REsp n. 275.953 | Primeira Turma | Rel. Min. José Delgado | julgado em 05/12/2000 | DJ de 26/03/2001 PG:00384
+CITAÇÃO: (AgRg no REsp n. 275.953, Rel. Min. José Delgado, Primeira Turma, julgado em 05/12/2000, DJ de 26/03/2001 PG:00384.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000898317
+EMENTA:
+PROCESSUAL CIVIL. AGRAVO REGIMENTAL CONTRA DECISÃO QUE NEGOU SEGUIMENTO A RECURSO ESPECIAL. FIXAÇÃO DE HONORÁRIOS ADVOCATÍCIOS. MATÉRIA DE PROVA. IMPOSSIBILIDADE NA VIA EXCEPCIONAL. INCIDÊNCIA DA SÚMULA Nº 07/STJ. 1. Agravo Regimental interposto contra decisão que, com base no art. 38, da Lei nº 8.038/90, c/c o art. 557, do CPC, e na Súmula nº 7/STJ, entendeu em não emprestar caminhada ao recurso especial, negando-lhe, assim, seguimento. 2. Acórdão a quo que julgou improcedente ação civil pública proposta com a finalidade de fazer cessar a utilização do fogo ("queimada") na limpeza do solo, preparo do plantio e colheita da cana-de-açúcar, nas áreas desta cultura, além de recebimento de uma indenização por danos ambientais daí decorrentes. 3. Demonstrado, de modo evidente, que a procedência do pedido está rigorosamente vinculada ao exame das provas depositadas nos autos. 4. O critério de fixação dos honorários advocatícios enseja reexame de matéria de fato, o que é vedado nesta Instância Superior, atraindo, dessa forma, a incidência da Súmula 07/STJ: "a pretensão de simples reexame de prova não enseja recurso especial". 5. Agravo regimental improvido.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp n. 216.269 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 15/06/2000 | DJ de 28/08/2000 PG:00063
+CITAÇÃO: (REsp n. 216.269, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 15/06/2000, DJ de 28/08/2000 PG:00063.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900458923
+EMENTA:
+"AÇÃO CIVIL PÚBLICA. Meio ambiente. Interesse difuso. Ministério Público. Legitimidade ad causam. O Ministério Público tem legitimidade para promover ação civil pública contra empresa poluidora do ambiente, emissora de ruídos acima dos níveis permitidos." (REsp 97.684/ROSADO)
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: REsp n. 246.263 | Primeira Turma | Rel. Min. José Delgado | julgado em 11/04/2000 | DJ de 22/05/2000 PG:00085
+CITAÇÃO: (REsp n. 246.263, Rel. Min. José Delgado, Primeira Turma, julgado em 11/04/2000, DJ de 22/05/2000 PG:00085.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000069523
+EMENTA:
+DIREITO FLORESTAL E PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. CULTIVO DA CANA-DE-AÇÚCAR. PROIBIÇÃO DE QUEIMADA. DANO AMBIENTAL E SOCIAL. POLUIÇÃO. MATÉRIA QUE CONTÉM REEXAME DE PROVA. IMPOSSIBILIDADE DE APRECIAÇÃO NA VIA EXCEPCIONAL. SÚMULA Nº 07/STJ. 1. Recurso Especial interposto contra v. Acórdão que julgou improcedente ação civil pública proposta com a finalidade de fazer cessar a utilização do fogo ("queimada") na limpeza do solo, preparo do plantio e colheita da cana-de-açúcar, nas áreas desta cultura, além de recebimento de uma indenização por danos ambientais daí decorrentes. 2. Demonstrado, de modo muito evidente, que a procedência do pedido está rigorosamente vinculada ao exame das provas depositadas nos autos, conforme pode se constatar nas razões desenvolvidas no Acórdão impugnado e na r. sentença. 3. Em sede de recurso especial, como é elementarmente sabido, não há campo para se revisar entendimento de segundo grau assentado em prova, haja vista que a missão de tal recurso é, apenas, unificar a aplicação do direito federal, conforme está sedimentado na Súmula nº 7, desta Colenda Casa Julgadora: "a pretensão de simples reexame de prova não enseja recurso especial". 4. Recurso não conhecido.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: REsp n. 222.349 | Primeira Turma | Rel. Min. José Delgado | julgado em 23/03/2000 | DJ de 02/05/2000 PG:00105
+CITAÇÃO: (REsp n. 222.349, Rel. Min. José Delgado, Primeira Turma, julgado em 23/03/2000, DJ de 02/05/2000 PG:00105.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900609034
+EMENTA:
+ADMINISTRATIVO. RESERVA FLORESTAL. NOVO PROPRIETÁRIO. LEGITIMIDADE PASSIVA. 1. O novo adquirente do imóvel é parte legítima passiva para responder por ação de dano ambiental, pois assume a propriedade do bem rural com a imposição das limitações ditadas pela Lei Federal. 2. Cabe analisar, no curso da lide, os limites da sua responsabilidade. 3. Recurso provido.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: REsp n. 232.187 | Primeira Turma | Rel. Min. José Delgado | julgado em 23/03/2000 | DJ de 08/05/2000 PG:00067
+CITAÇÃO: (REsp n. 232.187, Rel. Min. José Delgado, Primeira Turma, julgado em 23/03/2000, DJ de 08/05/2000 PG:00067.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900862880
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL. 1. É parte legítima para figurar no pólo passivo da Ação Civil Pública a pessoa jurídica ou física apontada como tendo praticado o dano ambiental. 2. A Ação Civil Pública deve discutir, unicamente, a relação jurídica referente à proteção do meio ambiente e das suas conseqüências pela violação a ele praticada. 3. Incabível, por essa afirmação, a denunciação da lide. 4. Direito de regresso, se decorrente do fenômeno de violação ao meio ambiente, deve ser discutido em ação própria. 5. As questões de ordem pública decididas no saneador não são atingidas pela preclusão. 6. Recurso especial improvido.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: REsp
+ n. 28.222 | Segunda Turma | Rel. Min. Eliana Calmon | julgado em 15/02/2000 | DJ de 15/10/2001 PG:00253
+CITAÇÃO: (REsp
+ n. 28.222, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 15/02/2000, DJ de 15/10/2001 PG:00253.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200261175
+EMENTA:
+DIREITO ADMINISTRATIVO E AMBIENTAL. ARTIGOS 23, INCISO VI E 225, AMBOS DA CONSTITUIÇÃO FEDERAL. CONCESSÃO DE SERVIÇO PÚBLICO. RESPONSABILIDADE OBJETIVA DO MUNICÍPIO. SOLIDARIEDADE DO PODER CONCEDENTE. DANO DECORRENTE DA EXECUÇÃO DO OBJETO DO CONTRATO DE CONCESSÃO FIRMADO ENTRE A RECORRENTE E A COMPANHIA DE SANEAMENTO BÁSICO DO ESTADO DE SÃO PAULO - SABESP (DELEGATÁRIA DO SERVIÇO MUNICIPAL). AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL. IMPOSSIBILIDADE DE EXCLUSÃO DE RESPONSABILIDADE DO MUNICÍPIO POR ATO DE CONCESSIONÁRIO DO QUAL É FIADOR DA REGULARIDADE DO SERVIÇO CONCEDIDO. OMISSÃO NO DEVER DE FISCALIZAÇÃO DA BOA EXECUÇÃO DO CONTRATO PERANTE O POVO. RECURSO ESPECIAL PROVIDO PARA RECONHECER A LEGITIMIDADE PASSIVA DO MUNICÍPIO. I - O Município de Itapetininga é responsável, solidariamente, com o concessionário de serviço público municipal, com quem firmou "convênio" para realização do serviço de coleta de esgoto urbano, pela poluição causada no Ribeirão Carrito, ou Ribeirão Taboãozinho. II - Nas ações coletivas de proteção a direitos metaindividuais, como o direito ao meio ambiente ecologicamente equilibrado, a responsabilidade do poder concedente não é subsidiária, na forma da novel lei das concessões (Lei n.º 8.987 de 13.02.95), mas objetiva e, portanto, solidária com o concessionário de serviço público, contra quem possui direito de regresso, com espeque no art. 14, § 1° da Lei n.º 6.938/81. Não se discute, portanto, a liceidade das atividades exercidas pelo concessionário, ou a legalidade do contrato administrativo que concedeu a exploração de serviço público; o que importa é a potencialidade do dano ambiental e sua pronta reparação.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: REsp n. 229.302 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 18/11/1999 | DJ de 07/02/2000 PG:00133
+CITAÇÃO: (REsp n. 229.302, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 18/11/1999, DJ de 07/02/2000 PG:00133.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900811658
+EMENTA:
+AÇÃO CIVIL PÚBLICA - DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO - NEGATIVA DE PRESTAÇÃO JURISDICIONAL - CITAÇÃO DO CÔNJUGE. Não há que se falar em nulidade do acórdão que rejeitou os embargos de declaração, se o acórdão examinou todas as questões pertinentes ao deslinde da controvérsia. Desnecessária a citação dos cônjuges na ação proposta para apurar responsabilidades por dano ao meio ambiente, eis que não se trata de ação real sobre imóveis. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso provido.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: REsp n. 218.120 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 24/08/1999 | DJ de 11/10/1999 PG:00048
+CITAÇÃO: (REsp n. 218.120, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 24/08/1999, DJ de 11/10/1999 PG:00048.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900493311
+EMENTA:
+DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso improvido.
+
+==================== JULGADO 29 ====================
+IDENTIFICAÇÃO: REsp n. 214.714 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/08/1999 | DJ de 27/09/1999 PG:00059
+CITAÇÃO: (REsp n. 214.714, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/08/1999, DJ de 27/09/1999 PG:00059.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900428870
+EMENTA:
+DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso provido.
+
+==================== JULGADO 30 ====================
+IDENTIFICAÇÃO: REsp n. 198.827 | Primeira Turma | Rel. Min. José Delgado | julgado em 04/03/1999 | DJ de 26/04/1999 PG:00066
+CITAÇÃO: (REsp n. 198.827, Rel. Min. José Delgado, Primeira Turma, julgado em 04/03/1999, DJ de 26/04/1999 PG:00066.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800954120
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DANOS AMBIENTAIS. MINISTÉRIO PÚBLICO FIGURANDO COMO AUTOR DA DEMANDA. PROCEDÊNCIA PARCIAL DO PEDIDO. PRETENSÃO À SUCUMBÊNCIA PELO PARQUET. IMPOSSIBILIDADE. INTELIGÊNCIA DA LEI Nº 7.437/85, ART. 18. 1- É descabido fazer com que o órgão ministerial experimente a sucumbência em se tratando de ação civil pública pelo fato de a mesma haver sido julgada parcialmente procedente, tendo em vista que, em relação a um dos réus, o processo foi julgado extinto sem julgamento de mérito, face à sua ilegitimidade para figurar na demanda. 2 - A teor do art. 18 da Lei nº 7.347/85, a regra é que "Nas ações de que trata esta lei, não haverá adiantamento de custas, emolumentos, honorários periciais e quaisquer outras despesas, nem condenação da associação autora, salvo comprovada má-fé, em honorários de advogado, custas e despesas processuais". 3 - Para que o acórdão prosperasse seria necessário provar cabalmente a má-fé do Ministério Público, o que não ocorreu in casu. 4 - Recurso provido.
+
+==================== JULGADO 31 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 15/06/1998 | DJ de 08/09/1998 PG:00029
+CITAÇÃO: (EDcl no REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 15/06/1998, DJ de 08/09/1998 PG:00029.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+DANO AO MEIO AMBIENTE - REFLORESTAMENTO - PODER PÚBLICO - LEI Nº 4.771/65. O artigo 18, "caput" da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar a sua propriedade, podendo o Poder Público fazê-lo, não tendo havido comprovação do nexo causal entre a conduta da recorrida e o dano ambiental. Embargos rejeitados.
+
+==================== JULGADO 32 ====================
+IDENTIFICAÇÃO: REsp n. 168.569 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 08/06/1998 | DJ de 24/08/1998 PG:00026
+CITAÇÃO: (REsp n. 168.569, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 08/06/1998, DJ de 24/08/1998 PG:00026.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800210571
+EMENTA:
+AÇÃO CIVIL PÚBLICA - DANOS AMBIENTAIS - MINISTÉRIO PÚBLICO - VERBAS DE SUCUMBÊNCIA. O Ministério Público não responde por honorários de advogado, custos e despesas processuais, a não ser em caso de comprovada má-fé. Recurso provido.
+
+==================== JULGADO 33 ====================
+IDENTIFICAÇÃO: REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/03/1998 | DJ de 04/05/1998 PG:00103
+CITAÇÃO: (REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/03/1998, DJ de 04/05/1998 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+AÇÃO CIVIL PUBLICA - DANO AMBIENTAL - OBRIGAÇÃO DE REPARAR - PARTICULAR QUE ADQUIRIU TERRA JA DESMATADA - IMPOSSIBILIDADE. NÃO SE PODE IMPOR A OBRIGAÇÃO DE REPARAR DANO AMBIENTAL, ATRAVES DE RESTAURAÇÃO DE COBERTURA ARBOREA, A PARTICULAR QUE ADQUIRIU A TERRA JA DESMATADA. RECURSO IMPROVIDO.
+
+==================== JULGADO 34 ====================
+IDENTIFICAÇÃO: REsp n. 134.220 | Primeira Turma | Rel. Min. José Delgado | julgado em 03/11/1997 | DJ de 15/12/1997 PG:66264
+CITAÇÃO: (REsp n. 134.220, Rel. Min. José Delgado, Primeira Turma, julgado em 03/11/1997, DJ de 15/12/1997 PG:66264.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700377709
+EMENTA:
+AÇÃO CIVIL PUBLICA. OBRA DE TERRAPLANAGEM. DANO AMBIENTAL. AREA DE PRESERVAÇÃO PERMANENTE. ALEGAÇÃO DE CONTRARIEDADE A DISPOSITIVOS CONSTITUCIONAIS. 1. NÃO SE CONHECE DE RECURSO ESPECIAL CUJO FUNDAMENTO SE ASSENTA EM CONTRARIEDADE A DISPOSITIVOS CONSTITUCIONAIS. 2. RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 35 ====================
+IDENTIFICAÇÃO: REsp
+ n. 70.720 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 26/06/1997 | DJ de 25/08/1997 PG:39335
+CITAÇÃO: (REsp
+ n. 70.720, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 26/06/1997, DJ de 25/08/1997 PG:39335.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500367173
+EMENTA:
+RECURSO ESPECIAL. NÃO CONHECIMENTO. AÇÃO CIVIL PUBLICA. MEIO AMBIENTE. EMANAÇÕES POLUIDORAS DE CALDEIRA. REEXAME DAS PROVAS PRODUZIDAS. PARA SIMPLES REEXAME DAS PROVAS PRODUZIDAS NO CURSO DO PROCESSO NÃO SE PRESTA O RECURSO ESPECIAL (SUM. 7/STJ). RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 36 ====================
+IDENTIFICAÇÃO: REsp n. 61.618 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 22/05/1997 | DJ de 01/09/1997 PG:40745
+CITAÇÃO: (REsp n. 61.618, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 22/05/1997, DJ de 01/09/1997 PG:40745.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500102200
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PUBLICA. ADMISSIBILIDADE E CONHECIMENTO. LIMITES DO PEDIDO. CPC, ARTS. 5., 128, 267, VI E PAR. 3., 289, 295, II, 301, X E PAR. 4., 460 E 469, III. LEI 7.347/1985 (ART. 1.). 1. ABORDADOS OS PONTOS CONTROVERSOS, SUPERADAS AS DIFICULDADES PARA A SOLUÇÃO DO MERITO, NAS PRIMICIAS DA ADMISSIBILIDADE, O RECURSO MERECE CONHECIMENTO. 2. NÃO E POSSIVEL CUSTODIAR-SE DANOS AMBIENTAIS ARGUMENTANDO-SE COM BASE EM QUESTÃO PREJUDICIAL NÃO EXPLICITADA NA INICIAL, SIMPLESMENTE FINCANDO-SE O RESULTADO NA ILEGALIDADE DO ALVARA, DESBORDANDO-SE QUESTÃO ADSTRITA AO MERITO. NESSE CONTEXTO, A VISTA DA NATUREZA E FINALIDADE JURIDICAS DA AÇÃO PROPOSTA, A DECISÃO NÃO PODERIA CONSIDERAR SUBSTANCIALMENTE O ALVARA, QUE NÃO CONSTITUIU OBJETO DO PEDIDO. 3. RECURSO PROVIDO.
+
+==================== JULGADO 37 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.863 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 26/06/1996 | DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035
+CITAÇÃO: (CC
+ n. 16.863, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 26/06/1996, DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600211442
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. VAZAMENTO DE OLEO DE "BANKER". DANO AMBIENTAL. INTERESSE DA UNIÃO. CONVENÇÃO INTERNACIONAL. COMPETENCIA DA JUSTIÇA FEDERAL. COMPETE A JUSTIÇA FEDERAL PROCESSAR E JULGAR A AÇÃO CIVIL PUBLICA MOVIDA COM A FINALIDADE DE REPARAR OS DANOS AO MEIO AMBIENTE OCASIONADOS PELO VAZAMENTO DE OLEO NO MAR TERRITORIAL, BEM DE PROPRIEDADE DA UNIÃO. CONSOLIDA-SE AINDA A COMPETENCIA DO JUIZO FEDERAL POR TRATAR-SE DE CAUSA FUNDADA EM CONVENÇÃO INTERNACIONAL. CONHECIDO O CONFLITO, PARA DECLARAR COMPETENTE O JUIZO FEDERAL, PRIMEIRO SUSCITADO. DECISÃO UNANIME.
+
+==================== JULGADO 38 ====================
+IDENTIFICAÇÃO: REsp n. 43.102 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 05/04/1995 | DJ de 05/06/1995 PG:16637
+CITAÇÃO: (REsp n. 43.102, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 05/04/1995, DJ de 05/06/1995 PG:16637.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400020040
+EMENTA:
+ADMINISTRATIVO - RESPONSABILIDADE CIVIL - MERCADO DE CAPITAIS - PREJUIZOS CAUSADOS PELO GRUPO COROA-BRASTEL - C.F., ART. 37, PAR. 6. - LEI NR. 4.595/65 - LEI NR. 6.024/74. 1. AFASTADA A TEORIZAÇAO DO EXTREMADO RISCO INTEGRAL OU DO RISCO ADMINISTRATIVO, NAO E POSSIVEL AMOLDAR-SE A OBRIGAÇAO DE INDENIZAR, SE A LESIVIDADE TERIA OCORRIDO POR OMISSAO, QUE PODE CONDICIONAR SUA OCORRENCIA, MAS NAO A CAUSOU. ASSIM, SE A INDENIZAÇAO, NO CASO, SO PODERIA SER INCULCADA COM A PROVA DE CULPA OU DOLO (RESPONSABILIDADE SUBJETIVA), HIPOTESES DESCOGITADAS NO JULGADO, INACEITAVEL A ACENADA RESPONSABILIDADE OBJETIVA. 2. NAO SE DEVE FLAGELAR A ADMINISTRAÇAO PUBLICA COM RECLAMADOS DANOS PATRIMONIAIS SOFRIDOS POR INVESTIDORES ATRAIDOS AO MERCADO FINANCEIRO POR ALTAS TAXAS DOS JUROS E EXPECTATIVA DE AVULTADOS LUCROS SOBRE O CAPITAL INVESTIDO, POR SI, SINALIZAÇAO DOS VIGOROSOS RISCOS QUE RODEAM ESSAS OPERAÇOES. SE RECONHECIDO O DIREITO A SOCIALIZAÇÃO DOS PREJUIZOS, SERIA JUDICIALMENTE ASSEGURAR LUCROS AO CAPITAL, ELIMINANDO-SE O RISCO NAS APLICAÇOES ESPECULATIVAS. 3. PRECEDENTES JURISPRUDENCIAIS. 4. RECURSO PROVIDO.
+
+==================== JULGADO 39 ====================
+IDENTIFICAÇÃO: CC
+ n. 10.445 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 13/09/1994 | DJ de 10/10/1994 PG:27058 RT VOL.:00712 PG:00265
+CITAÇÃO: (CC
+ n. 10.445, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 13/09/1994, DJ de 10/10/1994 PG:27058 RT VOL.:00712 PG:00265.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400261020
+EMENTA:
+CONSTITUCIONAL E PROCESSUAL CIVIL. AÇÃO CAUTELAR CONTRA EMPRESA DE NAVEGAÇÃO. APURAÇÃO DE DANOS ECOLOGICOS PROVOCADOS PELO VAZAMENTO DE OLEO COMBUSTIVEL DO NAVIO MERCANTE TANIA. CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO. APROVAÇÃO PELO DECRETO LEGISLATIVO N. 74, DE 1976, PROMULGADO PELO DECRETO 79.437/77 E REGULAMENTO PELO DECRETO 83.540/79. COMPETENCIA DO JUIZO FEDERAL. NA HIPOTESE EM QUE A CONTROVERSIA VERSADA NA DEMANDA E REGIDA PELA CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO, APROVADA PELO DECRETO LEGISLATIVO 74/76, PROMULGADO PELO DECRETO 79.437/77, E REGULAMENTO PELO DECRETO 83.540/77, FIGURANDO AINDA O MINISTERIO PUBLICO FEDERAL NO POLO ATIVO DA AÇÃO, A COMPETENCIA PARA JULGA-LA E DO JUIZO FEDERAL (ARTIGO 109, III, DA CONSTITUIÇÃO FEDERAL). CONFLITO DE QUE SE CONHECE, PARA DECLARAR COMPETENTE O JUIZO FEDERAL DA 2. VARA EM SANTOS SJ/SP, SUSCITANTE. DECISÃO UNANIME.
+
+==================== JULGADO 40 ====================
+IDENTIFICAÇÃO: REsp
+ n. 20.401 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 10/12/1993 | DJ de 21/03/1994 PG:05467 LEXSTJ VOL.:00063 PG:00154 RSTJ VOL.:00059 PG:00246 RT VOL.:00706 PG:00185
+CITAÇÃO: (REsp
+ n. 20.401, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 10/12/1993, DJ de 21/03/1994 PG:05467 LEXSTJ VOL.:00063 PG:00154 RSTJ VOL.:00059 PG:00246 RT VOL.:00706 PG:00185.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200067697
+EMENTA:
+DANO ECOLOGICO. REPARAÇÃO. ROMPIMENTO DE DUTO. POLUIÇÃO AMBIENTAL. ARTIGO 14, PARAGRAFO 1. DA LEI N. 6.938/81. COBRANÇA DAS DESPESAS FEITAS PELA COMPANHIA DE SANEAMENTO. PROCEDENCIA. É O POLUIDOR OBRIGADO, INDEPENDENTEMENTE DE CULPA, A INDENIZAR OU REPARAR OS DANOS CAUSADOS AO MEIO AMBIENTE E A TERCEIROS, AFETADOS POR SUA ATIVIDADE. TENDO A COMPANHIA DE SANEAMENTO, ENCARREGADA DE ZELAR PELO MEIO AMBIENTE E GUARDIÃ DE UM INTERESSE DIFUSO DA COMUNIDADE, TOMADO AS MEDIDAS NECESSARIAS PARA O COMBATE A POLUIÇÃO OCASIONADA PELO ROMPIMENTO DE UM DUTO, DEVE SER RESSARCIDA, COMO TERCEIRA, DAS DESPESAS CORRESPONDENTES.

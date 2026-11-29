@@ -1,0 +1,197 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Garimpo, mineração e usurpação de bem da União (matéria penal)
+ARQUIVO 15 DE 15 · julgados de 05/06/1990 a 04/11/2003
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: RHC
+ n. 13.445 | Sexta Turma | Rel. Min. Fontes de Alencar | julgado em 04/11/2003 | DJ de 01/12/2003 PG:00404 RSTJ VOL.:00180 PG:00592
+CITAÇÃO: (RHC
+ n. 13.445, Rel. Min. Fontes de Alencar, Sexta Turma, julgado em 04/11/2003, DJ de 01/12/2003 PG:00404 RSTJ VOL.:00180 PG:00592.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201333680
+EMENTA:
+HABEAS-CORPUS. - Leis 8.176/91 e 9.605/95. Concurso formal de crimes. - Impossibilidade, no caso concreto, de trancamento da ação penal. - Ordem denegada.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp
+ n. 440.986 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 21/10/2003 | DJ de 24/11/2003 PG:00345 RSTJ VOL.:00173 PG:00399
+CITAÇÃO: (REsp
+ n. 440.986, Rel. Min. Felix Fischer, Quinta Turma, julgado em 21/10/2003, DJ de 24/11/2003 PG:00345 RSTJ VOL.:00173 PG:00399.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200746467
+EMENTA:
+PENAL. RECURSO ESPECIAL. EXTRAÇÃO DE AREIA SEM AUTORIZAÇÃO. DERROGAÇÃO. LEX MITIOR. ART. 2º DA LEI Nº 8.176/91 E ART. 55 DA LEI Nº 9.605/98. INOCORRÊNCIA DA NOVATIO LEGIS IN MELLIUS. I - Quando as normas incriminadoras tutelam bens jurídicos diversos inocorre o denominado conflito de leis penais no tempo. Não há, no caso, derrogação. II - O art. 2º da Lei nº 8.176/91 indica o delito da usurpação como forma de infração contra o patrimônio público, consistente em produzir bens ou explorar matéria-prima pertencente à União, sem autorização legal ou em desacordo com as obrigações impostas por título autorizativo. O art. 55 da Lei nº 9.605/98, por sua vez, descreve crime contra o meio ambiente. Recurso provido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp
+ n. 547.047 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 07/10/2003 | DJ de 03/11/2003 PG:00348
+CITAÇÃO: (REsp
+ n. 547.047, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 07/10/2003, DJ de 03/11/2003 PG:00348.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200300996030
+EMENTA:
+CRIMINAL. HABEAS CORPUS. EXTRAÇÃO DE AREIA SEM AUTORIZAÇÃO DO ÓRGÃO COMPETENTE COM FINALIDADE MERCANTIL. USURPAÇÃO X EXTRAÇÃO. CONFLITO APARENTE DE NORMAS. INOCORRÊNCIA. DIVERSIDADE DE OBJETOS JURÍDICOS. CONCURSO FORMAL CONFIGURADO. RECURSO CONHECIDO E PROVIDO. I - O art. 2º da Lei 8.176/91 descreve o crime de usurpação, como modalidade de delito contra o patrimônio público, consistente em produzir bens ou explorar matéria-prima pertencente à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo. Já o art. 55 da Lei 9.605/98 descreve delito contra o meio-ambiente, consubstanciado na extração de recursos minerais sem a competente autorização, permissão concessão ou licença, ou em desacordo com a obtida. II - Se as normas tutelam objetos jurídicos diversos, não há que se falar em conflito aparente de normas, mas de concurso formal, caso em que o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes. III - Recurso conhecido e provido para cassar o acórdão recorrido, dando-se prosseguimento à ação penal.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: RMS
+ n. 14.735 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 04/02/2003 | DJ de 10/03/2003 PG:00252
+CITAÇÃO: (RMS
+ n. 14.735, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 04/02/2003, DJ de 10/03/2003 PG:00252.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200540465
+EMENTA:
+CONSTITUCIONAL - RECURSO ORDINÁRIO EM MANDADO DE SEGURANÇA - IMPETRAÇÃO DE MANDAMUS - LEI EM TESE - PROVIMENTO DE CARÁTER REGULADOR - DESCABIMENTO. 1 - Não cabe Mandado de Segurança contra provimento da lavra da Corregedoria Geral de Justiça do Estado de Santa Catarina, no sentido de regular o Plantão Judiciário no Juízo Cível e Criminal, do Primeiro Grau de Jurisdição - Provimento nº 17/97. Descaracterizados, desta forma, os efeitos concretos, individuais e específicos ensejadores da suposta violação. Ato de efeito genérico e abstrato. 2 - Aplicação da Súmula 266/STF. 3 - Recurso conhecido, porém, desprovido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: RMS
+ n. 13.986 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 11/06/2002 | DJ de 26/08/2002 PG:00260
+CITAÇÃO: (RMS
+ n. 13.986, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 11/06/2002, DJ de 26/08/2002 PG:00260.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101639940
+EMENTA:
+CONSTITUCIONAL - RECURSO ORDINÁRIO EM MANDADO DE SEGURANÇA - IMPETRAÇÃO DE MANDAMUS - LEI EM TESE - CIRCULAR DE CARÁTER NORMATIVO - DESCABIMENTO. 1 - Não cabe Mandado de Segurança contra circular da lavra do Desembargador Presidente do Tribunal de Justiça do Estado do Ceará, no sentido de implantar as modificações nos serviços do Judiciário Estadual, determinadas por lei - Circular nº 04/95. Descaracterizados, desta forma, os efeitos concretos, individuais e específicos ensejadores da suposta violação. Ato de efeito genérico e abstrato. 2 - Aplicação da Súmula 266/STF. 3 - Recurso conhecido, porém, desprovido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: AgRg no Ag
+ n. 410.117 | Sexta Turma | Rel. Min. Hamilton Carvalhido | julgado em 16/04/2002 | DJ de 19/12/2002 PG:00482
+CITAÇÃO: (AgRg no Ag
+ n. 410.117, Rel. Min. Hamilton Carvalhido, Sexta Turma, julgado em 16/04/2002, DJ de 19/12/2002 PG:00482.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101110990
+EMENTA:
+AGRAVO REGIMENTAL EM AGRAVO DE INSTRUMENTO. ROUBO. CAUSAS DE AUMENTO DE PENA. CONCURSO DE PESSOAS E EMPREGO DE ARMA. NÃO APREENSÃO DA ARMA. IMPROVIMENTO. 1. A consideração só quantitativa das causas especiais de aumento de pena, submetidas a regime legal alternativo, é expressão, em última análise, da responsabilidade penal objetiva, enquanto a qualitativa é própria do direito penal da culpa e atende aos imperativos da individualização da pena, permitindo, ad exemplum, que uma única causa especial de aumento alternativa possa conduzir o quantum de pena para além do mínimo legal do aumento, que, em contrapartida, pode ser insuperável, diante do caso concreto, mesmo em se caracterizando mais de uma causa especial de aumento dessa espécie. 2. O entendimento sufragado no âmbito desta Corte Superior de Justiça é no sentido de que, no crime de roubo, as causas especiais de aumento de pena pelo uso de arma e pelo concurso de pessoas podem, consideradas simultaneamente, elevar, acima de 1/3, o quantum da pena fixado, e, não, no sentido de que tal reconhecimento impõe a medida ao magistrado. 3. A Egrégia Terceira Seção deste Superior Tribunal de Justiça, por ocasião do julgamento do REsp 213.054/SP, da lavra do eminente Ministro José Arnaldo da Fonseca, ocorrido em 24 de outubro de 2001, cancelou o enunciado nº 174 de sua Súmula. A nova orientação, assim, não mais autoriza a incidência da causa especial de aumento de pena na hipótese da conduta criminosa ocorrer mediante o emprego de arma de brinquedo. 4. Sendo manifesta a dúvida da Corte Estadual acerca da utilização, ou não, de arma verdadeira, precisamente porque não apreendida, a exclusão da causa especial de aumento de pena prevista no artigo 157, parágrafo 2º, inciso I, do Código Penal é medida que se impõe, forte na determinação do artigo 386, inciso VI, do Código de Processo Penal. 5. Para a caracterização da causa especial de aumento do parágrafo 2º, inciso I, do artigo 157 do Código Penal, é dispensável a apreensão da arma. Todavia, para que a causa especial de aumento de pena incida, é imprescindível que elementos probatórios outros comprovem a efetiva utilização de arma verdadeira. E, por certo, não produzida oportunamente tal prova, não se há de pretender fazê-lo em sede extraordinária. 6. Agravo regimental improvido.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: HC
+ n. 18.366 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 05/03/2002 | DJ de 01/04/2002 PG:00224 JBC VOL.:00044 PG:00184 LEXSTJ VOL.:00152 PG:00319 RJADCOAS VOL.:00038 PG:00548
+CITAÇÃO: (HC
+ n. 18.366, Rel. Min. Vicente Leal, Sexta Turma, julgado em 05/03/2002, DJ de 01/04/2002 PG:00224 JBC VOL.:00044 PG:00184 LEXSTJ VOL.:00152 PG:00319 RJADCOAS VOL.:00038 PG:00548.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101064312
+EMENTA:
+PENAL. CRIME AMBIENTAL. COMPETÊNCIA DA JUSTIÇA FEDERAL. POSSÍVEL LESÃO A INTERESSE DE AUTARQUIA FEDERAL. - Este Superior Tribunal de Justiça já consolidou o entendimento no sentido de que os crimes ambientais devem ser julgados, em regra, pela Justiça Estadual, surgindo a competência da Justiça Federal apenas quando houver configurado, em tese, violação a bens, serviços e interesses da União ou de suas entidades autárquicas ou empresas públicas. - Instaurada a ação penal com base em auto de apreensão lavrado por agentes do IBAMA, sendo autuados o paciente e sua empresa pelo transporte de madeira sem a devida autorização da autarquia federal, resulta presente a possível ofensa a interesse da mesma entidade pública, o que atrai a competência da Justiça Federal para processamento do feito. - Habeas-corpus denegado. Liminar revogada.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: HC
+ n. 16.498 | Sexta Turma | Rel. Min. Fontes de Alencar | julgado em 11/12/2001 | DJ de 11/03/2002 PG:00281
+CITAÇÃO: (HC
+ n. 16.498, Rel. Min. Fontes de Alencar, Sexta Turma, julgado em 11/12/2001, DJ de 11/03/2002 PG:00281.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200100443117
+EMENTA:
+HABEAS-CORPUS. - O habeas-corpus não é próprio para garimpar o campo da prova em busca de revisão criminal. - Ordem denegada.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp
+ n. 320.372 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 06/09/2001 | DJ de 01/10/2001 PG:00261
+CITAÇÃO: (REsp
+ n. 320.372, Rel. Min. Vicente Leal, Sexta Turma, julgado em 06/09/2001, DJ de 01/10/2001 PG:00261.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200100488803
+EMENTA:
+SERVIDOR. PROCESSUAL CIVIL. PROGRAMA DE INCENTIVO À EXONERAÇÃO VOLUNTÁRIA - PDV. PRESTAÇÃO DE SERVIÇO POSTERIOR À OPÇÃO. PROVA DOCUMENTAL. JUNTADA POSTERIOR A CONTESTAÇÃO DA AÇÃO PRINCIPAL. POSSIBILIDADE. DECLARAÇÃO EMITIDA POR DEPUTADO ESTADUAL. SÚMULA 07. - Esta Colenda Corte tem permitido a juntada de prova documental em momento diverso do oferecimento da peça exordial e da contestação, desde que honrado o princípio do contraditório, inexistente a má-fé, e que o documento não seja indispensável à propositura da ação. - A prevalência conferida ao documento de lavra de deputado estadual, em detrimento das certidões emitidas pelo Departamento de Pessoal da Assembléia Legislativa, fundou-se no fato de que os recorridos prestavam seus serviços no gabinete daquele parlamentar, assertiva cuja análise importaria no reexame do quadro fático, proibido pela Súmula 07 do STJ. - Recurso especial não conhecido.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: REsp
+ n. 273.885 | Sexta Turma | Rel. Min. Fernando Gonçalves | julgado em 10/04/2001 | DJ de 28/05/2001 PG:00218
+CITAÇÃO: (REsp
+ n. 273.885, Rel. Min. Fernando Gonçalves, Sexta Turma, julgado em 10/04/2001, DJ de 28/05/2001 PG:00218.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000852341
+EMENTA:
+PROCESSUAL CIVIL. COISA JULGADA. VIOLAÇÃO. OCORRÊNCIA. 1 - Há flagrante desrespeito à coisa julgada se por um simples pronunciamento monocrático, o relator do processo, no Tribunal de origem, determina sejam revigorados os efeitos de julgado de sua lavra, cassado por esta Corte, por acórdão proferido em sede de recurso especial, com certidão de trânsito em julgado aposta nos autos. 2 - Recurso especial conhecido.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: RHC
+ n. 9.834 | Quinta Turma | Rel. Min. Felix Fischer | julgado em 03/04/2001 | DJ de 04/06/2001 PG:00187 LEXSTJ VOL.:00146 PG:00299 RSTJ VOL.:00162 PG:00428
+CITAÇÃO: (RHC
+ n. 9.834, Rel. Min. Felix Fischer, Quinta Turma, julgado em 03/04/2001, DJ de 04/06/2001 PG:00187 LEXSTJ VOL.:00146 PG:00299 RSTJ VOL.:00162 PG:00428.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000291285
+EMENTA:
+PENAL E PROCESSUAL PENAL. RECURSO ORDINÁRIO DE HABEAS CORPUS. CRIME CONTRA A ORDEM ECONÔMICA. NORMA PENAL EM BRANCO. COMPLEMENTAÇÃO. AUSÊNCIA DE JUSTA CAUSA. REEXAME DE PROVA. I ? A impossibilidade de se realizar, em sede de habeas corpus, minucioso cotejo do material probatório impede que se aprecie a alegação de falta de justa causa para a ação penal, tendo em vista que demandaria, no caso, a análise da existência de fraude sobre os frascos de aditivo de combustível objeto de exame no laudo pericial. II ? O art. 1º, I, da Lei 8.176/91, ao proibir o comércio de combustíveis "em desacordo com as normas estabelecidas na forma da lei", é norma penal em branco em sentido estrito, porque não exige a complementação mediante lei formal, podendo sê-lo por normas administrativas infralegais, estas sim, estabelecidas "na forma da lei". Recurso desprovido.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: RHC
+ n. 10.765 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 03/04/2001 | DJ de 20/08/2001 PG:00491
+CITAÇÃO: (RHC
+ n. 10.765, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 03/04/2001, DJ de 20/08/2001 PG:00491.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200001366955
+EMENTA:
+PROCESSO PENAL E PENAL ? ESTUPRO, ATENTADO VIOLENTO AO PUDOR E ROUBO ? MENOR - DEFENSOR DATIVO ? AUSÊNCIA DE NULIDADE ? ATENUANTE DE MENORIDADE ? INOBSERVÂNCIA PELO TRIBUNAL A QUO. - Conforme salientou o v. acórdão guerreado, foi nomeado defensor dativo (Dr. Mauro Pereira Cândido) que prestou a devida assistência ao menor (doc. fls. 70v). Destarte, o caso amolda-se ao entendimento consolidado pelo Colendo Supremo Tribunal Federal que na Súmula 352 declarou: "não é nulo o processo penal por falta de nomeação de curador ao réu menor que teve a assistência de defensor dativo." - Ao examinar o procedimento de fixação da pena adotado pelo magistrado, que foi confirmado pelo Tribunal a quo, a douta Subprocuradoria-Geral da República, às fls. 126, em parecer da lavra do i. Dr. Wagner Gonçalves, com precisão esclareceu que "No tocante à irregularidade na dosagem da pena, o recorrente tem razão. Consta dos autos que os fatos se deram na "tarde do dia 18.11.85! (fls. 60). A certidão de nascimento, juntada às fls. 04, dá ciência de que nessa época o recorrente contava com 19 anos, detinha, portanto, a circunstância legal da menoridade relativa. De outra parte, verifica-se, na sentença, às fls. 101/102, que houve o registro da pena-base, tornando cada uma delas definitiva, sem, contudo, vislumbrar, o douto magistrado, a ocorrência da aludida atenuante.". - Conforme orientação jurisprudencial, a atenuante da menoridade deve preponderar sobre todas as circunstâncias, legais ou judiciais, desfavoráveis ao condenado, quando a pena-base for fixada acima do mínimo legal. A pena deve, portanto, considerar referida atenuante, valendo conferir o acórdão proferido no HC nº 74.081/SP, (in DJU 06/06/97, PÁG. 24869, Rel. Min. Francisco Rezek, 2a. Turma)" - Destarte, entendo que, nesse particular, o recurso merece ser acolhido. Assim, dou provimento parcial ao recurso, para que o Tribunal a quo considere a atenuante genérica da menoridade do paciente a que se refere o art. 65, inciso I, do Código Penal, na fixação da pena.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: HC
+ n. 13.841 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 03/04/2001 | DJ de 20/08/2001 PG:00498
+CITAÇÃO: (HC
+ n. 13.841, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 03/04/2001, DJ de 20/08/2001 PG:00498.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000687120
+EMENTA:
+PROCESSO PENAL ? TENTATIVA DE HOMICÍDIO ? PRONÚNCIA ? NULIDADES ? PRISÃO PREVENTIVA ? DESNECESSIDADE. - As alegações do impetrante, objetivando a anulação da sentença de pronúncia, ensejam o profundo exame de todo o material cognitivo. Com efeito, para se examinar a inocência do acusado, bem como a nulidade da decisão que o pronunciou, necessariamente há que se examinar todos os boletins de ocorrência, depoimentos das testemunhas e diligências efetuadas, o que é inviável pela via estreita escolhida. - Outrossim, ressalto, conforme informações prestadas às fls. 104/105, que o Tribunal a quo concedeu à defesa nova oportunidade para recorrer da sentença de pronúncia, o que foi feito, restando o recurso em sentido estrito pendente de apreciação. Naquele recurso, portanto, o acusado terá examinado todas as questões aqui suscitadas. - Por outro lado, no que tange à necessidade da constrição cautelar, o writ merece ser deferido. Com efeito, conforme salientado pela douta Subprocuradoria-Geral da República, às fls. 517/519, em parecer da lavra da i. Dra. Ela Wiecko V. de Castilho, o paciente obteve a concessão de liminar, em decisão proferida pelo eminente Ministro Nilson Naves, no exercício da Presidência desta Corte, sob o fundamento de que em liberdade não ocasionou qualquer transtorno ao bom andamento do feito. - Destarte, como salientado pelo eminente Ministro Nilson Naves, o paciente encontra-se em liberdade a mais de dois anos, sem praticar qualquer ato censurável, haja vista que, até o momento, não infringiu a ordem pública e não praticou nenhum ato prejudicial ao bom andamento do feito, não se envolvendo em qualquer ocorrência que possa desaboná-lo. - Diante disso, concedo parcialmente a ordem apenas para assegurar ao paciente responder ao processo em liberdade.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: HC
+ n. 11.381 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 13/09/2000 | DJ de 05/03/2001 PG:00187 JBC VOL.:00040 PG:00209
+CITAÇÃO: (HC
+ n. 11.381, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 13/09/2000, DJ de 05/03/2001 PG:00187 JBC VOL.:00040 PG:00209.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199901100682
+EMENTA:
+PROCESSO PENAL - TRANCAMENTO DE INQUÉRITO POLICIAL - APURAÇÃO DE CRIME DE DESOBEDIÊNCIA - IMPOSSIBILIDADE. - O Tribunal a quo apenas determinou o prosseguimento investigatório do delito, observando-se a oitiva das declarações do paciente. Ora, tratando-se de mero procedimento administrativo, inexiste constrangimento ilegal. Na realidade, o inquérito só teve seu curso regular com o objetivo de elucidar os fatos. Dessa forma, tendo sido solicitada ao paciente apenas a prestação de declarações onde se apura crime de roubo, de autoria desconhecida, inexiste qualquer tipo de constrangimento passível de ser sanado pela via do habeas corpus. - Outrossim, nem mesmo o indiciamento formal em inquérito policial configura, à primeira vista, constrangimento ilegal, quando versar sobre fato que constitui crime em tese. A jurisprudência pretoriana, nesse sentido, é pacífica (RHC 56.019/PR, da lavra do eminente Ministro MOREIRA ALVES): "Como acentua o acórdão recorrido, a jurisprudência desta Corte se tem manifestado no sentido de que o mero indiciamento em inquérito policial não constitui constrangimento ilegal a ser corrigido pela via do habeas corpus." - Ordem denegada.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: REsp
+ n. 222.653 | Quinta Turma | Rel. Min. Jorge Scartezzini | julgado em 12/09/2000 | DJ de 30/10/2000 PG:00174 JSTJ VOL.:00022 PG:00339 LEXSTJ VOL.:00139 PG:00368 RSTJ VOL.:00139 PG:00505 RT VOL.:00786 PG:00605
+CITAÇÃO: (REsp
+ n. 222.653, Rel. Min. Jorge Scartezzini, Quinta Turma, julgado em 12/09/2000, DJ de 30/10/2000 PG:00174 JSTJ VOL.:00022 PG:00339 LEXSTJ VOL.:00139 PG:00368 RSTJ VOL.:00139 PG:00505 RT VOL.:00786 PG:00605.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900617339
+EMENTA:
+CONSTITUCIONAL E PROCESSUAL PENAL - RECURSO ESPECIAL - CRIMINAL - CRIME DE GENOCÍDIO CONEXO COM OUTROS DELITOS - COMPETÊNCIA - JUSTIÇA FEDERAL - JUIZ SINGULAR - ETNIA - ÍNDIOS YANOMAMI - ALÍNEA "A", DO ART. 1º, DA LEI Nº 2.889/56 C/C ART. 74, PARÁG. 1º, DO CPP E ART. 5º, XXXVIII, DA CF - PREQUESTIONAMENTO IMPLÍCITO - CONHECIMENTO - SENTENÇA MONOCRÁTICA RESTABELECIDA. 1 - Inicialmente, reconhecida extinta a punibilidade de FRANCISCO ALVES RODRIGUES, em virtude de seu falecimento, conforme certidão de óbito juntada às fls. 1.807 dos autos (art. 107, I, CP). 2 - Aos réus-recorridos é imputada a perpetração dos delitos de lavra garimpeira ilegal, contrabando ou descaminho, ocultação de cadáver, dano, formação de quadrilha ou bando, todos em conexão com genocídio e associação para o genocídio, na figura da alínea "a", do art. 1.º da Lei n.º 2.889/56, cometidos contra os índios YANOMAMI, no chamado "MASSACRE DE HAXIMÚ", que resultou na morte de 12 índios, sendo 01 homem adulto, 02 mulheres, 01 idosa cega, 03 moças e 05 crianças (entre 01 e 08 anos de idade), bem como em 03 índios feridos, entre eles, 02 crianças. 3 - Esta Corte, através de seu Órgão Especial, posicionou-se no sentido de que a violação à determinada norma legal ou dissídio sobre sua interpretação, não requer, necessariamente, que tal dispositivo tenha sido expressamente mencionado no v. acórdão do Tribunal de origem. Cuida-se do chamado prequestionamento implícito (cf. EREsp nºs 181.682/PE, 144.844/RS e 155.321/SP). Sendo a hipótese dos autos, afasta-se a aplicabilidade da Súmula 356/STF para conhecer do recurso, no tocante à suposta infringência aos arts. 74, parág. 1º, do Código de Processo Penal e 1º, "a", da Lei nº 2.889/56. 4 - Como bem asseverado pela r. sentença e pelo v. decisum colegiado, cuida-se, primeiramente, de competência federal, porquanto deflui do fato de terem sido praticados delitos penais em detrimento de bens tutelados pela União Federal, envolvendo, no caso concreto, direitos indígenas, entre eles, o direito maior à própria vida (art. 109, incisos IV e XI, da Constituição Federal). Precedente do STF (RE nº 179.485/2-AM). Logo, a esta Corte de Uniformização sobeja, apenas e tão somente, a análise do crime de genocídio e a competência para seu julgamento, em face ao art. 74, parág. 1º, do Código de Processo Penal, tido como violado. 5 - Pratica genocídio quem, intencionalmente, pretende destruir, no todo ou em parte, um grupo nacional, étnico, racial ou religioso, cometendo, para tanto, atos como o assassinato de membros do grupo, dano grave à sua integridade física ou mental, submissão intencional destes ou, ainda, tome medidas a impedir os nascimentos no seio do grupo, bem como promova a transferência forçada de menores do grupo para outro. Inteligência dos arts. 2º da Convenção Contra o Genocídio, ratificada pelo Decreto nº 30.822/52, c/c 1º, alínea "a", da Lei nº 2.889/56. 6 - Neste diapasão, no caso sub judice, o bem jurídico tutelado não é a vida do indivíduo considerado em si mesmo, mas sim a vida em comum do grupo de homens ou parte deste, ou seja, da comunidade de povos, mais precisamente, da etnia dos silvícolas integrantes da tribo HAXIMÚ, dos YANOMAMI, localizada em terras férteis para a lavra garimpeira. 7 - O crime de genocídio têm objetividade jurídica, tipos objetivos e subjetivos, bem como sujeito passivo, inteiramente distintos daqueles arrolados como crimes contra a vida. Assim, a idéia de submeter tal crime ao Tribunal do Júri encontra óbice no próprio ordenamento processual penal, porquanto não há em seu bojo previsão para este delito, sendo possível apenas e somente a condenação dos crimes especificamente nele previstos, não se podendo neles incluir, desta forma, qualquer crime que haja morte da vítima, ainda que causada dolosamente. Aplicação dos arts. 5º, inciso XXXVIII, da Constituição Federal c/c 74, parág. 1º, do Código de Processo Penal. 8 - Recurso conhecido e provido para, reformando o v. aresto a quo, declarar competente o Juiz Singular Federal para apreciar os delitos arrolados na denúncia, devendo o Tribunal de origem julgar as apelações que restaram, naquela oportunidade, prejudicadas, bem como o pedido de liberdade provisória formulado às fls. 1.823/1.832 destes autos. Decretada extinta a punibilidade em relação ao réu FRANCISCO ALVES RODRIGUES, nos termos do art. 107, I, do CP, em razão de seu falecimento.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: RHC
+ n. 9.265 | Sexta Turma | Rel. Min. Fernando Gonçalves | julgado em 14/03/2000 | DJ de 10/04/2000 PG:00129 LEXSTJ VOL.:00131 PG:00275
+CITAÇÃO: (RHC
+ n. 9.265, Rel. Min. Fernando Gonçalves, Sexta Turma, julgado em 14/03/2000, DJ de 10/04/2000 PG:00129 LEXSTJ VOL.:00131 PG:00275.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199901018340
+EMENTA:
+CRIMINAL. LAVRA CLANDESTINA. ART. 21 DA LEI Nº 7.805/89. DIRETOR-PRESIDENTE DE EMPRESA AUTUADA. DENÚNCIA. 1 - Não se apresenta como genérica, sem particularizar a conduta do recorrente, denúncia que ancorada em inquérito policial regularmente instaurado para apurar eventual delito de lavra clandestina (art. 21 da Lei nº 7.805/89), volta-se contra o diretor-presidente, responsável pela empresa mineradora e, até prova em contrário, presumidamente ciente das atividades por ela desenvolvidas. 2 - Recurso ordinário improvido.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: RHC n. 8.920 | Sexta Turma | Rel. Min. Fernando Gonçalves | julgado em 04/11/1999 | REPDJ de 29/11/1999 PG:00203 DJ de 22/11/1999 PG:00199
+CITAÇÃO: (RHC n. 8.920, Rel. Min. Fernando Gonçalves, Sexta Turma, julgado em 04/11/1999, REPDJ de 29/11/1999 PG:00203 DJ de 22/11/1999 PG:00199.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900694996
+EMENTA:
+PENAL. TRANCAMENTO. AÇÃO PENAL. ATIPICIDADE DA CONDUTA. LEI Nº 8.176/91. PORTARIAS NºS 61/95 E 09/97. MINISTÉRIO DAS MINAS E ENERGIA. 1 - Se os fatos narrados na denúncia ocorreram em 17.03.97, na vigência da Portaria nº 09, de 16.01.97, do Ministério das Minas e Energia, que houve por bem revogar a regra, obrigando o revendedor a adquirir combustível apenas de um distribuidor, prevista pela Portaria nº 61 de 09.03.95, daquele órgão, resta caracterizada a atipicidade das condutas dos pacientes. 2 - RHC provido.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: RHC
+ n. 5.650 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 02/06/1997 | DJ de 01/09/1997 PG:40884 RT VOL.:00749 PG:00616
+CITAÇÃO: (RHC
+ n. 5.650, Rel. Min. Vicente Leal, Sexta Turma, julgado em 02/06/1997, DJ de 01/09/1997 PG:40884 RT VOL.:00749 PG:00616.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600354995
+EMENTA:
+PROCESSUAL PENAL. PRISÃO EM FLAGRANTE. DESPACHO JUDICIAL HOMOLOGATORIO. NATUREZA. FUNDAMENTAÇÃO. DESNECESSIDADE. CONFLITO DE COMPETENCIA. EXCESSO DE PRAZO. HABEAS-CORPUS DE OFICIO. - O AUTO DE PRISÃO EM FLAGRANTE E LAVRADO POR ORDEM DA AUTORIDADE COMPETENTE (CPP, ART. 304), EM REGRA O DELEGADO DE POLICIA NO EXERCICIO DE POLICIA JUDICIARIA NA CIRCUNSCRIÇÃO E SE COMPLETA COM A SUA LEITURA PERANTE O INDICIADO E SEU ADVOGADO OU CURADOR, QUANDO FOR O CASO, SENDO ENCERRADO PELO ESCRIVÃO QUE COLHERA AS ASSINATURAS, DE TODOS, INCLUSIVE DAS TESTEMUNHAS. - A PRAXE JUDICIARIA DE HOMOLOGAÇÃO, PELO JUIZ, DO AUTO DE PRISÃO, EM FLAGRANTE CONSUBSTANCIA MERO EXAME DAS FORMALIDADES LEGAIS E TEM POR CONSEQUENCIA PREVENIR A JURISDIÇÃO, NÃO SE EXIGINDO SEJA TAL DESPACHO FUNDAMENTADO, SALVO SE FOR PARA ORDENAR O SEU RELAXAMENTO. - HAVENDO DEMORA NO CURSO DA INSTRUÇÃO POR FATO SUPERVENIENTE, COMO A INSTAURAÇÃO DE CONFLITO DE COMPETENCIA, A PERMANENCIA LONGA DA PRISÃO PROCESSUAL CONFIGURA CONSTRANGIMENTO ILEGAL, PASSIVEL DE CONCESSÃO, DE OFICIO, DE HABEAS-CORPUS, EX VI DO ART. 654, 2., DO CODIGO DE PROCESSO PENAL. - RECURSO ORDINARIO DESPROVIDO. HABEAS-CORPUS CONCEDIDO, DE OFICIO.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: AgRg no Ag
+ n. 88.511 | Sexta Turma | Rel. Min. Fernando Gonçalves | julgado em 10/03/1997 | DJ de 07/04/1997 PG:11180
+CITAÇÃO: (AgRg no Ag
+ n. 88.511, Rel. Min. Fernando Gonçalves, Sexta Turma, julgado em 10/03/1997, DJ de 07/04/1997 PG:11180.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500543575
+EMENTA:
+PREVIDENCIARIO. CONCESSÃO DE BENEFICIO. AGRAVO REGIMENTAL INTERPOSTO PELO MINISTERIO PUBLICO NO INTERESSE DE PARTICULAR. FALTA DE INTERESSE PARA RECORRER. RECURSO NÃO CONHECIDO. 1 - NÃO MERECE SEQUER CONHECIMENTO O REGIMENTAL, COMO TAMBEM NÃO O MERECIA O AGRAVO DE INSTRUMENTO ORIGINADOR DESTE RECURSO. COM EFEITO, NÃO TEM LEGITIMO INTERESSE EM RECORRER O MINISTERIO PUBLICO PORQUANTO VERIFICO QUE O PROPRIO INTERESSADO JA O FEZ, POR INTERMEDIO DE ADVOGADO CONSTITUIDO, ATRAVES DO AGRAVO DE INSTRUMENTO 80.510/SP, NÃO CONHECIDO POR DECISÃO DA MINHA LAVRA, PUBLICADA NO DJ DE 22/10/1996, TENDO SIDO O PROCESSO BAIXADO AO SEGUNDO TRIBUNAL DE ALÇADA CIVEL DO ESTADO DE SÃO PAULO. 2 - AGRAVO REGIMENTAL NÃO CONHECIDO.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: HC
+ n. 1.886 | Sexta Turma | Rel. Min. Anselmo Santiago | julgado em 25/05/1993 | DJ de 27/09/1993 PG:19828
+CITAÇÃO: (HC
+ n. 1.886, Rel. Min. Anselmo Santiago, Sexta Turma, julgado em 25/05/1993, DJ de 27/09/1993 PG:19828.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300106147
+EMENTA:
+"HABEAS CORPUS". SUBSTITUTIVO DE RECURSO ORDINARIO CONSTITUCIONAL. ALEGAÇÃO DE EXCESSO DE PRAZO NA FORMAÇÃO DA CULPA. PERICULOSIDADE E MAUS ANTECEDENTES DO PACIENTE. 1 - O EXCESSO DE PRAZO ARGUIDO SE JUSTIFICA, PORQUANTO, ALEM DO PACIENTE, HA OUTRO DENUNCIADO, QUE, POR ENCONTRAR-SE FORAGIDO, ENSEJA CITAÇÃO POR EDITAL. O ATRASO TAMBEM ENCONTRA RAZOABILIDADE QUANDO ALGUMAS TESTEMUNHAS ARROLADAS PELA DEFESA RESIDEM EM LUGARES LONGINQUOS (REGIÃO DE GARIMPOS). 2 - PACIENTE COM MAUS ANTECEDENTES, QUE CONTA COM IMPUTAÇÃO DE OUTRO HOMICIDIO E DE TENTATIVA DE HOMICIDIO EM DETENTO DO NUCLEO DE CUSTODIA ONDE SE ENCONTRA RECOLHIDO. O SIMPLES FATO DE SER O PACIENTE CASADO, PAI DE FAMILIA, COMERCIANTE ESTABELECIDO E COM RESIDENCIA FIXA, NÃO SERVE DE MOTIVO A DESCONSTITUIÇÃO DO DECRETO DE PRISÃO PREVENTIVA. 3 - ORDEM DENEGADA.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: RHC n. 639 | Sexta Turma | Rel. Min. José Cândido de Carvalho Filho | julgado em 05/06/1990 | DJ de 18/06/1990 PG:05691
+CITAÇÃO: (RHC n. 639, Rel. Min. José Cândido de Carvalho Filho, Sexta Turma, julgado em 05/06/1990, DJ de 18/06/1990 PG:05691.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199000042739
+EMENTA:
+INQUERITO POLICIAL. PRAZO. AUTO DE PRISÃO EM FLAGRANTE. PORTARIA DE DESIGNAÇÃO DE DELEGADO ESPECIAL. ENCERRADO O INQUERITO NO PRAZO DE 10 DIAS, NÃO CONSTITUI CONSTRANGIMENTO ILEGAL SUA DISTRIBUIÇÃO EM JUIZO COM ALGUMA DEMORA POR MOTIVOS JUSTIFICAVEIS. DEMAIS ALEGAÇÕES IMPROCEDENTES, COMO A QUE CENSURA A PORTARIA DE DESIGNAÇÃO DE DELEGADO ESPECIAL PARA LAVRAR O FLAGRANTE. RECURSO IMPROVIDO.

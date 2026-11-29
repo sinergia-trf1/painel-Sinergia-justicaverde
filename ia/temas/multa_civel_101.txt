@@ -1,0 +1,239 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Auto de infração, multa e execução fiscal ambiental (matéria cível)
+ARQUIVO 101 DE 101 · julgados de 20/04/1993 a 27/04/1999
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: REsp n. 201.810 | Primeira Turma | Rel. Min. José Delgado | julgado em 27/04/1999 | DJ de 21/06/1999 PG:00091
+CITAÇÃO: (REsp n. 201.810, Rel. Min. José Delgado, Primeira Turma, julgado em 27/04/1999, DJ de 21/06/1999 PG:00091.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900063570
+EMENTA:
+EXECUÇÃO FISCAL. EMBARGOS DO DEVEDOR. REDUÇÃO DE MULTA MORATÓRIA PARA 20%. LEI Nº 9.399/96. ALCANCE DE FATOS PRETÉRITOS POR SER MAIS FAVORÁVEL AO CONTRIBUINTE (ART. 106, II, "C", DO CTN). CERTEZA E LIQUIDEZ DO TÍTULO EXECUTIVO. 1. Só pode considerar-se encerrado, definitivamente, processo de Execução Fiscal após a arrematação, adjudicação e remição, de maneira que é possível a aplicação retroativa de lei mais benéfica ao contribuinte, para fins de redução de multa moratória decorrente de pagamento de ICMS efetuado com atraso. 2. A incidência da multa moratória no patamar de 30% (trinta por cento) do valor do débito corrigido tinha como fundamento a Lei Paulista nº 6.374/89, em seus arts. 87 e 98, advinda da inadimplência e inscrição do débito tributário. Apesar do seu caráter de pena, nos termos do art. 161, do CTN, não está sujeito à lavratura de especificado auto de infração, o qual ensejaria um procedimento administrativo, sendo, conseqüentemente, inaplicáveis ao caso concreto as disposições constitucionais que amparam a garantia da prévia e ampla defesa, exatamente pela inexigibilidade desse processo administrativo. 3. Com o advento da Lei nº 9.399, de 21/11/96, alcançando fatos pretéritos por ser mais favorável ao contribuinte (art. 106, II, "c", do CTN), a qual deu nova redação ao art. 87, da Lei nº 6.374/89, há de se reduzir a multa moratória para "20% (vinte por cento) sobre o valor do imposto corrigido monetariamente", não perdendo, contudo, o título executivo, os caracteres de liquidez e certeza. 4. Precedentes desta Corte Superior. 5. Recurso Especial conhecido e provido.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp
+ n. 120.052 | Segunda Turma | Rel. Min. Aldir Passarinho Junior | julgado em 27/04/1999 | DJ de 28/06/1999 PG:00078
+CITAÇÃO: (REsp
+ n. 120.052, Rel. Min. Aldir Passarinho Junior, Segunda Turma, julgado em 27/04/1999, DJ de 28/06/1999 PG:00078.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700111199
+EMENTA:
+TRIBUTÁRIO E PROCESSUAL CIVIL. MULTA CALCADA NA PORTARIA N. 440/89 DO IBAMA. INVALIDADE DA NORMA. QUESTÃO DECIDIDA À LUZ DA LEGISLAÇÃO CITADA NO AUTO DE INFRAÇÃO. PROVOCAÇÃO DE DISCUSSÃO DIVERSA (DECRETO-LEI N. 289/67). REJEIÇÃO PELO ACORDÃO REGIONAL. OMISSÃO NÃO ATACADA NO RECURSO ESPECIAL. PRECLUSÃO. PREQUESTIONAMENTO. AUSÊNCIA. SÚMULA N. 211-STJ. I. Havendo o acórdão regional expressamente deixado de examinar a controvérsia à luz de disposições do Decreto-lei n. 289/67, por entender que a matéria deveria ser examinada sob o enfoque da legislação que dera origem à autuação fiscal e à Portaria que previa a infração administrativa, competia ao recorrente reclamar a nulidade da decisão, por violação ao art. 535, II, do CPC. Não o fazendo, tornou-se preclusa a questão, atraindo a aplicação da Súmula n. 211 do STJ a obstar o conhecimento do recurso especial. II. Recurso especial não conhecido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp n. 168.929 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 04/03/1999 | DJ de 12/04/1999 PG:00103
+CITAÇÃO: (REsp n. 168.929, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 04/03/1999, DJ de 12/04/1999 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800220895
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO INDENIZATÓRIA. RESSARCIMENTO PELA LIMITAÇÃO DO USO E GOZO DA PROPRIEDADE POR DECRETO DO EXECUTIVO. RECURSOS ESPECIAIS IMPROVIDOS. A jurisprudência que se consolidou, na Corte, é no sentido de que, no âmbito do especial, só se apreciam questões jurídicas decididas nas instâncias inferiores. Somente questões constitutivas do objeto da apelação, na hipótese de omissão do Tribunal "a quo", podem ser objeto de prequestionamento pela via dos embargos declaratórios. O acórdão que, em ação ressarcitória e com base na prova pericial, fixa, com clareza e precisão, o "quantum" indenizatório, não pode ser acoimado de desfundamentado, embora sucinto em sua argumentação. Havendo restrição de uso da propriedade, em decorrência de ato de autoridade (entidade de direito público), subsiste o direito à indenização, dês que, a regra insita no art. 2º do Código Florestal não pode se erigir em confisco (REsps. nºs 39.842 e 47.015). "In casu", afigura-se desnecessário, e até danoso para as partes, a devolução do processo ao Tribunal para apreciação da matéria sobre a qual quedou-se omisso, em face do princípio da economia processual, eis que esta Corte assentou que, em se tratando de lei ou decreto limitativo de uso e gozo da propriedade, os juros compensatórios devem incidir a partir desses instrumentos legislativos, ainda que inexista, formalmente, o apossamento administrativo. Por outro lado, a aquisição, por terceiro, do imóvel, após o decreto expropriatório, não descaracteriza a feição de desapropriação indireta, sendo devida a indenização. Recursos especiais desprovidos. Decisão unânime.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: EDcl no REsp
+ n. 161.433 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 18/02/1999 | DJ de 06/09/1999 PG:00072
+CITAÇÃO: (EDcl no REsp
+ n. 161.433, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 18/02/1999, DJ de 06/09/1999 PG:00072.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700938859
+EMENTA:
+DIREITO AMBIENTAL. QUEIMADAS. PLANTAÇÃO DE CANA-DE-AÇÚCAR. Acórdão que, à base do artigo 27 da Lei nº 4.771, de 1965, proibiu o emprego do fogo em plantações de cana-de-açúcar para facilitar a colheita. Superveniência do Decreto nº 2.661, de 1998, que, regulamentando a aludida norma legal, previu a eliminação gradativa desse método. Falta de prequestionamento. Embargos de declaração rejeitados.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: EDcl no AgRg no Ag
+ n. 125.746 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 22/10/1998 | DJ de 07/12/1998 PG:00068 JSTJ VOL.:00002 PG:00227
+CITAÇÃO: (EDcl no AgRg no Ag
+ n. 125.746, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 22/10/1998, DJ de 07/12/1998 PG:00068 JSTJ VOL.:00002 PG:00227.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600633169
+EMENTA:
+PROCESSUAL CIVIL. DECISÃO SINGULAR PROFERIDA POR MAGISTRADO DE TRIBUNAL. RECURSO CABÍVEL: AGRAVO INTERNO, ANTERIORMENTE DENOMINADO AGRAVO REGIMENTAL: EMBARGOS DE DECLARAÇÃO REJEITADOS. I - As decisões singulares proferidas por magistrados de tribunal podem ser atacadas via agravo interno, antigamente denominado agravo "regimental". Exceção à mencionada regra é a decisão proferida por presidente de tribunal, negando seguimento a recurso endereçado a Corte Superior. Inteligência dos arts. 532, 545 e 557, § único, do CPC, bem como do art. 39 da Lei n. 8038/90, também aplicável, por analogia, aos tribunais de segundo grau. Precedente da lavra deste relator: RMS n. 7823/RS. II - só cabe agravo de instrumento para o STJ nas hipóteses dos arts. 539, § único, e 544 do CPC. III - Tendo sido o acórdão embargado proferido em conformidade com a legislação da jurisprudência e da doutrina que trata da matéria, não há como acolher embargos declaratórios com intuito infringente. IV - Embargos de declaração rejeitados.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: EDcl no REsp
+ n. 717 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 09/10/1998 | DJ de 16/11/1998 PG:00035
+CITAÇÃO: (EDcl no REsp
+ n. 717, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 09/10/1998, DJ de 16/11/1998 PG:00035.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=198900099973
+EMENTA:
+PROCESSUAL CIVIL. MINISTÉRIO PÚBLICO. PRAZO RECURSAL. CONTAGEM: DA INTIMAÇÃO PESSOAL. PRECEDENTES DO STJ. EMBARGOS NÃO CONHECIDOS. I - Intimado, pessoalmente, o representante do Ministério Público, o prazo recursal começa a correr no primeiro dia útil subsequente. II - Inteligência dos arts. 184 "caput" e § 2º, 236, § 2º, 240 e 506, "caput", do CPC. III - Precedentes da lavra deste relator: MS n. 4822/DF e REsp n. 151627/RN. IV - Recurso de embargos declaratórios não conhecido, por ser intempestivo.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: REsp n. 162.457 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 09/10/1998 | DJ de 01/02/1999 PG:00151
+CITAÇÃO: (REsp n. 162.457, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 09/10/1998, DJ de 01/02/1999 PG:00151.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800057978
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL. AÇÃO EXPROPRIATÓRIA MOVIDA POR ESTADO-MEMBRO. INTERVENÇÃO DO MINISTÉRIO PÚBLICO: DESNECESSIDADE. OFENSA À COISA JULGADA E AO INSTITUTO DA PRECLUSÃO: NÃO-OCORRÊNCIA. RECURSO NÃO CONHECIDO. I - Nas ações expropriatórias - também denominadas ações de desapropriação direta - ajuizadas por Estado-membro com fulcro no Decreto-lei nº 3.365/41, não é necessária a intervenção do Ministério Público. Precedente da lavra deste relator: REsp nº 130.420/PR. II - Não há que se falar em preclusão nem em coisa julgada, se o acórdão tido como desrespeitado não decidiu o ponto posteriormente solucionado pelo juiz de primeiro grau quando da prolação da sentença na ação incidental de embargos à execução. III - Recurso especial não conhecido.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp n. 167.493 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 08/10/1998 | DJ de 01/02/1999 PG:00155
+CITAÇÃO: (REsp n. 167.493, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 08/10/1998, DJ de 01/02/1999 PG:00155.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800185950
+EMENTA:
+CIVIL E PROCESSUAL CIVIL. EXECUÇÃO FISCAL. PENHORA EFETUADA SOBRE TELEVISÃO, ESTANTE E ESCRIVANINHA QUE GUARNECEM A MORADIA DO SÓCIO DA EMPRESA DEVEDORA: IMPOSSIBILIDADE, TENDO EM VISTA O DISPOSTO NO PARÁGRAFO ÚNICO DO ART. 1º DA LEI Nº 8.009/90. PRECEDENTES. RECURSO CONHECIDO, MAS IMPROVIDO. I - Deve-se desconstituir penhora efetuada sobre televisão, estante e escrivaninha que guarnecem a moradia do sócio da empresa devedora, pois tais bens móveis são impenhoráveis por força do parágrafo único do art. 1º da Lei nº 8.009/90. II - Precedentes da lavra deste relator: REsp nº 109.443/SP, REsp nº 111.142/SP, REsp nº 129.951/SP - AgRg e REsp n° 146.472/RS. III - Recurso especial conhecido, mas improvido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp
+ n. 153.884 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 06/10/1998 | DJ de 22/02/1999 PG:00093
+CITAÇÃO: (REsp
+ n. 153.884, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 06/10/1998, DJ de 22/02/1999 PG:00093.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700791025
+EMENTA:
+PROCESSUAL CIVIL. RECURSO ESPECIAL. PREQUESTIONAMENTO. QUESTÃO SURGIDA NO JULGAMENTO DO ACÓRDÃO. REJEIÇÃO DE EMBARGOS DECLARATÓRIOS UTILIZADOS COM O FIM DE PREQUESTIONAR A MATÉRIA CONTROVERTIDA AINDA NO SEGUNDO GRAU. IMPRESCINDIBILIDADE, EM FACE DA JURISPRUDÊNCIA DO STJ E DO STF (SÚMULAS NºS 282 E 356). I - A parte-recorrente faz jus à prestação em sua totalidade, ou seja, tem direito a ver todos os seus argumentos autônomos e independentes apreciados pelo tribunal. II - Precedentes da lavra deste relator: REsp 133.169/SP e RMS 1.311/rj - EDcl. III - recurso especial conhecido e provido, cassando-se o acórdão proferido quando do julgamento dos embargos declaratórios.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: RMS
+ n. 8.766 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 06/10/1998 | DJ de 17/05/1999 PG:00150 RSTJ VOL.:00121 PG:00160
+CITAÇÃO: (RMS
+ n. 8.766, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 06/10/1998, DJ de 17/05/1999 PG:00150 RSTJ VOL.:00121 PG:00160.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700541053
+EMENTA:
+ADMINISTRATIVO. RECURSO ORDINÁRIO. MANDADO DE SEGURANÇA. EDIFICAÇÃO LITORÂNEA. MUNICÍPIO DE GUARATUBA. EMBARGO PELO ESTADO. LEGALIDADE. USO DO SOLO URBANO. INTERESSE DA COLETIVIDADE. LEI E DECRETO PARANAENSE 7.389/80 E 4.605/84. O uso do solo urbano submete-se aos princípios gerais disciplinadores da função social da propriedade, evidenciando a defesa do meio ambiente e do bem estar comum da sociedade. Consoante preceito constitucional, a União, os Estados e os Municípios têm competência concorrente para legislar sobre o estabelecimento das limitações urbanísticas no que diz respeito às restrições do uso da propriedade em benefício do interesse coletivo, em defesa do meio ambiente para preservação da saúde pública e, até, do lazer. A Lei 7.389/80 e o Decreto 4.605/84 do Estado do Paraná não foram revogados pelo art. 52 do ADCT Estadual, nem interferem na autonomia do Município de Guaratuba, devido à mencionada competência legislativa concorrente. Recurso ordinário conhecido, porém, improvido.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: REsp n. 122.344 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 01/09/1998 | DJ de 05/10/1998 PG:00018
+CITAÇÃO: (REsp n. 122.344, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 01/09/1998, DJ de 05/10/1998 PG:00018.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700160394
+EMENTA:
+I - ADMINISTRATIVO - PREFEITO - CASSAÇÃO DE MANDATO PRAZO DE CONCLUSÃO DO PROCEDIMENTO (DL 201/67 - ART. 5º, VII) - SESSÃO DE JULGAMENTO INICIADA NO ÚLTIMO DIA E CONCLUÍDA APÓS O PRAZO. II - PROCESSUAL - EMBARGOS DECLARATÓRIOS - LIMITES - VOTO PROFERIDO NO JULGAMENTO DA APELAÇÃO - ALTERAÇÃO DOS FUNDAMENTOS - IMPOSSIBILIDADE. III - PROCESSUAL - NULIDADE - NÃO PRONUNCIAMENTO (CPC - ART. 249, § 2º). I - O processo de cassação de mandato municipal extingue-se, sem julgamento do mérito, se não estiver concluído em noventa dias (DL 201/67, Art. 5º, VI). A circunstância de a sessão de julgamento haver-se iniciado no nonagésimo dia, prolongando-se até o nonagésimo primeiro, não evita a extinção do processo. II - É nulo o Acórdão em que um dos integrantes do tribunal, aproveitando-se de embargos declaratórios, interpostos para esclarecimento de fatos, altera os fundamentos de voto emitido em julgamento já encerrado (CPC - Arts. 463 e 535). III - Se puder decidir o mérito em favor da parte vitimada pelo ato processual teratológico, o juiz não deve proclamar a nulidade (CPC Art. 249, § 2º).
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 15/06/1998 | DJ de 08/09/1998 PG:00029
+CITAÇÃO: (EDcl no REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 15/06/1998, DJ de 08/09/1998 PG:00029.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+DANO AO MEIO AMBIENTE - REFLORESTAMENTO - PODER PÚBLICO - LEI Nº 4.771/65. O artigo 18, "caput" da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar a sua propriedade, podendo o Poder Público fazê-lo, não tendo havido comprovação do nexo causal entre a conduta da recorrida e o dano ambiental. Embargos rejeitados.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: AgRg nos EREsp
+ n. 111.142 | Primeira Seção | Rel. Min. José Delgado | julgado em 11/02/1998 | DJ de 01/06/1998 PG:00026
+CITAÇÃO: (AgRg nos EREsp
+ n. 111.142, Rel. Min. José Delgado, Primeira Seção, julgado em 11/02/1998, DJ de 01/06/1998 PG:00026.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700369455
+EMENTA:
+PROCESSUAL CIVIL. EMBARGOS DE DIVERGENCIA. NÃO SEGUIMENTO. MATERIA SEM CONTROVERSIA. TELEVISÃO. BEM DE FAMILIA. 1. NÃO HA DE SE EMPRESTAR CURSO A EMBARGOS DE DIVERGENCIA QUANDO A MATERIA JURIDICA ABORDADA ESTA PACIFICADA NO CICLO AMBIENTAL DA JURISPRUDENCIA DO SUPERIOR TRIBUNAL DE JUSTIÇA. 2. A TELEVISÃO QUE GUARNECE A CASA DO EXECUTADO E INSTRUMENTO DE LAZER, PORTANTO, BEM DE FAMILIA. IMPENHORABILIDADE. JURISPRUDENCIA PACIFICA. 3. AGRAVO REGIMENTAL IMPROVIDO.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: EREsp
+ n. 92.725 | Primeira Seção | Rel. Min. Garcia Vieira | julgado em 16/12/1997 | DJ de 21/09/1998 PG:00046
+CITAÇÃO: (EREsp
+ n. 92.725, Rel. Min. Garcia Vieira, Primeira Seção, julgado em 16/12/1997, DJ de 21/09/1998 PG:00046.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700574890
+EMENTA:
+EMBARGOS DE DIVERGÊNCIA - DIVERGÊNCIA NÃO CARACTERIZADA. Não existe divergência com os acórdãos apontados paradigmas. Em nenhum deles entendeu-se deveria ser incluído na indenização o valor da reserva florestal, por já ter sido incluído no valor da terra nua, ou que os acórdãos recorridos teria decidido as questões com base na prova. Embargos não conhecidos.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: REsp
+ n. 153.354 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 01/12/1997 | DJ de 02/02/1998 PG:00103
+CITAÇÃO: (REsp
+ n. 153.354, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 01/12/1997, DJ de 02/02/1998 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700771482
+EMENTA:
+PROCESSUAL CIVIL. APELAÇÃO. ARGUMENTO AUTONOMO E INDEPENDENTE NÃO APRECIADO PELO TRIBUNAL DE SEGUNDO GRAU. EMBARGOS DE DECLARAÇÃO REJEITADOS SEM O SUPRIMENTO DA OMISSÃO. VIOLAÇÃO DO ART. 535 DO CPC: OCORRENCIA. PRECEDENTES DO STJ. RECURSO ESPECIAL PROVIDO. I - A PARTE-RECORRENTE FAZ JUS A PRESTAÇÃO JURISDICIONAL EM SUA TOTALIDADE, OU SEJA, TEM DIREITO A VER TODOS OS SEUS ARGUMENTOS AUTONOMOS E INDEPENDENTES APRECIADOS PELO TRIBUNAL. II - OS EMBARGOS DE DECLARAÇÃO NÃO DEVEM SER TIDOS PELOS MAGISTRADOS COMO CRITICA AO SEU TRABALHO, MAS, SIM, COMO OPORTUNIDADE DE MELHORAR A PRESTAÇÃO JURISDICIONAL. TAL RECURSO TEM COMO ESCOPO O SUPRIMENTO DE OMISSÕES, A ELIMINAÇÃO DE CONTRADIÇÕES, O ACLARAMENTO DE OBSCURIDADES, A SANAÇÃO DE EQUIVOCOS MANIFESTOS, APONTADOS NA DECISÃO EMBARGADA, BEM COMO O PREQUESTIONAMENTO DE QUESTÕES FEDERAIS E A MANIFESTAÇÃO ACERCA DE QUESTÕES DE ORDEM PUBLICA, APRECIAVEIS DE OFICIO. CONSTATADA A OMISSÃO, A CONTRADIÇÃO, A OBSCURIDADE, O ERRO MANIFESTO, A AUSENCIA DO PREQUESTIONAMENTO OU A NÃO-APRECIAÇÃO DE QUESTÃO DE ORDEM PUBLICA, O ORGÃO JULGADOR DEVE PROCEDER A INTEGRAÇÃO, AO ESCLARECIMENTO OU A CORREÇÃO DO DECISUM EMBARGADO, ALTERANDO A CONCLUSÃO DO JULGADO, SE FOR O CASO. III - PRECEDENTES DA LAVRA DESTE RELATOR: RESP 133.169/SP E RMS 1.311/RJ-EDCL. IV - RECURSO ESPECIAL CONHECIDO E PROVIDO, CASSANDO-SE O ACORDÃO PROFERIDO QUANDO DO JULGAMENTO DOS EMBARGOS DECLARATORIOS.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: RMS n. 8.920 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 20/11/1997 | DJ de 16/02/1998 PG:00028
+CITAÇÃO: (RMS n. 8.920, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 20/11/1997, DJ de 16/02/1998 PG:00028.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700640582
+EMENTA:
+PROCESSUAL CIVIL. MANDADO DE SEGURANÇA PREVENTIVO IMPETRADO COM O OBJETIVO DE QUE A AUTORIDADE IMPETRADA SE ABSTIVESSE DE PRATICAR EVENTUAIS MEDIDAS ADMINISTRATIVAS. NÃO CONFIGURADO ATO CONCRETO OU PREPARATORIO, LESIVO DE DIREITO LIQUIDO E CERTO, NEM AMEAÇA DA PRATICA DE ATO ABUSIVO DA AUTORIDADE COATORA. INCABIMENTO. I- NO MANDADO DE SEGURANÇA, MESMO QUANDO IMPETRADO PREVENTIVAMENTE, NÃO BASTA A SUPOSIÇÃO DA EXISTENCIA DE RISCO DE LESÃO A DIREITO LIQUIDO E CERTO, COM BASE APENAS NO JULGAMENTO SUBJETIVO DO IMPETRANTE. IMPÕE-SE QUE A AMEAÇA A ESSE DIREITO SE CARACTERIZE POR ATOS CONCRETOS OU PREPARATORIOS DE PARTE DA AUTORIDADE IMPETRADA, OU AO MENOS INDICIOS DE QUE A AÇÃO OU OMISSÃO VIRA A ATINGIR O PATRIMONIO JURIDICO DA PARTE. II- NÃO EXISTINDO ATO CONCRETO, OU PREPARATORIO, QUE CONFIGURE LESÃO A DIREITO LIQUIDO E CERTO, NEM AMEAÇA EVIDENTE DE ATO ABUSIVO PRATICADO PELA AUTORIDADE COATORA, DESCABE, IN CASU, CONCESSÃO DA SEGURANÇA, PARA QUE SE OBTENHA A AUTORIDADE FAZENDARIA DE ADOTAR QUALQUER MEDIDA ADMINISTRATIVA, RELACIONADA COM A EXIGENCIA DE RECOLHIMENTO DO ICMS NA OPERAÇÃO DE TRANSPORTE DE MADEIRA, A EXEMPLO DO AUTO DE INFRAÇÃO, MULTA, APREENSÃO OU RETENÇÃO DE MERCADORIA. III- RECURSO A QUE SE NEGA PROVIMENTO. DECISÃO UNANIME.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: REsp n. 35.666 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 30/10/1996 | DJ de 18/11/1996 PG:44861 LEXSTJ VOL.:00092 PG:00107
+CITAÇÃO: (REsp n. 35.666, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 30/10/1996, DJ de 18/11/1996 PG:44861 LEXSTJ VOL.:00092 PG:00107.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300156578
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO ANULATORIA DE AUTO DE INFRAÇÃO, LAVRADO EM DECORRENCIA DE POLUIÇÃO AMBIENTAL. DEPARTAMENTO DE AGUAS E ENERGIA ELETRICA - DAEE. PARTICIPAÇÃO NO FEITO COMO LITISCONSORTE. I - SE A DECISÃO A SER PROFERIDA NA AÇÃO ANULATORIA IRA REFLETIR NA ESFERA JURIDICA DO DAEE, RETIRANDO-LHE QUANTIAS QUE "EX VI LEGIS" LHE PERTENCEM, IMPÕE-SE A SUA CITAÇÃO PARA INTEGRAR A LIDE NA QUALIDADE DE LITISCONSORTE NECESSARIO. CPC, ARTS. 47 E 808, I. II - RECURSO ESPECIAL CONHECIDO E PROVIDO.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: REsp n. 71.346 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 21/10/1996 | DJ de 25/11/1996 PG:46147
+CITAÇÃO: (REsp n. 71.346, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 21/10/1996, DJ de 25/11/1996 PG:46147.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500382989
+EMENTA:
+PROCESSUAL CIVIL. ADMINISTRATIVO. DESAPROPRIAÇÃO. PARQUE ESTADUAL. MATA DE PRESERVAÇÃO PERMANENTE. LIMITAÇÕES ADMINISTRATIVAS. RECURSO ESPECIAL (PREQUESTIONAMENTO E DIVERGENCIA JURISPRUDENCIAL). CPC, ARTS. 165 E 458 - DECRETO ESTADUAL 10.251/1977. SUM. 7, SUM. 12, SUM. 69, SUM. 70, SUM. 83 E SUM. 114/STJ. 1. DESAJUSTADOS OS EMBARGOS DECLARATORIOS A COMPLEMENTAÇÃO PEDIDA, PARA A CONCLUSÃO DO JULGADO DA INSTANCIA ORDINARIA, ORDENAVA-SE ARGUIÇÃO DE OFENSA AO ART. 535, I E II, CPC. IMPRESCINDIVEL A APRECIAÇÃO PELO COLEGIADO DO SEGUNDO GRAU EM RELAÇÃO A FALTA, OU NÃO SE CONHECE DA MATERIA DE FUNDO QUESTIONADA POR AUSENCIA DE PREQUESTIONAMENTO. NO CASO, NA VIA ESPECIAL, NADA FOI ARGUIDO QUANTO A CONTRARIEDADE OU NEGATIVA DE VIGENCIA AO REFERIDO ART. 535. PRECEDENTES JURISPRUDENCIAIS. 2. CONSIDERADOS A CAUSA DE PEDIR, O PEDIDO E CONTEUDO DOS JULGADOS, DESFIGURADO O PREQUESTIONAMENTO DAS QUESTÕES ALÇADAS NA ARTICULAÇÃO RECURSAL, INVIABILIZA-SE A ADMISSIBILIDADE, FICANDO OBSTACULIZADO O CONHECIMENTO. 3. DIVERGENCIA INDEMONSTRADA. GRANITICA JURISPRUDENCIA CONTRARIA A PRETENSÃO DA PARTE RECORRENTE (SUM. 83/STJ). 4. CRITERIOS FACTUAIS E VISÃO PROBATORIA NÃO SERVEM PARA ALÇAPREMAR O CONHECIMENTO NA VIA ESPECIAL (SUM. 7/STJ). 5. RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp
+ n. 74.946 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 16/09/1996 | DJ de 14/10/1996 PG:38985 LEXSTJ VOL.:00091 PG:00175
+CITAÇÃO: (REsp
+ n. 74.946, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 16/09/1996, DJ de 14/10/1996 PG:38985 LEXSTJ VOL.:00091 PG:00175.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500480697
+EMENTA:
+ADMINISTRATIVO. SERVIDÃO ADMINISTRATIVA. CONCESSÃO DE LAVRA. INDENIZAÇÃO. I - OS ACORDÃOS RECORRIDOS, PROFERIDOS NA APELAÇÃO E NOS EMBARGOS INFRINGENTES, CONFIRMATORIOS DA SENTENÇA QUE JULGOU IMPROCEDENTE A AÇÃO INDENIZATORIA, ESTÃO EMBASADAS NA PROVA DOS AUTOS, PARA CUJO REEXAME NÃO CABE RECURSO ESPECIAL (SUM. N. 007/STJ). OFENSA A TEXTOS LEGAIS NÃO CONFIGURADA. DISSIDIO PRETORIANO NÃO CARACTERIZADO. II - RECURSOS ESPECIAIS NÃO CONHECIDOS.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: REsp n. 27.924 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 04/12/1995 | DJ de 18/12/1995 PG:44493
+CITAÇÃO: (REsp n. 27.924, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 04/12/1995, DJ de 18/12/1995 PG:44493.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200250815
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL. EMBARGOS A EXECUÇÃO. POLUIÇÃO AMBIENTAL. VEICULO DE TRANSPORTE COLETIVO URBANO. MULTA. LEGISLAÇÃO ESTADUAL. COMPETENCIA SUPLETIVA DO ESTADO. CONSOANTE JURISPRUDENCIA PACIFICA DESTA CORTE, NÃO HA DIVISAR NEGATIVA DE VIGENCIA AO ARTIGO 8., INCISO VI, DA LEI 6.938/81, NO FATO DE EDITAR O ESTADO DO RIO DE JANEIRO NORMAS REGULAMENTADORAS DOS INDICES TOLERAVEIS DE PRODUÇÃO DE FUMAÇA CAUSADA POR VEICULOS AUTOMOTORES, EXERCICIO PLENO DA SUA COMPETENCIA SUPLETIVA PARA LEGISLAR SOBRE O MEIO AMBIENTE, EM CONFORMIDADE COM AUTORIZATIVO CONSTITUCIONAL. RECURSO A QUE SE NEGA PROVIMENTO, SEM DISCREPANCIA.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 62.437 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 04/09/1995 | DJ de 25/09/1995 PG:31080
+CITAÇÃO: (EDcl no REsp n. 62.437, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 04/09/1995, DJ de 25/09/1995 PG:31080.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500129469
+EMENTA:
+PROCESSUAL CIVIL. EMBARGOS DE DECLARAÇÃO. PROCEDENCIA DA AÇÃO. HONORARIOS ADVOCATICIOS. FIXAÇÃO. OMISSÃO DO ACORDÃO. CABIMENTO DO PEDIDO. RECEBIMENTO. INEXISTENTE OMISSÃO, REJEITAM-SE OS EMBARGOS. I - CABE RECEBER OS EMBARGOS PARA ADITAR AO ACORDÃO QUE, JULGADA PROCEDENTE A AÇÃO, FICAM INVERTIDOS OS ONUS DA SUCUMBENCIA, FIXADOS OS HONORARIOS EM 20% (VINTE POR CENTO) DO VALOR DA CAUSA. II - REJEITAM-SE OS EMBARGOS DECLARATORIOS, SE INEXISTE PRESUMIVEL OMISSÃO, PRETENDENDO A EMBARGANTE REAPRECIAÇÃO DE QUESTÕES RELACIONADAS COM O JUIZO DE ADMISSIBILIDADE, JA ULTRAPASSADO, OU SE PRONUNCIE A CORTE ACERCA DE MATERIA CONSTITUCIONAL , DESCABIDA EM SEDE DE RECURSO ESPECIAL. III - EMBARGOS DA DURATEX MADEIRA AGLOMERADA S.A. RECEBIDOS E REJEITADOS OS DA FAZENDA DO ESTADO DE SÃO PAULO. DECISÃO UNANIME.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp
+ n. 27.174 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 26/04/1995 | DJ de 14/08/1995 PG:24010
+CITAÇÃO: (REsp
+ n. 27.174, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 26/04/1995, DJ de 14/08/1995 PG:24010.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200229727
+EMENTA:
+PROCESSUAL CIVIL - LIQUIDAÇÃO DE SENTENÇA - CESSIONARIO - LITISCONSORTE - LEGITIMIDADE E INTERESSE - CPC, ART. 567, II - EMBARGOS DE DECLARAÇÃO - MULTA - AFASTAMENTO - SUMULA 98 STJ. - ENCERRADO O PROCESSO DE CONHECIMENTO E OBTIDO O TITULO JUDICIAL, O CESSIONARIO TEM INTERESSE E LEGITIMIDADE PARA INICIAR O PROCESSO DE LIQUIDAÇÃO E, POSTERIORMENTE, O DE EXECUÇÃO, MESMO SEM ANUENCIA DO REU, UMA VEZ QUE NÃO SE TRATA DE SUBSTITUIÇÃO DE PARTE NA RELAÇÃO PROCESSUAL NO CURSO DO PROCESSO, MAS DE INSTAURAÇÃO DE NOVA RELAÇÃO, NA QUAL O CEDENTE NÃO FIGURA. IMPÕE-SE O AFASTAMENTO DA MULTA IMPOSTA EM RAZÃO DA MANIFESTAÇÃO DE EMBARGOS DECLARATORIOS, COM NOTORIO PROPOSITO DE PREQUESTIONAMENTO, A TEOR DA JURISPRUDENCIA SUMULADA NESTA CORTE. - RECURSO PARCIALMENTE PROVIDO.
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: RMS n. 4.600 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 06/02/1995 | DJ de 06/03/1995 PG:04314
+CITAÇÃO: (RMS n. 4.600, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 06/02/1995, DJ de 06/03/1995 PG:04314.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400216629
+EMENTA:
+DANOS AO MEIO AMBIENTE - LOTEAMENTO ILEGAL. A ADMINISTRAÇÃO, NO USO DE SEU PODER DE POLICIA, EMBARGOU A OBRA DA CONSTRUÇÃO, EM LOTEAMENTO IRREGULAR. O LOTEAMENTO NÃO ESTA APROVADO E ESTA SENDO EDIFICADO EM AREA DE PRESERVAÇÃO AMBIENTAL E DE PROPRIEDADE DO DISTRITO FEDERAL. MATERIA IDENTICA AO RMS N. 137-PA. RECURSO IMPROVIDO.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: REsp n. 32.103 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 07/12/1994 | DJ de 20/02/1995 PG:03153
+CITAÇÃO: (REsp n. 32.103, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 07/12/1994, DJ de 20/02/1995 PG:03153.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300033190
+EMENTA:
+PROCESSUAL CIVIL. RECURSO ESPECIAL. MATERIA CONSTITUCIONAL. INAPRECIAÇÃO. DESFUNDAMENTAÇÃO DO ACORDÃO. EXAME DOS ELEMENTOS DE PROVA. LEI 997/76 DO ESTADO DE SÃO PAULO E SEU REGULAMENTO. COMPATIBILIDADE COM A LEGISLAÇÃO FEDERAL (LEI N. 6.938/81). NÃO OFENDE AO PRINCIPIO INSCRITO NO ARTIGO 458 DO CPC, A DECISÃO QUE ENFRENTA E DESLINDA AS QUESTOES FATICAS E JURIDICAS SUBMETIDAS AO ORGÃO JURISDICIONAL. O TRIBUNAL NÃO ESTA OBRIGADO A DECIDIR SOBRE FATOS OU QUESTOES JURIDICAS QUE, ESTRANHAS AO RECURSO, SE DISTANCIAM DA CAUSA DE PEDIR OU COM ELA NÃO GUARDAM PERTINENCIA. PADECENDO, O ACORDÃO PROFERIDO EM EMBARGOS DECLARATORIOS, DE OMISSÃO, O RECURSO ESPECIAL, PARA LOGRAR CONHECIMENTO, HA DE ESTEIAR-SE NA AFRONTA AO ARTIGO 535 DO CODIGO DE PROCESSO CIVIL. NO AMBITO DO RECURSO ESPECIAL, E INJURIDICA A INVERSÃO DO JULGADO, COM O REEXAME PROFUNDO DOS ELEMENTOS CIRCUNSTANCIAIS E FATICOS DO PROCESSO, MEDIANTE UMA CONCLUSÃO DIVERSA DAQUELA A QUE CHEGOU O ARESTO OBJURGADO (STJ, SUMULA 07). NÃO E ILEGAL O REGULAMENTO (DECRETO ESTADUAL N. 8.468) QUE SE CONSTRINGE DENTRO DOS LIMITES QUE PODIA ATUAR, SEM INSTITUIR NOVA INFRAÇÃO (E NEM OBRIGAÇÃO DIFERENTE), AO DISCIPLINAR OS PADROES DE QUALIDADE AMBIENTAL, OBSERVADAS A INTENSIDADE, A CONCENTRAÇÃO, A QUANTIDADE E AS CARACTERISTICAS DE TODA E QUALQUER FORMA DE MATERIA E ENERGIA. O REGULAMENTO PROIBE A EMISSÃO DE ODOR PERCEPTIVEL, FORA DAS FRONTEIRAS DA PROPRIEDADE DA FONTE EMISSORA E A QUANTIFICAÇÃO E INTENSIDADE DESSES ODORES, "IN CASU", FORAM AFERIDOS POR PERITOS ESPECIALIZADOS, EM LAUDOS COM EXUBERANTE MOTIVAÇÃO, JUSTIFICANDO A MULTA APLICADA. RECURSO IMPROVIDO. DECISÃO INDISCREPANTE.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: CC
+ n. 8.343 | Primeira Seção | Rel. Min. Peçanha Martins | julgado em 11/10/1994 | DJ de 14/11/1994 PG:30888 LEXSTJ VOL.:00068 PG:00022
+CITAÇÃO: (CC
+ n. 8.343, Rel. Min. Peçanha Martins, Primeira Seção, julgado em 11/10/1994, DJ de 14/11/1994 PG:30888 LEXSTJ VOL.:00068 PG:00022.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400096631
+EMENTA:
+CONFLITO DE COMPETENCIA. AUTO DE INFRAÇÃO. AÇÃO DE NULIDADE. POLICIA FLORESTAL DE MATO GROSSO DO SUL. DELEGAÇÃO DE PODERES. PRECEDENTES. 1. A JUSTIÇA FEDERAL E COMPETENTE PARA PROCESSAR E JULGAR AÇÃO CONCERNENTE A NULIDADE DE AUTO DE INFRAÇÃO PROMOVIDO POR EMPRESA PUBLICA ESTADUAL AGINDO POR DELEGAÇÃO DE ORGÃO PUBLICO FEDERAL, NO CASO O IBDF. 2. CONFLITO CONHECIDO PARA DECLARAR COMPETENTE O JUIZO FEDERAL DA 2. VARA DE MATO GROSSO DO SUL, SUSCITANTE.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 43.839 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 18/05/1994 | DJ de 20/06/1994 PG:16061
+CITAÇÃO: (EDcl no REsp n. 43.839, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 18/05/1994, DJ de 20/06/1994 PG:16061.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400036272
+EMENTA:
+EMBARGOS DECLARATORIOS - DESAPROPRIAÇÃO - DESISTENCIA EM SEGUNDO GRAU - HOMOLOGAÇÃO - ANULAÇÃO DO ACORDÃO NA FASE DE EXECUÇÃO. AS QUESTOES DE FATO ARGUIDAS PELA EMBARGANTE TAIS COMO A INEXISTENCIA DE PREJUIZO PARA OS EXPROPRIADOS QUE NÃO PODERIAM EXPLORAR A AREA COBERTA POR FLORESTAS NÃO PODEM SEQUER SER EXAMINADAS EM SEDE DE RECURSO ESPECIAL. DETERMINADA A SUBIDA DOS AUTOS AO EGREGIO SUPREMO TRIBUNAL FEDERAL PARA EXAME DO EXTRAORDINARIO, JA ADMITIDO. EMBARGOS REJEITADOS.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 32.222 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 30/08/1993 | DJ de 27/09/1993 PG:19788
+CITAÇÃO: (EDcl no REsp n. 32.222, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 30/08/1993, DJ de 27/09/1993 PG:19788.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200240518
+EMENTA:
+EMBARGOS DECLARATORIOS - DANOS AO MEIO AMBIENTE. EMBARGOS PARCIALMENTE ACOLHIDOS APENAS PARA CORRIGIR O ERRO MATERIAL NA ATA DE JULGAMENTO, DECLARANDO-SE, EM CONSEQUENCIA, O PROVIMENTO DE RECURSO ESPECIAL PARA JULGAR IMPROCEDENTE A AÇÃO CIVIL PUBLICA. O RECURSO ESPECIAL NÃO É APROPRIADO AO EXAME DE QUESTÕES DE INDOLE CONSTITUCIONAL.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 30.200 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 25/08/1993 | DJ de 27/09/1993 PG:19784
+CITAÇÃO: (EDcl no REsp n. 30.200, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 25/08/1993, DJ de 27/09/1993 PG:19784.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200315747
+EMENTA:
+EMBARGOS DECLARATORIOS - AGROTOXICOS - REGISTRO - MA. PRETENSÃO DE SE CONFERIR EFEITOS MODIFICATIVOS AOS EMBARGOS, REPELIDA. INEXISTENCIA DE CONTRADIÇÃO, OMISSÃO OU DUVIDA NO VENERANDO ARESTO EMBARGADO. EMBARGOS REJEITADOS.
+
+==================== JULGADO 29 ====================
+IDENTIFICAÇÃO: EDcl no CC n. 2.473 | Primeira Seção | Rel. Min. Antônio de Pádua Ribeiro | julgado em 20/04/1993 | DJ de 10/05/1993 PG:08584
+CITAÇÃO: (EDcl no CC n. 2.473, Rel. Min. Antônio de Pádua Ribeiro, Primeira Seção, julgado em 20/04/1993, DJ de 10/05/1993 PG:08584.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199100216038
+EMENTA:
+COMPETENCIA. CONFLITO. AÇÃO CIVIL PUBLICA. REPARAÇÃO DE DANO AMBIENTAL. COLISÃO DO PETROLEIRO "PENELOPE" CONTRA O PETROLEIRO "PIQUETE", NO TERMINAL MARITIMO "ALMIRANTE BARROSO". EMBARGOS DECLARATORIOS. EFEITOS MODIFICATIVOS. POSSIBILIDADE. I - ACHANDO-SE A CONTROVERSIA REGIDA PELA "CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO", CUJO TEXTO FOI APROVADO PELO DECRETO LEGISLATIVO N. 74, DE 1976, PROMULGADO PELO DECRETO N. 79.437, DE 28.03.77, E REGULAMENTADO PELO DECRETO N. 83.540, DE 04.06.79, COMPETENTE PARA JULGA-LA E DO JUIZO FEDERAL, NOS EXPRESSOS TERMOS DO ART. 109, III, DA CONSTITUIÇÃO FEDERAL. II - EMBORA HAJA COMPATIBILIDADE ENTRE O ART. 2. DA LEI N. 7.347, DE 04.07.85, COM O ART. 109, PAR. S 2. E 3., DA CONSTITUIÇÃO, COMO SUSTENTADO PELO ACORDÃO EMBARGADO, NENHUMA COMPATIBILIDADE EXISTE ENTRE O CITADO TEXTO LEGAL E O ART. 109, III, DAQUELA LEI MAIOR. III - OS EMBARGOS DECLARATORIOS PODEM TER EFEITOS MODIFICATIVOS SE, AO SUPRIR-SE A OMISSÃO, OUTRO ASPECTO DA CAUSA TENHA DE SER APRECIADO COMO CONSEQUENCIA NECESSARIA. IV - NO CASO, O ACORDÃO EMBARGADO NÃO CONSIDEROU, AO DECIDIR A QUESTÃO SOBRE COMPETENCIA A APLICAÇÃO DA CITADA CONVENÇÃO INTERNACIONAL. DAI QUE, SUPRINDO-SE A ALEGADA OMISSÃO, IMPÕE-SE O RECEBIMENTO DOS EMBARGOS E, COMO DECORRENCIA INAFASTAVEL, DECLARAR-SE A COMPETENCIA DO MM. JUIZO FEDERAL SUSCITANTE, ISTO E, O DA 22A. VARA EM SÃO JOSE DOS CAMPOS-SP. V - EMBARGOS DECLARATORIOS RECEBIDOS.

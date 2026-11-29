@@ -1,0 +1,238 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Garimpo, mineração e usurpação de bem da União (matéria cível)
+ARQUIVO 56 DE 56 · julgados de 29/08/1989 a 04/09/2001
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: RHC n. 11.616 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 04/09/2001 | DJ de 27/05/2002 PG:00144
+CITAÇÃO: (RHC n. 11.616, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 04/09/2001, DJ de 27/05/2002 PG:00144.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200100909372
+EMENTA:
+RECURSO ORDINÁRIO EM HABEAS CORPUS - EXECUÇÃO FISCAL ? DEPOSITÁRIO INFIEL ? PRISÃO DECRETADA ? PRETENDIDA PREVALÊNCIA DO PACTO DE SÃO JOSÉ DA COSTA RICA ? ALEGADA INTEMPESTIVIDADE DO RECURSO ORDINÁRIO, EM DECORRÊNCIA DO ARTIGO 30 DA LEI N. 8.038/90 ? PRELIMINAR DE INTEMPESTIVIDADE REJEITADA E RECURSO ORDINÁRIO NÃO PROVIDO. A regulamentação do prazo para ajuizamento de recurso ordinário, na Lei de Recursos, data de 28.05.90. Ao contrário, o dispositivo inserto no diploma processual civil advém da reforma de 13.12.94, que deu nova redação ao suso mencionado artigo 508 do Código de Processo Civil, posterior àquela regra. Diante dessa circunstância, no processo civil brasileiro, prevalece o prazo de 15 (quinze) dias para ajuizamento do recurso ordinário em habeas corpus. É dominante o entendimento segundo o qual o pacto internacional deve ser levado a efeito desde que respeitadas as delimitação previstas na Constituição da República. Aliás, outro não é o posicionamento da Suprema Corte Brasileira, consoante v. aresto da lavra do ilustre Ministro Moreira Alves, ao dispor que "o Pacto de São José da Costa Rica, além de não poder contrapor-se à permissão do artigo 5º, LXVII, da mesma Constituição, não derrogou, por ser norma infraconstitucional geral, as normas infraconstitucionais especiais sobre prisão civil do depositário infiel" (cf. RE n. 293.378-MG, 1ª Turma, in DJ de 10.08.2001). No sentido desse pensar, o douto Ministro Maurício Corrêa assim se pronunciou, ao pontificar que "a prisão de quem foi declarado, por decisão judicial, como depositário infiel é constitucional, seja quanto ao depósito regulamentado no Código Civil como no caso de alienação protegida pela cláusula fiduciária" (cf. HC 73.044-SP, 2ª Turma, in DJ de 20.09.96). Com efeito, nada há que configure ilegalidade no decreto prisional, razão por que merece subsistir. Preliminar de intempestividade rejeitada, por maioria, e, no mérito, denegada a ordem, por unanimidade.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: RMS n. 11.685 | Primeira Turma | Rel. Min. José Delgado | julgado em 12/09/2000 | DJ de 23/10/2000 PG:00107
+CITAÇÃO: (RMS n. 11.685, Rel. Min. José Delgado, Primeira Turma, julgado em 12/09/2000, DJ de 23/10/2000 PG:00107.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000223530
+EMENTA:
+ADMINISTRATIVO. PODER DE POLÍCIA. INTERDIÇÃO DE LABORATÓRIO FARMACÊUTICO. ATO EMANADO DE SECRETÁRIO DE SAÚDE. FABRICAÇÃO DE MEDICAMENTOS SEM REGISTRO NO MINISTÉRIO DA SAÚDE E INOBSERVÂNCIA DE CONTROLE DE QUALIDADE E ARMAZENAMENTO. PRESUNÇÃO DE LEGALIDADE DO ATO IMPUGNADO. AUSÊNCIA DE PROVA PRÉ-CONSTITUÍDA. INEXISTÊNCIA DE DIREITO LÍQUIDO E CERTO. RECURSO ORDINÁRIO IMPROVIDO. 1 - Mandado de segurança impetrado no intuito de se obter a invalidação parcial da Resolução SES nº 1337, da lavra do Sr. Secretário de Saúde do Estado do Rio de Janeiro, no sentido de desinterditar laboratório farmacêutico para que possa haver continuidade de produção e distribuição de medicamentos. 2 - A ação mandamental exige, para a sua apreciação, que se demonstre, de plano, a existência de liquidez e certeza dos fatos narrados na inicial. É inerente à via eleita a exigência de comprovação documental pré-constituída da situação que configura a lesão ou ameaça a direito líquido e certo que se pretende coibir, devendo afastar quaisquer resquícios de dúvida. 3 - As meras alegações, desprovidas de base empírica, nada significam juridicamente e não se prestam a produzir certeza. Apenas mostram uma versão sem substrato concreto e, assim, inapta a receber a proteção do remédio heróico, via em que não há oportunidade para a dilação probatória ou contraditório. 4 - Verifica-se, in casu, que a inspeção realizada pela Coordenação de Fiscalização Sanitária da Secretaria de Estado de Saúde concluiu como de risco elevado o procedimento da impetrante em razão de comercializar produtos sem registro e sem controle de qualidade, pela produção de antibióticos e pelo armazenamento inadequado de matérias-primas. 5 - Deve ser mantida a interdição, eis que não motivada exclusivamente pela ausência de licenciamento de fabricação de determinados produtos, mas decorrente de outras graves irregularidades, como registrado acima, e que podem ser resumidas na ausência de condições ideais de fabrico, dizendo respeito, assim, à higiene e qualidade dos medicamentos, expondo perigo à saúde pública. 6 - Recurso ordinário improvido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: CC
+ n. 21.907 | Primeira Seção | Rel. Min. Garcia Vieira | julgado em 10/04/2000 | DJ de 22/05/2000 PG:00063 LEXSTJ VOL.:00134 PG:00027
+CITAÇÃO: (CC
+ n. 21.907, Rel. Min. Garcia Vieira, Primeira Seção, julgado em 10/04/2000, DJ de 22/05/2000 PG:00063 LEXSTJ VOL.:00134 PG:00027.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800203087
+EMENTA:
+CONFLITO DE COMPETÊNCIA NEGATIVO. AÇÃO ORDINÁRIA DE NATUREZA PESSOAL PROPOSTA COM FINS A RESSARCIR PREJUÍZOS CAUSADOS PELO EXERCÍCIO DE ATIVIDADES ILEGAIS DE GARIMPAGEM. AÇÕES CIVIS PÚBLICAS QUE VISAM À REPARAÇÃO DE DANOS CAUSADOS AO MEIO AMBIENTE. INEXISTÊNCIA DE CONEXÃO ENTRE AS SOBREDITAS AÇÕES. COMPETÊNCIA DO JUÍZO DA COMARCA DE ARIQUEMES PARA JULGAR A AÇÃO ORDINÁRIA, ASSIM COMO AS EXCEÇÕES DE INCOMPETÊNCIA, A MEDIDA CAUTELAR E O AGRAVO DE INSTRUMENTO. 1. O Juízo da Comarca de Ariquemes é competente para julgar e processar a ação ordinária onde se postula a reparação de prejuízo causado a particular, pelo exercício de atividade ilegal de garimpagem. É competente também para proferir julgamento na medida cautelar, exceções de incompetência e agravo de instrumento em face da estreita vinculação entre estes e a ação ordinária. 2. O pedido da ação ordinária é de natureza pessoal e não possui conexão com o das ações civis públicas promovidas pelo Ministério Público, que visam à reparação dos danos causados ao meio ambiente.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: REsp n. 159.903 | Primeira Turma | Rel. Min. Milton Luiz Pereira | julgado em 06/04/2000 | DJ de 12/06/2000 PG:00079
+CITAÇÃO: (REsp n. 159.903, Rel. Min. Milton Luiz Pereira, Primeira Turma, julgado em 06/04/2000, DJ de 12/06/2000 PG:00079.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700921484
+EMENTA:
+Processual Civil. Recurso Especial (art. 105, III, c, CF). Acórdão Talhado Sob a Vigia das Provas. Súmula 7/STJ. 1. O quilate de exame ajustado às circunstâncias factuais, restrito à soberania das instâncias ordinárias, não pode ser garimpado na via Especial (Súmula 7/STJ). Precedente do extinto TFR, cuja competência revisional ordinária albergava o exame das provas, constituído por esse itinerário, não se presta como paradigma no Recurso Especial. Calharia à fiveleta se apresentado para apreciação no TRF editor do aresto verberado na via Especial, igualmente competente para analisar provas. O caso, outrossim, não comporta simples valoração das provas. 2. Recurso não conhecido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp n. 201.810 | Primeira Turma | Rel. Min. José Delgado | julgado em 27/04/1999 | DJ de 21/06/1999 PG:00091
+CITAÇÃO: (REsp n. 201.810, Rel. Min. José Delgado, Primeira Turma, julgado em 27/04/1999, DJ de 21/06/1999 PG:00091.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900063570
+EMENTA:
+EXECUÇÃO FISCAL. EMBARGOS DO DEVEDOR. REDUÇÃO DE MULTA MORATÓRIA PARA 20%. LEI Nº 9.399/96. ALCANCE DE FATOS PRETÉRITOS POR SER MAIS FAVORÁVEL AO CONTRIBUINTE (ART. 106, II, "C", DO CTN). CERTEZA E LIQUIDEZ DO TÍTULO EXECUTIVO. 1. Só pode considerar-se encerrado, definitivamente, processo de Execução Fiscal após a arrematação, adjudicação e remição, de maneira que é possível a aplicação retroativa de lei mais benéfica ao contribuinte, para fins de redução de multa moratória decorrente de pagamento de ICMS efetuado com atraso. 2. A incidência da multa moratória no patamar de 30% (trinta por cento) do valor do débito corrigido tinha como fundamento a Lei Paulista nº 6.374/89, em seus arts. 87 e 98, advinda da inadimplência e inscrição do débito tributário. Apesar do seu caráter de pena, nos termos do art. 161, do CTN, não está sujeito à lavratura de especificado auto de infração, o qual ensejaria um procedimento administrativo, sendo, conseqüentemente, inaplicáveis ao caso concreto as disposições constitucionais que amparam a garantia da prévia e ampla defesa, exatamente pela inexigibilidade desse processo administrativo. 3. Com o advento da Lei nº 9.399, de 21/11/96, alcançando fatos pretéritos por ser mais favorável ao contribuinte (art. 106, II, "c", do CTN), a qual deu nova redação ao art. 87, da Lei nº 6.374/89, há de se reduzir a multa moratória para "20% (vinte por cento) sobre o valor do imposto corrigido monetariamente", não perdendo, contudo, o título executivo, os caracteres de liquidez e certeza. 4. Precedentes desta Corte Superior. 5. Recurso Especial conhecido e provido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: EDcl no AgRg no Ag
+ n. 125.746 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 22/10/1998 | DJ de 07/12/1998 PG:00068 JSTJ VOL.:00002 PG:00227
+CITAÇÃO: (EDcl no AgRg no Ag
+ n. 125.746, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 22/10/1998, DJ de 07/12/1998 PG:00068 JSTJ VOL.:00002 PG:00227.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600633169
+EMENTA:
+PROCESSUAL CIVIL. DECISÃO SINGULAR PROFERIDA POR MAGISTRADO DE TRIBUNAL. RECURSO CABÍVEL: AGRAVO INTERNO, ANTERIORMENTE DENOMINADO AGRAVO REGIMENTAL: EMBARGOS DE DECLARAÇÃO REJEITADOS. I - As decisões singulares proferidas por magistrados de tribunal podem ser atacadas via agravo interno, antigamente denominado agravo "regimental". Exceção à mencionada regra é a decisão proferida por presidente de tribunal, negando seguimento a recurso endereçado a Corte Superior. Inteligência dos arts. 532, 545 e 557, § único, do CPC, bem como do art. 39 da Lei n. 8038/90, também aplicável, por analogia, aos tribunais de segundo grau. Precedente da lavra deste relator: RMS n. 7823/RS. II - só cabe agravo de instrumento para o STJ nas hipóteses dos arts. 539, § único, e 544 do CPC. III - Tendo sido o acórdão embargado proferido em conformidade com a legislação da jurisprudência e da doutrina que trata da matéria, não há como acolher embargos declaratórios com intuito infringente. IV - Embargos de declaração rejeitados.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: EDcl no REsp
+ n. 717 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 09/10/1998 | DJ de 16/11/1998 PG:00035
+CITAÇÃO: (EDcl no REsp
+ n. 717, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 09/10/1998, DJ de 16/11/1998 PG:00035.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=198900099973
+EMENTA:
+PROCESSUAL CIVIL. MINISTÉRIO PÚBLICO. PRAZO RECURSAL. CONTAGEM: DA INTIMAÇÃO PESSOAL. PRECEDENTES DO STJ. EMBARGOS NÃO CONHECIDOS. I - Intimado, pessoalmente, o representante do Ministério Público, o prazo recursal começa a correr no primeiro dia útil subsequente. II - Inteligência dos arts. 184 "caput" e § 2º, 236, § 2º, 240 e 506, "caput", do CPC. III - Precedentes da lavra deste relator: MS n. 4822/DF e REsp n. 151627/RN. IV - Recurso de embargos declaratórios não conhecido, por ser intempestivo.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp n. 162.457 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 09/10/1998 | DJ de 01/02/1999 PG:00151
+CITAÇÃO: (REsp n. 162.457, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 09/10/1998, DJ de 01/02/1999 PG:00151.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800057978
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL. AÇÃO EXPROPRIATÓRIA MOVIDA POR ESTADO-MEMBRO. INTERVENÇÃO DO MINISTÉRIO PÚBLICO: DESNECESSIDADE. OFENSA À COISA JULGADA E AO INSTITUTO DA PRECLUSÃO: NÃO-OCORRÊNCIA. RECURSO NÃO CONHECIDO. I - Nas ações expropriatórias - também denominadas ações de desapropriação direta - ajuizadas por Estado-membro com fulcro no Decreto-lei nº 3.365/41, não é necessária a intervenção do Ministério Público. Precedente da lavra deste relator: REsp nº 130.420/PR. II - Não há que se falar em preclusão nem em coisa julgada, se o acórdão tido como desrespeitado não decidiu o ponto posteriormente solucionado pelo juiz de primeiro grau quando da prolação da sentença na ação incidental de embargos à execução. III - Recurso especial não conhecido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp
+ n. 178.227 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 09/10/1998 | DJ de 01/02/1999 PG:00161
+CITAÇÃO: (REsp
+ n. 178.227, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 09/10/1998, DJ de 01/02/1999 PG:00161.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800434488
+EMENTA:
+PROCESSUAL CIVIL. RECURSO ESPECIAL INTERPOSTO PELA FAZENDA APÓS O TRINTÍDIO LEGAL: INTEMPESTIVIDADE. AÇÃO MOVIDA CONTRA A FAZENDA PÚBLICA. FORO PRIVILEGIADO: INEXISTÊNCIA. RECURSO NÃO CONHECIDO. I - Não se conhece de recurso especial interposto pela Fazenda após o trintídio legal. II - Por não gozarem de foro privilegiado, podem os Estados federados ser demandados no foro onde ocorreram os fatos que deram origem à demanda fiscal, mesmo que esse não seja o da Comarca da capital. Precedentes da lavra deste relator: EREsp 49.457/PR e REsp nº 141783/SP. III - Recurso especial não conhecido.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: REsp n. 167.493 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 08/10/1998 | DJ de 01/02/1999 PG:00155
+CITAÇÃO: (REsp n. 167.493, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 08/10/1998, DJ de 01/02/1999 PG:00155.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800185950
+EMENTA:
+CIVIL E PROCESSUAL CIVIL. EXECUÇÃO FISCAL. PENHORA EFETUADA SOBRE TELEVISÃO, ESTANTE E ESCRIVANINHA QUE GUARNECEM A MORADIA DO SÓCIO DA EMPRESA DEVEDORA: IMPOSSIBILIDADE, TENDO EM VISTA O DISPOSTO NO PARÁGRAFO ÚNICO DO ART. 1º DA LEI Nº 8.009/90. PRECEDENTES. RECURSO CONHECIDO, MAS IMPROVIDO. I - Deve-se desconstituir penhora efetuada sobre televisão, estante e escrivaninha que guarnecem a moradia do sócio da empresa devedora, pois tais bens móveis são impenhoráveis por força do parágrafo único do art. 1º da Lei nº 8.009/90. II - Precedentes da lavra deste relator: REsp nº 109.443/SP, REsp nº 111.142/SP, REsp nº 129.951/SP - AgRg e REsp n° 146.472/RS. III - Recurso especial conhecido, mas improvido.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: REsp
+ n. 153.884 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 06/10/1998 | DJ de 22/02/1999 PG:00093
+CITAÇÃO: (REsp
+ n. 153.884, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 06/10/1998, DJ de 22/02/1999 PG:00093.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700791025
+EMENTA:
+PROCESSUAL CIVIL. RECURSO ESPECIAL. PREQUESTIONAMENTO. QUESTÃO SURGIDA NO JULGAMENTO DO ACÓRDÃO. REJEIÇÃO DE EMBARGOS DECLARATÓRIOS UTILIZADOS COM O FIM DE PREQUESTIONAR A MATÉRIA CONTROVERTIDA AINDA NO SEGUNDO GRAU. IMPRESCINDIBILIDADE, EM FACE DA JURISPRUDÊNCIA DO STJ E DO STF (SÚMULAS NºS 282 E 356). I - A parte-recorrente faz jus à prestação em sua totalidade, ou seja, tem direito a ver todos os seus argumentos autônomos e independentes apreciados pelo tribunal. II - Precedentes da lavra deste relator: REsp 133.169/SP e RMS 1.311/rj - EDcl. III - recurso especial conhecido e provido, cassando-se o acórdão proferido quando do julgamento dos embargos declaratórios.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: REsp n. 120.225 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 15/09/1998 | DJ de 26/10/1998 PG:00102 RT VOL.:00761 PG:00202
+CITAÇÃO: (REsp n. 120.225, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 15/09/1998, DJ de 26/10/1998 PG:00102 RT VOL.:00761 PG:00202.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700115500
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL. AÇÃO DE INDENIZAÇÃO POR DESAPROPRIAÇÃO INDIRETA. PRELIMINAR DE AUSÊNCIA DE INTERESSE PROCESSUAL: AFASTADA. RECURSO CONHECIDO E PROVIDO. I - O proprietário de imóvel abrangido por parque criado pelo poder público tem interesse processual em mover ação de indenização contra a Administração, pois, em tese, faz jus a integral indenização da área atingida, e não apenas em relação à mata a ser preservada. Além disso, os adquirentes de imóveis já ocupados pelo poder público também têm direito à indenização, pois sub-rogam-se nos direitos e ações dos alienantes. Os adquirentes só não farão jus à indenização se essa já tiver sido paga aos proprietários anteriores. Precedente, da lavra deste relator: Resp. nº 124.010/SP. II - Recurso especial conhecido e provido para afastar a preliminar acolhida pela Corte estadual.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: RMS
+ n. 8.644 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 04/08/1998 | DJ de 08/09/1998 PG:00038
+CITAÇÃO: (RMS
+ n. 8.644, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 04/08/1998, DJ de 08/09/1998 PG:00038.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700440060
+EMENTA:
+PROCESSUAL CIVIL. IMPUGNAÇÃO ESPECÍFICA DOS FUNDAMENTOS QUE SUSTENTAM O ACÓRDÃO RECORRIDO: NECESSIDADE, SOB PENA DE NÃO CUMPRIMENTO DO REQUISITO DE ADMISSIBILIDADE DA REGULARIDADE FORMAL, POIS DE NADA ADIANTA A APRESENTAÇÃO DE RAZÕES RECURSAIS DISSOCIADAS DAS RAZÕES DE DECIDIR. RECURSO ORDINÁRIO NÃO CONHECIDO. I - Não se conhece do recurso ordinário em mandado de segurança se as razões recursais, ao invés de apresentar os motivos pelos quais o acórdão recorrido não merece subsistir, não passam de cópia da petição inicial. II - Para satisfazer o requisito de admissibilidade da regularidade formal, deve o recorrente instruir a petição de interposição com as razões recursais, nas quais deverá impugnar o "decisum" recorrido, demonstrando o porquê do seu desacerto. III - Precedentes da lavra deste relator: RMS nº 5.749/RJ e RMS nº 8.784/MA. IV - Recurso ordinário não conhecido.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: REsp
+ n. 140.168 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 28/04/1998 | DJ de 24/08/1998 PG:00052
+CITAÇÃO: (REsp
+ n. 140.168, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 28/04/1998, DJ de 24/08/1998 PG:00052.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700487024
+EMENTA:
+CONSTITUCIONAL, ADMINISTRATIVO E PROCESSUAL CIVIL. ACÓRDÃO DE TRIBUNAL DE SEGUNDO GRAU APOIADO EM FUNDAMENTO CONSTITUCIONAL. NÃO-INTERPOSIÇÃO DE RECURSO EXTRAORDINÁRIO. INADMISSIBILIDADE DO RECURSO ESPECIAL. APLICAÇÃO DA SÚMULA Nº 126 DO STJ. APREENSÃO DA CARTEIRA NACIONAL DE HABILITAÇÃO. PRÉVIO PROCEDIMENTO ADMINISTRATIVO, REGIDO PELOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA: NECESSIDADE. PRECEDENTE DESTE RELATOR. RECURSO NÃO CONHECIDO. I - É inadmissível o recurso especial, se o acórdão do tribunal de segundo grau está apoiado em fundamento constitucional, e não foi interposto recurso extraordinário para o STF. Aplicação da orientação consubstanciada na Súmula nº 126 do STJ. II - A apreensão da Carteira Nacional de Habilitação fica condicionada a prévio procedimento administrativo, regido pelos princípios do contraditório e da ampla defesa. Precedente da lavra deste relator: REsp nº 60.607/SP. III - Recurso especial não conhecido.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: REsp
+ n. 2.157 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 11/12/1997 | DJ de 02/03/1998 PG:00051
+CITAÇÃO: (REsp
+ n. 2.157, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 11/12/1997, DJ de 02/03/1998 PG:00051.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199000012813
+EMENTA:
+PROCESSUAL CIVIL. EXECUÇÃO MOVIDA CONTRA A FAZENDA PUBLICA. OFICIO REQUISITORIO JA EXPEDIDO. REQUERIMENTO DE EXTINÇÃO DA EXECUÇÃO. JUIZO COMPETENTE PARA APRECIAR O PEDIDO: DA EXECUÇÃO. PRECEDENTES DO STJ. RECURSO PROVIDO. I- AINDA QUE JA TENHA EXPEDIDO OFICIO REQUISITORIO AO PRESIDENTE DO TRIBUNAL DE JUSTIÇA, COMPETE AO JUIZ DE PRIMEIRO GRAU APRECIAR O REQUERIMENTO DE EXTINÇÃO DO PROCESSO EXECUTIVO. II- PRECEDENTES DA LAVRA DESTE RELATOR: RESP N. 108.916/SP E RESP N. 140.191/SP. III- RECURSO ESPECIAL CONHECIDO E PROVIDO.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: REsp
+ n. 117.302 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 01/12/1997 | DJ de 02/02/1998 PG:00089
+CITAÇÃO: (REsp
+ n. 117.302, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 01/12/1997, DJ de 02/02/1998 PG:00089.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700027554
+EMENTA:
+CONSTITUCIONAL E PROCESSUAL CIVIL. RECURSO ESPECIAL. SUPOSTA OFENSA "INDIRETA" A LEI FEDERAL. AVERIGUAÇÃO: IMPOSSIBILIDADE. DIVERGENCIA JURISPRUDENCIAL ACERCA DA INTERPRETAÇÃO DE LEI LOCAL. PRECEDENTE DO STJ. RECURSO NÃO CONHECIDO. I - SO AS SUPOSTAS OFENSAS "DIRETAS" A LEI FEDERAL PODEM SER AVERIGUADAS EM SEDE DE ESPECIAL. POR CONSEQUENCIA, DE NADA ADIANTA INTERPOR RECURSO ESPECIAL, SE PARA EXAMINAR A APONTADA VIOLAÇÃO DA LEI FEDERAL O STJ TIVER QUE INTERPRETAR PRIMEIRAMENTE A LEGISLAÇÃO LOCAL E AFASTAR A EXEGESE DADA PELO TRIBUNAL DE SEGUNDO GRAU A LEI ESTADUAL OU MUNICIPAL. II - A LUZ DO ART. 105, III, "C", DA CF/88, NÃO COMPETE AO STJ PACIFICAR DIVERGENCIA JURISPRUDENCIAL SOBRE A INTERPRETAÇÃO DE LEGISLAÇÃO LOCAL. III - PRECEDENTE DA LAVRA DESTE RELATOR: RESP N. 113/547/SP. IV - RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: REsp
+ n. 153.354 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 01/12/1997 | DJ de 02/02/1998 PG:00103
+CITAÇÃO: (REsp
+ n. 153.354, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 01/12/1997, DJ de 02/02/1998 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700771482
+EMENTA:
+PROCESSUAL CIVIL. APELAÇÃO. ARGUMENTO AUTONOMO E INDEPENDENTE NÃO APRECIADO PELO TRIBUNAL DE SEGUNDO GRAU. EMBARGOS DE DECLARAÇÃO REJEITADOS SEM O SUPRIMENTO DA OMISSÃO. VIOLAÇÃO DO ART. 535 DO CPC: OCORRENCIA. PRECEDENTES DO STJ. RECURSO ESPECIAL PROVIDO. I - A PARTE-RECORRENTE FAZ JUS A PRESTAÇÃO JURISDICIONAL EM SUA TOTALIDADE, OU SEJA, TEM DIREITO A VER TODOS OS SEUS ARGUMENTOS AUTONOMOS E INDEPENDENTES APRECIADOS PELO TRIBUNAL. II - OS EMBARGOS DE DECLARAÇÃO NÃO DEVEM SER TIDOS PELOS MAGISTRADOS COMO CRITICA AO SEU TRABALHO, MAS, SIM, COMO OPORTUNIDADE DE MELHORAR A PRESTAÇÃO JURISDICIONAL. TAL RECURSO TEM COMO ESCOPO O SUPRIMENTO DE OMISSÕES, A ELIMINAÇÃO DE CONTRADIÇÕES, O ACLARAMENTO DE OBSCURIDADES, A SANAÇÃO DE EQUIVOCOS MANIFESTOS, APONTADOS NA DECISÃO EMBARGADA, BEM COMO O PREQUESTIONAMENTO DE QUESTÕES FEDERAIS E A MANIFESTAÇÃO ACERCA DE QUESTÕES DE ORDEM PUBLICA, APRECIAVEIS DE OFICIO. CONSTATADA A OMISSÃO, A CONTRADIÇÃO, A OBSCURIDADE, O ERRO MANIFESTO, A AUSENCIA DO PREQUESTIONAMENTO OU A NÃO-APRECIAÇÃO DE QUESTÃO DE ORDEM PUBLICA, O ORGÃO JULGADOR DEVE PROCEDER A INTEGRAÇÃO, AO ESCLARECIMENTO OU A CORREÇÃO DO DECISUM EMBARGADO, ALTERANDO A CONCLUSÃO DO JULGADO, SE FOR O CASO. III - PRECEDENTES DA LAVRA DESTE RELATOR: RESP 133.169/SP E RMS 1.311/RJ-EDCL. IV - RECURSO ESPECIAL CONHECIDO E PROVIDO, CASSANDO-SE O ACORDÃO PROFERIDO QUANDO DO JULGAMENTO DOS EMBARGOS DECLARATORIOS.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: REsp
+ n. 110.150 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 18/03/1997 | DJ de 14/04/1997 PG:12719
+CITAÇÃO: (REsp
+ n. 110.150, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 18/03/1997, DJ de 14/04/1997 PG:12719.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600636753
+EMENTA:
+TRIBUTARIO. REPETIÇÃO DE INDEBITO. EMPRESTIMO COMPULSORIO SOBRE COMBUSTIVEIS. DEL. 2.288/1986. PRESCRIÇÃO: FALTA DE PREQUESTIONAMENTO. CORREÇÃO MONETARIA. IPC. PERIODO DE JANEIRO DE 1989, MARÇO/1990, E FEVEREIRO/1991. SUM. 45/STJ: HIPOTESE DE INCIDENCIA AFASTADA. RECURSO PARCIALMENTE PROVIDO. PRECEDENTES. I - PRELIMINARMENTE, IMPOSSIBILITA-SE A INSTANCIA DO RECURSO EXTRAORDINARIO LATO SENSU, PARA O REEXAME DE MATERIA NÃO VENTILADA NAS VIAS ORDINARIAS. A TESE SOBRE A OCORRENCIA DA PRESCRIÇÃO NÃO FOI TRATADA PELO JUIZO A QUO, IMPEDINDO SEU CONHECIMENTO NO RECURSO ESPECIAL. II - DISSIDIO JURISPRUDENCIAL COM A SUM. 45/STJ NÃO COMPROVADO. A ATUALIZAÇÃO MONETARIA DOS DEBITOS JUDICIAIS FAZ-SE NECESSARIA PARA PRESERVAR O VALOR REAL DA CONDENAÇÃO, EVITANDO, CONSEQUENTEMENTE, ENRIQUECIMENTO ILICITO DA SUCUMBENTE. SUA ESTIPULAÇÃO NA VIA RECURSAL ORDINARIA, SEM QUE O JUIZO DE PRIMEIRO GRAU HAJA DECIDIDO EM CONTRARIO, NÃO VIOLA O PRINCIPIO DA REFORMATIO IN PEJUS (PRECEDENTES: RESP 109.647/SP, DE MINHA LAVRA, JULGADO EM 06/02/1997; RESP 95.646/SP, RELATOR MIN. JOSE DE JESUS DE FILHO, DJU 11/11/1996; RESP 96.591/SP, RELATOR MIN. JOSE DELGADO, DJU 14/10/1996). III - A CORTE ESPECIAL FIRMOU ORIENTAÇÃO NO SENTIDO DE QUE A CORREÇÃO MONETARIA PELO PERIODO ASSINALADO DEVE SER CALCULADA PELO IPC, UNICO INDICE CAPAZ DE ALCANÇAR A PERDA REAL DA INFLAÇÃO. IV - O CRITERIO ADOTADO PELO IBGE PARA AFERIR O PERCENTUAL INFLACIONARIO NO MES DE JANEIRO DE 1989 DESTOOU DA PRESCRIÇÃO LEGAL DITADA PELO ART. 9., I E II, DA LEI 7.730/1989. O PERCENTUAL A SER APLICADO E O DE 42,72% PARA O PERIODO DE JANEIRO DE 1989 (RESP 43.055-0/SP, REL. MIN. SALVIO DE FIGUEIREDO). V - RECURSO ESPECIAL PARCIALMENTE PROVIDO.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp n. 105.127 | Primeira Turma | Rel. Min. José Delgado | julgado em 14/11/1996 | DJ de 09/12/1996 PG:49228
+CITAÇÃO: (REsp n. 105.127, Rel. Min. José Delgado, Primeira Turma, julgado em 14/11/1996, DJ de 09/12/1996 PG:49228.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600532923
+EMENTA:
+TRIBUTARIO. MANDADO DE SEGURANÇA. LEI EM TESE. RECEIO DE LESÃO. NÃO CABIMENTO. RECURSO ESPECIAL IMPROVIDO. 1 - "TRIBUTARIO. MANDADO DE SEGURANÇA. DEPOSITO DE CONTRIBUIÇÕES DO PIS. DEL 2.445/1988 E DEL 2.449/1988. MANDADO DE SEGURANÇA. AMEAÇA CONCRETA. A INICIAL DEVE DEMONSTRAR O JUSTO RECEIO DE PRATICA DO ATO. A SIMPLES EDIÇÃO DE NORMA TRIBUTARIA NÃO CONSTITUI AMEAÇA A EMPRESA QUE NÃO PROVA SEQUER A CONDIÇÃO DE CONTRIBUIÇÃO DA EXAÇÃO. PEDIDO FORMULADO GENERICAMENTE. LEI EM TESE. INCABIMENTO DO "WRIT". (AMS 9.466/PE, REL. MIN. JUIZ RIDALVO COSTA). 2 - A BEM LANÇADA SINTESE ACIMA, DA LAVRA DO CULTO JUIZ RIDALVO COSTA, EXPRESSA, DE MODO JURIDICO, O ENTENDIMENTO SOBRE O TEMA. 3 - RECURSO IMPROVIDO.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: REsp n. 35.666 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 30/10/1996 | DJ de 18/11/1996 PG:44861 LEXSTJ VOL.:00092 PG:00107
+CITAÇÃO: (REsp n. 35.666, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 30/10/1996, DJ de 18/11/1996 PG:44861 LEXSTJ VOL.:00092 PG:00107.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300156578
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO ANULATORIA DE AUTO DE INFRAÇÃO, LAVRADO EM DECORRENCIA DE POLUIÇÃO AMBIENTAL. DEPARTAMENTO DE AGUAS E ENERGIA ELETRICA - DAEE. PARTICIPAÇÃO NO FEITO COMO LITISCONSORTE. I - SE A DECISÃO A SER PROFERIDA NA AÇÃO ANULATORIA IRA REFLETIR NA ESFERA JURIDICA DO DAEE, RETIRANDO-LHE QUANTIAS QUE "EX VI LEGIS" LHE PERTENCEM, IMPÕE-SE A SUA CITAÇÃO PARA INTEGRAR A LIDE NA QUALIDADE DE LITISCONSORTE NECESSARIO. CPC, ARTS. 47 E 808, I. II - RECURSO ESPECIAL CONHECIDO E PROVIDO.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: REsp
+ n. 74.946 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 16/09/1996 | DJ de 14/10/1996 PG:38985 LEXSTJ VOL.:00091 PG:00175
+CITAÇÃO: (REsp
+ n. 74.946, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 16/09/1996, DJ de 14/10/1996 PG:38985 LEXSTJ VOL.:00091 PG:00175.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500480697
+EMENTA:
+ADMINISTRATIVO. SERVIDÃO ADMINISTRATIVA. CONCESSÃO DE LAVRA. INDENIZAÇÃO. I - OS ACORDÃOS RECORRIDOS, PROFERIDOS NA APELAÇÃO E NOS EMBARGOS INFRINGENTES, CONFIRMATORIOS DA SENTENÇA QUE JULGOU IMPROCEDENTE A AÇÃO INDENIZATORIA, ESTÃO EMBASADAS NA PROVA DOS AUTOS, PARA CUJO REEXAME NÃO CABE RECURSO ESPECIAL (SUM. N. 007/STJ). OFENSA A TEXTOS LEGAIS NÃO CONFIGURADA. DISSIDIO PRETORIANO NÃO CARACTERIZADO. II - RECURSOS ESPECIAIS NÃO CONHECIDOS.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp n. 73.444 | Primeira Turma | Rel. Min. José Delgado | julgado em 17/06/1996 | DJ de 19/08/1996 PG:28437
+CITAÇÃO: (REsp n. 73.444, Rel. Min. José Delgado, Primeira Turma, julgado em 17/06/1996, DJ de 19/08/1996 PG:28437.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500441322
+EMENTA:
+PROCESSUAL CIVIL. ADMINISTRATIVO. DESAPROPRIAÇÃO. INDICE DO IPC JAN.89. APLICAÇÃO PELO TRIBUNAL A QUO APESAR DE INEXISTIR REQUERIMENTO NESSE SENTIDO. PERCENTUAL DE 42,72% E NÃO 70,28%. RECURSO PARCIALMENTE PROVIDO. 1. O TRIBUNAL, EM OBEDIENCIA AO DITAME CONSTITUCIONAL DA JUSTA INDENIZAÇÃO DEVE APLICAR O INDICE DE ATUALIZAÇÃO MONETARIA MAIS ADEQUADO, NO CASO O DO IPC. APESAR DE NÃO REQUERIDO PELA PARTE BENEFICIARIA, ENTENDE-SE QUE TAL PEDIDO E IMPLICITO, ESPECIALMENTE EM AÇÃO EXPROPRIATORIA. 2. O IPC DE JANEIRO DE 1989 E DE 42,72%, CONFORME CORRETA DECISÃO DESTA CORTE NO RESP N. 43.055/SP VOTO DA LAVRA DO MIN. SALVIO DE FIGUEIREDO, DJ DE 20.02.95. 3. RECURSO ESPECIAL PARCIALMENTE PROVIDO.
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: REsp
+ n. 38.042 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 20/05/1996 | DJ de 03/06/1996 PG:19233 LEXSTJ VOL.:00087 PG:00151
+CITAÇÃO: (REsp
+ n. 38.042, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 20/05/1996, DJ de 03/06/1996 PG:19233 LEXSTJ VOL.:00087 PG:00151.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300236369
+EMENTA:
+MANDADO DE SEGURANÇA. DENEGAÇÃO DA ORDEM. ATO DE SERVIDOR PUBLICO MUNICIPAL. ATIVIDADES DE MINERAÇÃO. INOBSERVANCIA DAS POSTURAS MUNICIPAIS. CUMPRE DISTINGUIR O EXERCICIO DA ATIVIDADE DE LAVRA MINERARIA, AUTORIZADA PELO GOVERNO FEDERAL - O QUE NÃO SIGNIFICA A CONCESSÃO DE PODERES ABSOLUTOS - E O EXERCICIO DO PODER DE POLICIA CONFERIDO AO MUNICIPIO, NO QUE DIZ RESPEITO AO SEU PECULIAR INTERESSE. AGINDO A MUNICIPALIDADE DENTRO DAS SUAS PRERROGATIVAS LEGAIS, AO EXIGIR A OBTENÇÃO DE ALVARA DE LICENÇA A SER EXPEDIDO EM HARMONIA COM AS POSTURAS MUNICIPAIS E AS NORMAS DE PRESERVAÇÃO AMBIENTAL, O ATO NÃO FERIU DIREITO LIQUIDO E CERTO.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: REsp n. 69.814 | Primeira Turma | Rel. Min. Cesar Asfor Rocha | julgado em 15/12/1995 | DJ de 18/03/1996 PG:07530
+CITAÇÃO: (REsp n. 69.814, Rel. Min. Cesar Asfor Rocha, Primeira Turma, julgado em 15/12/1995, DJ de 18/03/1996 PG:07530.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500346087
+EMENTA:
+ADMINISTRATIVO. MINERAÇÃO. CONCESSÃO DE LAVRA. PRIORIDADE. ART. 16 DO REGULAMENTO DO CODIGO DE MINERAÇÃO. REQUERIMENTO DE PESQUISA EM AREA INDISPONIVEL. NULIDADE. POSTERIOR DECRETO DE CADUCIDADE. EFEITOS. I - O DIREITO DE PRIORIDADE, PREVISTO NO ART. 16 DO REGULAMENTO DO CODIGO DE MINERAÇÃO, IMPORTA ASSEGURAR PREFERENCIA ENTRE PRETENDENTES DE PESQUISA E LAVRA COM IGUAIS OPORTUNIDADES DE REQUERE-LAS. II - NÃO ESCAPANDO AS HIPOTESES ELENCADAS NO ART. 18 DO CODIGO DE MINERAÇÃO, A AREA OBJETIVADA EM REQUERIMENTO DE PESQUISA OU LAVRA NÃO E CONSIDERADA LIVRE E, SENDO ASSIM, REFOGE AO AMBITO DO DIREITO DE PREFERENCIA. III - O POSTERIOR DECRETO DE CADUCIDADE DE LAVRA NÃO RETROAGE PARA CONVALIDAR REQUERIMENTO FEITO ANTERIORMENTE, O QUAL RESULTA NULO PELA INDISPONIBILIDADE, NA EPOCA, DA AREA PRETENDIDA. IV - RECURSO IMPROVIDO.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: MS
+ n. 3.138 | Primeira Seção | Rel. Min. Francisco Peçanha Martins | julgado em 14/12/1993 | DJ de 14/03/1994 PG:04454 RSTJ VOL.:00057 PG:00073
+CITAÇÃO: (MS
+ n. 3.138, Rel. Min. Francisco Peçanha Martins, Primeira Seção, julgado em 14/12/1993, DJ de 14/03/1994 PG:04454 RSTJ VOL.:00057 PG:00073.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300273426
+EMENTA:
+MANDADO DE SEGURANÇA - PESQUISA E LAVRA MINERAL - SUSTAÇÃO DO PROCESSO ADMINISTRATIVO - DIREITO LIQUIDO E CERTO - INEXISTENCIA - CODIGO DE MINERAÇÃO, ART. 87. 1. FACE AO DISPOSTO NO ART. 87 DO CODIGO DE MINERAÇÃO, INEXISTE DIREITO LIQUIDO E CERTO DO IMPETRANTE A SUSTAÇÃO DO PROCEDIMENTO ADMINISTRATIVO, RELATIVO A TITULAÇÃO MINERARIA, ENQUANTO PENDENTE AÇÃO JUDICIAL POR ELE PROPOSTA. 2. POSSIVEL SUBSTITUIÇÃO DO INSTRUMENTO DE MANDATO DO LITISCONSORTE, NO PROCESSO ADMINISTRATIVO, E MATERIA QUE DEMANDA DILAÇÃO PROBATORIA INADMISSIVEL NA AÇÃO MANDAMENTAL. 3. MANDADO DE SEGURANÇA DENEGADO.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: RMS n. 2.024 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 30/11/1992 | DJ de 08/03/1993 PG:03092
+CITAÇÃO: (RMS n. 2.024, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 30/11/1992, DJ de 08/03/1993 PG:03092.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200219993
+EMENTA:
+MANDADO DE SEGURANÇA - AUTORIZAÇÃO PROVISORIA - REVOGAÇÃO - EFEITO SUSPENSIVO A AGRAVO - PREJUDICADO. AUTORIZAÇÃO PROVISORIA DADA PARA PESQUISA, UTILIZADA PARA LAVRA E ATIVIDADES PREDATORIAS DO MEIO AMBIENTE. JUSTIFICADA A REVOGAÇÃO. AO AGRAVO DE INSTRUMENTO INTERPOSTO PRETENDE-SE EFEITO SUSPENSIVO POR ESTE MANDADO. ACONTECE QUE A DECISÃO AGRAVADA FOI CUMPRIDA E NÃO SE CONCEDEU A LIMINAR, RESTANDO PREJUDICADO O PRESENTE MANDADO. RECURSO IMPROVIDO.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: MS
+ n. 401 | Primeira Seção | Rel. Min. Pedro Acioli | julgado em 21/05/1991 | DJ de 16/09/1991 PG:12617 REPDJ de 30/09/1991 PG:13500
+CITAÇÃO: (MS
+ n. 401, Rel. Min. Pedro Acioli, Primeira Seção, julgado em 21/05/1991, DJ de 16/09/1991 PG:12617 REPDJ de 30/09/1991 PG:13500.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199000042712
+EMENTA:
+MANDADO DE SEGURANÇA.. DIREITO ADMINISTRATIVO. VANTAGENS FUNCIONAIS. I - ATO ADMINISTRATIVO DA LAVRA DA APONTADA AUTORIDADE COATORA EXAURIU TODA A POSSIBILIDADE DE COAÇÃO, PORQUANTO REFERIDO ATO ATENDEU AS REIVINDICAÇÕES PRESTADAS NO WRIT. II - SEGURANÇA DENEGADA.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: MS n. 18 | Primeira Seção | Rel. Min. Américo Luz | julgado em 29/08/1989 | DJ de 02/10/1989 PG:15333 RSTJ VOL.:00004 PG:01411
+CITAÇÃO: (MS n. 18, Rel. Min. Américo Luz, Primeira Seção, julgado em 29/08/1989, DJ de 02/10/1989 PG:15333 RSTJ VOL.:00004 PG:01411.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=198900070789
+EMENTA:
+ADMINISTRAÇÃO. DNPM. LICITAÇÃO. EDITAL. ERRO. RETIFICAÇÃO. ANULAÇÃO. - PROCEDIMENTO LICITATORIO QUE TINHA POR OBJETO A DISPONIBILIDADE DA AREA PARA OPERAÇÕES DE LAVRA MINERAL, SENDO PUBLICADO EDITAL PARA PESQUISA. RETIFICAÇÃO POSTERIOR, DEIXANDO TRANSPARECER QUE O REFERIDO EDITAL SERIA NÃO SOMENTE PARA PESQUISA, MAS TAMBEM PARA LAVRA. ANULAÇÃO PELA ADMINISTRAÇÃO, COM BASE NA PORTARIA DG-231/81- DNPM. LEGALIDADE DO ATO. - SEGURANÇA DENEGADA.
