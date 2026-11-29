@@ -80,17 +80,38 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}.pag{d
 nav.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:8;background:var(--navy);border-radius:22px;padding:8px;display:flex;gap:6px;box-shadow:0 14px 34px rgba(10,19,34,.35);max-width:calc(100vw - 20px)}
 nav.tabs button{font:700 14.5px Inter,sans-serif;color:#DCE7F7;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:15px;padding:11px 14px;cursor:pointer;white-space:nowrap}
 nav.tabs button.on{background:linear-gradient(100deg,#35A853,var(--g2) 55%,var(--g3));border-color:transparent;color:#fff}
+html{overflow-x:clip}
+.filtros{grid-template-columns:minmax(0,1fr)}.filtros .linha{min-width:0}.filtros .linha>*{min-width:0;max-width:100%}#q{flex:1 1 100%!important;min-width:0!important}.filtros select{flex:1 1 140px}@media(min-width:700px){#q{flex:1 1 320px!important}}
+.lado,.lado-btn{display:none}
+@media(min-width:1000px){
+ nav.tabs{display:none}body{padding-bottom:20px}
+ header.top .wrap{max-width:none;padding-left:16px;padding-right:24px}
+ .lado-btn{display:flex}
+ .lado{display:block;position:fixed;top:var(--hh,65px);left:0;bottom:0;width:256px;padding:18px 12px 24px;overflow-y:auto;background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(8px);border-right:1px solid var(--line);z-index:5;transition:transform .22s ease}
+ .lado-rot{font:700 11.5px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:14px 12px 6px}.lado-rot:first-child{padding-top:2px}
+ .lado button{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;border-radius:12px;padding:10px 12px;margin:1px 0;font:600 15px Inter,sans-serif;color:var(--txt);cursor:pointer;text-align:left}
+ .lado button svg{width:20px;height:20px;color:var(--mute);flex:none}
+ .lado button:hover{background:var(--soft)}
+ .lado button.on{background:linear-gradient(100deg,#35A853,var(--g2) 55%,var(--g3));color:#fff}.lado button.on svg{color:#fff}
+ main,footer{margin-left:256px;transition:margin .22s ease}
+ main .wrap{max-width:1080px;padding:0 36px}
+ body.lado-fechado .lado{transform:translateX(-100%)}body.lado-fechado main,body.lado-fechado footer{margin-left:0}
+ .grade{grid-template-columns:repeat(4,1fr)}
+ .capa{padding-top:0}.aneis{width:200px;margin-top:6px}
+}
 footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
-@media(max-width:480px){nav.tabs{gap:4px;padding:7px}nav.tabs button{padding:10px 8px;font-size:13px}.card{padding:18px 16px}}
+@media(max-width:480px){nav.tabs{gap:3px;padding:6px;width:calc(100vw - 16px);bottom:10px}nav.tabs button{flex:1 1 auto;min-width:0;padding:10px 4px;font-size:12.5px;letter-spacing:-.01em}.card{padding:18px 16px}}
 @media(prefers-reduced-motion:reduce){.aneis i,.aneis .simb,section.page.on{animation:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap brandbar">
+  <button class="ibtn lado-btn" id="lado-btn" title="Mostrar ou recolher o menu" aria-label="Mostrar ou recolher o menu"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
   <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ED957"/><stop offset=".5" stop-color="#2FA98F"/><stop offset="1" stop-color="#1560BD"/></linearGradient></defs><circle cx="50" cy="50" r="43" fill="none" stroke="url(#lg1)" stroke-width="12"/><circle cx="50" cy="50" r="24.5" fill="none" stroke="url(#lg1)" stroke-width="10"/><circle cx="50" cy="50" r="7" fill="url(#lg1)"/></svg>
   <div class="marca"><b>Sinergia</b><span>Justiça Verde · Projeto Sinergia · TRF1</span></div>
   <button class="ibtn" id="tema-btn" title="Alternar claro e escuro" aria-label="Alternar claro e escuro"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16z" fill="currentColor"/></svg></button>
 </div></header>
+<aside class="lado" id="lado" aria-label="Navegação"><div class="lado-rot">Trabalho</div><button data-ir="inicio" class="on"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg><span>Início</span></button><button data-ir="buscar"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Buscador</span></button><button data-ir="analisar"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><span>Analisar processo</span></button><button data-ir="normas"><svg class="ic" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l7-7"/></svg><span>Biblioteca</span></button><button data-ir="modelos"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3zM15.5 5.5l3-.8 3.2 14.5-3 .8z"/></svg><span>Modelos</span></button><div class="lado-rot">Inteligência artificial</div><button data-ir="pesquisar"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><span>Caderno no Gemini</span></button><button data-ir="base"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Base para o Claude</span></button><div class="lado-rot">Referência</div><button data-ir="repetitivos"><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0zM19 8l-2.5 6a3 3 0 0 0 5 0z"/></svg><span>Repetitivos</span></button><button data-ir="sobre"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Sobre a base</span></button></aside>
 <main><div class="wrap">
 
 <section class="page on" id="inicio">
@@ -244,8 +265,13 @@ const ARQ=['primeira-secao','primeira-turma','segunda-turma','quinta-turma','sex
 let pronto=false, resultado=[], pagina=0; const POR=25;
 
 /* navegação */
-let ir=function(p){$$('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));$$('section.page').forEach(s=>s.classList.toggle('on',s.id===p));window.scrollTo(0,0);if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);}
+let ir=function(p){$$('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));$$('.lado [data-ir]').forEach(b=>b.classList.toggle('on',b.dataset.ir===p));$$('section.page').forEach(s=>s.classList.toggle('on',s.id===p));window.scrollTo(0,0);if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);}
 $$('nav.tabs button').forEach(b=>b.onclick=()=>ir(b.dataset.p));
+/* menu lateral no computador */
+const hh=()=>document.documentElement.style.setProperty('--hh',document.querySelector('header.top').offsetHeight+'px');hh();addEventListener('resize',hh);
+try{if(localStorage.getItem('jv-lado')==='0')document.body.classList.add('lado-fechado');}catch(e){}
+$('#lado-btn').onclick=()=>{const f=document.body.classList.toggle('lado-fechado');try{localStorage.setItem('jv-lado',f?'0':'1');}catch(e){}};
+
 $$('[data-ir]').forEach(b=>b.onclick=()=>ir(b.dataset.ir));
 /* claro e escuro: abre sempre no claro */
 $('#tema-btn').onclick=()=>{const d=document.documentElement,e=d.getAttribute('data-theme')==='dark';if(e)d.removeAttribute('data-theme');else d.setAttribute('data-theme','dark');};
