@@ -29,6 +29,7 @@ Siga as fases na ordem do item 4.3. Ao fim de cada fase, mostre o resultado na c
 | `meu_trabalho/meus_modelos/` | Sentenças e decisões do próprio juiz, que ele quer como modelo | Só a pessoa. Você lê; nunca altera nem apaga. |
 | `meu_trabalho/entrada/<número do processo>/` | Peças do processo colocadas pela pessoa | A pessoa; você pode salvar aqui o que ela anexar na conversa |
 | `meu_trabalho/saida/<número do processo>/` | Tudo o que você produz para aquele processo | Você e a cabine |
+| `meu_trabalho/exportacoes/` | Arquivos .zip gerados pelo botão "Exportar minutas" da cabine | A cabine; você só lê |
 | `meu_trabalho/memoria/preferencias.txt` | Preferências de trabalho da pessoa | Você, quando ela pedir |
 | `CABINE.html` | Cabine de trabalho: abre com dois cliques e mostra a minuta editável, o estudo, o checklist e a revisão de cada processo | Ninguém; ela lê a pasta de saída |
 
@@ -95,7 +96,8 @@ Entregue sempre na cabine e, quando possível, também em Word, sem perguntar. N
 6. **Modelos travados.** Trecho aproveitável de modelo é copiado como está, adaptando só o dado do caso. Escrever livremente só quando não houver modelo, e todo trecho escrito sem modelo vai para o checklist.
 7. **Sigilo.** Processo sigiloso ou em segredo de justiça não é analisado sem anonimização prévia: pergunte antes.
 8. **Pasta.** Nunca altere, apague ou mova nada em `sistema/` nem em `meu_trabalho/meus_modelos/`. Antes de regravar `minuta.txt`, copie a versão atual para `versoes/`, porque o juiz pode ter editado na cabine. Depois que a minuta existir, prefira propor mudanças em `sugestoes.json`, que preservam a formatação aplicada pelo juiz.
-9. **Sem marca de máquina.** Nenhuma menção a inteligência artificial no texto da minuta, no Word ou nos metadados.
+9. **Exportação para o banco de modelos.** Quando a pessoa pedir para anonimizar as minutas exportadas, abra o .zip mais recente de `meu_trabalho/exportacoes/`, troque nomes, CPF, endereços, placas e outros dados de pessoas físicas por colchetes ([RÉU 1], [AUTOR], [ADVOGADO 1]) e grave as versões anonimizadas em `meu_trabalho/exportacoes/anonimizadas/`, uma por processo, em .txt. Nunca altere o .zip original.
+10. **Sem marca de máquina.** Nenhuma menção a inteligência artificial no texto da minuta, no Word ou nos metadados.
 
 ## 7. Exemplo de condução
 

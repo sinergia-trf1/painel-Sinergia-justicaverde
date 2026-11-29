@@ -66,8 +66,8 @@ body.escuro .sg del{background:#4A1F1F;color:#FFB4AB}body.escuro .sg ins{backgro
 <div class="card"><div id="ini-msg"><b>Na primeira vez,</b> escolha a pasta <b>JusticaVerde_IA</b> e autorize a edição. Nas próximas, basta um clique em "Continuar". O navegador pede essa autorização por segurança, a cada vez que a cabine é aberta.</div></div>
 </div></section>
 <section id="t-lista" style="display:none">
-<div class="cab"><h1>Meus processos <span class="dica" style="font-weight:500">(<span id="n-proc">0</span>)</span></h1><button class="btn" id="atualizar"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Atualizar</button><button class="btn" id="trocar"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Trocar de pasta</button></div>
-<input type="text" id="busca" placeholder="Buscar por número, classe, tema ou parte"><div class="grade" id="grade"></div>
+<div class="cab"><h1>Meus processos <span class="dica" style="font-weight:500">(<span id="n-proc">0</span>)</span></h1><button class="btn" id="atualizar"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Atualizar</button><button class="btn" id="exportar" title="Junta as minutas de todos os processos num arquivo .zip"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Exportar minutas</button><button class="btn" id="trocar"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Trocar de pasta</button></div>
+<div class="aviso" id="exp-av" style="margin:0 0 12px"></div><input type="text" id="busca" placeholder="Buscar por número, classe, tema ou parte"><div class="grade" id="grade"></div>
 </section>
 <section id="t-proc" style="display:none">
 <div class="cab"><button class="btn" id="voltar"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>Processos</button><h1><span id="p-num"></span> <button class="ibtn" id="num-copia" title="Copiar o número" style="display:inline-flex;width:30px;height:30px;vertical-align:middle"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button><div class="dica" id="p-info" style="font-weight:500"></div></h1></div>
@@ -116,6 +116,24 @@ function mostraLista(){const q=norm($('#busca').value);const l=PROCS.filter(p=>!
  $('#n-proc').textContent=PROCS.length;
  $('#grade').innerHTML=PROCS.length?(l.map((p,i)=>'<button class="proc" data-i="'+PROCS.indexOf(p)+'"><b>'+esc(p.processo)+'</b><span class="fase">'+esc(p.fase||'Estudo')+'</span><div>'+esc(p.classe||'')+(p.tema?' · '+esc(p.tema):'')+'</div><div class="dica">'+esc(p.partes||'')+'</div><div class="dica">'+(p._t?'Atualizado em '+quando(p._t):'')+'</div></button>').join('')||'<div class="vazio">Nada encontrado.</div>'):'<div class="vazio"><b>Nenhum processo na pasta de saída ainda.</b><br>Peça à IA para analisar um processo. Ela grava aqui o estudo, a minuta e o checklist de cada um.</div>';
  document.querySelectorAll('.proc').forEach(b=>b.onclick=()=>abre(PROCS[+b.dataset.i]));}
+
+// exportar minutas (zip sem compressão)
+function crc32(u){let T=crc32.t;if(!T){T=crc32.t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;T[n]=c>>>0;}}let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=T[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+function zipar(F){const en=new TextEncoder(),P=[],C=[];let off=0;
+ F.forEach(f=>{const nm=en.encode(f.n),d=f.d,cr=crc32(d);const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint16(12,0x21,true);h.setUint32(14,cr,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);P.push(new Uint8Array(h.buffer),nm,d);
+  const c=new DataView(new ArrayBuffer(46));c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint16(14,0x21,true);c.setUint32(16,cr,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,nm.length,true);c.setUint32(42,off,true);C.push(new Uint8Array(c.buffer),nm);off+=30+nm.length+d.length;});
+ const cs=C.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,F.length,true);e.setUint16(10,F.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+ return new Blob([...P,...C,new Uint8Array(e.buffer)],{type:'application/zip'});}
+$('#exportar').onclick=async()=>{const en=new TextEncoder(),F=[];let n=0;
+ for await (const [nome,h] of SAIDA.entries()){if(h.kind!=='directory')continue;const m=await arq(h,'minuta.txt');if(!m)continue;n++;F.push({n:nome+'/minuta.txt',d:new Uint8Array(await m.arrayBuffer())});
+  for(const x of ['minuta.html','processo.json']){const f=await arq(h,x);if(f)F.push({n:nome+'/'+x,d:new Uint8Array(await f.arrayBuffer())});}}
+ const av=$('#exp-av');av.style.display='block';
+ if(!n){av.innerHTML='Nenhuma minuta gravada ainda para exportar.';return;}
+ F.unshift({n:'LEIA-ME.txt',d:en.encode('Minutas exportadas da cabine de trabalho do Justiça Verde em '+quando(Date.now())+'.\n\nUma pasta por processo, com o texto da minuta (minuta.txt), a versão formatada (minuta.html) e os dados do processo (processo.json).\n\nAntes de entregar à coordenação para o banco de modelos, retire nomes, CPF, endereços e outros dados de pessoas físicas, ou peça à IA: "anonimiza as minutas exportadas".\n')});
+ const z=zipar(F),nm='minutas_exportadas_'+stamp()+'.zip';
+ try{const mt=await sub(RAIZ,'meu_trabalho',true);const ex=await sub(mt,'exportacoes',true);const fh=await ex.getFileHandle(nm,{create:true});const w=await fh.createWritable();await w.write(z);await w.close();}catch(e){}
+ const a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=nm;a.click();
+ av.innerHTML='<b>'+n+(n===1?' minuta exportada':' minutas exportadas')+'</b> no arquivo '+esc(nm)+', guardado em meu_trabalho/exportacoes e baixado. Antes de entregar à coordenação para o banco de modelos, retire os dados de pessoas físicas, ou peça à IA para anonimizar.';};
 $('#busca').oninput=mostraLista;$('#voltar').onclick=()=>lista();$('#atualizar').onclick=()=>lista();
 // processo
 let conhecido=0,sujo=false,tSalva=null,CK=null,ckT=0,esT=0;
