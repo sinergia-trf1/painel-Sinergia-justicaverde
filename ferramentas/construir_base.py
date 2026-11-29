@@ -277,11 +277,20 @@ zipa(PA, os.path.join(SAIDA, 'baixar', 'base-justica-verde.zip')); zipa(PB, os.p
 DD = os.path.join(SAIDA, 'dados'); shutil.rmtree(DD, ignore_errors=True); os.makedirs(DD)
 stj = [a for a in acs if a['t'] == 'STJ']; por = collections.Counter(a['o'] for a in stj); anos = [a['d'][:4] for a in stj if a['d']]
 for org, nome in NOME_STJ.items():
-    l = [{'i': a['i'], 'c': a['c'], 'n': a['n'], 'r': a['r'], 'o': a['o'], 'm': a['m'][5:], 'd': a['d'], 'p': a['p'], 'e': a['e'], 'h': a['h'], 'ct': a['cit']} for a in stj if a['o'] == nome]
+    l = [{'i': a['i'], 'c': a['c'], 'n': a['n'], 'r': a['r'], 'o': a['o'], 'm': a['m'][5:], 'd': a['d'], 'p': a['p'], 'e': a['e'], 'h': a['h'], 'ct': a['cit'], 't': 'STJ', 'ra': a['ramo']} for a in stj if a['o'] == nome]
     open(os.path.join(DD, 'acordaos_' + org + '.js'), 'w', encoding='utf-8').write('window.JV.acordaos.push.apply(window.JV.acordaos,' + json.dumps(l, ensure_ascii=False) + ');\n')
+# TRF1 em fatias por período, carregadas sob demanda pelo buscador
+FAIXAS = [('2025', '9999'), ('2023', '2024'), ('2020', '2022'), ('2015', '2019'), ('2010', '2014'), ('0000', '2009')]
+trf = [a for a in acs if a['t'] == 'TRF1']; fatias = []
+for ini, fim in FAIXAS:
+    l = [{'t': 'TRF1', 'i': a['i'], 'c': a['c'], 'n': a['n'], 'o': a['o'], 'm': a['m'], 'd': a['d'], 'j': a.get('jul', ''), 'p': a['p'], 'e': a['e'], 'h': a['h'], 'ct': a['cit'], 'l': a['link'], 'ra': a['ramo']} for a in trf if ini <= (a['d'][:4] or '0000') <= fim]
+    if not l: continue
+    nome = f"trf1_{ini if ini != '0000' else 'ate'}_{fim if fim != '9999' else 'atual'}.js"
+    open(os.path.join(DD, nome), 'w', encoding='utf-8').write('window.JV.acordaos.push.apply(window.JV.acordaos,' + json.dumps(l, ensure_ascii=False) + ');\n')
+    fatias.append({'arq': nome, 'n': len(l), 'de': min(a['d'][:4] for a in l if a['d']), 'ate': max(a['d'][:4] for a in l), 'mb': round(os.path.getsize(os.path.join(DD, nome)) / 1e6, 1)})
 open(os.path.join(DD, 'repetitivos.js'), 'w', encoding='utf-8').write('window.JV.repetitivos=' + json.dumps(rep, ensure_ascii=False) + ';\n')
 meta = {'gerado': HOJE, 'total': len(stj), 'totalSTJ': por_trib['STJ'], 'totalTRF1': por_trib['TRF1'], 'porOrgao': {NOME_STJ[o]: por[NOME_STJ[o]] for o in NOME_STJ},
         'temas': [{'id': i, 'nome': n, 'ramo': r, 'n': cont[('STJ', i)]} for i, n, r, _ in TEMAS], 'anoMin': min(anos), 'anoMax': max(anos), 'repetitivos': len(rep),
-        'arquivosPasta': narq, 'zipPasta': round(os.path.getsize(os.path.join(SAIDA, 'baixar', 'base-justica-verde.zip')) / 1e6), 'zipTema': round(os.path.getsize(os.path.join(SAIDA, 'baixar', 'base-justica-verde-por-tema.zip')) / 1e6)}
+        'arquivosPasta': narq, 'trf1': fatias, 'temasTRF1': {i: cont[('TRF1', i)] for i, _, _, _ in TEMAS}, 'zipPasta': round(os.path.getsize(os.path.join(SAIDA, 'baixar', 'base-justica-verde.zip')) / 1e6), 'zipTema': round(os.path.getsize(os.path.join(SAIDA, 'baixar', 'base-justica-verde-por-tema.zip')) / 1e6)}
 open(os.path.join(DD, 'meta.js'), 'w', encoding='utf-8').write('window.JV={acordaos:[],meta:' + json.dumps(meta, ensure_ascii=False) + '};\n')
 print(json.dumps({k: v for k, v in meta.items() if k != 'temas'}, ensure_ascii=False))

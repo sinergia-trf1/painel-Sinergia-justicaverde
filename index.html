@@ -58,6 +58,7 @@ h1{font-size:clamp(24px,5.6vw,32px);font-weight:800;line-height:1.2;margin:4px 0
 .passo{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}.passo>i{flex:none;font:800 16px Inter,sans-serif;font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--g2);display:flex;align-items:center;justify-content:center}.passo b{color:var(--ink)}
 .trilha{display:flex;align-items:center;margin:0 0 16px}.trilha span{flex:1;height:3px;background:var(--line);border-radius:2px}
 .pt{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--mute);font:800 15px Inter,sans-serif;cursor:pointer}.pt.on{border-color:transparent;background:linear-gradient(160deg,var(--g1),var(--g2) 55%,var(--g3));color:#fff}.pt.ok{border-color:var(--g2);color:var(--g2)}
+.marca-ext{display:flex;align-items:center;gap:12px}.marca-ext .cx{width:48px;height:48px;border-radius:14px;background:var(--soft);color:var(--g3);display:flex;align-items:center;justify-content:center;flex:none}.marca-ext .cx svg{width:26px;height:26px}.marca-ext b{display:block;color:var(--ink);font-size:20px;line-height:1.2}
 .aviso{background:var(--soft);border:0;margin-top:16px;box-shadow:none}.alerta{background:var(--amber2);border:0;box-shadow:none;margin-bottom:14px}
 .dica{color:var(--mute);font-size:14px;margin:6px 0 12px}
 details{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}summary{cursor:pointer;font-weight:700;color:var(--g3)}
@@ -97,14 +98,14 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
   <div class="card comece">
     <span class="pilula">Comece aqui</span>
     <h2>O que você quer fazer?</h2>
-    <button class="linha-op" data-ir="pesquisar"><i>1</i><div><b>Pesquisar jurisprudência</b><span>perguntar em português comum, sem instalar nada</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <button class="linha-op" data-ir="pesquisar"><i>1</i><div><b>Pesquisar jurisprudência</b><span>caderno do Sinergia no Gemini Notebook, do Google</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
     <button class="linha-op" data-ir="analisar"><i>2</i><div><b>Analisar um processo</b><span>quatro prompts prontos, na ordem do trabalho</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
     <button class="linha-op" data-ir="base" style="margin-bottom:0"><i>3</i><div><b>Preparar o meu Claude</b><span>baixar a base do STJ e do TRF1 e indicar a pasta</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>
   <h2><span class="rot">Acesso rápido</span></h2>
   <div class="grade">
     <button class="atalho" data-ir="repetitivos"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0zM19 8l-2.5 6a3 3 0 0 0 5 0z"/></svg></div><b>Repetitivos</b><span>teses do STJ</span></button>
-    <button class="atalho" data-ir="buscar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><b>Buscador</b><span>ementas do STJ</span></button>
+    <button class="atalho" data-ir="buscar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><b>Buscador</b><span>STJ e TRF1</span></button>
     <a class="atalho" href="baixar/base-justica-verde-por-tema.zip" download><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3zM15.5 5.5l3-.8 3.2 14.5-3 .8z"/></svg></div><b>Base por tema</b><span>para caderno</span></a>
     <button class="atalho" data-ir="sobre"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></div><b>Sobre a base</b><span>fontes e limites</span></button>
   </div>
@@ -113,10 +114,13 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 
 <section class="page" id="pesquisar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
-  <span class="rot">Caminho 1</span><h1>Pesquisar jurisprudência</h1>
+  <span class="rot">Caminho 1</span><h1>Pesquisar jurisprudência ambiental</h1>
   <div class="card">
-    <p style="margin-top:0">O caderno do Projeto Sinergia responde em português comum e aponta o trecho da fonte. Abre no Google, em nova aba, e pode pedir a sua conta Google.</p>
-    <div class="acoes"><a class="btn prim grande" href="https://notebook.google.com/notebook/322122bd-537e-4b9c-86d4-dcf0a8c563da" target="_blank" rel="noopener">Abrir o caderno</a></div>
+    <div class="marca-ext"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg></div><div><span class="rot">Ferramenta do Google</span><b>Gemini Notebook</b></div></div>
+    <h2 style="margin:14px 0 6px">Caderno de direito ambiental do Sinergia</h2>
+    <p style="margin:0">Você pergunta em português comum, e o caderno responde apontando o trecho da fonte. O botão leva ao Gemini Notebook, que é um serviço do Google, fora desta página. Para usar, é preciso entrar com uma conta Google.</p>
+    <div class="acoes"><a class="btn prim grande" href="https://notebook.google.com/notebook/322122bd-537e-4b9c-86d4-dcf0a8c563da" target="_blank" rel="noopener">Abrir o caderno no Gemini Notebook</a></div>
+    <p class="dica" style="margin:12px 0 0">Abre em nova aba. Na tela que abrir, aparece a marca Gemini Notebook.</p>
   </div>
   <div class="card aviso"><b>Precisa do trecho literal com a citação pronta?</b> Use o caminho 3. Nele a ferramenta lê a base do STJ e do TRF1 no seu computador. <button class="btn sm" data-ir="base" style="margin-left:6px">Ir para o caminho 3</button></div>
 </section>
@@ -124,9 +128,17 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="analisar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <span class="rot">Caminho 2</span><h1>Analisar um processo</h1>
-  <p class="dica" style="font-size:15px">Copie o prompt, cole na ferramenta de IA que você usa e junte as peças. Uma etapa por vez.</p>
   <div class="card alerta"><b>Antes de anexar peças.</b> Processo sigiloso ou em segredo de justiça não deve ser enviado a ferramenta externa sem anonimização prévia (Resolução CNJ n. 615/2025).</div>
-  <div class="card" id="prompts-lista"></div>
+  <div id="fluxo-escolha">
+    <h2 style="margin-top:6px">Qual é o processo?</h2>
+    <button class="linha-op" data-fluxo="penal"><i>A</i><div><b>Ação penal</b><span>extração, marcos de prescrição, questões e relatório</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <button class="linha-op" data-fluxo="acp"><i>B</i><div><b>Ação civil pública e ação cível</b><span>extração, questões controvertidas e relatório</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <button class="linha-op" data-fluxo="cumpr"><i>C</i><div><b>Cumprimento de sentença e execução</b><span>obrigações do título, providências pendentes e relatório</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  </div>
+  <div id="fluxo-passos" style="display:none">
+    <p class="dica" style="font-size:15px;margin-top:0"><b id="fluxo-nome" style="color:var(--ink)"></b> · copie o prompt, cole na ferramenta de IA que você usa e junte as peças. Uma etapa por vez. <button class="btn sm" id="fluxo-trocar" style="margin-left:6px">Trocar de fluxo</button></p>
+    <div class="card" id="prompts-lista"></div>
+  </div>
 </section>
 
 <section class="page" id="base">
@@ -152,14 +164,15 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 
 <section class="page" id="buscar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
-  <h1>Buscador manual · ementas do STJ</h1>
+  <h1>Buscador de ementas · STJ e TRF1</h1>
   <div class="filtros">
     <div class="linha"><input type="text" id="q" placeholder="ex.: dano moral coletivo desmatamento" autocomplete="off"><button class="btn prim" id="b-buscar">Buscar</button><button class="btn" id="b-limpar">Limpar</button></div>
-    <div class="linha"><select id="f-orgao"><option value="">Todos os órgãos</option></select><select id="f-tema"><option value="">Todos os temas</option></select><select id="f-de"></select><select id="f-ate"></select></div>
+    <div class="linha"><select id="f-trib"><option value="STJ">STJ</option><option value="TRF1">TRF1</option><option value="">STJ e TRF1</option></select><select id="f-orgao"><option value="">Todos os órgãos</option></select><select id="f-tema"><option value="">Todos os temas</option></select><select id="f-de"></select><select id="f-ate"></select></div>
   </div>
   <div class="linha modos" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="btn sm modo on" data-m="todos">Todos os termos</button><button class="btn sm modo" data-m="prox">Termos próximos</button><button class="btn sm modo" data-m="frase">Frase exata</button></div>
   <p class="dica">Digite as palavras e a lista se atualiza. Todos os termos, em qualquer ordem. O "e" e as palavras de ligação não contam. Use <b>ou</b> entre alternativas e aspas para expressão exata. Acentos e maiúsculas não importam.</p>
   <div id="carga" class="carga"></div>
+  <div id="trf-info" class="dica" style="display:none"></div>
   <div class="linha" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px"><div id="contagem" class="dica" style="margin:0"></div><button class="btn sm" id="b-baixar" style="display:none">Baixar estes resultados para usar na IA (.txt)</button></div>
   <div id="lista"></div>
   <div class="pag" id="pag"></div>
@@ -201,7 +214,8 @@ const fdata=d=>d&&d.length===8?d.slice(6)+'/'+d.slice(4,6)+'/'+d.slice(0,4):'';
 const fpub=p=>String(p||'').replace(/\s+/g,' ').replace(/\s*DATA:\s*/,' de ').trim();
 const fnome=m=>String(m||'').toLowerCase().replace(/(^|[\s(])([a-zà-ú])/g,(a,b,c)=>b+c.toUpperCase()).replace(/\b(Da|De|Do|Dos|Das|E)\b/g,x=>x.toLowerCase());
 const femen=e=>String(e||'').replace(/\s*\n\s*/g,' ').replace(/\s{2,}/g,' ').trim();
-const link=a=>a.r?'https://processo.stj.jus.br/processo/pesquisa/?num_registro='+encodeURIComponent(a.r):'';
+const link=a=>a.r?'https://processo.stj.jus.br/processo/pesquisa/?num_registro='+encodeURIComponent(a.r):((String(a.l||'').match(/^https?:\S+/)||[''])[0]);
+const jul=a=>a.j||fdata(a.d);const relat=a=>a.t==='TRF1'?a.m:'Min. '+fnome(a.m);
 const cita=a=>a.ct||('(STJ, '+a.c+' n. '+fnum(a.n)+', Rel. Min. '+fnome(a.m)+', '+a.o+', julgado em '+fdata(a.d)+(a.p?', '+fpub(a.p):'')+'.)');
 
 /* início */
@@ -209,12 +223,12 @@ function inicio(){
   const S=(M.totalSTJ||M.total).toLocaleString('pt-BR'), T=(M.totalTRF1||0).toLocaleString('pt-BR');
   $('#base-txt').textContent='A base reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, organizados por tribunal e por tema, além de '+M.repetitivos+' temas repetitivos do STJ.';
   $('#base-tam').textContent='('+M.zipPasta+' MB)';$('#tema-tam').textContent='('+M.zipTema+' MB)';
-  $('#resumo-txt').textContent='A base para download reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, de '+M.anoMin+' a '+M.anoMax+', além de '+M.repetitivos+' temas repetitivos do STJ. O buscador manual desta página cobre as ementas do STJ.';
-  const k=[[S,'acórdãos do STJ'],[T,'acórdãos do TRF1'],[M.repetitivos,'temas repetitivos do STJ'],[4,'prompts de análise de processo']];
+  $('#resumo-txt').textContent='A base para download reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, de '+M.anoMin+' a '+M.anoMax+', além de '+M.repetitivos+' temas repetitivos do STJ. O buscador desta página cobre os dois tribunais; o TRF1 é carregado por período, do mais recente para o mais antigo.';
+  const k=[[S,'acórdãos do STJ'],[T,'acórdãos do TRF1'],[M.repetitivos,'temas repetitivos do STJ'],[3,'fluxos de análise de processo']];
   $('#kpis').innerHTML=k.map(x=>'<div class="card kpi"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
   $('#rodape').textContent='Base gerada em '+M.gerado+'.';
-  $('#f-orgao').innerHTML='<option value="">Todos os órgãos</option><option value="__penal">Órgãos penais</option><option value="__civel">Órgãos cíveis</option>'+Object.keys(M.porOrgao).map(o=>'<option>'+o+'</option>').join('');
-  $('#f-tema').innerHTML='<option value="">Todos os temas</option>'+M.temas.filter(t=>t.n).map(t=>'<option value="'+t.id+'">'+esc(t.nome)+'</option>').join('');
+  $('#f-orgao').innerHTML='<option value="">Penal e cível</option><option value="__penal">Matéria penal</option><option value="__civel">Matéria cível</option>';
+  $('#f-tema').innerHTML='<option value="">Todos os temas</option>'+M.temas.map(t=>'<option value="'+t.id+'">'+esc(t.nome)+'</option>').join('');
   let a='';for(let y=+M.anoMax;y>=+M.anoMin;y--)a+='<option>'+y+'</option>';
   $('#f-de').innerHTML='<option value="">Desde o início</option>'+a;$('#f-ate').innerHTML='<option value="">Até hoje</option>'+a;
   $('#sobre-txt').innerHTML='<p><b>Fontes.</b> Portal de Dados Abertos do Superior Tribunal de Justiça (espelhos de acórdãos e precedentes qualificados) e base de jurisprudência do Tribunal Regional Federal da 1ª Região. O texto das ementas e das teses é o da fonte, com as quebras de linha recompostas.</p><p><b>Método.</b> Entram os acórdãos cuja ementa traz termo ambiental ou de matéria correlata, como bioma, risco integral, poluidor, terra indígena, garimpo, barragem, fauna e madeira. Saem os de matéria previdenciária e trabalhista que usam essas palavras em outro sentido. A seleção e a distribuição por tema são feitas por vocabulário, sem leitura individual, de modo que pode haver acórdão de matéria vizinha.</p><p><b>Citação.</b> Cada julgado traz o tribunal e a linha de citação pronta, com classe, número, relator, órgão, data do julgamento e publicação.</p><p><b>Limites.</b> Os dados abertos do STJ são publicados com atraso em relação ao julgamento, e a base do TRF1 é a de 05/11/2026. A ausência de um julgado recente não significa que ele não exista. Antes de citar, confira o inteiro teor no site do tribunal.</p><p><b>Composição do STJ.</b> '+Object.entries(M.porOrgao).map(e=>e[0]+': '+e[1].toLocaleString('pt-BR')).join('; ')+'.</p>';
@@ -227,15 +241,18 @@ function repetitivos(){
 }
 
 /* prompts */
-let etapa=0;const ORD=['extracao','prescricao','questoes','relatorio'];
+let etapa=0,ORD=[];
+const FLUXOS={penal:['Ação penal',['extracao_penal','prescricao','questoes','relatorio']],acp:['Ação civil pública e ação cível',['extracao_acp','questoes','relatorio']],cumpr:['Cumprimento de sentença e execução',['extracao_cumpr','providencias','relatorio']]};
 function prompts(){
+  if(!ORD.length)return;
   const i=window.JV_PROMPTS.findIndex(p=>p.id===ORD[etapa]);const p=window.JV_PROMPTS[i];if(!p)return;
   $('#prompts-lista').innerHTML='<div class="trilha">'+ORD.map((x,k)=>'<button class="pt'+(k===etapa?' on':'')+(k<etapa?' ok':'')+'" data-etapa="'+k+'">'+(k+1)+'</button>').join('<span></span>')+'</div>'+
     '<span class="rot">Etapa '+(etapa+1)+' de '+ORD.length+'</span><h2 style="margin:6px 0 10px">'+esc(p.titulo)+'</h2><p><b>Quando usar.</b> '+esc(p.quando)+'</p><p><b>O que juntar.</b> '+esc(p.entrada)+'</p>'+
     '<div class="acoes"><button class="btn prim" data-prompt="'+i+'">Copiar o prompt</button>'+(etapa<ORD.length-1?'<button class="btn" data-etapa="'+(etapa+1)+'">Próxima etapa</button>':'')+(etapa>0?'<button class="btn" data-etapa="'+(etapa-1)+'">Etapa anterior</button>':'')+'</div>'+
     '<details><summary>Ver o texto do prompt</summary><pre class="prompt">'+esc(p.texto)+'</pre></details>';
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-etapa]');if(b){etapa=+b.dataset.etapa;prompts();}});
+function fluxo(f){const e=!f;$('#fluxo-escolha').style.display=e?'':'none';$('#fluxo-passos').style.display=e?'none':'';if(f){ORD=FLUXOS[f][1];etapa=0;$('#fluxo-nome').textContent=FLUXOS[f][0];prompts();}window.scrollTo(0,0);}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-etapa]');if(b){etapa=+b.dataset.etapa;prompts();return;}const f=e.target.closest('[data-fluxo]');if(f)fluxo(f.dataset.fluxo);if(e.target.closest('#fluxo-trocar'))fluxo(null);});
 
 /* copiar */
 function copiar(txt,btn){const ok=()=>{const o=btn.textContent;btn.textContent='Copiado';setTimeout(()=>btn.textContent=o,1400);};
@@ -267,10 +284,11 @@ function marca(txt){let h=esc(txt);if(!termos.length)return h;const pad=t=>rxe(t
 const PEN={'Quinta Turma':1,'Sexta Turma':1,'Terceira Seção':1};
 function buscar(){
   if(!pronto){$('#contagem').textContent='A base ainda está carregando.';return;}
-  const alts=analisar($('#q').value), o=$('#f-orgao').value, t=$('#f-tema').value, de=$('#f-de').value, ate=$('#f-ate').value;
+  const alts=analisar($('#q').value), tb=$('#f-trib').value, o=$('#f-orgao').value, t=$('#f-tema').value, de=$('#f-de').value, ate=$('#f-ate').value;
   termos=modo==='frase'?alts.map(g=>g.frase):[...new Set([].concat(...alts.map(g=>g.map(x=>x.v))))];
   resultado=window.JV.acordaos.filter(a=>{
-    if(o==='__penal'){if(!PEN[a.o])return false;}else if(o==='__civel'){if(PEN[a.o])return false;}else if(o&&a.o!==o)return false;
+    if(tb&&a.t!==tb)return false;
+    if(o==='__penal'){if(a.ra!=='p')return false;}else if(o==='__civel'){if(a.ra==='p')return false;}
     if(t&&a.h.indexOf(t)<0)return false;
     const y=a.d.slice(0,4);if(de&&y<de)return false;if(ate&&y>ate)return false;
     if(!alts.length)return true;
@@ -282,13 +300,13 @@ function mostrar(){
   const n=resultado.length, ini=pagina*POR, fim=Math.min(n,ini+POR);
   $('#contagem').textContent=n?n.toLocaleString('pt-BR')+' acórdãos, do mais recente para o mais antigo. Exibindo '+(ini+1)+' a '+fim+'.':'Nenhum acórdão com esses critérios. Tente menos palavras ou retire um filtro.';
   $('#lista').innerHTML=resultado.slice(ini,fim).map((a,j)=>{const i=ini+j,e=femen(a.e),curto=e.length>620;const l=link(a);
-    return '<div class="card res"><div class="cab"><span class="num">'+(l?'<a href="'+l+'" target="_blank" rel="noopener">'+esc(a.c)+' '+fnum(a.n)+'</a>':esc(a.c)+' '+fnum(a.n))+'</span><span class="meta">'+esc(a.o)+' · Rel. Min. '+esc(fnome(a.m))+' · julgado em '+fdata(a.d)+(a.p?' · '+esc(fpub(a.p)):'')+'</span></div><div class="em">'+marca(curto?e.slice(0,620)+' [...]':e)+'</div><div class="acoes">'+(curto?'<button class="btn sm" data-mais="'+i+'">Ementa completa</button>':'')+'<button class="btn sm" data-em="'+i+'">Copiar ementa e citação</button><button class="btn sm" data-ci="'+i+'">Copiar citação</button>'+a.h.map(h=>'<span class="tag">'+esc(TEMA[h].nome)+'</span>').join('')+'</div></div>';}).join('');
+    return '<div class="card res"><div class="cab"><span class="num">'+(l?'<a href="'+l+'" target="_blank" rel="noopener">'+esc(a.c)+' '+fnum(a.n)+'</a>':esc(a.c)+' '+fnum(a.n))+'</span><span class="meta"><b>'+a.t+'</b> · '+esc(a.o)+' · Rel. '+esc(relat(a))+' · julgado em '+jul(a)+(a.p?' · '+esc(fpub(a.p)):'')+'</span></div><div class="em">'+marca(curto?e.slice(0,620)+' [...]':e)+'</div><div class="acoes">'+(curto?'<button class="btn sm" data-mais="'+i+'">Ementa completa</button>':'')+'<button class="btn sm" data-em="'+i+'">Copiar ementa e citação</button><button class="btn sm" data-ci="'+i+'">Copiar citação</button>'+a.h.map(h=>'<span class="tag">'+esc(TEMA[h].nome)+'</span>').join('')+'</div></div>';}).join('');
   $('#b-baixar').style.display=n?'':'none';const tp=Math.ceil(n/POR);$('#pag').innerHTML=tp>1?'<button class="btn sm" id="pa" '+(pagina?'':'disabled')+'>Anterior</button><span class="meta">Página '+(pagina+1)+' de '+tp+'</span><button class="btn sm" id="pp" '+(pagina<tp-1?'':'disabled')+'>Próxima</button>':'';
   if($('#pa'))$('#pa').onclick=()=>{pagina--;mostrar();$('#buscar').scrollIntoView();};
   if($('#pp'))$('#pp').onclick=()=>{pagina++;mostrar();$('#buscar').scrollIntoView();};
 }
-$('#b-baixar').onclick=()=>{const LIM=300,sel=resultado.slice(0,LIM);const cab='JURISPRUDÊNCIA AMBIENTAL DO STJ · PAINEL SINERGIA · JUSTIÇA VERDE\nFonte: Portal de Dados Abertos do STJ. Ementas no texto do portal.\nCritérios: '+($('#q').value||'sem palavras')+' | '+($('#f-orgao').selectedOptions[0].text)+' | '+($('#f-tema').selectedOptions[0].text)+'\nJulgados neste arquivo: '+sel.length+(resultado.length>LIM?' (os '+LIM+' mais recentes de '+resultado.length+')':'')+'\n';
-  const corpo=sel.map((a,i)=>'\n==================== JULGADO '+(i+1)+' ====================\nIDENTIFICAÇÃO: '+a.c+' n. '+fnum(a.n)+' | '+a.o+' | Rel. Min. '+fnome(a.m)+' | julgado em '+fdata(a.d)+' | '+fpub(a.p)+'\nCITAÇÃO: '+cita(a)+'\nCONSULTA: '+link(a)+'\nEMENTA:\n'+femen(a.e)+'\n').join('');
+$('#b-baixar').onclick=()=>{const LIM=300,sel=resultado.slice(0,LIM);const cab='JURISPRUDÊNCIA AMBIENTAL · STJ E TRF1 · PROJETO SINERGIA · JUSTIÇA VERDE\nFontes: Portal de Dados Abertos do STJ e base de jurisprudência do TRF1. Ementas no texto da fonte.\nCritérios: '+($('#q').value||'sem palavras')+' | '+($('#f-orgao').selectedOptions[0].text)+' | '+($('#f-tema').selectedOptions[0].text)+'\nJulgados neste arquivo: '+sel.length+(resultado.length>LIM?' (os '+LIM+' mais recentes de '+resultado.length+')':'')+'\n';
+  const corpo=sel.map((a,i)=>'\n==================== JULGADO '+(i+1)+' ====================\nTRIBUNAL: '+a.t+'\nIDENTIFICAÇÃO: '+a.c+' n. '+fnum(a.n)+' | '+a.o+' | Rel. '+relat(a)+' | julgado em '+jul(a)+' | '+fpub(a.p)+'\nCITAÇÃO: '+cita(a)+'\nCONSULTA: '+link(a)+'\nEMENTA:\n'+femen(a.e)+'\n').join('');
   const u=URL.createObjectURL(new Blob(['\ufeff'+cab+corpo],{type:'text/plain;charset=utf-8'}));const l=document.createElement('a');l.href=u;l.download='jurisprudencia_ambiental_STJ_'+($('#f-tema').value||'busca')+'.txt';document.body.appendChild(l);l.click();l.remove();};
 $('#b-buscar').onclick=buscar;$('#q').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});let tq;$('#q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(buscar,280);});
 $$('.modo').forEach(b=>b.onclick=()=>{modo=b.dataset.m;$$('.modo').forEach(x=>x.classList.toggle('on',x===b));buscar();});
@@ -298,12 +316,17 @@ $('#b-limpar').onclick=()=>{$('#q').value='';['#f-orgao','#f-tema','#f-de','#f-a
 /* carga dos dados só quando o buscador ou os repetitivos são abertos */
 function carregar(lista,fim){if(!lista.length)return fim();const s=document.createElement('script');s.src='dados/'+lista[0];s.onload=s.onerror=()=>{$('#carga').textContent='Carregando a base: '+window.JV.acordaos.length.toLocaleString('pt-BR')+' acórdãos.';carregar(lista.slice(1),fim);};document.body.appendChild(s);}
 inicio();prompts();
-let pedido=false;
+let pedido=false, trfN=0, trfCarregando=false;
+const prep=l=>{l.forEach(a=>{if(a._s)return;a._s=norm(femen(a.e)+' '+a.c+' '+a.n+' '+String(a.n).replace(/[.\-\/]/g,'')+' '+a.m);});window.JV.acordaos.sort((x,y)=>x.d<y.d?1:x.d>y.d?-1:0);};
 function garante(){if(pedido)return;pedido=true;$('#carga').textContent='Carregando a base.';
-  carregar(['repetitivos.js'].concat(ARQ.map(a=>'acordaos_'+a+'.js')),()=>{
-    window.JV.acordaos.forEach(a=>{a._s=norm(femen(a.e)+' '+a.c+' '+a.n+' '+a.n.replace(/\./g,'')+' '+a.m);});
-    window.JV.acordaos.sort((x,y)=>x.d<y.d?1:x.d>y.d?-1:0);
-    pronto=true;$('#carga').textContent='';repetitivos();buscar();});}
+  carregar(['repetitivos.js'].concat(ARQ.map(a=>'acordaos_'+a+'.js')),()=>{prep(window.JV.acordaos);pronto=true;$('#carga').textContent='';repetitivos();buscar();});}
+function trfInfo(){const F=M.trf1||[],el=$('#trf-info');if($('#f-trib').value==='STJ'||!F.length){el.style.display='none';return;}el.style.display='';
+  const ate=trfN?F[trfN-1].de:'';const prox=F[trfN];
+  el.innerHTML=(trfN?'TRF1 carregado: julgados de '+ate+' em diante. ':'')+(trfCarregando?'Carregando julgados do TRF1.':(prox?'<button class="btn sm" id="trf-mais">Carregar também '+(prox.de===prox.ate?prox.de:prox.de+' a '+prox.ate)+' ('+prox.n.toLocaleString('pt-BR')+' julgados)</button>':'Toda a base do TRF1 está carregada.'));
+  const m=$('#trf-mais');if(m)m.onclick=trfMais;}
+function trfMais(){const F=M.trf1||[];if(trfCarregando||trfN>=F.length)return;trfCarregando=true;trfInfo();
+  carregar([F[trfN].arq],()=>{trfN++;trfCarregando=false;prep(window.JV.acordaos);$('#carga').textContent='';trfInfo();if(pronto)buscar();});}
+$('#f-trib').onchange=()=>{if($('#f-trib').value!=='STJ'&&!trfN)trfMais();trfInfo();buscar();};
 const ir0=ir;ir=function(p){ir0(p);if(p==='buscar'||p==='repetitivos')garante();};
 $$('nav.tabs button').forEach(b=>b.onclick=()=>ir(b.dataset.p));
 $$('[data-ir]').forEach(b=>b.onclick=e=>{e.preventDefault();ir(b.dataset.ir);});
