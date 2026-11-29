@@ -1,4 +1,4 @@
-> Neste pacote: "peças fornecidas" ou "arquivo anexado" são os arquivos de meu_trabalho/entrada/<número do processo>/; jurisprudência vem só de sistema/base/, conforme pesquisa_jurisprudencia.md. Grave o resultado em meu_trabalho/saida/<número do processo>/ e registre no painel.
+> Neste pacote: "peças fornecidas" ou "arquivo anexado" são os arquivos de meu_trabalho/entrada/<número do processo>/; jurisprudência vem só de sistema/base/, conforme pesquisa_jurisprudencia.md. Grave o resultado conforme gravar_na_cabine.md.
 
 **Quando usar:** Com a ficha conferida. Redige apenas o relatório, sem fundamentação e sem dispositivo.
 

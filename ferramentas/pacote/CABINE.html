@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabine de trabalho · Justiça Verde</title><style>
+:root{--bg:#F4F7FB;--card:#fff;--ink:#12284A;--txt:#2B3A52;--mute:#64748B;--line:#E2E8F0;--soft:#ECF6F3;--g1:#7ED957;--g2:#2FA98F;--g3:#1E6FD9;--amber:#FFF4DB;--ok:#1F9D6B}
+body.escuro{--bg:#0E1726;--card:#16223A;--ink:#E8EEF8;--txt:#CFD8E6;--mute:#93A3BB;--line:#26354F;--soft:#173233;--amber:#3A3020}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 Inter,system-ui,Segoe UI,Roboto,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;gap:12px;padding:9px 18px}.logo{width:40px;height:40px;flex:none}.marca{flex:1;min-width:0}.marca b{display:block;font-size:18px;color:var(--ink)}.marca span{font-size:12.5px;color:var(--mute)}
+.ibtn{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.ibtn svg,.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;gap:7px;font:700 13.5px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;text-decoration:none;white-space:nowrap}.btn:hover{border-color:var(--g2)}
+.btn.prim{background:linear-gradient(100deg,#35A853,var(--g2) 50%,var(--g3));color:#fff;border:0}.btn.grande{font-size:16px;padding:14px 24px}
+main{max-width:1180px;margin:0 auto;padding:22px 18px 40px}h1{color:var(--ink);font-size:26px;margin:4px 0 6px}h2{color:var(--ink);font-size:17px;margin:0 0 10px}
+.dica{color:var(--mute);font-size:13.5px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.inicio{max-width:640px;margin:40px auto;text-align:center}.inicio .card{text-align:left;margin-top:18px}
+input[type=text]{font:15px Inter,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--txt);width:100%}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:14px}
+.proc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;text-align:left;font:inherit;color:inherit}.proc:hover{border-color:var(--g2)}
+.proc b{display:block;color:var(--ink);font-size:15.5px}.fase{display:inline-block;font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:linear-gradient(100deg,#35A853,var(--g2) 55%,var(--g3));border-radius:999px;padding:3px 9px;margin:6px 0}
+.vazio{border:1px dashed var(--line);border-radius:16px;padding:20px;color:var(--mute);background:var(--card)}
+.cab{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.cab h1{margin:0;font-size:21px;flex:1;min-width:240px}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;align-items:start}@media(max-width:980px){.lay{grid-template-columns:1fr}}
+.ed{display:flex;flex-direction:column;min-height:72vh}.tool{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.st{margin-left:auto;font-size:12.5px;color:var(--mute)}
+textarea{flex:1;width:100%;min-height:64vh;border:0;outline:0;resize:vertical;padding:22px 26px;font:16px/1.75 Georgia,"Times New Roman",serif;background:var(--card);color:var(--txt);border-radius:0 0 18px 18px}
+.aviso{background:var(--amber);border-radius:12px;padding:10px 14px;margin:10px 12px 0;font-size:13.5px;display:none}.aviso .btn{margin:6px 6px 0 0}
+.lado{position:sticky;top:76px;max-height:calc(100vh - 92px);display:flex;flex-direction:column;padding:0;overflow:hidden}
+.abas{display:flex;border-bottom:1px solid var(--line)}.abas button{flex:1;padding:12px 6px;border:0;background:none;font:700 13.5px Inter,sans-serif;color:var(--mute);cursor:pointer;border-bottom:3px solid transparent}.abas button.on{color:var(--ink);border-bottom-color:var(--g2)}
+.painel{overflow:auto;padding:14px 16px}.grupo{font:800 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:14px 0 6px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.ck input{margin-top:4px;width:17px;height:17px;accent-color:var(--g2);flex:none}.ck.feito .tx{opacity:.55;text-decoration:line-through}
+.ck .tx b{color:var(--ink);font-weight:600}.ck small{display:block;color:var(--mute)}.ck a{font-size:12.5px;font-weight:700;color:var(--g3)}
+.org{display:inline-block;font-size:10.5px;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:4px;background:var(--soft);color:var(--g2)}.org.internet{background:var(--amber);color:#9A6A00}
+.barra{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin:4px 0 2px}.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3))}
+pre.estudo{white-space:pre-wrap;font:13.5px/1.6 Inter,system-ui,sans-serif;margin:0}
+.doc{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+</style></head><body>
+<header><div class="bar"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ED957"/><stop offset=".5" stop-color="#2FA98F"/><stop offset="1" stop-color="#1560BD"/></linearGradient></defs><circle cx="50" cy="50" r="43" fill="none" stroke="url(#lg1)" stroke-width="12"/><circle cx="50" cy="50" r="24.5" fill="none" stroke="url(#lg1)" stroke-width="10"/><circle cx="50" cy="50" r="7" fill="url(#lg1)"/></svg><div class="marca"><b>Cabine de trabalho</b><span>Justiça Verde · Projeto Sinergia · pasta <span id="pasta-nome">não escolhida</span></span></div><button class="ibtn" id="tema" title="Claro ou escuro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16z" fill="currentColor"/></svg></button></div></header>
+<main>
+<section id="t-inicio" style="display:none"><div class="inicio">
+<h1>Cabine de trabalho</h1><p class="dica" style="font-size:15px">Aqui ficam as minutas, os estudos e os checklists que a IA grava na pasta do pacote. Você edita o texto e ele é salvo sozinho.</p>
+<p><button class="btn prim grande" id="ini-cont" style="display:none"></button></p>
+<p><button class="btn prim grande" id="ini-btn">Escolher a pasta JusticaVerde_IA</button></p>
+<div class="card"><div id="ini-msg"><b>Na primeira vez,</b> escolha a pasta <b>JusticaVerde_IA</b> e autorize a edição. Nas próximas, basta um clique em "Continuar". O navegador pede essa autorização por segurança, a cada vez que a cabine é aberta.</div></div>
+</div></section>
+<section id="t-lista" style="display:none">
+<div class="cab"><h1>Meus processos <span class="dica" style="font-weight:500">(<span id="n-proc">0</span>)</span></h1><button class="btn" id="atualizar"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Atualizar</button><button class="btn" id="trocar"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Trocar de pasta</button></div>
+<input type="text" id="busca" placeholder="Buscar por número, classe, tema ou parte"><div class="grade" id="grade"></div>
+</section>
+<section id="t-proc" style="display:none">
+<div class="cab"><button class="btn" id="voltar"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>Processos</button><h1><span id="p-num"></span> <button class="ibtn" id="num-copia" title="Copiar o número" style="display:inline-flex;width:30px;height:30px;vertical-align:middle"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button><div class="dica" id="p-info" style="font-weight:500"></div></h1></div>
+<div class="lay">
+<div class="card ed" style="padding:0"><div class="tool"><button class="btn prim" id="copiar"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copiar para o PJe</span></button><button class="btn" id="word"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Baixar para o Word</button><span class="st" id="st"></span></div>
+<div class="aviso" id="av"><b>A IA gravou uma versão nova da minuta enquanto você editava.</b><br><button class="btn" id="av-ver">Ver a versão da IA (a minha fica guardada)</button><button class="btn" id="av-manter">Manter a minha (a da IA fica guardada)</button></div>
+<textarea id="txt" spellcheck="true"></textarea></div>
+<div class="card lado"><div class="abas"><button data-a="ck">Checklist <span id="n-ck" class="dica"></span></button><button data-a="es">Estudo</button><button data-a="dc">Documentos</button></div>
+<div class="painel" id="ck"></div><div class="painel" id="es"></div><div class="painel" id="dc"></div></div>
+</div></section>
+</main>
+<script>
+(function(){
+const $=s=>document.querySelector(s);const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const stamp=()=>{const d=new Date(),z=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())+'_'+z(d.getHours())+'h'+z(d.getMinutes());};
+const hora=t=>new Date(t).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+const quando=t=>{const d=new Date(t);return d.toLocaleDateString('pt-BR')+' às '+hora(t);};
+try{if(localStorage.getItem('jv-tema')==='e')document.body.classList.add('escuro')}catch(e){}
+$('#tema').onclick=()=>{const e=document.body.classList.toggle('escuro');try{localStorage.setItem('jv-tema',e?'e':'c')}catch(x){}};
+// guarda da pasta (IndexedDB)
+const DB=()=>new Promise((ok,er)=>{const r=indexedDB.open('jv-cabine',1);r.onupgradeneeded=()=>r.result.createObjectStore('h');r.onsuccess=()=>ok(r.result);r.onerror=()=>er(r.error);});
+const guarda=async h=>{try{const d=await DB();d.transaction('h','readwrite').objectStore('h').put(h,'raiz');}catch(e){}};
+const lembra=async()=>{try{const d=await DB();return await new Promise(ok=>{const r=d.transaction('h').objectStore('h').get('raiz');r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null);});}catch(e){return null;}};
+let RAIZ=null,SAIDA=null,ATUAL=null,PASTA=null;
+async function sub(dir,nome,criar){try{return await dir.getDirectoryHandle(nome,{create:!!criar});}catch(e){return null;}}
+async function arq(dir,nome){try{const f=await (await dir.getFileHandle(nome)).getFile();return f;}catch(e){return null;}}
+async function grava(dir,nome,texto){const fh=await dir.getFileHandle(nome,{create:true});const w=await fh.createWritable();await w.write(texto);await w.close();return (await fh.getFile()).lastModified;}
+async function acharSaida(h){if(h.name==='saida')return h;let m=await sub(h,'meu_trabalho');if(m){return await sub(m,'saida',true);}if(h.name==='meu_trabalho')return await sub(h,'saida',true);return null;}
+async function usar(h){const s=await acharSaida(h);if(!s){tela('inicio');$('#ini-msg').innerHTML='<b>Esta não parece ser a pasta do pacote.</b> Escolha a pasta <b>JusticaVerde_IA</b>, a que tem as pastas sistema e meu_trabalho.';return;}RAIZ=h;SAIDA=s;await guarda(h);$('#pasta-nome').textContent=h.name;lista();}
+function tela(n){['inicio','lista','proc'].forEach(x=>$('#t-'+x).style.display=x===n?'':'none');}
+async function iniciar(){
+ if(!window.showDirectoryPicker){tela('inicio');$('#ini-btn').style.display='none';$('#ini-msg').innerHTML='<b>Abra este arquivo no Microsoft Edge ou no Google Chrome.</b> Outros navegadores não permitem que a cabine leia e grave na pasta.';return;}
+ const h=await lembra();
+ if(h){const p=await h.queryPermission({mode:'readwrite'});if(p==='granted'){await usar(h);return;}
+  tela('inicio');$('#ini-cont').style.display='';$('#ini-cont').textContent='Continuar na pasta '+h.name;$('#ini-cont').onclick=async()=>{if(await h.requestPermission({mode:'readwrite'})==='granted')usar(h);};return;}
+ tela('inicio');}
+$('#ini-btn').onclick=async()=>{try{const h=await showDirectoryPicker({mode:'readwrite',id:'jv'});usar(h);}catch(e){}};
+$('#trocar').onclick=async()=>{try{const h=await showDirectoryPicker({mode:'readwrite',id:'jv'});usar(h);}catch(e){}};
+// lista de processos
+let PROCS=[];
+async function lista(){tela('lista');ATUAL=null;PROCS=[];
+ for await (const [nome,h] of SAIDA.entries()){if(h.kind!=='directory')continue;let info={processo:nome};const f=await arq(h,'processo.json');if(f){try{info=Object.assign(info,JSON.parse(await f.text()));}catch(e){}}const m=await arq(h,'minuta.txt');info._t=Math.max(f?f.lastModified:0,m?m.lastModified:0);info._h=h;PROCS.push(info);}
+ PROCS.sort((a,b)=>b._t-a._t);mostraLista();}
+function mostraLista(){const q=norm($('#busca').value);const l=PROCS.filter(p=>!q||norm([p.processo,p.classe,p.tema,p.partes].join(' ')).includes(q));
+ $('#n-proc').textContent=PROCS.length;
+ $('#grade').innerHTML=PROCS.length?(l.map((p,i)=>'<button class="proc" data-i="'+PROCS.indexOf(p)+'"><b>'+esc(p.processo)+'</b><span class="fase">'+esc(p.fase||'Estudo')+'</span><div>'+esc(p.classe||'')+(p.tema?' · '+esc(p.tema):'')+'</div><div class="dica">'+esc(p.partes||'')+'</div><div class="dica">'+(p._t?'Atualizado em '+quando(p._t):'')+'</div></button>').join('')||'<div class="vazio">Nada encontrado.</div>'):'<div class="vazio"><b>Nenhum processo na pasta de saída ainda.</b><br>Peça à IA para analisar um processo. Ela grava aqui o estudo, a minuta e o checklist de cada um.</div>';
+ document.querySelectorAll('.proc').forEach(b=>b.onclick=()=>abre(PROCS[+b.dataset.i]));}
+$('#busca').oninput=mostraLista;$('#voltar').onclick=()=>lista();$('#atualizar').onclick=()=>lista();
+// processo
+let conhecido=0,sujo=false,tSalva=null,CK=null,ckT=0,esT=0;
+async function abre(p){ATUAL=p;PASTA=p._h;tela('proc');$('#p-num').textContent=p.processo;$('#p-info').textContent=[p.classe,p.tema,p.juizo].filter(Boolean).join(' · ');
+ sujo=false;ckT=0;esT=0;CK=null;$('#av').style.display='none';await carregaMinuta(true);await carregaChecklist();await carregaEstudo();await carregaDocs();aba('ck');}
+async function carregaMinuta(primeira){const f=await arq(PASTA,'minuta.txt');if(!f){if(primeira){$('#txt').value='';$('#txt').placeholder='A minuta aparece aqui quando a IA gravar. Você também pode começar a escrever; o texto é salvo sozinho na pasta do processo.';conhecido=0;$('#st').textContent='Sem minuta gravada';}return;}
+ if(primeira||f.lastModified>conhecido){if(!primeira&&sujo){$('#av').style.display='block';return;}$('#txt').value=await f.text();
+  if(!primeira)$('#st').textContent='Nova versão gravada pela IA às '+hora(f.lastModified);else $('#st').textContent='Última atualização em '+quando(f.lastModified);conhecido=f.lastModified;}}
+$('#txt').addEventListener('input',()=>{sujo=true;$('#st').textContent='Salvando...';clearTimeout(tSalva);tSalva=setTimeout(salva,1200);});
+async function salva(){try{const f=await arq(PASTA,'minuta.txt');if(f&&f.lastModified>conhecido){$('#av').style.display='block';$('#st').textContent='Não salvo: a IA gravou uma versão nova';return;}
+ conhecido=await grava(PASTA,'minuta.txt',$('#txt').value);sujo=false;$('#st').textContent='Salvo às '+hora(conhecido);}catch(e){$('#st').textContent='Não foi possível salvar: '+e.message;}}
+$('#av-ver').onclick=async()=>{const vs=await sub(PASTA,'versoes',true);const n='minuta_editada_cabine_'+stamp()+'.txt';await grava(vs,n,$('#txt').value);sujo=false;$('#av').style.display='none';conhecido=0;await carregaMinuta(false);$('#st').textContent='Carregada a versão da IA. A sua edição foi guardada em versoes/'+n;};
+$('#av-manter').onclick=async()=>{const vs=await sub(PASTA,'versoes',true);const f=await arq(PASTA,'minuta.txt');if(f)await grava(vs,'minuta_da_ia_'+stamp()+'.txt',await f.text());conhecido=await grava(PASTA,'minuta.txt',$('#txt').value);sujo=false;$('#av').style.display='none';$('#st').textContent='Mantida a sua versão. A da IA foi guardada em versoes/';};
+$('#copiar').onclick=async()=>{try{await navigator.clipboard.writeText($('#txt').value);}catch(e){$('#txt').select();document.execCommand('copy');}$('#copiar').lastChild.textContent='Copiado';setTimeout(()=>$('#copiar').lastChild.textContent='Copiar para o PJe',1600);};
+$('#word').onclick=async()=>{const ps=$('#txt').value.split(/\n/).map(l=>'<p style="margin:0 0 10pt;text-align:justify">'+(esc(l)||'&nbsp;')+'</p>').join('');
+ const html='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"></head><body style="font-family:\'Times New Roman\';font-size:12pt;line-height:1.5">'+ps+'</body></html>';
+ const blob=new Blob(['﻿'+html],{type:'application/msword'});const n='minuta_'+stamp()+'.doc';
+ try{const fh=await PASTA.getFileHandle(n,{create:true});const w=await fh.createWritable();await w.write(blob);await w.close();}catch(e){}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=n;a.click();$('#st').textContent='Word gravado na pasta do processo ('+n+')';carregaDocs();};
+$('#num-copia').onclick=async()=>{try{await navigator.clipboard.writeText(ATUAL.processo);$('#num-copia').title='Copiado';}catch(e){}};
+// checklist
+async function carregaChecklist(){const f=await arq(PASTA,'checklist.json');if(!f){CK=null;$('#ck').innerHTML='<div class="vazio">O checklist aparece aqui quando a IA gravar a minuta.</div>';return;}
+ if(f.lastModified===ckT&&CK)return;ckT=f.lastModified;try{CK=JSON.parse(await f.text());}catch(e){$('#ck').innerHTML='<div class="vazio">O arquivo checklist.json está com erro de formato. Peça à IA para regravá-lo.</div>';return;}
+ desenhaCk();}
+function desenhaCk(){const it=(CK.itens||[]);const ok=it.filter(x=>x.conferido).length;const ORD=['Pendência','Fato','Julgado','Norma','Estatística','Internet','Modelo','Sem modelo'];
+ const tipos=[...new Set([...ORD.filter(t=>it.some(x=>x.tipo===t)),...it.map(x=>x.tipo)])];
+ let h='<div class="dica">'+ok+' de '+it.length+' itens conferidos</div><div class="barra"><i style="width:'+(it.length?ok*100/it.length:0)+'%"></i></div>';
+ tipos.forEach(t=>{h+='<div class="grupo">'+esc(t)+'</div>';it.forEach((x,i)=>{if(x.tipo!==t)return;h+='<label class="ck'+(x.conferido?' feito':'')+'"><input type="checkbox" data-ck="'+i+'"'+(x.conferido?' checked':'')+'><span class="tx"><b>'+esc(x.texto)+'</b>'+(x.origem?'<span class="org '+esc(x.origem)+'">'+esc(x.origem)+'</span>':'')+(x.fonte?'<small>'+esc(x.fonte)+'</small>':'')+(x.link?'<a href="'+esc(x.link)+'" target="_blank" rel="noopener">Abrir a fonte</a>':'')+'</span></label>';});});
+ $('#ck').innerHTML=h;$('#n-ck').textContent=it.length?ok+'/'+it.length:'';
+ document.querySelectorAll('[data-ck]').forEach(c=>c.onchange=async()=>{const f=await arq(PASTA,'checklist.json');try{const atual=JSON.parse(await f.text());const i=+c.dataset.ck;const alvo=(atual.itens||[]).find((x,k)=>k===i&&x.texto===CK.itens[i].texto)||(atual.itens||[]).find(x=>x.texto===CK.itens[i].texto);if(alvo)alvo.conferido=c.checked;CK=atual;ckT=await grava(PASTA,'checklist.json',JSON.stringify(atual,null,2));desenhaCk();}catch(e){}});}
+async function carregaEstudo(){const f=await arq(PASTA,'estudo.txt');if(!f){$('#es').innerHTML='<div class="vazio">O estudo do processo aparece aqui quando a IA gravar a análise.</div>';return;}if(f.lastModified===esT)return;esT=f.lastModified;$('#es').innerHTML='<div class="dica" style="margin-bottom:8px">Atualizado em '+quando(f.lastModified)+'</div><pre class="estudo">'+esc(await f.text())+'</pre>';}
+async function carregaDocs(){let h='';const docs=[];for await (const [n,x] of PASTA.entries()){if(x.kind==='file'&&/\.(docx?|pdf|odt)$/i.test(n))docs.push(n);}
+ docs.sort().reverse().forEach(n=>h+='<div class="doc"><span>'+esc(n)+'</span><button class="btn" data-doc="'+esc(n)+'">Abrir</button></div>');
+ const vs=await sub(PASTA,'versoes');let nv=0;if(vs){for await (const [n] of vs.entries())nv++;}
+ const ent=await sub(RAIZ,'meu_trabalho').then(m=>m&&sub(m,'entrada')).then(e=>e&&sub(e,ATUAL.processo));let ne=0;if(ent){for await (const _ of ent.entries())ne++;}
+ $('#dc').innerHTML=(h||'<div class="vazio">Nenhum documento em Word ainda. Use "Baixar para o Word" ou peça à IA.</div>')+'<p class="dica">Versões anteriores da minuta guardadas: '+nv+'. Peças na entrada deste processo: '+ne+'.</p>';
+ document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=async()=>{const f=await arq(PASTA,b.dataset.doc);const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();});}
+function aba(n){document.querySelectorAll('.abas button').forEach(b=>b.classList.toggle('on',b.dataset.a===n));['ck','es','dc'].forEach(x=>$('#'+x).style.display=x===n?'':'none');}
+document.querySelectorAll('.abas button').forEach(b=>b.onclick=()=>aba(b.dataset.a));
+setInterval(async()=>{if(!ATUAL)return;try{await carregaMinuta(false);await carregaChecklist();await carregaEstudo();}catch(e){}},4000);
+setInterval(()=>{if(SAIDA&&!ATUAL&&$('#t-lista').style.display==='')lista();},15000);
+iniciar();
+})();
+</script></body></html>

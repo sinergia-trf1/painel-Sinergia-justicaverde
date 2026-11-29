@@ -10,7 +10,7 @@ A base está em `sistema/base/`: STJ e TRF1, um arquivo por tema e período, e `
 5. Prefira o julgado mais recente e o de maior hierarquia (repetitivo, Seção, Turma do STJ; depois TRF1). Sinalize divergência.
 
 ## Regras
-1. Base fechada. Cite apenas julgados que constem dos arquivos de `sistema/base/`. Nunca de memória ou da internet.
+1. Base fechada primeiro. Cite julgados que constem dos arquivos de `sistema/base/`. Se a base não trouxer julgado sobre o ponto e a ferramenta tiver internet, avise a pessoa e pesquise só em site oficial (STF, STJ, TRF1, CJF). Julgado da internet só entra se você abriu a página nesta conversa; vai com o link e, no checklist, com origem "internet". Nunca cite de memória.
 2. Transcrição literal, caractere a caractere, entre aspas. Supressão no meio marcada com [...].
 3. Depois de cada transcrição, a linha CITAÇÃO do julgado entre parênteses, exatamente como no arquivo, e o endereço da linha CONSULTA.
 4. Dupla checagem: releia no arquivo cada trecho e confira sequência de pelo menos seis palavras. Trecho não localizado é excluído.
