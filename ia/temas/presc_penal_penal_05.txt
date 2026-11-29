@@ -1,7 +1,7 @@
 PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
 TEMA: Prescrição e extinção da punibilidade (matéria penal)
 ARQUIVO 5 DE 13 · julgados de 08/09/2020 a 10/08/2021
-ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+ÍNDICE GERAL: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/indice.txt
 
 REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
 1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.

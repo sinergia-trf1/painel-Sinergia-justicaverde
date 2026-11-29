@@ -1,7 +1,7 @@
 PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
 TEMA: Auto de infração, multa e execução fiscal ambiental (matéria cível)
 ARQUIVO 49 DE 101 · julgados de 13/08/2019 a 20/08/2019
-ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+ÍNDICE GERAL: https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/indice.txt
 
 REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
 1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.

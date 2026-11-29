@@ -1,6 +1,6 @@
 # Gera a base em texto estático (pasta ia/) para leitura por ferramentas de IA a partir do endereço público.
 import json,os,re,sys,glob,shutil
-BASE=sys.argv[1] if len(sys.argv)>1 else 'https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/'
+BASE=sys.argv[1] if len(sys.argv)>1 else 'https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/'
 POR=40; MAXC=80000
 def carrega(p,pref):
     s=open(p,encoding='utf-8').read().strip(); i=s.index(pref)+len(pref); s=s[i:]

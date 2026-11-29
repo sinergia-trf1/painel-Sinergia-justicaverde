@@ -2,5 +2,5 @@
 
 Base de jurisprudência ambiental do STJ em texto, para leitura por ferramentas de IA.
 
-- [Índice da base](https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt)
-- [Temas repetitivos](https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/repetitivos.txt)
+- [Índice da base](https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/indice.txt)
+- [Temas repetitivos](https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/ia/repetitivos.txt)
