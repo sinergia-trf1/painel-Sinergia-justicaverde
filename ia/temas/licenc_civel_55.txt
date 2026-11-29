@@ -1,0 +1,332 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Licenciamento e competência administrativa (matéria cível)
+ARQUIVO 55 DE 56 · julgados de 13/09/1994 a 13/05/2003
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: MC n. 5.639 | Primeira Turma | Rel. Min. José Delgado | julgado em 13/05/2003 | DJ de 02/06/2003 PG:00183
+CITAÇÃO: (MC n. 5.639, Rel. Min. José Delgado, Primeira Turma, julgado em 13/05/2003, DJ de 02/06/2003 PG:00183.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201289314
+EMENTA:
+PROCESSUAL CIVIL. MEDIDA CAUTELAR. ANTECIPAÇÃO DOS EFEITOS DA TUTELA PRETENDIDA NO RECURSO ESPECIAL. RESTABELECIMENTO DOS COMANDOS DE LICENÇA AMBIENTAL. ANÁLISE DE PROVA DOCUMENTAL. IMPOSSIBILIDADE. INEXISTÊNCIA DOS PRESSUPOSTOS DO FUMUS BONI JURIS E DO PERICULUM IN MORA. 1. Medida Cautelar Inominada, consubstanciada na antecipação dos efeitos da tutela pretendida no recurso especial interposto, para o fim de restabelecer os comandos da Licença Ambiental nº 004/99, da requerida Fundação Estadual de Meio Ambiente de Santa Catarina. 2. O poder geral de cautela há que ser entendido com uma amplitude compatível com a sua finalidade primeira, que é a de assegurar a perfeita eficácia da função jurisdicional. Insere-se aí a garantia da efetividade da decisão a ser proferida. 3. O provimento cautelar tem pressupostos específicos para sua concessão. São eles: o risco de ineficácia do provimento principal e a plausibilidade do direito alegado (periculum in mora e fumus boni iuris), que, presentes, determinam a necessidade da tutela cautelar e a inexorabilidade de sua concessão, para que se protejam aqueles bens ou direitos de modo a se garantir a produção de efeitos concretos do provimento jurisdicional principal. 4. A possibilidade de concessão de tutela antecipada em sede de recurso especial está vinculada a situações em que a discussão do litígio está situada em campo exclusivo de interpretação e aplicação de legislação infraconstitucional, sem necessidade de exame de provas depositadas nos autos. 5. In casu, o v. Acórdão a quo, analisando a prova documental depositada, entendeu que a licença concedida, por não ter alcançado o plano da validade, não atingiu o plano da eficácia. 6. Situação requerida na presente Cautelar que se apresenta deveras peculiar, fazendo-se prudente o exame das provas, de todas as respostas das partes rés e da legislação pertinente ao tema debatido para que se conclua pelo deferimento, ou não, do pleito da requerente. Conjunto dos fatos alegados, ao ser analisado com a legislação que rege a espécie, que não provoca, de imediato, dano irreparável ou de difícil reparação à requerente. 7. Ausentes, conseqüentemente, prova inequívoca do direito adquirido alegado. Não convencimento da verossimilhança das alegações desenvolvidas pela parte requerente. 8. Medida Cautelar improcedente.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: MS
+ n. 8.844 | Primeira Seção | Rel. Min. Franciulli Netto | julgado em 23/04/2003 | DJ de 04/08/2003 PG:00211
+CITAÇÃO: (MS
+ n. 8.844, Rel. Min. Franciulli Netto, Primeira Seção, julgado em 23/04/2003, DJ de 04/08/2003 PG:00211.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201765886
+EMENTA:
+ADMINISTRATIVO. LICITAÇÃO. PROGRAMA DE DESENVOLVIMENTO SUSTENTÁVEL DO PANTANAL. CONTRATAÇÃO DE EMPRESA DE GERENCIAMENTO. REVOGAÇÃO. ARTIGO 49 DA LEI N. 8.666/1993. SÚMULA N. 473/STF. OCORRÊNCIA DE FATOS SUPERVENIENTES SUFICIENTES. AUSÊNCIA DE DEMONSTRAÇÃO DE DIREITO LÍQUIDO E CERTO. "A autoridade competente para a aprovação do procedimento somente poderá revogar a licitação por razões de interesse público decorrente de fato superveniente devidamente comprovado, pertinente e suficiente para justificar tal conduta, devendo anulá-la por ilegalidade, de ofício ou por provocação de terceiros, mediante parecer escrito e devidamente fundamentado" (artigo 49, caput, da Lei n. 8.666/93). A revogação, consoante o ensinamento de Marçal Justen Filho, funda-se "em juízo que apura a conveniência do ato relativamente ao interesse público. No exercício de competência discricionária, a Administração desfaz seu ato anterior para reputá-lo incompatível com o interesse público. (...) Após praticado o ato, a Administração verifica que o interesse público poderia ser melhor satisfeito por outra via. Promoverá, então, o desfazimento do ato anterior" ("Comentários à Lei de Licitações e Contratos Administrativos", 9ª ed., Dialética, São Paulo, 2002, p. 438). In casu, diante da ocorrência dos fatos supervenientes apontados pela autoridade impetrada, que tenham modificado a necessidade de contratação da empresa gestora, a revogação mostra-se devidamente motivada. A ausência de recursos orçamentários suficientes e a necessidade de melhor aproveitamento dos escassos recursos disponíveis, porque reduzidos, são fatos supervenientes inviabilizadores da contratação da empresa de gerenciamento. Com efeito, "a inexistência de reserva orçamentária é mais que um motivo justo para revogar-se a licitação (Lei 8.666/1993). Nela se traduz um impedimento ao avanço do procedimento" (MS n. 4482/DF, Rel. Min. Humberto Gomes de Barros, DJ de 21/10/1996). Os custos previstos na Fase I do Programa Pantanal para distribuição à empresa de gestão eram de US$ 5.700.000,00 (cinco milhões e setecentos mil dólares) (fl. 82), razão pela qual não estava o Governo Brasileiro obrigado a contratar a impetrante, em conformidade com o que dispõe a Cláusula 4.13 das Disposições Especiais do Contrato de Empréstimo n. 1.290/OC-BR firmado com o BID. A revogação da licitação em exame fundamenta-se, também, na demonstração, após o início do Programa Pantanal, de que a própria Administração estava apta a realizar parte do projeto, possibilitando uma melhor gestão dos recursos, em atendimento aos princípios da eficiência e economicidade. Verificado que o provável financiamento do Japan Bank for International Cooperation - JBIC ao Projeto foi orçado em 47,54% do total dos recursos, procede a alegação da autoridade impetrada de que, estando ainda na fase preliminar de negociações com aquela instituição financeira, "seria ocioso contratar, imediatamente, serviço de apoio ao gerenciamento de ações que só serão efetivamente desenvolvidas daqui a dois ou três anos" (fl. 124). Ausência de demonstração pela impetrante da alegada inexperiência dos técnicos do Ministério do Meio Ambiente e dos co-executores na execução de projetos dessa natureza; da exigência de sua contratação condição ao empréstimo pelo BID; e da proibição de que a verba destinada ao gerenciamento seja realocada para outras atividades sem o prévio consentimento daquela instituição financeira. Constatação, pelo Tribunal de Contas da União, de irregularidades no procedimento licitatório para a contratação da empresa de gerenciamento para o Programa Pantanal e recomendação, pela Secretaria Federal de Controle Interno na Corregedoria-Geral da União, de seu cancelamento e instauração de um novo, "com alteração substantiva da composição da comissão de licitação, adotando-se critérios mais objetivos de julgamento, com maior transparência ao processo" (fl. 291). Segurança denegada.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: MS
+ n. 8.716 | Primeira Seção | Rel. Min. Luiz Fux | julgado em 26/02/2003 | DJ de 17/03/2003 PG:00171
+CITAÇÃO: (MS
+ n. 8.716, Rel. Min. Luiz Fux, Primeira Seção, julgado em 26/02/2003, DJ de 17/03/2003 PG:00171.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201405454
+EMENTA:
+MANDADO DE SEGURANÇA. COMPETÊNCIA ORIGINÁRIA. ATO DE PRESIDENTE DO IBAMA. INCOMPETÊNCIA DO STJ. ERRÔNEA INDICAÇÃO DA AUTORIDADE COATORA. ILEGITIMIDADE PASSIVA AD CAUSAM. EXTINÇÃO DO PROCESSO (ART. 267, VI, DO CPC). 1. O STJ é incompetente, ratione personae, para processar e julgar mandado de segurança originário contra ato do Presidente do IBAMA, à luz do art. 105, inciso I, alínea "b", da Constituição Federal. 2. Considera-se autoridade coatora a pessoa que ordena ou omite a prática do ato impugnado e não o superior que edita normas para a sua execução 3. Ilegitimidade passiva de Ministro de Estado, porquanto não comprovado ato concreto por ele praticado, para qualificá-lo como autoridade coatora. 4. Extinção do writ, sem exame do mérito, com fulcro no artigo 267, VI, do Código de Processo Civil, em relação ao Ministro de Estado, em face à sua ilegitimidade passiva. Precedentes do STJ.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: AgRg na MC n. 5.639 | Primeira Turma | Rel. Min. José Delgado | julgado em 17/12/2002 | DJ de 24/03/2003 PG:00140
+CITAÇÃO: (AgRg na MC n. 5.639, Rel. Min. José Delgado, Primeira Turma, julgado em 17/12/2002, DJ de 24/03/2003 PG:00140.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200201289314
+EMENTA:
+PROCESSUAL CIVIL. AGRAVO REGIMENTAL CONTRA DECISÃO QUE INDEFERIU LIMINAR EM MEDIDA CAUTELAR. ANTECIPAÇÃO DOS EFEITOS DA TUTELA PRETENDIDA NO RECURSO ESPECIAL. RESTABELECIMENTO DOS COMANDOS DE LICENÇA AMBIENTAL. ANÁLISE DE PROVA DOCUMENTAL. IMPOSSIBILIDADE. INEXISTÊNCIA DOS PRESSUPOSTOS DO FUMUS BONI JURIS E DO PERICULUM IN MORA. 1. Agravo regimental interposto contra decisão que indeferiu pedido liminar em Medida Cautelar, consubstanciada na antecipação dos efeitos da tutela pretendida no recurso especial interposto, para o fim de restabelecer os comandos da Licença Ambiental nº 004/99, da requerida Fundação Estadual de Meio Ambiente de Santa Catarina. 2. A adoção de medidas cautelares (inclusive as liminares inaudita altera pars) é fundamental para o próprio exercício da função jurisdicional, que não deve encontrar obstáculos, salvo no ordenamento jurídico. Portanto, o poder geral de cautela há que ser entendido com uma amplitude compatível com a sua finalidade primeira, que é a de assegurar a perfeita eficácia da função jurisdicional. Insere-se, aí, sem dúvida, a garantia da efetividade da decisão a ser proferida. 3. O provimento cautelar tem pressupostos específicos para sua concessão. São eles: o risco de ineficácia do provimento principal e a plausibilidade do direito alegado (periculum in mora e fumus boni iuris), que, presentes, determinam a necessidade da tutela cautelar e a inexorabilidade de sua concessão, para que se protejam aqueles bens ou direitos de modo a se garantir a produção de efeitos concretos do provimento jurisdicional principal. 4. A possibilidade de concessão de tutela antecipada em sede de recurso especial está vinculada a situações em que a discussão do litígio está situada em campo exclusivo de interpretação e aplicação de legislação infraconstitucional, sem necessidade de exame de provas depositadas nos autos. 5. In casu, o v. Acórdão a quo, analisando a prova documental depositada, entendeu que a licença concedida, por não ter alcançado o plano da validade, não atingiu o plano da eficácia. 6. Ausentes, conseqüentemente, prova inequívoca do direito adquirido alegado. Não convencimento da verossimilhança das alegações desenvolvidas pela parte requerente. 7. Agravo regimental não provido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp n. 447.639 | Primeira Turma | Rel. Min. José Delgado | julgado em 07/11/2002 | DJ de 09/12/2002 PG:00308
+CITAÇÃO: (REsp n. 447.639, Rel. Min. José Delgado, Primeira Turma, julgado em 07/11/2002, DJ de 09/12/2002 PG:00308.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200867668
+EMENTA:
+ADMINISTRATIVO. RECURSO ESPECIAL. IBAMA. ÁREA DE PROTEÇÃO AMBIENTAL. IMPOSSIBILIDADE DE CONSTRUÇÃO SEM LICENCIAMENTO. TERMO DE EMBARGO SEM EMBASAMENTO NORMATIVO. AUSÊNCIA DO DEVIDO PROCESSO LEGAL. EXERCÍCIO DE DEFESA. NULIDADE. 1. Demanda em face de suposta infração, por parte do autor, aos preceitos ditados no art. 40, da Lei n° 9.605/98, na Resolução CONAMA nº 13/90, no art. 6°, § 7°, do Decreto nº 90.883/85, e no art. 14, I, da Lei n°6.938/81. 2. Constitui infração, a construção de obra em área de proteção ambiental, sem o devido licenciamento, ocasionando, via de conseqüência, a aplicação das sanções atinentes à matéria. 3. Inexistente embasamento normativo ao Termo de Embargos lançado, impossibilitando o exercício da defesa ao autuado, restam invalidados seus efeitos desde a sua lavra. 4. Ato inquinado não atende à técnica administrativa, a qual só é permitida a realização de algum ato se houver expressa previsão legal, além de que, quando se tratar de sanção, o preceito permissivo deve constar obrigatoriamente do instrumento executório, a fim de possibilitar competente ciência e eventual defesa por parte do administrado. 5. Não se encontrando no Termo de Embargos seu embasamento normativo, de forma que possibilite ao administrado o exercício de sua defesa e compreenda de onde adveio sua punição, têm-se por nulos os seus efeitos desde a sua lavratura, devendo o mesmo ser afastado do mundo jurídico. 6. Em homenagem ao devido processo legal, não vinga processo administrativo para aplicar sanções, sem o oferecimento de prazo e condições para o exercício de defesa. 7. Recurso não provido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: MC n. 4.831 | Primeira Turma | Rel. Min. José Delgado | julgado em 15/08/2002 | DJ de 23/09/2002 PG:00223
+CITAÇÃO: (MC n. 4.831, Rel. Min. José Delgado, Primeira Turma, julgado em 15/08/2002, DJ de 23/09/2002 PG:00223.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200200308279
+EMENTA:
+PROCESSO CIVIL. CAUTELAR. RECURSO ESPECIAL. EFEITO SUSPENSIVO. 1. Julga-se procedente Medida Cautelar para emprestar efeito suspensivo a Recurso Especial quando presentes a fumaça do bom direito e o perigo da demora. 2. Ação Civil Pública por questões ambientais. Indústria localizada em região considerada como de proteção ambiental pelo Ministério Público. Licenciamento concedido pelo Instituto Ambiental do Paraná. 3. Liminar em primeiro e segundo graus proibindo o funcionamento da empresa. Dispêndio de altos recursos financeiros com aquisição de máquinas, contratação de profissionais e elaboração de projetos. 4. Procedência do pedido. Efeito suspensivo ao Recurso Especial interposto. 5. Caracterização do fumus boni iuris e do periculum in mora.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: CC
+ n. 33.061 | Primeira Seção | Rel. Min. Laurita Vaz | julgado em 27/02/2002 | DJ de 08/04/2002 PG:00120 JBC VOL.:00044 PG:00139 RJADCOAS VOL.:00037 PG:00052 RSTJ VOL.:00154 PG:00023
+CITAÇÃO: (CC
+ n. 33.061, Rel. Min. Laurita Vaz, Primeira Seção, julgado em 27/02/2002, DJ de 08/04/2002 PG:00120 JBC VOL.:00044 PG:00139 RJADCOAS VOL.:00037 PG:00052 RSTJ VOL.:00154 PG:00023.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101107293
+EMENTA:
+CONFLITO DE COMPETÊNCIA. AÇÕES CIVIS PÚBLICAS. JUÍZO ESTADUAL E FEDERAL. CONEXÃO. OBRAS ÀS MARGENS DE RIO FEDERAL REALIZADAS POR MUNICÍPIO. EVENTUAIS DANOS AO MEIO AMBIENTE. INTERESSE DA UNIÃO E DE AUTARQUIA FEDERAL (IBAMA). ART. 109, I, CF. COMPETÊNCIA DA JUSTIÇA FEDERAL. PRECEDENTES. 1. Consoante o disposto no art. 109, inciso I, da Carta Magna, a competência para processar e julgar as ações é da Justiça Federal, uma vez que as aludidas obras estão sendo realizadas em rio federal, pertencente à União (art. 20, inciso III, CF), tendo esta manifestado o interesse em integrar a lide, bem assim o IBAMA, autarquia federal. 2. Conflito conhecido para declarar competente a Justiça Federal.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: AgRg na MC n. 4.124 | Primeira Turma | Rel. Min. José Delgado | julgado em 04/12/2001 | DJ de 04/03/2002 PG:00182
+CITAÇÃO: (AgRg na MC n. 4.124, Rel. Min. José Delgado, Primeira Turma, julgado em 04/12/2001, DJ de 04/03/2002 PG:00182.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200101058594
+EMENTA:
+PROCESSUAL CIVIL. MEDIDA CAUTELAR. LIMINAR. DIREITO AMBIENTAL. 1. Liminar concedida, em sede de medida cautelar, para conceder efeito suspensivo a recurso especial apresentado para o fim de garantir, até julgamento final do inconformismo extremo, que empresa industrial, portadora de licenciamento emanado por órgão ambiental, seja instalado e comece a operar no local permitido pela Prefeitura. 2. Reconhecimento, por órgão ambiental, de que a empresa não é poluente. 3. A fumaça do bom direito faz-se presente, em face da concessão de autorização para a empresa operar no local. 4. Risco de ser criada situação fática irreversível, em face das circunstâncias que cercam o empreendimento. 5. Liminar mantida. Agravo regimental improvido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: CC
+ n. 26.367 | Primeira Seção | Rel. Min. Francisco Falcão | julgado em 22/08/2001 | DJ de 18/02/2002 PG:00222
+CITAÇÃO: (CC
+ n. 26.367, Rel. Min. Francisco Falcão, Primeira Seção, julgado em 22/08/2001, DJ de 18/02/2002 PG:00222.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900557255
+EMENTA:
+AÇÃO CIVIL PÚBLICA PROMOVIDA PELO MINISTÉRIO PÚBLICO ESTADUAL. DANOS AO MEIO AMBIENTE. COMPETÊNCIA DA JUSTIÇA ESTADUAL. Não havendo intervenção da União ou de órgãos da administração federal, nem notícia da repercussão de possível dano ambiental no território ou em outro Estado da Federação, somado-se ao fato de que a ação civil pública partiu do Ministério Público Estadual, verifica-se a falta de interesse da União, exsurgindo a competência da Justiça Estadual. Conflito positivo conhecido, declarando-se a competência da Justiça Estadual.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: EDcl no REsp
+ n. 147.487 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 16/08/2001 | DJ de 08/10/2001 PG:00190
+CITAÇÃO: (EDcl no REsp
+ n. 147.487, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 16/08/2001, DJ de 08/10/2001 PG:00190.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700633080
+EMENTA:
+PROCESSUAL CIVIL ? EMBARGOS DECLARATÓRIOS ? AÇÃO CIVIL PÚBLICA ? DEFESA DO MEIO AMBIENTE ?COMPETÊNCIA DA EG. 1ª SEÇÃO ? RISTJ, ART. 9º, § 1º, XI ? INEXISTÊNCIA DE NULIDADE ? REJEIÇÃO DOS EMBARGOS. - Cabe às Turmas de Direito Público deste Tribunal a apreciação e julgamento de ação civil pública que visa à proteção do meio ambiente. - Inteligência do art. 9º, § 1º, XI do RISTJ. - Embargos de declaração rejeitados.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: EDcl no AgRg no REsp n. 180.620 | Primeira Turma | Rel. Min. Francisco Falcão | julgado em 28/05/2001 | DJ de 08/10/2001 PG:00164
+CITAÇÃO: (EDcl no AgRg no REsp n. 180.620, Rel. Min. Francisco Falcão, Primeira Turma, julgado em 28/05/2001, DJ de 08/10/2001 PG:00164.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800487697
+EMENTA:
+PROCESSUAL CIVIL. EMBARGOS DE DECLARAÇÃO. AÇÃO CIVIL PÚBLICA. DANO AO MEIO AMBIENTE. ANÁLISE, POR ESTA CORTE, DE DISPOSITIVOS CONSTITUCIONAIS. IMPOSSIBILIDADE. A análise de suposta violação a dispositivos constitucionais é de competência exclusiva do Excelso Pretório, conforme consta no art. 102, inc. III, da Carta Magna, por meio de recurso extraordinário, sendo, pois, defeso a esta Colenda Corte fazê-lo, ainda que para fins de prequestionamento. Embargos de declaração rejeitados.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: REsp n. 206.757 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 03/05/2001 | DJ de 25/06/2001 PG:00158 JBCC VOL.:00192 PG:00445 LEXSTJ VOL.:00147 PG:00126 RJADCOAS VOL.:00028 PG:00028 RSTJ VOL.:00146 PG:00197
+CITAÇÃO: (REsp n. 206.757, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 03/05/2001, DJ de 25/06/2001 PG:00158 JBCC VOL.:00192 PG:00445 LEXSTJ VOL.:00147 PG:00126 RJADCOAS VOL.:00028 PG:00028 RSTJ VOL.:00146 PG:00197.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900204344
+EMENTA:
+PROCESSUAL CIVIL ? AÇÃO CIVIL PÚBLICA ? DANOS CAUSADOS AO MEIO AMBIENTE ? JUSTIÇA ESTADUAL ? COMPETÊNCIA ? LOCAL DO DANO ? AUSÊNCIA DE INTERESSE DA AUTARQUIA FEDERAL ? CF, ART. 109, I E § 3º - PRECEDENTES. É competente o Juízo Estadual do foro onde ocorreu o fato criminoso que deu origem à lide, desde que não seja sede de Vara da Justiça Federal e constatado o desinteresse da autarquia federal (IBAMA). Na hipótese dos autos, o Município onde ocorreu o dano não integra o foro das Varas Federais, mas tão-só o foro estadual da Comarca local (Nova Prata), de ocorrência do dano ambiental. E, apesar de intimado o Instituto Brasileiro de Desenvolvimento Florestal ? IBDF, hoje IBAMA, para intervir no feito, não houve qualquer manifestação nos autos quanto ao tema em debate. Reconhecido o Juízo estadual da Comarca de Nova Prata para processar e julgar o feito. Recurso especial não conhecido.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: REsp n. 259.173 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 27/03/2001 | DJ de 11/06/2001 PG:00111
+CITAÇÃO: (REsp n. 259.173, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 27/03/2001, DJ de 11/06/2001 PG:00111.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000482463
+EMENTA:
+"ADMINISTRATIVO. IBAMA. INFRAÇÃO. APLICAÇÃO DE MULTA. 1 ? SÃO INVÁLIDOS OS ATOS NORMATIVOS PROVENIENTES DE DECRETOS-LEIS O NELES FUNDADOS, QUE NÃO SE ENCONTRAM ALBERGADOS PELA EXCEÇÃO CONSTANTE NO ARTIGO 25 DO ADCT. 2 ? REVESTE-SE DE ILEGALIDADE A PORTARIA DO IBAMA, FRUTO DE DELEGAÇÃO DE COMPETÊNCIA CONTIDA EM DECRETO-LEI NÃO ABRIGADO PELO CONGRESSO NACIONAL. 3 ? SÓ A LEI, EM SENTIDO FORMAL E MATERIAL, PODE DESCREVER INFRAÇÃO E IMPOR SANÇÕES. 4 ? RECURSO IMPROVIDO." (REsp. 120.285/DELGADO)
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: REsp n. 294.021 | Primeira Turma | Rel. Min. José Delgado | julgado em 20/02/2001 | DJ de 02/04/2001 PG:00263
+CITAÇÃO: (REsp n. 294.021, Rel. Min. José Delgado, Primeira Turma, julgado em 20/02/2001, DJ de 02/04/2001 PG:00263.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200001358707
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO RESCISÓRIA EM AÇÃO CIVIL PÚBLICA INTERPOSTA POR ASSOCIAÇÃO DO CONSUMIDOR. EMPRÉSTIMO COMPULSÓRIO SOBRE COMBUSTÍVEIS. DL Nº 2.288/86. RESTITUIÇÃO DO INDÉBITO. INDICAÇÃO DE CONTRARIEDADE A DISPOSITIVO CONSTITUCIONAL. IMPOSSIBILIDADE DE APRECIAÇÃO. COMPETÊNCIA EXPRESSA NO ART. 105, III, "A", DA CF/88. DISSÍDIO JURISPRUDENCIAL NÃO COMPROVADO. COISA JULGADA. REEXAME DE PROVA - SÚMULA Nº 07/STJ. AUSÊNCIA DE PREQUESTIONAMENTO. EFEITOS DA SENTENÇA. LEGITIMIDADE ATIVA. 1. Não se conhece de recurso especial quando a parte recorrente aponta como infringidos dispositivos constitucionais. 2. A Carta Política de 1988 é expressa e taxativa ao enumerar no inciso III, alínea "a", do art. 105, as possibilidades de se apreciar recurso especial. Dentre elas não se inclui o exame de contrariedade a dispositivos da Lei Maior, os quais é de competência exclusiva da Augusta Corte Suprema (art. 102, III, "a"). 3. Não cabe apreciar recurso especial fincado no art. 105, III, "c", da CF/88, quando a alegada divergência jurisprudencial não é devida e convenientemente demonstrada, nos moldes em que exigida pelo parágrafo único, do artigo 541, do CPC, c/c o art. 255 e seus §§, do RISTJ. 4. As afirmações sobre a desconsideração pelo v. Acórdão hostilizado da existência de coisa julgada esbarram no reexame de matéria fática, encontra óbice no verbete nº 7/STJ. Em sede de recurso especial, como é elementarmente sabido, não há campo para se revisar entendimento de segundo grau assentado em prova, haja vista que a missão de tal recurso é, apenas, unificar a aplicação do direito federal. 5. Os dispositivos legais apontados como infringidos, aptos a embasarem a rescisória, nos termos do art. 458, V, do CPC, não foram prequestionados, sendo impossível o seu exame. 6. A Lei da Ação Civil Pública foi alterada pelo Código de Defesa do Consumidor, restando possibilitado o ajuizamento de ações civis públicas para a defesa também dos chamados "interesses individuais homogêneos", entre os quais se situam os do caso em comento: consumidores de combustíveis (gasolina e álcool) que passaram a pagar, embutido no preço do bem consumido, a exação prevista no Decreto-Lei nº 2.288, de 1986, denominada "empréstimo compulsório sobre o consumo de combustíveis". 7. O argumento de que a extensão de eficácia erga omnes somente é cabível nas hipóteses previstas originalmente na Lei nº 7.347/85 cai por terra diante da autorização expressa para interação entre a Lei da Ação Civil Pública e o Código de Defesa do Consumidor (art. 21 da, Lei nº 7.347/85, com a redação que lhe foi dada pelo art. 117, da Lei nº 8.078/90). Assim, afasta-se a alegação de incompetência do Juízo da 4ª Vara Federal de Curitiba para a concessão de amplitude territorial à sentença, porquanto tal amplitude está prevista no ordenamento jurídico nos arts. 16, da Lei nº 7.347/85, e 103, da Lei nº 8.078/90, e é efeito da sentença em ação deste gênero. 8. A Lei nº 7.347/85, em seu art. 5º, autoriza a propositura de ações civis públicas por associações que incluam entre suas finalidades institucionais, a proteção ao meio ambiente, ao consumidor, ao patrimônio artístico, estético, histórico, turístico e paisagístico, ou a qualquer outro interesse difuso ou coletivo. 9. A ASSOCIAÇÃO PARANAENSE DE DEFESA DO CONSUMIDOR - APADECO - possui, no art. 2º do seu Estatuto Social, as seguintes finalidades: "art. 2º - A ASSOCIAÇÃO PARANAENSE DE DEFESA DO CONSUMIDOR APADECO, tem por finalidade essencial promover a defesa do consumidor, de acordo com as normas do Código de Defesa do Consumidor (CODECON) e legislação correlata, como também dos contribuintes e a quaisquer outras pessoas, relativamente aos danos causados ao meio ambiente e qualquer outro interesse difuso ou coletivo, na forma da Lei de Ação Civil Pública e legislação vigente". 10. O direito em questão é individual, embora homogêneo. São interesses metaindividuais, não são interesses públicos, nem privados: são interesses sociais. E, os interesses individuais, coletivamente tratados, adquirem relevância social, que impõem a sua proteção pela via especial. 11. Recurso desprovido.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: EDcl no REsp
+ n. 72.088 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 12/09/2000 | DJ de 23/10/2000 PG:00128
+CITAÇÃO: (EDcl no REsp
+ n. 72.088, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 12/09/2000, DJ de 23/10/2000 PG:00128.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500406322
+EMENTA:
+PROCESSUAL CIVIL - RECURSO ESPECIAL - EMBARGOS DE DECLARAÇÃO - LIMITAÇÃO ADMINISTRATIVA - INDENIZAÇÃO - PROVA DO PREJUÍZO - VIOLAÇÃO A DISPOSITIVOS CONSTITUCIONAIS - PREQUESTIONAMENTO - IMPOSSIBILIDADE - EFEITO MODIFICATIVO - EXCEPCIONALIDADE - CPC, ART. 535, I E II - EMBARGOS REJEITADOS. - Reconhecido o interesse de agir dos autores e afastada a prescrição, já que contado o prazo a partir do ato de criação da Estação Ecológica dos Chauás, impõe-se a indenização de possíveis prejuízos, desde que provados. - O recurso especial não se presta a analisar questões que envolvam preceitos constitucionais, sequer com o objetivo de prequestionar o tema por eles enfrentado, em face do disposto no art. 105, III da C.F./88. - A competência para dirimir controvérsias reguladas por dispositivos constitucionais é do Pretório Excelso, a teor da determinação contida no art. 102, III da C.F./88. - Devem os embargos de declaração obedecer aos lindes traçados no art. 535 do CPC; não se prestam a dar efeito modificativo ao julgado, a não ser em casos excepcionais, não havendo outro recurso apto a corrigir o erro constatado. - Embargos rejeitados.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: CC
+ n. 29.582 | Primeira Seção | Rel. Min. Garcia Vieira | julgado em 07/08/2000 | DJ de 04/09/2000 PG:00115
+CITAÇÃO: (CC
+ n. 29.582, Rel. Min. Garcia Vieira, Primeira Seção, julgado em 07/08/2000, DJ de 04/09/2000 PG:00115.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000418781
+EMENTA:
+PROCESSUAL CIVIL - COMPETÊNCIA - MANDADO DE SEGURANÇA - DETERMINAÇÃO. A competência no mandado de segurança é definida em função da categoria da autoridade coatora e sua sede funcional. O mandado de segurança impetrado em face de ato do representante estadual do IBAMA-CE deve ser processado pelo Juízo Federal daquele Estado. Conflito conhecido, declarando-se competente o MM. Juízo Federal da 6a Vara da Seção Judiciária do Estado do Ceará, o suscitado.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: CC
+ n. 21.907 | Primeira Seção | Rel. Min. Garcia Vieira | julgado em 10/04/2000 | DJ de 22/05/2000 PG:00063 LEXSTJ VOL.:00134 PG:00027
+CITAÇÃO: (CC
+ n. 21.907, Rel. Min. Garcia Vieira, Primeira Seção, julgado em 10/04/2000, DJ de 22/05/2000 PG:00063 LEXSTJ VOL.:00134 PG:00027.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800203087
+EMENTA:
+CONFLITO DE COMPETÊNCIA NEGATIVO. AÇÃO ORDINÁRIA DE NATUREZA PESSOAL PROPOSTA COM FINS A RESSARCIR PREJUÍZOS CAUSADOS PELO EXERCÍCIO DE ATIVIDADES ILEGAIS DE GARIMPAGEM. AÇÕES CIVIS PÚBLICAS QUE VISAM À REPARAÇÃO DE DANOS CAUSADOS AO MEIO AMBIENTE. INEXISTÊNCIA DE CONEXÃO ENTRE AS SOBREDITAS AÇÕES. COMPETÊNCIA DO JUÍZO DA COMARCA DE ARIQUEMES PARA JULGAR A AÇÃO ORDINÁRIA, ASSIM COMO AS EXCEÇÕES DE INCOMPETÊNCIA, A MEDIDA CAUTELAR E O AGRAVO DE INSTRUMENTO. 1. O Juízo da Comarca de Ariquemes é competente para julgar e processar a ação ordinária onde se postula a reparação de prejuízo causado a particular, pelo exercício de atividade ilegal de garimpagem. É competente também para proferir julgamento na medida cautelar, exceções de incompetência e agravo de instrumento em face da estreita vinculação entre estes e a ação ordinária. 2. O pedido da ação ordinária é de natureza pessoal e não possui conexão com o das ações civis públicas promovidas pelo Ministério Público, que visam à reparação dos danos causados ao meio ambiente.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: CC n. 27.676 | Primeira Seção | Rel. Min. José Delgado | julgado em 09/02/2000 | DJ de 17/04/2000 PG:00037 JSTJ VOL.:00016 PG:00169
+CITAÇÃO: (CC n. 27.676, Rel. Min. José Delgado, Primeira Seção, julgado em 09/02/2000, DJ de 17/04/2000 PG:00037 JSTJ VOL.:00016 PG:00169.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900933338
+EMENTA:
+PROCESSUAL CIVIL. COMPETÊNCIA. AÇÃO CIVIL PÚBLICA. LOCAL DO DANO. JUÍZO ESTADUAL. INEXISTÊNCIA DE VARA FEDERAL NO LOCAL. 1. A Súmula nº 183, do Superior Tribunal de Justiça, não conflita com disposições da Constituição Federal de 1988 sobre a competência da Justiça Federal, nem com as disposições, no mesmo sentido, da legislação infraconstitucional. 2. Pedido do Ministério Público Federal para cancelamento da mencionada Súmula, dispondo-se pela competência da Justiça Federal nas situações por ela examinadas, que se rejeita. 3. Reafirmação dos fundamentos desenvolvidos nos CC nºs 2.230-0/RO, 12361-5/RS e 16075-0/SP, que determinaram a elaboração da questionada Súmula. 4. Interpretação sistêmica das regras de competência em compatibilidade com as configurações estabelecidas pelo ordenamento jurídico. 5. Conflito conhecido no sentido de ser declarado competente o Juízo Estadual local do dano ambiental apurado em Ação Civil Pública, mesmo que uma das partes seja pessoa jurídica de direito público federal, por inexistir Vara Federal na comarca.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp
+ n. 119.668 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 16/11/1999 | DJ de 17/12/1999 PG:00343
+CITAÇÃO: (REsp
+ n. 119.668, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 16/11/1999, DJ de 17/12/1999 PG:00343.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700105504
+EMENTA:
+PROCESSUAL CIVIL E ADMINISTRATIVO - RECURSO ESPECIAL - IBAMA -INFRAÇÃO - MULTA - D.L. 289/67 - VIOLAÇÃO NÃO CONFIGURADA - AUSÊNCIA DE PREQUESTIONAMENTO - TEMA CONSTITUCIONAL - COMPETÊNCIA DO STF - SÚMULAS 282 E 356 STF - PRECEDENTES. - Se o Tribunal decidiu a lide sequer ventilando a legislação federal indicada como contrariada e não foram opostos os embargos de declaração para suscitar a análise do tema invocado, diz-se ausente o prequestionamento, requisito indispensável à admissibilidade do recurso neste STJ, incidindo o óbice das Súmulas 282 e 356 do STF, aplicáveis por analogia. - O tema referente à constitucionalidade de leis que estabelecem normas gerais sobre matéria ambiental, não se coaduna com os limites traçados pela C.F., para o recurso especial, sendo próprio de apreciação pelo STF, conforme determinação da Lei Maior. - Recurso não conhecido.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: RMS n. 9.155 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 10/08/1999 | DJ de 27/09/1999 PG:00046
+CITAÇÃO: (RMS n. 9.155, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 10/08/1999, DJ de 27/09/1999 PG:00046.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700802787
+EMENTA:
+ADMINISTRATIVO - CONSTITUCIONAL - PROTEÇÃO AO MEIO AMBIENTE - COMPETÊNCIA CONCORRENTE. - Se existe lei estadual disciplinando - em atenção à ecologia - a construção civil à beira-mar, não é lícito ao Município emitir autorização para início de obra, sem que estejam adimplidas as exigências da legislação estadual.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: RMS
+ n. 8.766 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 06/10/1998 | DJ de 17/05/1999 PG:00150 RSTJ VOL.:00121 PG:00160
+CITAÇÃO: (RMS
+ n. 8.766, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 06/10/1998, DJ de 17/05/1999 PG:00150 RSTJ VOL.:00121 PG:00160.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700541053
+EMENTA:
+ADMINISTRATIVO. RECURSO ORDINÁRIO. MANDADO DE SEGURANÇA. EDIFICAÇÃO LITORÂNEA. MUNICÍPIO DE GUARATUBA. EMBARGO PELO ESTADO. LEGALIDADE. USO DO SOLO URBANO. INTERESSE DA COLETIVIDADE. LEI E DECRETO PARANAENSE 7.389/80 E 4.605/84. O uso do solo urbano submete-se aos princípios gerais disciplinadores da função social da propriedade, evidenciando a defesa do meio ambiente e do bem estar comum da sociedade. Consoante preceito constitucional, a União, os Estados e os Municípios têm competência concorrente para legislar sobre o estabelecimento das limitações urbanísticas no que diz respeito às restrições do uso da propriedade em benefício do interesse coletivo, em defesa do meio ambiente para preservação da saúde pública e, até, do lazer. A Lei 7.389/80 e o Decreto 4.605/84 do Estado do Paraná não foram revogados pelo art. 52 do ADCT Estadual, nem interferem na autonomia do Município de Guaratuba, devido à mencionada competência legislativa concorrente. Recurso ordinário conhecido, porém, improvido.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp n. 163.483 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 01/09/1998 | DJ de 29/03/1999 PG:00150
+CITAÇÃO: (REsp n. 163.483, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 01/09/1998, DJ de 29/03/1999 PG:00150.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800081674
+EMENTA:
+CIVIL E PROCESSUAL CIVIL. MAU USO DA PROPRIEDADE VIZINHA (DEPÓSITO DE LIXO MUNICIPAL). AÇÃO CAUTELAR E AÇÃO PRINCIPAL COM PRECEITO COMINATÓRIO. LEGITIMIDADE ATIVA. MATÉRIA REFLEXAMENTE CONSTITUCIONAL: COMPETÊNCIA DO STJ. RECURSO CONHECIDO E PROVIDO. I - Vizinhos ajuizaram ação cautelar, seguida de ação principal com preceito cominatório, para que o Município se abstivesse de utilizar antiga pedreira como depósito de lixo. O juiz de primeiro grau julgou parcialmente procedente o pedido, sem interdição do depósito: "o interesse de poucos não podia prevalecer sobre o interesse de muitos". O Tribunal de Justiça, ao dar provimento parcial à apelação dos autores, manteve o funcionamento do depósito até que fosse concluída a usina de reciclagem do lixo. Levantou, também, a ilegitimidade ativa dos autores: a pendenga deveria ser resolvida através de ação civil pública. II - Os autores se acham ativamente legitimados para as ações, pouco interessando que o mesmo suporte fático também possa desencadear ação civil pública. No caso concreto, os autores se insurgem contra o mau uso de propriedade vizinha (CC, art. 554). III - Acórdão que fala "obiter dictum" em "meio ambiente" dá ensanchas a recurso especial, e não a recurso extraordinário. IV - Recurso conhecido e provido.
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: REsp
+ n. 33.467 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 23/10/1997 | DJ de 19/12/1997 PG:67468
+CITAÇÃO: (REsp
+ n. 33.467, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 23/10/1997, DJ de 19/12/1997 PG:67468.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300080970
+EMENTA:
+PROCESSUAL CIVIL - RECURSO ESPECIAL - NEGATIVA DE VIGENCIA DE LEI FEDERAL - FUNDAMENTAÇÃO DEFICIENTE - LEI FEDERAL QUE REGULA MATERIA ESTRANHA AOS AUTOS - COMPETENCIA CONCORRENTE DO ESTADO (C.F., ART. 24, VI) - PRECEDENTES. - O ESTADO, AO LEGISLAR SOBRE MATERIA REFERENTE A PROTEÇÃO DO MEIO AMBIENTE E CONTROLE DA POLUIÇÃO, USOU DE SUA COMPETENCIA CONCORRENTE, PRESCRITA NA CONSTITUIÇÃO FEDERAL, NÃO AFRONTANDO QUALQUER DISPOSIÇÃO INFRACONSTITUCIONAL. - NA INTERPOSIÇÃO DO RECURSO ESPECIAL, FUNDADO NA LETRA "A" DO PERMISSIVO CONSTITUCIONAL, NÃO BASTA APONTAR O DISPOSITIVO DE LEI FEDERAL SUPOSTAMENTE VIOLADO, SENDO INDISPENSAVEL A DEMONSTRAÇÃO DA ALEGAÇÃO, COM ARGUMENTAÇÃO CLARA E OBJETIVA, PROPICIANDO AO JULGADOR O MELHOR ENTENDIMENTO DA CONTROVERSIA, PARA A MAIS JUSTA APLICAÇÃO DO DIREITO. - O DISPOSITIVO INFRACONSTITUCIONAL APONTADO COMO MAL FERIDO REFERE-SE A MATERIA DE TRANSITO, ENQUANTO A CONTROVERSIA DOS AUTOS DIZ RESPEITO A POLUIÇÃO AMBIENTAL, REGULADA POR LEI FEDERAL ESPECIFICA. - RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: REsp n. 114.549 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 02/10/1997 | DJ de 24/11/1997 PG:61111
+CITAÇÃO: (REsp n. 114.549, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 02/10/1997, DJ de 24/11/1997 PG:61111.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600746940
+EMENTA:
+ADMINISTRATIVO. MEIO AMBIENTE - OBRA POTENCIALMENTE AGRESSIVA - LICENÇA DO SISNAMA - LEI 6.938/81, ART. 10. - EM HAVENDO OBRA POTENCIALMENTE OFENSIVA AO MEIO-AMBIENTE, RESERVA-SE AOS INTEGRANTES DO SISNAMA, A COMPETENCIA PARA AVALIAR O ALEGADO POTENCIAL. - ACORDÃO FINCADO NA ASSERTIVA DE QUE A OBRA IMPUGNADA ESTA LIVRE DE AUTORIZAÇÃO DO SISNAMA, PORQUE LEVA EM CONTA OS CUIDADOS EXIGIDOS PARA A PRESERVAÇÃO DO MEIO-AMBIENTE. TAL ARESTO EFETUOU JUIZO DE VALOR, PENETRANDO A COMPETENCIA DO SISNAMA E MALTRATANDO O ARTIGO 10, DA LEI 6.938/81.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: REsp n. 120.285 | Primeira Turma | Rel. Min. José Delgado | julgado em 16/06/1997 | DJ de 01/09/1997 PG:40757
+CITAÇÃO: (REsp n. 120.285, Rel. Min. José Delgado, Primeira Turma, julgado em 16/06/1997, DJ de 01/09/1997 PG:40757.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700116514
+EMENTA:
+ADMINISTRATIVO. IBAMA. INFRAÇÃO. APLICAÇÃO DE MULTA. 1- SÃO INVALIDOS OS ATOS NORMATIVOS PROVENIENTES DE DECRETOS-LEIS OU NELES FUNDADOS, QUE NÃO SE ENCONTRAM ALBERGADOS PELA EXCEÇÃO CONSTANTE DO ARTIGO 25 DO ADCT. 2- REVESTE-SE DE ILEGALIDADE A PORTARIA DO IBAMA, FRUTO DE DELEGAÇÃO DE COMPETENCIA CONTIDA EM DECRETO-LEI NÃO ABRIGADO PELO CONGRESSO NACIONAL. 3- SO A LEI, EM SENTIDO FORMAL E MATERIAL, PODE DESCREVER INFRAÇÃO E IMPOR SANÇÕES. 4- RECURSO IMPROVIDO.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: REsp n. 108.862 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 19/05/1997 | DJ de 01/09/1997 PG:40802
+CITAÇÃO: (REsp n. 108.862, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 19/05/1997, DJ de 01/09/1997 PG:40802.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600603189
+EMENTA:
+PROCESSO CIVIL. COMPETENCIA. AÇÃO CIVIL PUBLICA. A AÇÃO CAUTELAR, PREPARATORIA DE AÇÃO CIVIL PUBLICA, FUNDADA EM LEI FEDERAL DEVE SER PROCESSADA E JULGADA NO FORO DO LOCAL DO DANO (LEI 7.347/1985, ART. 2.); REGRA DE QUE SE EXCEPCIONAM AS CAUSAS FUNDADAS EM TRATADO INTERNACIONAL, AS QUAIS SÃO PROCESSADAS E JULGADAS PELA JUSTIÇA FEDERAL (CEF/1988, ART. 109, III). HIPOTESE EM QUE A AÇÃO FOI PROPOSTA COM BASE NA LEI 6.938/1981. RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: CC
+ n. 17.726 | Primeira Seção | Rel. Min. Jose de Jesus Filho | julgado em 27/11/1996 | DJ de 18/02/1997 PG:02359
+CITAÇÃO: (CC
+ n. 17.726, Rel. Min. Jose de Jesus Filho, Primeira Seção, julgado em 27/11/1996, DJ de 18/02/1997 PG:02359.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600404763
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. REPARAÇÃO DE DANOS CAUSADOS AO MEIO AMBIENTE. COMARCA ONDE NÃO HA VARA DA JUSTIÇA FEDERAL. HIPOTESE QUE SE AJUSTA AO ART. 109, PAR. 3. DA CONSTITUIÇÃO FEDERAL, EM HARMONIA COM O ART. 2. DA LEI 7.347/1985. CONFLITO CONHECIDO. COMPETENCIA DA JUSTIÇA ESTADUAL.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: REsp
+ n. 59.836 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 24/10/1996 | DJ de 18/11/1996 PG:44866 LEXSTJ VOL.:00092 PG:00166
+CITAÇÃO: (REsp
+ n. 59.836, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 24/10/1996, DJ de 18/11/1996 PG:44866 LEXSTJ VOL.:00092 PG:00166.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500042118
+EMENTA:
+ADMINISTRATIVO. POLUIÇÃO AMBIENTAL. MULTA. EXCESSO DE FUMAÇA EXPELIDA POR VEICULOS COLETIVOS. COMPETENCIA LEGISLATIVA DOS ESTADOS. LEI NUM. 6.938/1981. ART. 8., VI. RESOLUÇÃO NUM. 618, DE 22/08/85, DA COMISSÃO ESTADUAL DE CONTROLE AMBIENTAL - CECA. I - FIRMOU-SE A JURISPRUDENCIA DESTA CORTE NO SENTIDO DE QUE AS NORMAS REGULAMENTADORAS DOS INDICES TOLERAVEIS DE PRODUÇÃO DE FUMAÇA CAUSADA POR VEICULOS AUTOMOTORES, EDITADAS PELO ESTADO DO RIO DE JANEIRO, NÃO VIOLAM O ART. 8., INC. IV, DA LEI 6.938, DE 1981. PRECEDENTES. II - RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 29 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.863 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 26/06/1996 | DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035
+CITAÇÃO: (CC
+ n. 16.863, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 26/06/1996, DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600211442
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. VAZAMENTO DE OLEO DE "BANKER". DANO AMBIENTAL. INTERESSE DA UNIÃO. CONVENÇÃO INTERNACIONAL. COMPETENCIA DA JUSTIÇA FEDERAL. COMPETE A JUSTIÇA FEDERAL PROCESSAR E JULGAR A AÇÃO CIVIL PUBLICA MOVIDA COM A FINALIDADE DE REPARAR OS DANOS AO MEIO AMBIENTE OCASIONADOS PELO VAZAMENTO DE OLEO NO MAR TERRITORIAL, BEM DE PROPRIEDADE DA UNIÃO. CONSOLIDA-SE AINDA A COMPETENCIA DO JUIZO FEDERAL POR TRATAR-SE DE CAUSA FUNDADA EM CONVENÇÃO INTERNACIONAL. CONHECIDO O CONFLITO, PARA DECLARAR COMPETENTE O JUIZO FEDERAL, PRIMEIRO SUSCITADO. DECISÃO UNANIME.
+
+==================== JULGADO 30 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.953 | Primeira Seção | Rel. Min. Ari Pargendler | julgado em 26/06/1996 | DJ de 19/08/1996 PG:28417
+CITAÇÃO: (CC
+ n. 16.953, Rel. Min. Ari Pargendler, Primeira Seção, julgado em 26/06/1996, DJ de 19/08/1996 PG:28417.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600241546
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CAUTELAR, PREPARATORIA DE AÇÃO CIVIL PUBLICA. DANO AO MEIO AMBIENTE. CAUSA FUNDADA EM TRATADO INTERNACIONAL. A AÇÃO CAUTELAR, PREPARATORIA DE AÇÃO CIVIL PUBLICA, FUNDADA EM TRATADO INTERNACIONAL, PARA PREVENIR DANO AO MEIO AMBIENTE DEVE SER PROCESSADA E JULGADA PELA JUSTIÇA FEDERAL (CF, ART. 109, III); ESSA COMPETENCIA E FIXADA EM FUNÇÃO DO FUNDAMENTO LEGAL DO PEDIDO, DE MODO QUE A APLICABILIDADE, OU NÃO, DO TRATADO INTERNACIONAL A ESPECIE DEPENDE DE JUIZO DE MERITO A SER FEITO PELO JUIZ FEDERAL, DEPOIS DE PROCESSADA A AÇÃO. CONFLITO DE COMPETENCIA CONHECIDO PARA DECLARAR COMPETENTE O MM. JUIZ FEDERAL SUBSTITUTO DA 2A. VARA DE SÃO JOSE DOS CAMPOS.
+
+==================== JULGADO 31 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.170 | Primeira Seção | Rel. Min. Peçanha Martins | julgado em 08/05/1996 | DJ de 01/07/1996 PG:23972
+CITAÇÃO: (CC
+ n. 16.170, Rel. Min. Peçanha Martins, Primeira Seção, julgado em 08/05/1996, DJ de 01/07/1996 PG:23972.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600021597
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CONTRA O IBAMA E MINAS SEIVA REFLORESTAMENTO S/A. EXCLUSÃO DO PRIMEIRO DA LIDE. COMPETENCIA DO JUIZO COMUM. PRECEDENTES. 1. EXCLUIDO O ENTE PUBLICO DA RELAÇÃO PROCESSUAL, EXAURE-SE A JURISDIÇÃO DA JUSTIÇA FEDERAL, CABENDO AO JUIZO ESTADUAL APRECIAR A AÇÃO MOVIDA CONTRA A PESSOA JURIDICA DE DIREITO PRIVADO. 2. CONFLITO CONHECIDO PARA DECLARAR COMPETENTE O JUIZO DE DIREITO DA 7A. VARA CIVEL DA COMARCA DE BELO HORIZONTE, SUSCITANTE.
+
+==================== JULGADO 32 ====================
+IDENTIFICAÇÃO: CC n. 16.075 | Primeira Seção | Rel. Min. Jose de Jesus Filho | julgado em 22/03/1996 | DJ de 22/04/1996 PG:12508 RCJ VOL.:00070 PG:00063 RSSTJ VOL.:00013 PG:00201 RSTJ VOL.:00101 PG:00034
+CITAÇÃO: (CC n. 16.075, Rel. Min. Jose de Jesus Filho, Primeira Seção, julgado em 22/03/1996, DJ de 22/04/1996 PG:12508 RCJ VOL.:00070 PG:00063 RSSTJ VOL.:00013 PG:00201 RSTJ VOL.:00101 PG:00034.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500710838
+EMENTA:
+CONFLITO NEGATIVO ENTRE OS JUIZOS FEDERAL E ESTADUAL. AÇÃO CIVIL PUBLICA - PROTEÇÃO AO MEIO AMBIENTE. COMPETENCIA ESTADUAL. PRECEDENTES.
+
+==================== JULGADO 33 ====================
+IDENTIFICAÇÃO: REsp n. 27.924 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 04/12/1995 | DJ de 18/12/1995 PG:44493
+CITAÇÃO: (REsp n. 27.924, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 04/12/1995, DJ de 18/12/1995 PG:44493.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200250815
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL. EMBARGOS A EXECUÇÃO. POLUIÇÃO AMBIENTAL. VEICULO DE TRANSPORTE COLETIVO URBANO. MULTA. LEGISLAÇÃO ESTADUAL. COMPETENCIA SUPLETIVA DO ESTADO. CONSOANTE JURISPRUDENCIA PACIFICA DESTA CORTE, NÃO HA DIVISAR NEGATIVA DE VIGENCIA AO ARTIGO 8., INCISO VI, DA LEI 6.938/81, NO FATO DE EDITAR O ESTADO DO RIO DE JANEIRO NORMAS REGULAMENTADORAS DOS INDICES TOLERAVEIS DE PRODUÇÃO DE FUMAÇA CAUSADA POR VEICULOS AUTOMOTORES, EXERCICIO PLENO DA SUA COMPETENCIA SUPLETIVA PARA LEGISLAR SOBRE O MEIO AMBIENTE, EM CONFORMIDADE COM AUTORIZATIVO CONSTITUCIONAL. RECURSO A QUE SE NEGA PROVIMENTO, SEM DISCREPANCIA.
+
+==================== JULGADO 34 ====================
+IDENTIFICAÇÃO: REsp
+ n. 32.629 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 06/11/1995 | DJ de 04/12/1995 PG:42100 RSTJ VOL.:00082 PG:00121
+CITAÇÃO: (REsp
+ n. 32.629, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 06/11/1995, DJ de 04/12/1995 PG:42100 RSTJ VOL.:00082 PG:00121.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300053736
+EMENTA:
+MANDADO DE SEGURANÇA. CONCESSÃO. TOMBAMENTO. AREA DE TERRAS. RESTRIÇÕES AO USO DA PROPRIEDADE. PROTEÇÃO AO MEIO AMBIENTE. RECURSO ESPECIAL. ALEGAÇÕES GENERICAS DE VIOLAÇÃO A LEI. PREQUESTIONAMENTO. COMPETENCIA DECIDIDA A LUZ DO DIREITO LOCAL. DISSIDIO PRETORIANO NÃO DEMONSTRADO. RECURSO NÃO CONHECIDO. INSURGIU-SE A IMPETRAÇÃO CONTRA O TOMBAMENTO DE EXTENSA AREA DE TERRAS, IMPONDO LIMITES JURIDICOS AS MEDIDAS DE PROTEÇÃO AO MEIO AMBIENTE. AFIRMAÇÕES GENERALIZADAS, SEM PRECISAR QUAL O DISPOSITIVO DE LEI TERIA SIDO EFETIVAMENTE CONTRARIADO, LEVAM A CONCLUSÃO DA FALTA DE PREQUESTIONAMENTO REGULAR. A QUESTÃO DA COMPETENCIA RESTOU SOLUCIONADA FRENTE AO DIREITO LOCAL, INVIABILIZANDO O RECURSO EXTREMO. A DIFERENÇA ENTRE OS CASOS CONFRONTADOS NÃO SATISFAZ O REQUISITO DA DEMONSTRAÇÃO DA DIVERGENCIA. RECURSO ESPECIAL SEM CONDIÇÕES MINIMAS PARA SER CONHECIDO.
+
+==================== JULGADO 35 ====================
+IDENTIFICAÇÃO: RMS
+ n. 5.271 | Segunda Turma | Rel. Min. Américo Luz | julgado em 14/06/1995 | DJ de 14/08/1995 PG:24008 LEXSTJ VOL.:00077 PG:00062 SJADCOAS VOL.:00104 PG:00047
+CITAÇÃO: (RMS
+ n. 5.271, Rel. Min. Américo Luz, Segunda Turma, julgado em 14/06/1995, DJ de 14/08/1995 PG:24008 LEXSTJ VOL.:00077 PG:00062 SJADCOAS VOL.:00104 PG:00047.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500008130
+EMENTA:
+ADMINISTRATIVO - HOTEL FLUTUANTE - LICENÇA DE FUNCIONAMENTO - MEIO AMBIENTE - SEMA. - EMBORA SEJA DA COMPETENCIA DA SEMA-MS A FISCALIZAÇÃO DAS ATIVIDADES QUE POSSAM DEGRADAR O MEIO AMBIENTE, NÃO LHE CABE, CONTUDO, EXIGIR COMPROVAÇÃO DE POSSE OU PROPRIEDADE DE AREA NECESSARIA AO EMPREENDIMENTO FISCALIZADO.
+
+==================== JULGADO 36 ====================
+IDENTIFICAÇÃO: CC n. 12.361 | Primeira Seção | Rel. Min. Américo Luz | julgado em 04/04/1995 | DJ de 08/05/1995 PG:12277 LEXSTJ VOL.:00074 PG:00038 RSSTJ VOL.:00013 PG:00197 RSTJ VOL.:00101 PG:00030
+CITAÇÃO: (CC n. 12.361, Rel. Min. Américo Luz, Primeira Seção, julgado em 04/04/1995, DJ de 08/05/1995 PG:12277 LEXSTJ VOL.:00074 PG:00038 RSSTJ VOL.:00013 PG:00197 RSTJ VOL.:00101 PG:00030.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500000849
+EMENTA:
+COMPETENCIA. AÇÃO CIVIL PUBLICA. PROTEÇÃO AO MEIO AMBIENTE. SITIO ARQUEOLOGICO. ART. 109, I, PARAGRAFOS 3. E 4., CF. LEI 7347/85, ART. 2. - A COMPETENCIA PARA PROCESSAR E JULGAR AÇÃO CIVIL PUBLICA, OBJETIVANDO PROTEÇÃO AO MEIO AMBIENTE, E DO JUIZO EM QUE OCORREU O DANO. - PRECEDENTE. - CONFLITO CONHECIDO PARA DECLARAR A COMPETENCIA DO JUIZO ESTADUAL.
+
+==================== JULGADO 37 ====================
+IDENTIFICAÇÃO: REsp n. 52.666 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 16/11/1994 | DJ de 19/12/1994 PG:35275
+CITAÇÃO: (REsp n. 52.666, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 16/11/1994, DJ de 19/12/1994 PG:35275.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400249098
+EMENTA:
+CONSTITUCIONAL, ADMINISTRATIVO E TRIBUTARIO. PROTEÇÃO AO MEIO AMBIENTE. COMPETENCIA CONCORRENTE ENTRE UNIÃO, ESTADOS E DISTRITO FEDERAL (CF., ART, 24, VI). ORGÃO ESTADUAL. COBRANÇA DE MULTAS POR ELE IMPOSTA NO AMBITO DE SUAS ATRIBUIÇÕES. LEGALIDADE. CORREÇÃO MONETARIA. UFESP. UTILIZAÇÃO DO IPC/FIPE. IMPOSSIBILIDADE. COMPETENCIA LEGISLATIVA DA UNIÃO (ART. 22, VI DA CF). COMPETE CONCORRENTEMENTE A UNIÃO, AOS ESTADOS E AO DISTRITO FEDERAL LEGISLAR SOBRE PROTEÇÃO AO MEIO AMBIENTE, CONFORME DICÇÃO DO ARTIGO 24 DA CONSTITUIÇÃO FEDERAL. E LICITO AO ORGÃO ESTADUAL DE PROTEÇÃO AO MEIO AMBIENTE COBRAR AS TAXAS E MULTAS POR ELE IMPOSTAS NO AMBITO DE SUAS ATRIBUIÇÕES LEGAIS A LEI FEDERAL N. 8.005/90 NÃO CONFERE EXCLUSIVIDADE AO IBAMA PARA ZELAR PELA PROTEÇÃO AMBIENTAL, MAS SOMENTE A PRERROGATIVA DE COBRAR AS MULTAS QUE O PROPRIO ORGÃO IMPUSER. A COMPETENCIA PARA LEGISLAR SOBRE SISTEMA MONETARIO E PRIVATIVA DA UNIÃO (ART. 22, VI DA C.F.) E COMPREENDE TUDO QUANTO SE RELACIONA COM A MOEDA NACIONAL, INCLUSIVE A PRERROGATIVA DE FIXAR O INDICE QUE DEVERA SERVIR DE PADRÃO DE ATUALIZAÇÃO DE SEU VALOR NOMINAL. POR ISSO, AOS ESTADOS E MUNICIPIOS E DADO INSTITUIR UNIDADES FISCAIS DESTINADAS A CORRIGIR A EXPRESSÃO MONETARIA DE SEUS CREDITOS FISCAIS, SENDO-LHES DEFESO, POREM, VINCULAR SUA VARIAÇÃO A INDICE DE AFERIÇÃO INFLACIONARIA NÃO INSTITUIDO POR LEI FEDERAL. DECORRE QUE O IPC DA FIPE NÃO PODE SER EMPREGADO COMO PADRÃO DE ATUALIZAÇÃO DAS UFESP'S, POR NÃO SE TRATAR DE FATOR DE CORREÇÃO DEFINIDO EM LEI EDITADA PELA UNIÃO. SENDO DE ORDEM PUBLICA A LEI QUE CRIOU A CORREÇÃO MONETARIA, A DECISÃO NÃO PODE CINGIR-SE A AFASTAR A VINCULAÇÃO A INDICE "NÃO OFICIAL", ATE POR QUE EQUIVALERIA A PERMITIR O RECOLHIMENTO DO TRIBUTO EM SEU VALOR HISTORICO, PROPORCIONANDO INJUSTIFICAVEL ENRIQUECIMENTO POR PARTE DO CONTRIBUINTE, EM DETRIMENTO DOS DOS SUPERIORES INTERESSES PUBLICOS. VEDADA A UTILIZAÇÃO DA TR COMO INDICE DE CORREÇÃO MONETARIA (STF ADIN N. 493-0), DEVE A UFESP PASSAR A SER CORRIGIDA PELO INPC, PREVISTO NO ARTIGO 4 DA LEI N. 8.177/91, CUJO CALCULO E DIVULGAÇÃO CABE AO IBGE. RECURSO PARCIALMENTE PROVIDO POR MAIORIA.
+
+==================== JULGADO 38 ====================
+IDENTIFICAÇÃO: CC
+ n. 8.343 | Primeira Seção | Rel. Min. Peçanha Martins | julgado em 11/10/1994 | DJ de 14/11/1994 PG:30888 LEXSTJ VOL.:00068 PG:00022
+CITAÇÃO: (CC
+ n. 8.343, Rel. Min. Peçanha Martins, Primeira Seção, julgado em 11/10/1994, DJ de 14/11/1994 PG:30888 LEXSTJ VOL.:00068 PG:00022.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400096631
+EMENTA:
+CONFLITO DE COMPETENCIA. AUTO DE INFRAÇÃO. AÇÃO DE NULIDADE. POLICIA FLORESTAL DE MATO GROSSO DO SUL. DELEGAÇÃO DE PODERES. PRECEDENTES. 1. A JUSTIÇA FEDERAL E COMPETENTE PARA PROCESSAR E JULGAR AÇÃO CONCERNENTE A NULIDADE DE AUTO DE INFRAÇÃO PROMOVIDO POR EMPRESA PUBLICA ESTADUAL AGINDO POR DELEGAÇÃO DE ORGÃO PUBLICO FEDERAL, NO CASO O IBDF. 2. CONFLITO CONHECIDO PARA DECLARAR COMPETENTE O JUIZO FEDERAL DA 2. VARA DE MATO GROSSO DO SUL, SUSCITANTE.
+
+==================== JULGADO 39 ====================
+IDENTIFICAÇÃO: REsp n. 29.299 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 28/09/1994 | DJ de 17/10/1994 PG:27861
+CITAÇÃO: (REsp n. 29.299, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 28/09/1994, DJ de 17/10/1994 PG:27861.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200291880
+EMENTA:
+CONSTITUCIONAL. MEIO AMBIENTE. LEGISLAÇÃO MUNICIPAL SUPLETIVA. POSSIBILIDADE. ATRIBUINDO, A CONSTITUIÇÃO FEDERAL, A COMPETENCIA COMUM A UNIÃO, AOS ESTADOS E AOS MUNICIPIOS PARA PROTEGER O MEIO AMBIENTE E COMBATER A POLUIÇÃO EM QUALQUER DE SUAS FORMAS, CABE, AOS MUNICIPIOS, LEGISLAR SUPLETIVAMENTE SOBRE A PROTEÇÃO AMBIENTAL, NA ESFERA DO INTERESSE ESTRITAMENTE LOCAL. A LEGISLAÇÃO MUNICIPAL, CONTUDO, DEVE SE CONSTRINGIR A ATENDER AS CARACTERISTICAS PROPRIAS DO TERRITORIO EM QUE AS QUESTÕES AMBIENTAIS, POR SUAS PARTICULARIDADES, NÃO CONTEM COM O DISCIPLINAMENTO CONSIGNADO NA LEI FEDERAL OU ESTADUAL. A LEGISLAÇÃO SUPLETIVA, COMO E CEDIÇO, NÃO PODE INEFICACIZAR OS EFEITOS DA LEI QUE PRETENDE SUPLEMENTAR. UMA VEZ AUTORIZADA PELA UNIÃO A PRODUÇÃO E DEFERIDO O REGISTRO DO PRODUTO, PERANTE O MINISTERIO COMPETENTE, E DEFESO AOS MUNICIPIOS VEDAR, NOS RESPECTIVOS TERRITORIOS, O USO E O ARMAZENAMENTO DE SUBSTANCIAS AGROTOXICAS, EXTRAPOLANDO O PODER DE SUPLEMENTAR, EM DESOBEDIENCIA A LEI FEDERAL. A PROIBIÇÃO DE USO E ARMAZENAMENTO, POR DECRETO E EM TODO O MUNICIPIO CONSTITUI DESAFEIÇÃO A LEI FEDERAL E AO PRINCIPIO DA LIVRE INICIATIVA, CAMPO EM QUE AS LIMITAÇÕES ADMINISTRATIVAS HÃO DE CORRESPONDER AS JUSTAS EXIGENCIAS DO INTERESSE PUBLICO QUE AS MOTIVA, SEM O ANIQUILAMENTO DAS ATIVIDADES REGULADAS. RECURSO CONHECIDO E IMPROVIDO. DECISÃO INDISCREPANTE.
+
+==================== JULGADO 40 ====================
+IDENTIFICAÇÃO: CC
+ n. 10.445 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 13/09/1994 | DJ de 10/10/1994 PG:27058 RT VOL.:00712 PG:00265
+CITAÇÃO: (CC
+ n. 10.445, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 13/09/1994, DJ de 10/10/1994 PG:27058 RT VOL.:00712 PG:00265.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400261020
+EMENTA:
+CONSTITUCIONAL E PROCESSUAL CIVIL. AÇÃO CAUTELAR CONTRA EMPRESA DE NAVEGAÇÃO. APURAÇÃO DE DANOS ECOLOGICOS PROVOCADOS PELO VAZAMENTO DE OLEO COMBUSTIVEL DO NAVIO MERCANTE TANIA. CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO. APROVAÇÃO PELO DECRETO LEGISLATIVO N. 74, DE 1976, PROMULGADO PELO DECRETO 79.437/77 E REGULAMENTO PELO DECRETO 83.540/79. COMPETENCIA DO JUIZO FEDERAL. NA HIPOTESE EM QUE A CONTROVERSIA VERSADA NA DEMANDA E REGIDA PELA CONVENÇÃO INTERNACIONAL SOBRE RESPONSABILIDADE CIVIL EM DANOS CAUSADOS POR POLUIÇÃO DE OLEO, APROVADA PELO DECRETO LEGISLATIVO 74/76, PROMULGADO PELO DECRETO 79.437/77, E REGULAMENTO PELO DECRETO 83.540/77, FIGURANDO AINDA O MINISTERIO PUBLICO FEDERAL NO POLO ATIVO DA AÇÃO, A COMPETENCIA PARA JULGA-LA E DO JUIZO FEDERAL (ARTIGO 109, III, DA CONSTITUIÇÃO FEDERAL). CONFLITO DE QUE SE CONHECE, PARA DECLARAR COMPETENTE O JUIZO FEDERAL DA 2. VARA EM SANTOS SJ/SP, SUSCITANTE. DECISÃO UNANIME.

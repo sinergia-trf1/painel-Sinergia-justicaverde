@@ -1,0 +1,320 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Ação civil pública e dano moral coletivo (matéria cível)
+ARQUIVO 80 DE 81 · julgados de 08/09/1993 a 11/04/2000
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: REsp n. 246.263 | Primeira Turma | Rel. Min. José Delgado | julgado em 11/04/2000 | DJ de 22/05/2000 PG:00085
+CITAÇÃO: (REsp n. 246.263, Rel. Min. José Delgado, Primeira Turma, julgado em 11/04/2000, DJ de 22/05/2000 PG:00085.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000069523
+EMENTA:
+DIREITO FLORESTAL E PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. CULTIVO DA CANA-DE-AÇÚCAR. PROIBIÇÃO DE QUEIMADA. DANO AMBIENTAL E SOCIAL. POLUIÇÃO. MATÉRIA QUE CONTÉM REEXAME DE PROVA. IMPOSSIBILIDADE DE APRECIAÇÃO NA VIA EXCEPCIONAL. SÚMULA Nº 07/STJ. 1. Recurso Especial interposto contra v. Acórdão que julgou improcedente ação civil pública proposta com a finalidade de fazer cessar a utilização do fogo ("queimada") na limpeza do solo, preparo do plantio e colheita da cana-de-açúcar, nas áreas desta cultura, além de recebimento de uma indenização por danos ambientais daí decorrentes. 2. Demonstrado, de modo muito evidente, que a procedência do pedido está rigorosamente vinculada ao exame das provas depositadas nos autos, conforme pode se constatar nas razões desenvolvidas no Acórdão impugnado e na r. sentença. 3. Em sede de recurso especial, como é elementarmente sabido, não há campo para se revisar entendimento de segundo grau assentado em prova, haja vista que a missão de tal recurso é, apenas, unificar a aplicação do direito federal, conforme está sedimentado na Súmula nº 7, desta Colenda Casa Julgadora: "a pretensão de simples reexame de prova não enseja recurso especial". 4. Recurso não conhecido.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp n. 222.349 | Primeira Turma | Rel. Min. José Delgado | julgado em 23/03/2000 | DJ de 02/05/2000 PG:00105
+CITAÇÃO: (REsp n. 222.349, Rel. Min. José Delgado, Primeira Turma, julgado em 23/03/2000, DJ de 02/05/2000 PG:00105.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900609034
+EMENTA:
+ADMINISTRATIVO. RESERVA FLORESTAL. NOVO PROPRIETÁRIO. LEGITIMIDADE PASSIVA. 1. O novo adquirente do imóvel é parte legítima passiva para responder por ação de dano ambiental, pois assume a propriedade do bem rural com a imposição das limitações ditadas pela Lei Federal. 2. Cabe analisar, no curso da lide, os limites da sua responsabilidade. 3. Recurso provido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: REsp n. 232.187 | Primeira Turma | Rel. Min. José Delgado | julgado em 23/03/2000 | DJ de 08/05/2000 PG:00067
+CITAÇÃO: (REsp n. 232.187, Rel. Min. José Delgado, Primeira Turma, julgado em 23/03/2000, DJ de 08/05/2000 PG:00067.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900862880
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL. 1. É parte legítima para figurar no pólo passivo da Ação Civil Pública a pessoa jurídica ou física apontada como tendo praticado o dano ambiental. 2. A Ação Civil Pública deve discutir, unicamente, a relação jurídica referente à proteção do meio ambiente e das suas conseqüências pela violação a ele praticada. 3. Incabível, por essa afirmação, a denunciação da lide. 4. Direito de regresso, se decorrente do fenômeno de violação ao meio ambiente, deve ser discutido em ação própria. 5. As questões de ordem pública decididas no saneador não são atingidas pela preclusão. 6. Recurso especial improvido.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: REsp n. 89.779 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 21/03/2000 | DJ de 05/06/2000 PG:00136 RSTJ VOL.:00136 PG:00164
+CITAÇÃO: (REsp n. 89.779, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 21/03/2000, DJ de 05/06/2000 PG:00136 RSTJ VOL.:00136 PG:00164.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600138168
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL - AÇÃO DE INDENIZAÇÃO POR DESAPROPRIAÇÃO INDIRETA -IMÓVEL LOCALIZADO NA SERRA DO MAR - LIMITAÇÃO DE USO DA PROPRIEDADE - ILEGITIMIDADE PASSIVA "AD CAUSAM" DO ESTADO - CÓDIGO FLORESTAL, LEI 4.771/65 - LEGITIMIDADE PASSIVA DO INSTITUTO BRASILEIRO DE DESENVOLVIMENTO FLORESTAL (IBDF) - C.F., ART. 170, III, § ÚNICO. - Tendo o IBDF aprovado o Plano de Exploração Florestal apresentado pela empresa, deferindo a sua execução, cabe-lhe responder pelos possíveis danos causados em razão da suspensão da execução do mesmo, assim como cumpre-lhe apreciar e discutir o direito da empresa de apresentar novo projeto econômico e realizá-lo. - As limitações no uso da propriedade se subsumem às regras ditadas pela necessidade e conveniência sociais e não à vontade do proprietário, possuidor ou detentor, não podem, por isso, conduzir à expropriação indireta. - O Estado é parte ilegítima em ação a que não deu causa, por isso que o ato de suspensão de plano de exploração das florestas se deu por decisão do IBDF. - Recurso não conhecido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp
+ n. 28.222 | Segunda Turma | Rel. Min. Eliana Calmon | julgado em 15/02/2000 | DJ de 15/10/2001 PG:00253
+CITAÇÃO: (REsp
+ n. 28.222, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 15/02/2000, DJ de 15/10/2001 PG:00253.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200261175
+EMENTA:
+DIREITO ADMINISTRATIVO E AMBIENTAL. ARTIGOS 23, INCISO VI E 225, AMBOS DA CONSTITUIÇÃO FEDERAL. CONCESSÃO DE SERVIÇO PÚBLICO. RESPONSABILIDADE OBJETIVA DO MUNICÍPIO. SOLIDARIEDADE DO PODER CONCEDENTE. DANO DECORRENTE DA EXECUÇÃO DO OBJETO DO CONTRATO DE CONCESSÃO FIRMADO ENTRE A RECORRENTE E A COMPANHIA DE SANEAMENTO BÁSICO DO ESTADO DE SÃO PAULO - SABESP (DELEGATÁRIA DO SERVIÇO MUNICIPAL). AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL. IMPOSSIBILIDADE DE EXCLUSÃO DE RESPONSABILIDADE DO MUNICÍPIO POR ATO DE CONCESSIONÁRIO DO QUAL É FIADOR DA REGULARIDADE DO SERVIÇO CONCEDIDO. OMISSÃO NO DEVER DE FISCALIZAÇÃO DA BOA EXECUÇÃO DO CONTRATO PERANTE O POVO. RECURSO ESPECIAL PROVIDO PARA RECONHECER A LEGITIMIDADE PASSIVA DO MUNICÍPIO. I - O Município de Itapetininga é responsável, solidariamente, com o concessionário de serviço público municipal, com quem firmou "convênio" para realização do serviço de coleta de esgoto urbano, pela poluição causada no Ribeirão Carrito, ou Ribeirão Taboãozinho. II - Nas ações coletivas de proteção a direitos metaindividuais, como o direito ao meio ambiente ecologicamente equilibrado, a responsabilidade do poder concedente não é subsidiária, na forma da novel lei das concessões (Lei n.º 8.987 de 13.02.95), mas objetiva e, portanto, solidária com o concessionário de serviço público, contra quem possui direito de regresso, com espeque no art. 14, § 1° da Lei n.º 6.938/81. Não se discute, portanto, a liceidade das atividades exercidas pelo concessionário, ou a legalidade do contrato administrativo que concedeu a exploração de serviço público; o que importa é a potencialidade do dano ambiental e sua pronta reparação.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: CC n. 27.676 | Primeira Seção | Rel. Min. José Delgado | julgado em 09/02/2000 | DJ de 17/04/2000 PG:00037 JSTJ VOL.:00016 PG:00169
+CITAÇÃO: (CC n. 27.676, Rel. Min. José Delgado, Primeira Seção, julgado em 09/02/2000, DJ de 17/04/2000 PG:00037 JSTJ VOL.:00016 PG:00169.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900933338
+EMENTA:
+PROCESSUAL CIVIL. COMPETÊNCIA. AÇÃO CIVIL PÚBLICA. LOCAL DO DANO. JUÍZO ESTADUAL. INEXISTÊNCIA DE VARA FEDERAL NO LOCAL. 1. A Súmula nº 183, do Superior Tribunal de Justiça, não conflita com disposições da Constituição Federal de 1988 sobre a competência da Justiça Federal, nem com as disposições, no mesmo sentido, da legislação infraconstitucional. 2. Pedido do Ministério Público Federal para cancelamento da mencionada Súmula, dispondo-se pela competência da Justiça Federal nas situações por ela examinadas, que se rejeita. 3. Reafirmação dos fundamentos desenvolvidos nos CC nºs 2.230-0/RO, 12361-5/RS e 16075-0/SP, que determinaram a elaboração da questionada Súmula. 4. Interpretação sistêmica das regras de competência em compatibilidade com as configurações estabelecidas pelo ordenamento jurídico. 5. Conflito conhecido no sentido de ser declarado competente o Juízo Estadual local do dano ambiental apurado em Ação Civil Pública, mesmo que uma das partes seja pessoa jurídica de direito público federal, por inexistir Vara Federal na comarca.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: REsp n. 229.302 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 18/11/1999 | DJ de 07/02/2000 PG:00133
+CITAÇÃO: (REsp n. 229.302, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 18/11/1999, DJ de 07/02/2000 PG:00133.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900811658
+EMENTA:
+AÇÃO CIVIL PÚBLICA - DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO - NEGATIVA DE PRESTAÇÃO JURISDICIONAL - CITAÇÃO DO CÔNJUGE. Não há que se falar em nulidade do acórdão que rejeitou os embargos de declaração, se o acórdão examinou todas as questões pertinentes ao deslinde da controvérsia. Desnecessária a citação dos cônjuges na ação proposta para apurar responsabilidades por dano ao meio ambiente, eis que não se trata de ação real sobre imóveis. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso provido.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp n. 182.567 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 20/05/1999 | DJ de 01/07/1999 PG:00127
+CITAÇÃO: (REsp n. 182.567, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 20/05/1999, DJ de 01/07/1999 PG:00127.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800535608
+EMENTA:
+AÇÃO CIVIL PÚBLICA - QUEIMADAS - CANA-DE-AÇÚCAR - FAIXA DE 01 (UM) QUILÔMETRO DO PERÍMETRO URBANO. I - "Pode o Estado, sem ferir o disposto no artigo 27 do Código Florestal, proibir, através de Decreto, o uso do fogo na faixa de um quilômetro do perímetro urbano das cidades" (REsp. 152907-SP/Garcia). II - Precedente do STJ. III - Recurso provido.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp n. 198.827 | Primeira Turma | Rel. Min. José Delgado | julgado em 04/03/1999 | DJ de 26/04/1999 PG:00066
+CITAÇÃO: (REsp n. 198.827, Rel. Min. José Delgado, Primeira Turma, julgado em 04/03/1999, DJ de 26/04/1999 PG:00066.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800954120
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DANOS AMBIENTAIS. MINISTÉRIO PÚBLICO FIGURANDO COMO AUTOR DA DEMANDA. PROCEDÊNCIA PARCIAL DO PEDIDO. PRETENSÃO À SUCUMBÊNCIA PELO PARQUET. IMPOSSIBILIDADE. INTELIGÊNCIA DA LEI Nº 7.437/85, ART. 18. 1- É descabido fazer com que o órgão ministerial experimente a sucumbência em se tratando de ação civil pública pelo fato de a mesma haver sido julgada parcialmente procedente, tendo em vista que, em relação a um dos réus, o processo foi julgado extinto sem julgamento de mérito, face à sua ilegitimidade para figurar na demanda. 2 - A teor do art. 18 da Lei nº 7.347/85, a regra é que "Nas ações de que trata esta lei, não haverá adiantamento de custas, emolumentos, honorários periciais e quaisquer outras despesas, nem condenação da associação autora, salvo comprovada má-fé, em honorários de advogado, custas e despesas processuais". 3 - Para que o acórdão prosperasse seria necessário provar cabalmente a má-fé do Ministério Público, o que não ocorreu in casu. 4 - Recurso provido.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: REsp n. 191.133 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 01/12/1998 | DJ de 08/03/1999 PG:00147
+CITAÇÃO: (REsp n. 191.133, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 01/12/1998, DJ de 08/03/1999 PG:00147.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800748199
+EMENTA:
+AÇÃO CIVIL PÚBLICA - DANOS AO MEIO AMBIENTE - QUESTÃO DE PROVA. Não se demonstrou a vulneração a dispositivos legais, e o venerando acórdão hostilizado assentou-se nas provas existentes nestes autos e em direito local. Não comprovado danos ao meio ambiente com as queimadas de cana-de-açúcar. Em recurso especial não se reexamina questões de prova (Súmula nº 07 do STJ). Recurso não conhecido.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: REsp
+ n. 174.809 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 27/10/1998 | DJ de 07/12/1998 PG:00075 RSTJ VOL.:00115 PG:00230
+CITAÇÃO: (REsp
+ n. 174.809, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 27/10/1998, DJ de 07/12/1998 PG:00075 RSTJ VOL.:00115 PG:00230.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800376585
+EMENTA:
+PROCESSO CIVIL. AÇÃO CIVIL PÚBLICA. INDEFERIMENTO DA PETIÇÃO INICIAL POR RAZÕES DE MÉRITO. Ação civil pública proposta para obrigar o proprietário rural a constituir a reserva legal prevista no artigo 14, "a", da Lei nº 6.938, de 1981, cujo processamento foi liminarmente indeferido por conta de ilegitimidade passiva "ad causam". Decisão que confundiu os planos das condições da ação e do respectivo mérito; identificam-se autor e réu à vista da clássica definição de Chiovenda: parte é aquele que pede e contra quem se pede. Recursos conhecidos e providos.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: REsp
+ n. 112.647 | Segunda Turma | Rel. Min. Peçanha Martins | julgado em 13/10/1998 | DJ de 22/03/1999 PG:00162 RSTJ VOL.:00120 PG:00186
+CITAÇÃO: (REsp
+ n. 112.647, Rel. Min. Peçanha Martins, Segunda Turma, julgado em 13/10/1998, DJ de 22/03/1999 PG:00162 RSTJ VOL.:00120 PG:00186.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600701601
+EMENTA:
+PROCESSUAL. AÇÃO CIVIL PÚBLICA. QUESTÃO AMBIENTAL. CONEXÃO DE AÇÕES. HOMOLOGAÇÃO DE ACORDO. DECISÃO ISOLADA. NULIDADE. INOCORRÊNCIA. 1. As partes podem, no curso da demanda, conciliar seus interesses, devendo o juiz tentar a conciliação a qualquer tempo (CPC, art. 125). 2. A reunião de ações conexas, a serem decididas em conjunto, é facultada ao juiz e não imposta pelo art. 105/CPC, e obedece a exigências de ordem pública e particular. A primeira, a fim de evitar sentenças contraditórias e, a segunda, visando aos princípios da celeridade e da economia. 3. O julgador dispõe de discricionariedade para avaliar a intensidade da conexão entre as ações e julgar uma independente das outras, sem que isto advenha em prejuízo, tanto mais quando, como reconhecido no acórdão impugnado, as pretensões deduzidas nas ações não são absolutamente idênticas. 4. Recurso especial conhecido e provido, para afastar a nulidade decretada e determinar o julgamento do mérito da apelação.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: REsp n. 178.430 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 01/09/1998 | DJ de 13/10/1998 PG:00051
+CITAÇÃO: (REsp n. 178.430, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 01/09/1998, DJ de 13/10/1998 PG:00051.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800444025
+EMENTA:
+MINISTÉRIO PÚBLICO - PATRIMÔNIO PÚBLICO - LEGITIMIDADE - AÇÃO CIVIL PÚBLICA - SISTEMA ÚNICO DE SAÚDE. O campo de atuação do Ministério Público foi ampliado pela Constituição de 1.988, conferindo-lhe legitimidade para propor ação civil pública, visando a proteger o patrimônio público e social, o meio ambiente e outros interesses difusos e coletivos. Recurso improvido.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: REsp n. 163.483 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 01/09/1998 | DJ de 29/03/1999 PG:00150
+CITAÇÃO: (REsp n. 163.483, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 01/09/1998, DJ de 29/03/1999 PG:00150.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800081674
+EMENTA:
+CIVIL E PROCESSUAL CIVIL. MAU USO DA PROPRIEDADE VIZINHA (DEPÓSITO DE LIXO MUNICIPAL). AÇÃO CAUTELAR E AÇÃO PRINCIPAL COM PRECEITO COMINATÓRIO. LEGITIMIDADE ATIVA. MATÉRIA REFLEXAMENTE CONSTITUCIONAL: COMPETÊNCIA DO STJ. RECURSO CONHECIDO E PROVIDO. I - Vizinhos ajuizaram ação cautelar, seguida de ação principal com preceito cominatório, para que o Município se abstivesse de utilizar antiga pedreira como depósito de lixo. O juiz de primeiro grau julgou parcialmente procedente o pedido, sem interdição do depósito: "o interesse de poucos não podia prevalecer sobre o interesse de muitos". O Tribunal de Justiça, ao dar provimento parcial à apelação dos autores, manteve o funcionamento do depósito até que fosse concluída a usina de reciclagem do lixo. Levantou, também, a ilegitimidade ativa dos autores: a pendenga deveria ser resolvida através de ação civil pública. II - Os autores se acham ativamente legitimados para as ações, pouco interessando que o mesmo suporte fático também possa desencadear ação civil pública. No caso concreto, os autores se insurgem contra o mau uso de propriedade vizinha (CC, art. 554). III - Acórdão que fala "obiter dictum" em "meio ambiente" dá ensanchas a recurso especial, e não a recurso extraordinário. IV - Recurso conhecido e provido.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: AR n. 497 | Primeira Seção | Rel. Min. Garcia Vieira | julgado em 12/08/1998 | DJ de 22/11/1999 PG:00142 LEXSTJ VOL.:00128 PG:00015
+CITAÇÃO: (AR n. 497, Rel. Min. Garcia Vieira, Primeira Seção, julgado em 12/08/1998, DJ de 22/11/1999 PG:00142 LEXSTJ VOL.:00128 PG:00015.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600000395
+EMENTA:
+AÇÃO CIVIL PÚBLICA - LEGITIMIDADE - FUNDAÇÃO DE ASSISTÊNCIA SOCIAL À COMUNIDADE DE PESCADORES - DEFESA DO MEIO AMBIENTE - CONSTRUÇÃO - FÁBRICA DE CELULOSE. Embora não constando expressamente em suas finalidades institucionais a proteção ao meio ambiente, é a fundação de assistência aos pescadores legitimada a propor ação civil pública para evitar a degradação do meio em que vive a comunidade por ela assistida. Justifica-se a ação rescisória somente quando a lei tida por ofendida o foi em sua literalidade. Ação rescisória improcedente.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: REsp n. 169.876 | Primeira Turma | Rel. Min. José Delgado | julgado em 16/06/1998 | DJ de 21/09/1998 PG:00070
+CITAÇÃO: (REsp n. 169.876, Rel. Min. José Delgado, Primeira Turma, julgado em 16/06/1998, DJ de 21/09/1998 PG:00070.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800239553
+EMENTA:
+ADMINISTRATIVO. PROCESSO CIVIL. AÇÃO CIVIL PÚBLICA. 1. O Ministério Público está legitimado para propor ação civil pública para proteger interesses coletivos. 2. Impossibilidade do juiz substituir a Administração Pública determinando que obras de infra-estrutura sejam realizadas em conjunto habitacional. Do mesmo modo, que desfaça construções já realizadas para atender projetos de proteção ao parcelamento do solo urbano. 3. Ao Poder Executivo cabe a conveniência e a oportunidade de realizar atos físicos de administração (construção de conjuntos habitacionais, etc.). O Judiciário não pode, sob o argumento de que está protegendo direitos coletivos, ordenar que tais realizações sejam consumadas. 4. As obrigações de fazer permitidas pela ação civil pública não têm força de quebrar a harmonia e independência dos Poderes. 5. O controle dos atos administrativos pelo Poder Judiciário está vinculado a perseguir a atuação do agente público em campo de obediência aos princípios da legalidade, da moralidade, da eficiência, da impessoalidade, da finalidade e, em algumas situações, o controle do mérito. 6. As atividades de realização dos fatos concretos pela administração depende de dotações orçamentárias prévias e do programa de prioridades estabelecidos pelo governante. Não cabe ao Poder Judiciário, portanto, determinar as obras que deve edificar, mesmo que seja para proteger o meio ambiente. 7. Recurso provido.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: REsp n. 137.101 | Segunda Turma | Rel. Min. Adhemar Maciel | julgado em 04/06/1998 | DJ de 14/09/1998 PG:00044
+CITAÇÃO: (REsp n. 137.101, Rel. Min. Adhemar Maciel, Segunda Turma, julgado em 04/06/1998, DJ de 14/09/1998 PG:00044.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700426351
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. LEGITIMIDADE ATIVA DO MINISTÉRIO PÚBLICO FEDERAL. NECESSIDADE DE PRÉVIO PROCEDIMENTO LICITATÓRIO PARA CELEBRAÇÃO DE CONTRATO ADMINISTRATIVO ENTRE UNIDADE DA FEDERAÇÃO E ENTE PRIVADO (art. 37, XXI, DA CONSTITUIÇÃO FEDERAL, E ART. 3º DA LEI 8.666/93). RECURSO IMPROVIDO. 1. Com a Constituição de 1988, o Ministério Público teve distendido seu campo de atuação - art. 129, III -, cabendo-lhe a promoção do inquérito civil e da ação civil pública para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos, sem a limitação imposta pelo art. 1º da Lei 7.347/85. Precedentes do STJ. 2. Recurso especial conhecido, mas improvido.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: REsp n. 159.021 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 11/05/1998 | DJ de 03/08/1998 PG:00106
+CITAÇÃO: (REsp n. 159.021, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 11/05/1998, DJ de 03/08/1998 PG:00106.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700910865
+EMENTA:
+MINISTERIO PUBLICO - PATRIMONIO PUBLICO - LEGITIMIDADE - AÇÃO CIVIL PUBLICA - SISTEMA UNICO DE SAUDE. O CAMPO DE ATUAÇÃO DO MINISTERIO PUBLICO FOI AMPLIADO PELA CONSTITUIÇÃO DE 1988, CONFERINDO-LHE LEGITIMIDADE PARA PROPOR AÇÃO CIVIL PUBLICA, VISANDO A PROTEGER O PATRIMONIO PUBLICO E SOCIAL, O MEIO AMBIENTE E OUTROS INTERESSES DIFUSOS E COLETIVOS. RECURSO IMPROVIDO.
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp n. 164.462 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 05/05/1998 | DJ de 15/06/1998 PG:00066
+CITAÇÃO: (REsp n. 164.462, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 05/05/1998, DJ de 15/06/1998 PG:00066.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800108602
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PUBLICA PROPOSTA PELO MINISTERIO PUBLICO. INDENIZAÇÃO POR DANOS ECOLOGICOS CAUSADOS AO MEIO AMBIENTE. IMPROCEDENCIA DA AÇÃO, SEM CONDENAÇÃO EM VERBA HONORARIA. INOCORRENCIA DE VIOLAÇÃO AO ARTIGO 20 DO CPC. INTELIGENCIA DO ARTIGO 17 DA LEI 7.345/85. I - EM SEDE DE AÇÃO CIVIL PUBLICA, JULGADA IMPROCEDENTE, A CONDENAÇÃO EM HONORARIOS ADVOCATICIOS E DISCIPLINADA, ESPECIFICAMENTE, PELO ARTIGO 17 DA LEI 7.347/85, QUE PREVALECE SOBRE O ARTIGO 20 DO CPC, SOMENTE SENDO CABIVEL CONTRA ASSOCIAÇÃO, QUANDO FOR ESTA AUTORA, SUCUMBENTE E CONSIDERADA COMO LITIGANTE DE MA-FE. II - EM SENDO O MINISTERIO PUBLICO AUTOR E A ELE NÃO CABENDO ATRIBUIR A LITIGANCIA DE MA-FE, NÃO PODE VIR A SUCUMBIR EM VERBA HONORARIA, POR ISSO QUE SEUS ATOS TRAZEM EM SI PRESUNÇÃO DE LEGITIMIDADE, SALVO PROVA INCONTESTE EM CONTRARIO. RECURSO DESPROVIDO. DECISÃO UNANIME.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/03/1998 | DJ de 04/05/1998 PG:00103
+CITAÇÃO: (REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/03/1998, DJ de 04/05/1998 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+AÇÃO CIVIL PUBLICA - DANO AMBIENTAL - OBRIGAÇÃO DE REPARAR - PARTICULAR QUE ADQUIRIU TERRA JA DESMATADA - IMPOSSIBILIDADE. NÃO SE PODE IMPOR A OBRIGAÇÃO DE REPARAR DANO AMBIENTAL, ATRAVES DE RESTAURAÇÃO DE COBERTURA ARBOREA, A PARTICULAR QUE ADQUIRIU A TERRA JA DESMATADA. RECURSO IMPROVIDO.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: REsp n. 124.201 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 07/11/1997 | DJ de 15/12/1997 PG:66237
+CITAÇÃO: (REsp n. 124.201, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 07/11/1997, DJ de 15/12/1997 PG:66237.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700191435
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PUBLICA VISANDO IMPEDIR A EXIGENCIA DE CONTRIBUIÇÃO DE MELHORIA. ILEGITIMIDADE DO MINISTERIO PUBLICO. A LEI N. 7.347/85 DISCIPLINA O PROCEDIMENTO DA AÇÃO CIVIL PUBLICA DE RESPONSABILIDADE POR DANOS CAUSADOS AO CONSUMIDOR (MEIO AMBIENTE, ETC), INCLUINDO SOB A SUA EGIDE, OS INTERESSES E DIREITOS INDIVIDUAIS HOMOGENEOS. A LEI DE REGENCIA, TODAVIA, SOMENTE TUTELA OS "DIREITOS INDIVIDUAIS HOMOGENEOS", ATRAVES DA AÇÃO COLETIVA, DE INICIATIVA DO MINISTERIO PUBLICO, QUANDO OS SEUS TITULARES SOFREREM DANOS NA CONDIÇÃO DE CONSUMIDORES. O MINISTERIO PUBLICO NÃO TEM LEGITIMIDADE PARA PROMOVER A AÇÃO CIVIL PUBLICA NA DEFESA DO CONTRIBUINTE DA CONTRIBUIÇÃO DE MELHORIA, QUE NÃO SE EQUIPARA AO CONSUMIDOR, NA EXPRESSÃO DA LEGISLAÇÃO PERTINENTE, DESDE QUE, NEM ADQUIRE, NEM UTILIZA PRODUTO OU SERVIÇO COMO DESTINATARIO FINAL E NÃO INTERVEM, POR ISSO MESMO, EM QUALQUER RELAÇÃO DE CONSUMO. IN CASU, AINDA QUE SE TRATE DE TRIBUTO (CONTRIBUIÇÃO DE MELHORIA) QUE ALCANÇA CONSIDERAVEL NUMERO DE PESSOAS, INEXISTE A PRESENÇA DE MANIFESTO INTERESSE SOCIAL, EVIDENCIADO PELA DIMENSÃO OU PELAS CARACTERISTICAS DO DANO, PARA PERLAVAR A LEGITIMAÇÃO DO MINISTERIO PUBLICO. RECURSO A QUE SE NEGA PROVIMENTO. DECISÃO INDISCREPANTE.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp n. 134.220 | Primeira Turma | Rel. Min. José Delgado | julgado em 03/11/1997 | DJ de 15/12/1997 PG:66264
+CITAÇÃO: (REsp n. 134.220, Rel. Min. José Delgado, Primeira Turma, julgado em 03/11/1997, DJ de 15/12/1997 PG:66264.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700377709
+EMENTA:
+AÇÃO CIVIL PUBLICA. OBRA DE TERRAPLANAGEM. DANO AMBIENTAL. AREA DE PRESERVAÇÃO PERMANENTE. ALEGAÇÃO DE CONTRARIEDADE A DISPOSITIVOS CONSTITUCIONAIS. 1. NÃO SE CONHECE DE RECURSO ESPECIAL CUJO FUNDAMENTO SE ASSENTA EM CONTRARIEDADE A DISPOSITIVOS CONSTITUCIONAIS. 2. RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: REsp
+ n. 88.776 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 19/05/1997 | DJ de 09/06/1997 PG:25501 LEXSTJ VOL.:00098 PG:00188 RDA VOL.:00209 PG:00338
+CITAÇÃO: (REsp
+ n. 88.776, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 19/05/1997, DJ de 09/06/1997 PG:25501 LEXSTJ VOL.:00098 PG:00188 RDA VOL.:00209 PG:00338.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600106720
+EMENTA:
+PROCESSO CIVIL. AÇÃO CIVIL PUBLICA. DANOS AO MEIO AMBIENTE CAUSADO PELO ESTADO. SE O ESTADO EDIFICA OBRA PUBLICA - NO CASO, UM PRESIDIO - SEM DOTA-LA DE UM SISTEMA DE ESGOTO SANITARIO ADEQUADO, CAUSANDO PREJUIZOS AO MEIO AMBIENTE, A AÇÃO CIVIL PUBLICA E, SIM, A VIA PROPRIA PARA OBRIGA-LO AS CONSTRUÇÕES NECESSARIAS A ELIMINAÇÃO DOS DANOS; SUJEITO TAMBEM AS LEIS, O ESTADO TEM, NESSE AMBITO, AS MESMAS RESPONSABILIDADES DOS PARTICULARES. RECURSO ESPECIAL CONHECIDO E PROVIDO.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: REsp n. 108.862 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 19/05/1997 | DJ de 01/09/1997 PG:40802
+CITAÇÃO: (REsp n. 108.862, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 19/05/1997, DJ de 01/09/1997 PG:40802.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600603189
+EMENTA:
+PROCESSO CIVIL. COMPETENCIA. AÇÃO CIVIL PUBLICA. A AÇÃO CAUTELAR, PREPARATORIA DE AÇÃO CIVIL PUBLICA, FUNDADA EM LEI FEDERAL DEVE SER PROCESSADA E JULGADA NO FORO DO LOCAL DO DANO (LEI 7.347/1985, ART. 2.); REGRA DE QUE SE EXCEPCIONAM AS CAUSAS FUNDADAS EM TRATADO INTERNACIONAL, AS QUAIS SÃO PROCESSADAS E JULGADAS PELA JUSTIÇA FEDERAL (CEF/1988, ART. 109, III). HIPOTESE EM QUE A AÇÃO FOI PROPOSTA COM BASE NA LEI 6.938/1981. RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: CC
+ n. 17.726 | Primeira Seção | Rel. Min. Jose de Jesus Filho | julgado em 27/11/1996 | DJ de 18/02/1997 PG:02359
+CITAÇÃO: (CC
+ n. 17.726, Rel. Min. Jose de Jesus Filho, Primeira Seção, julgado em 27/11/1996, DJ de 18/02/1997 PG:02359.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600404763
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. REPARAÇÃO DE DANOS CAUSADOS AO MEIO AMBIENTE. COMARCA ONDE NÃO HA VARA DA JUSTIÇA FEDERAL. HIPOTESE QUE SE AJUSTA AO ART. 109, PAR. 3. DA CONSTITUIÇÃO FEDERAL, EM HARMONIA COM O ART. 2. DA LEI 7.347/1985. CONFLITO CONHECIDO. COMPETENCIA DA JUSTIÇA ESTADUAL.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: REsp
+ n. 92.041 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 19/09/1996 | DJ de 21/10/1996 PG:40238 LEXSTJ VOL.:00091 PG:00238
+CITAÇÃO: (REsp
+ n. 92.041, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 19/09/1996, DJ de 21/10/1996 PG:40238 LEXSTJ VOL.:00091 PG:00238.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600204098
+EMENTA:
+RECURSO ESPECIAL. AÇÃO CIVIL PUBLICA. PARQUE NACIONAL DO IGUAÇU. FECHAMENTO DE ESTRADA. EQUILIBRIO ECOLOGICO. PROCEDENCIA DO PEDIDO. DECISÃO DE PRIMEIRO GRAU ANULADA. REQUISITOS DA SENTENÇA E CERCEAMENTO DE DEFESA. REEXAME DE PROVA. INADMISSIBILIDADE. SABER SE, NA SINGULARIDADE DO CASO CONCRETO, FORAM OBSERVADOS OS REQUISITOS DA SENTENÇA E, PRINCIPALMENTE, SE RESTOU CARACTERIZADO O CERCEAMENTO DA DEFESA, IMPLICARIA NA ANALISE DAS CIRCUNSTANCIAS DE FATO E DO ELENCO PROBATORIO. A TEOR DO ENUNCIADO NO VERBETE DA SUMULA NUM. 07, DESTA CORTE, A PRETENSÃO DE SIMPLES REEXAME DE PROVA NÃO ENSEJA RECURSO. ESPECIAL. NÃO CONHECIMENTO DO RECURSO.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.863 | Primeira Seção | Rel. Min. Demócrito Reinaldo | julgado em 26/06/1996 | DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035
+CITAÇÃO: (CC
+ n. 16.863, Rel. Min. Demócrito Reinaldo, Primeira Seção, julgado em 26/06/1996, DJ de 19/08/1996 PG:28416 LEXSTJ VOL.:00089 PG:00035.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600211442
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CIVIL PUBLICA. VAZAMENTO DE OLEO DE "BANKER". DANO AMBIENTAL. INTERESSE DA UNIÃO. CONVENÇÃO INTERNACIONAL. COMPETENCIA DA JUSTIÇA FEDERAL. COMPETE A JUSTIÇA FEDERAL PROCESSAR E JULGAR A AÇÃO CIVIL PUBLICA MOVIDA COM A FINALIDADE DE REPARAR OS DANOS AO MEIO AMBIENTE OCASIONADOS PELO VAZAMENTO DE OLEO NO MAR TERRITORIAL, BEM DE PROPRIEDADE DA UNIÃO. CONSOLIDA-SE AINDA A COMPETENCIA DO JUIZO FEDERAL POR TRATAR-SE DE CAUSA FUNDADA EM CONVENÇÃO INTERNACIONAL. CONHECIDO O CONFLITO, PARA DECLARAR COMPETENTE O JUIZO FEDERAL, PRIMEIRO SUSCITADO. DECISÃO UNANIME.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.953 | Primeira Seção | Rel. Min. Ari Pargendler | julgado em 26/06/1996 | DJ de 19/08/1996 PG:28417
+CITAÇÃO: (CC
+ n. 16.953, Rel. Min. Ari Pargendler, Primeira Seção, julgado em 26/06/1996, DJ de 19/08/1996 PG:28417.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600241546
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CAUTELAR, PREPARATORIA DE AÇÃO CIVIL PUBLICA. DANO AO MEIO AMBIENTE. CAUSA FUNDADA EM TRATADO INTERNACIONAL. A AÇÃO CAUTELAR, PREPARATORIA DE AÇÃO CIVIL PUBLICA, FUNDADA EM TRATADO INTERNACIONAL, PARA PREVENIR DANO AO MEIO AMBIENTE DEVE SER PROCESSADA E JULGADA PELA JUSTIÇA FEDERAL (CF, ART. 109, III); ESSA COMPETENCIA E FIXADA EM FUNÇÃO DO FUNDAMENTO LEGAL DO PEDIDO, DE MODO QUE A APLICABILIDADE, OU NÃO, DO TRATADO INTERNACIONAL A ESPECIE DEPENDE DE JUIZO DE MERITO A SER FEITO PELO JUIZ FEDERAL, DEPOIS DE PROCESSADA A AÇÃO. CONFLITO DE COMPETENCIA CONHECIDO PARA DECLARAR COMPETENTE O MM. JUIZ FEDERAL SUBSTITUTO DA 2A. VARA DE SÃO JOSE DOS CAMPOS.
+
+==================== JULGADO 29 ====================
+IDENTIFICAÇÃO: REsp
+ n. 37.529 | Segunda Turma | Rel. Min. Hélio Mosimann | julgado em 06/11/1995 | DJ de 04/12/1995 PG:42102 JC VOL.:00076 PG:00727 RSTJ VOL.:00081 PG:00179
+CITAÇÃO: (REsp
+ n. 37.529, Rel. Min. Hélio Mosimann, Segunda Turma, julgado em 06/11/1995, DJ de 04/12/1995 PG:42102 JC VOL.:00076 PG:00727 RSTJ VOL.:00081 PG:00179.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300218026
+EMENTA:
+DESAPROPRIAÇÃO INDIRETA. AÇÃO DE INDENIZAÇÃO. AREA DE PRESERVAÇÃO PERMANENTE. PROPRIEDADE PARTICULAR. LEGITIMIDADE PASSIVA DO MUNICIPIO. RECURSO ESPECIAL. CONTRARIEDADE A LEI FEDERAL E DISSIDIO PRETORIANO. DIVERGENCIA COMPROVADA. RECURSO CONHECIDO E PROVIDO. AINDA QUE SUPERADO O OBICE DA FALTA DE PREQUESTIONAMENTO, NÃO SE DIVISOU, POR DELIBERAÇÃO MAJORITARIA, CONTRARIEDADE A DISPOSITIVO DE LEI FEDERAL (VOTO VENCIDO, ADMITINDO O RECURSO TAMBEM PELA ALINEA "A", DO ARTIGO 105, III, DA CF). LEI MUNICIPAL QUE DECLAROU AREA COMO DE PRESERVAÇÃO PERMANENTE, LIMITANDO O DIREITO DE PROPRIEDADE, LEVA A OBRIGAÇÃO DE RESSARCIR EVENTUAIS PREJUIZOS AOS PROPRIETARIOS. NÃO NEGADO O ATO LESIVO A DIREITO E INQUESTIONAVEL O INTERESSE DE AGIR, NÃO HA COMO SE AFASTAR A LEGITIMIDADE PASSIVA - NO CASO - DO MUNICIPIO.
+
+==================== JULGADO 30 ====================
+IDENTIFICAÇÃO: REsp
+ n. 37.354 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 30/08/1995 | DJ de 18/09/1995 PG:29954 LEXSTJ VOL.:00078 PG:00188 RSTJ VOL.:00082 PG:00124
+CITAÇÃO: (REsp
+ n. 37.354, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 30/08/1995, DJ de 18/09/1995 PG:29954 LEXSTJ VOL.:00078 PG:00188 RSTJ VOL.:00082 PG:00124.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300212508
+EMENTA:
+AÇÃO CIVIL PUBLICA. RESPONSAVEL DIRETO E INDIRETO PELO DANO CAUSADO AO MEIO AMBIENTE. SOLIDARIEDADE. HIPOTESE EM QUE SE CONFIGURA LITISCONSORCIO FACULTATIVO E NÃO LITISCONSORCIO NECESSARIO. I - A AÇÃO CIVIL PUBLICA PODE SER PROPOSTA CONTRA O RESPONSAVEL DIRETO, CONTRA O RESPONSAVEL INDIRETO OU CONTRA AMBOS, PELOS DANOS CAUSADOS AO MEIO AMBIENTE. TRATA-SE DE CASO DE RESPONSABILIDADE SOLIDARIA, ENSEJADORA DO LITISCONSORCIO FACULTATIVO (C.P.C., ART. 46, I) E NÃO DO LITISCONSORCIO NECESSARIO (C.P.C, ART. 47). II - LEI N. 6.898, DE 31.8.91, ARTS. 3., IV, 14, PAR. 1., E 18, PARAGRAFO UNICO. CODIGO CIVIL, ARTS. 896, 904 E 1.518. APLICAÇÃO. III - RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 31 ====================
+IDENTIFICAÇÃO: REsp n. 57.465 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 01/06/1995 | DJ de 19/06/1995 PG:18643
+CITAÇÃO: (REsp n. 57.465, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 01/06/1995, DJ de 19/06/1995 PG:18643.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400366051
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO CIVIL PUBLICA VISANDO IMPEDIR O AUMENTO DE IMPOSTO PREDIAL. ILEGITIMIDADE DO MINISTERIO PUBLICO. A LEI NR. 7.347/85 DISCIPLINA O PROCEDIMENTO DA AÇÃO CIVIL PUBLICA DE RESPONSABILIDADE POR DANOS CAUSADOS AO CONSUMIDOR (MEIO AMBIENTE, ETC), INCLUINDO SOB A SUA EGIDE, OS INTERESSES E DIREITOS INDIVIDUAIS HOMOGENEOS. A LEI DE REGENCIA, TODAVIA, SOMENTE TUTELA OS "DIREITOS INDIVIDUAIS HOMOGENEOS", ATRAVES DA AÇÃO COLETIVA, DE INICIATIVA DO MINISTERIO PUBLICO, QUANDO OS SEUS TITULARES SOFREREM DANOS NA CONDIÇÃO DE CONSUMIDORES. O MINISTERIO PUBLICO NÃO TEM LEGITIMIDADE PARA PROMOVER A AÇÃO CIVIL PUBLICA NA DEFESA DO CONTRIBUINTE DO IPTU, QUE NÃO SE EQUIPARA AO CONSUMIDOR, NA EXPRESSÃO DA LEGISLAÇÃO PERTINENTE, DESDE QUE, NEM ADQUIRE, NEM UTILIZA PRODUTO OU SERVIÇO COMO DESTINATARIO FINAL E NÃO INTERVEM, POR ISSO MESMO, EM QUALQUER RELAÇÃO DE CONSUMO. IN CASU, AINDA QUE SE TRATE DE TRIBUTO (IPTU) QUE ALCANÇA CONSIDERAVEL NUMERO DE PESSOAS, INEXISTE A PRESENÇA DE MANIFESTO INTERESSE SOCIAL, EVIDENCIADO PELA DIMENSÃO OU PELAS CARACTERISTICAS DO DANO, PARA PERLAVAR A LEGITIMAÇÃO DO MINISTERIO PUBLICO. RECURSO A QUE SE NEGA PROVIMENTO. DECISÃO INDISCREPANTE.
+
+==================== JULGADO 32 ====================
+IDENTIFICAÇÃO: Ag
+ n. 16.096 | Segunda Turma | Rel. Min. Américo Luz | julgado em 24/05/1995 | DJ de 19/06/1995 PG:18680
+CITAÇÃO: (Ag
+ n. 16.096, Rel. Min. Américo Luz, Segunda Turma, julgado em 24/05/1995, DJ de 19/06/1995 PG:18680.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199100196878
+EMENTA:
+PROCESSUAL CIVIL. MEIO AMBIENTE. AÇÃO CIVIL PUBLICA. DESPACHO SANEADOR. - NULIDADE. IRROGAÇÃO QUE SE DESMERECE, POR ISSO QUE A REJEIÇÃO DAS PRELIMINARES FOI FUNDAMENTADA. MULTIPLICIDADE DE PRECEDENTES SOBRE A HIPOTESE.
+
+==================== JULGADO 33 ====================
+IDENTIFICAÇÃO: PET na MC
+ n. 257 | Segunda Turma | Rel. Min. Américo Luz | julgado em 24/05/1995 | DJ de 19/06/1995 PG:18678
+CITAÇÃO: (PET na MC
+ n. 257, Rel. Min. Américo Luz, Segunda Turma, julgado em 24/05/1995, DJ de 19/06/1995 PG:18678.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200049770
+EMENTA:
+PROCESSUAL CIVIL. MEIO AMBIENTE. AÇÃO CIVIL PÚBLICA. DESPACHO SANEADOR. - Nulidade. Irrogação que se desmerece, por isso que a rejeição das preliminares foi fundamentada. Multiplicidade de precedentes sobre a hipótese.
+
+==================== JULGADO 34 ====================
+IDENTIFICAÇÃO: RMS n. 4.609 | Segunda Turma | Rel. Min. Américo Luz | julgado em 10/05/1995 | DJ de 21/08/1995 PG:25358
+CITAÇÃO: (RMS n. 4.609, Rel. Min. Américo Luz, Segunda Turma, julgado em 10/05/1995, DJ de 21/08/1995 PG:25358.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400216734
+EMENTA:
+MANDADO DE SEGURANÇA. AÇÃO CIVIL PUBLICA. ATO JUDICIAL. LIMINAR. CITAÇÃO. INEXISTENCIA DE ILEGALIDADE. - NÃO CONFIGURA VIOLAÇÃO OU AMEAÇA DE VIOLAÇÃO A DIREITO LIQUIDO E CERTO, A CONCESSÃO DE LIMINAR EM AÇÃO CIVIL PUBLICA VISANDO PRESERVAÇÃO DE AREA AMBIENTAL. - NÃO E O MANDAMUS VIA ADEQUADA PARA REQUERER CITAÇÃO NA CONDIÇÃO DE LITISCONSORTE NECESSARIO.
+
+==================== JULGADO 35 ====================
+IDENTIFICAÇÃO: REsp n. 60.724 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 26/04/1995 | DJ de 29/05/1995 PG:15483
+CITAÇÃO: (REsp n. 60.724, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 26/04/1995, DJ de 29/05/1995 PG:15483.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500069458
+EMENTA:
+MEIO AMBIENTE - DANOS - MEDIDA CAUTELAR - DECURSO DO PRAZO - PRODUÇÃO DE PROVA. DECORRIDOS MAIS DE TRINTA DIAS DA EFETIVAÇÃO DA MEDIDA CAUTELAR E NÃO AJUIZADA A AÇÃO CIVIL PUBLICA NO PRAZO DO ARTIGO 806 DO CODIGO DE PROCESSO CIVIL, APLICA-SE O ARTIGO 808, INCISO I, MAS NA AÇÃO DE PRODUÇÃO ANTECIPADA DE PROVA, ENQUANTO NÃO CONCLUIDA, NÃO CABE SEQUER A AÇÃO. RECURSO IMPROVIDO.
+
+==================== JULGADO 36 ====================
+IDENTIFICAÇÃO: CC n. 12.361 | Primeira Seção | Rel. Min. Américo Luz | julgado em 04/04/1995 | DJ de 08/05/1995 PG:12277 LEXSTJ VOL.:00074 PG:00038 RSSTJ VOL.:00013 PG:00197 RSTJ VOL.:00101 PG:00030
+CITAÇÃO: (CC n. 12.361, Rel. Min. Américo Luz, Primeira Seção, julgado em 04/04/1995, DJ de 08/05/1995 PG:12277 LEXSTJ VOL.:00074 PG:00038 RSSTJ VOL.:00013 PG:00197 RSTJ VOL.:00101 PG:00030.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500000849
+EMENTA:
+COMPETENCIA. AÇÃO CIVIL PUBLICA. PROTEÇÃO AO MEIO AMBIENTE. SITIO ARQUEOLOGICO. ART. 109, I, PARAGRAFOS 3. E 4., CF. LEI 7347/85, ART. 2. - A COMPETENCIA PARA PROCESSAR E JULGAR AÇÃO CIVIL PUBLICA, OBJETIVANDO PROTEÇÃO AO MEIO AMBIENTE, E DO JUIZO EM QUE OCORREU O DANO. - PRECEDENTE. - CONFLITO CONHECIDO PARA DECLARAR A COMPETENCIA DO JUIZO ESTADUAL.
+
+==================== JULGADO 37 ====================
+IDENTIFICAÇÃO: REsp
+ n. 48.753 | Segunda Turma | Rel. Min. Américo Luz | julgado em 08/03/1995 | DJ de 17/04/1995 PG:09574 RSTJ VOL.:00073 PG:00355
+CITAÇÃO: (REsp
+ n. 48.753, Rel. Min. Américo Luz, Segunda Turma, julgado em 08/03/1995, DJ de 17/04/1995 PG:09574 RSTJ VOL.:00073 PG:00355.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400153155
+EMENTA:
+PROCESSUAL CIVIL. POLUIÇÃO. MEIO AMBIENTE. EXECUÇÃO. EXTINÇÃO. LEGITIMIDADE "AD CAUSAM". - PERMITINDO A LEI 6.938/81 A APLICAÇÃO DE MULTAS POR PARTE DA AUTORIDADE ESTADUAL, COM BASE EM LEGISLAÇÃO FEDERAL, PATENTE A LEGITIMIDADE DA FAZENDA PAULISTA PARA A CAUSA.
+
+==================== JULGADO 38 ====================
+IDENTIFICAÇÃO: CC n. 8.694 | Primeira Seção | Rel. Min. Américo Luz | julgado em 14/06/1994 | DJ de 01/08/1994 PG:18575 LEXSTJ VOL.:00066 PG:00063
+CITAÇÃO: (CC n. 8.694, Rel. Min. Américo Luz, Primeira Seção, julgado em 14/06/1994, DJ de 01/08/1994 PG:18575 LEXSTJ VOL.:00066 PG:00063.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400125879
+EMENTA:
+COMPETENCIA. AÇÃO CIVIL PUBLICA. PROTEÇÃO AO MEIO AMBIENTE. EXTRAÇÃO DE MADEIRA. ART. 109, I, PARS. 3. E 4., CF. LEI 7347/85, ART. 2. - A COMPETENCIA PARA PROCESSAR E JULGAR AÇÃO CIVIL PUBLICA, OBJETIVANDO PROTEÇÃO AO MEIO AMBIENTE, E DO JUIZO ONDE OCORREU O DANO. - PRECEDENTE. - CONFLITO CONHECIDO PARA DECLARAR-SE A COMPETENCIA DO JUIZO ESTADUAL.
+
+==================== JULGADO 39 ====================
+IDENTIFICAÇÃO: REsp
+ n. 31.547 | Segunda Turma | Rel. Min. Américo Luz | julgado em 06/10/1993 | DJ de 08/11/1993 PG:23546 RSTJ VOL.:00056 PG:00268
+CITAÇÃO: (REsp
+ n. 31.547, Rel. Min. Américo Luz, Segunda Turma, julgado em 06/10/1993, DJ de 08/11/1993 PG:23546 RSTJ VOL.:00056 PG:00268.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300014951
+EMENTA:
+MANDADO DE SEGURANÇA. PEDIDO DE ARQUIVAMENTO DE INQUERITO CIVIL INSTAURADO PELO MINISTERIO PUBLICO. DENEGAÇÃO DO WRIT. RECURSO ESPECIAL. ALEGAÇÃO DE VIOLAÇÃO AO ART. 1. DA LEI 7347/85. - O CAMPO DE ATUAÇÃO DO MINISTERIO PUBLICO FOI AMPLIADO PELA CONSTITUIÇÃO DE 1988, CABENDO AO PARQUET A PROMOÇÃO DO INQUERITO CIVIL E DA AÇÃO CIVIL PUBLICA PARA PROTEÇÃO DO PATRIMONIO PUBLICO SOCIAL, DO MEIO AMBIENTE E DE OUTROS INTERESSES DIFUSOS E COLETIVOS, SEM A LIMITAÇÃO IMPOSTA PELO ART. 1. DA LEI 7.347/85. NA ESPECIE, ALEM DE SER O INQUERITO PEÇA MERAMENTE INFORMATIVA, TEM ELE TRAMITAÇÃO AUTORIZADA PELA PROPRIA LEI 7.347/85. - RECURSO NÃO CONHECIDO.
+
+==================== JULGADO 40 ====================
+IDENTIFICAÇÃO: RMS n. 3.106 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 08/09/1993 | DJ de 27/09/1993 PG:19777
+CITAÇÃO: (RMS n. 3.106, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 08/09/1993, DJ de 27/09/1993 PG:19777.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199300149008
+EMENTA:
+PROCESSUAL CIVIL. MANDADO DE SEGURANÇA. AÇÃO CIVIL PUBLICA. PROTEÇÃO AO MEIO AMBIENTE E AO PATRIMONIO PUBLICO. JUIZO COMPETENTE (ARTIGO 2. DA LEI 7.347/85). A COMPETENCIA PARA PROCESSAR E JULGAR AÇÃO CIVIL PUBLICA, OBJETIVANDO A PROTEÇÃO AO MEIO AMBIENTE E AO PATRIMONIO PUBLICO, E DA JUSTIÇA ESTADUAL, CONSOANTE A LITERALIDADE DO ARTIGO 2. DA LEI N. 7.347, DE 1985, E ITERATIVA JURISPRUDENCIA DESTA CORTE. RECURSO IMPROVIDO, POR UNANIMIDADE.

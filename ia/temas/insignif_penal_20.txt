@@ -1,0 +1,60 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Insignificância e tipicidade nos crimes ambientais (matéria penal)
+ARQUIVO 20 DE 20 · julgados de 09/03/1999 a 16/12/2003
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: HC n. 29.570 | Sexta Turma | Rel. Min. Paulo Medina | julgado em 16/12/2003 | DJ de 16/02/2004 PG:00351
+CITAÇÃO: (HC n. 29.570, Rel. Min. Paulo Medina, Sexta Turma, julgado em 16/12/2003, DJ de 16/02/2004 PG:00351.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301341786
+EMENTA:
+PENAL E PROCESSUAL. CRIME AMBIENTAL. AUTORIZAÇÃO PARA TRANSPORTE DE PRODUTO FLORESTAL. MADEIRA SERRADA IMPRESTÁVEL PARA COMÉRCIO. ATIPICIDADE. TERMO CIRCUNSTANCIADO. TRANCAMENTO. Não comete o crime previsto no art. 46, parágrafo único, da Lei nº 9.605/98, quem está a transportar restos de madeira beneficiada, imprestável para o comércio, doada com o objetivo de ensejar a construção de moradia para empregado da empresa doadora. Faltam à subsunção da conduta ao tipo penal, além de elementar normativa, a proibição legal, mercê de excepcional autorização (art. 1º, § 1º, da PN 44/1993 art. 12, inciso I, da PN 44/1993). Ordem concedida, para trancar o Termo Circunstanciado de Ocorrência nº 2002.037753, em curso perante a 6ª Pretoria Criminal da Comarca de Belém - PA.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp
+ n. 549.721 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 18/11/2003 | DJ de 19/12/2003 PG:00612
+CITAÇÃO: (REsp
+ n. 549.721, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 18/11/2003, DJ de 19/12/2003 PG:00612.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200300935379
+EMENTA:
+CRIMINAL. RECURSO ESPECIAL. CRIME AMBIENTAL E INVASÃO DE TERRAS DA UNIÃO. DENÚNCIA REJEITADA. DOLO. TIPICIDADE. PRETENSÃO DE REEXAME DO MATERIAL FÁTICO-PROBATÓRIO. SÚM. 07/STJ. RECURSO NÃO-CONHECIDO. I. O recurso especial não se presta à revisão de decisão que confirmou a rejeição de denúncia - devidamente motivada na não demonstração da tipicidade e do dolo das condutas imputadas aos recorridos, bem da não descrição da lesão ao meio ambiente - pois envolveria verdadeira reapreciação dos aspectos fático-probatórios, impossível de ser satisfeito nesta sede, em respeito ao enunciado da Súm. nº 07/STJ. II. Recurso não-conhecido.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: RHC n. 14.783 | Quinta Turma | Rel. Min. Gilson Dipp | julgado em 18/09/2003 | DJ de 28/10/2003 PG:00302
+CITAÇÃO: (RHC n. 14.783, Rel. Min. Gilson Dipp, Quinta Turma, julgado em 18/09/2003, DJ de 28/10/2003 PG:00302.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200301332890
+EMENTA:
+CRIMINAL. RHC. CRIME CONTRA A ORDEM ECONÔMICA E CONTRA O MEIO AMBIENTE. TRANCAMENTO DE AÇÃO PENAL. PRETENSÃO DE DESCLASSIFICAÇÃO DA CONDUTA. AUTORIA E MATERIALIDADE DEMONSTRADAS, EM TESE. AUSÊNCIA DE JUSTA CAUSA NÃO-EVIDENCIADA DE PLANO. IMPROPRIEDADE DO WRIT. RECURSO DESPROVIDO. Denúncia imputando ao paciente a possível prática de delitos contra a ordem econômica e contra o meio ambiente, em razão da extração de areia em cava submersa, sem autorização do Órgão competente, que teria provocado lesão ao patrimônio da União e danos ao meio ambiente. Comprovada, a princípio, a prática de dois tipos penais - um cuja tutela recai sobre a ordem econômica e o sistema de estoque de combustíveis e, outro, que disciplina as sanções penais e administrativas a serem aplicadas em caso de condutas lesivas ao meio ambiente ? não se justifica o trancamento da ação penal. III. A falta de justa causa para a ação penal só pode ser reconhecida quando, de pronto, sem a necessidade de exame valorativo dos elementos dos autos, evidenciar-se a atipicidade do fato, a ausência de indícios a fundamentarem a acusação ou, ainda, a extinção da punibilidade. III. O habeas corpus constitui-se em meio impróprio para a análise de questões que exijam o exame do conjunto fático-probatório tendo em vista a incabível dilação que se faria necessária. IV. Maiores considerações sobre a inadequação da figura típica imputada ao recorrente e acerca da desclassificação da conduta que refogem à via eleita. V. Recurso desprovido.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: RHC n. 8.920 | Sexta Turma | Rel. Min. Fernando Gonçalves | julgado em 04/11/1999 | REPDJ de 29/11/1999 PG:00203 DJ de 22/11/1999 PG:00199
+CITAÇÃO: (RHC n. 8.920, Rel. Min. Fernando Gonçalves, Sexta Turma, julgado em 04/11/1999, REPDJ de 29/11/1999 PG:00203 DJ de 22/11/1999 PG:00199.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900694996
+EMENTA:
+PENAL. TRANCAMENTO. AÇÃO PENAL. ATIPICIDADE DA CONDUTA. LEI Nº 8.176/91. PORTARIAS NºS 61/95 E 09/97. MINISTÉRIO DAS MINAS E ENERGIA. 1 - Se os fatos narrados na denúncia ocorreram em 17.03.97, na vigência da Portaria nº 09, de 16.01.97, do Ministério das Minas e Energia, que houve por bem revogar a regra, obrigando o revendedor a adquirir combustível apenas de um distribuidor, prevista pela Portaria nº 61 de 09.03.95, daquele órgão, resta caracterizada a atipicidade das condutas dos pacientes. 2 - RHC provido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: RHC
+ n. 8.410 | Quinta Turma | Rel. Min. Edson Vidigal | julgado em 15/04/1999 | DJ de 25/10/1999 PG:00099
+CITAÇÃO: (RHC
+ n. 8.410, Rel. Min. Edson Vidigal, Quinta Turma, julgado em 15/04/1999, DJ de 25/10/1999 PG:00099.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900153243
+EMENTA:
+PENAL. PROCESSUAL. CRIMES CONTRA O MEIO AMBIENTE. INQUÉRITO POLICIAL. TRANCAMENTO. "HABEAS CORPUS" RECURSO. 1. Só se tranca Inquérito Policial quando evidenciada a atipicidade da conduta praticada pelo paciente ou se claramente comprovada sua inocência; fora estas hipóteses, não há que se falar em trancamento. 2. O simples indiciamento em inquérito policial não configura constrangimento ilegal reparável pelo "Habeas Corpus". 3. "Habeas Corpus" conhecido; pedido negado.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: REsp
+ n. 182.847 | Sexta Turma | Rel. Min. Fernando Gonçalves | julgado em 09/03/1999 | DJ de 05/04/1999 PG:00160
+CITAÇÃO: (REsp
+ n. 182.847, Rel. Min. Fernando Gonçalves, Sexta Turma, julgado em 09/03/1999, DJ de 05/04/1999 PG:00160.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800543058
+EMENTA:
+RECURSO ESPECIAL. PENAL. PRINCÍPIO DA INSIGNIFICÂNCIA. CRIME CONTRA A FAUNA. LEI Nº 5.197/67. 1 - Aplica-se o princípio da insignificância (ou da bagatela) se o agente é pessoa, em estado de miserabilidade, que abateu três animais de pequeno porte para subsistência própria. 2 - Recurso especial não conhecido.

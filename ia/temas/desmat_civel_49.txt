@@ -1,0 +1,306 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Desmatamento, flora e madeira (matéria cível)
+ARQUIVO 49 DE 50 · julgados de 24/05/1995 a 06/09/2001
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: REsp n. 122.114 | Segunda Turma | Rel. Min. Paulo Gallotti | julgado em 06/09/2001 | DJ de 01/04/2002 PG:00174 RDR VOL.:00023 PG:00285
+CITAÇÃO: (REsp n. 122.114, Rel. Min. Paulo Gallotti, Segunda Turma, julgado em 06/09/2001, DJ de 01/04/2002 PG:00174 RDR VOL.:00023 PG:00285.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700155536
+EMENTA:
+RECURSO ESPECIAL. PARQUE ESTADUAL DA SERRA DO MAR. QUALIFICAÇÃO JURÍDICA DOS FATOS. As questões relativas ao exame da prova pericial e ao quantum fixado a título de indenização, in casu, não consistem em matéria puramente de fato. Em verdade, cuida-se a hipótese de qualificação jurídica dos fatos, que se não confunde com matéria de fato. Antes mesmo da edição do Decreto n. 10. 251/77 e da tomada de posse pelo expropriado da gleba, já estava em vigor o Código Florestal, Lei n. 4.771/65, bem como os Decretos n. 50.813/61 e 24.643/34, que impunham restrições àquela área e que, certamente, influenciaram no preço pago pelo expropriado no momento da aquisição do imóvel. Ainda que não existissem limitações ao direito de propriedade impostas anteriormente pelo Poder Público, uma vez que a topografia da região é montanhosa e a acessibilidade é nula, o aproveitamento econômico da gleba com a extração de madeira é absolutamente inviável, porque seria impossível escoar uma produção cujos custos já seriam elevadíssimos. A indenização é a pedra angular da desapropriação e se destina a promover o equilíbrio entre a situação anterior e posterior do expropriado e não a atender às expectativas da especulação imobiliária. Não pode a Fazenda do Estado de São Paulo aditar o recurso especial já interposto para incluir o artigo 535, do Código de Processo Civil, em razão do advento da preclusão consumativa, pois a lei lhe facultava esperar a publicação dos embargos declaratórios e houve por bem a recorrente interpor o recurso antes desse prazo. A doutrina e jurisprudência pátrias já pacificaram o entendimento de que, em desapropriação, são cumuláveis os juros compensatórios e moratórios, sem caracterizar anatocismo (Súmulas ns. 12 e 102, deste Superior Tribunal de Justiça); o Estado de São Paulo tem legitimidade para figurar no pólo passivo em ações como a dos autos; a limitação administrativa imposta aos proprietários e posseiros de imóveis abrangidos pelo Parque Estadual da Serra do Mar causou prejuízo e, portanto, deve ser indenizada e, finalmente, a prescrição é vintenária e deve ser contada a partir do decreto expropriatório. Recurso especial parcialmente provido. Decisão por maioria de votos.
+
+==================== JULGADO 2 ====================
+IDENTIFICAÇÃO: REsp n. 196.456 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 07/08/2001 | DJ de 11/03/2002 PG:00219 RSTJ VOL.:00156 PG:00158
+CITAÇÃO: (REsp n. 196.456, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 07/08/2001, DJ de 11/03/2002 PG:00219 RSTJ VOL.:00156 PG:00158.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800877908
+EMENTA:
+RECURSO ESPECIAL. PARQUE ESTADUAL DA SERRA DO MAR. QUALIFICAÇÃO JURÍDICA DOS FATOS. As questões relativas ao exame da prova pericial e ao quantum fixado a título de indenização, in casu, não consistem em matéria puramente de fato. Em verdade, cuida-se a hipótese de qualificação jurídica dos fatos, que se não confunde com matéria de fato. Antes mesmo da edição do Decreto n. 10. 251/77 e da tomada de posse pelo expropriado da gleba, já estava em vigor o Código Florestal, Lei n. 4.771/65, bem como os Decretos n. 50.813/61 e 24.643/34, que impunham restrições àquela área e que, certamente, influenciaram na valorização do imóvel. A indenização é a pedra angular da desapropriação e se destina a promover o equilíbrio entre a situação anterior e posterior do expropriado e não a atender às expectativas da especulação imobiliária. Recurso especial provido. Decisão unânime.
+
+==================== JULGADO 3 ====================
+IDENTIFICAÇÃO: EDcl no REsp
+ n. 162.547 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 05/06/2001 | DJ de 27/08/2001 PG:00299
+CITAÇÃO: (EDcl no REsp
+ n. 162.547, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 05/06/2001, DJ de 27/08/2001 PG:00299.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800059814
+EMENTA:
+EMBARGOS DE DECLARAÇÃO. RECURSO ESPECIAL. ESTAÇÃO ECOLÓGICA JURÉIA-ITATINS. RESERVA LEGAL. MATA DE PRESERVAÇÃO PERMANENTE. ARTIGO 535, INCISO II, DO CÓDIGO DE PROCESSO CIVIL. ARTIGOS 1º, 2º E 16 DO CÓDIGO FLORESTAL. AUSÊNCIA DE OMISSÃO, CONTRADIÇÃO OU OBSCURIDADE. Pretendeu o recorrente, com a interposição dos embargos, "apenas e tão somente seja a questão atinente ao pedido de exclusão, na indenização, da área correspondente à reserva florestal obrigatória analisada à luz do art. 16, alínea "a", do Código Florestal". O simples interesse do Poder Público não pode servir de escopo para a desobediência às normas processuais vigentes, uma vez que, ao deixar de se insurgir no momento oportuno, perdeu o Estado de São Paulo, explicitamente, o ensejo de provocar o exame das máculas existentes pelo Tribunal de origem. A alegação de contrariedade ao artigo 535 do Código de Processo Civil, por si só, não é bastante para a declaração de nulidade do acórdão, é preciso que a parte discorra sobre as razões pelas quais entende violado o dispositivo citado, bem como aponte os pontos em que estariam presentes as eivas A fixação da percentagem da gleba que deverá ser denominada de mata de preservação permanente já foi realizada pelo Tribunal de origem, embora não a tenha aplicado cumulativamente com a reserva legal, no percentual de 20% sobre a área das matas. Cingiu-se a controvérsia travada no recurso especial à comparação entre o conceito de matas de preservação permanente e o de reserva legal, nos termos do Código Florestal, para a sua exclusão da indenização, motivo pelo qual não pode esta Corte fixar outro percentual, a não ser aquele determinado pelo Tribunal a quo. O procedimento da execução é questão a ser dirimida nas vias ordinárias, de acordo com o que ficou assentado na sentença de primeiro grau e nas decisões proferidas pelo egrégio Tribunal de Justiça do Estado de São Paulo. Embargos de declaração rejeitados. Decisão por unanimidade.
+
+==================== JULGADO 4 ====================
+IDENTIFICAÇÃO: REsp n. 206.757 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 03/05/2001 | DJ de 25/06/2001 PG:00158 JBCC VOL.:00192 PG:00445 LEXSTJ VOL.:00147 PG:00126 RJADCOAS VOL.:00028 PG:00028 RSTJ VOL.:00146 PG:00197
+CITAÇÃO: (REsp n. 206.757, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 03/05/2001, DJ de 25/06/2001 PG:00158 JBCC VOL.:00192 PG:00445 LEXSTJ VOL.:00147 PG:00126 RJADCOAS VOL.:00028 PG:00028 RSTJ VOL.:00146 PG:00197.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900204344
+EMENTA:
+PROCESSUAL CIVIL ? AÇÃO CIVIL PÚBLICA ? DANOS CAUSADOS AO MEIO AMBIENTE ? JUSTIÇA ESTADUAL ? COMPETÊNCIA ? LOCAL DO DANO ? AUSÊNCIA DE INTERESSE DA AUTARQUIA FEDERAL ? CF, ART. 109, I E § 3º - PRECEDENTES. É competente o Juízo Estadual do foro onde ocorreu o fato criminoso que deu origem à lide, desde que não seja sede de Vara da Justiça Federal e constatado o desinteresse da autarquia federal (IBAMA). Na hipótese dos autos, o Município onde ocorreu o dano não integra o foro das Varas Federais, mas tão-só o foro estadual da Comarca local (Nova Prata), de ocorrência do dano ambiental. E, apesar de intimado o Instituto Brasileiro de Desenvolvimento Florestal ? IBDF, hoje IBAMA, para intervir no feito, não houve qualquer manifestação nos autos quanto ao tema em debate. Reconhecido o Juízo estadual da Comarca de Nova Prata para processar e julgar o feito. Recurso especial não conhecido.
+
+==================== JULGADO 5 ====================
+IDENTIFICAÇÃO: REsp n. 246.531 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 13/03/2001 | DJ de 11/06/2001 PG:00108
+CITAÇÃO: (REsp n. 246.531, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 13/03/2001, DJ de 11/06/2001 PG:00108.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000074950
+EMENTA:
+CONFLITO DE NORMAS ? INEXISTÊNCIA ? NORMA ESPECIAL QUE SE COMPATIBILIZA COM PRECEITO GERAL CONTIDO NA NORMA FEDERAL. O disposto no artigo 19, parágrafo 1º da Lei Estadual nº 10.561/91 não conflitua com o preceito contido no artigo 21, parágrafo único do Código Florestal. Trata-se aquela de lei especial, compatível com o tratamento genérico da norma federal. Recurso improvido.
+
+==================== JULGADO 6 ====================
+IDENTIFICAÇÃO: REsp n. 264.173 | Primeira Turma | Rel. Min. José Delgado | julgado em 15/02/2001 | DJ de 02/04/2001 PG:00259
+CITAÇÃO: (REsp n. 264.173, Rel. Min. José Delgado, Primeira Turma, julgado em 15/02/2001, DJ de 02/04/2001 PG:00259.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000618209
+EMENTA:
+ADMINISTRATIVO. RESERVA FLORESTAL. NOVO PROPRIETÁRIO. LEGITIMIDADE PASSIVA. 1. O novo adquirente do imóvel é parte legítima passiva para responder por ação de dano ambiental, pois assume a propriedade do bem rural com a imposição das limitações ditadas pela Lei Federal. 2. Recurso provido.
+
+==================== JULGADO 7 ====================
+IDENTIFICAÇÃO: REsp n. 289.231 | Primeira Turma | Rel. Min. José Delgado | julgado em 13/02/2001 | DJ de 26/03/2001 PG:00390
+CITAÇÃO: (REsp n. 289.231, Rel. Min. José Delgado, Primeira Turma, julgado em 13/02/2001, DJ de 26/03/2001 PG:00390.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200001232126
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL. DESAPROPRIAÇÃO POR INTERESSE SOCIAL. INTERVENÇÃO DO MINISTÉRIO PÚBLICO (ART. 18, § 2º, DA LC Nº 76/93). SUPRESSÃO. APURAÇÃO DO PREÇO DO IMÓVEL EXPROPRIADO (ART. 12, § 2º, DA MEDIDA PROVISÓRIA Nº 1.577/97, QUE ALTEROU A REDAÇÃO DA LEI Nº 8.629/93). AUSÊNCIA DE PREQUESTIONAMENTO. 1. Dispõe o art. 18, § 2º, da LC nº 76/93, ser obrigatória a intervenção do Ministério Público nas desapropriações diretas. 2. Inaplicabilidade da aludida norma, tendo em vista que: a) os autos foram conclusos para sentença em 10 de abril de 1992, época em que ainda não vigia a referida Lei Complementar (não obstante a sentença ter sido prolatada somente em 14 de março de 1995); b) mesmo já vigorando a aludida LC, nas suas razões de recurso apelativo, o INCRA sequer apontou a nulidade que agora pretende ante a falta de intervenção do MP; e c)ao chegarem os autos no Egrégio Tribunal a quo, foram eles ao Ministério Público Federal para oferecimento de Parecer. Sanada, dessa forma, a falta de participação do MP, visto que apresentou seu pronunciamento, tendo, inclusive, adentrando no mérito da demanda. 3. O Superior Tribunal de Justiça, em homenagem ao princípio da economia e celeridade processual, vem decidindo que a não intervenção do MP no primeiro grau, por força de lei, tem-se por suprida com a sua integração à lide no segundo grau, desde que não ocasione às partes prejuízo, o que, no caso dos autos, inexistiu. 4. A análise da alegada violação ao art. 12, § 2º, da Medida Provisória nº 1.577/97, que alterou a redação da Lei nº 8.629/93 ("integram o preço da terra as florestas naturais, matas nativas e qualquer outro tipo de vegetação natural, não podendo o preço apurado superar, em qualquer hipótese, o preço de mercado do imóvel."), ressente do necessário prequestionamento, visto que o dispositivo legal indicado como afrontado não foi abordado, em nenhum momento, no âmbito do voto-condutor do aresto hostilizado, sem que se tenha ofertado embargos declaratórios para suprir a omissão, porventura existente. 5. Recurso desprovido.
+
+==================== JULGADO 8 ====================
+IDENTIFICAÇÃO: REsp n. 162.547 | Segunda Turma | Rel. Min. Franciulli Netto | julgado em 07/12/2000 | DJ de 02/04/2001 PG:00280 JBCC VOL.:00190 PG:00135 RSTJ VOL.:00146 PG:00184
+CITAÇÃO: (REsp n. 162.547, Rel. Min. Franciulli Netto, Segunda Turma, julgado em 07/12/2000, DJ de 02/04/2001 PG:00280 JBCC VOL.:00190 PG:00135 RSTJ VOL.:00146 PG:00184.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800059814
+EMENTA:
+DESAPROPRIAÇÃO. ESTAÇÃO ECOLÓGICA JURÉIA-ITATINS. ARTIGO 535, INCISO II, DO CÓDIGO DE PROCESSO CIVIL. ARTIGOS 1º, 2º E 16, DO CÓDIGO FLORESTAL. RESERVA LEGAL. MATA DE PRESERVAÇÃO PERMANENTE. Não há qualquer omissão no que tange à questão objeto dos embargos declaratórios, que examinou suficientemente o tema e expôs seu posicionamento com clareza. O Código Florestal estabelece, em seu artigo 16, que devem ser excluídos da exploração econômica 20% de todas "as florestas de domínio privado", exceção feita àquelas "sujeitas ao regime de utilização limitada" e "ressalvadas as de preservação permanente", estas últimas definidas nos artigos 2º e 3º do mesmo diploma. Recurso especial parcialmente provido. Decisão por maioria de votos.
+
+==================== JULGADO 9 ====================
+IDENTIFICAÇÃO: REsp n. 250.966 | Primeira Turma | Rel. Min. José Delgado | julgado em 14/11/2000 | DJ de 05/02/2001 PG:00075
+CITAÇÃO: (REsp n. 250.966, Rel. Min. José Delgado, Primeira Turma, julgado em 14/11/2000, DJ de 05/02/2001 PG:00075.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000237191
+EMENTA:
+ADMINISTRATIVO. DESAPROPRIAÇÃO INDIRETA. PARQUES FLORESTAIS. 1. A ação de desapropriação indireta visa indenizar o proprietário dos prejuízos sofridos pelo apossamento do seu bem, de modo indevido pelo Poder Público, bem como transmitir a esse o domínio. 2. Se inocorre o apossamento do bem, não há que se falar em imperatividade judicial da ação de desapropriação indireta. 3. Limitações administrativas, quando configuradas, devem ser analisadas, para fins de indenização, em cada caso específico. 4. A instituição de Parques Florestais pode resultar em limitações administrativas ou apossamentos administrativos. Estes, quando há vedação total do uso, gozo e fruição da propriedade que passa a servir, integralmente, ao interesse público em face da necessidade de proteção ao meio ambiente. 5. Acórdão que reconheceu inexistir, no caso em julgamento, apossamento administrativo e diminuição do patrimônio do proprietário, considerando, portanto, improcedente pedido em ação de desapropriação indireta, ressalvando, contudo, a pretensão de indenização por limitação administrativa, caso tal fique caracterizado. 6. Impedimento da Súmula nº 07, deste STJ, de reexaminar a questão supra em sede de recurso especial. 7. Divergência jurisprudencial não demonstrada. 8. Violação do art. 524, do Código Civil, inexistente. 9. Recurso parcialmente conhecido, porém, nesta parte, improvido.
+
+==================== JULGADO 10 ====================
+IDENTIFICAÇÃO: AgRg no REsp n. 115.448 | Primeira Turma | Rel. Min. Francisco Falcão | julgado em 07/11/2000 | DJ de 12/02/2001 PG:00093
+CITAÇÃO: (AgRg no REsp n. 115.448, Rel. Min. Francisco Falcão, Primeira Turma, julgado em 07/11/2000, DJ de 12/02/2001 PG:00093.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600764913
+EMENTA:
+PROCESSUAL CIVIL. AGRAVO REGIMENTAL INTERPOSTO EM FACE DE DECISÃO QUE NEGOU SEGUIMENTO A RECURSO ESPECIAL. OMISSÃO QUE SE VERIFICA PELA NÃO APRECIAÇÃO DO ART. 535, II, DO CPC, POR OCASIÃO DO JULGAMENTO DO ESPECIAL. MATÉRIA DE FUNDO REFERENTE À INDENIZAÇÃO HAVIDA COM AÇÃO DESAPROPRIATÓRIA. AUSÊNCIA DE CONSOLIDAÇÃO JURISPRUDENCIAL NESTA CORTE. 1 - O negativa de seguimento imposta ao recurso especial, como decidido monocraticamente pelo eminente Relator, impede de a Turma pronunciar-se sobre: se o art. 535, do CPC, foi ofendido; se as coberturas vegetais permanentes e impostas pelo Código Florestal são indenizáveis; se a perícia, no caso em espécie, é nula por infração aos arts. 26 e 27, do DL 3.365/41; se os juros compensatórios foram fielmente fixados conforme entendimento jurisprudencial; se há ou não divergência jurisprudencial. 2 - A complexidade recursal retratada nos autos, em confronto com os temas discutidos durante a instrução processual e os pronunciamentos dos acórdãos proferidos na apelação e nos embargos declaratórios, não abre espaço para, monocraticamente, negar-se seguimento ao recurso especial interposto. 3 - Agravo regimental provido para que o recurso especial tenha seguimento, com a sua inclusão em pauta.
+
+==================== JULGADO 11 ====================
+IDENTIFICAÇÃO: REsp n. 251.000 | Primeira Turma | Rel. Min. José Delgado | julgado em 22/08/2000 | DJ de 25/09/2000 PG:00076
+CITAÇÃO: (REsp n. 251.000, Rel. Min. José Delgado, Primeira Turma, julgado em 22/08/2000, DJ de 25/09/2000 PG:00076.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000237914
+EMENTA:
+DESAPROPRIAÇÃO. PARQUE ESTADUAL DA SERRA DO MAR. TOMBAMENTO. RECURSO ESPECIAL PELAS LETRAS "A" E "C", DO PERMISSIVO CONSTITUCIONAL. PRELIMINAR DE AUSÊNCIA DOS PRESSUPOSTOS DE CONSTITUIÇÃO E DE DESENVOLVIMENTO VÁLIDO E REGULAR DO PROCESSO. REJEIÇÃO. MÉRITO NÃO CONHECIDO POR FALTA DE PREQUESTIONAMENTO DOS ARTIGOS 1º, DO DECRETO FEDERAL 20910/32 E 2º AO 10º, DO CÓDIGO FLORESTAL E MP 1703-19 E SEUS ARTIGOS 1º E 4º, QUE ALTERARAM E ACRESCERAM DISPOSITIVOS À LEI 8629/93. JUROS COMPENSATÓRIOS FIXADOS PELO ACÓRDÃO EM CONSONÂNCIA COM O ENTENDIMENTO DESTA CORTE. INCIDÊNCIA DAS SÚMULAS 282 E 83/STJ. 1. Sendo o Estado de São Paulo quem instituiu, por norma jurídica própria, o Parque da Serra do Mar, deve integrar o pólo passivo da lide, da mesma forma que, sendo incontestavelmente os autores donos do imóvel, possuem interesse legítimo em receber a indenização que lhes é devida. Preliminares rejeitadas. 2. Não aconteceu o prequestionamento dos artigos 1º, do Decreto Federal 20910/32, 2º a 10, da Lei 4771/65 e da MP 1703-19 em seus artigos 1º e 4º, que alteraram e acresceram dispositivos à Lei 8629/93 pelo que não se conhece do Recurso Especial pela alegada infringência aos mesmos. Incidência da Súmula 282/STF. 3. Juros compensatórios fixados pelo decisório de acordo com a jurisprudência sumulada deste Sodalício (Súmula 83/STJ). Não aplicação da MP 1703-19. 4. Não foi demonstrada a divergência jurisprudencial na forma regimental e legal exigida a autorizar o prosseguimento do Apelo raro. 5. Recurso Especial conhecido apenas para apreciar as preliminares e rejeitá-las e no mérito, não conhecido por ausência de prequestionamento e incidência da Súmula 83/STJ.
+
+==================== JULGADO 12 ====================
+IDENTIFICAÇÃO: AgRg no REsp
+ n. 146.358 | Segunda Turma | Rel. Min. Eliana Calmon | julgado em 23/05/2000 | DJ de 25/09/2000 PG:00085
+CITAÇÃO: (AgRg no REsp
+ n. 146.358, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 23/05/2000, DJ de 25/09/2000 PG:00085.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700610217
+EMENTA:
+ADMINISTRATIVO - AGRAVO REGIMENTAL - DESAPROPRIAÇÃO INDIRETA - CRIAÇÃO DE PARQUES DE PRESERVAÇÃO AMBIENTAL - SERRA DO MAR - PARQUE DE MARUMBI - PRECEDENTES. 1. A criação de parques de preservação ambiental devem respeitar o direito à propriedade. 2. A limitação administrativa que impede o uso, gozo e disposição da totalidade de uma determinada área desnatura-se em uma verdadeira desapropriação indireta, diferentemente das limitações do Código Florestal, relacionadas às matas de preservação permanente. Precedentes. 3. Agravo regimental improvido.
+
+==================== JULGADO 13 ====================
+IDENTIFICAÇÃO: REsp
+ n. 228.942 | Segunda Turma | Rel. Min. Paulo Gallotti | julgado em 04/05/2000 | DJ de 19/06/2000 PG:00135 JC VOL.:00088 PG:00688 RSTJ VOL.:00134 PG:00218
+CITAÇÃO: (REsp
+ n. 228.942, Rel. Min. Paulo Gallotti, Segunda Turma, julgado em 04/05/2000, DJ de 19/06/2000 PG:00135 JC VOL.:00088 PG:00688 RSTJ VOL.:00134 PG:00218.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900797043
+EMENTA:
+AÇÃO DE INDENIZAÇÃO. DESAPROPRIAÇÃO INDIRETA. ÁREA DE PRESERVAÇÃO PERMANENTE. PROPRIEDADE PARTICULAR. LEGITIMIDADE PASSIVA DO MUNICÍPIO. RECURSO ESPECIAL. CONTRARIEDADE À LEI FEDERAL E DISSÍDIO PRETORIANO. DIVERGÊNCIA COMPROVADA. RECURSO CONHECIDO E PROVIDO. I - Lei municipal declarando área particular de preservação permanente, restringindo o direito de propriedade do autor, leva à obrigação de ressarcir eventuais prejuízos sofridos pelo proprietário, sendo evidente, pois, o interesse de agir. II - O município é parte legítima para figurar no pólo passivo da relação processual, uma vez que as limitações no uso da floresta que cobre a área sub judice decorreram da edição de lei municipal, fundamento do pedido de indenização.
+
+==================== JULGADO 14 ====================
+IDENTIFICAÇÃO: REsp n. 246.263 | Primeira Turma | Rel. Min. José Delgado | julgado em 11/04/2000 | DJ de 22/05/2000 PG:00085
+CITAÇÃO: (REsp n. 246.263, Rel. Min. José Delgado, Primeira Turma, julgado em 11/04/2000, DJ de 22/05/2000 PG:00085.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=200000069523
+EMENTA:
+DIREITO FLORESTAL E PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. CULTIVO DA CANA-DE-AÇÚCAR. PROIBIÇÃO DE QUEIMADA. DANO AMBIENTAL E SOCIAL. POLUIÇÃO. MATÉRIA QUE CONTÉM REEXAME DE PROVA. IMPOSSIBILIDADE DE APRECIAÇÃO NA VIA EXCEPCIONAL. SÚMULA Nº 07/STJ. 1. Recurso Especial interposto contra v. Acórdão que julgou improcedente ação civil pública proposta com a finalidade de fazer cessar a utilização do fogo ("queimada") na limpeza do solo, preparo do plantio e colheita da cana-de-açúcar, nas áreas desta cultura, além de recebimento de uma indenização por danos ambientais daí decorrentes. 2. Demonstrado, de modo muito evidente, que a procedência do pedido está rigorosamente vinculada ao exame das provas depositadas nos autos, conforme pode se constatar nas razões desenvolvidas no Acórdão impugnado e na r. sentença. 3. Em sede de recurso especial, como é elementarmente sabido, não há campo para se revisar entendimento de segundo grau assentado em prova, haja vista que a missão de tal recurso é, apenas, unificar a aplicação do direito federal, conforme está sedimentado na Súmula nº 7, desta Colenda Casa Julgadora: "a pretensão de simples reexame de prova não enseja recurso especial". 4. Recurso não conhecido.
+
+==================== JULGADO 15 ====================
+IDENTIFICAÇÃO: REsp n. 222.349 | Primeira Turma | Rel. Min. José Delgado | julgado em 23/03/2000 | DJ de 02/05/2000 PG:00105
+CITAÇÃO: (REsp n. 222.349, Rel. Min. José Delgado, Primeira Turma, julgado em 23/03/2000, DJ de 02/05/2000 PG:00105.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900609034
+EMENTA:
+ADMINISTRATIVO. RESERVA FLORESTAL. NOVO PROPRIETÁRIO. LEGITIMIDADE PASSIVA. 1. O novo adquirente do imóvel é parte legítima passiva para responder por ação de dano ambiental, pois assume a propriedade do bem rural com a imposição das limitações ditadas pela Lei Federal. 2. Cabe analisar, no curso da lide, os limites da sua responsabilidade. 3. Recurso provido.
+
+==================== JULGADO 16 ====================
+IDENTIFICAÇÃO: REsp n. 89.779 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 21/03/2000 | DJ de 05/06/2000 PG:00136 RSTJ VOL.:00136 PG:00164
+CITAÇÃO: (REsp n. 89.779, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 21/03/2000, DJ de 05/06/2000 PG:00136 RSTJ VOL.:00136 PG:00164.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600138168
+EMENTA:
+ADMINISTRATIVO E PROCESSUAL CIVIL - AÇÃO DE INDENIZAÇÃO POR DESAPROPRIAÇÃO INDIRETA -IMÓVEL LOCALIZADO NA SERRA DO MAR - LIMITAÇÃO DE USO DA PROPRIEDADE - ILEGITIMIDADE PASSIVA "AD CAUSAM" DO ESTADO - CÓDIGO FLORESTAL, LEI 4.771/65 - LEGITIMIDADE PASSIVA DO INSTITUTO BRASILEIRO DE DESENVOLVIMENTO FLORESTAL (IBDF) - C.F., ART. 170, III, § ÚNICO. - Tendo o IBDF aprovado o Plano de Exploração Florestal apresentado pela empresa, deferindo a sua execução, cabe-lhe responder pelos possíveis danos causados em razão da suspensão da execução do mesmo, assim como cumpre-lhe apreciar e discutir o direito da empresa de apresentar novo projeto econômico e realizá-lo. - As limitações no uso da propriedade se subsumem às regras ditadas pela necessidade e conveniência sociais e não à vontade do proprietário, possuidor ou detentor, não podem, por isso, conduzir à expropriação indireta. - O Estado é parte ilegítima em ação a que não deu causa, por isso que o ato de suspensão de plano de exploração das florestas se deu por decisão do IBDF. - Recurso não conhecido.
+
+==================== JULGADO 17 ====================
+IDENTIFICAÇÃO: REsp n. 229.302 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 18/11/1999 | DJ de 07/02/2000 PG:00133
+CITAÇÃO: (REsp n. 229.302, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 18/11/1999, DJ de 07/02/2000 PG:00133.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900811658
+EMENTA:
+AÇÃO CIVIL PÚBLICA - DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO - NEGATIVA DE PRESTAÇÃO JURISDICIONAL - CITAÇÃO DO CÔNJUGE. Não há que se falar em nulidade do acórdão que rejeitou os embargos de declaração, se o acórdão examinou todas as questões pertinentes ao deslinde da controvérsia. Desnecessária a citação dos cônjuges na ação proposta para apurar responsabilidades por dano ao meio ambiente, eis que não se trata de ação real sobre imóveis. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso provido.
+
+==================== JULGADO 18 ====================
+IDENTIFICAÇÃO: REsp n. 188.781 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 21/09/1999 | DJ de 29/11/1999 PG:00125
+CITAÇÃO: (REsp n. 188.781, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 21/09/1999, DJ de 29/11/1999 PG:00125.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800686703
+EMENTA:
+ADMINISTRATIVO - DESAPROPRIAÇÃO INDIRETA - DECLARAÇÃO DE UTILIDADE PÚBLICA - FLORESTAS NATIVAS DECLARADAS DE PRESERVAÇÃO PERMANENTE - LIMITAÇÃO ADMINISTRATIVA - RECURSO PROVIDO POR DECISÃO DO RELATOR. I - A criação da reserva florestal "Parque Marumbi" não importou em apossamento administrativo, no entanto, esvaziou o conteúdo econômico da propriedade, ao destacar do domínio as prerrogativas de usar e fruir do bem. II - "Deixar de indenizar as florestas seria punir quem as preservou, homenageando aqueles que as destruíram" (REsp 77.359/Humberto).
+
+==================== JULGADO 19 ====================
+IDENTIFICAÇÃO: REsp n. 218.120 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 24/08/1999 | DJ de 11/10/1999 PG:00048
+CITAÇÃO: (REsp n. 218.120, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 24/08/1999, DJ de 11/10/1999 PG:00048.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900493311
+EMENTA:
+DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso improvido.
+
+==================== JULGADO 20 ====================
+IDENTIFICAÇÃO: REsp n. 214.714 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/08/1999 | DJ de 27/09/1999 PG:00059
+CITAÇÃO: (REsp n. 214.714, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/08/1999, DJ de 27/09/1999 PG:00059.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199900428870
+EMENTA:
+DANO AO MEIO AMBIENTE - AQUISIÇÃO DE TERRA DESMATADA - REFLORESTAMENTO - RESPONSABILIDADE - AUSÊNCIA - NEXO CAUSAL - DEMONSTRAÇÃO. Não se pode impor a obrigação de reparar dano ambiental, através de restauração de cobertura arbórea, a particular que adquiriu a terra já desmatada. O artigo 99 da Lei nº 8.171/91 é inaplicável, visto inexistir o órgão gestor a que faz referência. O artigo 18 da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar suas terras sem prévia delimitação da área pelo Poder Público. Embora independa de culpa, a responsabilidade do poluidor por danos ambientais necessita da demonstração do nexo causal entre a conduta e o dano. Recurso provido.
+
+==================== JULGADO 21 ====================
+IDENTIFICAÇÃO: REsp n. 182.567 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 20/05/1999 | DJ de 01/07/1999 PG:00127
+CITAÇÃO: (REsp n. 182.567, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 20/05/1999, DJ de 01/07/1999 PG:00127.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800535608
+EMENTA:
+AÇÃO CIVIL PÚBLICA - QUEIMADAS - CANA-DE-AÇÚCAR - FAIXA DE 01 (UM) QUILÔMETRO DO PERÍMETRO URBANO. I - "Pode o Estado, sem ferir o disposto no artigo 27 do Código Florestal, proibir, através de Decreto, o uso do fogo na faixa de um quilômetro do perímetro urbano das cidades" (REsp. 152907-SP/Garcia). II - Precedente do STJ. III - Recurso provido.
+
+==================== JULGADO 22 ====================
+IDENTIFICAÇÃO: REsp n. 168.929 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 04/03/1999 | DJ de 12/04/1999 PG:00103
+CITAÇÃO: (REsp n. 168.929, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 04/03/1999, DJ de 12/04/1999 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800220895
+EMENTA:
+PROCESSUAL CIVIL. AÇÃO INDENIZATÓRIA. RESSARCIMENTO PELA LIMITAÇÃO DO USO E GOZO DA PROPRIEDADE POR DECRETO DO EXECUTIVO. RECURSOS ESPECIAIS IMPROVIDOS. A jurisprudência que se consolidou, na Corte, é no sentido de que, no âmbito do especial, só se apreciam questões jurídicas decididas nas instâncias inferiores. Somente questões constitutivas do objeto da apelação, na hipótese de omissão do Tribunal "a quo", podem ser objeto de prequestionamento pela via dos embargos declaratórios. O acórdão que, em ação ressarcitória e com base na prova pericial, fixa, com clareza e precisão, o "quantum" indenizatório, não pode ser acoimado de desfundamentado, embora sucinto em sua argumentação. Havendo restrição de uso da propriedade, em decorrência de ato de autoridade (entidade de direito público), subsiste o direito à indenização, dês que, a regra insita no art. 2º do Código Florestal não pode se erigir em confisco (REsps. nºs 39.842 e 47.015). "In casu", afigura-se desnecessário, e até danoso para as partes, a devolução do processo ao Tribunal para apreciação da matéria sobre a qual quedou-se omisso, em face do princípio da economia processual, eis que esta Corte assentou que, em se tratando de lei ou decreto limitativo de uso e gozo da propriedade, os juros compensatórios devem incidir a partir desses instrumentos legislativos, ainda que inexista, formalmente, o apossamento administrativo. Por outro lado, a aquisição, por terceiro, do imóvel, após o decreto expropriatório, não descaracteriza a feição de desapropriação indireta, sendo devida a indenização. Recursos especiais desprovidos. Decisão unânime.
+
+==================== JULGADO 23 ====================
+IDENTIFICAÇÃO: REsp
+ n. 110.316 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 17/12/1998 | DJ de 01/03/1999 PG:00284 RSTJ VOL.:00119 PG:00250
+CITAÇÃO: (REsp
+ n. 110.316, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 17/12/1998, DJ de 01/03/1999 PG:00284 RSTJ VOL.:00119 PG:00250.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600642060
+EMENTA:
+ADMINISTRATIVO. RESTRIÇÃO AO DESMATAMENTO. ATO NORMATIVO FEDERAL. Se a restrição ao desmatamento resulta de ato normativo federal, a indenização dos prejuízos deve ser reclamada da União Federal, e não do Estado onde o imóvel está localizado. Recurso especial não conhecido.
+
+==================== JULGADO 24 ====================
+IDENTIFICAÇÃO: AgRg no Ag n. 200.208 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 11/12/1998 | DJ de 08/03/1999 PG:00155
+CITAÇÃO: (AgRg no Ag n. 200.208, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 11/12/1998, DJ de 08/03/1999 PG:00155.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199800599797
+EMENTA:
+PROCESSUAL - AGRAVO REGIMENTAL - DESAPROPRIAÇÃO - FLORESTAS - TUTELA AMBIENTAL - INDENIZAÇÃO - JURISPRUDÊNCIA PREDOMINANTE NO STJ. I - Nega-se provimento a agravo regimental que pretende trazer a reexame, acórdão cujo dispositivo coincide com a jurisprudência predominante no Superior Tribunal de Justiça. II - Se o dispositivo do Acórdão recorrido coincide com a jurisprudência do STJ, é porque ele se afina com a Lei Federal. Recurso especial que o desafia é de manifesta improcedência.
+
+==================== JULGADO 25 ====================
+IDENTIFICAÇÃO: REsp n. 161.433 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 27/10/1998 | DJ de 14/12/1998 PG:00210 REVJUR VOL.:00257 PG:00060 RSTJ VOL.:00116 PG:00145
+CITAÇÃO: (REsp n. 161.433, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 27/10/1998, DJ de 14/12/1998 PG:00210 REVJUR VOL.:00257 PG:00060 RSTJ VOL.:00116 PG:00145.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700938859
+EMENTA:
+DIREITO AMBIENTAL. QUEIMADAS. PLANTAÇÃO DE CANA-DE-AÇÚCAR. O artigo 27, "caput", da Lei nº 4.771, de 1965, proíbe a queima de florestas e demais formas de vegetação, âmbito no qual se incluem as plantações de cana de açúcar; interpretação reforçada pelo respectivo parágrafo único que ressalva o emprego do fogo em práticas agropastoris, se peculiaridades locais ou regionais o justificarem, quando permitido pelo Poder Público. Recurso especial não conhecido.
+
+==================== JULGADO 26 ====================
+IDENTIFICAÇÃO: REsp n. 25.497 | Segunda Turma | Rel. Min. Francisco Peçanha Martins | julgado em 06/08/1998 | DJ de 19/04/1999 PG:00105
+CITAÇÃO: (REsp n. 25.497, Rel. Min. Francisco Peçanha Martins, Segunda Turma, julgado em 06/08/1998, DJ de 19/04/1999 PG:00105.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199200190685
+EMENTA:
+ADMINISTRATIVO. DESAPROPRIAÇÃO INDIRETA. IMPLANTAÇÃO DO PARQUE MARUMBI. IMÓVEL ADQUIRIDO APÓS A VIGÊNCIA DO CÓDIGO FLORESTAL: DIREITO À INDENIZAÇÃO. SERVIDÃO ADMINISTRATIVA, E NÃO LIMITAÇÃO ADMINISTRATIVA. RECURSO CONHECIDO E PROVIDO.
+
+==================== JULGADO 27 ====================
+IDENTIFICAÇÃO: EDcl no REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 15/06/1998 | DJ de 08/09/1998 PG:00029
+CITAÇÃO: (EDcl no REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 15/06/1998, DJ de 08/09/1998 PG:00029.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+DANO AO MEIO AMBIENTE - REFLORESTAMENTO - PODER PÚBLICO - LEI Nº 4.771/65. O artigo 18, "caput" da Lei nº 4.771/65 não obriga o proprietário a florestar ou reflorestar a sua propriedade, podendo o Poder Público fazê-lo, não tendo havido comprovação do nexo causal entre a conduta da recorrida e o dano ambiental. Embargos rejeitados.
+
+==================== JULGADO 28 ====================
+IDENTIFICAÇÃO: REsp n. 142.713 | Primeira Turma | Rel. Min. José Delgado | julgado em 05/05/1998 | DJ de 03/08/1998 PG:00089
+CITAÇÃO: (REsp n. 142.713, Rel. Min. José Delgado, Primeira Turma, julgado em 05/05/1998, DJ de 03/08/1998 PG:00089.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700543943
+EMENTA:
+ADMINISTRATIVO. DESAPROPRIAÇÃO INDIRETA. LIMITAÇÃO ADMINISTRATIVA. JUROS COMPENSATORIOS. TERMO INICIAL. 1. OS JUROS COMPENSATORIOS EM SE TRATANDO DE AÇÃO DE DESAPROPRIAÇÃO INDIRETA PELO FATO DE TER SIDO IMPOSTA LIMITAÇÃO ADMINISTRATIVA AO USO DA PROPRIEDADE, O QUE OCASIONOU A IMPOSIÇÃO DE INDENIZAÇÃO, DEVEM SER CONTADOS A PARTIR DA ATA EM QUE FOI EXPEDIDO O ATO PROVOCADOR DA RESTRIÇÃO. 2. E DE VINTE ANOS O PRAZO PRESCRICIONAL PARA A INTERPOSIÇÃO DE AÇÃO DE DESAPROPRIAÇÃO INDIRETA. 3. E DEVIDA INDENIZAÇÃO POR DETERMINAÇÃO DE ATO IMPEDINDO O PROPRIETARIO DE IMPLANTAR LOTEAMENTO OU DE EFETUAR QUALQUER MODALIDADE DE PARCELAMENTO DO SOLO, EM AREA CONSIDERADA DE PROTEÇÃO AMBIENTAL, POR LEI ESTADUAL, NO CASO A DE NUM. 5.598, DE 08.02.1987, DO ESTADO DE SÃO PAULO. 4. NÃO APLICAVEIS AO CASO O CODIGO DE AGUAS, O CODIGO FLORESTAL E A LEI DE PARCELAMENTO DO SOLO URBANO. 5. INDENIZAÇÃO FIXADA COM BASE NO CONJUNTO PROBATORIO E TENDO EM VISTA AS DETERMINAÇÕES DA LEI LOCAL. 6. INTERESSE DE AGIR DO PROPRIETARIO DO IMOVEL QUE SE APRESENTA INQUESTIONAVEL. 7. OS JUROS COMPENSATORIOS DEVEM SER CALCULADOS, EM AÇÃO DE DESAPROPRIAÇÃO INDIRETA POR LIMITAÇÕES ADMINISTRATIVAS, A PARTIR DA DATA EM QUE O ATO LIMITADOR FOI EXPEDIDO. 8. RECURSO DO ESTADO DE SÃO PAULO CONHECIDO, POREM, IMPROVIDO. RECURSO DA EMPRESA DESAPROPRIADA CONHECIDO E PROVIDO.
+
+==================== JULGADO 29 ====================
+IDENTIFICAÇÃO: REsp n. 154.686 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/04/1998 | DJ de 21/09/1998 PG:00059
+CITAÇÃO: (REsp n. 154.686, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/04/1998, DJ de 21/09/1998 PG:00059.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700809412
+EMENTA:
+SERVIDÃO ADMINISTRATIVA - PARQUE NACIONAL - INDENIZAÇÃO. Tratando-se de interdição de uso e alienação da propriedade, devido à instituição de parque nacional, é hipótese de servidão administrativa, e não simples limitação. Indenizáveis não são só as florestas, mas também a terra nua. Inexistindo apossamento administrativo, tendo ocorrido a caducidade da declaração de utilidade pública e sendo impossível a exploração da terra expropriada, questões estas examinadas pelo Egrégio Tribunal "a quo", não podem ser revistas no recurso especial. Recurso não conhecido.
+
+==================== JULGADO 30 ====================
+IDENTIFICAÇÃO: REsp n. 156.899 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/03/1998 | DJ de 04/05/1998 PG:00103
+CITAÇÃO: (REsp n. 156.899, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/03/1998, DJ de 04/05/1998 PG:00103.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700860515
+EMENTA:
+AÇÃO CIVIL PUBLICA - DANO AMBIENTAL - OBRIGAÇÃO DE REPARAR - PARTICULAR QUE ADQUIRIU TERRA JA DESMATADA - IMPOSSIBILIDADE. NÃO SE PODE IMPOR A OBRIGAÇÃO DE REPARAR DANO AMBIENTAL, ATRAVES DE RESTAURAÇÃO DE COBERTURA ARBOREA, A PARTICULAR QUE ADQUIRIU A TERRA JA DESMATADA. RECURSO IMPROVIDO.
+
+==================== JULGADO 31 ====================
+IDENTIFICAÇÃO: REsp n. 152.907 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 17/03/1998 | DJ de 04/05/1998 PG:00095
+CITAÇÃO: (REsp n. 152.907, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 17/03/1998, DJ de 04/05/1998 PG:00095.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700760693
+EMENTA:
+AÇÃO CIVIL PUBLICA - QUEIMADAS - CANA-DE-AÇUCAR - FAIXA DE UM QUILOMETRO - DECRETO - VALIDADE. PODE O ESTADO, SEM FERIR O DISPOSTO NO ART. 27 DO CODIGO FLORESTAL, PROIBIR, ATRAVES DE DECRETO, O USO DO FOGO NA FAIXA DE UM QUILOMETRO DO PERIMETRO URBANO DAS CIDADES. RECURSO IMPROVIDO.
+
+==================== JULGADO 32 ====================
+IDENTIFICAÇÃO: REsp n. 117.605 | Primeira Turma | Rel. Min. Garcia Vieira | julgado em 19/02/1998 | DJ de 20/04/1998 PG:00024
+CITAÇÃO: (REsp n. 117.605, Rel. Min. Garcia Vieira, Primeira Turma, julgado em 19/02/1998, DJ de 20/04/1998 PG:00024.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700062325
+EMENTA:
+DESAPROPRIAÇÃO - JUROS COMPENSATORIOS - INDENIZAÇÃO - FLORESTA - TERRA NUA - JAZIDAS DE GRANITO. EM DESAPROPRIAÇÃO, SÃO DEVIDOS JUROS COMPENSATORIOS DESDE A INTERDIÇÃO DE USO DA PROPRIEDADE. O VALOR DA INDENIZAÇÃO E OS CRITERIOS UTILIZADOS PELA PERICIA PARA SUA FIXAÇÃO SÃO QUESTÕES DE FATO, INSUSCETIVEIS DE APRECIAÇÃO EM RECURSO ESPECIAL. QUANDO NÃO SE TRATAR DE LIMITAÇÃO PARCIAL, MAS DE TOTAL INTERDIÇÃO DE USO E ALIENAÇÃO, E DEVIDA A INDENIZAÇÃO DA COBERTURA FLORESTAL E DA TERRA NUA. TAMBEM AS JAZIDAS DE GRANITO SÃO INDENIZAVEIS. RECURSO PARCIALMENTE PROVIDO (HORITA). RECURSO IMPROVIDO (ESTADO DE SÃO PAULO).
+
+==================== JULGADO 33 ====================
+IDENTIFICAÇÃO: EREsp
+ n. 92.725 | Primeira Seção | Rel. Min. Garcia Vieira | julgado em 16/12/1997 | DJ de 21/09/1998 PG:00046
+CITAÇÃO: (EREsp
+ n. 92.725, Rel. Min. Garcia Vieira, Primeira Seção, julgado em 16/12/1997, DJ de 21/09/1998 PG:00046.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199700574890
+EMENTA:
+EMBARGOS DE DIVERGÊNCIA - DIVERGÊNCIA NÃO CARACTERIZADA. Não existe divergência com os acórdãos apontados paradigmas. Em nenhum deles entendeu-se deveria ser incluído na indenização o valor da reserva florestal, por já ter sido incluído no valor da terra nua, ou que os acórdãos recorridos teria decidido as questões com base na prova. Embargos não conhecidos.
+
+==================== JULGADO 34 ====================
+IDENTIFICAÇÃO: REsp n. 97.869 | Primeira Turma | Rel. Min. Demócrito Reinaldo | julgado em 07/11/1997 | DJ de 15/12/1997 PG:66219
+CITAÇÃO: (REsp n. 97.869, Rel. Min. Demócrito Reinaldo, Primeira Turma, julgado em 07/11/1997, DJ de 15/12/1997 PG:66219.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600362823
+EMENTA:
+PROCESSUAL CIVIL. DESAPROPRIAÇÃO. TERRENOS MARGINAIS AOS RIOS NAVEGAVEIS. DOMINIO PUBLICO. INDENIZABILIDADE. RECURSO ESPECIAL PROVIDO PARA EFEITO DE EXECUÇÃO DE INDENIZAÇÃO. EM SEDE DE ESPECIAL, NÃO SE APRECIA QUESTÃO JURIDICA DE NATUREZA ESSENCIALMENTE CONSTITUCIONAL. IN CASU, TENDO, O ACORDÃO DESAFIADO DECIDIDO A MATERIA SOBRE A RESERVA OBRIGATORIA (VEGETAÇÃO CLASSIFICADA COMO MATA ATLANTICA) E A QUALIFICAÇÃO DE SEU PERCENTUAL (50%) EM BASES CONSTITUCIONAIS (ARTS. 5., INC. XXII E XXIV E 225, PAR. 4.), A QUAESTIO IURIS DAI DECORRENTE SO E DE SER DIRIMIDA NO AMBITO DO EXTRAORDINARIO. A JURISPRUDENCIA QUE SE CRISTALIZOU, EM SUMULA (VERBETE N. 479), NA EGREGIA SUPREMA CORTE, E NO SENTIDO DE QUE AS MARGENS DOS RIOS NAVEGAVEIS SÃO DO DOMINIO PUBLICO, INSUSCEPTIVEIS DE EXPROPRIAÇÃO E, POR ISSO MESMO, EXCLUIDAS DE INDENIZAÇÃO, RESSALVADAS AS TERRAS (MARGINAIS) QUE ESTÃO EFETIVAMENTE NO DOMINIO PARTICULAR POR TITULO LEGITIMO CONVALIDADO, RECONHECIDO OU CONCEDIDO EM FACE DA LEI IMPERIAL DE N. 601, DE 1850 DESMERECE PROVIMENTO O ESPECIAL POR AFRONTA A PRECEITO DA LEI DO PROCESSO (ART. 535, II), SE O TRIBUNAL A QUO, AO APRECIAR A LIDE, DECIDIU DE FORMA EXPRESSA E CLARA A QUESTÃO SOBRE SER OU NÃO INDENIZAVEL A COBERTURA FLORESTAL, NÃO PADECENDO DE OMISSÃO REPARAVEL, NESTA FACE. RECURSO DO ESTADO PARCIALMENTE PROVIDO (PARA EXCLUIR, DA INDENIZAÇÃO, AS TERRAS MARGINAIS), NEGANDO-SE GUARIDA A SEGUNDA IRRESIGNAÇÃO.
+
+==================== JULGADO 35 ====================
+IDENTIFICAÇÃO: REsp n. 58.937 | Segunda Turma | Rel. Min. Ari Pargendler | julgado em 16/09/1997 | DJ de 06/10/1997 PG:49928
+CITAÇÃO: (REsp n. 58.937, Rel. Min. Ari Pargendler, Segunda Turma, julgado em 16/09/1997, DJ de 06/10/1997 PG:49928.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500012561
+EMENTA:
+ADMINISTRATIVO. CODIGO FLORESTAL. RESERVA LEGAL. AVERBAÇÃO NO REGISTRO DE IMOVEIS. A AVERBAÇÃO, NO REGISTRO DE IMOVEIS, DA RESERVA LEGAL SO E EXIGIVEL APOS A PUBLICAÇÃO DA LEI 7.803/1989, QUE ACRESCENTOU PARAGRAFOS AO ART. 16 DA LEI 4.771/1965, UM DOS QUAIS PREVENDO EXPRESSAMENTE ESSA OBRIGAÇÃO. RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 36 ====================
+IDENTIFICAÇÃO: AgRg no REsp n. 110.041 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 04/08/1997 | DJ de 15/09/1997 PG:44289
+CITAÇÃO: (AgRg no REsp n. 110.041, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 04/08/1997, DJ de 15/09/1997 PG:44289.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600631557
+EMENTA:
+PROCESSUAL - RECURSO ESPECIAL - DESAPROPRIAÇÃO - TOMBAMENTO DE FLORESTAS - ACORDÃO QUE RECONHECE A POSSIBILIDADE DE RESSARCIMENTO MAS CONSIDERA QUE NA HIPOTESE NÃO HOUVE DANO - DIVERGENCIA NÃO COMPROVADA - RECURSO MANIFESTAMENTE INCABIVEL - SEGUIMENTO DENEGADO. I- ACORDÃO QUE, EXAMINANDO AS PROVAS, DECLARA INEXISTIR PREJUIZO NO TOMBAMENTO DE DETERMINADA FLORESTA. TAL ARESTO NÃO DIVERGE DE OUTROS QUE PROCLAMAM, EM TESE, A LESIVIDADE DO TOMBAMENTO; II- SE NÃO HA DIVERGENCIA, O RECURSO ESPECIAL FUNDADO NA ALINEA C E MANIFESTAMENTE INCABIVEL. III- IMPÕE-SE AO RELATOR NEGAR SEGUIMENTO A RECURSO MANIFESTAMENTE INCABIVEL. (RESP 30.835/SP).
+
+==================== JULGADO 37 ====================
+IDENTIFICAÇÃO: REsp n. 92.725 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 15/05/1997 | DJ de 16/06/1997 PG:27344
+CITAÇÃO: (REsp n. 92.725, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 15/05/1997, DJ de 16/06/1997 PG:27344.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600220573
+EMENTA:
+DESAPROPRIAÇÃO. REFORMA AGRARIA. INDENIZAÇÃO. COBERTURA FLORISTICA. I- AO DETERMINAR FOSSE INDENIZADA, NA SUA INTEGRALIDADE, A AREA CORRESPONDENTE A FLORESTA COMERCIALIZAVEL E FOSSE EXCLUIDA DA INDENIZAÇÃO O VALOR DA RESERVA FLORESTAL, UMA VEZ QUE JA INCLUIDO NO VALOR DA TERRA NUA, O ACORDÃO RECORRIDO DECIDIU COM BASE NA PROVA CONSTANTE DOS AUTOS, CUJO REEXAME E INCABIVEL, NO ENSEJO (SUMULA N. 07/STJ). II- INOCORRENCIA DE OFENSA AOS TEXTOS LEGAIS COLACIONADOS E DE DISSENSO PRETORIANO. III- RECURSO ESPECIAL NÃO CONHECIDO.
+
+==================== JULGADO 38 ====================
+IDENTIFICAÇÃO: CC
+ n. 16.170 | Primeira Seção | Rel. Min. Peçanha Martins | julgado em 08/05/1996 | DJ de 01/07/1996 PG:23972
+CITAÇÃO: (CC
+ n. 16.170, Rel. Min. Peçanha Martins, Primeira Seção, julgado em 08/05/1996, DJ de 01/07/1996 PG:23972.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600021597
+EMENTA:
+CONFLITO DE COMPETENCIA. AÇÃO CONTRA O IBAMA E MINAS SEIVA REFLORESTAMENTO S/A. EXCLUSÃO DO PRIMEIRO DA LIDE. COMPETENCIA DO JUIZO COMUM. PRECEDENTES. 1. EXCLUIDO O ENTE PUBLICO DA RELAÇÃO PROCESSUAL, EXAURE-SE A JURISDIÇÃO DA JUSTIÇA FEDERAL, CABENDO AO JUIZO ESTADUAL APRECIAR A AÇÃO MOVIDA CONTRA A PESSOA JURIDICA DE DIREITO PRIVADO. 2. CONFLITO CONHECIDO PARA DECLARAR COMPETENTE O JUIZO DE DIREITO DA 7A. VARA CIVEL DA COMARCA DE BELO HORIZONTE, SUSCITANTE.
+
+==================== JULGADO 39 ====================
+IDENTIFICAÇÃO: REsp n. 77.359 | Primeira Turma | Rel. Min. Humberto Gomes de Barros | julgado em 13/12/1995 | DJ de 04/03/1996 PG:05384
+CITAÇÃO: (REsp n. 77.359, Rel. Min. Humberto Gomes de Barros, Primeira Turma, julgado em 13/12/1995, DJ de 04/03/1996 PG:05384.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199500545675
+EMENTA:
+DESAPROPRIAÇÃO - FLORESTA DE PRESERVAÇÃO PERMANENTE - INDENIZAÇÃO. I - NO RESSARCIMENTO POR DESAPROPRIAÇÃO, A FLORESTA DE PRESERVAÇÃO PERMANENTE QUE RECOBRE O TERRENO DEVE SER INDENIZADA PELO VALOR ECONOMICO QUE SUA EXPLORAÇÃO PODERIA GERAR, NÃO FOSSE A VEDAÇÃO ADMINISTRATIVA QUE A IMPEDE. II - DEIXAR DE INDENIZAR AS FLORESTAS SERIA PUNIR QUEM AS PRESERVOU, HOMENAGEANDO AQUELES QUE AS DESTRUIRAM.
+
+==================== JULGADO 40 ====================
+IDENTIFICAÇÃO: REsp
+ n. 57.378 | Segunda Turma | Rel. Min. Antônio de Pádua Ribeiro | julgado em 24/05/1995 | DJ de 28/08/1995 PG:26619
+CITAÇÃO: (REsp
+ n. 57.378, Rel. Min. Antônio de Pádua Ribeiro, Segunda Turma, julgado em 24/05/1995, DJ de 28/08/1995 PG:26619.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199400364164
+EMENTA:
+PROCESSUAL CIVIL E ADMINISTRATIVO - DESAPROPRIAÇÃO INDIRETA - PARQUE FLORESTAL - PRESERVAÇÃO AMBIENTAL - INDENIZAÇÃO - REDUÇÃO DO MONTANTE - MATERIA FATICA - JUROS COMPENSATORIOS - INCIDENCIA - TERMO "A QUO" - SUMULA 07 STJ - PRECEDENTES STJ. - DETERMINADA A REDUÇÃO DO VALOR INDENIZATORIO COM BASE NA PROVA DOS AUTOS, INSUSCETIVEL O REEXAME EM SEDE DE RECURSO ESPECIAL, A TEOR DA JURISPRUDENCIA SUMULADA DESTA E. CORTE. - OS JUROS COMPENSATORIOS HA HIPOTESE DOS AUTOS INCIDEM A PARTIR DA PUBLICAÇÃO DO DECRETO EXPROPRIATORIO. - RECURSO CONHECIDO, MAS DESPROVIDO.

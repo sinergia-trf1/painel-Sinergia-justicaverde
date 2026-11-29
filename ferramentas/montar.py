@@ -26,9 +26,12 @@ TEMAS=[
 ('acp','Ação civil pública e dano moral coletivo','c',r'acao civil publica|dano(s)? mora(l|is) coletivo|legitimidade'),
 ]
 RX=[(i,r,re.compile(x)) for i,_,r,x in TEMAS]
+# expressoes de direito previdenciario e do trabalho que usam a palavra ambiental sem tratar de meio ambiente
+LABORAL=re.compile(r"condicoes ambientais|riscos ambientais|agentes? (nocivos? |agressivos? )?ambientais|laudo (tecnico )?(pericial )?ambiental|meio ambiente d[eo] trabalho|ambiente d[eo] trabalho|ltcat|ppra")
+NUCLEO=re.compile(r"ambienta(l|is)|meio ambiente|desmat|ibama|icmbio|codigo florestal|preservacao permanente|unidade(s)? de conservacao|9\.?605|12\.?651|6\.?938|floresta|area de reserva legal|ecologic|garimp|usurpacao de (bem|materia|patrimonio)|8\.?176|madeira|\bfauna\b|\bflora\b|pesca ")
 def dataiso(s):
     s=str(s or ''); return s if re.fullmatch(r'\d{8}',s) else ''
-cont={i:0 for i,_,_,_ in TEMAS}; total=0; pororg={}; anos={}
+fora=[0]; cont={i:0 for i,_,_,_ in TEMAS}; total=0; pororg={}; anos={}
 for org in NOME:
     p=os.path.join(rec,org+'.json')
     if not os.path.exists(p): continue
@@ -38,7 +41,9 @@ for org in NOME:
         r=x['registro']; k=r.get('id') or (r.get('numeroRegistro'),r.get('dataDecisao'))
         if k in vistos: continue
         vistos.add(k)
-        ne=norm(r.get('ementa')); ramo='p' if org in PENAL else 'c'
+        ne=norm(r.get('ementa'))
+        if not NUCLEO.search(LABORAL.sub(' ',ne)): fora[0]+=1; continue
+        ramo='p' if org in PENAL else 'c'
         th=[i for i,rm,rx in RX if (rm=='a' or rm==ramo) and rx.search(ne)]
         for i in th: cont[i]+=1
         dd=dataiso(r.get('dataDecisao')); anos[dd[:4]]=anos.get(dd[:4],0)+1
@@ -60,4 +65,4 @@ for r in rd:
 open(os.path.join(out,'repetitivos.js'),'w',encoding='utf-8').write('window.JV.repetitivos='+json.dumps(rep,ensure_ascii=False)+';\n')
 meta={'gerado':datetime.date.today().strftime('%d/%m/%Y'),'total':total,'porOrgao':pororg,'temas':[{'id':i,'nome':n,'ramo':r,'n':cont[i]} for i,n,r,_ in TEMAS],'anoMin':min(a for a in anos if a),'anoMax':max(anos),'repetitivos':len(rep),'arquivoTemas':cand[0]}
 open(os.path.join(out,'meta.js'),'w',encoding='utf-8').write('window.JV={acordaos:[],meta:'+json.dumps(meta,ensure_ascii=False)+'};\n')
-print(json.dumps(meta,ensure_ascii=False,indent=1))
+print('excluidos por expressao previdenciaria ou trabalhista:',fora[0]); print(meta['total'],meta['porOrgao'])

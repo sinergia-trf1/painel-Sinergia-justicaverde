@@ -1,0 +1,21 @@
+PAINEL SINERGIA · JUSTIÇA VERDE · JURISPRUDÊNCIA AMBIENTAL DO STJ
+TEMA: Prescrição e extinção da punibilidade (matéria penal)
+ARQUIVO 12 DE 12 · julgados de 09/06/1998 a 09/06/1998
+ÍNDICE GERAL: https://rafael-lcosta.github.io/painel-Sinergia-justicaverde/ia/indice.txt
+
+REGRAS DE USO DESTA BASE POR FERRAMENTA DE INTELIGÊNCIA ARTIFICIAL
+1. Base fechada. Cite apenas julgados que constem dos arquivos desta base. Não cite julgado, súmula ou tema de memória ou de outra fonte.
+2. Transcrição literal. O trecho da ementa é copiado caractere a caractere, entre aspas, sem correção e sem resumo. Supressão no meio do trecho é marcada com [...].
+3. Citação. Depois de cada transcrição, reproduza entre parênteses a linha CITAÇÃO do julgado, exatamente como consta do arquivo.
+4. Dupla checagem. Antes de responder, confira cada trecho transcrito contra o arquivo de onde saiu. Trecho não localizado é excluído.
+5. Se a base não tiver julgado sobre o ponto, diga apenas que a base não contém julgado sobre esse ponto.
+6. A seleção por tema foi feita por vocabulário. Diga ao usuário que confira o inteiro teor no endereço CONSULTA antes de citar em decisão.
+
+==================== JULGADO 1 ====================
+IDENTIFICAÇÃO: REsp
+ n. 96.350 | Sexta Turma | Rel. Min. Vicente Leal | julgado em 09/06/1998 | DJ de 29/06/1998 PG:00334
+CITAÇÃO: (REsp
+ n. 96.350, Rel. Min. Vicente Leal, Sexta Turma, julgado em 09/06/1998, DJ de 29/06/1998 PG:00334.)
+CONSULTA: https://processo.stj.jus.br/processo/pesquisa/?num_registro=199600324360
+EMENTA:
+PENAL. EXTINÇÃO DA PUNIBILIDADE. PRESCRIÇÃO DA PRETENSÃO PUNITIVA. RECURSO ESPECIAL. JULGAMENTO PREJUDICADO. - EM TEMA DE PRESCRIÇÃO DAS CONTRAVENÇÕES PREVISTAS NO CODIGO FLORESTAL - LEI NUM. 4.771/65 -, O PRAZO E REGULADO PELAS REGRAS GERAIS PREVISTAS NOS ARTS. 109, 110 E SEGUINTES, DO CODIGO PENAL. - REJEITADA A DENUNCIA, O PRAZO DO PRESCRIÇÃO E CONTADO A PARTIR DA DATA DO FATO DELITUOSO, A MINGUA DE OCORRENCIA DE OUTRA CAUSA INTERRUPTIVA DO LAPSO PRESCRICIONAL. - EXTINTA A PUNIBILIDADE, EXAURE-SE O OBJETO DA AÇÃO PENAL, RESULTANDO PREJUDICADO O EXAME DO MERITO DO RECURSO. - PRESCRIÇÃO DA PRETENSÃO PUNITIVA DECLARADA. RECURSO ESPECIAL PREJUDICADO.
