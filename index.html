@@ -85,7 +85,7 @@ nav.tabs button.on{background:linear-gradient(100deg,#35A853,var(--g2) 55%,var(-
 html{overflow-x:clip}
 .filtros{grid-template-columns:minmax(0,1fr)}.filtros .linha{min-width:0}.filtros .linha>*{min-width:0;max-width:100%}#q{flex:1 1 100%!important;min-width:0!important}.filtros select{flex:1 1 140px}@media(min-width:700px){#q{flex:1 1 320px!important}}
 .lado,.lado-btn{display:none}
-@media(max-width:700px){#bb-cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-20px!important;margin-right:-20px!important;padding:0 20px 4px}#bb-cats::-webkit-scrollbar{display:none}#bb-cats .chip{flex:none}#bb-cats{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}}
+@media(max-width:700px){.rolo{margin-left:-20px;margin-right:-20px}#bb-cats{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);justify-content:start;overflow-x:auto;scrollbar-width:none;padding:0 20px 4px;scroll-behavior:smooth}#bb-cats::-webkit-scrollbar{display:none}#bb-cats .chip{flex:none;white-space:nowrap}}
 @media(min-width:1000px){
  nav.tabs{display:none}body{padding-bottom:20px}
  header.top .wrap{max-width:none;padding-left:16px;padding-right:24px}
@@ -105,6 +105,7 @@ html{overflow-x:clip}
 footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 @media(max-width:480px){nav.tabs{gap:3px;padding:6px;width:calc(100vw - 16px);bottom:10px}nav.tabs button{flex:1 1 auto;min-width:0;padding:10px 4px;font-size:12.5px;letter-spacing:-.01em}.card{padding:18px 16px}}
 @media(prefers-reduced-motion:reduce){.aneis i,.aneis .simb,section.page.on{animation:none}}
+.rolo{position:relative}.rolo .seta{position:absolute;top:50%;transform:translateY(-50%);z-index:2;display:none;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:0 4px 14px rgba(15,30,60,.18);cursor:pointer;padding:0}.rolo .seta svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.rolo .seta.dir{right:6px}.rolo .seta.esq{left:6px}.rolo.mais-dir .seta.dir,.rolo.mais-esq .seta.esq{display:flex}.rolo.mais-dir:after{content:"";position:absolute;top:0;bottom:4px;right:0;width:56px;background:linear-gradient(90deg,transparent,var(--bg));pointer-events:none}.rolo-dica{display:none;font-size:12.5px;color:var(--mute);margin:2px 0 0}.rolo.mais-dir+.rolo-dica{display:block}
 </style>
 </head>
 <body>
@@ -179,9 +180,11 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <button class="linha-op" data-fluxo="penal"><i>A</i><div><b>Ação penal</b><span>extração, marcos de prescrição, questões e relatório</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
     <button class="linha-op" data-fluxo="acp"><i>B</i><div><b>Ação civil pública e ação cível</b><span>extração, questões controvertidas e relatório</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
     <button class="linha-op" data-fluxo="cumpr"><i>C</i><div><b>Cumprimento de sentença e execução</b><span>obrigações do título, providências pendentes e relatório</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <h2 style="margin-top:22px">Já tem a minuta?</h2>
+    <button class="linha-op" data-fluxo="rev"><i>R</i><div><b>Revisar a minuta antes de assinar</b><span>erro material, contas, coerência, teses enfrentadas, precedentes e dispositivo exequível, com a correção pronta para colar</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>
   <div id="fluxo-passos" style="display:none">
-    <p class="dica" style="font-size:15px;margin-top:0"><b id="fluxo-nome" style="color:var(--ink)"></b> · copie o prompt, cole na ferramenta de IA que você usa e junte as peças. Uma etapa por vez. <button class="btn sm" id="fluxo-trocar" style="margin-left:6px">Trocar de fluxo</button></p>
+    <p class="dica" style="font-size:15px;margin-top:0"><b id="fluxo-nome" style="color:var(--ink)"></b> <span id="fluxo-dica">· copie o prompt, cole na ferramenta de IA que você usa e junte as peças. Uma etapa por vez.</span> <button class="btn sm" id="fluxo-trocar" style="margin-left:6px">Trocar de fluxo</button></p>
     <div class="card" id="prompts-lista"></div>
   </div>
 </section>
@@ -223,7 +226,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <rect x="472" y="220" width="256" height="40" rx="20" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><circle cx="494" cy="240" r="13" fill="url(#gi)"/><path d="M494 233v14M487 240h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><text x="516" y="245" font-family="Inter,sans-serif" font-size="13" fill="var(--mute)">Adicionar pasta</text>
 </svg><p class="dica" style="margin:8px 4px 0">Basta indicar a pasta. A IA encontra sozinha as instruções, a base e os seus modelos.</p></div>
   <h2>A cabine de trabalho</h2>
-  <div class="card" style="padding:10px"><img src="img/cabine-exemplo.webp" alt="Cabine de trabalho com a minuta editável à esquerda e o checklist de conferência à direita" style="width:100%;height:auto;border-radius:12px;display:block" loading="lazy"><p class="dica" style="margin:10px 6px 2px">Exemplo com dados fictícios. À esquerda, a minuta editável, salva sozinha, com os botões de copiar para o PJe e de baixar para o Word. À direita, o checklist: fatos com Id e página, julgados e normas com link da fonte, trechos de modelo e trechos escritos sem modelo. O estudo do processo e os documentos ficam nas outras abas.</p></div>
+  <div class="card" style="padding:10px"><img src="img/cabine-exemplo.webp" alt="Cabine de trabalho com a minuta editável, alterações propostas e a revisão ao lado" style="width:100%;height:auto;border-radius:12px;display:block" loading="lazy"><p class="dica" style="margin:10px 6px 2px">Exemplo com dados fictícios. À esquerda, a minuta editável, salva sozinha, com a barra de formatos (parágrafo, transcrição, título, negrito, itálico, sublinhado, maiúsculas e minúsculas) e as alterações propostas pela revisão, riscadas e sublinhadas, para aceitar ou recusar uma a uma. À direita, o checklist de conferência, o estudo, a revisão e os documentos.</p></div>
   <h2>Seus modelos</h2>
   <div class="card aviso" style="margin-top:0">Coloque as suas sentenças-modelo em <b>meu_trabalho/meus_modelos</b>. A IA usa esses textos antes de qualquer outro e copia os trechos como estão, adaptando só o dado do caso.</div>
   <h2>Atualização</h2>
@@ -237,7 +240,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
   <h1>Biblioteca de pesquisa ambiental</h1>
   <p class="dica" style="font-size:15px">Leis, súmulas, teses, decisões do STF, sentenças, casos emblemáticos, notícias por estado, estudos e fóruns. Cada item abre na fonte.</p>
   <input type="text" id="nm-q" placeholder="Buscar: garimpo, Pará, tombamento, mercúrio..." style="width:100%" autocomplete="off">
-  <div class="chips" id="bb-cats" style="margin:12px 0 4px"><button class="chip on" data-cat="">Tudo</button><button class="chip" data-cat="Normas">Leis e normas</button><button class="chip" data-cat="Súmulas">Súmulas</button><button class="chip" data-cat="Teses STJ">Teses do STJ</button><button class="chip" data-cat="STF">STF</button><button class="chip" data-cat="Judiciário">CNJ e TRF1</button><button class="chip" data-cat="Sentenças">Sentenças</button><button class="chip" data-cat="Casos">Casos emblemáticos</button><button class="chip" data-cat="Estatísticas">Estatísticas</button><button class="chip" data-cat="Notícias">Notícias</button><button class="chip" data-cat="Estudos">Estudos e artigos</button><button class="chip" data-cat="Dados oficiais">Dados oficiais</button><button class="chip" data-cat="Fóruns">Fóruns</button></div>
+  <div class="rolo" id="bb-rolo" style="margin-top:12px;margin-bottom:4px"><button class="seta esq" aria-label="Ver as categorias anteriores"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="chips" id="bb-cats"><button class="chip on" data-cat="">Tudo</button><button class="chip" data-cat="Normas">Leis e normas</button><button class="chip" data-cat="Súmulas">Súmulas</button><button class="chip" data-cat="Teses STJ">Teses do STJ</button><button class="chip" data-cat="STF">STF</button><button class="chip" data-cat="Judiciário">CNJ e TRF1</button><button class="chip" data-cat="Sentenças">Sentenças</button><button class="chip" data-cat="Casos">Casos emblemáticos</button><button class="chip" data-cat="Estatísticas">Estatísticas</button><button class="chip" data-cat="Notícias">Notícias</button><button class="chip" data-cat="Estudos">Estudos e artigos</button><button class="chip" data-cat="Dados oficiais">Dados oficiais</button><button class="chip" data-cat="Fóruns">Fóruns</button></div><button class="seta dir" aria-label="Ver mais categorias"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div><p class="rolo-dica">Arraste para o lado ou toque na seta para ver mais categorias.</p>
   <div id="nm-lista"></div>
   <p class="dica" style="margin-top:14px">Links conferidos em 29/11/2026. Resoluções do CONAMA e normas estaduais ainda não entraram. O texto das súmulas é o publicado pelo STJ.</p>
 </section>
@@ -331,7 +334,7 @@ function inicio(){
   $('#base-txt').textContent='A base reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, organizados por tribunal e por tema, além de '+M.repetitivos+' temas repetitivos do STJ.';
   $('#base-tam').textContent='('+M.zipPasta+' MB)';$('#tema-tam').textContent='('+M.zipTema+' MB)';
   $('#resumo-txt').textContent='A base para download reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, de '+M.anoMin+' a '+M.anoMax+', além de '+M.repetitivos+' temas repetitivos do STJ. O buscador desta página cobre os dois tribunais; o TRF1 é carregado por período, do mais recente para o mais antigo.';
-  const k=[[S,'acórdãos do STJ'],[T,'acórdãos do TRF1'],[M.repetitivos,'temas repetitivos do STJ'],[3,'fluxos de análise de processo']];
+  const k=[[S,'acórdãos do STJ'],[T,'acórdãos do TRF1'],[M.repetitivos,'temas repetitivos do STJ'],[4,'fluxos de análise e revisão']];
   $('#kpis').innerHTML=k.map(x=>'<div class="card kpi"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
   $('#rodape').textContent='Base gerada em '+M.gerado+'.';
   $('#f-orgao').innerHTML='<option value="">Penal e cível</option><option value="__penal">Matéria penal</option><option value="__civel">Matéria cível</option>';
@@ -349,12 +352,13 @@ function repetitivos(){
 
 /* prompts */
 let etapa=0,ORD=[];
-const FLUXOS={penal:['Ação penal',['extracao_penal','prescricao','questoes','relatorio']],acp:['Ação civil pública e ação cível',['extracao_acp','questoes','relatorio']],cumpr:['Cumprimento de sentença e execução',['extracao_cumpr','providencias','relatorio']]};
+const FLUXOS={penal:['Ação penal',['extracao_penal','prescricao','questoes','relatorio']],acp:['Ação civil pública e ação cível',['extracao_acp','questoes','relatorio']],cumpr:['Cumprimento de sentença e execução',['extracao_cumpr','providencias','relatorio']],rev:['Revisão de minuta',['revisao']]};
 function prompts(){
   if(!ORD.length)return;
   const i=window.JV_PROMPTS.findIndex(p=>p.id===ORD[etapa]);const p=window.JV_PROMPTS[i];if(!p)return;
-  $('#prompts-lista').innerHTML='<div class="trilha">'+ORD.map((x,k)=>'<button class="pt'+(k===etapa?' on':'')+(k<etapa?' ok':'')+'" data-etapa="'+k+'">'+(k+1)+'</button>').join('<span></span>')+'</div>'+
-    '<span class="rot">Etapa '+(etapa+1)+' de '+ORD.length+'</span><h2 style="margin:6px 0 10px">'+esc(p.titulo)+'</h2><p><b>Quando usar.</b> '+esc(p.quando)+'</p><p><b>O que juntar.</b> '+esc(p.entrada)+'</p>'+
+  const um=ORD.length===1;$('#fluxo-dica').textContent=um?'· copie o prompt, cole na ferramenta de IA que você usa e junte a minuta. A revisão sai em duas fases.':'· copie o prompt, cole na ferramenta de IA que você usa e junte as peças. Uma etapa por vez.';
+  $('#prompts-lista').innerHTML=(um?'':'<div class="trilha">'+ORD.map((x,k)=>'<button class="pt'+(k===etapa?' on':'')+(k<etapa?' ok':'')+'" data-etapa="'+k+'">'+(k+1)+'</button>').join('<span></span>')+'</div>'+
+    '<span class="rot">Etapa '+(etapa+1)+' de '+ORD.length+'</span>')+'<h2 style="margin:6px 0 10px">'+esc(p.titulo)+'</h2><p><b>Quando usar.</b> '+esc(p.quando)+'</p><p><b>O que juntar.</b> '+esc(p.entrada)+'</p>'+
     '<div class="acoes"><button class="btn prim" data-prompt="'+i+'">Copiar o prompt</button>'+(etapa<ORD.length-1?'<button class="btn" data-etapa="'+(etapa+1)+'">Próxima etapa</button>':'')+(etapa>0?'<button class="btn" data-etapa="'+(etapa-1)+'">Etapa anterior</button>':'')+'</div>'+
     '<details><summary>Ver o texto do prompt</summary><pre class="prompt">'+esc(p.texto)+'</pre></details>';
 }
@@ -423,8 +427,8 @@ $('#b-limpar').onclick=()=>{$('#q').value='';['#f-orgao','#f-tema','#f-de','#f-a
 
 
 /* ajuda: reconhece palavras e indica o destino */
-const DEST={buscar:['Buscador de ementas','STJ e TRF1, por palavra, tema e período'],pesquisar:['Caderno ambiental no Gemini Notebook','perguntar em português comum'],base:['Assessor ambiental com IA','pacote com análise, base fechada e cabine'],analisar:['Analisar um processo','prompts por tipo de processo'],modelos:['Modelos de sentença','sentenças da equipe e envio de novas'],normas:['Biblioteca de pesquisa','leis, súmulas, CNJ, dados, estudos e fóruns'],repetitivos:['Temas repetitivos','teses do STJ'],'f:penal':['Fluxo da ação penal','extração, prescrição, questões e relatório'],'f:acp':['Fluxo da ação civil pública','extração, questões e relatório'],'f:cumpr':['Fluxo do cumprimento de sentença','obrigações, providências e relatório']};
-const REGRAS=[[/repetitiv|tese firmada|tema repetitivo/,['repetitivos','buscar']],[/legisla|\blei\b|leis|norma|instru[cç][aã]o normativa|decreto|ibama|icmbio|chico mendes|conama|resolu[cç]|artigo|estudo|doutrina|f[oó]rum|cnj|inpe|dados|s[uú]mula|biblioteca|estat[ií]stic|dado|n[uú]mero|desmatamento|prodes|deter|not[ií]cia|caso|senten[cç]a ambiental/,['normas']],[/prescri|penal|crime|den[uú]ncia|\br[eé]u\b|acr\b/,['f:penal','buscar']],[/cumprimento|execu[cç]|obriga[cç][aã]o de fazer|astreinte/,['f:cumpr','modelos']],[/a[cç][aã]o civil|\bacp\b|dano|indeniza/,['f:acp','buscar']],[/modelo|exemplo|sentenças? assinad/,['modelos']],[/minut|redig|escrev|senten[cç]|decis/,['analisar','modelos','base']],[/analis|processo|pe[cç]as|extra[cç]/,['analisar']],[/claude|pasta|baixar/,['base']],[/gemini|caderno|notebook/,['pesquisar']],[/jurisprud|julgad|precedente|ementa|ac[oó]rd|stj|trf1|s[uú]mula|pesquis/,['buscar','base','pesquisar']]];
+const DEST={buscar:['Buscador de ementas','STJ e TRF1, por palavra, tema e período'],pesquisar:['Caderno ambiental no Gemini Notebook','perguntar em português comum'],base:['Assessor ambiental com IA','pacote com análise, base fechada e cabine'],analisar:['Analisar um processo','prompts por tipo de processo'],modelos:['Modelos de sentença','sentenças da equipe e envio de novas'],normas:['Biblioteca de pesquisa','leis, súmulas, CNJ, dados, estudos e fóruns'],repetitivos:['Temas repetitivos','teses do STJ'],'f:penal':['Fluxo da ação penal','extração, prescrição, questões e relatório'],'f:acp':['Fluxo da ação civil pública','extração, questões e relatório'],'f:cumpr':['Fluxo do cumprimento de sentença','obrigações, providências e relatório'],'f:rev':['Revisar a minuta','erro, coerência, teses e precedentes antes de assinar']};
+const REGRAS=[[/revis|revisar|cr[ií]tico|conferir a minuta|antes de assinar/,['f:rev','base']],[/repetitiv|tese firmada|tema repetitivo/,['repetitivos','buscar']],[/legisla|\blei\b|leis|norma|instru[cç][aã]o normativa|decreto|ibama|icmbio|chico mendes|conama|resolu[cç]|artigo|estudo|doutrina|f[oó]rum|cnj|inpe|dados|s[uú]mula|biblioteca|estat[ií]stic|dado|n[uú]mero|desmatamento|prodes|deter|not[ií]cia|caso|senten[cç]a ambiental/,['normas']],[/prescri|penal|crime|den[uú]ncia|\br[eé]u\b|acr\b/,['f:penal','buscar']],[/cumprimento|execu[cç]|obriga[cç][aã]o de fazer|astreinte/,['f:cumpr','modelos']],[/a[cç][aã]o civil|\bacp\b|dano|indeniza/,['f:acp','buscar']],[/modelo|exemplo|sentenças? assinad/,['modelos']],[/minut|redig|escrev|senten[cç]|decis/,['analisar','modelos','base']],[/analis|processo|pe[cç]as|extra[cç]/,['analisar']],[/claude|pasta|baixar/,['base']],[/gemini|caderno|notebook/,['pesquisar']],[/jurisprud|julgad|precedente|ementa|ac[oó]rd|stj|trf1|s[uú]mula|pesquis/,['buscar','base','pesquisar']]];
 function ajuda(q){const n=norm(q);let d=[];for(const [r,ds] of REGRAS){if(r.test(n)){d=ds;break;}}
   if(d.length&&/minut|redig|senten/.test(n)&&!d.includes('modelos'))d=d.concat('modelos');
   const el=$('#aj-res');if(!d.length){el.innerHTML='<p>Não reconheci o pedido. Escolha uma das opções acima ou escreva com outras palavras.</p>';return;}
@@ -466,6 +470,7 @@ $$('nav.tabs button').forEach(b=>b.onclick=()=>ir(b.dataset.p));
 $$('[data-ir]').forEach(b=>b.onclick=e=>{e.preventDefault();ir(b.dataset.ir);});
 if(location.hash&&document.getElementById(location.hash.slice(1)))ir(location.hash.slice(1));
 })();
+(function(){const r=document.getElementById('bb-rolo'),c=document.getElementById('bb-cats');if(!r||!c)return;const at=()=>{const m=c.scrollWidth-c.clientWidth;r.classList.toggle('mais-dir',m>4&&c.scrollLeft<m-4);r.classList.toggle('mais-esq',c.scrollLeft>4);};c.addEventListener('scroll',at,{passive:true});addEventListener('resize',at);r.querySelector('.dir').onclick=()=>{c.scrollLeft+=c.clientWidth*.7;};r.querySelector('.esq').onclick=()=>{c.scrollLeft-=c.clientWidth*.7;};new MutationObserver(at).observe(document.getElementById('normas'),{attributes:true,attributeFilter:['class','style']});setInterval(at,1500);at();})();
 </script>
 </body>
 </html>

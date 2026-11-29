@@ -1,6 +1,6 @@
 # Gravar na cabine
 
-A cabine (`CABINE.html`) lê a pasta `meu_trabalho/saida/`. Cada subpasta é um processo. Ela mostra o estudo, a minuta editável e o checklist. Grave sempre com estes nomes e formatos.
+A cabine (`CABINE.html`) lê a pasta `meu_trabalho/saida/`. Cada subpasta é um processo. Ela mostra o estudo, a minuta editável, o checklist, a revisão e as alterações propostas. Grave sempre com estes nomes e formatos.
 
 ## Pasta do processo
 `meu_trabalho/saida/<número do processo>/`, com o número no formato do CNJ (ex.: 1001200-76.2023.4.01.3905). Crie a pasta se não existir.
@@ -24,7 +24,31 @@ JSON válido, codificação UTF-8:
 Texto simples, em seções com título em maiúsculas: IDENTIFICAÇÃO, FICHA, MARCOS DA PRESCRIÇÃO (só ação penal), QUESTÕES CONTROVERTIDAS, PESQUISA. Cada fase acrescenta ou atualiza a sua seção.
 
 ## minuta.txt
-Só o texto da minuta, limpo, pronto para colar no PJe. Nenhuma observação, nota ou marca fora do texto da decisão. Antes de regravar, copie o arquivo atual para `versoes/minuta_AAAA-MM-DD_HHhMM.txt` (o juiz pode ter editado na cabine; nunca descarte a edição dele sem cópia). Se o juiz editou e você vai ajustar, parta do texto atual do arquivo, não da sua versão anterior.
+Só o texto da minuta, limpo, pronto para colar no PJe. Nenhuma observação, nota ou marca fora do texto da decisão. Um parágrafo por linha, com uma linha em branco entre parágrafos. Três marcas de formato, que a cabine converte e não aparecem para o juiz:
+- linha em maiúsculas e curta (SENTENÇA, I. RELATÓRIO, II. FUNDAMENTAÇÃO, III. DISPOSITIVO) vira título em negrito;
+- linha que começa com `> ` vira transcrição recuada em itálico (ementa, trecho de lei, trecho de depoimento);
+- linha que começa com `>> ` vira transcrição dentro de transcrição.
+
+A cabine guarda a formatação que o juiz aplica (negrito, itálico, sublinhado) em `minuta.html` e mantém `minuta.txt` sempre igual ao texto da tela. Leia sempre `minuta.txt` antes de mexer, porque o juiz pode ter editado. Nunca grave nem altere `minuta.html`.
+
+Antes de regravar `minuta.txt`, copie o arquivo atual para `versoes/minuta_AAAA-MM-DD_HHhMM.txt`. Regravar a minuta inteira apaga a formatação que o juiz aplicou; por isso, depois que a minuta existir, prefira propor alterações em `sugestoes.json` (abaixo), que o juiz aceita ou recusa uma a uma, sem perder nada.
+
+## sugestoes.json
+Alterações propostas para a minuta, que aparecem no texto da cabine como no controle de alterações do Word (riscado sai, sublinhado entra), com os botões aceitar, recusar, aceitar todas e recusar todas.
+```
+{
+  "origem": "Revisão de 29/11/2026",
+  "itens": [
+    {"id": "F1", "original": "supressão de 12,4 hectares", "novo": "supressão de 120 hectares", "motivo": "A área diverge do relatório (Id 0000001, p. 2)."},
+    {"id": "L1", "original": "em que sustenta ausência de autoria", "novo": "na qual sustenta a ausência de autoria", "motivo": "Regência e artigo definido."}
+  ]
+}
+```
+- `original`: trecho copiado exatamente de `minuta.txt`, dentro de um único parágrafo, sem as marcas `> ` e `>> `, com pelo menos quatro palavras e que apareça uma só vez na minuta. Se o trecho se repetir, amplie-o até ficar único.
+- `novo`: o texto que entra no lugar. Para apagar, deixe vazio. Para acrescentar, inclua no `original` as palavras vizinhas e repita-as no `novo` com o acréscimo.
+- `motivo`: uma ou duas frases, com o código do apontamento da revisão, quando houver.
+- A cabine acrescenta `situacao` ("aceita" ou "recusada") a cada item decidido. Ao regravar o arquivo, mantenha os itens decididos como estão e acrescente os novos com códigos que ainda não existam.
+- Proposta cujo trecho não for encontrado aparece para o juiz como "trecho não localizado". Refaça-a a partir do `minuta.txt` atual.
 
 ## checklist.json
 JSON válido com a lista de tudo o que o juiz precisa conferir:

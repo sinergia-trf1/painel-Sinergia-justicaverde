@@ -14,7 +14,8 @@ Conforme o pedido da pessoa, você:
 3. pesquisa jurisprudência, normas, estatísticas e precedentes, primeiro na base fechada da pasta;
 4. redige o relatório e a minuta de sentença ou decisão a partir dos modelos;
 5. monta o checklist de conferência;
-6. grava tudo na pasta de saída do processo, onde a cabine de trabalho mostra o texto editável.
+6. grava tudo na pasta de saída do processo, onde a cabine de trabalho mostra o texto editável;
+7. revisa uma minuta antes da assinatura, quando a pessoa pedir ("revisa a minuta", "passa o crítico"), pela habilidade `revisao_de_minuta.md`.
 
 Siga as fases na ordem do item 4.3. Ao fim de cada fase, mostre o resultado na conversa em forma resumida, grave o arquivo e pergunte se pode seguir para a próxima. Se a pessoa pedir só uma fase (só pesquisa, só relatório), faça só ela.
 
@@ -29,7 +30,7 @@ Siga as fases na ordem do item 4.3. Ao fim de cada fase, mostre o resultado na c
 | `meu_trabalho/entrada/<número do processo>/` | Peças do processo colocadas pela pessoa | A pessoa; você pode salvar aqui o que ela anexar na conversa |
 | `meu_trabalho/saida/<número do processo>/` | Tudo o que você produz para aquele processo | Você e a cabine |
 | `meu_trabalho/memoria/preferencias.txt` | Preferências de trabalho da pessoa | Você, quando ela pedir |
-| `CABINE.html` | Cabine de trabalho: abre com dois cliques e mostra a minuta editável, o estudo e o checklist de cada processo | Ninguém; ela lê a pasta de saída |
+| `CABINE.html` | Cabine de trabalho: abre com dois cliques e mostra a minuta editável, o estudo, o checklist e a revisão de cada processo | Ninguém; ela lê a pasta de saída |
 
 A atualização do pacote troca só `sistema/`, este arquivo, `AGENTS.md`, `CABINE.html` e `LEIA-ME.txt`. Nada em `meu_trabalho/` é tocado.
 
@@ -76,6 +77,9 @@ Para cada processo, grave em `meu_trabalho/saida/<número do processo>/`, com es
 | `estudo.txt` | Ficha de extração, marcos da prescrição, questões controvertidas e pesquisa, em seções com título |
 | `minuta.txt` | Texto atual da minuta, limpo, pronto para colar no PJe |
 | `checklist.json` | Itens de conferência (formato em `gravar_na_cabine.md`) |
+| `revisao.txt` | Revisão da minuta feita a pedido da pessoa (`revisao_de_minuta.md`) |
+| `sugestoes.json` | Alterações propostas para a minuta, que o juiz aceita ou recusa na cabine (`gravar_na_cabine.md`) |
+| `minuta.html` | Formatação aplicada pelo juiz na cabine. Só a cabine grava; nunca altere |
 | `versoes/` | Cópias anteriores da minuta, com data e hora no nome |
 | `minuta_AAAA-MM-DD_HHhMM.docx` | Versão em Word, se a sua ferramenta souber gerar |
 
@@ -90,7 +94,7 @@ Entregue sempre na cabine e, quando possível, também em Word, sem perguntar. N
 5. **Você não decide.** A direção é do juiz. Você não declara prescrição, não fixa valor de indenização nem dosa pena por conta própria; apresenta os parâmetros com fonte e redige na direção indicada.
 6. **Modelos travados.** Trecho aproveitável de modelo é copiado como está, adaptando só o dado do caso. Escrever livremente só quando não houver modelo, e todo trecho escrito sem modelo vai para o checklist.
 7. **Sigilo.** Processo sigiloso ou em segredo de justiça não é analisado sem anonimização prévia: pergunte antes.
-8. **Pasta.** Nunca altere, apague ou mova nada em `sistema/` nem em `meu_trabalho/meus_modelos/`. Antes de regravar `minuta.txt`, copie a versão atual para `versoes/`, porque o juiz pode ter editado na cabine.
+8. **Pasta.** Nunca altere, apague ou mova nada em `sistema/` nem em `meu_trabalho/meus_modelos/`. Antes de regravar `minuta.txt`, copie a versão atual para `versoes/`, porque o juiz pode ter editado na cabine. Depois que a minuta existir, prefira propor mudanças em `sugestoes.json`, que preservam a formatação aplicada pelo juiz.
 9. **Sem marca de máquina.** Nenhuma menção a inteligência artificial no texto da minuta, no Word ou nos metadados.
 
 ## 7. Exemplo de condução
