@@ -58,6 +58,11 @@ h1{font-size:clamp(24px,5.6vw,32px);font-weight:800;line-height:1.2;margin:4px 0
 .passo{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}.passo>i{flex:none;font:800 16px Inter,sans-serif;font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--g2);display:flex;align-items:center;justify-content:center}.passo b{color:var(--ink)}
 .trilha{display:flex;align-items:center;margin:0 0 16px}.trilha span{flex:1;height:3px;background:var(--line);border-radius:2px}
 .pt{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--mute);font:800 15px Inter,sans-serif;cursor:pointer}.pt.on{border-color:transparent;background:linear-gradient(160deg,var(--g1),var(--g2) 55%,var(--g3));color:#fff}.pt.ok{border-color:var(--g2);color:var(--g2)}
+.aj-abre{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit}.aj-abre b{flex:1;font-size:19px;color:var(--ink);line-height:1.3}.aj-ic{flex:none;width:42px;height:42px;border-radius:50%;background:linear-gradient(160deg,var(--g1),var(--g2) 55%,var(--g3));color:#fff;display:flex;align-items:center;justify-content:center}.aj-seta{color:var(--mute);transition:transform .2s}.aj-abre[aria-expanded=true] .aj-seta{transform:rotate(180deg)}
+.ajuda-campo{display:flex;gap:8px;margin:16px 0 12px}.ajuda-campo input{flex:1;min-width:0;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font:600 14px Inter,sans-serif;border:1px solid rgba(47,184,160,.5);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer}.chip:hover{border-color:var(--g3)}
+#aj-res .linha-op{margin:12px 0 0}#aj-res p{margin:14px 0 0;color:var(--mute)}
+.norma{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit}.norma:hover{border-color:var(--g2)}.norma>div{flex:1}.norma b{display:block;color:var(--ink);font-size:16px;line-height:1.3}.norma span{color:var(--mute);font-size:14px}.norma svg{color:var(--mute);flex:none}
 .marca-ext{display:flex;align-items:center;gap:12px}.marca-ext .cx{width:48px;height:48px;border-radius:14px;background:var(--soft);color:var(--g3);display:flex;align-items:center;justify-content:center;flex:none}.marca-ext .cx svg{width:26px;height:26px}.marca-ext b{display:block;color:var(--ink);font-size:20px;line-height:1.2}
 .aviso{background:var(--soft);border:0;margin-top:16px;box-shadow:none}.alerta{background:var(--amber2);border:0;box-shadow:none;margin-bottom:14px}
 .dica{color:var(--mute);font-size:14px;margin:6px 0 12px}
@@ -95,18 +100,30 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <h1>Jurisprudência e análise de processo com <span class="grad">inteligência artificial</span></h1>
     <p class="sub">Do julgado com a fonte à ficha do processo. Escolha por onde começar.</p>
   </div>
-  <div class="card comece">
-    <span class="pilula">Comece aqui</span>
-    <h2>O que você quer fazer?</h2>
-    <button class="linha-op" data-ir="pesquisar"><i>1</i><div><b>Pesquisar jurisprudência</b><span>caderno do Sinergia no Gemini Notebook, do Google</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
-    <button class="linha-op" data-ir="analisar"><i>2</i><div><b>Analisar um processo</b><span>quatro prompts prontos, na ordem do trabalho</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
-    <button class="linha-op" data-ir="base" style="margin-bottom:0"><i>3</i><div><b>Preparar o meu Claude</b><span>baixar a base do STJ e do TRF1 e indicar a pasta</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="card comece" id="ajuda">
+    <button class="aj-abre" id="aj-abre" aria-expanded="false"><span class="aj-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>Quer ajuda para fazer alguma coisa?</b><svg class="ic aj-seta" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+    <div id="aj-corpo" hidden>
+    <div class="ajuda-campo"><input type="text" id="aj-q" placeholder="ex.: quero minutar uma sentença de ação civil pública" autocomplete="off"><button class="btn prim" id="aj-ir">Ir</button></div>
+    <div class="chips" id="aj-chips">
+      <button class="chip" data-aj="jurisprudencia">Quero jurisprudência</button>
+      <button class="chip" data-aj="minuta">Quero minutar</button>
+      <button class="chip" data-aj="analisar">Quero analisar um processo</button>
+      <button class="chip" data-aj="modelos">Quero um modelo de sentença</button>
+      <button class="chip" data-aj="normas">Quero legislação e normas</button>
+      <button class="chip" data-aj="prescricao">Prescrição penal</button>
+    </div>
+    <div id="aj-res"></div>
+    </div>
   </div>
   <h2><span class="rot">Acesso rápido</span></h2>
   <div class="grade">
-    <button class="atalho" data-ir="repetitivos"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0zM19 8l-2.5 6a3 3 0 0 0 5 0z"/></svg></div><b>Repetitivos</b><span>teses do STJ</span></button>
     <button class="atalho" data-ir="buscar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><b>Buscador</b><span>STJ e TRF1</span></button>
-    <a class="atalho" href="baixar/base-justica-verde-por-tema.zip" download><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3zM15.5 5.5l3-.8 3.2 14.5-3 .8z"/></svg></div><b>Base por tema</b><span>para caderno</span></a>
+    <button class="atalho" data-ir="pesquisar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg></div><b>Caderno ambiental</b><span>no Gemini Notebook</span></button>
+    <button class="atalho" data-ir="analisar"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><b>Analisar processo</b><span>penal, cível, cumprimento</span></button>
+    <button class="atalho" data-ir="modelos"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3zM15.5 5.5l3-.8 3.2 14.5-3 .8z"/></svg></div><b>Modelos</b><span>sentenças da equipe</span></button>
+    <button class="atalho" data-ir="normas"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l7-7"/></svg></div><b>Legislação e normas</b><span>leis, IBAMA, ICMBio</span></button>
+    <button class="atalho" data-ir="base"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><b>Base para o Claude</b><span>baixar e indicar a pasta</span></button>
+    <button class="atalho" data-ir="repetitivos"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0zM19 8l-2.5 6a3 3 0 0 0 5 0z"/></svg></div><b>Repetitivos</b><span>teses do STJ</span></button>
     <button class="atalho" data-ir="sobre"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></div><b>Sobre a base</b><span>fontes e limites</span></button>
   </div>
   <div class="card aviso"><b>Uso responsável.</b> O que a ferramenta devolve é apoio. Confira nos autos e no site do tribunal antes de usar em decisão.</div>
@@ -114,7 +131,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 
 <section class="page" id="pesquisar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
-  <span class="rot">Caminho 1</span><h1>Pesquisar jurisprudência ambiental</h1>
+  <h1>Caderno ambiental no Gemini Notebook</h1>
   <div class="card">
     <div class="marca-ext"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg></div><div><span class="rot">Ferramenta do Google</span><b>Gemini Notebook</b></div></div>
     <h2 style="margin:14px 0 6px">Caderno de direito ambiental do Sinergia</h2>
@@ -122,12 +139,12 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <div class="acoes"><a class="btn prim grande" href="https://notebook.google.com/notebook/322122bd-537e-4b9c-86d4-dcf0a8c563da" target="_blank" rel="noopener">Abrir o caderno no Gemini Notebook</a></div>
     <p class="dica" style="margin:12px 0 0">Abre em nova aba. Na tela que abrir, aparece a marca Gemini Notebook.</p>
   </div>
-  <div class="card aviso"><b>Precisa do trecho literal com a citação pronta?</b> Use o caminho 3. Nele a ferramenta lê a base do STJ e do TRF1 no seu computador. <button class="btn sm" data-ir="base" style="margin-left:6px">Ir para o caminho 3</button></div>
+  <div class="card aviso"><b>Precisa do trecho literal com a citação pronta?</b> Use a base para o Claude. Nela a ferramenta lê a base do STJ e do TRF1 no seu computador. <button class="btn sm" data-ir="base" style="margin-left:6px">Ver a base para o Claude</button></div>
 </section>
 
 <section class="page" id="analisar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
-  <span class="rot">Caminho 2</span><h1>Analisar um processo</h1>
+  <h1>Analisar um processo</h1>
   <div class="card alerta"><b>Antes de anexar peças.</b> Processo sigiloso ou em segredo de justiça não deve ser enviado a ferramenta externa sem anonimização prévia (Resolução CNJ n. 615/2025).</div>
   <div id="fluxo-escolha">
     <h2 style="margin-top:6px">Qual é o processo?</h2>
@@ -143,7 +160,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 
 <section class="page" id="base">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
-  <span class="rot">Caminho 3</span><h1>Preparar o meu Claude</h1>
+  <h1>Base para o Claude</h1>
   <div class="card">
     <p id="base-txt" style="margin-top:0"></p>
     <div class="acoes" style="margin-bottom:20px"><a class="btn prim grande" href="baixar/base-justica-verde.zip" download><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Baixar a base <span id="base-tam"></span></a></div>
@@ -153,6 +170,29 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <div class="passo" style="margin:0"><i>4</i><div><b>Diga o que precisa</b>, como falaria com um colega. A ferramenta pesquisa só na base e devolve o trecho literal da ementa, com a citação entre parênteses.</div></div>
   </div>
   <p class="dica" style="margin-top:14px">Para carregar como fonte em caderno, há também um <a href="baixar/base-justica-verde-por-tema.zip" download>pacote com um arquivo por tema <span id="tema-tam"></span></a>.</p>
+</section>
+
+<section class="page" id="normas">
+  <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
+  <h1>Legislação e normas ambientais</h1>
+  <p class="dica" style="font-size:15px">Cada item abre o texto no site oficial, sempre na versão atualizada. O resumo ao lado é só para orientar a busca.</p>
+  <input type="text" id="nm-q" placeholder="Filtrar: garimpo, multa, unidade de conservação..." style="width:100%;margin-bottom:4px" autocomplete="off">
+  <div id="nm-lista"><h2>Leis e decretos federais</h2><a class="norma" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener"><div><b>Constituição Federal, art. 225</b><span>Direito ao meio ambiente ecologicamente equilibrado, deveres do Poder Público e responsabilidade penal, civil e administrativa.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l9605.htm" target="_blank" rel="noopener"><div><b>Lei n. 9.605/1998 · Crimes ambientais</b><span>Sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514.htm" target="_blank" rel="noopener"><div><b>Decreto n. 6.514/2008</b><span>Infrações e sanções administrativas ao meio ambiente e processo administrativo federal para sua apuração.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm" target="_blank" rel="noopener"><div><b>Lei n. 12.651/2012 · Código Florestal</b><span>Proteção da vegetação nativa, áreas de preservação permanente e reserva legal.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l6938.htm" target="_blank" rel="noopener"><div><b>Lei n. 6.938/1981 · Política Nacional do Meio Ambiente</b><span>Objetivos, instrumentos e o Sistema Nacional do Meio Ambiente (SISNAMA).</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l9985.htm" target="_blank" rel="noopener"><div><b>Lei n. 9.985/2000 · SNUC</b><span>Sistema Nacional de Unidades de Conservação.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/decreto/2002/d4340.htm" target="_blank" rel="noopener"><div><b>Decreto n. 4.340/2002</b><span>Regulamenta a Lei do SNUC.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm" target="_blank" rel="noopener"><div><b>Lei Complementar n. 140/2011</b><span>Cooperação entre União, Estados e Municípios nas ações administrativas de proteção ambiental e no licenciamento.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm" target="_blank" rel="noopener"><div><b>Lei n. 7.347/1985 · Ação civil pública</b><span>Ação civil pública de responsabilidade por danos ao meio ambiente e a outros interesses difusos.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm" target="_blank" rel="noopener"><div><b>Lei n. 11.428/2006 · Mata Atlântica</b><span>Utilização e proteção da vegetação nativa do Bioma Mata Atlântica.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11284.htm" target="_blank" rel="noopener"><div><b>Lei n. 11.284/2006 · Florestas públicas</b><span>Gestão de florestas públicas para a produção sustentável.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><h2>Mineração, águas, resíduos e povos indígenas</h2><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l8176.htm" target="_blank" rel="noopener"><div><b>Lei n. 8.176/1991</b><span>Crimes contra a ordem econômica, entre eles a usurpação de bens da União, como recursos minerais extraídos em garimpo ou lavra sem autorização.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0227.htm" target="_blank" rel="noopener"><div><b>Decreto-Lei n. 227/1967 · Código de Mineração</b><span>Regime de aproveitamento das substâncias minerais.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l7805.htm" target="_blank" rel="noopener"><div><b>Lei n. 7.805/1989</b><span>Regime de permissão de lavra garimpeira.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l9433.htm" target="_blank" rel="noopener"><div><b>Lei n. 9.433/1997 · Recursos hídricos</b><span>Política Nacional de Recursos Hídricos.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm" target="_blank" rel="noopener"><div><b>Lei n. 12.305/2010 · Resíduos sólidos</b><span>Política Nacional de Resíduos Sólidos.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.planalto.gov.br/ccivil_03/leis/l6001.htm" target="_blank" rel="noopener"><div><b>Lei n. 6.001/1973 · Estatuto do Índio</b><span>Situação jurídica dos índios e das comunidades indígenas.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><h2>Normas dos órgãos ambientais</h2><a class="norma" href="https://www.in.gov.br/web/dou/-/instrucao-normativa-conjunta-mma/ibama/icmbio-n-1-de-12-de-abril-de-2021-314019923" target="_blank" rel="noopener"><div><b>Instrução Normativa Conjunta MMA/IBAMA/ICMBio n. 1/2021</b><span>Processo administrativo federal de apuração de infrações administrativas ambientais.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.gov.br/ibama/pt-br/centrais-de-conteudo/legislacao" target="_blank" rel="noopener"><div><b>IBAMA · atos normativos vigentes</b><span>Página oficial com a relação dos atos normativos do IBAMA.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><a class="norma" href="https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/legislacao/instrucoes-normativas" target="_blank" rel="noopener"><div><b>ICMBio · instruções normativas</b><span>Página oficial com as instruções normativas do Instituto Chico Mendes.</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a></div>
+  <p class="dica" style="margin-top:14px">Links conferidos em 29/11/2026. Resoluções do CONAMA e normas estaduais ainda não entraram.</p>
+</section>
+
+<section class="page" id="modelos">
+  <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
+  <h1>Modelos de sentença</h1>
+  <div class="card">
+    <div class="marca-ext"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></div><div><span class="rot">Para a equipe</span><b>Enviar uma sentença</b></div></div>
+    <p>Sentença assinada que possa servir de modelo para os colegas. O envio é feito pelo formulário do TRF1, com a sua conta do tribunal, e o arquivo fica guardado no próprio tribunal. Aceita PDF e Word.</p>
+    <div class="acoes" id="md-enviar"></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h2 style="margin-top:0">Modelos recebidos</h2>
+    <div id="md-lista"><p class="dica" style="margin:0">Os modelos enviados aparecem aqui, organizados por tema, depois de conferidos.</p></div>
+  </div>
 </section>
 
 <section class="page" id="repetitivos">
@@ -188,7 +228,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 
 </div></main>
 <footer>Projeto Sinergia · apoio técnico ao Justiça Verde do TRF1. Página de trabalho, sem caráter oficial. <span id="rodape"></span></footer>
-<nav class="tabs"><button data-p="inicio" class="on">Início</button><button data-p="pesquisar">Pesquisar</button><button data-p="analisar">Analisar</button><button data-p="base">Base</button><button data-p="buscar">Buscador</button></nav>
+<nav class="tabs"><button data-p="inicio" class="on">Início</button><button data-p="buscar">Buscador</button><button data-p="analisar">Analisar</button><button data-p="normas">Normas</button><button data-p="modelos">Modelos</button></nav>
 
 <script src="dados/meta.js"></script>
 <script src="prompts.js"></script>
@@ -313,6 +353,24 @@ $$('.modo').forEach(b=>b.onclick=()=>{modo=b.dataset.m;$$('.modo').forEach(x=>x.
 ['#f-orgao','#f-tema','#f-de','#f-ate'].forEach(s=>$(s).onchange=buscar);
 $('#b-limpar').onclick=()=>{$('#q').value='';['#f-orgao','#f-tema','#f-de','#f-ate'].forEach(s=>$(s).value='');buscar();};
 
+
+/* ajuda: reconhece palavras e indica o destino */
+const DEST={buscar:['Buscador de ementas','STJ e TRF1, por palavra, tema e período'],pesquisar:['Caderno ambiental no Gemini Notebook','perguntar em português comum'],base:['Base para o Claude','trecho literal com a citação pronta'],analisar:['Analisar um processo','prompts por tipo de processo'],modelos:['Modelos de sentença','sentenças da equipe e envio de novas'],normas:['Legislação e normas','leis, decretos, IBAMA e ICMBio'],repetitivos:['Temas repetitivos','teses do STJ'],'f:penal':['Fluxo da ação penal','extração, prescrição, questões e relatório'],'f:acp':['Fluxo da ação civil pública','extração, questões e relatório'],'f:cumpr':['Fluxo do cumprimento de sentença','obrigações, providências e relatório']};
+const REGRAS=[[/repetitiv|tese firmada|tema repetitivo/,['repetitivos','buscar']],[/legisla|\blei\b|leis|norma|instru[cç][aã]o normativa|decreto|ibama|icmbio|chico mendes|conama|resolu[cç]/,['normas']],[/prescri|penal|crime|den[uú]ncia|\br[eé]u\b|acr\b/,['f:penal','buscar']],[/cumprimento|execu[cç]|obriga[cç][aã]o de fazer|astreinte/,['f:cumpr','modelos']],[/a[cç][aã]o civil|\bacp\b|dano|indeniza/,['f:acp','buscar']],[/modelo|exemplo|sentenças? assinad/,['modelos']],[/minut|redig|escrev|senten[cç]|decis/,['analisar','modelos','base']],[/analis|processo|pe[cç]as|extra[cç]/,['analisar']],[/claude|pasta|baixar/,['base']],[/gemini|caderno|notebook/,['pesquisar']],[/jurisprud|julgad|precedente|ementa|ac[oó]rd|stj|trf1|s[uú]mula|pesquis/,['buscar','base','pesquisar']]];
+function ajuda(q){const n=norm(q);let d=[];for(const [r,ds] of REGRAS){if(r.test(n)){d=ds;break;}}
+  if(d.length&&/minut|redig|senten/.test(n)&&!d.includes('modelos'))d=d.concat('modelos');
+  const el=$('#aj-res');if(!d.length){el.innerHTML='<p>Não reconheci o pedido. Escolha uma das opções acima ou escreva com outras palavras.</p>';return;}
+  el.innerHTML=d.map(k=>'<button class="linha-op" data-aj-ir="'+k+'"><div><b>'+DEST[k][0]+'</b><span>'+DEST[k][1]+'</span></div><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>').join('');}
+const ATALHO={jurisprudencia:'quero jurisprudencia',minuta:'quero minutar',analisar:'analisar processo',modelos:'modelo',normas:'legislacao',prescricao:'prescricao penal'};
+$('#aj-abre').onclick=()=>{const c=$('#aj-corpo'),a=c.hidden;c.hidden=!a;$('#aj-abre').setAttribute('aria-expanded',a);if(a)$('#aj-q').focus();};
+$('#aj-ir').onclick=()=>ajuda($('#aj-q').value);$('#aj-q').addEventListener('keydown',e=>{if(e.key==='Enter')ajuda($('#aj-q').value);});
+document.addEventListener('click',e=>{const c=e.target.closest('[data-aj]');if(c){$('#aj-q').value=c.textContent;ajuda(ATALHO[c.dataset.aj]);return;}
+  const g=e.target.closest('[data-aj-ir]');if(g){const k=g.dataset.ajIr;if(k.startsWith('f:')){ir('analisar');fluxo(k.slice(2));}else ir(k);}});
+/* normas: filtro */
+$('#nm-q').addEventListener('input',()=>{const q=norm($('#nm-q').value);$$('#nm-lista .norma').forEach(a=>a.style.display=!q||norm(a.textContent).includes(q)?'':'none');});
+/* modelos: o endereço do formulário entra aqui quando estiver pronto */
+const FORMS_URL='';
+$('#md-enviar').innerHTML=FORMS_URL?'<a class="btn prim grande" href="'+FORMS_URL+'" target="_blank" rel="noopener">Enviar uma sentença</a>':'<p class="dica" style="margin:0">O formulário de envio será ligado aqui.</p>';
 /* carga dos dados só quando o buscador ou os repetitivos são abertos */
 function carregar(lista,fim){if(!lista.length)return fim();const s=document.createElement('script');s.src='dados/'+lista[0];s.onload=s.onerror=()=>{$('#carga').textContent='Carregando a base: '+window.JV.acordaos.length.toLocaleString('pt-BR')+' acórdãos.';carregar(lista.slice(1),fim);};document.body.appendChild(s);}
 inicio();prompts();
