@@ -287,7 +287,7 @@ $('#busca').oninput=()=>{clearTimeout(window._bq);window._bq=setTimeout(mostraLi
 // processo
 let conhecido=0,sujo=false,tSalva=null,CK=null,ckT=0,esT=0;
 async function abre(p){ATUAL=p;PASTA=p._h;tela('proc');$('#p-num').textContent=p.processo;$('#p-info').textContent=[p.classe,p.tema,p.juizo].filter(Boolean).join(' · ');
- sujo=false;ckT=0;esT=0;rvT=0;CK=null;SG=null;sgT=0;sgPos=-1;salvouAntes=false;$('#av').style.display='none';EST_P=await lerEstado(PASTA);if(!EST_P.criada){EST_P.criada=Date.now();try{await gravaEstado(PASTA,EST_P);}catch(e){}}pintaEstadoP();contaVersoes();await carregaMinuta(true);await carregaSugestoes(true);await carregaChecklist();await carregaEstudo();await carregaRevisao();await carregaDocs();const temMin=await arq(PASTA,'minuta.txt');if(esModo){aba('es');return;}if(!temMin&&ES_TXT){aba('es');abreLeitor();}else aba('ck');}
+ sujo=false;ckT=0;esT=0;rvT=0;CK=null;SG=null;sgT=0;sgPos=-1;salvouAntes=false;$('#av').style.display='none';EST_P=await lerEstado(PASTA);if(!EST_P.criada){EST_P.criada=Date.now();try{await gravaEstado(PASTA,EST_P);}catch(e){}}pintaEstadoP();contaVersoes();await carregaMinuta(true);await carregaSugestoes(true);await carregaChecklist();await carregaEstudo();await carregaRevisao();await carregaDocs();const temMin=await arq(PASTA,'minuta.txt');pintaEstadoP();if(esModo){aba('es');return;}if(!temMin&&ES_TXT)aba('es');else aba('ck');}
 
 // ===== estado do processo na cabine: favorito, concluída, versões, prévia =====
 let EST_P={},VERS=[],VSI=-1;
