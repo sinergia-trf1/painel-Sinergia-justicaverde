@@ -79,6 +79,7 @@ Para cada processo, grave em `meu_trabalho/saida/<número do processo>/`, com es
 | `revisao.txt` | Revisão da minuta feita a pedido da pessoa (`revisao_de_minuta.md`) |
 | `sugestoes.json` | Alterações propostas para a minuta, que o juiz aceita ou recusa na cabine (`gravar_na_cabine.md`) |
 | `minuta.html` | Formatação aplicada pelo juiz na cabine. Só a cabine grava; nunca altere |
+| `estado.json` | Marcas do juiz na cabine (favorito, minuta concluída, data de criação). Só a cabine grava; nunca altere |
 | `versoes/` | Cópias anteriores da minuta, com data e hora no nome |
 | `minuta_AAAA-MM-DD_HHhMM.docx` e `checklist_AAAA-MM-DD_HHhMM.docx` | Minuta e checklist em Word, se a sua ferramenta souber gerar |
 
