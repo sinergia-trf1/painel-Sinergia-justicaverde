@@ -33,8 +33,8 @@ for x in E:
     if x['g']!=g: g=x['g']; out+=['',f'## {g}','']
     out.append(f"- **{x['n']}** · {x['t']}{(' ('+data(x)+')') if x.get('dt') else ''}. {x['d']} Link: {x['u']}")
 open(os.path.join(R,'sistema','biblioteca','ESTATISTICAS.md'),'w',encoding='utf-8').write('\n'.join(out)+'\n')
-shutil.copytree(os.path.join(src,'modelos'),os.path.join(R,'sistema','modelos_do_projeto'))
-open(os.path.join(R,'sistema','modelos_do_projeto','LEIA-ME.txt'),'w',encoding='utf-8').write('Modelos de sentença do Projeto Justiça Verde.\n\nSentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral, com os dados de pessoas físicas substituídos por colchetes. Um arquivo por sentença, com o tipo e o tema no nome. A IA consulta esta pasta depois dos modelos do próprio juiz (meu_trabalho/meus_modelos) e também procura nela quando pesquisa.\n\nOs modelos chegam com as atualizações do pacote, baixadas no site, que substituem esta pasta inteira.\n\nNÃO coloque aqui os seus modelos: eles seriam apagados na próxima atualização. Os seus modelos vão em meu_trabalho/meus_modelos.\n')
+shutil.copytree(os.path.join(src,'modelos'),os.path.join(R,'sistema','sentencas_de_referencia'))
+open(os.path.join(R,'sistema','sentencas_de_referencia','LEIA-ME.txt'),'w',encoding='utf-8').write('Sentenças de referência do Projeto Justiça Verde.\n\nSentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral, com os dados de pessoas físicas substituídos por colchetes. Um arquivo por sentença, com o tipo e o tema no nome. A IA consulta esta pasta depois dos modelos do próprio juiz (meu_trabalho/meus_modelos) e também procura nela quando pesquisa.\n\nAs sentenças de referência chegam com as atualizações do pacote, baixadas no site, que substituem esta pasta inteira.\n\nNÃO coloque aqui os seus modelos: eles seriam apagados na próxima atualização. Os seus modelos vão em meu_trabalho/meus_modelos.\n')
 open(os.path.join(R,'sistema','VERSAO.txt'),'w',encoding='utf-8').write(f'Pacote Justiça Verde para IA · versão de {HOJE}\nProjeto Sinergia · TRF1\nhttps://sinergia-trf1.github.io/painel-Sinergia-justicaverde/\n')
 for p,n,t in [('entrada','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as peças de cada processo, numa pasta com o número do processo.\nEx.: entrada/1001200-76.2023.4.01.3905/denuncia.pdf\n\nDepois, na conversa com a IA, basta dizer: "analisa o processo 1001200-76.2023.4.01.3905".\nProcesso sigiloso ou em segredo de justiça só depois de anonimizado.\n'),('saida','COMO_USAR_ESTA_PASTA.txt','Aqui a IA grava tudo o que produzir, uma pasta por processo: estudo, minuta, checklist e Word.\nA CABINE.html lê esta pasta. As versões anteriores da minuta ficam em versoes/.\n'),('meus_modelos','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as suas sentenças e decisões que devem servir de modelo (Word, PDF ou texto).\nDê nomes que digam o tipo e o tema, ex.: ACP_desmatamento_procedente.docx\n\nA IA consulta esta pasta antes de qualquer outro modelo e copia os trechos como estão.\nAs atualizações do pacote nunca alteram esta pasta.\n'),('memoria','COMO_USAR_ESTA_PASTA.txt','Aqui a IA anota as suas preferências de trabalho (preferencias.txt), quando você pedir.\n')]:
     os.makedirs(os.path.join(R,'meu_trabalho',p)); open(os.path.join(R,'meu_trabalho',p,n),'w',encoding='utf-8').write(t)
@@ -65,7 +65,7 @@ O QUE TEM AQUI
 - sistema/habilidades: o detalhe de cada fase.
 - sistema/base: jurisprudência do STJ e do TRF1, com citação pronta e link do inteiro teor.
 - sistema/biblioteca: leis, CONAMA, súmulas, teses, STF, estatísticas oficiais, notícias e estudos, com links.
-- sistema/modelos_do_projeto: modelos do projeto, anonimizados.
+- sistema/sentencas_de_referencia: sentenças de referência do projeto, anonimizadas.
 - meu_trabalho: entrada, saída, seus modelos e preferências.
 ''')
 

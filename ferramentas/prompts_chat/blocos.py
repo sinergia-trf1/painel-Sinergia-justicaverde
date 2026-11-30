@@ -461,7 +461,7 @@ A pessoa edita o estudo na cabine e escreve as anotações dela na seção `## A
 def habilidade_pesquisa_questao():
     return f'''# Jurisprudência e modelos por questão (fase 2)
 
-**Quando usar:** depois da análise, quando a pessoa responder que quer a pesquisa. As regras de leitura da base estão em `pesquisa_jurisprudencia.md`; normas e estatísticas, em `biblioteca_e_estatisticas.md`. Modelos: primeiro `meu_trabalho/meus_modelos/`, depois `sistema/modelos_do_projeto/`.
+**Quando usar:** depois da análise, quando a pessoa responder que quer a pesquisa. As regras de leitura da base estão em `pesquisa_jurisprudencia.md`; normas e estatísticas, em `biblioteca_e_estatisticas.md`. Modelos: primeiro `meu_trabalho/meus_modelos/`, depois `sistema/sentencas_de_referencia/`.
 
 ## REGRAS
 
@@ -493,7 +493,7 @@ def habilidade_minuta():
 
 ## Antes de escrever
 1. Leia o que já foi produzido para o processo em `meu_trabalho/saida/<número do processo>/` (`estudo.txt`, com a análise, as questões, a pesquisa e as anotações do juiz, que orientam a minuta) e as peças da entrada. Se a análise e a pesquisa ainda não existirem, faça essas fases antes.
-2. Procure modelo do mesmo tipo e tema, primeiro em `meu_trabalho/meus_modelos/` (modelos do próprio juiz, prioritários) e depois em `sistema/modelos_do_projeto/`.
+2. Procure modelo do mesmo tipo e tema, primeiro em `meu_trabalho/meus_modelos/` (modelos do próprio juiz, prioritários) e depois em `sistema/sentencas_de_referencia/`.
 3. Se o juiz ainda não indicou a posição em cada questão, pergunte: "Qual a posição que deseja adotar em cada questão?" e aguarde.
 4. {DIRECAO}
 5. Leia `meu_trabalho/memoria/preferencias.txt` para o estilo da pessoa.

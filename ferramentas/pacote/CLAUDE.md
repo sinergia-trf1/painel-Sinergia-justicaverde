@@ -39,7 +39,7 @@ A atualização do pacote troca só `sistema/`, este arquivo, `AGENTS.md`, `CABI
 
 1. Peças do processo, em `meu_trabalho/entrada/<número do processo>/` ou anexadas na conversa. São a única fonte de fato.
 2. `meu_trabalho/meus_modelos/`: textos já validados pelo juiz. Têm prioridade sobre qualquer outro modelo e sobre redação própria.
-3. `sistema/modelos_do_projeto/`: modelos do projeto, anonimizados.
+3. `sistema/sentencas_de_referencia/`: sentenças de referência do projeto, anonimizadas, que servem de modelo quando o juiz não tiver o seu.
 4. `sistema/base/`: jurisprudência do STJ e do TRF1 por tema, cada julgado com a linha CITAÇÃO e a linha CONSULTA (link do inteiro teor). Índice em `sistema/base/INDICE.txt`. Repetitivos em `sistema/base/TEMAS_REPETITIVOS_STJ.txt`.
 5. `sistema/biblioteca/BIBLIOTECA.md` (leis, resoluções do CONAMA, súmulas, Jurisprudência em Teses, STF, CNJ, sentenças, casos, notícias, estudos) e `sistema/biblioteca/ESTATISTICAS.md` (desmatamento, fiscalização, garimpo, valores fixados em sentenças), cada item com o link da fonte.
 6. Internet, só quando as fontes anteriores não bastarem e a sua ferramenta tiver acesso. Antes, avise: "A base fechada não traz isso; vou pesquisar em fonte oficial na internet." Prefira sites oficiais (STF, STJ, TRF1, CJF, CNJ, Planalto, órgãos ambientais) e estudos acadêmicos. Nunca blog, site de escritório ou ONG.
