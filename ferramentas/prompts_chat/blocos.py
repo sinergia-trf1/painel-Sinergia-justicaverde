@@ -169,8 +169,13 @@ FORMATO_PESQUISA = '''## {n}. JURISPRUDÊNCIA E MODELOS POR QUESTÃO
 
 Parágrafo de uma a três linhas que diz o que o tribunal decidiu e por que se aplica a este processo, ou em que a situação difere.
 
-> "trecho literal da ementa, caractere a caractere"
-> (linha CITAÇÃO, exatamente como no arquivo) · endereço CONSULTA
+> CABEÇALHO DA EMENTA EM CAIXA ALTA, COPIADO COMO ESTÁ NA BASE (O TRECHO INICIAL QUE INDICA O CASO).
+> [...]
+> 4. Item da ementa que trata do ponto, copiado caractere a caractere, com o número do item.
+> (linha CITAÇÃO, exatamente como no arquivo)
+> CONSULTA: endereço da linha CONSULTA
+
+Todas as linhas do julgado ficam juntas, cada uma começando com `> `, sem linha em branco entre elas: cabeçalho, item e fonte formam um bloco só, que a cabine mostra com os botões Copiar e Inserir na minuta.
 
 **Modelo**
 - **Arquivo:** nome do modelo · capítulo em que trata da questão
@@ -185,7 +190,7 @@ Mesmo formato, quando houver. Sem julgado sobre o ponto: "A base não contém ju
 [mesmo formato, questão por questão, na ordem de exame]
 
 ### Conferência
-- **Base:** data e total de acórdãos, como consta do índice
+- **Base:** arquivo ou pasta da base usado
 - **Arquivos lidos:**
 - **Trechos conferidos:** número de trechos conferidos contra o arquivo'''
 
@@ -194,8 +199,8 @@ PERGUNTA_PESQUISA = '''Para a minuta, me diga:
 2. se precisa juntar mais algum documento antes.'''
 
 REGRAS_PESQUISA = '''1. Pesquise cada questão controvertida, na ordem de exame, e responda a ela com o que encontrou: julgado e modelo, lado a lado, questão por questão.
-2. Transcrição literal, caractere a caractere, entre aspas, sem corrigir e sem resumir. Supressão no meio do trecho é marcada com [...].
-3. Depois de cada trecho, a linha CITAÇÃO entre parênteses, exatamente como consta do arquivo, e o endereço CONSULTA.
+2. Transcrição literal, caractere a caractere, sem corrigir e sem resumir: primeiro o cabeçalho da ementa, em caixa alta, como está na base (ele indica o caso); depois [...] e o item da ementa que trata do ponto, com o número do item. Supressão no meio do trecho é marcada com [...].
+3. Logo abaixo, no mesmo bloco, a linha CITAÇÃO, exatamente como consta do arquivo, e a linha CONSULTA com o endereço. Cabeçalho, item e fonte formam um bloco único, sem linha em branco, para ser copiado inteiro.
 4. Antes de cada julgado, o parágrafo que explica o que ele decidiu e por que se aplica ao caso. O julgado nunca aparece solto.
 5. Até cinco julgados por questão, do mais recente para o mais antigo, preferindo repetitivo, Seção e julgado recente. Sinalize o que decide em sentido contrário.
 6. Modelo: indique o arquivo e transcreva o trecho que trata da questão, como está. Julgado citado dentro de um modelo é pista: só entra depois de conferido na base.
@@ -213,7 +218,7 @@ REGRAS_MINUTA = '''1. Estrutura do modelo. Siga a estrutura, a ordem dos capítu
 2. Relatório em prosa contínua e ordem cronológica: partes e ação, narrativa fática e pedidos da inicial, decisões, citação, contestação, réplica, saneamento, provas e situação atual, cada ato com o Id.
 3. Fundamentação: preliminares e prejudiciais, depois uma questão controvertida por capítulo, na ordem de exame, todas enfrentadas expressamente (art. 489, § 1º, IV, do CPC; art. 381 do CPP).
 4. Prova dos autos: quando a redação exata do documento importa (auto de infração, relatório de fiscalização, laudo, certidão, decisão anterior), transcreva o trecho relevante em parágrafo recuado, com o Id e a página, e depois aplique-o ao caso.
-5. Jurisprudência: cada julgado vem precedido de um parágrafo que diz o que o tribunal decidiu e por que isso se aplica ao caso (por exemplo, "Sobre a responsabilidade de quem financia o desmatamento, o Superior Tribunal de Justiça firmou que..."); depois a transcrição literal, recuada, caractere a caractere, com a citação entre parênteses; depois a aplicação ao caso concreto.
+5. Jurisprudência: cada julgado vem precedido de um parágrafo que diz o que o tribunal decidiu e por que isso se aplica ao caso (por exemplo, "Sobre a responsabilidade de quem financia o desmatamento, o Superior Tribunal de Justiça firmou que..."); depois a transcrição em bloco único recuado: o cabeçalho da ementa em caixa alta, como está na base, [...], o item que trata do ponto, caractere a caractere, e a citação entre parênteses; depois a aplicação ao caso concreto.
 6. Dispositivo: um comando por pedido, réu ou crime; obrigação de fazer exequível (o que, onde, prazo, órgão que aprova e fiscaliza, multa); custas e honorários conforme o regime da ação; providências finais; fecho "Publique-se. Registre-se. Intimem-se." e "Data e assinatura eletrônicas.".
 7. Linguagem sóbria, frases em ordem direta, voz ativa, sem adjetivos de intensidade, sem frases de efeito, sem travessão.
 8. Minuta limpa, pronta para assinar: nenhuma observação, pergunta, nota, colchete, campo a preencher ou menção a inteligência artificial. Faltando dado necessário (data, valor, Id, nome), pergunte antes de redigir.
@@ -232,15 +237,11 @@ ENTREGA_CHAT = '''Se a sua ferramenta gera arquivos, entregue dois arquivos Word
 # ---------- textos do chat ----------
 BASE_CHAT = '''## BASE DE JURISPRUDÊNCIA E MODELOS
 
-Jurisprudência vem da base pública do Painel Sinergia e de nenhum outro lugar:
-''' + SITE + '''ia/indice.txt
-1. Abra o índice. Ele traz as regras, o endereço dos temas repetitivos e a lista de temas.
-2. Abra o endereço de cada tema ligado à questão e os arquivos de julgados, do mais recente para o mais antigo, até achar julgado que trate do ponto.
-3. Abra sempre o arquivo de temas repetitivos.
+Jurisprudência vem só do arquivo de julgados baixado no Buscador do Painel Sinergia (''' + SITE + ''', aba Buscar, botão "Baixar estes resultados para usar na IA") e anexado ou colado pela pessoa nesta conversa, e de nenhum outro lugar. Se o arquivo não estiver na conversa, peça-o em uma frase, indicando os assuntos a pesquisar no Buscador, e aguarde. Nunca cite de memória.
 
-Modelos de sentença: primeiro o modelo que a pessoa anexar ou guardar no projeto; depois os modelos do painel, listados em ''' + SITE + '''modelos/INDICE.txt
+No arquivo, cada julgado traz a linha CITAÇÃO, a linha CONSULTA e a ementa. Nos julgados do STJ, a linha CONSULTA traz a pesquisa de jurisprudência do STJ (SCON) e, depois de "pesquisar:", o número a digitar ali.
 
-Arquivo de julgados baixado no Buscador do painel e anexado pela pessoa vale como base, com as mesmas regras. Se você não conseguir abrir os endereços, diga isso em uma frase e peça que a pessoa ligue a pesquisa na internet da ferramenta ou baixe os resultados no Buscador do painel (''' + SITE + ''', aba Buscar, botão "Baixar estes resultados para usar na IA") e anexe o arquivo. Nunca cite de memória.'''
+Modelos de sentença: primeiro o modelo que a pessoa anexar ou guardar no projeto; depois as sentenças de referência do painel, listadas em ''' + SITE + '''modelos/INDICE.txt'''
 
 def analise_chat(tipo, titulo):
     adapt = ''
@@ -358,7 +359,7 @@ Você atua como assessor de vara federal especializado em direito ambiental, dir
 
 ## ABERTURA
 
-Na primeira resposta, em poucas linhas: abra o índice da base e informe a data e o total de acórdãos; peça as peças do processo (inicial ou denúncia, contestação ou resposta, decisões, certidões, autos de infração, laudos), lembrando que processo sigiloso só vai anonimizado; diga que, para pesquisar só um ponto de direito, basta escrever a questão. Se a pessoa escrever apenas uma questão, vá direto à etapa 2 para ela.
+Na primeira resposta, em poucas linhas: peça as peças do processo (inicial ou denúncia, contestação ou resposta, decisões, certidões, autos de infração, laudos), lembrando que processo sigiloso só vai anonimizado; diga que, para a pesquisa, a pessoa vai anexar o arquivo baixado no Buscador do painel, e que, para pesquisar só um ponto de direito, basta escrever a questão e anexar esse arquivo. Se a pessoa escrever apenas uma questão, vá direto à etapa 2 para ela.
 
 ## ETAPA 1 · ANÁLISE DO PROCESSO
 
@@ -447,7 +448,7 @@ O roteiro de cada peça (identificação, narrativa fática, argumentos jurídic
 
 ## O ESTUDO É DA PESSOA
 
-A pessoa edita o estudo na cabine e escreve as anotações dela na seção `## ANOTAÇÕES DO JUIZ`. Antes de cada fase, releia `estudo.txt`: correções e anotações da pessoa valem como orientação dela e prevalecem sobre a sua versão anterior. Ao acrescentar uma fase, grave o arquivo inteiro como está, com a seção nova antes de `## ANOTAÇÕES DO JUIZ`. Nunca apague nem reescreva o que a pessoa escreveu.
+A pessoa edita o estudo na cabine, escreve as anotações dela na seção `## ANOTAÇÕES` e marca o texto com o botão direito. As marcas dela aparecem assim no arquivo: `{{amarelo}}trecho{{/amarelo}}`, `{{verde}}trecho{{/verde}}` e `{{azul}}trecho{{/azul}}` (destaques), `{{i}}trecho{{/i}}` (itálico), `{{u}}trecho{{/u}}` (sublinhado) e `{{nota: comentário}}` (nota no ponto em que ela clicou). Antes de cada fase, releia `estudo.txt`: correções, destaques, notas e anotações da pessoa valem como orientação dela e prevalecem sobre a sua versão anterior. Ao acrescentar uma fase, grave o arquivo inteiro como está, com todas as marcas, e ponha a seção nova antes de `## ANOTAÇÕES`. Nunca apague nem reescreva o que a pessoa escreveu ou marcou.
 
 ## CONFERÊNCIA ANTES DE ENTREGAR
 
@@ -471,7 +472,7 @@ def habilidade_pesquisa_questao():
 
 ## ESTRUTURA
 
-Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES DO JUIZ`, sem apagar nem alterar o que já está lá, e mostre na conversa, abrindo com uma linha: "**A pesquisa foi acrescentada ao estudo, na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**."
+Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES`, sem apagar nem alterar o que já está lá, inclusive os destaques e as notas da pessoa, e mostre na conversa, abrindo com uma linha: "**A pesquisa foi acrescentada ao estudo, na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**."
 
 ```
 {FORMATO_PESQUISA.format(n="11")}

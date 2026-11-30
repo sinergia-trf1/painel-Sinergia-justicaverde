@@ -77,7 +77,7 @@ for org, nome in NOME_STJ.items():
         reg = r.get('numeroRegistro') or ''
         acs.append({'t': 'STJ', 'i': str(r.get('id') or ''), 'c': c, 'n': fnum(n), 'r': reg, 'o': nome, 'm': 'Min. ' + rel, 'd': d if fdata(d) else '', 'p': pub,
                     'e': e, 'ramo': ramo, 'h': temas_de(ne, ramo), 'cit': cit,
-                    'link': ('https://processo.stj.jus.br/processo/pesquisa/?num_registro=' + reg) if reg else ''})
+                    'link': 'https://scon.stj.jus.br/SCON/ · pesquisar: ' + re.split(r'\s+(?:no|nos|na|nas)\s+', c)[-1].strip() + ' ' + re.sub(r'\D', '', n)})
 # TRF1
 p = os.path.join(REC, 'TRF1_acordaos.jsonl'); vistos = set()
 if os.path.exists(p):

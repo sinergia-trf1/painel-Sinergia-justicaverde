@@ -5,8 +5,8 @@
 ## REGRAS
 
 1. Pesquise cada questão controvertida, na ordem de exame, e responda a ela com o que encontrou: julgado e modelo, lado a lado, questão por questão.
-2. Transcrição literal, caractere a caractere, entre aspas, sem corrigir e sem resumir. Supressão no meio do trecho é marcada com [...].
-3. Depois de cada trecho, a linha CITAÇÃO entre parênteses, exatamente como consta do arquivo, e o endereço CONSULTA.
+2. Transcrição literal, caractere a caractere, sem corrigir e sem resumir: primeiro o cabeçalho da ementa, em caixa alta, como está na base (ele indica o caso); depois [...] e o item da ementa que trata do ponto, com o número do item. Supressão no meio do trecho é marcada com [...].
+3. Logo abaixo, no mesmo bloco, a linha CITAÇÃO, exatamente como consta do arquivo, e a linha CONSULTA com o endereço. Cabeçalho, item e fonte formam um bloco único, sem linha em branco, para ser copiado inteiro.
 4. Antes de cada julgado, o parágrafo que explica o que ele decidiu e por que se aplica ao caso. O julgado nunca aparece solto.
 5. Até cinco julgados por questão, do mais recente para o mais antigo, preferindo repetitivo, Seção e julgado recente. Sinalize o que decide em sentido contrário.
 6. Modelo: indique o arquivo e transcreva o trecho que trata da questão, como está. Julgado citado dentro de um modelo é pista: só entra depois de conferido na base.
@@ -31,7 +31,7 @@ A organização visual faz parte da qualidade do trabalho. Siga estas marcas, qu
 
 ## ESTRUTURA
 
-Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES DO JUIZ`, sem apagar nem alterar o que já está lá, e mostre na conversa, abrindo com uma linha: "**A pesquisa foi acrescentada ao estudo, na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**."
+Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES`, sem apagar nem alterar o que já está lá, inclusive os destaques e as notas da pessoa, e mostre na conversa, abrindo com uma linha: "**A pesquisa foi acrescentada ao estudo, na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**."
 
 ```
 ## 11. JURISPRUDÊNCIA E MODELOS POR QUESTÃO
@@ -42,8 +42,13 @@ Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e iss
 
 Parágrafo de uma a três linhas que diz o que o tribunal decidiu e por que se aplica a este processo, ou em que a situação difere.
 
-> "trecho literal da ementa, caractere a caractere"
-> (linha CITAÇÃO, exatamente como no arquivo) · endereço CONSULTA
+> CABEÇALHO DA EMENTA EM CAIXA ALTA, COPIADO COMO ESTÁ NA BASE (O TRECHO INICIAL QUE INDICA O CASO).
+> [...]
+> 4. Item da ementa que trata do ponto, copiado caractere a caractere, com o número do item.
+> (linha CITAÇÃO, exatamente como no arquivo)
+> CONSULTA: endereço da linha CONSULTA
+
+Todas as linhas do julgado ficam juntas, cada uma começando com `> `, sem linha em branco entre elas: cabeçalho, item e fonte formam um bloco só, que a cabine mostra com os botões Copiar e Inserir na minuta.
 
 **Modelo**
 - **Arquivo:** nome do modelo · capítulo em que trata da questão
@@ -58,7 +63,7 @@ Mesmo formato, quando houver. Sem julgado sobre o ponto: "A base não contém ju
 [mesmo formato, questão por questão, na ordem de exame]
 
 ### Conferência
-- **Base:** data e total de acórdãos, como consta do índice
+- **Base:** arquivo ou pasta da base usado
 - **Arquivos lidos:**
 - **Trechos conferidos:** número de trechos conferidos contra o arquivo
 ```

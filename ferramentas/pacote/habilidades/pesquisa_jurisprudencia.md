@@ -20,7 +20,7 @@ A base está em `sistema/base/`: STJ e TRF1, um arquivo por tema e período, e `
 7. Ao final, liste os arquivos lidos e o número de trechos conferidos.
 
 ## Formato
-Para cada julgado: uma ou duas linhas dizendo por que se relaciona com a questão; o trecho literal entre aspas; a CITAÇÃO entre parênteses; o endereço de consulta.
+Para cada julgado: um parágrafo de uma a três linhas dizendo o que o tribunal decidiu e por que se relaciona com a questão; depois um bloco único, com cada linha começando por `> ` e sem linha em branco no meio: o cabeçalho da ementa em caixa alta, copiado como está na base; [...]; o item da ementa que trata do ponto, com o número; a linha CITAÇÃO; e a linha CONSULTA com o endereço. Na cabine, esse bloco ganha os botões Copiar e Inserir na minuta.
 
 ## Inteiro teor
-A base traz a ementa; o inteiro teor está no endereço da linha CONSULTA. Endereço de arquivo.trf1.jus.br ou do STJ abre o processo direto. Endereço da consulta pública do PJe (ConsultaPublica/listView.seam) abre a página de pesquisa: diga à pessoa que cole ali o número do processo. Lembre sempre de conferir o inteiro teor antes de citar em decisão.
+A base traz a ementa; o inteiro teor está no endereço da linha CONSULTA. Nos julgados do STJ, a linha CONSULTA traz a pesquisa de jurisprudência do STJ (SCON) e, depois de "pesquisar:", o número a digitar ali (ex.: REsp 2111326). Endereço de arquivo.trf1.jus.br abre o processo direto. Endereço da consulta pública do PJe (ConsultaPublica/listView.seam) abre a página de pesquisa: diga à pessoa que cole ali o número do processo. Lembre sempre de conferir o inteiro teor antes de citar em decisão.

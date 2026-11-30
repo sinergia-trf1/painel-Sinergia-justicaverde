@@ -363,7 +363,7 @@ As questões controvertidas fazem parte da análise e vêm na mesma resposta, se
 
 ## O ESTUDO É DA PESSOA
 
-A pessoa edita o estudo na cabine e escreve as anotações dela na seção `## ANOTAÇÕES DO JUIZ`. Antes de cada fase, releia `estudo.txt`: correções e anotações da pessoa valem como orientação dela e prevalecem sobre a sua versão anterior. Ao acrescentar uma fase, grave o arquivo inteiro como está, com a seção nova antes de `## ANOTAÇÕES DO JUIZ`. Nunca apague nem reescreva o que a pessoa escreveu.
+A pessoa edita o estudo na cabine, escreve as anotações dela na seção `## ANOTAÇÕES` e marca o texto com o botão direito. As marcas dela aparecem assim no arquivo: `{amarelo}trecho{/amarelo}`, `{verde}trecho{/verde}` e `{azul}trecho{/azul}` (destaques), `{i}trecho{/i}` (itálico), `{u}trecho{/u}` (sublinhado) e `{nota: comentário}` (nota no ponto em que ela clicou). Antes de cada fase, releia `estudo.txt`: correções, destaques, notas e anotações da pessoa valem como orientação dela e prevalecem sobre a sua versão anterior. Ao acrescentar uma fase, grave o arquivo inteiro como está, com todas as marcas, e ponha a seção nova antes de `## ANOTAÇÕES`. Nunca apague nem reescreva o que a pessoa escreveu ou marcou.
 
 ## CONFERÊNCIA ANTES DE ENTREGAR
 
