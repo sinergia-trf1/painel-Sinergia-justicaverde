@@ -3,12 +3,8 @@
 ## Antes de escrever
 1. Leia o que já foi produzido para o processo em `meu_trabalho/saida/<número do processo>/` (`estudo.txt`, com a análise, as questões, a pesquisa e as anotações do juiz, que orientam a minuta) e as peças da entrada. Se a análise e a pesquisa ainda não existirem, faça essas fases antes.
 2. Procure modelo do mesmo tipo e tema, primeiro em `meu_trabalho/meus_modelos/` (modelos do próprio juiz, prioritários) e depois em `sistema/sentencas_de_referencia/`.
-3. Se o juiz ainda não indicou a posição em cada questão, pergunte: "Qual a posição que deseja adotar em cada questão?" e aguarde.
-4. Com a posição do juiz em cada questão, pergunte numa única mensagem, apenas o que ainda não estiver respondido:
-1. "Quer acrescentar algum fundamento, trecho de documento ou julgado?"
-2. "Sigo a estrutura do modelo [nome do modelo encontrado] ou prefere anexar o seu?"
-3. Na ação civil pública, o critério e o valor da indenização e o prazo da recuperação, se ainda não indicados. Na ação penal, as balizas da pena, se ainda não indicadas.
-Com a resposta, redija a minuta inteira, sem outra parada.
+3. Se o juiz ainda não indicou a posição em cada questão, pergunte como ele prefere dar a posição, conforme `pesquisa_por_questao.md`, e conduza a direção como lá descrito. Grave o quadro da decisão no fim de `estudo.txt`, antes de `## ANOTAÇÕES`, na seção `## 12. DIREÇÃO DA SENTENÇA`, uma linha por questão, atualizando a cada resposta, para a pessoa acompanhar na cabine.
+4. Com o quadro completo, pergunte o fundamento a acrescentar e o modelo, como lá descrito, e redija.
 5. Leia `meu_trabalho/memoria/preferencias.txt` para o estilo da pessoa.
 
 ## Regras

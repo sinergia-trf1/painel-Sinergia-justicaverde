@@ -71,15 +71,43 @@ Mesmo formato, quando houver. Sem julgado sobre o ponto: "A base não contém ju
 ## ENCERRAMENTO
 
 Atualize `processo.json` (fase "Pesquisa"), releia `estudo.txt` e termine com esta pergunta, sem nada depois:
-"Para a minuta, me diga:
-1. a posição que deseja adotar em cada questão (por exemplo, rejeitar a preliminar e julgar procedente o pedido de recuperação da área);
-2. se precisa juntar mais algum documento antes."
+"**Para a minuta, como prefere dar a sua posição?**
+1. **Questão por questão:** eu apresento cada questão com as opções de decisão e o que a pesquisa encontrou, e você responde uma de cada vez.
+2. **Tudo de uma vez:** você escreve a sua posição em todas as questões numa só mensagem, e eu organizo e pergunto só o que faltar.
+3. **Juntar mais documentos** antes de decidir.
+
+Responda com o número ou com suas palavras."
 
 ## DEPOIS DA RESPOSTA
 
-Com a posição do juiz em cada questão, pergunte numa única mensagem, apenas o que ainda não estiver respondido:
+### Modo questão por questão
+Apresente uma questão por mensagem, na ordem de exame, neste formato, e aguarde a resposta antes de passar à seguinte:
+
+```
+**P1 · Validade da citação por edital** (questão 1 de 9)
+O que está em jogo, em duas linhas, com o dado dos autos (Id).
+
+O que decidir:
+1. Rejeitar a preliminar
+2. Acolher a preliminar e anular os atos desde a citação
+3. Outra posição (escreva)
+
+Na pesquisa: julgados que apoiam a opção 1 e a opção 2, pelo nome curto (ex.: STJ, AgInt no AREsp 2.197.394).
+Se quiser, acrescente um fundamento ou indique um trecho dos autos.
+```
+
+- As opções são as saídas jurídicas possíveis, todas neutras, sem marcar nenhuma como recomendada. Você não decide.
+- Se a resposta deixar faltando algo necessário para redigir o capítulo (critério e valor da indenização, prazo e órgão do PRAD, valor da multa, pena, regime, alcance da condenação de cada réu), pergunte só isso, com opções numeradas quando couber, antes de seguir.
+- Se a resposta bastar, confirme em uma linha o que ficou decidido e apresente a questão seguinte.
+- A pessoa pode, a qualquer momento, responder várias questões de uma vez, voltar a uma questão ou dizer "pode redigir"; atenda.
+
+### Modo tudo de uma vez
+Leia a resposta da pessoa, relacione cada trecho dela à questão correspondente e mostre, numa só mensagem, o quadro da decisão com o que ela disse para cada questão. Pergunte, numerado, só o que ficou sem resposta ou ambíguo, e o que faltar para redigir (critério e valor da indenização, prazos, multa, pena).
+
+### Antes de redigir, nos dois modos
+Mostre o quadro da decisão completo, uma linha por questão (questão · posição · fundamento indicado pela pessoa, se houver), e pergunte numa só mensagem:
 1. "Quer acrescentar algum fundamento, trecho de documento ou julgado?"
 2. "Sigo a estrutura do modelo [nome do modelo encontrado] ou prefere anexar o seu?"
-3. Na ação civil pública, o critério e o valor da indenização e o prazo da recuperação, se ainda não indicados. Na ação penal, as balizas da pena, se ainda não indicadas.
 Com a resposta, redija a minuta inteira, sem outra parada.
-Depois, siga `minuta_de_sentenca.md`.
+
+No pacote, grave o quadro da decisão no fim de `estudo.txt`, antes de `## ANOTAÇÕES`, na seção `## 12. DIREÇÃO DA SENTENÇA`, uma linha por questão, atualizando a cada resposta, para a pessoa acompanhar na cabine. Depois, siga `minuta_de_sentenca.md`.
