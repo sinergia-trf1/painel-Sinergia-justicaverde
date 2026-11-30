@@ -1,9 +1,19 @@
 {
- "versao": "0.9",
+ "versao": "0.10",
  "data": "30/11/2026",
  "pacote": "baixar/pacote-justica-verde-ia.zip",
  "atualizacao": "baixar/atualizacao-pacote-justica-verde.zip",
  "novidades": [
+  {
+   "v": "0.10",
+   "data": "30/11/2026",
+   "itens": [
+    "Ficha de dados do processo: a IA preenche, na análise e na minuta, os dados de identificação, resultado, matéria e território, condenação, prova e tempo. A ficha fica na aba Dados da cabine, editável, com a origem de cada dado.",
+    "Resumo no alto da lista de processos: concluídas, em redação, área, valores e tipos de caso.",
+    "Botão Exportar dados: gera um arquivo com as fichas dos processos, para entregar à coordenação do projeto.",
+    "No site, página Evolução do projeto, em construção, que mostrará só os números agregados."
+   ]
+  },
   {
    "v": "0.9",
    "data": "30/11/2026",

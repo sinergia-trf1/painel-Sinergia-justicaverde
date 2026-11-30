@@ -5,6 +5,9 @@ A cabine (`ABRIR - Cabine de minutas e estudos.html`, na raiz da pasta) lê a pa
 ## Pasta do processo
 `meu_trabalho/saida/<número do processo>/`, com o número no formato do CNJ (ex.: 1001200-76.2023.4.01.3905). Crie a pasta se não existir.
 
+## dados.json
+Ficha de dados do processo, que a cabine mostra na aba Dados, soma no resumo da lista e exporta para a coordenação do projeto. Formato e regras em `ficha_de_dados.md`. Grave na análise e complete ao gravar a minuta. Preserve o que a pessoa corrigiu.
+
 ## processo.json
 JSON válido, codificação UTF-8:
 ```
