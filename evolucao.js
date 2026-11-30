@@ -1,0 +1,31 @@
+/* Justiça Verde · consolidação e desenho dos números do projeto. Usado pela página Evolução do projeto e pela página da coordenação. */
+(function(){
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=v=>{if(typeof v==='number')return v;if(v===''||v==null)return 0;const x=String(v).replace(/[^\d,.-]/g,'');const y=x.includes(',')?x.replace(/\./g,'').replace(',','.'):x;const n=parseFloat(y);return isNaN(n)?0:n;};
+const fmt=(n,d)=>Number(n||0).toLocaleString('pt-BR',{maximumFractionDigits:d==null?0:d});
+const iso=d=>{const m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(String(d||'').trim());return m?m[3]+'-'+m[2]+'-'+m[1]:'';};
+const sim=v=>v==='sim'||v===true;
+function concluido(r){const d=r.dados||{};return !!(d.data_assinatura||/^Conclu/i.test(r.situacao_na_cabine||''));}
+function agrega(regs){const A={gerado_em:new Date().toISOString(),processos:regs.length,sentencas:0,decisoes_e_despachos:0,resultado:{},tipo_caso:{},bioma:{},uf:{},area_ha:0,indenizacao:0,dano_moral_coletivo:0,prad:0,pericia:0,inversao_onus:0,satelite:{},precedentes:{},meta2:0,meta6:0,por_dia:{},idade_media_anos:null};
+ const inc=(o,k)=>{if(k)o[k]=(o[k]||0)+1;};let somaId=0,nId=0;
+ regs.forEach(r=>{const d=r.dados||{};const ok=concluido(r);const sent=!d.ato||d.ato==='Sentença';
+  if(ok&&sent)A.sentencas++;if(ok&&!sent)A.decisoes_e_despachos++;if(!ok)return;
+  inc(A.resultado,d.resultado);inc(A.tipo_caso,d.tipo_caso);inc(A.bioma,d.bioma);inc(A.uf,d.uf);
+  A.area_ha+=num(d.area_ha);A.indenizacao+=num(d.indenizacao);A.dano_moral_coletivo+=num(d.dano_moral_coletivo);
+  if(sim(d.prad))A.prad++;if(sim(d.pericia))A.pericia++;if(sim(d.inversao_onus))A.inversao_onus++;if(sim(d.meta2))A.meta2++;if(sim(d.meta6))A.meta6++;
+  (Array.isArray(d.satelite)?d.satelite:[]).forEach(x=>inc(A.satelite,x));(Array.isArray(d.precedentes)?d.precedentes:[]).forEach(x=>inc(A.precedentes,x));
+  const dia=iso(d.data_assinatura)||(r.concluida_em||'').slice(0,10);if(dia&&sent)A.por_dia[dia]=(A.por_dia[dia]||0)+1;
+  const di=iso(d.data_distribuicao);if(di&&dia){const a=(new Date(dia)-new Date(di))/31557600000;if(a>=0){somaId+=a;nId++;}}});
+ A.area_ha=Math.round(A.area_ha*10000)/10000;if(nId)A.idade_media_anos=Math.round(somaId/nId*10)/10;return A;}
+function barras(t,o){const L=Object.entries(o||{}).sort((a,b)=>b[1]-a[1]);if(!L.length)return '';const mx=L[0][1];
+ return '<div class="jve-c"><b>'+esc(t)+'</b>'+L.map(([k,v])=>'<div class="jve-l"><span>'+esc(k)+'</span><i><em style="width:'+Math.max(4,Math.round(v/mx*100))+'%"></em></i><strong>'+fmt(v)+'</strong></div>').join('')+'</div>';}
+function linha(pd){const D=Object.keys(pd||{}).sort();if(D.length<2)return '';let ac=0;const P=D.map(d=>[d,ac+=pd[d]]);const W=640,H=180,m=28;const x=i=>m+i*(W-2*m)/(P.length-1),y=v=>H-m-(v/ac)*(H-2*m);
+ const br=d=>d.slice(8)+'/'+d.slice(5,7);
+ return '<div class="jve-c jve-w"><b>Sentenças acumuladas por dia</b><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Sentenças acumuladas por dia"><line x1="'+m+'" y1="'+(H-m)+'" x2="'+(W-m)+'" y2="'+(H-m)+'" stroke="currentColor" opacity=".25"/><polyline fill="none" stroke="#2FA98F" stroke-width="2.5" stroke-linejoin="round" points="'+P.map((p,i)=>x(i).toFixed(1)+','+y(p[1]).toFixed(1)).join(' ')+'"/>'+P.map((p,i)=>'<circle cx="'+x(i).toFixed(1)+'" cy="'+y(p[1]).toFixed(1)+'" r="3" fill="#2FA98F"><title>'+br(p[0])+': '+p[1]+'</title></circle>').join('')+'<text x="'+m+'" y="'+(H-8)+'" font-size="11" fill="currentColor" opacity=".7">'+br(D[0])+'</text><text x="'+(W-m)+'" y="'+(H-8)+'" font-size="11" text-anchor="end" fill="currentColor" opacity=".7">'+br(D[D.length-1])+'</text><text x="'+(W-m)+'" y="'+(y(ac)-8).toFixed(1)+'" font-size="12" font-weight="700" text-anchor="end" fill="currentColor">'+fmt(ac)+'</text></svg></div>';}
+function desenha(A,el){if(!document.getElementById('jve-css')){const st=document.createElement('style');st.id='jve-css';st.textContent='.jve-t{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:0 0 12px}.jve-t div{background:var(--card,#fff);border:1px solid var(--line,#e3e8ef);border-radius:14px;padding:12px 14px}.jve-t small{display:block;font:700 10.5px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute,#667)}.jve-t b{font-size:19px;white-space:nowrap;color:var(--ink,#0f2147)}.jve-t span{display:block;font-size:12px;color:var(--mute,#667)}.jve-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}.jve-c{background:var(--card,#fff);border:1px solid var(--line,#e3e8ef);border-radius:14px;padding:14px 16px}.jve-c>b{display:block;margin:0 0 8px;color:var(--ink,#0f2147)}.jve-w{grid-column:1/-1}.jve-w svg{width:100%;height:auto;color:var(--ink,#0f2147)}.jve-l{display:grid;grid-template-columns:minmax(90px,40%) 1fr auto;gap:8px;align-items:center;font-size:13.5px;margin:0 0 5px}.jve-l i{display:block;height:8px;border-radius:8px;background:var(--line,#e3e8ef);overflow:hidden}.jve-l em{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#7ED957,#2FA98F,#1E6FD9)}';document.head.appendChild(st);}
+ const t=(r,v,s)=>'<div><small>'+r+'</small><b>'+v+'</b>'+(s?'<span>'+s+'</span>':'')+'</div>';
+ const prova={};if(A.pericia)prova['Perícia']=A.pericia;if(A.inversao_onus)prova['Inversão do ônus da prova']=A.inversao_onus;if(A.prad)prova['Obrigação de fazer com PRAD']=A.prad;
+ const metas={};if(A.meta2)metas['Meta 2']=A.meta2;if(A.meta6)metas['Meta 6']=A.meta6;
+ el.innerHTML='<div class="jve-t">'+t('Sentenças',fmt(A.sentencas),'decisões e despachos: '+fmt(A.decisoes_e_despachos))+t('Área',fmt(A.area_ha,2),'hectares')+t('Indenização','R$ '+fmt(A.indenizacao),'')+t('Dano moral coletivo','R$ '+fmt(A.dano_moral_coletivo),'')+(A.idade_media_anos!=null?t('Idade média',fmt(A.idade_media_anos,1),'anos, da distribuição à assinatura'):'')+'</div><div class="jve-g">'+linha(A.por_dia)+barras('Resultado',A.resultado)+barras('Tipo de caso',A.tipo_caso)+barras('Bioma',A.bioma)+barras('Unidade da Federação',A.uf)+barras('Imagem de satélite',A.satelite)+barras('Prova e obrigações',prova)+barras('Precedentes citados',A.precedentes)+barras('Metas do CNJ',metas)+'</div>';}
+window.JVE={agrega,desenha,concluido,num,fmt,esc,iso};
+})();

@@ -306,8 +306,8 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="evolucao">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <h1>Evolução do projeto</h1>
-  <p style="margin:-4px 0 12px"><span class="obra">Em construção</span></p>
-  <div class="card"><p style="margin-top:0">Esta página vai mostrar os números agregados do Justiça Verde, consolidados pela coordenação do projeto a partir das fichas de dados dos processos julgados. Nenhum dado individual de processo, parte, juiz ou equipe é publicado aqui.</p>
+  <p style="margin:-4px 0 12px" id="evo-obra"><span class="obra">Em construção</span></p>
+  <div class="card" id="evo-intro"><p style="margin-top:0">Esta página vai mostrar os números agregados do Justiça Verde, consolidados pela coordenação do projeto a partir das fichas de dados dos processos julgados. Nenhum dado individual de processo, parte, juiz ou equipe é publicado aqui.</p>
   <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-top:12px">
    <div class="card" style="margin:0"><b>Produção</b><p class="dica" style="margin:6px 0 0">Sentenças assinadas, evolução diária e acumulada; decisões e despachos contados à parte.</p></div>
    <div class="card" style="margin:0"><b>Resultado</b><p class="dica" style="margin:6px 0 0">Procedência, improcedência, extinção sem mérito, acordos e prescrição.</p></div>
@@ -316,7 +316,8 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
    <div class="card" style="margin:0"><b>Prova e fundamentos</b><p class="dica" style="margin:6px 0 0">Imagem de satélite, perícia, inversão do ônus da prova e precedentes citados.</p></div>
    <div class="card" style="margin:0"><b>Tempo</b><p class="dica" style="margin:6px 0 0">Idade dos processos e contagem para as Metas 2 e 6 do CNJ.</p></div>
   </div></div>
-  <div class="card aviso"><b>Quem usa o pacote do Assessor com IA</b> já acompanha os próprios números na cabine, no botão Dados da lista de processos, e entrega os dados à coordenação com o botão Exportar dados.</div>
+  <div id="evo-painel" style="display:none;margin:14px 0"><p class="dica" id="evo-data"></p><div id="evo-corpo"></div></div>
+  <div class="card aviso"><b>Quem usa o pacote do Assessor com IA</b> já acompanha os próprios números na cabine, no botão Dados da lista de processos, e entrega tudo à coordenação com o botão Exportar para a coordenação.</div>
 </section>
 
 <section class="page" id="sobre">
@@ -542,6 +543,13 @@ if(location.hash&&document.getElementById(location.hash.slice(1)))ir(location.ha
  const nl=document.getElementById('nov-lista');if(nl)nl.innerHTML=(v.novidades||[]).map(n=>'<h3>Versão '+e(n.v)+(n.data?' · '+e(n.data):'')+'</h3><ul>'+(n.itens||[]).map(t=>'<li>'+e(t)+'</li>').join('')+'</ul>').join('');
  document.addEventListener('click',ev=>{const a=ev.target.closest('[data-nov]');if(a){ev.preventDefault();document.querySelector('[data-ir="sobre"]').click();setTimeout(()=>{const h=document.getElementById('novidades');if(h)h.scrollIntoView({behavior:'smooth'});},60);}});
 }).catch(()=>{});})();
+</script>
+<script src="evolucao.js"></script>
+<script>
+fetch('evolucao.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(A=>{if(!A||!(A.sentencas+A.decisoes_e_despachos))return;
+ document.getElementById('evo-obra').style.display='none';document.getElementById('evo-intro').style.display='none';document.getElementById('evo-painel').style.display='';
+ const d=new Date(A.gerado_em);document.getElementById('evo-data').textContent='Números agregados do projeto, consolidados pela coordenação em '+d.toLocaleDateString('pt-BR')+'. Nenhum dado individual de processo, parte, juiz ou equipe é publicado aqui.';
+ JVE.desenha(A,document.getElementById('evo-corpo'));}).catch(()=>{});
 </script>
 </body>
 </html>

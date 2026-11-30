@@ -1,9 +1,17 @@
 {
- "versao": "0.11",
+ "versao": "0.12",
  "data": "30/11/2026",
  "pacote": "baixar/pacote-justica-verde-ia.zip",
  "atualizacao": "baixar/atualizacao-pacote-justica-verde.zip",
  "novidades": [
+  {
+   "v": "0.12",
+   "data": "30/11/2026",
+   "itens": [
+    "Exportar para a coordenação: um arquivo só, com a ficha de dados de todos os processos e, numa pasta por processo, a ficha, o estudo, a minuta e o checklist, mais as instruções de consolidação para a coordenação.",
+    "A página Evolução do projeto passa a mostrar os números assim que a coordenação publicar o consolidado."
+   ]
+  },
   {
    "v": "0.11",
    "data": "30/11/2026",
