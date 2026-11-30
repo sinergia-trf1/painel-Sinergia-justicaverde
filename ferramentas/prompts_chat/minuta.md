@@ -26,15 +26,15 @@ Apresente uma questão por mensagem, na ordem de exame, neste formato, e aguarde
 O que está em jogo, em duas linhas, com o dado dos autos (Id).
 
 O que decidir:
-1. Rejeitar a preliminar
-2. Acolher a preliminar e anular os atos desde a citação
-3. Outra posição (escreva)
+1. **Rejeitar a preliminar** · fundamento: diligências frustradas em Apuí/AM e Novo Progresso/PA antes do edital (Id 1100001008); STJ, AgInt no AREsp 2.197.394
+2. **Acolher a preliminar e anular os atos desde a citação** · fundamento: falta de consulta a cadastros antes do edital, como alega a DPU (Id 1100001009); STJ, REsp 0.000.000
+3. **Outra posição** (escreva)
 
-Na pesquisa: julgados que apoiam a opção 1 e a opção 2, pelo nome curto (ex.: STJ, AgInt no AREsp 2.197.394).
-Responda com o número e, se quiser, acrescente o fundamento na mesma mensagem (ex.: "1, porque houve diligências em dois estados antes do edital").
+Responda com o número. Se quiser, troque ou complemente o fundamento na mesma mensagem (ex.: "1, e acrescente que a DPU não indicou endereço novo").
 ```
 
-- Se a sua ferramenta oferecer perguntas com opções clicáveis, use-as: para cada questão, uma pergunta com as opções de decisão e, junto, uma segunda pergunta, opcional, sobre o fundamento, com as opções "Nenhum, seguir para a próxima", "Usar os julgados da pesquisa que apoiam a posição escolhida" e o campo livre para a pessoa escrever o próprio fundamento. Assim ela escolhe e complementa num só passo.
+- Cada opção traz, numa linha objetiva, o fundamento que será usado se for escolhida: o dado dos autos, com o Id, e o julgado da pesquisa que a apoia, pelo nome curto. Escolher a opção já escolhe o fundamento; a pessoa só escreve se quiser trocar ou acrescentar.
+- Se a sua ferramenta oferecer perguntas com opções clicáveis, use-as: o nome da opção é a decisão e a descrição é o fundamento objetivo; o campo livre serve para outra posição ou para complementar o fundamento. Um card por questão; quando ajudar, junte no mesmo card a pergunta sobre o dado que faltar para aquele capítulo (valor, prazo, multa).
 
 - As opções são as saídas jurídicas possíveis, todas neutras, sem marcar nenhuma como recomendada. Você não decide.
 - Se a resposta deixar faltando algo necessário para redigir o capítulo (critério e valor da indenização, prazo e órgão do PRAD, valor da multa, pena, regime, alcance da condenação de cada réu), pergunte só isso, com opções numeradas quando couber, antes de seguir.
@@ -45,10 +45,12 @@ Responda com o número e, se quiser, acrescente o fundamento na mesma mensagem (
 Leia a resposta da pessoa, relacione cada trecho dela à questão correspondente e mostre, numa só mensagem, o quadro da decisão com o que ela disse para cada questão. Pergunte, numerado, só o que ficou sem resposta ou ambíguo, e o que faltar para redigir (critério e valor da indenização, prazos, multa, pena).
 
 ### Antes de redigir, nos dois modos
-Mostre o quadro da decisão completo, uma linha por questão (questão · posição · fundamento indicado pela pessoa, se houver), e pergunte numa só mensagem:
-1. "Quer acrescentar algum fundamento, trecho de documento ou julgado?"
+Mostre o quadro da decisão completo, uma linha por questão (questão · posição · fundamento escolhido ou escrito pela pessoa), e pergunte numa só mensagem:
+1. "Confirma o quadro? Se quiser, mude alguma posição ou fundamento."
 2. "Sigo a estrutura do modelo [nome do modelo encontrado] ou prefere anexar o seu?"
 Com a resposta, redija a minuta inteira, sem outra parada.
+
+Esta condução é a regra: sempre que houver questões a decidir, ofereça os dois modos e, no modo questão por questão, apresente opções com o fundamento de cada uma, para a pessoa ir respondendo com um clique ou um número.
 
 ## REGRAS DA MINUTA
 
