@@ -256,7 +256,7 @@ $('#sel-exp').onclick=async()=>{EXP_SEL=new Set(SELS);try{await $('#exportar').o
 // modelos
 let MODS=[],MODI=-1;
 async function carregaModelos(){MODS=[];const ler=async(dir,origem)=>{if(!dir)return;for await (const [n,h] of dir.entries()){if(h.kind==='file'&&/\.(txt|md)$/i.test(n)&&!/^LEIA-ME/i.test(n)){const f=await h.getFile();MODS.push({n,origem,t:await f.text()});}}};
- const mt=await sub(RAIZ,'meu_trabalho');await ler(mt&&await sub(mt,'meus_modelos'),'Meus modelos');const si=await sub(RAIZ,'sistema');await ler(si&&await sub(si,'modelos'),'Modelos do projeto');}
+ const mt=await sub(RAIZ,'meu_trabalho');await ler(mt&&await sub(mt,'meus_modelos'),'Meus modelos');const si=await sub(RAIZ,'sistema');await ler(si&&(await sub(si,'modelos_do_projeto')||await sub(si,'modelos')),'Modelos do projeto');}
 function desenhaModelos(){const q=norm($('#md-busca').value.trim());const l=MODS.map((m,i)=>[m,i]).filter(([m])=>!q||norm(m.n+' '+m.t).includes(q));
  $('#md-lista').innerHTML=l.length?l.map(([m,i])=>'<a data-md="'+i+'" class="'+(i===MODI?'on':'')+'">'+esc(m.n.replace(/\.(txt|md)$/i,'').replace(/_/g,' '))+'<small>'+esc(m.origem)+'</small></a>').join(''):'<div class="dica">'+(MODS.length?'Nenhum modelo com este termo.':'Nenhum modelo na pasta. Coloque os seus em meu_trabalho/meus_modelos, em .txt.')+'</div>';
  $('#md-lista').querySelectorAll('[data-md]').forEach(a=>a.onclick=()=>{MODI=+a.dataset.md;desenhaModelos();});

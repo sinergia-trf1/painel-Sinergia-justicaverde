@@ -255,7 +255,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="modelos">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <h1>Modelos de sentença</h1>
-  <p class="dica" style="font-size:15.5px;margin-top:-4px">Sentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral e com os dados de pessoas físicas substituídos por colchetes. Os mesmos textos já estão no pacote do Assessor com IA, na pasta sistema/modelos.</p>
+  <p class="dica" style="font-size:15.5px;margin-top:-4px">Sentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral e com os dados de pessoas físicas substituídos por colchetes. Os mesmos textos já estão no pacote do Assessor com IA, na pasta sistema/modelos_do_projeto.</p>
   <div id="md-lista"></div>
   <div class="card" style="margin-top:18px;padding:14px 18px">
     <p style="margin:0"><span class="obra">Em construção</span> <span class="dica">O banco cresce com as sentenças do projeto.</span></p>
@@ -476,7 +476,7 @@ $('#md-lista').innerHTML=MODELOS.map((m,i)=>'<div class="card" style="margin-bot
 let MDTXT='';
 function mdHtml(t){const corpo=t.split('----------------------------------------------------------------');const cab=corpo.length>1?corpo[0]:'';const tx=corpo.length>1?corpo.slice(1).join(''):t;
  return cab.trim().split('\n').filter(Boolean).map(l=>'<p class="m">'+esc(l)+'</p>').join('')+tx.replace(/\r/g,'').split('\n').filter(l=>l.trim()).map(l=>{let c='';if(/^>\s?/.test(l)){c='q';l=l.replace(/^>\s?/,'');}else if(l.trim().length<=90&&l===l.toLocaleUpperCase('pt-BR')&&/[A-ZÁÉÍÓÚÇ]/.test(l))c='t';return '<p'+(c?' class="'+c+'"':'')+'>'+esc(l.trim())+'</p>';}).join('');}
-async function abreModelo(i){const m=MODELOS[i];$('#ml-tit').textContent=m.t;$('#ml-baixar').href=m.a;$('#ml-dica').innerHTML='<b>Para usar como modelo:</b> no pacote do Assessor com IA ele já está em sistema/modelos e a IA o consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Troque sempre os dados entre colchetes pelos do seu caso.';
+async function abreModelo(i){const m=MODELOS[i];$('#ml-tit').textContent=m.t;$('#ml-baixar').href=m.a;$('#ml-dica').innerHTML='<b>Para usar como modelo:</b> no pacote do Assessor com IA ele já está em sistema/modelos_do_projeto e a IA o consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Troque sempre os dados entre colchetes pelos do seu caso.';
  $('#ml-folha').innerHTML='<p class="m">Carregando...</p>';$('#md-leitor').style.display='flex';document.body.style.overflow='hidden';
  try{MDTXT=await (await fetch(m.a)).text();$('#ml-folha').innerHTML=mdHtml(MDTXT);$('#ml-folha').scrollTop=0;}catch(e){$('#ml-folha').innerHTML='<p class="m">Não foi possível abrir o texto. Use "Baixar .txt".</p>';}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-md]');if(b)abreModelo(+b.dataset.md);});

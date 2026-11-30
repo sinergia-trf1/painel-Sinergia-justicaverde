@@ -1,6 +1,6 @@
 # Jurisprudência e modelos por questão (fase 2)
 
-**Quando usar:** depois da análise, quando a pessoa responder que quer a pesquisa. As regras de leitura da base estão em `pesquisa_jurisprudencia.md`; normas e estatísticas, em `biblioteca_e_estatisticas.md`. Modelos: primeiro `meu_trabalho/meus_modelos/`, depois `sistema/modelos/`.
+**Quando usar:** depois da análise, quando a pessoa responder que quer a pesquisa. As regras de leitura da base estão em `pesquisa_jurisprudencia.md`; normas e estatísticas, em `biblioteca_e_estatisticas.md`. Modelos: primeiro `meu_trabalho/meus_modelos/`, depois `sistema/modelos_do_projeto/`.
 
 ## REGRAS
 
