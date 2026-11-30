@@ -302,7 +302,7 @@ Se um dos documentos for a minuta e o outro peça de parte, prevalece a revisão
 
 - Se a pessoa trouxe modelo, as reescritas seguem as fórmulas dele.
 - Ordem direta, sujeito claro, verbo de ação concreta, voz ativa.
-- Sem travessão no meio da frase e sem dois-pontos para introduzir explicação em prosa corrida.
+- Sem travessão no meio da frase e sem dois-pontos para introduzir explicação em prosa corrida. A exceção é a citação: a frase que apresenta julgado ou trecho transcrito termina em dois-pontos, e a transcrição vem logo abaixo, em bloco recuado. Julgado solto, ou depois de frase terminada em ponto, se corrige.
 - Sem muletas: "cabe destacar", "importa ressaltar", "nesse contexto", "nesse sentido" repetido, "ou seja", "isto é", "vale dizer", "qual seja", "em suma", "destarte", "outrossim", "neste diapasão".
 - Sem adjetivo de intensidade e sem frase de efeito. Tese adversa se refuta tecnicamente, nunca se qualifica como "absurda" ou "inaceitável".
 - Termo técnico repetido quando a repetição preserva a precisão.

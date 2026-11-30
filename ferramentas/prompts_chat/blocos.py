@@ -167,7 +167,7 @@ FORMATO_PESQUISA = '''## {n}. JURISPRUDÊNCIA E MODELOS POR QUESTÃO
 
 **Jurisprudência**
 
-Parágrafo de uma a três linhas que diz o que o tribunal decidiu e por que se aplica a este processo, ou em que a situação difere.
+Parágrafo de uma a três linhas que diz o que o tribunal decidiu e por que se aplica a este processo, ou em que a situação difere, terminado em dois-pontos (por exemplo, "...como se vê do seguinte julgado:"). O julgado vem logo abaixo; nunca solto nem depois de frase terminada em ponto.
 
 > CABEÇALHO DA EMENTA EM CAIXA ALTA, COPIADO COMO ESTÁ NA BASE (O TRECHO INICIAL QUE INDICA O CASO).
 > [...]
@@ -204,7 +204,7 @@ Responda com o número ou com suas palavras.'''
 REGRAS_PESQUISA = '''1. Pesquise cada questão controvertida, na ordem de exame, e responda a ela com o que encontrou: julgado e modelo, lado a lado, questão por questão.
 2. Transcrição literal, caractere a caractere, sem corrigir e sem resumir: primeiro o cabeçalho da ementa, em caixa alta, como está na base (ele indica o caso); depois [...] e o item da ementa que trata do ponto, com o número do item. Supressão no meio do trecho é marcada com [...].
 3. Logo abaixo, no mesmo bloco, a linha CITAÇÃO, exatamente como consta do arquivo, e a linha CONSULTA com o endereço. Cabeçalho, item e fonte formam um bloco único, sem linha em branco, para ser copiado inteiro.
-4. Antes de cada julgado, o parágrafo que explica o que ele decidiu e por que se aplica ao caso. O julgado nunca aparece solto.
+4. Antes de cada julgado, o parágrafo que explica o que ele decidiu e por que se aplica ao caso, terminado em dois-pontos (por exemplo, "...como se vê do seguinte julgado:"). O julgado vem logo abaixo e nunca aparece solto nem depois de frase terminada em ponto.
 5. Até cinco julgados por questão, do mais recente para o mais antigo, preferindo repetitivo, Seção e julgado recente. Sinalize o que decide em sentido contrário.
 6. Modelo: indique o arquivo e transcreva o trecho que trata da questão, como está. Julgado citado dentro de um modelo é pista: só entra depois de conferido na base.
 7. Dupla checagem: confira cada trecho contra o arquivo de origem por uma sequência de pelo menos seis palavras. O que não se confirmar sai.
@@ -271,8 +271,8 @@ Esta condução é a regra: sempre que houver questões a decidir, ofereça os d
 REGRAS_MINUTA = '''1. Estrutura do modelo. Siga a estrutura, a ordem dos capítulos, as fórmulas e os trechos fixos do modelo, copiados como estão, trocando só os dados do caso. Nunca traga fatos, nomes ou valores do processo do modelo.
 2. Relatório em prosa contínua e ordem cronológica: partes e ação, narrativa fática e pedidos da inicial, decisões, citação, contestação, réplica, saneamento, provas e situação atual, cada ato com o Id.
 3. Fundamentação: preliminares e prejudiciais, depois uma questão controvertida por capítulo, na ordem de exame, todas enfrentadas expressamente (art. 489, § 1º, IV, do CPC; art. 381 do CPP).
-4. Prova dos autos: quando a redação exata do documento importa (auto de infração, relatório de fiscalização, laudo, certidão, decisão anterior), transcreva o trecho relevante em parágrafo recuado, com o Id e a página, e depois aplique-o ao caso.
-5. Jurisprudência: cada julgado vem precedido de um parágrafo que diz o que o tribunal decidiu e por que isso se aplica ao caso (por exemplo, "Sobre a responsabilidade de quem financia o desmatamento, o Superior Tribunal de Justiça firmou que..."); depois a transcrição em bloco único recuado: o cabeçalho da ementa em caixa alta, como está na base, [...], o item que trata do ponto, caractere a caractere, e a citação entre parênteses; depois a aplicação ao caso concreto.
+4. Prova dos autos: quando a redação exata do documento importa (auto de infração, relatório de fiscalização, laudo, certidão, decisão anterior), apresente-o numa frase que termina em dois-pontos, transcreva o trecho relevante em parágrafo recuado, com o Id e a página, e depois aplique-o ao caso.
+5. Jurisprudência: cada julgado vem precedido de um parágrafo que diz o que o tribunal decidiu e por que isso se aplica ao caso. A frase que apresenta o julgado termina em dois-pontos e a ementa vem logo abaixo, nunca solta nem depois de frase terminada em ponto (por exemplo, "O Superior Tribunal de Justiça reafirmou que a inversão do ônus da prova atribui ao potencial degradador a prova da ausência de dano, como se vê do seguinte julgado:"). Depois dos dois-pontos, a transcrição em bloco único recuado, sem aspas: o cabeçalho da ementa em caixa alta, como está na base, [...], o item que trata do ponto, caractere a caractere, e a citação entre parênteses; depois a aplicação ao caso concreto.
 6. Dispositivo: um comando por pedido, réu ou crime; obrigação de fazer exequível (o que, onde, prazo, órgão que aprova e fiscaliza, multa); custas e honorários conforme o regime da ação; providências finais; fecho "Publique-se. Registre-se. Intimem-se." e "Data e assinatura eletrônicas.".
 7. Linguagem sóbria, frases em ordem direta, voz ativa, sem adjetivos de intensidade, sem frases de efeito, sem travessão.
 8. Minuta limpa, pronta para assinar: nenhuma observação, pergunta, nota, colchete, campo a preencher ou menção a inteligência artificial. Faltando dado necessário (data, valor, Id, nome), pergunte antes de redigir.
@@ -398,7 +398,7 @@ Documento 1 · Minuta pronta para assinar: SENTENÇA (ou DECISÃO); I. RELATÓRI
 
 ## REFORÇO
 
-Antes de entregar, confira: a direção é a que o juiz indicou? Todas as questões foram enfrentadas? Cada julgado tem parágrafo de introdução, transcrição literal e citação? Cada fato tem Id e página? O dispositivo responde a cada pedido e é exequível? A minuta está limpa? O checklist traz, separados, documentos, legislação, jurisprudência, modelo, trechos sem modelo e pendências?'''
+Antes de entregar, confira: a direção é a que o juiz indicou? Todas as questões foram enfrentadas? Cada julgado tem frase de introdução terminada em dois-pontos, transcrição literal e citação? Cada fato tem Id e página? O dispositivo responde a cada pedido e é exequível? A minuta está limpa? O checklist traz, separados, documentos, legislação, jurisprudência, modelo, trechos sem modelo e pendências?'''
 
 ASSISTENTE = f'''# JUSTIÇA VERDE · ANÁLISE DO PROCESSO, PESQUISA E MINUTA (FLUXO COMPLETO)
 

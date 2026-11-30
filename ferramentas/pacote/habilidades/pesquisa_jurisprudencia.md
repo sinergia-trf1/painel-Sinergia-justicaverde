@@ -12,7 +12,7 @@ A base está em `sistema/base/`: STJ e TRF1, um arquivo por tema e período, e `
 
 ## Regras
 1. Base fechada primeiro. Cite julgados que constem dos arquivos de `sistema/base/`. Se a base não trouxer julgado sobre o ponto e a ferramenta tiver internet, avise a pessoa e pesquise só em site oficial (STF, STJ, TRF1, CJF). Julgado da internet só entra se você abriu a página nesta conversa; vai com o link e, no checklist, com origem "internet". Nunca cite de memória.
-2. Transcrição literal, caractere a caractere, entre aspas. Supressão no meio marcada com [...].
+2. Transcrição literal, caractere a caractere, em bloco recuado e sem aspas, precedida de frase própria que apresenta o julgado e termina em dois-pontos (por exemplo, "O Superior Tribunal de Justiça reafirmou que a inversão do ônus da prova atribui ao potencial degradador a prova da ausência de dano, como se vê do seguinte julgado:"). Supressão no meio marcada com [...].
 3. Depois de cada transcrição, a linha CITAÇÃO do julgado entre parênteses, exatamente como no arquivo, e o endereço da linha CONSULTA.
 4. Dupla checagem: releia no arquivo cada trecho e confira sequência de pelo menos seis palavras. Trecho não localizado é excluído.
 5. Sem julgado sobre o ponto: "A base não contém julgado sobre este ponto."

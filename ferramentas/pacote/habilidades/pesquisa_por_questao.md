@@ -7,7 +7,7 @@
 1. Pesquise cada questão controvertida, na ordem de exame, e responda a ela com o que encontrou: julgado e modelo, lado a lado, questão por questão.
 2. Transcrição literal, caractere a caractere, sem corrigir e sem resumir: primeiro o cabeçalho da ementa, em caixa alta, como está na base (ele indica o caso); depois [...] e o item da ementa que trata do ponto, com o número do item. Supressão no meio do trecho é marcada com [...].
 3. Logo abaixo, no mesmo bloco, a linha CITAÇÃO, exatamente como consta do arquivo, e a linha CONSULTA com o endereço. Cabeçalho, item e fonte formam um bloco único, sem linha em branco, para ser copiado inteiro.
-4. Antes de cada julgado, o parágrafo que explica o que ele decidiu e por que se aplica ao caso. O julgado nunca aparece solto.
+4. Antes de cada julgado, o parágrafo que explica o que ele decidiu e por que se aplica ao caso, terminado em dois-pontos (por exemplo, "...como se vê do seguinte julgado:"). O julgado vem logo abaixo e nunca aparece solto nem depois de frase terminada em ponto.
 5. Até cinco julgados por questão, do mais recente para o mais antigo, preferindo repetitivo, Seção e julgado recente. Sinalize o que decide em sentido contrário.
 6. Modelo: indique o arquivo e transcreva o trecho que trata da questão, como está. Julgado citado dentro de um modelo é pista: só entra depois de conferido na base.
 7. Dupla checagem: confira cada trecho contra o arquivo de origem por uma sequência de pelo menos seis palavras. O que não se confirmar sai.
@@ -40,7 +40,7 @@ Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e iss
 
 **Jurisprudência**
 
-Parágrafo de uma a três linhas que diz o que o tribunal decidiu e por que se aplica a este processo, ou em que a situação difere.
+Parágrafo de uma a três linhas que diz o que o tribunal decidiu e por que se aplica a este processo, ou em que a situação difere, terminado em dois-pontos (por exemplo, "...como se vê do seguinte julgado:"). O julgado vem logo abaixo; nunca solto nem depois de frase terminada em ponto.
 
 > CABEÇALHO DA EMENTA EM CAIXA ALTA, COPIADO COMO ESTÁ NA BASE (O TRECHO INICIAL QUE INDICA O CASO).
 > [...]
