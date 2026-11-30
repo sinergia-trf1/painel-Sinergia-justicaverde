@@ -1,0 +1,7 @@
+MODELOS DE SENTENÇA DO PAINEL SINERGIA · JUSTIÇA VERDE
+Sentenças de primeiro grau da Justiça Federal da 1ª Região, anonimizadas, em texto integral.
+Use o modelo pela estrutura, pela ordem dos capítulos e pelas fórmulas. Nunca traga para a minuta fatos, nomes ou valores do processo do modelo.
+Julgado citado dentro de um modelo é pista: só cite depois de conferir na base de jurisprudência do painel.
+
+1. Ação civil pública · desmatamento em terra pública federal (Apuí/AM) · procedência
+https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/modelos/ACP_desmatamento_terra_publica_Apui_AM.txt

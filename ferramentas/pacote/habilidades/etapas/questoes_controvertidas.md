@@ -1,4 +1,4 @@
-> Neste pacote: "peças fornecidas" ou "arquivo anexado" são os arquivos de meu_trabalho/entrada/<número do processo>/; jurisprudência vem só de sistema/base/, conforme pesquisa_jurisprudencia.md. Grave o resultado conforme gravar_na_cabine.md.
+> Neste pacote: "peças fornecidas" ou "arquivo anexado" são os arquivos de meu_trabalho/entrada/<número do processo>/; jurisprudência vem só de sistema/base/, conforme pesquisa_jurisprudencia.md. Grave o resultado conforme gravar_na_cabine.md. A saída segue a estrutura e o formato visual de estudo_do_processo.md (cada peça em sua seção, datas em lista, rótulos em negrito); as categorias abaixo indicam o que procurar nas peças e onde encaixar no estudo. As questões controvertidas vêm na mesma entrega, e o encerramento é o menu numerado daquela habilidade, no lugar da frase final indicada aqui.
 
 **Quando usar:** Depois da extração e antes de redigir. Organiza as questões, a posição de cada lado e a ordem de exame, sem decidir.
 

@@ -21,7 +21,7 @@ JSON válido, codificação UTF-8:
 `fase` é uma destas: "Estudo", "Questões", "Pesquisa", "Minuta", "Concluído". Atualize `fase` e `atualizado` a cada gravação.
 
 ## estudo.txt
-Texto simples, em seções com título em maiúsculas: IDENTIFICAÇÃO, FICHA, MARCOS DA PRESCRIÇÃO (só ação penal), QUESTÕES CONTROVERTIDAS, PESQUISA. Cada fase acrescenta ou atualiza a sua seção.
+Estrutura e marcas de formato definidas em `estudo_do_processo.md`: `## 1. TÍTULO` para seção numerada, `### ` para subtítulo, `#### ` para cada questão, `- **Rótulo:** conteúdo` para dado, `1. ` para lista numerada, `> ` para transcrição, `- **DD/MM/AAAA** · ato (Id)` para a evolução do processo. A cabine converte essas marcas em títulos, negrito, listas, linha do tempo e índice clicável. A pessoa edita o estudo na cabine (o texto é salvo sozinho em `estudo.txt`) e escreve as anotações dela na seção `## ANOTAÇÕES DO JUIZ`. Releia sempre o arquivo antes de gravar: as correções e anotações dela orientam o trabalho e nunca são apagadas. Fases seguintes acrescentam suas seções depois das anteriores e antes de `## ANOTAÇÕES DO JUIZ`. Quando a cabine percebe uma gravação sua enquanto a pessoa editava, guarda a versão anterior em `versoes/estudo_antes_<data>.txt`.
 
 ## minuta.txt
 Só o texto da minuta, limpo, pronto para colar no PJe. Nenhuma observação, nota ou marca fora do texto da decisão. Um parágrafo por linha, com uma linha em branco entre parágrafos. Três marcas de formato, que a cabine converte e não aparecem para o juiz:
