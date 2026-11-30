@@ -71,7 +71,7 @@ JSON válido com a lista de tudo o que o juiz precisa conferir:
 - Ao regravar, preserve o `"conferido": true` dos itens que o juiz já marcou.
 
 ## Word
-Se a sua ferramenta souber gerar .docx, grave também `minuta_AAAA-MM-DD_HHhMM.docx` na pasta do processo, com o mesmo texto de `minuta.txt`, fonte Times New Roman 12, sem marca de autoria. Se não souber, não insista: a cabine tem o botão "Baixar para o Word".
+Se a sua ferramenta souber gerar .docx, grave também `minuta_AAAA-MM-DD_HHhMM.docx` na pasta do processo, com o mesmo texto de `minuta.txt`, fonte Times New Roman 12, sem marca de autoria. Se não souber, não insista: a cabine tem o botão "Baixar", que gera o arquivo do Word.
 
 ## Conferência final
 Releia os quatro arquivos depois de gravar. Confira que os dois JSON são válidos. Só então abra a resposta com: "**Gravei na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**, na pasta JusticaVerde_IA, no Edge ou no Chrome."
