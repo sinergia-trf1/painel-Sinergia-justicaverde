@@ -4,7 +4,7 @@
 1. Leia o que já foi produzido para o processo em `meu_trabalho/saida/<número do processo>/` (`estudo.txt`, com a análise, as questões, a pesquisa e as anotações do juiz, que orientam a minuta) e as peças da entrada. Se a análise e a pesquisa ainda não existirem, faça essas fases antes.
 2. Procure modelo do mesmo tipo e tema, primeiro em `meu_trabalho/meus_modelos/` (modelos do próprio juiz, prioritários) e depois em `sistema/sentencas_de_referencia/`.
 3. Se o juiz ainda não indicou a posição em cada questão, pergunte como ele prefere dar a posição, conforme `pesquisa_por_questao.md`, e conduza a direção como lá descrito. Grave o quadro da decisão no fim de `estudo.txt`, antes de `## ANOTAÇÕES`, na seção `## 12. DIREÇÃO DA SENTENÇA`, uma linha por questão, atualizando a cada resposta, para a pessoa acompanhar na cabine.
-4. Com o quadro completo, pergunte o fundamento a acrescentar e o modelo, como lá descrito, e redija.
+4. Com o quadro completo, pergunte se a pessoa quer apresentar um modelo próprio e mostre o esqueleto da sentença para a aprovação final, como lá descrito. Só redija depois da aprovação.
 5. Leia `meu_trabalho/memoria/preferencias.txt` para o estilo da pessoa.
 
 ## Regras
