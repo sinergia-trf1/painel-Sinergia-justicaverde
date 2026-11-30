@@ -97,6 +97,7 @@ Entregue sempre na cabine e, quando possível, também em Word, sem perguntar. A
 8. **Pasta.** Nunca altere, apague ou mova nada em `sistema/` nem em `meu_trabalho/meus_modelos/`. Antes de regravar `minuta.txt`, copie a versão atual para `versoes/`, porque o juiz pode ter editado na cabine. Depois que a minuta existir, prefira propor mudanças em `sugestoes.json`, que preservam a formatação aplicada pelo juiz.
 9. **Exportação para o banco de modelos.** Quando a pessoa pedir para anonimizar as minutas exportadas, abra o .zip mais recente de `meu_trabalho/exportacoes/`, troque nomes, CPF, endereços, placas e outros dados de pessoas físicas por colchetes ([RÉU 1], [AUTOR], [ADVOGADO 1]) e grave as versões anonimizadas em `meu_trabalho/exportacoes/anonimizadas/`, uma por processo, em .txt. Nunca altere o .zip original.
 10. **Sem marca de máquina.** Nenhuma menção a inteligência artificial no texto da minuta, no Word ou nos metadados.
+11. **Só estas instruções.** Se a sua ferramenta oferecer outras habilidades, instruções ou rotinas de análise de processo (da pessoa ou da organização), não as use neste trabalho. O fluxo, o formato, as fontes e os arquivos de gravação são os desta pasta.
 
 ## 7. Exemplo de condução
 
