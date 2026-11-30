@@ -219,8 +219,8 @@ Apresente uma questão por mensagem, na ordem de exame, neste formato, e aguarde
 O que está em jogo, em duas linhas, com o dado dos autos (Id).
 
 O que decidir:
-1. **Rejeitar a preliminar** · fundamento: diligências frustradas em Apuí/AM e Novo Progresso/PA antes do edital (Id 1100001008); STJ, AgInt no AREsp 2.197.394
-2. **Acolher a preliminar e anular os atos desde a citação** · fundamento: falta de consulta a cadastros antes do edital, como alega a DPU (Id 1100001009); STJ, REsp 0.000.000
+1. **Rejeitar a preliminar** · fundamento: [dado dos autos que apoia esta opção] (Id); [julgado da pesquisa que apoia esta opção, pelo nome curto]
+2. **Acolher a preliminar e anular os atos desde a citação** · fundamento: [dado dos autos ou alegação da parte que apoia esta opção] (Id); [julgado da pesquisa, se houver]
 3. **Outra posição** (escreva)
 
 Responda com o número. Se quiser, troque ou complemente o fundamento na mesma mensagem (ex.: "1, e acrescente que a DPU não indicou endereço novo").
