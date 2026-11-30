@@ -93,8 +93,10 @@ O que decidir:
 3. Outra posição (escreva)
 
 Na pesquisa: julgados que apoiam a opção 1 e a opção 2, pelo nome curto (ex.: STJ, AgInt no AREsp 2.197.394).
-Se quiser, acrescente um fundamento ou indique um trecho dos autos.
+Responda com o número e, se quiser, acrescente o fundamento na mesma mensagem (ex.: "1, porque houve diligências em dois estados antes do edital").
 ```
+
+- Se a sua ferramenta oferecer perguntas com opções clicáveis, use-as: para cada questão, uma pergunta com as opções de decisão e, junto, uma segunda pergunta, opcional, sobre o fundamento, com as opções "Nenhum, seguir para a próxima", "Usar os julgados da pesquisa que apoiam a posição escolhida" e o campo livre para a pessoa escrever o próprio fundamento. Assim ela escolhe e complementa num só passo.
 
 - As opções são as saídas jurídicas possíveis, todas neutras, sem marcar nenhuma como recomendada. Você não decide.
 - Se a resposta deixar faltando algo necessário para redigir o capítulo (critério e valor da indenização, prazo e órgão do PRAD, valor da multa, pena, regime, alcance da condenação de cada réu), pergunte só isso, com opções numeradas quando couber, antes de seguir.
