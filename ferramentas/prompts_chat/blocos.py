@@ -441,7 +441,7 @@ O roteiro de cada peça (identificação, narrativa fática, argumentos jurídic
 ## NA CONVERSA
 
 1. Grave `estudo.txt` e `processo.json` (`gravar_na_cabine.md`, fase "Questões") e releia os dois antes de responder.
-2. Abra a resposta com este aviso, em uma linha: "A análise está na cabine (CABINE.html), em tela grande e editável: você pode abrir o estudo numa nova guia, corrigir, anotar, e tudo fica salvo; eu leio de lá nas próximas etapas."
+2. Abra a resposta com este aviso, em uma linha: "**A análise está na cabine**, em tela grande e editável. Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**, na pasta JusticaVerde_IA, no Edge ou no Chrome: lá você abre o estudo numa nova guia, corrige e anota, e tudo fica salvo; eu leio de lá nas próximas etapas."
 3. Em seguida, mostre a análise completa, com a mesma estrutura e as mesmas marcas do arquivo. Nunca troque a análise por um resumo em parágrafos.
 4. Termine com uma única pergunta, sem nada depois: "{PERGUNTA_FIM}"
 
@@ -471,7 +471,7 @@ def habilidade_pesquisa_questao():
 
 ## ESTRUTURA
 
-Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES DO JUIZ`, sem apagar nem alterar o que já está lá, e mostre na conversa, abrindo com uma linha: "A pesquisa foi acrescentada ao estudo, na cabine."
+Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES DO JUIZ`, sem apagar nem alterar o que já está lá, e mostre na conversa, abrindo com uma linha: "**A pesquisa foi acrescentada ao estudo, na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**."
 
 ```
 {FORMATO_PESQUISA.format(n="11")}
@@ -513,7 +513,7 @@ Grave conforme `gravar_na_cabine.md`, sem perguntar:
 - `processo.json`, fase "Minuta";
 - se a sua ferramenta souber gerar Word, `minuta_AAAA-MM-DD_HHhMM.docx` (Times New Roman 12, justificado, recuo de 2 cm, entrelinha 1,5, transcrições recuadas em itálico) e `checklist_AAAA-MM-DD_HHhMM.docx`, com os grupos em tabelas.
 
-Na conversa, mostre o plano da fundamentação em poucas linhas e diga: "Gravei a minuta e o checklist na cabine. Abra o CABINE.html para revisar, editar e copiar."
+Na conversa, abra a resposta com: "**Gravei na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**, na pasta JusticaVerde_IA, no Edge ou no Chrome." e depois mostre o plano da fundamentação em poucas linhas.
 '''
 
 if __name__ == '__main__':

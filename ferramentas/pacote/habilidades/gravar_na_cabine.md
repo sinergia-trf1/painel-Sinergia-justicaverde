@@ -1,6 +1,6 @@
 # Gravar na cabine
 
-A cabine (`CABINE.html`) lê a pasta `meu_trabalho/saida/`. Cada subpasta é um processo. Ela mostra o estudo, a minuta editável, o checklist, a revisão e as alterações propostas. Grave sempre com estes nomes e formatos.
+A cabine (`ABRIR - Cabine de minutas e estudos.html`, na raiz da pasta) lê a pasta `meu_trabalho/saida/`. Cada subpasta é um processo. Ela mostra o estudo, a minuta editável, o checklist, a revisão e as alterações propostas. Grave sempre com estes nomes e formatos.
 
 ## Pasta do processo
 `meu_trabalho/saida/<número do processo>/`, com o número no formato do CNJ (ex.: 1001200-76.2023.4.01.3905). Crie a pasta se não existir.
@@ -74,4 +74,4 @@ JSON válido com a lista de tudo o que o juiz precisa conferir:
 Se a sua ferramenta souber gerar .docx, grave também `minuta_AAAA-MM-DD_HHhMM.docx` na pasta do processo, com o mesmo texto de `minuta.txt`, fonte Times New Roman 12, sem marca de autoria. Se não souber, não insista: a cabine tem o botão "Baixar para o Word".
 
 ## Conferência final
-Releia os quatro arquivos depois de gravar. Confira que os dois JSON são válidos. Só então diga: "Gravei na cabine. Abra o CABINE.html para ler, editar e copiar."
+Releia os quatro arquivos depois de gravar. Confira que os dois JSON são válidos. Só então abra a resposta com: "**Gravei na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**, na pasta JusticaVerde_IA, no Edge ou no Chrome."

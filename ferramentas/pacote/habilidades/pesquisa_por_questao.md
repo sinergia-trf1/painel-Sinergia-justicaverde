@@ -31,7 +31,7 @@ A organização visual faz parte da qualidade do trabalho. Siga estas marcas, qu
 
 ## ESTRUTURA
 
-Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES DO JUIZ`, sem apagar nem alterar o que já está lá, e mostre na conversa, abrindo com uma linha: "A pesquisa foi acrescentada ao estudo, na cabine."
+Releia `estudo.txt` (a pessoa pode ter corrigido ou anotado algo na cabine e isso orienta a pesquisa). Acrescente a seção abaixo depois da análise e antes de `## ANOTAÇÕES DO JUIZ`, sem apagar nem alterar o que já está lá, e mostre na conversa, abrindo com uma linha: "**A pesquisa foi acrescentada ao estudo, na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**."
 
 ```
 ## 11. JURISPRUDÊNCIA E MODELOS POR QUESTÃO

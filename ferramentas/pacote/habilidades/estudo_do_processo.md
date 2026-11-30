@@ -357,7 +357,7 @@ As questões controvertidas fazem parte da análise e vêm na mesma resposta, se
 ## NA CONVERSA
 
 1. Grave `estudo.txt` e `processo.json` (`gravar_na_cabine.md`, fase "Questões") e releia os dois antes de responder.
-2. Abra a resposta com este aviso, em uma linha: "A análise está na cabine (CABINE.html), em tela grande e editável: você pode abrir o estudo numa nova guia, corrigir, anotar, e tudo fica salvo; eu leio de lá nas próximas etapas."
+2. Abra a resposta com este aviso, em uma linha: "**A análise está na cabine**, em tela grande e editável. Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**, na pasta JusticaVerde_IA, no Edge ou no Chrome: lá você abre o estudo numa nova guia, corrige e anota, e tudo fica salvo; eu leio de lá nas próximas etapas."
 3. Em seguida, mostre a análise completa, com a mesma estrutura e as mesmas marcas do arquivo. Nunca troque a análise por um resumo em parágrafos.
 4. Termine com uma única pergunta, sem nada depois: "Quer que eu pesquise a jurisprudência e os modelos para cada uma destas questões?"
 

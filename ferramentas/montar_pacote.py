@@ -7,7 +7,8 @@ HOJE=datetime.date.today().strftime('%d/%m/%Y')
 T='/tmp/pacote_jv'; shutil.rmtree(T,ignore_errors=True)
 R=os.path.join(T,'JusticaVerde_IA'); os.makedirs(R)
 src=os.path.join(RAIZ,'ferramentas','pacote')
-for f in ['CLAUDE.md','AGENTS.md','CABINE.html']: shutil.copy(os.path.join(src,f),R)
+for f in ['CLAUDE.md','AGENTS.md']: shutil.copy(os.path.join(src,f),R)
+shutil.copy(os.path.join(src,'CABINE.html'),os.path.join(R,'ABRIR - Cabine de minutas e estudos.html'))
 shutil.copytree(os.path.join(src,'habilidades'),os.path.join(R,'sistema','habilidades'))
 shutil.copytree(BASE,os.path.join(R,'sistema','base'),ignore=shutil.ignore_patterns('CLAUDE.md','AGENTS.md'))
 # biblioteca
@@ -36,7 +37,7 @@ open(os.path.join(R,'sistema','biblioteca','ESTATISTICAS.md'),'w',encoding='utf-
 shutil.copytree(os.path.join(src,'modelos'),os.path.join(R,'sistema','sentencas_de_referencia'))
 open(os.path.join(R,'sistema','sentencas_de_referencia','LEIA-ME.txt'),'w',encoding='utf-8').write('Sentenças de referência do Projeto Justiça Verde.\n\nSentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral, com os dados de pessoas físicas substituídos por colchetes. Um arquivo por sentença, com o tipo e o tema no nome. A IA consulta esta pasta depois dos modelos do próprio juiz (meu_trabalho/meus_modelos) e também procura nela quando pesquisa.\n\nAs sentenças de referência chegam com as atualizações do pacote, baixadas no site, que substituem esta pasta inteira.\n\nNÃO coloque aqui os seus modelos: eles seriam apagados na próxima atualização. Os seus modelos vão em meu_trabalho/meus_modelos.\n')
 open(os.path.join(R,'sistema','VERSAO.txt'),'w',encoding='utf-8').write(f'Pacote Justiça Verde para IA · versão de {HOJE}\nProjeto Sinergia · TRF1\nhttps://sinergia-trf1.github.io/painel-Sinergia-justicaverde/\n')
-for p,n,t in [('entrada','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as peças de cada processo, numa pasta com o número do processo.\nEx.: entrada/1001200-76.2023.4.01.3905/denuncia.pdf\n\nDepois, na conversa com a IA, basta dizer: "analisa o processo 1001200-76.2023.4.01.3905".\nProcesso sigiloso ou em segredo de justiça só depois de anonimizado.\n'),('saida','COMO_USAR_ESTA_PASTA.txt','Aqui a IA grava tudo o que produzir, uma pasta por processo: estudo, minuta, checklist e Word.\nA CABINE.html lê esta pasta. As versões anteriores da minuta ficam em versoes/.\n'),('meus_modelos','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as suas sentenças e decisões que devem servir de modelo (Word, PDF ou texto).\nDê nomes que digam o tipo e o tema, ex.: ACP_desmatamento_procedente.docx\n\nA IA consulta esta pasta antes de qualquer outro modelo e copia os trechos como estão.\nAs atualizações do pacote nunca alteram esta pasta.\n'),('memoria','COMO_USAR_ESTA_PASTA.txt','Aqui a IA anota as suas preferências de trabalho (preferencias.txt), quando você pedir.\n')]:
+for p,n,t in [('entrada','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as peças de cada processo, numa pasta com o número do processo.\nEx.: entrada/1001200-76.2023.4.01.3905/denuncia.pdf\n\nDepois, na conversa com a IA, basta dizer: "analisa o processo 1001200-76.2023.4.01.3905".\nProcesso sigiloso ou em segredo de justiça só depois de anonimizado.\n'),('saida','COMO_USAR_ESTA_PASTA.txt','Aqui a IA grava tudo o que produzir, uma pasta por processo: estudo, minuta, checklist e Word.\nA cabine (arquivo \"ABRIR - Cabine de minutas e estudos\", na raiz da pasta JusticaVerde_IA) lê esta pasta. As versões anteriores da minuta ficam em versoes/.\n'),('meus_modelos','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as suas sentenças e decisões que devem servir de modelo (Word, PDF ou texto).\nDê nomes que digam o tipo e o tema, ex.: ACP_desmatamento_procedente.docx\n\nA IA consulta esta pasta antes de qualquer outro modelo e copia os trechos como estão.\nAs atualizações do pacote nunca alteram esta pasta.\n'),('memoria','COMO_USAR_ESTA_PASTA.txt','Aqui a IA anota as suas preferências de trabalho (preferencias.txt), quando você pedir.\n')]:
     os.makedirs(os.path.join(R,'meu_trabalho',p)); open(os.path.join(R,'meu_trabalho',p,n),'w',encoding='utf-8').write(t)
 open(os.path.join(R,'LEIA-ME.txt'),'w',encoding='utf-8').write(f'''PACOTE JUSTIÇA VERDE PARA IA · PROJETO SINERGIA
 Versão de {HOJE}
@@ -51,17 +52,17 @@ COMO COMEÇAR
 2. Na sua IA, indique a pasta JusticaVerde_IA como pasta de trabalho.
 3. Coloque as peças em meu_trabalho/entrada/<número do processo>, ou anexe na conversa.
 4. Escreva: "analisa o processo <número>". A IA segue o fluxo e conversa com você a cada etapa.
-5. Abra CABINE.html com dois cliques (no Edge ou no Chrome), escolha a pasta JusticaVerde_IA uma vez, e trabalhe a minuta ali. O texto é salvo sozinho.
+5. Abra o arquivo "ABRIR - Cabine de minutas e estudos.html" com dois cliques (no Edge ou no Chrome), escolha a pasta JusticaVerde_IA uma vez e acompanhe ali o estudo, a minuta e o checklist. O texto é salvo sozinho.
 
 SEUS MODELOS
 Coloque suas sentenças-modelo em meu_trabalho/meus_modelos. A IA usa esses textos antes de qualquer outro.
 
 COMO ATUALIZAR
-Baixe o pacote novo no site e descompacte por cima desta pasta. A atualização troca só a pasta sistema e os arquivos de instrução. Tudo o que está em meu_trabalho continua: entradas, saídas, seus modelos e preferências.
+Baixe o pacote novo no site e descompacte por cima desta pasta. A atualização troca só a pasta sistema e os arquivos de instrução. Tudo o que está em meu_trabalho continua: entradas, saídas, seus modelos e preferências. Se ficar na pasta um arquivo antigo chamado CABINE.html, de versão anterior, pode apagá-lo: a cabine agora é o arquivo \"ABRIR - Cabine de minutas e estudos\".
 
 O QUE TEM AQUI
 - CLAUDE.md e AGENTS.md: a instrução que a IA lê sozinha.
-- CABINE.html: a cabine de trabalho.
+- ABRIR - Cabine de minutas e estudos.html: a cabine de minutas e estudos, onde você acompanha, edita e copia o trabalho.
 - sistema/habilidades: o detalhe de cada fase.
 - sistema/base: jurisprudência do STJ e do TRF1, com citação pronta e link do inteiro teor.
 - sistema/biblioteca: leis, CONAMA, súmulas, teses, STF, estatísticas oficiais, notícias e estudos, com links.

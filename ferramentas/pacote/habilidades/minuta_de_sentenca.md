@@ -40,4 +40,4 @@ Grave conforme `gravar_na_cabine.md`, sem perguntar:
 - `processo.json`, fase "Minuta";
 - se a sua ferramenta souber gerar Word, `minuta_AAAA-MM-DD_HHhMM.docx` (Times New Roman 12, justificado, recuo de 2 cm, entrelinha 1,5, transcrições recuadas em itálico) e `checklist_AAAA-MM-DD_HHhMM.docx`, com os grupos em tabelas.
 
-Na conversa, mostre o plano da fundamentação em poucas linhas e diga: "Gravei a minuta e o checklist na cabine. Abra o CABINE.html para revisar, editar e copiar."
+Na conversa, abra a resposta com: "**Gravei na cabine.** Para acompanhar melhor, abra o arquivo **ABRIR - Cabine de minutas e estudos**, na pasta JusticaVerde_IA, no Edge ou no Chrome." e depois mostre o plano da fundamentação em poucas linhas.
