@@ -238,10 +238,33 @@ Responda com o número. Se quiser, troque ou complemente o fundamento na mesma m
 Leia a resposta da pessoa, relacione cada trecho dela à questão correspondente e mostre, numa só mensagem, o quadro da decisão com o que ela disse para cada questão. Pergunte, numerado, só o que ficou sem resposta ou ambíguo, e o que faltar para redigir (critério e valor da indenização, prazos, multa, pena).
 
 ### Antes de redigir, nos dois modos
-Mostre o quadro da decisão completo, uma linha por questão (questão · posição · fundamento escolhido ou escrito pela pessoa), e pergunte numa só mensagem:
-1. "Confirma o quadro? Se quiser, mude alguma posição ou fundamento."
-2. "Sigo a estrutura do modelo [nome do modelo encontrado] ou prefere anexar o seu?"
-Com a resposta, redija a minuta inteira, sem outra parada.
+Primeiro, o modelo. Pergunte, com opções numeradas (ou clicáveis, se a ferramenta oferecer):
+"Quer apresentar um modelo seu, para a sentença seguir a sua estrutura e a sua forma de escrever?
+1. Vou colar o modelo aqui na conversa
+2. Vou colocar o modelo na pasta meu_trabalho/meus_modelos (no chat, anexe o arquivo)
+3. Siga [nome do modelo encontrado nos meus modelos ou nas sentenças de referência]
+4. Escreva sem modelo"
+Se a pessoa trouxer um modelo, leia-o inteiro antes do esqueleto.
+
+Depois, mostre o esqueleto da sentença, curto e objetivo, para a aprovação final:
+
+```
+**Esqueleto da sentença** · modelo: [nome, ou "sem modelo"]
+
+I. RELATÓRIO · [o que entra, em uma linha: partes e pedido, tutela, citação, contestação, réplica, saneamento, provas]
+
+II. FUNDAMENTAÇÃO
+1. [Questão] · conclusão: [posição escolhida] · base: [dado dos autos, Id] · [julgado da pesquisa]
+2. [Questão] · conclusão · base · julgado
+[...]
+
+III. DISPOSITIVO
+- [cada comando, em uma linha: o que, quem, prazo, valor, multa]
+- Custas e honorários · [como ficam]
+- Providências finais
+```
+
+Termine com: "Aprova o esqueleto? Se quiser, mude a ordem, uma conclusão, um fundamento ou um comando." Com a aprovação, redija a minuta inteira, sem outra parada.
 
 Esta condução é a regra: sempre que houver questões a decidir, ofereça os dois modos e, no modo questão por questão, apresente opções com o fundamento de cada uma, para a pessoa ir respondendo com um clique ou um número.'''
 
