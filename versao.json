@@ -9,8 +9,8 @@
    "data": "30/11/2026",
    "itens": [
     "Ficha de dados do processo: a IA preenche, na análise e na minuta, os dados de identificação, resultado, matéria e território, condenação, prova e tempo. A ficha fica na aba Dados da cabine, editável, com a origem de cada dado.",
-    "Resumo no alto da lista de processos: concluídas, em redação, área, valores e tipos de caso.",
-    "Botão Exportar dados: gera um arquivo com as fichas dos processos, para entregar à coordenação do projeto.",
+    "Botão Dados na lista de processos: abre, em nova guia, os números dos seus processos (concluídas, em redação, área, valores, tipos de caso) e a tabela com a ficha de cada um.",
+    "Exportar dados, na página Dados: gera um arquivo com as fichas dos processos, para entregar à coordenação do projeto.",
     "No site, página Evolução do projeto, em construção, que mostrará só os números agregados."
    ]
   },
