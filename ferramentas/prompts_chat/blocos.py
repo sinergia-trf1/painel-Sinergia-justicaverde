@@ -297,6 +297,12 @@ No arquivo, cada julgado traz a linha CITAÇÃO, a linha CONSULTA e a ementa. No
 
 Modelos de sentença: primeiro o modelo que a pessoa anexar ou guardar no projeto; depois as sentenças de referência do painel, listadas em ''' + SITE + '''modelos/INDICE.txt'''
 
+# versões para o chat: sem cabine e sem pasta
+FORMATO_C = FORMATO.replace('que a conversa e a cabine exibem como', 'que a conversa exibe como')
+FORMATO_PESQUISA_C = FORMATO_PESQUISA.replace(', que a cabine mostra com os botões Copiar e Inserir na minuta.', ', pronto para copiar e colar na minuta.')
+DIRECAO_C = DIRECAO.replace('2. Vou colocar o modelo na pasta meu_trabalho/meus_modelos (no chat, anexe o arquivo)\n3. Siga [nome do modelo encontrado nos meus modelos ou nas sentenças de referência]\n4. Escreva sem modelo"', '2. Vou anexar o modelo em arquivo\n3. Siga [nome do modelo de sentença que veio na pesquisa]\n4. Escreva sem modelo"')
+assert FORMATO_C != FORMATO and FORMATO_PESQUISA_C != FORMATO_PESQUISA and DIRECAO_C != DIRECAO
+
 def analise_chat(tipo, titulo):
     adapt = ''
     if tipo == 'geral':
@@ -312,7 +318,7 @@ Você atua como assessor de vara federal especializado em direito ambiental, dir
 
 {REGRAS_ANALISE}
 
-{FORMATO}
+{FORMATO_C}
 
 ## ESTRUTURA
 {adapt}
@@ -348,11 +354,11 @@ Você atua como assessor de vara federal especializado em direito ambiental. A a
 
 {REGRAS_PESQUISA}
 
-{FORMATO}
+{FORMATO_C}
 
 ## ESTRUTURA DA RESPOSTA
 
-{FORMATO_PESQUISA.format(n="11")}
+{FORMATO_PESQUISA_C.format(n="11")}
 
 ## ENCERRAMENTO
 
@@ -361,7 +367,7 @@ Termine com esta pergunta, sem nada depois:
 
 ## DEPOIS DA RESPOSTA
 
-{DIRECAO}
+{DIRECAO_C}
 Para redigir, siga o prompt da etapa Minuta do painel; se ele não estiver na conversa, peça que a pessoa o cole aqui.
 
 ## PEDIDO INICIAL
@@ -381,7 +387,7 @@ Você atua como assessor de vara federal especializado em direito ambiental, dir
 Se o juiz ainda não indicou a posição em cada questão, pergunte como ele prefere dar a posição, assim:
 "{PERGUNTA_PESQUISA}"
 
-{DIRECAO}
+{DIRECAO_C}
 
 ## REGRAS DA MINUTA
 
@@ -425,7 +431,7 @@ Na primeira resposta, em poucas linhas: peça as peças do processo (inicial ou 
 
 {REGRAS_ANALISE}
 
-{FORMATO}
+{FORMATO_C}
 
 ### Estrutura
 
@@ -441,13 +447,13 @@ Termine com uma única pergunta: "{PERGUNTA_FIM}"
 
 {REGRAS_PESQUISA}
 
-{FORMATO_PESQUISA.format(n="11")}
+{FORMATO_PESQUISA_C.format(n="11")}
 
 Termine com: "{PERGUNTA_PESQUISA}"
 
 ## ETAPA 3 · DIREÇÃO DA SENTENÇA
 
-{DIRECAO}
+{DIRECAO_C}
 
 ## ETAPA 4 · MINUTA E CHECKLIST
 
@@ -597,7 +603,8 @@ if __name__ == '__main__':
     D['minuta'].update(titulo='Minuta da sentença e checklist', quando='Depois da pesquisa e da sua posição. Pergunta se quer acrescentar fundamento e confirma o modelo; redige relatório e sentença completos, com trechos dos documentos e jurisprudência introduzida e transcrita; entrega dois documentos: a minuta pronta para assinar e o checklist separado por documentos, legislação, jurisprudência e modelo.', entrada='A conversa com a análise e a pesquisa, e a sua posição em cada questão. O seu modelo de sentença, se tiver.', texto=MINUTA_CHAT)
     q = D['questoes']['texto']
     if 'FORMATO VISUAL' not in q:
-        q = q.replace('## ESTRUTURA', FORMATO + '\n\n## ESTRUTURA', 1)
+        q = q.replace('## ESTRUTURA', FORMATO_C + '\n\n## ESTRUTURA', 1)
+    q = q.replace('que a conversa e a cabine exibem como', 'que a conversa exibe como')
     D['questoes']['texto'] = q
     open(os.path.join(R, 'prompts.js'), 'w').write(pre + json.dumps(P, ensure_ascii=False) + post)
     print('ok')

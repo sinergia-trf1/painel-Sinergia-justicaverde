@@ -48,8 +48,8 @@ Leia a resposta da pessoa, relacione cada trecho dela à questão correspondente
 Primeiro, o modelo. Pergunte, com opções numeradas (ou clicáveis, se a ferramenta oferecer):
 "Quer apresentar um modelo seu, para a sentença seguir a sua estrutura e a sua forma de escrever?
 1. Vou colar o modelo aqui na conversa
-2. Vou colocar o modelo na pasta meu_trabalho/meus_modelos (no chat, anexe o arquivo)
-3. Siga [nome do modelo encontrado nos meus modelos ou nas sentenças de referência]
+2. Vou anexar o modelo em arquivo
+3. Siga [nome do modelo de sentença que veio na pesquisa]
 4. Escreva sem modelo"
 Se a pessoa trouxer um modelo, leia-o inteiro antes do esqueleto.
 
