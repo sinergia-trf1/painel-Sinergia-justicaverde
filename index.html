@@ -329,7 +329,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 </section>
 
 </div></main>
-<footer>Projeto Sinergia · apoio técnico ao Justiça Verde do TRF1. Página de trabalho, sem caráter oficial. <span id="rodape"></span></footer>
+<footer>Projeto Sinergia · apoio técnico ao Justiça Verde do TRF1. Página de trabalho, sem caráter oficial. <span id="rodape"></span><div style="margin-top:6px"><a href="#sobre" data-nov id="rod-ver" style="color:inherit;font-weight:600"></a></div></footer>
 <nav class="tabs"><button data-p="inicio" class="on">Início</button><button data-p="buscar">Buscador</button><button data-p="analisar">Analisar</button><button data-p="normas">Biblioteca</button><button data-p="modelos">Modelos</button></nav>
 
 <script src="dados/meta.js"></script>
@@ -536,11 +536,11 @@ if(location.hash&&document.getElementById(location.hash.slice(1)))ir(location.ha
 </script>
 <script>
 (function(){fetch('versao.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{const e=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- const l=document.getElementById('lado-ver');if(l)l.textContent='Versão '+v.versao+' · '+v.data;
+ const l=document.getElementById('lado-ver');if(l)l.textContent='Versão '+v.versao+' · '+v.data;const rv=document.getElementById('rod-ver');if(rv)rv.textContent='Versão '+v.versao+' · '+v.data+' · ver novidades';
  const pv=document.getElementById('pac-ver');if(pv)pv.innerHTML='Versão '+e(v.versao)+', de '+e(v.data)+'. Quem já tem o pacote não precisa baixar de novo: a cabine avisa quando há versão nova e atualiza com um clique, sem tocar na pasta meu_trabalho. <a href="#sobre" data-nov>Ver o que mudou</a>.';
  const nc=document.getElementById('nov-cab');if(nc)nc.textContent='O site, os prompts e o pacote andam juntos, com o mesmo número. Versão atual '+v.versao+', de '+v.data+'.';
  const nl=document.getElementById('nov-lista');if(nl)nl.innerHTML=(v.novidades||[]).map(n=>'<h3>Versão '+e(n.v)+(n.data?' · '+e(n.data):'')+'</h3><ul>'+(n.itens||[]).map(t=>'<li>'+e(t)+'</li>').join('')+'</ul>').join('');
- document.addEventListener('click',ev=>{const a=ev.target.closest('[data-nov]');if(a){ev.preventDefault();document.getElementById('lado-ver').click();setTimeout(()=>{const h=document.getElementById('novidades');if(h)h.scrollIntoView({behavior:'smooth'});},60);}});
+ document.addEventListener('click',ev=>{const a=ev.target.closest('[data-nov]');if(a){ev.preventDefault();document.querySelector('[data-ir="sobre"]').click();setTimeout(()=>{const h=document.getElementById('novidades');if(h)h.scrollIntoView({behavior:'smooth'});},60);}});
 }).catch(()=>{});})();
 </script>
 </body>
