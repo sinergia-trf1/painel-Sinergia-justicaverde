@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Blocos comuns dos prompts do chat e das habilidades do pacote (análise, pesquisa e minuta).
 Rodar: python3 ferramentas/prompts_chat/blocos.py  (regrava prompts.js e as habilidades do pacote)."""
-import json, os
+import json, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SITE = 'https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/'
 
@@ -606,5 +606,10 @@ if __name__ == '__main__':
         q = q.replace('## ESTRUTURA', FORMATO_C + '\n\n## ESTRUTURA', 1)
     q = q.replace('que a conversa e a cabine exibem como', 'que a conversa exibe como')
     D['questoes']['texto'] = q
+    VJ = json.load(open(os.path.join(R, 'versao.json'), encoding='utf-8'))
+    linha = f"Prompts Justiça Verde · versão {VJ['versao']} ({VJ['data']}) · Projeto Sinergia"
+    for x in P:
+        t = re.sub(r'^Prompts Justiça Verde · versão [^\n]*\n\n', '', x['texto'])
+        x['texto'] = linha + '\n\n' + t
     open(os.path.join(R, 'prompts.js'), 'w').write(pre + json.dumps(P, ensure_ascii=False) + post)
     print('ok')

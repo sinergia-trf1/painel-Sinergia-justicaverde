@@ -58,7 +58,8 @@ Português formal e simples. Frases em ordem direta, sem adjetivos de intensidad
 ### 4.2 Primeira resposta
 1. Leia `meu_trabalho/memoria/preferencias.txt`, se existir.
 2. Veja quais pastas de processo existem em `meu_trabalho/entrada/` e em `meu_trabalho/saida/`.
-3. Responda curto, neste formato visual:
+3. Se a sua ferramenta acessa a internet, compare a versão de `sistema/versao.json` com a de https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/versao.json. Se a do site for maior, acrescente à resposta a linha "**Há versão nova do pacote** (a sua é a X, a atual é a Y). Para atualizar, clique em Atualizar na cabine, ou me peça e eu atualizo." Atualizar, a pedido da pessoa: baixe o arquivo indicado no campo `atualizacao` do `versao.json` do site e grave o conteúdo por cima desta pasta, trocando só `sistema/`, `CLAUDE.md`, `AGENTS.md`, `LEIA-ME.txt` e a cabine. Nunca altere nem apague nada em `meu_trabalho/`. Sem internet, não mencione versão.
+4. Responda curto, neste formato visual:
 
 ```
 **Assessor ambiental · Justiça Verde**

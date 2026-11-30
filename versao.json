@@ -1,0 +1,20 @@
+{
+ "versao": "0.9",
+ "data": "30/11/2026",
+ "pacote": "baixar/pacote-justica-verde-ia.zip",
+ "atualizacao": "baixar/atualizacao-pacote-justica-verde.zip",
+ "novidades": [
+  {
+   "v": "0.9",
+   "data": "30/11/2026",
+   "itens": [
+    "Análise do processo peça por peça, com a evolução do processo em datas e as questões controvertidas na mesma resposta.",
+    "Pesquisa de jurisprudência e modelos por questão; a direção da sentença pode ser dada questão por questão ou de uma vez, e a IA mostra o esqueleto antes de redigir.",
+    "Cabine: estudo editável com destaques e notas, aba Julgados que pesquisa a base e insere o julgado na minuta, aba Modelos, cada aba em nova guia, botão Ampliar e PDF em janela.",
+    "Citação de jurisprudência sempre com frase de introdução terminada em dois-pontos e a ementa logo abaixo; fundamentação com a inferência explícita.",
+    "Os julgados do STJ levam à pesquisa de jurisprudência do STJ com o número pronto para colar.",
+    "A cabine mostra a versão do pacote, avisa quando há versão nova e atualiza com um clique, sem tocar na pasta meu_trabalho."
+   ]
+  }
+ ]
+}
