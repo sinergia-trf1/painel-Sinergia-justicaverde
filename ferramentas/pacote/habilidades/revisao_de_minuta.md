@@ -302,6 +302,7 @@ Se um dos documentos for a minuta e o outro peça de parte, prevalece a revisão
 
 - Se a pessoa trouxe modelo, as reescritas seguem as fórmulas dele.
 - Ordem direta, sujeito claro, verbo de ação concreta, voz ativa.
+- Persuasão: cada conclusão tem a ponte explícita com as premissas (o que o fato prova e por quê) e responde ao argumento mais forte da parte vencida. Parágrafos que só enfileiram documentos ou posições se reescrevem com a inferência.
 - Sem travessão no meio da frase e sem dois-pontos para introduzir explicação em prosa corrida. A exceção é a citação: a frase que apresenta julgado ou trecho transcrito termina em dois-pontos, e a transcrição vem logo abaixo, em bloco recuado. Julgado solto, ou depois de frase terminada em ponto, se corrige.
 - Sem muletas: "cabe destacar", "importa ressaltar", "nesse contexto", "nesse sentido" repetido, "ou seja", "isto é", "vale dizer", "qual seja", "em suma", "destarte", "outrossim", "neste diapasão".
 - Sem adjetivo de intensidade e sem frase de efeito. Tese adversa se refuta tecnicamente, nunca se qualifica como "absurda" ou "inaceitável".
