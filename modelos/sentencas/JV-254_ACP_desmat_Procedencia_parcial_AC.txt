@@ -1,0 +1,394 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-254
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1003025-59.2020.4.01.3000
+Juízo: 3ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Dano moral coletivo
+Pontos enfrentados: Dano moral coletivo; Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Obrigação propter rem; Cadastro Ambiental Rural (CAR); Valor por hectare (Nota Técnica IBAMA); Terra pública e Terra Legal; Responsabilidade objetiva e risco integral
+Municípios citados: Manoel Urbano, Senador José Porfírio
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+G
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+3ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1003025-59.2020.4.01.3000
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:ALCIRENE DA SILVA SICA e outros
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Cuida-se de ação civil pública ambiental ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL E PELO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS
+
+NATURAIS RENOVÁVEIS – IBAMA em face de ALCIRENE DA SILVA SICA e outros, com fundamento no art. 225 da Constituição Federal, nos arts. 3º, 14 e 17 da Lei nº 6.938/81 e nos arts. 1º e 5º da Lei nº 7.347/85, visando à responsabilização civil por dano ambiental decorrente de desmatamento não autorizado de 119,46 hectares de floresta amazônica primária, no município de Manoel Urbano/AC.
+
+Segundo a petição inicial, a degradação ambiental foi identificada por meio da base de dados oficial do PRODES/INPE, processada com imagens de satélite de alta resolução (Sentinel, 20m), complementada por laudo técnico (ID 235434878) e parecer especializado (Parecer Técnico SEAP/MPF nº 885/2017). O MPF e o IBAMA atribuem frações específicas da área desmatada a cada um dos réus, com base em cruzamentos georreferenciados com os cadastros fundiários públicos (CAR e SIGEF), indicando a responsabilidade objetiva e solidária dos demandados.
+
+Foram formulados os seguintes pedidos:
+
+obrigação de não fazer, consistente na abstenção de uso da área degradada;
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+obrigação de fazer, mediante apresentação e execução de Plano de Recuperação da Área Degradada (PRAD);
+
+indenização por danos materiais e morais difusos, proporcionais à área atribuída a cada réu.
+
+O valor da causa foi estimado em R$ 1.804.656,00.
+
+Apresentaram contestação os réus José Lopes de Oliveira, Lucilene Ferreira da Silva, Maria Margarete Peixoto Martins, Rafael da Silva Pinheiro e Nazareno Pereira da Silva. Os demais foram devidamente citados, mas permaneceram inertes, conforme certidões dos autos.
+
+As principais teses defensivas foram:
+
+alegação de inépcia da inicial, por ausência de individualização da conduta;
+
+inexistência de nexo de causalidade;
+
+aplicação do princípio da insignificância;
+
+bis in idem ambiental (por cumulação de reparação e indenização);
+
+desproporcionalidade dos valores pleiteados;
+
+e, especificamente por Maria Margarete, a alegação de ilegitimidade passiva, por suposta alienação anterior à degradação.
+
+Na réplica, o MPF rebateu os argumentos, reiterando a responsabilidade civil objetiva e propter rem, bem como a validade da metodologia probatória utilizada.
+
+Vieram os autos conclusos para julgamento.
+
+É o relatório. Decido.
+
+II. FUNDAMENTAÇÃO
+
+AD INITIO – DA NATUREZA ESTRUTURAL DESTE PROCESSO.
+
+Trata-se de ação civil pública de natureza estrutural, voltada à correção de irregularidades ambientais de caráter sistêmico, o que impõe uma análise diferenciada dos elementos processuais envolvidos. As demandas estruturais exigem do magistrado uma postura ativa e adaptativa, que flexibiliza o princípio da adstrição ou congruência, sem se limitar ao que foi formalmente solicitado pelas partes. Conforme os arts. 322, § 2º, e 489, § 3º, do CPC, o pedido e a decisão judicial devem ser interpretados à luz de todos os elementos do processo, em conformidade com o princípio da boa-fé processual, especialmente em litígios que demandam uma solução mais abrangente e sistêmica. Nesse contexto, conforme destacado por Bochenek:
+
+"Nesse sentido, a interpretação do pedido inicial, da contestação e das decisões judiciais precisa considerar o contexto e a boa-fé (arts. 322, § 2º, e 489, § 3º, ambos do CPC), ou seja, a decisão judicial interpretada (e aplicada) a partir da conjugação de todos os seus elementos e em conformidade com o princípio da boa-fé. A peculiaridade está na não limitação do debate aos
+
+contornos da causa de pedir e na não vinculação ao exato pedido formulado pelas partes, isto é, na construção de um postulado mais genérico e abrangente. Logo, o disposto está em consonância com a complexidade das demandas estruturais e ocorre a flexibilidade da congruência objetiva e não se restringe aos postulados da interpretação inicial e da contestação, mas a todos os pontos que interferem, ainda que potencialmente, no litígio estrutural, ou seja, há uma constante adaptabilidade do objeto do litígio, como refere Marcella Ferraro (2015, p. 144, 153), ocorre uma certa plasticidade da demanda. Portanto, é necessária uma flexibilização procedimental a fim de tutelar o direito das partes e efetivar as políticas públicas que estão em desconformidade, por meio de um procedimento gerido e supervisionado na esfera judicial. Na medida em que os fatos são esclarecidos, os problemas e as soluções podem ser relidos e redescobertos ao longo do processo. O pedido e a decisão podem ser progressivamente adequados às alterações da realidade. Relativiza-se a estabilização da demanda (art. 329 do CPC) do processo estrutural. Nesta linha, o atual art. 493 do CPC estabelece que se, depois da propositura da ação, algum fato constitutivo, modificativo ou extintivo do direito influir no julgamento do mérito, caberá ao juiz tomá-lo em consideração, de ofício ou a requerimento da parte, no momento de proferir a decisão. Em síntese performativa, para cada processo e conflito existe um tipo de procedimento adaptável para as suas peculiaridades e particularidades." (BOCHENEK, Antônio César, Demandas estruturais: flexibilidade e gestão, in ReJuB - Rev. Jud. Bras., Brasília, Ano 1, n. 1, p. 155-178, jul./dez. 2021, p. 163-164)
+
+Esse caráter dinâmico das demandas estruturais permite a flexibilização da congruência objetiva, abrangendo fatores que podem interferir na solução do litígio além do que foi inicialmente exposto pelas partes. O art. 493 do CPC reforça essa postura, ao determinar que o juiz considere fatos novos que venham a influenciar o julgamento do mérito após a propositura da ação.
+
+Assim, a estabilização da demanda (art. 329 do CPC) é relativizada, permitindo ajustes progressivos no pedido e na decisão, conforme a realidade do caso se desenvolve. Essa plasticidade é essencial em litígios ambientais, garantindo a efetividade da tutela dos direitos difusos e a proteção do meio ambiente, mediante uma atuação jurisdicional flexível e adaptável.
+
+1. Preliminares
+
+1.1. Da alegação de inépcia da petição inicial
+
+A preliminar de inépcia deve ser rejeitada.
+
+Nos termos do art. 319 do CPC, a petição inicial deve conter exposição dos fatos e fundamentos jurídicos do pedido, o que se verifica no caso concreto. A narrativa inicial delimita com precisão: (i) a ocorrência do dano ambiental (119,46 hectares de floresta amazônica primária), (ii) o período da supressão (2016 a 2019), (iii) a base técnica de identificação da degradação (PRODES/INPE e imagens Sentinel), (iv) o cruzamento com cadastros públicos (CAR e SIGEF) e (v) a atribuição da área degradada a cada réu, com indicação do respectivo CPF e polígono correspondente.
+
+A jurisprudência consolidada reconhece a suficiência da correlação técnica entre a
+
+base geoespacial de desmatamento e os dados fundiários públicos para atribuir responsabilidade , em sede de responsabilidade civil ambiental objetiva.
+
+Portanto, a pretensão formulada atende aos pressupostos legais e processuais.
+
+1.2. Da ilegitimidade passiva arguida por Maria Margarete
+
+A responsabilidade civil por dano ambiental tem natureza objetiva e propter rem, consoante o disposto no art. 14, §1º, da Lei nº 6.938/81, bastando o vínculo jurídico com o imóvel ao tempo do fato gerador do dano.
+
+A tese da ré de que teria alienado o imóvel antes do dano não se sustenta diante das informações constantes do laudo técnico (ID 235434878), que situam o desmatamento em período anterior à alegada transferência. Não há nos autos comprovação documental inequívoca de que, ao tempo do desmate, a ré já não figurava como titular da área. Ao contrário, a área continua a ser vinculada ao seu cadastro no CAR.
+
+Portanto, é legítima a sua inclusão no polo passivo.
+
+2. DO MÉRITO
+
+2.1. Dos efeitos da revelia
+
+Os réus Alcirene da Silva Sica, Aldirene de Sica e Artemilde dos Santos Furtado foram devidamente citados e não apresentaram contestação. Incidem, portanto, os efeitos da revelia, nos termos do art. 344 do CPC, presumindo-se verdadeiros os fatos afirmados na inicial.
+
+Tal presunção reforça os elementos probatórios já existentes, validando a responsabilização pelas áreas atribuídas a essas rés.
+
+2.2. Da existência e caracterização do dano ambiental
+
+O dano ambiental está inequivocamente demonstrado nos autos. Conforme o Laudo Técnico Ambiental elaborado pelo MPF (ID 235434878), com respaldo no sistema PRODES/INPE e em imagens de satélite do Sentinel, houve desmatamento ilegal de 119,46 hectares de floresta amazônica primária no município de Manoel Urbano/AC.
+
+O Parecer Técnico nº 885/2017 – SEAP/MPF atesta a validade metodológica do cruzamento entre os dados de desmatamento e os registros fundiários oficiais. A sobreposição geoespacial realizada com base em dados do CAR e SIGEF permitiu a atribuição da degradação a frações específicas controladas ou utilizadas por cada um dos réus.
+
+Trata-se de dano ambiental real, atual, extensivo e irreversível em parte, o que atrai a aplicação plena do princípio da reparação integral (art. 225, §3º, da CF/88; art. 14, §1º, da Lei nº 6.938/81).
+
+Os documentos produzidos pelo Ministério Público Federal são provas suficientes para demonstrar o desmatamento da área em questão.
+
+O TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil
+
+acesso, a documentação produzida pelos órgãos de fiscalização ambiental é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.
+
+Nesse sentido, destaco o acórdão proferido pelo TRF da 1ª Região no julgamento da AC 1000400-93.2019.4.01.3903, reforçando que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. MEIO AMBIENTE. AÇÃO CIVIL
+
+PÚBLICA. MINISTÉRIO PÚBLICO FEDERAL – MPF. INSTITUTO
+
+BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS RENOVÁVEIS –
+
+IBAMA. PROJETO AMAZÔNIA PROTEGE. DANO AMBIENTAL. AMAZÔNIA
+
+LEGAL. DESMATAMENTO. IMAGEM DE SATÉLITE. PROGES/2016.
+
+AUTORIA. BANCO DE DADOS PÚBLICOS. REGENERAÇÃO DA ÁREA
+
+DEGRADADA. OBRIGAÇÃO PROPTER REM. INDENIZAÇÃO POR DANOS
+
+MATERIAIS E MORAIS DIFUSOS. CABIMENTO. RESPONSABILIDADE
+
+OBJETIVA. 1. Na origem, em sede de ação civil pública ajuizada pelo Ministério Público Federal e pelo IBAMA com base no Projeto "Amazônia Protege", o juízo a quo proferiu sentença condenatória impondo ao requerido obrigações de recomposição, regeneração e recuperação ambiental, bem como obrigação de pagamento de indenização por danos morais coletivos, em razão do desmatamento de 85,69 hectares em área situada no município de Senador José Porfírio/PA. 2. A responsabilidade em matéria de dano ambiental tem fundamento no art. 225, § 3º, da CF/88, segundo o qual “as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados”. 3. Quanto à obrigação de reparação dos danos ambientais no âmbito civil, é uníssona a jurisprudência sobre o caráter objetivo da responsabilidade. Sobre o tema, aliás, diz a Súmula n. 623 do Superior Tribunal de Justiça: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor”. 4. O dano ambiental identificado na propriedade da parte requerida, sob a ótica das obrigações de natureza propter rem, está suficientemente atrelado ao réu, eis que este não se desincumbiu do ônus de comprovar qualquer causa capaz de afastar o nexo causal, também demonstrado nos autos pela documentação acostada pelos autores da ação civil pública. 5. O requerido, embora regularmente citado, nem sequer apresentou contestação, tampouco ingressou durante a instrução probatória a fim de requerer a produção de qualquer prova, de modo que cabível sua responsabilização decorrente da propriedade e posse incontroversas da área desmatada. 6. É sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescindem de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o corresponde valor indenizável. 7. A jurisprudência desta Corte já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903 , Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe 25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC
+
+1000206-64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023). 8. Negado provimento à apelação da parte requerida. Parcial provimento da apelação do autor, reformando-se a sentença para fazer incluir a condenação do requerido ao pagamento de indenização por danos materiais. TRF1, AC 1000400-93.2019.4.01.3903.
+
+Relatora: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, 12ª Turma. PJe: 27/03/2024.
+
+Diante da comprovação da degradação ambiental, resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+2.3 Responsabilidade Objetiva pelo Dano Ambiental
+
+O art. 225, § 3º da Constituição Federal, em conjunto com o art. 14, § 1º da Lei n. 6.938/81, impõe, na seara civil, a responsabilização objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta, portanto, a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+No caso em apreço, o dano ambiental restou comprovado por meio da documentação que instrui a exordial, notadamente, pelo Laudo referente ao PRODES-17367 (Id. 235434878) acompanhado de imagens de satélite e desenho indicando a área desmatada, bem como a dimensão do desmatamento.
+
+É inaplicável, ainda, o princípio da insignificância, porquanto não se questiona a ocorrência de impacto ambiental na extração, restando caracterizada a prática do ilícito administrativo, o dano ao meio ambiente e o nexo de causalidade, de forma que a reparação integral é medida que se impõe (ACP 1000375-10.2019.4.01.3603, PJe 08/11/2023).
+
+2.4. Natureza propter rem e das Obrigações Ambientais
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, ainda que o réu alegue não ser o causador direto dos danos apontados na exordial, tal fato não possui o condão de afastar a sua responsabilização, uma vez que é ele o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ,
+
+como omissão ilícita.
+
+2.5. Da cumulação das obrigações de fazer e de indenizar
+
+Por força do princípio da reparação integral do dano ambiental, vigente em nosso sistema jurídico, é plenamente viável a cumulação dos pedidos de obrigação de fazer, de não fazer e de indenizar, inclusive quanto aos danos morais coletivos. Trata-se de entendimento consolidado, com amparo no art. 225, § 3º, da Constituição Federal e no art. 14, § 1º, da Lei nº 6.938/81.
+
+Assim, dispõe a súmula 629 do STJ: “Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar”.
+
+Na mesma esteira, destaco aresto do STJ:
+
+PROCESSO CIVIL. DIREITO AMBIENTAL. AÇÃO CIVIL PÚBLICA PARA
+
+TUTELA DO MEIO AMBIENTE. OBRIGAÇÕES DE FAZER, DE NÃO FAZER
+
+E DE PAGAR QUANTIA. POSSIBILIDADE DE CUMULAÇÃO DE PEDIDOS
+
+ART. 3º DA LEI 7.347/85. INTERPRETAÇÃO SISTEMÁTICA. ART. 225, § 3º, DA CF/88, ARTS. 2º E 4º DA LEI 6.938/81, ART. 25, IV, DA LEI 8.625/93 E ART. 83 DO CDC. PRINCÍPIOS DA PREVENÇÃO, DO POLUIDOR-
+
+PAGADOR E DA REPARAÇÃO INTEGRAL. 1. O sistema jurídico de proteção ao meio ambiente, disciplinado em normas constitucionais (CF, art. 225, § 3º) e infraconstitucionais (Lei 6.938/81, arts. 2º e 4º), está fundado, entre outros, nos princípios da prevenção, do poluidor-pagador e da reparação integral. Deles decorrem, para os destinatários (Estado e comunidade), deveres e obrigações de variada natureza, comportando prestações pessoais, positivas e negativas (fazer e não fazer), bem como de pagar quantia (indenização dos danos insuscetíveis de recomposição in natura), prestações essas que não se excluem, mas, pelo contrário, se cumulam, se for o caso. 2. A ação civil pública é o instrumento processual destinado a propiciar a tutela ao meio ambiente (CF, art. 129, III). Como todo instrumento, submetese ao princípio da adequação, a significar que deve ter aptidão suficiente para operacionalizar, no plano jurisdicional, a devida e integral proteção do direito material. Somente assim será instrumento adequado e útil. SUPERIOR TRIBUNAL DE JUSTIÇA 256 3. É por isso que, na interpretação do art. 3º da Lei 7.347/85 (“A ação civil poderá ter por objeto a condenação em dinheiro ou o cumprimento de obrigação de fazer ou não fazer”), a conjunção “ou” deve ser considerada com o sentido de adição (permitindo, com a cumulação dos pedidos, a tutela integral do meio ambiente) e não o de alternativa excludente (o que tornaria a ação civil pública instrumento inadequado a seus fins). É conclusão imposta, outrossim, por interpretação sistemática do art. 21 da mesma lei, combinado com o art. 83 do Código de Defesa do Consumidor (“Art. 83. Para a defesa dos direitos e interesses protegidos por este código são admissíveis todas as espécies de ações capazes de propiciar sua adequada e efetiva tutela.”) e, ainda, pelo art. 25 da Lei 8.625/1993, segundo o qual incumbe ao Ministério Público “IV - promover o inquérito civil e a ação civil pública, na forma da lei: a) para a proteção, prevenção e reparação dos danos causados ao meio ambiente (...)”. 4. Exigir, para cada espécie de prestação, uma ação civil pública autônoma, além de atentar contra os princípios da instrumentalidade e da economia processual, ensejaria a possibilidade de sentenças contraditórias
+
+para demandas semelhantes, entre as mesmas partes, com a mesma causa de pedir e com finalidade comum (medidas de tutela ambiental), cuja única variante seriam os pedidos mediatos, consistentes em prestações de natureza diversa. A proibição de cumular pedidos dessa natureza não existe no procedimento comum, e não teria sentido negar à ação civil pública, criada especialmente como alternativa para melhor viabilizar a tutela dos direitos difusos, o que se permite, pela via ordinária, para a tutela de todo e qualquer outro direito. 5. Recurso especial parcialmente conhecido e, nessa parte, desprovido (REsp 605.323/MG, Rel. Ministro José Delgado, Rel. p/ Acórdão Ministro Teori Albino Zavascki, Primeira Turma, DJ 17.10.2005, p. 179)
+
+Logo, afasto a argumentação da ré acerca da inviabilidade na cumulação de tais postulações.
+
+Por outro lado, também não prospera a alegação de duplicidade entre os pedidos de indenização por danos materiais e de recuperação da área desmatada, uma vez que são pedidos com finalidades distintas e que não se confundem.
+
+2.6. Indenização por Danos Materiais
+
+O pedido de indenização por danos materiais é igualmente procedente. Conforme destacado pela jurisprudência do TRF da 1ª Região, para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+Na espécie, conforme cálculos elaborados pelo MPF, fundados na NOTA TÉCNICA. 02001.000483/2016-33/DBFLO/IBAMA, o dano material imputado aos réus, em razão do desmatamento ilegal de 119,46 hectares em área localizada na Floresta Amazônica, município de Manoel Urbano/AC, corresponde a R$ 1.804.656,00 (um milhão, oitocentos e quatro mil e seiscentos e cinquenta e seis reais).
+
+Outrossim, o réu não desincumbiu do ônus de demonstrar parâmetros para aferição de outro valor, de modo que não vislumbro razões para o afastamento da metodologia de cálculos ofertada pelo MPF.
+
+2.7. Da proporcionalidade das indenizações
+
+O valor estimado de R$ 10.742,00 por hectare decorre de avaliação técnica fundamentada (Parecer SEAP/MPF), refletindo os custos médios de restauração ambiental no bioma amazônico.
+
+A atribuição proporcional a cada réu, com base na metragem da área desmatada sob sua responsabilidade, garante observância à proporcionalidade e à individualização da reparação, dentro dos limites da solidariedade passiva.
+
+2.8. Indenização por Danos Morais Coletivos
+
+O dano moral coletivo é espécie de reparação que busca compensar à sociedade em decorrência de condutas lesivas causadas ao meio ambiente. A degradação de uma extensa área de floresta nativa, inserida em terras públicas, configura violação aos direitos difusos e afeta não apenas o meio ambiente local, mas toda a coletividade, que depende da manutenção de um
+
+ecossistema equilibrado.
+
+Conforme o entendimento firmado pelo STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais
+
+Lado outro, o valor total de R$ 1.190.000,00 (um milhão, cento e noventa mil reais), pleiteado pelo MPF, a título de indenização por danos morais coletivos, não encontra respaldo na jurisprudência da Corte Regional, de modo que a compensação deve ser fixada em 5% do valor atribuído ao dano material.
+
+Nesse sentido:
+
+PROCESSUAL CIVIL E CONSTITUCIONAL. AÇÃO CIVIL PÚBLICA.
+
+"PROJETO AMAZÔNIA PROTEGE". MPF E IBAMA. DEGRADAÇÃO
+
+A M B I E N T A L . R E C O M P O S I Ç Ã O D A Á R E A D E G R A D A D A . RESPONSABILIDADE OBJETIVA. INDENIZAÇÃO POR DANO MORAL
+
+COLETIVO. POSSIBILIDADADE. FIXAÇÃO DE PERCENTUAL SOBRE OS
+
+MONTANTES EM DANOS MATERIAIS ATRIBUÍDOS PELA PARTE AUTORA
+
+NA PEÇA INICIAL, PROPORCIONALMENTE À PARTE QUE CABE A CADA
+
+UM DOS DEMANDADOS. CRITÉRIOS DE RAZOABILIDADE E
+
+PROPORCIONALIDADE. HONORÁRIOS ADVOCATÍCIOS. ART. 18 DA LEI
+
+Nº. 7.347/1985. APLICABILIDADE EM FAVOR DO RÉU. APELAÇÃO PARCIALMENTE PROVIDA. 1. Trata-se de apelação interposta em face de sentença que, em ação civil pública, julgou parcialmente procedente o pedido para condenar os requeridos em obrigação de fazer, consistente em apresentar PRAD, em face de desmatamento não autorizado em área de floresta nativa. 2. Na espécie, a ação civil pública teve por base levantamentos de fiscalização realizados no âmbito do Projeto Amazônia Protege, por meio da utilização de tecnologia de georreferenciamento e mapeamento por imagens de satélite, com capacidade para delimitar áreas e comprovar se houve supressão de vegetação nativa. O relatório e os laudos apresentados, bem como o cruzamento de dados públicos e a sobreposição de imagens, comprovam, de forma clara, o desmatamento de floresta primária, em área da Amazônia Legal, a caracterizar ilícito ambiental e a autorizar a responsabilização dos demandados por danos morais coletivos. 3. Viabilidade da condenação por dano moral coletivo ambiental, uma vez que afeta tanto os indivíduos que habitam e/ou retiram seu sustento da Região Amazônica, como também todos os indivíduos que fazem jus a um meio ambiente ecologicamente equilibrado e sadio, não havendo qualquer necessidade de vinculação, a esse título, da comprovação do sentimento de dor, de repulsa ou de constrangimento a uma comunidade específica. Precedente do STJ. 4. Não tendo havido condenação por danos materiais, quanto ao valor correspondente ao dano moral coletivo, em face da ausência de critério legal estabelecido, e tendo em vista os critérios de razoabilidade e de proporcionalidade, levando-se em consideração a gravidade da infração ambiental, deve ser fixado em 5% dos valores atribuídos a título de danos materiais pelo MPF na peça inicial. 5. Em relação aos honorários advocatícios, deve-se aplicar, por simetria, o art. 18 da Lei 7.347/1985. Descabimento da condenação em honorários advocatícios nas ações civis públicas. 6. Apelação parcialmente provida.
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+(AC 1000011-93.2019.4.01.4102, DESEMBARGADOR FEDERAL
+
+ALEXANDRE JORGE FONTES LARANJEIRA, TRF1 - DÉCIMA-SEGUNDA
+
+TURMA, PJe 10/07/2024 PAG.)
+
+Portanto, o valor da indenização razoável é de 5% do valor dos danos materiais, conforme parâmetros jurisprudenciais.
+
+2.9. Princípio da Insignificância Ambiental – Inaplicabilidade
+
+O argumento de que o dano seria insignificante, por se referir a áreas pequenas, não encontra respaldo jurídico nem técnico. O Supremo Tribunal Federal já afastou, em diversas oportunidades, a aplicação do princípio da insignificância a ilícitos ambientais, dado o princípio da prevenção e o caráter difuso do bem jurídico tutelado.
+
+No caso concreto, embora alguns réus tenham áreas atribuídas inferiores a 10 hectares, a degradação atinge floresta primária, sendo tecnicamente relevante e juridicamente protegida. Além disso, o somatório das áreas desmatadas demonstra um impacto expressivo, reforçando a gravidade da conduta global.
+
+III – DISPOSITIVO
+
+Ante o exposto, com fulcro no inciso I do art. 487 do CPC, JULGO PARCIALMENTE PROCEDENTES os pedidos feitos na petição inicial para:
+
+1. Reconhecer a responsabilidade civil ambiental dos réus:
+
+Alcirene da Silva Sica,
+
+Aldirene de Sica,
+
+Artemilde dos Santos Furtado,
+
+José Lopes de Oliveira,
+
+Lucilene Ferreira da Silva,
+
+Maria Margarete Peixoto Martins,
+
+Nazareno Pereira da Silva,
+
+Rafael da Silva Pinheiro.
+
+pela degradação ambiental consistente na supressão irregular de vegetação nativa primária amazônica no Município de Manoel Urbano/AC, em área total de 119,46 hectares, nos termos das frações individualizadas constantes do Laudo Técnico (ID 235434878).
+
+2. Condenar nas seguintes obrigações de fazer e de não fazer:
+
+2.1. Obrigação de não fazer:
+
+Os réus deverão abster-se de praticar qualquer intervenção, exploração ou uso
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+econômico das áreas degradadas, até que estas estejam completamente recuperadas, mediante execução de PRAD aprovado pelos órgãos competentes.
+
+2.2. Obrigação de fazer:
+
+No prazo de 90 (noventa) dias, sob pena de multa diária de R$ 1.000,00 (mil reais), cada réu deverá:
+
+Apresentar ao IBAMA e ao órgão ambiental estadual competente o respectivo Plano de Recuperação da Área Degradada (PRAD), conforme sua fração de responsabilidade delimitada nos autos;
+
+Promover a execução integral do PRAD aprovado, no prazo fixado administrativamente, com a comprovação periódica das ações de restauração.
+
+3. Condenar os réus, de forma solidária, ao pagamento de indenização:
+
+3.1. Danos materiais difusos, no valor correspondente ao custo de restauração ambiental estimado em R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais) por hectare, bem como a 5% por cento a título de dano moral coletivo, totalizando:
+
+José Lopes de Oliveira – 32 ha = R$ 343.744,00, acrescido de 5% de dano moral coletivo;
+
+Alcirene da Silva Sica – 29 ha = R$ 311.518,00, acrescido de 5% de dano moral coletivo;
+
+Maria Margarete P. Martins – 16 ha = R$ 171.872,00, acrescido de 5% de dano moral coletivo;
+
+Rafael da Silva Pinheiro – 10 ha = R$ 107.420,00, acrescido de 5% de dano moral coletivo;
+
+Nazareno Pereira da Silva – 9 ha = R$ 96.678,00, acrescido de 5% de dano moral coletivo;
+
+Lucilene Ferreira da Silva – 7 ha = R$ 75.194,00, acrescido de 5% de dano moral coletivo;
+
+Artemilde dos Santos Furtado – 5 ha = R$ 53.710,00, acrescido de 5% de dano moral coletivo;
+
+Aldirene de Sica – 4 ha = R$ 42.968,00, acrescido de 5% de dano moral coletivo;
+
+Total: R$ 1.202.104,00 (um milhão, duzentos e dois mil, cento e quatro reais), acrescido de 5% relativos aos danos morais coletivos.
+
+O valor deverá ser revertido ao Fundo de Defesa de Direitos Difusos (art. 13 da Lei nº 7.347/85), por meio de depósito judicial vinculado ao processo.
+
+Em caso de descumprimento da obrigação de “não desmatar”, acarretará em pagamento de multa diária por descumprimento da obrigação de no valor de R$ 50.000,00 (cinquenta mil reais).
+
+Suspenda-se ou mantenha-se a suspensão do Cadastro Ambiental Rural (CAR) da área até a aprovação do plano de recuperação integral do dano pelo órgão competente.
+
+Oficie-se aos Órgãos competentes para que procedam com a suspensão ou retirada do réu da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público.
+
+Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel. Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada eletronicamente.
+
+Intimem-se.
+
+Brasília/DF, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

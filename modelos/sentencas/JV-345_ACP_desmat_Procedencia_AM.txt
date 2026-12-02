@@ -1,0 +1,204 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-345
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1008790-90.2020.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil; Dano moral coletivo
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR); Dano moral coletivo; Inversão do ônus da prova; Responsabilidade objetiva e risco integral; Obrigação propter rem; Terra pública e Terra Legal; Nexo causal
+Municípios citados: Boca do Acre
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1008790-90.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:ALEXANDRE GOMES DE OLIVEIRA e outros REPRESENTANTES POLO PASSIVO: ANDRESSA RAYSSA DE SOUZA - MCI 72788, ANTONIO SERGIO BLASQUEZ DE SA PEREIRA - AC4593 e CLAUDEMIR DA SILVA - AC4641 SENTENÇA
+
+Ministério Público Federal e Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA ajuizaram ação civil pública em face de Alexandre Gomes de Oliveira e Francisco Alves de Souza Rodrigues. Os autores alegam, em resumo, o seguinte: (a) ocorrência de desmatamento ilegal de 303,56 hectares de floresta nativa no Município de Boca do Acre/AM, no bioma Amazônia, entre agosto de 2017 e julho de 2018; (b) os danos ambientais foram identificados por geotecnologia e imagens de satélite de alta resolução (PRODES/INPE), sem necessidade de vistoria in loco, no âmbito do Projeto "Amazônia Protege"; (c) a responsabilidade dos réus foi delimitada pela sobreposição da área desmatada com registros fundiários em bases públicas (CAR, SIGEF, SNCI, Terra Legal), sendo atribuídos 158 ha a Francisco e 91 ha a Alexandre; (d) os danos afetaram vegetação primária e ensejam obrigação de recomposição ambiental e reparação dos danos materiais e morais coletivos, independentemente de culpa, com base na responsabilidade objetiva ambiental.
+
+Com base nesses fatos, requereu: (a) a condenação dos réus à recomposição da área desmatada; (b) o pagamento de indenização por danos materiais (R$ 4.012.137,00) e danos morais coletivos; (c) a aplicação da responsabilidade objetiva, solidária e propter rem; (d) a inversão do ônus da prova, com base no art. 373, S 10, do CPC e nos princípios da precaução e prevenção. Foi proferida decisão liminar em 01/07/2020, assinada eletronicamente em 06/07/2020, pela 7a Vara Federal Ambiental e Agrária da SJAM: (a) indeferido o pedido de antecipação de tutela; (b) determinada a citação dos réus e a intimação dos autores; (c) dispensada a audiência de conciliação; (d) postergada a análise sobre a inversão do ônus da prova para a fase de saneamento.
+
+O IBAMA apresentou manifestação técnica e jurídica informando: (a) a imputação de responsabilidade com base em laudo técnico PRODES-16362, imagens de satélite e cruzamento com registros públicos; (b) a existência de dois processos administrativos contra Alexandre, com autos de infração por desmatamento e descumprimento de embargo; (c) que o CAR vinculado a Francisco (AM-1300706-B2DBD2D119E5484ABC38A1765245AE11) foi utilizado como base para individualização da responsabilidade; (d) que a metodologia adotada é suficiente e reconhecida juridicamente como prova técnica robusta.
+
+Os requeridos foram citados. Alexandre Gomes de Oliveira apresentou contestação em 04/03/2021 argumentando: (a) inépcia da petição inicial por ausência de correspondência entre fatos, documentos e pedidos; (b) ilegitimidade passiva por não ter praticado o desmatamento, imputando o fato a terceiros (grileiros); (c) ausência de nexo causal e conduta ilícita; (d) pedido de produção de provas técnicas e periciais para demonstrar perda da posse e ausência de benefício com o desmatamento.
+
+Francisco Alves de Souza Rodrigues apresentou contestação argumentando: (a) ilegitimidade passiva, por não deter posse ou domínio útil no período do dano (comprovado por distrato de março/2016 e contrato de cessão a Alexandre em outubro/2017); (b) indicação do terceiro possuidor, conforme art. 339 do CPC; (c) ausência de conduta omissiva ou comissiva, e ausência de nexo de causalidade; (d) crítica à generalidade da petição inicial e ausência de individualização fática; (e) protesto por todos os meios de prova em direito admitidos.
+
+O autor apresentou réplica às contestações, refutando os argumentos dos réus e destacando: (a) a vinculação dos réus à área desmatada conforme bases públicas oficiais; (b) que a responsabilidade ambiental é objetiva e solidária, não dependendo de culpa; (c) que a titularidade do CAR na época do dano gera presunção relativa de responsabilidade; (d) que o dano moral coletivo é in re ipsa, decorrente da gravidade da lesão à floresta amazônica. Foi proferida decisão de saneamento na qual o Juízo: (a) rejeitou as preliminares de incompetência da Justiça Federal, ilegitimidade passiva e inépcia da petição inicial; (b) deferiu a inversão do ônus da prova, exigindo dos réus prova da inexistência de vínculo com o dano ambiental; (c) dispensou a produção de audiência de conciliação.
+
+Francisco apresentou pedido de justiça gratuita, instruído com documentação que comprova: (a) situação de desemprego e vulnerabilidade econômica; (b) atuação anterior como pequeno produtor rural; (c) ausência de condições de suportar os custos da demanda sem prejuízo próprio.
+
+O autor juntou laudo técnico ambiental PRODES-16362, elaborado em 04/12/2019, concluindo: (a) desmatamento de 304 ha em área de floresta primária no município de Boca do Acre/AM, entre agosto/2017 e julho/2018; (b) a área desmatada se sobrepõe parcialmente ao CAR vinculado a Francisco (158 ha) e a área embargada pelo IBAMA vinculada a Alexandre (91 ha); (c) não foram apresentadas licenças ambientais; (d) a metodologia de georreferenciamento assegura alta precisão na individualização do dano; (e) os dados foram validados por cruzamento com SIGEF, SNCI, CAR, embargos e registros fundiários públicos.
+
+Francisco apresentou alegações finais reafirmando: (a) que havia se desvinculado do imóvel antes do período crítico do dano; (b) que a responsabilização exige vínculo fático, ainda que sob responsabilidade objetiva; (c) que não houve ação, omissão ou benefício econômico por sua parte; (d) que se aplica ao caso o Tema 1204/STJ: alienante cujo direito real cessou antes do dano, e que não concorreu para ele, está isento de responsabilidade; (e) que sua situação econômica recomenda justiça gratuita e produção de provas.
+
+O MPF, em alegações finais, sustentou: (a) a procedência integral da ação; (b) a condenação dos réus à reparação ambiental e indenizações por danos materiais e morais coletivos; (c) que a responsabilidade é objetiva, propter rem e solidária, bastando a vinculação cadastral à época do dano; (d) que o dano moral coletivo decorre da degradação ambiental relevante, atingindo bem difuso.
+
+Os autos vieram conclusos para sentença após a apresentação das alegações finais pelas partes. É o relatório.
+
+FUNDAMENTAÇÃO
+
+1. COMPETÊNCIA DA JUSTIÇA FEDERAL
+
+Conforme já decidido na fase de saneamento, a Justiça Federal é competente para processar e julgar a presente ação, à luz do art. 109, l, da Constituição Federal, uma vez que há atuação do Ministério Público Federal, do IBAMA (autarquia federal), bem como envolvimento de bases fundiárias sob domínio da União, com sobreposição de registros públicos vinculados à gleba federal e impacto sobre políticas ambientais de responsabilidade internacional do Brasil. 2. RESPONSABILIDADE CIVIL AMBIENTAL
+
+OBJETIVO E PROPTER REM
+
+FUNDAMENTO
+
+A responsabilidade civil ambiental, nos termos do art. 225, S30, da Constituição Federal e do art. 14, SI 0, da Lei no 6.938/81, é objetiva e se funda no risco integral. Dispensa-se a comprovação de dolo ou culpa, sendo suficiente a demonstração do nexo entre a conduta (comissiva ou omissiva) e o dano ambiental.
+
+A natureza propter rem da obrigação decorre do vínculo do réu com o bem ambiental degradado, o que se materializa por meio de cadastros públicos (CAR e embargos do IBAMA) que associam os nomes dos réus às áreas desmatadas. Essa vinculação gera presunção relativa de responsabilidade, a qual não foi elidida pela prova produzida.
+
+No caso de Francisco Alves de Souza Rodrigues, a área desmatada de 158 ha está diretamente sobreposta ao CAR no AM-1300706-B2DBD2D119E5484ABC38A1765245AE11, em nome do réu, ativo à época do desmatamento. Já em relação a Alexandre Gomes de Oliveira, há sobreposição
+
+de 91 ha à área embargada pelo Termo de Embargo no 735134/E, lavrado pelo IBAMA. Ambos os vínculos foram reconhecidos pelo laudo técnico (PRODES-16362), com base em metodologia georreferenciada validada institucionalmente.
+
+A jurisprudência ambiental consolidada admite a responsabilização solidária entre os diversos agentes relacionados ao dano, não sendo necessária a presença conjunta de todos os eventuais coautores ou beneficiários.
+
+3. INVERSÃO DO ÔNUS DA PROVA
+
+A inversão do ônus da prova foi corretamente determinada na fase de saneamento, nos termos do art. 373, SI 0, do CPC, e com fundamento nos princípios da precaução, da prevenção, do poluidor-pagador e do in dubio pro natura. Em matéria ambiental, admite-se a atribuição do dever de provar fato extintivo, modificativo ou impeditivo do direito invocado ao réu, especialmente quando o autor se vale de base técnica pública de alta precisão, como o laudo PRODES.
+
+A robustez da prova técnica apresentada
+
+— com cruzamento entre coordenadas geográficas, embargos, CAR e imagens de satélite — é suficiente para inverter o ônus da prova, exigindo-se dos réus a demonstração cabal de que não detinham a posse, o domínio útil, ou que não concorreram para o dano, direta ou indiretamente. Nenhum deles produziu prova eficaz nesse sentido.
+
+As alegações de ambos os réus sobre invasão por terceiros ou cessão anterior da posse carecem de respaldo documental e técnico suficiente para romper o nexo presumido com o dano, principalmente porque:
+
+O CAR de Francisco continuava ativo à época do desmatamento e o réu não promoveu sua exclusão ou retificação junto ao SICAR;
+
+O nome de Alexandre consta como destinatário de embargo ambiental sobre área com desmatamento consolidado no mesmo período técnico analisado (2017-2018);
+
+Nenhum dos réus apresentou prova pericial própria ou documentos hábeis à desconstrução do laudo técnico ambiental PRODES-16362.
+
+4. DA PROVA
+
+A utilização de imagens de satélite, aliada à sobreposição com o Cadastro Ambiental Rural (CAR) da autora e aos documentos técnicos produzidos pelo IBAMA constituem prova robusta e suficiente para demonstrar o desmatamento da área.
+
+Outrossim, o TRF da 1 a Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.
+
+Como se não bastasse, o CNJ editou a Recomendação CNJ n. 143/2023 que prevê a adoção do Protocolo para Julgamento das Ações Ambientais. O Protocolo para Julgamento de Ações Ambientais poderá ser adotado no âmbito de todos os órgãos do Poder Judiciário brasileiro com competência para o processo e julgamento da matéria ambiental.
+
+Art. 11 da Resolução CNJ n. 433/2021. Os magistrados poderão considerar as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório das ações judiciais ambientais.
+
+O teor do art. 11 da Resolução 433/21 reforçou a autorização às magistradas e aos magistrados quanto à possibilidade de se considerarem as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório de ações judiciais ambientais. Outrossim, o TRF 1 e o STJ foram enfáticos em suas decisões em atribuir maior precisão e confiabilidade às provas obtidas por meio do uso de bancos de dados públicos e de imagens de satélite para identificar desmatamentos ilegais, bem como chancelar a validade da dispensa de vistoria no local do dano nesses casos.
+
+O protocolo reforça que a atuação dos órgãos de meio ambiente, sejam da administração federal, dos estados ou municípios, goza de presunção de veracidade e legitimidade do ato administrativo, prevista no art. 405 do CPC, exigindo-se a prova da falsidade (CPC, art. 427). Nessa atuação, incluem-se as imagens utilizadas pelas autoridades administrativas para subsidiar a lavratura de autos de infração, laudos e posteriores procedimentos correlatas.
+
+Consequentemente, o protocolo considera que todo e qualquer pedido de realização de perícia em complemento aos elementos que embasam a propositura da ação ambiental (cível ou criminal) deverá demonstrar concretamente a necessidade da medida. A parte que requerer o complemento de prova pericial sobre área, cuja materialidade está identificada pelo uso de imagens, deverá indicar a imprescindibilidade da providência ao deslinde do caso, vedando-se a limitação de formulas genérica.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1 a Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO
+
+DE MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CARREGADEIRA.
+
+CERCEAMENTO DE DEFESA INEXISTENTE.
+
+INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO COMPROVADO POR
+
+DOCUMENTO. JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA
+
+AO PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA UTILIZAÇÃO DO
+
+BEM NO ILÍCITO AMBIENTAL. INOCORRÊNCIA. IDENTIDADE PARCIAL DOS
+
+INTEGRANTES DO QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM
+
+APREENDIDO E DA EMPRESA AUTUADA. APELAÇÃO DESPROVIDA.
+
+HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão no GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução
+
+Normativa Conjunta IBAMA/ICMBIO no 02, de 29 de janeiro de 2020, art. 15, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084-396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449-66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO FERREIRA,
+
+TRFI - SEXTA TURMA, PJe 23/06/2024).
+
+Por imperativo da presunção da legitimidade, não se pode simplesmente ignorar a prova produzida por agentes públicos ou qualquer medição oficial feita por órgão do Estado ou conveniado a este, sem que se apresentem elementos jurídicos ou técnicos que minimamente justifiquem a realização da prova pericial e/ou se argumente indicando quais prejuízos concretos teriam com a não realização desta prova.
+
+Pelo exposto acima, entendo comprovado o dano ambiental e o nexo de causalidade. 5. DANO MATERIAL AMBIENTAL
+
+O desmatamento de 303,56 hectares de floresta primária, ainda que em áreas não diretamente sobrepostas a Unidades de Conservação ou Terras Indígenas, configura degradação de bem ambiental difuso, irreversível em curto prazo e lesivo ao equilíbrio ecológico, à biodiversidade e à função climática do bioma Amazônia.
+
+A quantificação do dano material foi corretamente apresentada pelo autor com base na estimativa de valor por hectare desmatado, apurado em R$ 10.742,00/ha.
+
+Assim, a indenização postulada na inicial é o valor que deve ser imputado na condenação. Condeno, então, o réu FRANCISCO ALVES DE SOUZA RODRIGUES no montante de R$ 1.697.236,OO e o réu ALEXANDRE GOMES DE OLIVEIRA no montante de R$ 977.522,00.
+
+6. DANO MORAL COLETIVO
+
+O dano moral coletivo é igualmente procedente. A destruição de floresta primária na Amazônia Legal, por si só, ofende valores constitucionais fundantes, como o direito ao meio ambiente ecologicamente equilibrado (art. 225, CF), de titularidade difusa e transgeracional. Trata-se de
+
+dano in re ipsa, cuja gravidade não exige demonstração específica de abalo social ou prejuízo mensurável.
+
+A jurisprudência pátria tem admitido a cumulação da obrigação de reparar o dano material com a indenização por dano moral coletivo, inclusive como medida pedagógica, dissuasória e preventiva de novas lesões ambientais.
+
+Condeno, então, FRANCISCO ALVES DE SOUZA RODRIGUES ao pagamento de indenização por dano moral coletivo no valor de R$ 84.861 (oitenta e quatro mil, oitocentos e sessenta e um reais e oitenta centavos), equivalente a 5% do valor do dano material a ele imputado, com correção monetária desde a data da sentença e juros moratórios a partir da citação. Condeno, então, ALEXANDRE GOMES DE OLIVEIRA ao pagamento de indenização por dano moral coletivo no valor de R$ 48.876,10 (quarenta e oito mil, oitocentos e setenta e seis reais e dez centavos), correspondente a 5% do valor do dano material que lhe foi atribuído, com correção monetária desde a data da sentença e juros moratórios a partir da citação.
+
+DISPOSITIVO
+
+Ante o exposto, julgo procedente o pedido, com fundamento no art. 487, l, do Código de Processo Civil, para:
+
+1. Reconhecer a prática de desmatamento ilegal de 303,56 hectares de floresta nativa no Município de Boca do Acre/AM, no período entre agosto de 2017 e julho de 201 8, por meio da conduta comissiva, omissiva ou tolerante dos réus, conforme detalhado no Laudo Técnico PRODES-16362 e nos dados fundiários públicos.
+
+2. Condenar solidariamente os réus Francisco Alves de Souza Rodrigues e Alexandre Gomes de Oliveira à obrigação de fazer consistente na recomposição integral da área degradada, nos termos do art. 225, 530 da Constituição Federal e art. 14, SIO da Lei no 6.938/81 , observado o seguinte:
+
+A recomposição deve obedecer plano técnico a ser aprovado previamente pelo IBAMA, no prazo de até 120 (cento e vinte) dias contados do trânsito em julgado, sob pena de multa diária de R$ 1.000,00 por descumprimento.
+
+O plano deverá conter cronograma físico-financeiro e medidas de restauração compatíveis com vegetação nativa do bioma Amazônia.
+
+Em caso de inércia ou recusa, autoriza-se desde logo a execução específica pelo ente público, com possibilidade de bloqueio de valores e bens dos réus para custeio da recuperação.
+
+3. Caso descumprida a obrigação de fazer anterior, condenar FRANCISCO ALVES DE SOUZA RODRIGUES ao pagamento de indenização por danos materiais no valor de R$ 1.697.236,00 (um milhão, seiscentos e noventa e sete mil, duzentos e trinta e seis reais), com correção monetária desde o evento danoso (julho de 201 8), juros desde a citação, conforme Manual de Cálculos da Justiça Federal.
+
+4. Caso descumprida a obrigação de fazer anterior, condenar ALEXANDRE GOMES DE OLIVEIRA ao
+
+pagamento de indenização por danos materiais no valor de R$ 977.522,00 (novecentos e setenta e sete mil, quinhentos e vinte e dois reais), com correção monetária desde o evento danoso (julho de 201 8), juros desde a citação, conforme Manual de Cálculos da Justiça Federal.
+
+5. Condenar FRANCISCO ALVES DE SOUZA RODRIGUES ao pagamento de indenização por dano moral coletivo no valor de R$ 84.861 ,80 (oitenta e quatro mil, oitocentos e sessenta e um reais e oitenta centavos), equivalente a 5% do valor do dano material a ele imputado, com correção monetária desde a data da sentença e juros moratórios a partir da citação, conforme Manual de Cálculos da Justiça Federal.
+
+6. Condenar ALEXANDRE GOMES DE OLIVEIRA ao
+
+pagamento de indenização por dano moral coletivo no valor de R$ 48.876,10 (quarenta e oito mil, oitocentos e setenta e seis reais e dez centavos), correspondente a 5% do valor do dano material que lhe foi atribuído, com correção monetária desde a data da sentença e juros moratórios a partir da citação, conforme Manual de Cálculos da Justiça Federal.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - Agint no RESP 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, S 30, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1 a Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado:
+
+Incluam-se os nomes dos réus no Cadastro de Devedores Ambientais (CDA);
+
+Proceda-se à comunicação ao IBAMA e ao MPF para fins de execução ambiental;
+
+Certifiquem-se os prazos para elaboração do plano de recuperação ambiental (PRA) e adotem-se as medidas executivas cabíveis, conforme item 2.
+
+Marcelo Fidalgo Neves
+
+Juiz Federal Substituto
+
+MANAUS, 3 de abril de 2025.
+
+ID do documento: 2180314740
+
+IMPRIMIR
+
+250403165933431 ooooc
+
+GERAR PDF

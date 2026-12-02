@@ -1,0 +1,116 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-483
+Decisão · Ação civil pública · Auto de infração, multa e embargo
+Processo: 1000624-79.2020.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Decisão · Data: 04/04/2025
+Resultado: Decisão de saneamento
+Temas: Auto de infração, multa e embargo; Prova, perícia e imagens de satélite; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Cadastro Ambiental Rural (CAR)
+Municípios citados: Altamira
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000624-79.2020.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:DIEGO SOUKEF CAMPOS
+
+REPRESENTANTES POLO PASSIVO: LEONARDO MINOTTO LUIZE - PA12712
+
+DECISÃO
+
+I - Relatório
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal em face de Diego Soukef Campos, com o objetivo de promover a reparação e recuperação de danos ambientais decorrentes da suposta destruição de 102,33 hectares de floresta amazônica, sem a devida autorização dos órgãos ambientais competentes.
+
+A petição inicial sustenta que o dano ambiental foi constatado a partir de imagens de sensoriamento remoto e confirmado em vistoria presencial no dia 05/04/2019, durante a Operação GCDA do IBAMA, no interior do Projeto de Desenvolvimento Sustentável Terra Nossa, situado no Distrito de Castelo dos Sonhos, município de Altamira/PA. Os dados constam no Auto de Infração nº 9148159-E, no Relatório de Fiscalização nº 22/2019 e no Termo de Embargo nº 781932-E, todos lavrados pelo IBAMA.
+
+A fiscalização identificou três áreas desmatadas denominadas “área 1”, “área 2” e “área 3”, cujas extensões foram de 75 ha, 13,29 ha e 14,04 ha, respectivamente. As intervenções incluíram corte raso da vegetação com uso de trator de esteiras e implantação de pastagem, além da existência de sede recém-construída e presença de animais.
+
+A autoria foi atribuída a Diego Soukef Campos, com base em informações prestadas por seus irmãos e pai, além da constatação da presença de sede na área desmatada e declaração do genitor admitindo a intenção de desenvolver atividade agropecuária no local.
+
+O MPF requer:
+
+a) abstenção de novos desmatamentos;
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+b) decretação de indisponibilidade de bens do réu;
+
+c) suspensão do Cadastro Ambiental Rural (CAR);
+
+d) condenação ao pagamento de indenização por danos materiais e morais coletivos.
+
+Em decisão liminar, foi deferida parcialmente a tutela de urgência para determinar a abstenção de novas condutas lesivas e a apresentação do PRAD, sob pena de multa diária de R$ 50.000,00 (Id. Num. 218368914 - Pág. 1).
+
+A parte ré, em contestação, alegou preliminarmente a incompetência da Justiça Federal, sustentando que a área não pertence à União, mas sim ao Estado do Pará, com base em decretos federais revogados. Impugnou também a legitimidade ativa do MPF e a sua própria legitimidade passiva, além de alegar a ocorrência de prescrição. No mérito, contestou os valores apresentados pelo MPF como indenização e questionou a confiabilidade das provas baseadas em imagens de satélite, além de afirmar que não houve comprovação técnica efetiva do dano (Id. Num. 1679945965 - Pág. 1).
+
+Foi apresentado parecer técnico particular, elaborado por engenheiro agrônomo, sustentando que o desmatamento identificado não se sobrepõe integralmente à propriedade do requerido, denominada Estância Vô Chico, registrada no CAR sob nº PA-1500602-ED64C3460662495083B4B30583DC93B9 (Id. Num. 1679945968 - Pág. 1).
+
+O Ministério Público Federal, em réplica, rechaçou as preliminares, reafirmando a competência da Justiça Federal com base na localização do imóvel em área de domínio federal (PDS Terra Nossa). Reforçou ainda os fundamentos probatórios e requereu a rejeição das teses defensivas (Id. Num. 2089284667 - Pág. 1).
+
+Em manifestação recente, a defesa requereu: a) o saneamento processual (arts. 357 e 373 do CPC); b) a oitiva do réu e do profissional que elaborou o parecer técnico; c) a realização de perícia ambiental para delimitação da área supostamente degradada e sua valoração (Id. Num. 2122937789 - Pág. 1).
+
+É o relatório. Decido.
+
+Concluída a fase preponderantemente postulatória, com a defesa dos réus e a réplica, compete ao juízo promover o saneamento do feito, nos termos do art. 357 do CPC. Para tanto, enfrento as preliminares pendentes para, em seguida, tratar da questão do ônus probatório.
+
+a) Incompetência absoluta
+
+A alegação de que a área degradada não integra patrimônio da União não merece acolhida. O dano ocorreu no interior do PDS Terra Nossa, conforme coordenadas geográficas apontadas no auto de infração n.º 9148159-E e confirmadas pelo Relatório de Fiscalização do IBAMA. A área em questão está sob a tutela do Instituto Nacional de Colonização e Reforma Agrária – INCRA, configurando-se como bem da União, atraindo a competência da Justiça Federal nos termos do art. 109, I, da CF.
+
+b) Ilegitimidade ativa
+
+A defesa, em contestação, alega ilegitimidade ativa do Ministério Público Federal pra atuar na condição de autor da ação posto que seria - em tese, beneficiário do produto das indenizações eventualmente concedidas. Razão não assiste ao réu. É legítima a atuação do Ministério Público Federal como autor da presente ação civil pública ambiental, nos termos do art. 129, III, da CF/88 e dos arts. 1º e 5º da Lei nº 7.347/85. A titularidade da ação decorre da função institucional do MPF de defesa dos interesses difusos e coletivos, entre os quais se insere o meio ambiente.
+
+c) Ilegitimidade passiva
+
+A autoria do desmatamento foi robustamente comprovada nos autos. O auto de infração, relatório técnico, depoimentos colhidos e a confirmação dos familiares do requerido indicam que o imóvel “Estância Vô Chico” é de propriedade de Diego Soukef Campos, o qual autorizou e dirigiu a supressão da vegetação, conforme confirmado por seu genitor e irmãos. Veja-se:
+
+A presença de sede construída e atividade agropecuária na área embargada reforça o vínculo direto entre o dano e a atuação do réu.
+
+d) Ilegitimidade em razão da matéria
+
+A tese de que a Justiça Estadual seria competente por não se tratar de discussão sobre domínio federal também não prospera. A jurisprudência consolidada do Superior Tribunal de Justiça admite a competência da Justiça Federal quando há interesse direto de órgão federal (IBAMA) e quando o dano atinge área pública sob domínio da União, como é o caso do assentamento federal “Terra Nossa”. A pretensão de reparação civil do dano ambiental causado em área pública federal impõe o reconhecimento da competência da Justiça Federal.
+
+e) Ônus da prova
+
+Requer a defesa, na manifestação de Id. Num. 2122937789 - Pág. 1, decisão sobre a distribuição do ônus da prova. No entanto, o ônus da prova já foi distribuído, consoante decisão de Id. Num. 218368914 - Pág. 4, motivo pelo qual deixo de apreciar o pedido, neste ponto.
+
+f) Ponto controvertido
+
+A controvérsia central gira em torno da existência e extensão do dano
+
+ambiental causado pelo requerido, notadamente a destruição de 102,33 hectares de vegetação nativa da Floresta Amazônica, sem licença ambiental válida, em área localizada no interior do PDS Terra Nossa. Discutem-se, ainda, a autoria e o nexo de causalidade entre a conduta do réu e o dano ambiental constatado, a validade e suficiência das provas produzidas no procedimento administrativo ambiental e, por fim, os parâmetros para fixação das obrigações de fazer e não fazer, bem como da indenização por danos materiais e morais coletivos.
+
+g) Produção de provas
+
+Requereu o réu a produção de prova oral, consistente na sua oitiva, bem como na do profissional responsável pela elaboração do parecer técnico juntado aos autos. Ademais, pugnou pela realização de perícia técnica e ambiental para demonstrar o alegado e caso haja algum polígono de desmatamento em sua área, que seja nomeado perito para determinar a extensão e valoração dos danos (Id. Num. 2122937789 - Pág. 1).
+
+Considerando o ponto controvertido, entendo como relevante a produção de prova pericial para determinação da exata localização do dano – acaso existente, bem como sua extensão e valorização. Por outro lado, indefiro a produção da prova oral, porque desnecessária. A defesa do réu já consta dos autos (contestação), bem como o parecer do especialista (Id. Num. 1679945968 - Pág. 1).
+
+Ante o exposto, declaro saneado o processo. Intimem-se as partes para, querendo, manifestarem-se (art. 357, §1º, do CPC).
+
+Em nada sendo requerido, à Secretaria para designação/indicação de perito apto à realização da perícia adequada à demanda.
+
+Intime-se. Cumpra-se.
+
+Brasília/DF, data da assinatura digital.
+
+Assinado digitalmente
+
+FERNANDA GATTASS OLIVEIRA FIDELIS
+
+Juíza Federal Substituta
+
+Assinado eletronicamente por: FERNANDA GATTASS OLIVEIRA FIDELIS - 04/04/2025

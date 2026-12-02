@@ -1,0 +1,238 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-081
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000019-70.2019.4.01.4102
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Prescrição na esfera cível
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Prescrição; Dano moral coletivo; Ilegitimidade passiva; Terra pública e Terra Legal; Recuperação da área e PRAD; Obrigação propter rem; Revelia
+Municípios citados: Nova Mamoré
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000019-70.2019.4.01.4102
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros
+
+POLO PASSIVO:EDILEUZA FERREIRA DE ALENCAR e outros REPRESENTANTES POLO PASSIVO: ELESSANDRA APARECIDA FERRO - RO4883, HENRIQUE SCARCELHI SEVERINO - RO2714 e SUELLEN SANTANA DE JESUS - RO5911
+
+SENTENÇA
+
+Relatório
+
+Trata-se de ação civil pública por dano ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de Ademilson Rodrigues Lima e Sodré Augusto Gasparello. A petição inicial relata que os requeridos teriam promovido o desmatamento ilegal de 205,64 hectares de floresta nativa primária no município de Nova Mamoré/RO, em área sobreposta à Terra Indígena Karipuna e localizada a menos de 30 km de unidade de conservação federal, sem qualquer autorização dos órgãos ambientais competentes. A supressão de vegetação teria ocorrido no ano de 2016, sendo detectada por imagens do sistema PRODES/INPE, no contexto do Projeto Amazônia Protege. As áreas afetadas foram delimitadas e individualizadas por meio de georreferenciamento, sendo atribuídas aos réus, respectivamente, 122,47 hectares (Sodré) e 68,09 hectares (Ademilson).
+
+Diante desses fatos, os autores requereram a condenação dos réus à reparação integral do dano ambiental por meio da recuperação da área degradada, ou, subsidiariamente, ao pagamento de indenização equivalente, fixando-se, ainda, indenizações por dano material no valor de R$ 2.046.995,52 e por dano moral coletivo no valor de R$ 1.023.497,76. Os pedidos foram formulados de maneira proporcional à suposta responsabilidade individual de cada réu.
+
+Citados, Ademilson e Sodré apresentaram contestação conjunta (ID 469420863), alegando, em preliminar, a ilegitimidade passiva, sob o fundamento de que haviam vendido os imóveis em 2014, mais de dois anos antes da data de desmatamento
+
+indicada na petição inicial. Afirmaram que não mais detinham a posse ou o domínio das áreas à época dos fatos, e que a responsabilidade recairia sobre Edileuza Ferreira de Alencar, primeira adquirente, e sobre Romildo Cardoso Damaceno, que a sucedeu na posse. Juntaram aos autos contratos de compra e venda com firma reconhecida (ID 469443869 e ID 469443884), declarações de testemunhas (ID 469443895 e 469443898) e laudo técnico indicando que o desmatamento teria ocorrido apenas em 2017, contrariando os dados do PRODES/2016.
+
+Em réplica, o Ministério Público Federal refutou as alegações dos réus, invocando a teoria da asserção, segundo a qual a análise da legitimidade das partes se dá com base nos fatos narrados na petição inicial. Afirmou que registros públicos (CAR, Terra Legal, SIGEF) vinculam os requeridos à área desmatada e reforçam sua legitimidade passiva. Requereu, ainda, a inclusão de Edileuza Ferreira de Alencar e Romildo Cardoso Damaceno no polo passivo da demanda, como litisconsortes.
+
+Sobreveio decisão interlocutória (ID 1020133762) que rejeitou a preliminar de ilegitimidade passiva e indeferiu o pedido de substituição processual, reconhecendo que os vínculos fundiários existentes justificavam a permanência dos réus no feito. Ao mesmo tempo, acolheu o pedido do MPF e determinou a inclusão de Edileuza e Romildo como litisconsortes passivos, ordenando sua citação, além de intimar os réus originários para especificação de provas.
+
+Na sequência, Ademilson e Sodré apresentaram petição alegando a existência de litispendência entre a presente ação e outra ação civil pública em trâmite na mesma vara, ajuizada com base em dados do PRODES/2018 (ID 1032004272). Sustentaram que ambas as ações possuem identidade de partes, causa de pedir e pedido, e que a suposta área desmatada seria, na verdade, a mesma, havendo apenas atualização na detecção do desmatamento. Juntaram laudos técnicos indicando sobreposição entre os polígonos das áreas atribuídas nos dois processos e demonstrando que a soma das áreas desmatadas atribuídas a cada réu superaria a extensão total dos imóveis.
+
+O MPF manifestou-se pelo afastamento da alegação de litispendência, esclarecendo que o sistema PRODES realiza mapeamentos anuais e não repete áreas já identificadas em anos anteriores, o que afastaria a identidade entre os objetos das ações (ID 1107077750). Afirmou, ainda, que os eventos de desmatamento detectados são distintos no tempo e no espaço.
+
+Nova decisão interlocutória (1401769778) foi proferida, deferindo a produção de prova testemunhal requerida por Ademilson e Sodré, com designação de audiência virtual para oitiva das testemunhas. A análise da litispendência foi postergada para ser apreciada na audiência designada.
+
+Edileuza Ferreira de Alencar apresentou contestação (ID 2000821165). Alegou, preliminarmente, sua ilegitimidade passiva, sustentando que teria vendido os imóveis a Romildo Cardoso Damaceno em 20 de setembro de 2016, antes do desmatamento supostamente ocorrido. Apresentou laudo técnico de assistente pericial indicando que a supressão de vegetação teria se iniciado apenas em 26 de junho de 2017, com avanço até outubro do mesmo ano, totalizando cerca de 176 hectares. No
+
+mérito, negou qualquer relação com os fatos e invocou a aplicação da prescrição trienal, nos termos do Código Civil.
+
+O Ministério Público Federal impugnou a contestação de Edileuza, sustentando que a responsabilidade por dano ambiental é objetiva e propter rem, bastando a existência de vínculo jurídico com a área (ID 2143424605). Invocou precedentes do STJ e reafirmou a legitimidade passiva da requerida. Requereu o afastamento da alegação de prescrição e o reconhecimento da revelia de Romildo Cardoso Damaceno, que, embora citado, não apresentou contestação.
+
+Em decisão proferida em 27 de agosto de 2024 (ID 2144128658), o juízo rejeitou a preliminar de ilegitimidade passiva de Edileuza, com base na teoria da asserção e na existência de vínculos fundiários comprovados nos autos. Decretou, ainda, a revelia de Romildo, ressalvando os efeitos materiais em razão do interesse público envolvido. Determinou que ambos os litisconsortes especificassem, justificadamente, as provas que pretendem produzir, inclusive com eventual apresentação de rol de testemunhas e quesitos para futura perícia.
+
+Após, em decisão de ID 2153841122 o juízo determinou a intimação das partes para apresentar as testemunhas que desejam realizar a oitiva, bem como que a oitiva fosse realizada no bojo do processo 1005932-05.2020.4.01.4100, em trâmite na mesma vara. Assim sendo, foi realizada audiência de instrução e julgamento no bojo do processo 1005932-05.2020.4.01.4100 (ID 2158132290 do processo 1005932- 05.2020.4.01.4100).
+
+É o relatório.
+
+Fundamentação
+
+As questões em debate neste caso envolvem a apuração de responsabilidade civil por dano ambiental decorrente de desmatamento ilegal de vegetação nativa em área localizada na Amazônia Legal, conforme detectado por imagens de satélite do PRODES/INPE, exercício de 2016, no Município de Nova Mamoré/RO, com área total de 205,64 hectares, sem autorização dos órgãos ambientais competentes. A análise abrange também a legitimidade passiva e a verificação do nexo causal entre os réus e a degradação.
+
+Da Preliminar de Litispendência – Inexistência de Identidade de Demandas
+
+Os réus Ademilson Rodrigues Lima e Sodré Augusto Gasparello suscitaram a preliminar de litispendência, ao argumento de que os fatos discutidos na presente Ação Civil Pública — desmatamento ilegal identificado pelo PRODES/INPE no ano de 2016 — seriam os mesmos já judicializados na ACP nº 1005932-05.2020.4.01.4100, baseada em dados do PRODES/2018, também em trâmite nesta Seção Judiciária. Sustentam que haveria identidade de partes, causa de pedir e pedido, conforme previsão do art. 337, §§ 1º e 2º, do Código de Processo Civil, de modo a impor a extinção do presente feito, nos
+
+termos do art. 485, V, do CPC.
+
+Ocorre que tal argumentação não merece acolhimento, conforme bem demonstrado na manifestação do Ministério Público Federal. O MPF esclareceu, com base em dados técnicos oficiais, que o PRODES (Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite) realiza levantamentos anuais e autônomos, correspondendo cada ciclo a um novo mapeamento dos polígonos de supressão de vegetação. Assim, os dados do PRODES/2016 e do PRODES/2018 não se sobrepõem, tampouco repetem informações anteriores.
+
+O MPF explicou, ainda, que os polígonos identificados no PRODES passam por processo técnico de revisão e exclusão de sobreposições, sendo certo que cada base georreferenciada utilizada em ação judicial ambiental corresponde a evento de desmatamento distinto, captado com critérios próprios e validados por métodos científicos consolidados. Não havendo coincidência entre as shapes, tampouco identidade no recorte temporal, não se verifica a tríplice identidade exigida para o reconhecimento da litispendência.
+
+O simples fato de as áreas estarem próximas ou eventualmente se encontrarem dentro de um mesmo perímetro fundiário não descaracteriza a independência dos atos ilícitos ambientais praticados em anos distintos, especialmente quando os danos ambientais são detectados de forma autônoma, com base em imagens e sistemas de georreferenciamento oficiais.
+
+Por fim, cumpre observar que o argumento da parte ré se assenta em laudo particular que busca estabelecer suposta sobreposição de áreas, mas que não possui o condão de infirmar os dados públicos, técnicos e objetivos do PRODES, os quais gozam de presunção relativa de veracidade.
+
+Diante disso, rejeito a preliminar de litispendência, nos termos da fundamentação acima, determinando o regular prosseguimento do feito.
+
+Quanto aos réus Ademilson Rodrigues Lima e Sodré Augusto Gasparello
+
+Afasto, de início, a preliminar de ilegitimidade passiva arguida por Ademilson e Sodré. Com base na teoria da asserção, consolidada na jurisprudência do Superior Tribunal de Justiça, a legitimidade deve ser verificada com base na narrativa exposta na inicial, não se confundindo com a responsabilização no mérito. A existência de registros fundiários no CAR, SIGEF e Terra Legal, vinculando os réus às áreas desmatadas, justificou sua inclusão no polo passivo.
+
+Entretanto, no exame do mérito, à luz das provas carreadas aos autos, verifica-se que não há responsabilidade ambiental a ser atribuída a esses réus. A documentação juntada aos autos, especialmente os contratos de compra e venda com firma reconhecida (IDs 469443869 e 469443884), e a escritura declaratória da compradora Edileuza (ID 469443889), demonstram que Ademilson e Sodré alienaram os imóveis em março de 2014. A cadeia dominial posterior também está
+
+comprovada, com a revenda das áreas a Romildo Cardoso Damaceno em setembro de 2016 (ID 469443869).
+
+As provas testemunhais produzidas em juízo, bem como os laudos técnicos ambientais apresentados pelas defesas, corroboram que o desmatamento se iniciou em agosto de 2016 (ID 28099475), portanto, mais de dois anos após a saída dos réus da posse das propriedades.
+
+Diante desse contexto fático, aplica-se ao caso o entendimento consolidado pelo Superior Tribunal de Justiça no Tema Repetitivo nº 1204, nos seguintes termos:
+
+“As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.”
+
+(STJ, 1ª Seção, REsps 1.953.359/SP e 1.962.089/MS, Rel. Min. Assusete Magalhães, j. 13/09/2023)
+
+Ademais, na audiência nos autos do processo nº 1005932- 05.2020.4.01.4100, as testemunhas, incluindo a Sra. EDILEUZA, informaram que após a venda dos imóveis os réus Srs. ADEMILSON e SODRÉ não estiveram mais nos imóveis desmatados objetos da presente ação.
+
+No caso, não se evidenciou qualquer conduta ativa, omissiva ou mesmo benefício por parte dos réus Ademilson e Sodré em relação ao desmatamento ocorrido em 2016. Ao contrário, as provas apontam que não tinham mais posse nem domínio sobre os imóveis, tendo transferido os direitos fundiários com a devida formalização.
+
+Assim, impõe-se a rejeição dos pedidos formulados contra esses dois réus, por ausência de responsabilidade objetiva ambiental.
+
+Quantos aos réus Edileuza Ferreira de Alencar e Romildo Cardoso Damaceno
+
+Quanto à Edileuza e Romildo, há nos autos elementos suficientes para o acolhimento do pedido de condenação.
+
+Edileuza figurou como proprietária e possuidora das áreas inclusive em período em que se iniciou a supressão da vagetação dos imóveis, sendo inclusive responsável pela alienação ao corréu Romildo em 20/09/2016, data próxima da efetiva ocorrência da degradação apontada pelo PRODES. A atuação de Edileuza, seja como titular fundiária ou possuidora, configura nexo de vínculo suficiente para responsabilização objetiva pela degradação ambiental, nos termos do art. 14, §1º, da Lei nº 6.938/81.
+
+Ademais, em audiência nos autos do processo nº 1005932- 05.2020.4.01.4100 a Sra. EDILEUZA informou que mesmo após a venda do imóvel
+
+continuou a residir próximo a este imóvel, tendo se mudado de lá apenas no ano de 2023, de modo que presenciou o desmatamento da propriedade e se manteve inerte.
+
+Já Romildo, que foi citado, não apresentou contestação e teve decretada a revelia (ID 2144128658), manteve a titularidade da área no momento do desmatamento,após adquiri-lo da Sra. EDILEUZA, e não logrou demonstrar qualquer excludente de responsabilidade.
+
+Quanto à materialidade, o DEMONSTRATIVO DE ALTERAÇÃO NA COBERTURA VEGETAL (ID 28099475) demonstra que o desmatamento se iniciou em 01/08/2016, enquanto a Sra. EDILEUZA ainda era a proprietária/possuidora do imóvel.
+
+Importa lembrar que a jurisprudência do Superior Tribunal de Justiça é firme quanto à presunção de veracidade das imagens de satélite do PRODES e à validade das provas produzidas tecnicamente por órgãos oficiais, como o IBAMA e o MPF:
+
+PROCESSUAL CIVIL E AMBIENTAL. AÇÃO CIVIL PÚBLICA.
+
+D E S M A T A M E N T O N A A M A Z Ô N I A . E S T A D O D O P A R Á . RESPONSABILIDADE CIVIL PELA DEGRADAÇÃO AMBIENTAL.
+
+ILEGITIMIDADE PASSIVA AD CAUSAM. EXISTÊNCIA DO DANO.
+
+IMPOSSIBILIDADE DE REVISÃO DE DOCUMENTOS PÚBLICOS . MAPAS
+
+E IMAGENS DE SATÉLITE. ART. 405 DO CÓDIGO DE PROCESSO CIVIL
+
+DE 2015. SÚMULA 7 DO STJ . 1. O Tribunal de origem afirma que a jurisprudência do STJ atribui, sob o influxo da teoria do risco integral, natureza objetiva, ilimitada, solidária, propter rem e imprescritível à responsabilidade civil ambiental. Nesse sentido: REsp 1.644 .195/SC, Relator Ministro Herman Benjamin, Segunda Turma, DJe 8/5/2017; e AgRg no REsp 1421163/SP, Rel. Ministro Humberto Martins, Segunda Turma, DJe 17/11/2014. Transcreve precedente da Segunda Turma: "a obrigação civil de reparar o dano ambiental é do tipo propter rem, porque, na verdade, a própria lei já define como poluidor todo aquele que seja responsável pela degradação ambiental - e aquele que, adquirindo a propriedade, não reverte o dano ambiental, ainda que não causado por ele, já seria um responsável indireto por degradação ambiental (poluidor, pois)" ( REsp 1.251 .697/PR, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 17/4/2012). 2.
+
+Segundo o acórdão recorrido, inexiste direito adquirido à degradação . O novo proprietário assume o ônus de manter a integridade do ecossistema protegido, tornando-se responsável pela recuperação, mesmo que não tenha contribuído para o desmatamento ou destruição. Precedentes do STJ. 3. Quanto aos documentos apontados no recurso, forçoso concluir que analisar as questões trazidas pela parte recorrente implica o revolvimento do conteúdo fático-probatório dos autos, o que é vedado nesta estreita via, ate a incidência da Súmula 7 do STJ: "A pretensão de simples reexame de prova não enseja recurso especial ." 4. Acrescente-se que, consoante o art. 405 do CPC/2015, laudo, vistoria, relatório técnico, auto de infração, certidão, fotografia, vídeo, mapa, imagem de satélite, declaração e outros atos elaborados por agentes de qualquer órgão do Estado possuem presunção (relativa) de legalidade, legitimidade e veracidade, por se enquadrarem no conceito geral de documento público. Tal qualidade
+
+jurídica inverte o ônus da prova, sem impedir, por óbvio, a mais ampla sindicância judicial . Por outro lado, documento público ambiental, sobretudo auto de infração, não pode ser desconstituído por prova judicial inconclusiva, dúbia, hesitante ou vaga, mais ainda quando realizada muito tempo após a ocorrência do comportamento de degradação do meio ambiente. 5. Em época de grandes avanços tecnológicos, configuraria despropósito ou formalismo supérfluo negar validade plena a imagens de satélite e mapas elaborados a partir delas. Ou, em casos de desmatamento apontados por essas ferramentas altamente confiáveis, exigir a realização de prova testemunhal ou pericial para corroborar a degradação ambiental . 6. Recurso Especial parcialmente conhecido e, nessa parte, não provido.
+
+(STJ - REsp: 1778729 PA 2018/0261005-0, Relator.: Ministro HERMAN BENJAMIN, Data de Julgamento: 10/09/2019, T2 - SEGUNDA TURMA, Data de Publicação: DJe 11/09/2020)
+
+Nesse contexto, a responsabilidade ambiental de Edileuza e Romildo é objetiva e solidária, e impõe a condenação à reparação do dano ambiental, na forma da legislação ambiental vigente.
+
+Da suposta prescrição
+
+A tese de prescrição trienal, arguida por Edileuza com base no art. 206, §3º, V, do Código Civil, não prospera.
+
+A jurisprudência majoritária, tanto do STJ quanto do STF, reconhece a imprescritibilidade da pretensão de reparação por dano ambiental, nos termos do art. 225, §3º, da Constituição Federal, diante da natureza difusa e indisponível do bem jurídico tutelado. O dano ambiental constitui hipótese típica de interesse coletivo de fruição intergeracional, de modo que a proteção não se submete ao decurso do tempo.
+
+RECURSO EXTRAORDINÁRIO. REPERCUSSÃO GERAL. TEMA 999.
+
+C O N S T I T U C I O N A L . D A N O A M B I E N T A L . R E P A R A Ç Ã O . IMPRESCRITIBILIDADE. 1 . Debate-se nestes autos se deve prevalecer o princípio da segurança jurídica, que beneficia o autor do dano ambiental diante da inércia do Poder Público; ou se devem prevalecer os princípios constitucionais de proteção, preservação e reparação do meio ambiente, que beneficiam toda a coletividade. 2. Em nosso ordenamento jurídico, a regra é a prescrição da pretensão reparatória. A imprescritibilidade, por sua vez, é exceção . Depende, portanto, de fatores externos, que o ordenamento jurídico reputa inderrogáveis pelo tempo. 3. Embora a Constituição e as leis ordinárias não disponham acerca do prazo prescricional para a reparação de danos civis ambientais, sendo regra a estipulação de prazo para pretensão ressarcitória, a tutela constitucional a determinados valores impõe o reconhecimento de pretensões imprescritíveis. 4 . O meio ambiente deve ser considerado patrimônio comum de toda humanidade, para a garantia de sua integral proteção, especialmente em relação às gerações futuras. Todas as
+
+condutas do Poder Público estatal devem ser direcionadas no sentido de integral proteção legislativa interna e de adesão aos pactos e tratados internacionais protetivos desse direito humano fundamental de 3ª geração, para evitar prejuízo da coletividade em face de uma afetação de certo bem (recurso natural) a uma finalidade individual. 5. A reparação do dano ao meio ambiente é direito fundamental indisponível, sendo imperativo o reconhecimento da imprescritibilidade no que toca à recomposição dos danos ambientais . 6. Extinção do processo, com julgamento de mérito, em relação ao Espólio de Orleir Messias Cameli e a Marmud Cameli Ltda, com base no art. 487, III, b do Código de Processo Civil de 2015, ficando prejudicado o Recurso Extraordinário. Afirmação de tese segundo a qual É imprescritível a pretensão de reparação civil de dano ambiental.
+
+(STF - RE: 654833 AC, Relator.: ALEXANDRE DE MORAES, Data de Julgamento: 20/04/2020, Tribunal Pleno, Data de Publicação: 24/06/2020)
+
+Logo, afasto a alegação de prescrição, em qualquer de suas modalidades.
+
+Da indenização por dano material
+
+A inicial apontou metodologia específica, com base em nota técnica do IBAMA, que considera os custos de recomposição, os danos intermediários e o custo social da degradação. Tais parâmetros são amplamente reconhecidos na jurisprudência como técnica adequada para quantificação do prejuízo ambiental coletivo.
+
+A condenação por dano material é compatível com a obrigação de fazer e visa à recomposição econômica do bem jurídico lesado, em consonância com o princípio da reparação integral. Conforme a Súmula 629 do Superior Tribunal de Justiça:
+
+“Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.”
+
+Rejeita-se, assim, o pedido de redução do valor ou exclusão da indenização, podendo eventual parcelamento ou forma de cumprimento escalonado ser objeto de análise na fase de execução, sem prejuízo da condenação principal.
+
+Da indenização por dano moral coletivo
+
+O desmatamento de cerca de 200 hectares de floresta amazônica, realizado sem autorização, configura grave violação ao direito difuso ao meio ambiente equilibrado e, por isso, enseja a indenização por dano moral coletivo.
+
+A jurisprudência já pacificou que não se exige, para fins de condenação, a comprovação de sofrimento individual, bastando a demonstração da lesão à ordem jurídica e aos valores coletivos protegidos constitucionalmente. A agressão ao meio ambiente em escala relevante, como a dos autos, impacta diretamente a coletividade, a
+
+biodiversidade e os ecossistemas locais e regionais, atingindo o patrimônio comum das presentes e futuras gerações.
+
+Como critério de quantificação, adoto percentual de 5% do dano material,parâmetro já aplicado pelo TRF1 em casos análogos.
+
+PROCESSUAL CIVIL E CONSTITUCIONAL. AÇÃO CIVIL PÚBLICA.
+
+"PROJETO AMAZÔNIA PROTEGE". MPF E IBAMA . DEGRADAÇÃO
+
+A M B I E N T A L . R E C O M P O S I Ç Ã O D A Á R E A D E G R A D A D A . RESPONSABILIDADE OBJETIVA. INDENIZAÇÃO POR DANO MORAL
+
+COLETIVO . POSSIBILIDADADE. FIXAÇÃO DE PERCENTUAL SOBRE OS
+
+MONTANTES EM DANOS MATERIAIS ATRIBUÍDOS PELA PARTE
+
+AUTORA NA PEÇA INICIAL, PROPORCIONALMENTE À PARTE QUE
+
+CABE A CADA UM DOS DEMANDADOS. CRITÉRIOS DE RAZOABILIDADE
+
+E PROPORCIONALIDADE. HONORÁRIOS ADVOCATÍCIOS . ART. 18 DA
+
+LEI Nº. 7.347/1985 . APLICABILIDADE EM FAVOR DO RÉU. APELAÇÃO PARCIALMENTE PROVIDA. 1. Trata-se de apelação interposta em face de sentença que, em ação civil pública, julgou parcialmente procedente o pedido para condenar os requeridos em obrigação de fazer, consistente em apresentar PRAD, em face de desmatamento não autorizado em área de floresta nativa . 2. Na espécie, a ação civil pública teve por base levantamentos de fiscalização realizados no âmbito do Projeto Amazônia Protege, por meio da utilização de tecnologia de georreferenciamento e mapeamento por imagens de satélite, com capacidade para delimitar áreas e comprovar se houve supressão de vegetação nativa. O relatório e os laudos apresentados, bem como o cruzamento de dados públicos e a sobreposição de imagens, comprovam, de forma clara, o desmatamento de floresta primária, em área da Amazônia Legal, a caracterizar ilícito ambiental e a autorizar a responsabilização dos demandados por danos morais coletivos. 3 . Viabilidade da condenação por dano moral coletivo ambiental, uma vez que afeta tanto os indivíduos que habitam e/ou retiram seu sustento da Região Amazônica, como também todos os indivíduos que fazem jus a um meio ambiente ecologicamente equilibrado e sadio, não havendo qualquer necessidade de vinculação, a esse título, da comprovação do sentimento de dor, de repulsa ou de constrangimento a uma comunidade específica.
+
+Precedente do STJ. 4. Não tendo havido condenação por danos materiais, quanto ao valor correspondente ao dano moral coletivo, em face da ausência de critério legal estabelecido, e tendo em vista os critérios de razoabilidade e de proporcionalidade, levando-se em consideração a gravidade da infração ambiental, deve ser fixado em 5% dos valores atribuídos a título de danos materiais pelo MPF na peça inicial . 5. Em relação aos honorários advocatícios, deve-se aplicar, por simetria, o art. 18 da Lei 7.347/1985 . Descabimento da condenação em honorários advocatícios nas ações civis públicas. 6. Apelação parcialmente provida.
+
+(TRF-1 - (AC): 10000119320194014102, Relator.: DESEMBARGADOR FEDERAL ALEXANDRE JORGE FONTES LARANJEIRA, Data de Julgamento: 10/07/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação:
+
+PJe 10/07/2024 PAG PJe 10/07/2024 PAG)
+
+Portanto, devida a condenação por dano moral coletivo.
+
+Dispositivo
+
+Ante o exposto, com fundamento nos arts. 487, I, e 485, VI, ambos do Código de Processo Civil, julgo parcialmente procedente o pedido formulado na presente Ação Civil Pública, para:
+
+1. Em relação a Edileuza Ferreira de Alencar e Romildo Cardoso Damaceno:
+
+a) Reconhecer a prática de dano ambiental decorrente de desmatamento ilegal de 205,64 hectares de floresta primária no Município de Nova Mamoré/RO, no ano de 2016, conforme delimitado pelo PRODES/INPE;
+
+b) Condenar os réus, de forma solidária, às seguintes obrigações:
+
+b.1) Obrigação de fazer: promover a recuperação da área degradada, mediante elaboração e execução de Projeto de Recuperação de Área Degradada – PRAD, a ser apresentado ao IBAMA no prazo de 90 (noventa) dias, sob pena de multa diária, sem prejuízo da adoção de medidas administrativas;
+
+b.2) Obrigação de indenizar:
+
+Pelo dano material ambiental: no valor de R$ 2.046.995,52, a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+Pelo dano moral coletivo ambiental: no valor de R$ 102.349,77, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública).
+
+2. Em relação a Ademilson Rodrigues Lima e Sodré Augusto Gasparello:
+
+a) Julgo improcedente o pedido, com base no art. 487, I, do CPC, considerando que restou demonstrado nos autos, por meio de prova documental e testemunhal, que os referidos réus alienaram os imóveis em 2014, e não contribuíram, direta ou indiretamente, para o desmatamento ocorrido em 2016.
+
+Custas ex lege. Sem condenação em honorários (artigo 18 da LACP).
+
+Interposta a apelação, intime-se a parte contrária para apresentar contrarrazões. Após, remeta-se ao Tribunal. Não interposto recurso, certifique-se o trânsito em julgado.
+
+Intimem-se.
+
+Pedro Lucas Leite Lôbo Siebra
+
+Juiz Federal Substituto em auxílio à 5ª Vara da SJRO
+
+Assinado eletronicamente por: PEDRO LUCAS LEITE LOBO SIEBRA - 07/04/2025

@@ -1,0 +1,197 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-284
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência
+Processo: 1004049-59.2020.4.01.3603
+Juízo: 1ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Sentença tipo A · Data: 04/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prescrição na esfera cível
+Pontos enfrentados: Recuperação da área e PRAD; Obrigação propter rem; Nexo causal; Responsabilidade objetiva e risco integral; Prescrição
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+1ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1004049-59.2020.4.01.3603
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: RAFAEL HANAUER
+
+REPRESENTANTES POLO ATIVO: DOUGLAS VICENTE DE FREITAS - MT26150/O e ALEXANDRE MAGNO ZARPELLON - MT25838/O
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Rafael Hanauer ajuizou ação ordinária de nulidade de ato administrativo com pedido de tutela provisória de urgência em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. Sustenta a nulidade do Termo de Embargo nº 738585/E, lavrado em 21/08/2017, por prescrição intercorrente e ausência de conduta infracional de sua parte.
+
+Requereu, liminarmente, a retirada do embargo do cadastro do IBAMA; no mérito, a anulação do referido termo por prescrição e vício de legalidade; bem como a condenação do IBAMA ao pagamento de custas e honorários.
+
+A liminar foi indeferida, sob o fundamento de que o embargo possui natureza cautelar e preventiva, subsistindo independentemente da prescrição da multa administrativa (ID 355688888).
+
+O IBAMA apresentou contestação com reconvenção, alegando ausência de prescrição, validade do embargo como obrigação propter rem e requerendo a condenação do autor à reparação do dano ambiental, inclusive por meio de PRAD (ID 391342352).
+
+O autor apresentou réplica, reiterando a prescrição intercorrente e a
+
+invalidade do embargo por ausência de auto de infração homologado (ID 454200882).
+
+Foi determinada a tramitação da reconvenção após decisão do TRF1 (ID 494049436). Os pedidos reconvencionais de tutela provisória foram indeferidos (ID 554834855).
+
+O autor contestou a reconvenção, sustentando falta de interesse de agir do IBAMA e ausência de responsabilidade objetiva, tendo aderido ao PRA e estando em curso o licenciamento ambiental (ID 610946875).
+
+Em decisão de saneamento, o juízo rejeitou a preliminar de prematuridade da reconvenção, atribuiu o ônus da prova ao reconvindo quanto à regularidade ambiental e convocou as partes à especificação de provas (ID 1680153596).
+
+O autor informou a perda superveniente do objeto, em razão de decisão administrativa do IBAMA (30/10/2023) que cancelou o embargo, por ausência de nexo causal entre o autor e o dano ambiental (ID 2103320182).
+
+O IBAMA reconheceu a perda de objeto, mas se opôs à condenação em honorários, por entender que a decisão administrativa teve fundamentos diversos dos alegados na inicial (ID 2106033678).
+
+Por outro lado, a autarquia pediu o prosseguimento parcial da reconvenção, mantendo apenas o pedido de apresentação e execução de PRAD, desistindo dos demais pedidos (ID 2123158742).
+
+Realizou-se audiência, com oitiva de testemunhas do IBAMA. Foi fixado prazo sucessivo para alegações finais e posterior manifestação do MPF (ID 2128699153).
+
+O autor apresentou alegações finais, defendendo a inadmissibilidade da reconvenção, ausência de responsabilidade e invalidade do embargo. Requereu a improcedência dos pedidos reconvencionais (ID 2133662429).
+
+O MPF apresentou alegações finais, opinando pela extinção da ação principal e pela procedência da reconvenção, com imposição de PRAD ao autor, com base na responsabilidade objetiva e propter REM (ID 2158599984).
+
+É o relatório. DECIDO.
+
+II - FUNDAMENTAÇÃO
+
+1. Ação principal
+
+As partes informaram que o ato administrativo impugnado na presente demanda foi cancelado por decisão administrativa, proferida em 30/10/2023, depois do ajuizamento da ação, portanto.
+
+O fato superveniente – devidamente comprovado nos autos – retirou a utilidade e a necessidade da presente demanda, tornando-se incontroverso que o autor obteve, por via administrativa, o exato resultado que pretendia judicialmente.
+
+Nesse contexto, a revogação do ato impugnado no curso do processo caracteriza hipótese de perda superveniente do objeto, impondo a extinção do feito sem resolução de mérito, com fundamento no art. 485, VI, do CPC.
+
+Passa-se, então, à análise da distribuição dos ônus sucumbenciais.
+
+Cada parte defende que as despesas processuais sejam suportadas pela parte contrária. Nesse ponto, razão assiste à parte autora.
+
+Com efeito, o embargo ambiental foi mantido por mais de seis anos, sem decisão administrativa definitiva, e sem apuração formal de autoria. Mesmo após provocação judicial, a autarquia se limitou a contestar a ação, reiterando a validade do embargo, e somente em momento posterior, após ampla instrução processual, veio a reconhecer a nulidade do próprio ato que deu ensejo ao litígio.
+
+Esse comportamento processual evidencia que o autor só obteve a cessação da restrição administrativa após a propositura da ação judicial, sendo o ajuizamento da demanda um fator determinante para que a Administração finalmente enfrentasse o mérito da apuração ambiental.
+
+É sólida a jurisprudência no sentido de que, ainda que o processo seja extinto sem julgamento de mérito, os honorários de sucumbência são devidos pela parte que deu causa à propositura da demanda, nos termos do art. 85, §10 do CPC. E no presente caso, é inequívoco que o IBAMA manteve embargo ambiental por longo período, sem apuração adequada da autoria da infração, vindo a reconhecer administrativamente sua invalidade somente após anos de tramitação judicial.
+
+Desse modo, diante da perda superveniente do objeto da ação e, por consequência, sua extinção sem resolução de mérito, impõe-e a condenação do IBAMA ao pagamento dos honorários advocatícios da parte autora, conforme o princípio da causalidade.
+
+2. Ação reconvencional
+
+O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, na qualidade de réu na ação principal, apresentou reconvenção com fundamento no art. 343 do Código de Processo Civil, pleiteando a responsabilização civil ambiental do autor, Rafael Hanauer, em razão da existência de dano ambiental em imóvel rural de sua titularidade, consistente na supressão de 55,4845 hectares de vegetação nativa em área de preservação permanente (APP), conforme identificado por imagem remota no âmbito da Operação Contra Fogo 2017.
+
+Após decisão judicial que autorizou o prosseguimento da reconvenção e da instrução probatória, o IBAMA desistiu expressamente dos pedidos reconvencionais de natureza restritiva e indenizatória, mantendo exclusivamente o pedido de condenação do reconvindo à apresentação e execução de Projeto de Recuperação de Área Degradada (PRAD).
+
+A questão central da reconvenção, portanto, restringe-se à análise da obrigação ambiental de restaurar a vegetação suprimida, independentemente de prova
+
+da autoria da degradação. O fundamento invocado é a responsabilidade civil objetiva e propter rem, cuja admissibilidade deve ser examinada com base no arcabouço normativo e jurisprudencial vigente.
+
+2.1. Da legitimidade do IBAMA e do cabimento da reconvenção
+
+De início, destaco que o IBAMA possui legitimidade ativa para o manejo de ação civil pública ambiental, conforme expressamente reconhecido no art. 5º, IV, da Lei 7.347/85, bem como possível a defesa do meio ambiente em sede de reconvenção, já tendo o TRF1 proferido decisão no ID 494049436 sobre a questão, de modo que não se faz necessário tecer maiores considerações sobre o ponto.
+
+2.2. Natureza da Responsabilidade Civil Ambiental
+
+A Constituição Federal preceitua, no art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+O meio ambiente equilibrado é um bem difuso, inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta.
+
+Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+Complementarmente, o art. 14, §1º, da Lei nº 6.938/81, instituidora da Política Nacional do Meio Ambiente, define:
+
+“Sem obstar a aplicação das penalidades previstas neste artigo, o poluidor é obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente [...]”
+
+Trata-se de responsabilidade objetiva, fundada no risco integral, doutrinariamente associada à tutela de direitos difusos e coletivos, que não admite excludentes do nexo de causalidade e não requer a presença de dolo/culpa para a sua configuração.
+
+Essa responsabilidade é ainda propter rem, ou seja, vinculada à coisa (imóvel) e não à pessoa que praticou a conduta, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros.
+
+A matéria já foi pacificada pelo SUPERIOR TRIBUNAL DE JUSTIÇA, na Súmula n. 623: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recente decisão (AC 1005976-24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior: “A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+No caso em análise, as provas colhidas confirmam:
+
+a existência de dano ambiental (supressão de vegetação em APP de 55,4845 hectares);
+
+a titularidade da área pelo reconvindo;
+
+a inexistência de comprovação de medidas voluntárias de recuperação.
+
+A testemunha Cláudia Ramos Zagaglia, analista ambiental do IBAMA, confirmou em audiência que o embargo se baseou em imagem de satélite, que não houve lavratura de auto de infração, e que o autor foi vinculado à área exclusivamente na condição de proprietário.
+
+A ausência de lavratura de auto de infração e de imputação direta de autoria, contudo, não descaracteriza o passivo ambiental, tampouco isenta o reconvindo da obrigação de restaurar a área, nos termos da responsabilidade objetiva, difusa e propter rem.
+
+No campo da responsabilidade civil ambiental, a configuração do nexo de causalidade não se restringe à conduta comissiva dolosa ou culposa do agente. Conforme a doutrina especializada e a jurisprudência do Superior Tribunal de Justiça, equiparam-se à ação ilícita todas as formas de omissão, conivência, inércia e até o simples benefício da degradação ambiental preexistente, sempre que haja vínculo jurídico entre o agente e a área degradada.
+
+O STJ, no REsp 650.728/SC, firmou orientação sobre o tema ao consignar que:
+
+“Para o fim de apuração do nexo de causalidade no dano ambiental, equiparam-se quem faz, quem não faz quando deveria fazer, quem deixa fazer, quem não se importa que façam, quem financia para que façam, e quem se beneficia quando outros fazem” (REsp 650.728/SC, Rel. Min. Herman Benjamin, 2ª Turma, DJe 02/12/2009).
+
+Esse entendimento foi reiterado pela Primeira Seção do STJ no Tema Repetitivo 1204, em que se consolidou a tese jurídica de que:
+
+“As obrigações ambientais possuem natureza ‘propter rem’, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente” (REsp 1.953.359/SP, Rel. Min. Assusete Magalhães, Primeira Seção, DJe 26/09/2023).
+
+No caso concreto, o reconvindo manteve-se titular da área durante todo o período da degradação, não apresentou qualquer comprovação de recuperação voluntária ou medida de contenção do passivo, tampouco demonstrou a implementação de medidas de regularização. A inércia perante o dano ambiental materializa o nexo de causalidade necessário à responsabilização, em sua forma omissiva e continuada.
+
+Com efeito, como bem pontua o STJ, “o atual titular que se mantém inerte em face de degradação ambiental, ainda que pré-existente, comete ato ilícito” (REsp 948.921/SP, Rel. Min. Herman Benjamin, DJe 11/11/2009), de modo que “não há cogitar de ausência de nexo causal, visto que aquele que perpetua a lesão ao meio ambiente cometida por outrem está, ele mesmo, praticando o ilícito” (REsp 343.741/PR, Rel. Min. Franciulli Netto, DJU 07/10/2002).
+
+Assim, à luz da prova dos autos e da jurisprudência citada, resta evidenciado o nexo técnico-jurídico entre o reconvindo e o passivo ambiental objeto da reconvenção, sendo devida a imposição da obrigação de recuperação.
+
+2.3. Do dever de apresentação e execução de PRAD
+
+Diante da existência do dano, da titularidade da área e da ausência de regularização, impõe-se o acolhimento da reconvenção, com a condenação do reconvindo à apresentação e execução de Projeto de Recuperação de Área Degradada (PRAD).
+
+O projeto de reflorestamento deve ser elaborado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença, o qual deve ser submetido à imediata aprovação do ICMBio ou do IBAMA, que deverá analisá-lo e aprová-lo no prazo de 60 (sessenta) dias, mediante concomitante comunicação ao Ministério Público Federal (MPF), em Sinop/MT.
+
+O referido projeto deve conter cronograma, com etapas definidas – não superior a 1 (um) ano - para a restauração ambiental, a fim de que o ICMBIO/IBAMA e/ou o MPF verifique(m) o efetivo cumprimento do projeto.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 485, VI, do Código de Processo Civil, julgo extinto o processo sem resolução do mérito quanto à ação principal, em razão da perda superveniente do objeto, diante do cancelamento administrativo do Termo de Embargo nº 738585/E pelo próprio IBAMA.
+
+Condeno o IBAMA ao ressarcimento das custas adiantas pelo autor (art. 4º, parágrafo único, Lei n. 9.289/96).
+
+Nos termos do art. 85, §10, do CPC, condeno o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA ao pagamento dos honorários advocatícios, que fixo em 10% do valor da causa, considerando o grau de zelo, o tempo de tramitação e a natureza da matéria, com base no art. 85, §3º, do CPC.
+
+Julgo procedente a reconvenção proposta pelo IBAMA, nos termos do art. 487, inciso I, do Código de Processo Civil, para condenar o reconvindo Rafael Hanauer à apresentação e execução de Projeto de Recuperação de Área Degradada (PRAD), relativamente à área de 55,4845 hectares, nos seguintes termos:
+
+a) A elaboração e a apresentação de projeto de reflorestamento ao IBAMA ou ICMbio, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que o IBAMA e/ou ICMbio e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá sob pena de multa diária de R$ 500,00 (quinhentos reais), em caso de descumprimento da obrigação pelo requerido;
+
+c) o IBAMA terá o prazo de 60 (sessenta) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência; e
+
+d) o requerido deve comunicar, por escrito, o Ministério Público Federal (MPF), em Sinop/MT, da submissão do projeto de recuperação da área desmatada ao IBAMA, para fiscalização, a fim de este controlar os prazos e aplicação da multa diária ora estipulada;
+
+Na hipótese que o reconvindo já não mais seja proprietário ou posseiro da área desmatada, condeno-o ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição ou restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área desmatada equivalente a 55,4845 hectares, em local a ser indicado pelo IBAMA ou ICMbio, devendo ser cumprido nos mesmos prazos e forma indicadas acima, sendo admissível a recuperação ambiental (art. 2º, XIII, Lei nº 9.985/00) alternativa dessa mesma área, caso a restauração seja impossível.
+
+Como efeito automático desta sentença, determino a averbação de tais determinações no CAR da área, devendo constar: 1. número deste processo; 2. valor dos danos ambientais devidos pela área; 3. que essas medidas perduram até a comprovação do pagamento integral, recuperação do dano ambiental e integral regulamentação ambiental da área.
+
+Deixo de condenar o reconvindo em custas e honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985.
+
+Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Brasília – DF, 04 de março de 2025.
+
+ALIANA RUBIM CABRAL CAPELETTO
+
+Juíza Federal Substituta em auxílio à 1ª Vara Federal Cível e Criminal da SSJ de Sinop/MT
+
+Assinado eletronicamente por: ALIANA RUBIM CABRAL CAPELETTO - 04/04/2025

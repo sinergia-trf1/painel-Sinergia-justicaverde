@@ -1,0 +1,78 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-580
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1046659-82.2023.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 17/04/2025
+Resultado: Decisão: deferimento
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Inversão do ônus da prova
+Municípios citados: Tapauá
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Estado do Pará
+
+8ª Vara Federal de Juizado Especial Cível da SJPA
+
+PROCESSO: 1046659-82.2023.4.01.3200
+
+ASSUNTO:[Indenização por Dano Moral, Dano Ambiental, Indenização por Dano Material]
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REU: ACARA AGROHEVEA INDUSTRIA COMERCIO E SERVICOS LTDA - ME
+
+DECISÃO
+
+Trata-se de ação civil pública por dano ambiental ajuizada pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de Acará Agrohévea Indústria Comércio e Serviços Ltda., tendo por objeto a responsabilização civil pela supressão de 121,53 hectares de vegetação nativa da Floresta Amazônica, localizada na Fazenda Monte da Conceição, no município de Tapauá/AM (ID 1925737192).
+
+Segundo a petição inicial, o desmatamento ocorreu sem autorização do órgão ambiental competente, conforme constatado em vistoria de fiscalização e confirmado por imagens de satélite. Foram lavrados o Auto de Infração n° 9148808-E e o Termo de Embargo. Sustenta o autor que a área continua em uso e exploração, em violação à legislação ambiental, e pleiteia obrigações de fazer e de pagar, incluindo recuperação ambiental, indenização por dano moral coletivo e enriquecimento ilícito. Requer, liminarmente, medidas de urgência como a proibição de uso da área, suspensão de incentivos fiscais e bloqueio de bens (ID 1925737192). Requereu, ainda, a inversão do ônus da prova e a intimação do MPF para atuar como fiscal da ordem jurídica.
+
+O pedido de tutela de urgência foi deferido (ID 1949786675). Com base no art. 300 do CPC, reconheceu a presença do fumus boni iuris e do periculum in mora. Determinou a proibição de exploração da área desmatada, a suspensão de incentivos fiscais e de acesso a crédito público, e a indisponibilidade de bens da requerida no valor de R$ 2.765.446,14. Ressaltou o descumprimento do embargo administrativo, a continuidade das atividades danosas e a inexistência de provas suficientes que demonstrassem autoria por terceiros.
+
+Em sede de contestação, a requerida (ID 2152601370) sustenta que não praticou o desmatamento descrito nos autos, atribuindo os danos a invasores que teriam ocupado ilegalmente a área em 2018 e anos seguintes. Apresenta boletins de ocorrência, fotografias, mapas e denúncias feitas a autoridades ambientais e policiais, buscando demonstrar que tomou todas as providências para impedir e relatar os ilícitos. Alega ausência de nexo causal e requer a improcedência da ação, com base em jurisprudência que admite excludente de responsabilidade em casos de fato de terceiro.
+
+É o relatório. DECIDO.
+
+A redistribuição judicial do ônus da prova consiste na possibilidade de ser excepcionada a regra de distribuição prevista no art. 373 do CPC/15, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha
+
+contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou mesmo a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude e regularidade de suas atividades empreendedoras potencialmente poluidoras.
+
+A possível atividade exercida pela requerida (desmatamento) possui finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deverá arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas da respectiva atividade, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental.
+
+Pelas razões acima expostas, compete à requerida demonstrar a conformidade legal de seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-la total ou parcialmente de sua responsabilidade.
+
+Por todo o exposto, DEFIRO a inversão do ônus da prova nos termos da fundamentação.
+
+Intime-se o IBAMA para apresentar réplica da contestação no prazo de 15 (quinze) dias.
+
+Sucessivamente, determino a intimação das partes, no prazo de 15 (quinze) dias, para especificar as provas que pretendem produzir, com indicação da finalidade a que se destina cada prova, bem como fundamentando a sua necessidade, iniciando-se pela requerida.
+
+Vistas ao MPF.
+
+Transcorrido os prazos, tornem-me conclusos.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 17/04/2025

@@ -1,0 +1,106 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-439
+Mandado de segurança · Desmatamento, flora e madeira · Outro resultado
+Processo: 1049559-92.2024.4.01.3300
+Juízo: 3ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Outro resultado
+Temas: Desmatamento, flora e madeira
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+3ª Vara Federal Cível da SJBA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1049559-92.2024.4.01.3300
+
+CLASSE: MANDADO DE SEGURANÇA CÍVEL (120)
+
+POLO ATIVO: GRN COMERCIO DE MADEIRAS LTDA
+
+REPRESENTANTES POLO ATIVO: WILSON KEN SHIBATA JUNIOR - PA27881
+
+POLO PASSIVO:Chefe da Divisão Técnica Ambiental - DITEC e outros
+
+SENTENÇA
+
+I – Relatório
+
+Trata-se de mandado de segurança cível impetrado por GRN Comércio de Madeiras LTDA contra ato atribuído ao Chefe da Divisão Técnica Ambiental – DITEC do IBAMA, objetivando a liberação de operação comercial bloqueada no sistema DOF+, sob a justificativa de “rota inversa”. A empresa atua na comercialização de produtos acabados de madeira e a operação visava envio de mercadoria à empresa MADEPA, no estado do Pará. Requereu, liminarmente, o desbloqueio imediato do sistema DOF, a notificação da autoridade coatora e a oitiva do Ministério Público Federal. No mérito, postulou a declaração de nulidade do ato de bloqueio e a confirmação da liminar.
+
+A parte autora alega que o bloqueio foi realizado de forma automática e sem processo administrativo prévio, ferindo o devido processo legal, o princípio da livre iniciativa (art. 170 da CF) e os arts. 5º, LIV e LV da Constituição. Afirma que os produtos são acabados e legalmente regularizados, não se tratando de madeira in natura.
+
+Foi concedida liminar parcial, determinando a liberação da oferta suspensa, salvo impedimentos legais, no prazo de cinco dias.
+
+O IBAMA interpôs embargos de declaração, alegando que a oferta havia sido cancelada pela própria impetrante. Em contrarrazões, a parte autora informou que outra oferta (nº 220240000090886) permanecia ativa e suspensa, sendo esta o novo objeto do pedido.
+
+Os embargos foram rejeitados, reconhecendo-se que não havia obscuridade ou erro material na decisão liminar, sendo a ordem judicial aplicável à nova oferta indicada pela parte autora.
+
+Posteriormente, o IBAMA informou o cumprimento da decisão e requereu intimação da impetrante para comunicar o embarque da carga com antecedência de 48h. A impetrante confirmou o acompanhamento da fiscalização e declarou o cumprimento integral das exigências.
+
+É o relatório.
+
+II – Fundamentação
+
+O presente mandado de segurança foi impetrado por GRN Comércio de Madeiras LTDA em face de ato atribuído ao Chefe da Divisão Técnica Ambiental do IBAMA, com o objetivo de anular o bloqueio de uma operação comercial no sistema DOF+ (Documento de Origem Florestal), sob a justificativa de "rota inversa", e garantir a liberação da oferta nº 220240000090886, relativa à comercialização de produtos de madeira com destino ao Estado do Pará.
+
+O mandado de segurança é instrumento constitucional de controle de legalidade de atos administrativos, cabível sempre que, de plano, se demonstrar a existência de direito líquido e certo violado ou ameaçado por autoridade pública. Exige-se, para sua concessão, que a parte impetrante apresente prova pré-constituída e inequívoca da alegada lesão, não sendo admitida dilação probatória.
+
+1. Da legalidade do bloqueio da operação comercial, do sistema DOF+ do contraditório diferido
+
+No caso concreto, a medida de bloqueio da operação comercial no sistema DOF+ foi adotada com fundamento em parâmetros automatizados definidos pela Instrução Normativa IBAMA nº 01/2017, os quais viabilizam a identificação de rotas comerciais atípicas — como a denominada “rota inversa” — e têm por finalidade prevenir fraudes no transporte e na comercialização de produtos florestais. No caso específico, a operação envolvia o envio de madeira do Estado da Bahia, tradicionalmente classificado como consumidor, para o Estado do Pará, reconhecido como produtor, o que gerou o bloqueio automático da oferta pela lógica de controle do sistema.
+
+Não se verifica nos autos qualquer indício de que o ato administrativo impugnado tenha sido praticado com desvio de finalidade ou em contrariedade às normas que regulam a matéria. Ao contrário, o bloqueio decorreu de mecanismo objetivo de verificação de riscos, incorporado ao sistema DOF+, cuja lógica preventiva encontra amparo na legislação ambiental e na atuação discricionária da administração pública no exercício do poder de polícia ambiental.
+
+Não há, nos autos, qualquer prova de que o IBAMA tenha instaurado ou aplicado sanções administrativas em razão da operação ora discutida, tampouco foram identificados autos de infração. No entanto, essa circunstância, por si só, não torna o bloqueio ilegal, na medida em que a administração pode adotar medidas cautelares e preventivas antes da imposição de penalidades formais, especialmente em se tratando de sistemas informatizados de controle ambiental, cujo funcionamento é baseado em critérios de rastreabilidade e aferição de regularidade de rotas comerciais.
+
+O art. 72, VII, da Lei nº 9.605/1998 autoriza o embargo de atividade que esteja em desacordo com as exigências legais ou regulamentares, conforme dispõe o § 7º do mesmo dispositivo.
+
+A aplicação do contraditório diferido — amplamente admitida no âmbito do poder de polícia ambiental — se justifica em hipóteses em que a demora na adoção da medida pode comprometer o resultado útil da fiscalização. Nessas situações, a atuação administrativa pode preceder a formalização do processo sancionador, sem que isso implique, de imediato, nulidade do ato restritivo.
+
+Esses elementos afastam, portanto, qualquer nulidade manifesta nos atos administrativos impugnados e conferem regularidade formal à atuação do órgão ambiental, o que conduz ao afastamento da pretensão de declaração de nulidade do ato de bloqueio em si.
+
+2. Da oferta cancelada e da oferta ainda ativa: efeitos da liminar
+
+Apesar da impetrante ter inicialmente se referido à oferta nº 220240000078668 — posteriormente cancelada —, demonstrou em momento oportuno que havia outra oferta suspensa (nº 220240000090886), a qual permanecia ativa no sistema e seria a verdadeira beneficiária da medida liminar pleiteada.
+
+Nesse ponto, a decisão liminar, de igual modo, determinou a liberação dessa oferta ativa, ressalvados impedimentos legais, o que demonstra a prudência e proporcionalidade do provimento antecipatório, conferindo à empresa o direito de prosseguir com sua atividade comercial legítima, desde que regularizada perante os órgãos competentes.
+
+Além disso, restou comprovado nos autos que tanto o IBAMA quanto a parte impetrante cumpriram a decisão judicial, inclusive com fiscalização in loco e acompanhamento do embarque da carga, não havendo notícia de descumprimento ou resistência quanto à ordem judicial.
+
+III – Dispositivo
+
+Ante o exposto, acolho parcialmente o pedido formulado na presente ação mandamental, e mantenho os efeitos da liminar proferida nos autos, para determinar a liberação da oferta nº 220240000090886, ressalvados impedimentos legais supervenientes, desde que observados os requisitos de regularidade documental e legal perante os órgãos de fiscalização ambiental.
+
+Sem condenação em honorários advocatícios, nos termos do art. 25 da Lei nº
+
+12.016/2009.
+
+Após o trânsito em julgado, arquivem-se os autos com as cautelas de praxe.
+
+Sem honorários advocatícios (ex vi das Súmulas 512/STF e 105/STJ).
+
+Custas na forma da lei.
+
+Dê-se vista da sentença ao Ministério Público Federal.
+
+Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 22/04/2025

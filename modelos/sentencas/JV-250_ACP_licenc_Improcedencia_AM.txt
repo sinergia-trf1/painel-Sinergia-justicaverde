@@ -1,0 +1,116 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-250
+Ação civil pública · Licenciamento · Improcedência
+Processo: 1002950-36.2019.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 25/04/2025
+Resultado: Improcedência
+Temas: Licenciamento; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prescrição na esfera cível
+Pontos enfrentados: Recuperação da área e PRAD; Nexo causal; Responsabilidade objetiva e risco integral; Prescrição
+Municípios citados: Manaus
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002950-36.2019.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JOAO BOSCO VALENTE DE OLIVEIRA
+
+REPRESENTANTES POLO PASSIVO: ROSEMI FERREIRA DA SILVA - AM4983 e LIGIANE PEREIRA DOS SANTOS - AM12447
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal contra João Bosco Valente de Oliveira, visando a responsabilização ambiental por danos decorrentes da extração mineral realizada em desacordo com a Licença de Operação nº 284/14. A área objeto da ação localiza-se no Km 32 da BR-174, margem direita do Igarapé do Tarumã, em Manaus/AM.
+
+O Ministério Público sustenta que o réu promoveu atividades mineradoras em área protegida sem o devido cumprimento das obrigações ambientais, causando degradação significativa. Requer a condenação do réu à recuperação da área degradada e ao pagamento de indenização por danos ambientais, fundamentando o pedido na Lei de Crimes Ambientais (Lei nº 9.605/1998) e no Código Florestal (Lei nº 12.651/2012).
+
+Em contestação (ID: 1062187793), o réu alegou a prescrição da pretensão indenizatória e a ausência de responsabilidade pelos danos, afirmando ter cumprido o Plano de Recuperação de Área Degradada (PRAD) e que a área já se encontrava em recuperação natural no momento da fiscalização. Argumentou que a extração mineral foi realizada com autorização
+
+ambiental válida e que não houve comprovação de nexo causal entre a atividade e os danos alegados.
+
+Decisão (ID: 1597400369) rejeitando as preliminares de prescrição, inépcia da inicial e ausência de interesse de agir, reconhecendo a responsabilidade objetiva ambiental e a imprescritibilidade dos danos ambientais. Posteriormente, indeferiu o pedido do réu para fiscalização in loco pelo IPAAM, facultando-lhe, entretanto, a produção de prova técnica própria para comprovar a recuperação da área.
+
+Em suas alegações finais (ID: 2150427863), o MPF reiterou que a responsabilidade ambiental é objetiva e que a recuperação posterior não afasta os danos pretéritos. Defendeu que a reparação ambiental deve considerar também os danos residuais e interinos, com a consequente condenação do réu na obrigação de recuperar a área e indenizar os danos irreversíveis.
+
+Por outro lado, o réu, em suas alegações finais (ID: 2152456837), reafirmou que cumpriu integralmente o PRAD e que a área encontra-se recuperada, não havendo qualquer dano irreversível.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+A presente ação civil pública foi ajuizada pelo Ministério Público Federal contra João Bosco Valente de Oliveira, objetivando a responsabilização por danos ambientais decorrentes de atividade de extração mineral realizada em desacordo com a Licença de Operação nº 284/14, na área situada no Km 32 da BR-174, margem direita do Igarapé do Tarumã, município de Manaus/AM.
+
+A parte autora alega que a mineração executada pelo réu teria provocado degradação ambiental significativa, incluindo desmatamento, assoreamento de corpos d’água e prejuízo à fauna e flora locais. Fundamenta o pedido com base na Lei nº 9.605/1998 e na Lei nº 12.651/2012, requerendo a condenação do réu à recuperação da área degradada e ao pagamento de indenização por danos ambientais no valor de R$ 50.000,00.
+
+Por outro lado, a defesa sustenta que todas as condicionantes estabelecidas na Licença de Operação Ambiental IPAAM nº 284/14 foram devidamente cumpridas, incluindo a execução do Plano de Recuperação de Área Degradada (PRAD). Alega que a área já se encontrava em processo de recuperação natural no momento da fiscalização e que a atividade mineradora estava paralisada.
+
+Nos termos do artigo 225, § 3º, da Constituição Federal e da Lei nº 9.605/1998, a responsabilidade por danos ambientais é objetiva, fundamentada na teoria do risco integral. Entretanto, para que se configure a obrigação de reparar, é imprescindível a comprovação do dano ambiental e do nexo causal entre a conduta do agente e o prejuízo causado ao meio ambiente.
+
+No presente caso, verifica-se que o réu apresentou documentos técnicos que atestam a recuperação ambiental da área, conforme os relatórios juntados aos autos (ID: 2152456837). A defesa comprovou que o PRAD foi integralmente executado e aprovado pelo
+
+IPAAM, órgão ambiental competente, sendo reconhecida a regularidade das atividades de recuperação realizadas.
+
+Ademais, não há nos autos prova contundente de que a área se mantenha em estado degradado ou que os eventuais danos mencionados pelo Ministério Público Federal persistam após as ações de recuperação empreendidas. O Relatório Técnico de Fiscalização nº 262/16-GEFA, que fundamenta a pretensão inicial, não apresentou elementos suficientes para estabelecer o nexo causal direto entre as atividades minerárias e o suposto assoreamento do Igarapé do Tarumazinho.
+
+O sistema processual civil pátrio estabeleceu que o pedido deve ser certo e determinado, nos termos do art. 323 e 324, ambos do CPC/15. De forma excepcional, o ordenamento jurídico admite a formulação de pedido genérico, nos termos do art . 324, “ nos casos de dano ambiental, em que a totalidade dos impactos pode ser difícil de mensurar na fase inicial. Nestes termos, o STJ já decidiu que na "impossibilidade de se especificar o valor em ações indenizatórias por dano moral ou material, é possível a formulação de pedido genérico de ressarcimento na petição inicial do processo, com atribuição de valor simbólico à causa" (AC 0001540-71.2003.4.01.3700, DESEMBARGADOR FEDERAL RAFAEL PAULO SOARES PINTO, TRF1 - DÉCIMA-PRIMEIRA TURMA, PJe 04/02/2025).
+
+Todavia, além de não ser necessária a comprovação de fato novo após ajuizamento desta ação, já era possível mensurar a totalidade dos impactos na fase inicial ou, ao menos, durante a instrução probatória. O Ministério Público Federal, todavia, não delimitou os possíveis danos interinos ou irreversíveis, nem foi determinada a inversão do ônus probatório para que a ré comprovasse a ausência dos alegados danos materiais, sendo que a inversão do ônus probatório é regra de instrução e não de julgamento, devendo-se assegurar àquele que ficou responsável pela produção da prova a possibilidade de cumprimento desse ônus processual, sob pena de afronta ao devido processo legal.” (STJ, AgRg no REsp 1450473/SC ). Nesse sentido, não há como colher pedido genérico na presente ação civil pública:
+
+DIREITO PROCESSUAL CIVIL E AMBIENTAL. AÇÃO CIVIL PÚBLICA.
+
+PERDA SUPERVENIENTE DE OBJETO. NULIDADE DE TÍTULOS E
+
+CANCELAMENTO DE MATRÍCULAS. INÉPCIA DA INICIAL. DANOS
+
+AMBIENTAIS E MORAIS COLETIVOS. AUSÊNCIA DE NEXO CAUSAL E
+
+PROVAS MÍNIMAS. RESPONSABILIDADE OBJETIVA. RECURSO
+
+DESPROVIDO. 1. Apelação interposta pelo Estado do Pará contra sentença que extinguiu ação civil pública em razão da perda superveniente de interesse processual quanto ao pedido de declaração de nulidade de títulos e cancelamento de matrículas e registros, reconheceu a inépcia da inicial quanto ao pedido de indenização por danos ambientais e morais coletivos, e julgou improcedentes os pedidos remanescentes. 2. Há duas questões em discussão:
+
+a) se a perda superveniente do objeto quanto ao pedido de nulidade dos títulos e cancelamento das matrículas foi corretamente reconhecida e b) se a inépcia da inicial quanto ao pedido de ressarcimento por danos ambientais e morais coletivos foi devidamente fundamentada. 3. Quanto ao pedido de nulidade dos títulos e cancelamento das matrículas, a sentença corretamente reconheceu a perda superveniente de objeto, uma vez que o Conselho Nacional de Justiça já havia determinado administrativamente o cancelamento dos registros imobiliários, tornando desnecessária a intervenção jurisdicional. 4. Em relação aos pedidos de ressarcimento por danos ambientais e morais coletivos, a
+
+inicial foi corretamente indeferida, já que aborda com ênfase a apropriação de terras e titulação de imóveis e, apenas como pano de fundo e de modo extremamente genérico, possíveis danos ambientais e/ou morais coletivos. A ausência de descrições e indícios mínimos e claros de danos específicos inviabiliza o acolhimento de pedidos indenizatórios (TRF-1, REO:
+
+00002906720174013908, Rel. Des. Fed. Daniele Maranhão Costa, julgado em 15/03/2023; TRF-2, APELREEX: 00006514720114025111, Rel. Guilherme Diefenthaeler, julgado em 26/09/2017). 5. Apelação desprovida (AC 0006677- 95.2012.4.01.3901, DESEMBARGADOR FEDERAL RAFAEL PAULO
+
+SOARES PINTO, TRF1 - DÉCIMA-PRIMEIRA TURMA, PJe 04/02/2025 PAG.)
+
+Assim, não merece prosperar o pedido feito na inicial para “o Suplicado, a indenizar os danos ambientais irrecuperáveis, de acordo com quantia a ser fixada, podendo tal valor ser fixado em fase de liquidação de sentença, indenização esta a ser revertida ao Fundo Estadual do Meio Ambiente (Lei n. 2.985/2005)”.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fulcro no inciso I do art. 487 do CPC, julgo improcedentes os pedidos formulados na petição inicial.
+
+Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel. Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada eletronicamente.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 25/04/2025

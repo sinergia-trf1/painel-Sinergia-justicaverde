@@ -1,0 +1,81 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-425
+Ação civil pública · Auto de infração, multa e embargo · Outro resultado
+Processo: 1031969-48.2023.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo B · Data: 19/04/2025
+Resultado: Outro resultado
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Embargo da área
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "B"
+
+PROCESSO: 1031969-48.2023.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:RICARDO AUGUSTO DA SILVA FALEIROS e outros REPRESENTANTES POLO PASSIVO: JULIO CESAR BORGES DA SILVA - RO8560 e LESTER PONTES DE MENEZES JUNIOR - RO2657
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal em face de Ricardo Augusto da Silva Faleiros e Ilacy Alves Chaveiro, por meio da qual pretende a reparação de danos ambientais, mediante PRAD; e indenização por danos materiais, incluindo os danos intermediários e residuais, o custo social do ilícito e a restituição dos lucros ilegalmente obtidos; e danos morais coletivos, com valor atribuído à causa de R$ 10.472.418,76.
+
+A ação tem por objeto a responsabilização dos requeridos por danos ambientais decorrentes da exploração pecuária de área embargada na região de Lábrea/AM, com supressão irregular de vegetação nativa em floresta amazônica, sem autorização do órgão ambiental competente, entre os anos de 2016 a 2019. A área degradada, totalizando 406,21 hectares, está situada nas imediações da Terra Indígena Kaxarari, em local conhecido como “Sítio Dois Irmãos”, cujas coordenadas geográficas são 9º11’29’’ S e 66º7’20’’ W.
+
+Consta da petição inicial (ID 1733478057) que a degradação foi objeto de fiscalizações e autos de infração emitidos pelo IBAMA, vinculados a terceiros (Carlos Alberto Santana e Wesley Oliveira), mas que o uso econômico da área se deu por parte dos réus, especialmente mediante contrato de arrendamento firmado entre Ilacy Alves Chaveiro e Ricardo Faleiros em 01/10/2020. Segundo o Ministério Público Federal, houve constatação de atividade pecuária extensiva no local, mesmo
+
+após o embargo da área, configurando dano ambiental contínuo e exploração econômica indevida de bem público ambientalmente protegido. Pleiteou, com base nos princípios da precaução, prevenção, poluidor-pagador e na responsabilidade objetiva ambiental, a condenação solidária dos requeridos à recuperação integral da área por meio de Plano de Recuperação de Área Degradada – PRAD, ao pagamento de R$ 4.363.507,82 por danos materiais e de R$ 1.745.403,12 a título de dano moral coletivo, além da concessão de tutela de urgência.
+
+A decisão liminar foi proferida em 09/10/2023 (ID 1831350181), com deferimento da tutela de urgência para determinar a retirada do rebanho bovino da área em 60 dias, a vedação de emissão de Guias de Trânsito Animal (GTA) e notas fiscais, a suspensão de financiamentos e benefícios fiscais, e a autorização para apreensão de bens e animais encontrados na área embargada. O juízo fundamentou a decisão na continuidade do dano ambiental, no risco de agravamento da degradação e na ausência de qualquer regularização fundiária ou ambiental da área em questão, ressaltando o princípio do in dubio pro natura.
+
+Posteriormente, o Ministério Público Federal apresentou petição intercorrente (ID 1857139185) manifestando ciência da decisão e requerendo a designação da audiência de conciliação.
+
+Por meio de despacho datado de 16/09/2024 (ID 2147851272), foi designada a realização da audiência para o dia 05/11/2024, às 08h, por meio da plataforma Microsoft Teams, sob condução do CEJUSC – Centro Judiciário de Conciliação da Seção Judiciária do Amazonas.
+
+A audiência foi realizada conforme previsto, tendo sido lavrada a respectiva ata e juntada aos autos sob o ID 2159284587. Nessa ocasião, houve acordo parcial entre o Ministério Público Federal e o requerido Ilacy Alves Chaveiro, que assumiu a responsabilidade exclusiva pela elaboração e execução do PRAD, no prazo de 60 dias, perante o Instituto de Proteção Ambiental do Amazonas – IPAAM.
+
+Quanto ao requerido Ricardo Augusto da Silva Faleiros, a defesa manifestou que iria protocolizar requerimento para à sua exclusão do polo passivo da ação, sob o argumento de que não é proprietário nem possuidor do imóvel objeto da lide.
+
+Em cumprimento ao que fora deliberado em audiência, foi protocolada petição intercorrente assinada por ambas as defesas (ID 2160768819), com requerimento de exclusão de Ricardo da demanda, com fundamento na ausência de vínculo jurídico com o imóvel rural.
+
+Ricardo Augusto da Silva Faleiros apresentou contestação própria (ID 2160550598), reiterando sua ilegitimidade passiva e a ausência de nexo causal com o dano ambiental. Alega que não tinha conhecimento de que a área arrendada encontrava-se embargada e que o rebanho teria sido retirado antes da propositura da ação. Impugnou o valor da causa, argumentando que os custos de regeneração natural são inferiores aos apontados pelo MPF, com base em Nota Técnica do IBAMA. Sustentou ainda que a jurisprudência do STJ, especialmente o Tema 1.204 (REsp 1.962.089/MS), afasta a responsabilidade ambiental de quem não concorreu, direta ou indiretamente, para o dano.
+
+Ilacy Alves Chaveiro, por sua vez, também apresentou contestação própria (ID 2160769282), reconhecendo a ocupação irregular da área e apresentou PRAD ao IPAAM, conforme pactuado na audiência. Alegou que cessou espontaneamente a atividade e buscou mitigar os efeitos da degradação de forma proativa. Pugnou pela improcedência dos pedidos de indenização por danos materiais e morais, sustentando a desnecessidade de sanção pecuniária diante de sua colaboração espontânea e cumprimento das obrigações ambientais.
+
+É o relatório. Decido.
+
+I – Homologação Parcial
+
+Considerando o acordo firmado entre o Ministério Público Federal e o requerido Ilacy Alves Chaveiro, conforme ata de audiência (ID 2159284587), no qual este se comprometeu a elaborar e executar Plano de Recuperação de Área Degradada (PRAD) no prazo de 60 dias, perante o Instituto de Proteção Ambiental do Amazonas – IPAAM, o qual já foi apresentado nos autos anexo a contestação (ID 2160769282) homologo por sentença, com fundamento no art. 487, III, “b”, do CPC, o acordo parcial celebrado entre as partes no que tange à obrigação de fazer relacionada à recuperação ambiental da área degradada.
+
+Em consequência, julgo extinto o feito, com resolução do mérito, quanto ao objeto do acordo firmado com Ilacy Alves Chaveiro, devendo-se prosseguir em relação aos demais pedidos.
+
+II – Impulso Processual
+
+Quanto às demais pretensões formuladas na inicial, intime-se o Ministério Público Federal para apresentar réplica às contestações dos requeridos, no prazo de 15 (quinze) dias, nos termos do art. 351 do CPC.
+
+Após, voltem conclusos para análise do pedido de exclusão de Ricardo Augusto da Silva Faleiros do polo passivo.
+
+Intime-se. Cumpra-se.
+
+Brasília – DF, data da assinatura digital.
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 19/04/2025

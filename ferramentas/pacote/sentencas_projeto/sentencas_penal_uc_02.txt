@@ -1,0 +1,1264 @@
+==================== JV-317 · Ação penal · Unidades de conservação · Condenação parcial ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-317
+Ação penal · Unidades de conservação · Condenação parcial
+Processo: 1006078-14.2021.4.01.3000
+Juízo: 2ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo D · Data: 02/04/2025
+Resultado: Condenação parcial
+Temas: Unidades de conservação; Desmatamento, flora e madeira; Insignificância e tipicidade
+Pontos enfrentados: Art. 38 a 50-A da Lei 9.605 (flora); Dosimetria da pena; Princípio da insignificância; Art. 29 a 37 da Lei 9.605 (fauna)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+2ª Vara Federal Cível e Criminal da SJAC
+
+PROCESSO: 1006078-14.2021.4.01.3000
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Polícia Federal no Estado do Acre (PROCESSOS CRIMINAIS) e outros POLO PASSIVO:MANOEL FRANCISCO DE SOUZA NUNES e outros
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de AÇÃO PENAL PÚBLICA promovida pelo MINISTÉRIO PÚBLICO FEDERAL em face de MANOEL FRANCISCO DE SOUZA NUNES e RAIMUNDO MARTINS DE SOUZA, por meio da qual objetiva provimento judicial que condene os acusados pela prática do crime ambiental tipificado no art. 40 da Lei n.º 9.605/1998, consistente na promoção de desmatamento em área de floresta nativa, localizada na Reserva Extrativista (RESEX) Chico Mendes, sem autorização da autoridade ambiental competente.
+
+Segundo narra a denúncia, entre os meses de junho de 2017 e julho de 2021, os denunciados promoveram o desmatamento de aproximadamente 156,24 hectares de floresta nativa, no Seringal Triunfo, Colocação Forte, com avanço de 15 a 20 hectares sobre o imóvel vizinho, Seringal Etelve, Colocação Centro dos Caboclos, inclusive com a derrubada de castanheiras. A área pertence à RESEX Chico Mendes, unidade de conservação federal.
+
+De acordo com os elementos reunidos no inquérito policial, MANOEL FRANCISCO DE SOUZA NUNES teria adquirido a área de RAIMUNDO MARTINS DE SOUZA e seu irmão.
+
+O desmatamento teria sido executado com auxílio de diversos trabalhadores, sendo RAIMUNDO MARTINS apontado como responsável direto pelas ações na área. Este, por sua vez, admitiu ter desmatado cerca de 41 hectares, utilizando motosserra e fogo, afirmando ser morador da área e tê-la adquirido de forma regular.
+
+Consta que o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio lavrou em desfavor de RAIMUNDO MARTINS os termos de embargo e notificações que comprovam a infração e a posterior continuidade da prática, mesmo após ciência formal das irregularidades. A venda da área ao coacusado MANOEL FRANCISCO também teria confirmada por depoimentos colhidos durante o inquérito.
+
+O Ministério Público Federal requereu o recebimento da denúncia e a citação dos denunciados para resposta à acusação, além da fixação do valor mínimo de R$ 100.000,00 a título de reparação do dano ambiental, com fundamento no art. 387, IV, do Código de Processo Penal.
+
+Foram arroladas, como testemunhas da acusação, ELBA FREITAS DA SILVA e SEVERINO ANDRADE DA SILVA.
+
+A denúncia foi recebida em 19 de maio de 2022 (ID 1056224270), ocasião em que se reconheceu a adequação típica dos fatos ao art. 40, caput, c/c art. 40-A, §1º, ambos da Lei n.º 9.605/1998.
+
+Citados, os acusados permaneceram inicialmente inertes, motivo pelo qual os autos foram encaminhados à Defensoria Pública da União, que apresentou resposta à acusação em 28 de setembro de 2022 (ID 1336529278).
+
+Na peça defensiva, a DPU impugna a pretensão punitiva estatal, reserva-se o direito de apresentar teses mais aprofundadas ao final da instrução probatória e requer a oitiva das testemunhas arroladas pelo Ministério Público, sem prejuízo de substituições.
+
+Foi realizada audiência de instrução em 17 de maio de 2023, por meio de videoconferência, com a presença dos réus, do Ministério Público Estadual e da Defensoria Pública, sendo ouvida a testemunha ELBA FREITAS DA SILVA. A testemunha SEVERINO ANDRADE DA SILVA não compareceu, e não foi requerida sua reconvocação. Também foi realizado o interrogatório do acusado RAIMUNDO MARTINS DE SOUZA, com gravação audiovisual. A audiência foi presidida por Juiz de Direito da Comarca de Brasiléia/AC, por meio de carta precatória criminal.
+
+As alegações finais do Ministério Público Federal foram apresentadas em 12 de julho de 2023. Na oportunidade, o órgão ministerial reiterou os termos da denúncia e requereu a condenação dos acusados pela prática do crime previsto no art. 40 c/c §1º do art. 40-A, da Lei n.º 9.605/98, na forma do art. 29 do Código Penal.
+
+Por fim, a Defensoria Pública da União apresentou alegações finais, na qual sustentou, em síntese, a ocorrência de estado de necessidade, a aplicação do princípio da insignificância e, subsidiariamente, o reconhecimento da atenuante da confissão espontânea, nos termos do art. 65, III, “d”, do Código Penal, bem como a substituição da pena privativa de liberdade por restritiva de direitos, em caso de eventual condenação.
+
+É o essencial a relatar. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+Verifico que estão presentes os pressupostos processuais objetivos e subjetivos, bem como as condições da ação penal de natureza pública incondicionada, não havendo nos autos qualquer causa de extinção da punibilidade até esta fase do julgamento.
+
+A denúncia apresentada pelo Ministério Público Federal foi recebida regularmente em 19 de maio de 2022 (ID 1056224270), encontrando-se lastreada em elementos mínimos de materialidade e indícios de autoria, conforme exigido pelo art. 41 do Código de Processo Penal, não se verificando inépcia ou ausência de justa causa.
+
+Os acusados foram regularmente citados, tendo a Defensoria Pública da União apresentado resposta à acusação no prazo legal, o que assegurou a ampla defesa e o contraditório. Não há registro de qualquer nulidade que comprometa a regularidade do processo, tampouco vício que tenha causado prejuízo à parte, nos termos do art. 563 do CPP.
+
+A competência desta Justiça Federal decorre do fato de que os crimes imputados aos réus teriam
+
+sido praticados no interior da Reserva Extrativista Chico Mendes, unidade de conservação federal, sob administração do ICMBio, autarquia federal, atraindo, assim, a competência da Justiça Federal, nos termos do art. 109, IV, da Constituição Federal.
+
+Por fim, a audiência de instrução foi devidamente realizada, com a colheita de prova oral e a oitiva dos réus, assegurando-se a paridade processual e o devido processo legal.
+
+Assim, não havendo vícios formais, nulidades processuais ou irregularidades que obstem o prosseguimento do feito, declaro presentes os pressupostos de admissibilidade e passo ao exame do mérito.
+
+II.1. Da materialidade
+
+A materialidade delitiva encontra-se satisfatoriamente demonstrada nos autos, por meio de prova documental e técnica reunida ao longo da persecução penal, sendo inequívoca a ocorrência do desmatamento de área de floresta nativa no interior de unidade de conservação federal, sem a devida autorização do órgão ambiental competente.
+
+Consoante consta do inquérito policial instaurado (IPL n°. 2020.0091001), o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio lavrou autos de infração, notificações e termos de embargo em desfavor de RAIMUNDO MARTINS DE SOUZA, atestando a supressão de vegetação em área estimada de 156,24 hectares de floresta nativa, localizada na Colocação Forte, Seringal Triunfo, com invasão de aproximadamente 15 a 20 hectares sobre área contígua, na Colocação Centro dos Caboclos, ambas inseridas na Reserva Extrativista Chico Mendes.
+
+A robustez das provas documentais foi corroborada por imagens de satélite, registros georreferenciados, bem como pelas declarações prestadas em sede inquisitorial e judicial, revelando a realização de atividades de desmate com uso de motosserra e fogo, incidindo sobre espécies nativas, inclusive castanheiras, cuja proteção é legalmente assegurada.
+
+O fato de a área afetada estar localizada em Reserva Extrativista – unidade de conservação de uso sustentável instituída por decreto federal e gerida por autarquia federal – reforça o enquadramento jurídico da conduta no tipo penal previsto no art. 40 da Lei n.º 9.605/1998, com a causa de aumento prevista no art. 40-A, §1º, do mesmo diploma legal, pela localização em unidade de conservação.
+
+Não há qualquer dúvida razoável quanto à efetiva ocorrência do dano ambiental de natureza penalmente relevante, restando plenamente configurada a materialidade do delito imputado, com respaldo técnico e probatório suficiente.
+
+II.2. Da autoria
+
+II.2.1. Da autoria imputada ao réu RAIMUNDO MARTINS DE SOUZA
+
+A autoria do delito imputado ao réu RAIMUNDO MARTINS DE SOUZA encontra-se devidamente comprovada pelo conjunto probatório constante dos autos.
+
+Em juízo, ao longo de audiência de instrução, o acusado confessou espontaneamente ter realizado o desmatamento de aproximadamente 41 hectares de floresta nativa, localizada na Colocação Forte, Seringal Triunfo, área integrante da Reserva Extrativista Chico Mendes, sob jurisdição federal. Afirmou que o desmate foi executado com o uso de motosserra e fogo, prática que intensifica o dano ambiental e agrava o resultado típico.
+
+A confissão prestada pelo acusado encontra respaldo em diversos outros elementos de prova, como os autos de infração e termos de embargo lavrados pelo ICMBio, os quais registram a
+
+continuidade da prática mesmo após ciência formal da ilicitude. Há prova documental de que RAIMUNDO foi notificado das infrações ambientais, tendo persistido no desmatamento, o que evidencia consciência da ilicitude e dolo direto na conduta.
+
+Friso que todos os elementos estão documentados no IPL n°. 2020.0091001.
+
+Além disso, a prova testemunhal, em especial a oitiva de ELBA FREITAS DA SILVA, servidora do ICMBio, reforça a existência de atuação contínua e deliberada por parte do acusado, bem como a magnitude do dano ambiental causado. A área degradada ultrapassou inclusive os limites da colocação, invadindo, inclusive, imóveis adjacentes.
+
+Portanto, a autoria está devidamente comprovada, inclusive pela confissão judicial, prestada de forma livre e consciente, e corroborada por prova independente, revelando comportamento doloso, reiterado e lesivo ao meio ambiente.
+
+II.2.2. Da autoria imputada ao réu MANOEL FRANCISCO DE SOUZA NUNES
+
+No que tange ao réu MANOEL FRANCISCO DE SOUZA NUNES, o conjunto probatório evidencia sua participação no delito ambiental imputado, embora não tenha sido o executor direto do desmatamento.
+
+Consta dos autos que MANOEL FRANCISCO adquiriu a Colocação Forte, no Seringal Triunfo, de RAIMUNDO MARTINS DE SOUZA e seu irmão. A transação foi confirmada em depoimentos colhidos na fase investigativa e documentalmente corroborada.
+
+A área em questão já estava parcialmente desmatada, porém, segundo informações constantes nos autos (inclusive prova técnica) e testemunhos colhidos, o desmatamento prosseguiu sob sua responsabilidade, com o auxílio de trabalhadores contratados.
+
+Ainda que não tenha sido flagrado pessoalmente executando a derrubada de vegetação, há elementos suficientes que apontam para o seu pleno conhecimento acerca da localização da propriedade dentro da RESEX Chico Mendes e da continuidade do desmatamento irregular. Sua posição de adquirente e possuidor direto do imóvel, somada à inércia em cessar a atividade ilícita após a autuação de seu antecessor, demonstra adesão consciente à conduta delituosa.
+
+No caso em exame, ao assumir a propriedade e permitir a continuidade do desmatamento, mesmo diante da evidente ilegalidade e sem qualquer autorização do órgão ambiental competente, MANOEL FRANCISCO assumiu o risco do resultado e colaborou, de forma dolosa, para a manutenção da degradação ambiental.
+
+Não se trata de mero adquirente de boa-fé, tampouco de conduta isolada no tempo. A permanência das atividades ilícitas na área após sua aquisição, o grau de extensão do dano e a ausência de qualquer medida para a cessação ou regularização da intervenção ambiental configuram elementos suficientes de autoria por adesão e participação consciente no evento criminoso.
+
+Portanto, a responsabilidade penal do réu MANOEL FRANCISCO DE SOUZA NUNES resta igualmente caracterizada, nos termos do art. 40, caput, c/c art. 40-A, §1º, da Lei 9.605/1998.
+
+II.3. Do estado de necessidade
+
+A defesa técnica dos acusados sustenta, em suas alegações finais, a configuração de estado de necessidade, previsto no art. 24 do Código Penal, como causa excludente de ilicitude a justificar o desmatamento realizado no interior da Reserva Extrativista Chico Mendes.
+
+Alega-se que os réus, agricultores e residentes há décadas na zona rural da Amazônia, teriam promovido a supressão da vegetação com o único objetivo de garantir a subsistência própria e de suas famílias, em contexto de vulnerabilidade socioeconômica. Para tanto, invoca-se inclusive o §1º do art. 50-A da Lei 9.605/1998, cuja redação prevê a exclusão de tipicidade em situações em que a conduta seja necessária à subsistência imediata pessoal ou familiar do agente.
+
+Todavia, tal tese não encontra respaldo fático ou jurídico suficiente para ensejar absolvição com fundamento em excludente de ilicitude.
+
+Inicialmente, ressalta-se que o estado de necessidade, para ser reconhecido como causa excludente da ilicitude, exige a presença de perigo atual, não provocado voluntariamente pelo agente, que não possa ser evitado por outro meio, e que envolva a colisão de bens jurídicos relevantes, nos termos do art. 24 do Código Penal. Trata-se de causa excepcional, de interpretação estrita, que exige prova concreta da inevitabilidade da conduta lesiva.
+
+No caso concreto, embora os réus efetivamente vivam em condição de vulnerabilidade social, essa circunstância, por si só, não autoriza o desmatamento de área integrante de unidade de conservação federal, protegida por legislação específica e subordinada a regime jurídico que veda expressamente a supressão de vegetação nativa sem autorização legal.
+
+O laudo do ICMBio aponta o desmatamento de mais de considerável parcela de floresta, em atividade contínua, praticada inclusive após ciência formal da ilegalidade, o que demonstra que não se tratava de medida emergencial ou episódica voltada à subsistência imediata. A bem da verdade, as ações envolviam a utilização de motosserra, fogo e contratação de terceiros, evidenciando organização, permanência e dolo na prática do ilícito ambiental.
+
+Além disso, a jurisprudência citada pela defesa refere-se, em sua maioria, a situações de pequena monta, com desmate restrito a áreas significativamente menores, em que ficou claramente demonstrada a motivação emergencial e de subsistência. No presente feito, a extensão da área degradada, a recorrência da conduta, e a ausência de qualquer tentativa de regularização ou cessação das atividades impedem a aplicação da excludente.
+
+Como bem observa a doutrina, o estado de necessidade não se presta a legitimar condutas estruturais e repetidas que violam, de forma grave, o ordenamento ambiental, sobretudo quando se trata de bem jurídico de natureza difusa e indisponível, como o equilíbrio ecológico e a proteção da floresta amazônica.
+
+Portanto, não se encontra configurada a excludente de ilicitude do estado de necessidade, sendo improcedente a tese defensiva neste ponto.
+
+II.4. Da atipicidade material (princípio da insignificância)
+
+A defesa técnica pleiteia o reconhecimento do princípio da insignificância, sob o argumento de que a conduta imputada aos acusados teria ocasionado diminuto dano ambiental, decorrente de práticas de subsistência, com mínima reprovabilidade.
+
+Contudo, tal tese não merece acolhimento.
+
+O princípio da insignificância, como causa de exclusão da tipicidade material, exige a presença cumulativa de quatro requisitos, conforme pacífica jurisprudência do Supremo Tribunal Federal: mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão ao bem jurídico tutelado. No caso de crimes ambientais, entretanto, a aplicação dessa tese é excepcionalíssima e deve ser analisada com rigor ainda maior, dada a natureza difusa e indisponível do bem jurídico tutelado: o meio ambiente ecologicamente equilibrado.
+
+No presente feito, os elementos probatórios indicam que os réus foram responsáveis pela supressão de 156,24 hectares de floresta nativa amazônica, no interior de uma unidade de conservação federal (Reserva Extrativista Chico Mendes), área de especial proteção legal. Parte da vegetação destruída era composta por castanheiras, espécie nativa de alto valor ambiental e econômico. Além disso, a conduta foi praticada com uso de instrumentos lesivos ao ecossistema, como motosserra e fogo, gerando impacto de larga escala.
+
+A jurisprudência das Cortes Superiores tem sido firme ao afirmar que não se aplica o princípio da insignificância a delitos ambientais que envolvem degradação significativa, prática reiterada, ou dano à vegetação nativa em área protegida. O Superior Tribunal de Justiça já assentou que a utilização desse princípio deve ser afastada quando se trata de bem jurídico de natureza difusa, cuja proteção interessa a toda coletividade:
+
+Ainda que se argumente que parte do desmatamento se destinava a práticas agrícolas, a extensão da área degradada, a continuidade do ilícito mesmo após autuações administrativas, e o impacto ecológico causado, afastam qualquer possibilidade de se considerar o fato como de reduzida ofensividade.
+
+Em síntese, não se trata de conduta irrelevante ou socialmente tolerável. Ao contrário, o crime cometido pelos acusados ofendeu de forma significativa o bem jurídico tutelado, sendo patente a reprovabilidade da conduta e a lesividade concreta ao meio ambiente, razão pela qual não há espaço para a aplicação do princípio da insignificância no caso em exame.
+
+II.5. Do concurso de pessoas (art. 29 do CP)
+
+Rejeito a tese de que teria havido concurso de pessoas.
+
+A tese de imputação formulada pelo Ministério Público Federal sustenta a responsabilidade penal de ambos os réus pela prática do crime previsto no art. 40 da Lei n.º 9.605/1998, requerendo expressamente a aplicação da regra do concurso de pessoas, nos termos do art. 29 do Código Penal.
+
+De fato, a jurisprudência admite que o concurso de agentes se configure mesmo quando a execução das condutas ocorrer de forma não simultânea, desde que presente um liame subjetivo de adesão ao resultado comum, ainda que tácito, e verificada a divisão de tarefas ou continuidade delitiva concatenada.
+
+No caso dos autos, contudo, a análise detida do conjunto probatório permite concluir que, embora ambos os réus tenham praticado a mesma infração penal — consistente na supressão irregular de vegetação nativa no interior de Unidade de Conservação federal — não restou demonstrada a existência de vínculo subjetivo entre suas condutas, tampouco qualquer combinação prévia ou divisão de tarefas no contexto da empreitada criminosa.
+
+O réu RAIMUNDO MARTINS DE SOUZA admitiu, em juízo, ter sido o responsável direto pelo desmatamento de cerca de 41 hectares da área, utilizando motosserra e fogo, e praticando o ilícito de forma autônoma e contínua, mesmo após a lavratura de autos de infração e ciência das sanções administrativas impostas pelo órgão ambiental competente.
+
+Já o réu MANOEL FRANCISCO DE SOUZA NUNES ingressou na posse da área posteriormente, por meio de aquisição informal da colocação rural junto ao próprio RAIMUNDO e seu irmão, conforme reconhecido nos depoimentos constantes do inquérito. Após a aquisição, a supressão de vegetação prosseguiu, agora sob sua responsabilidade, mediante contratação de terceiros, revelando nova instância executiva desvinculada da atuação anterior.
+
+A sucessão possessória entre os acusados demonstra, portanto, que cada um praticou o delito
+
+em momentos distintos e em contextos autônomos, sem que se possa afirmar, com segurança, a existência de vontade conjunta, auxílio mútuo ou prévia divisão de tarefas. Trata-se de duas condutas materialmente semelhantes, mas juridicamente independentes, que se sucederam no tempo e não se comunicam por um vínculo de coautoria típico do art. 29 do Código Penal.
+
+Ausente, portanto, a convergência subjetiva indispensável à caracterização do concurso de pessoas, rejeito a aplicação do art. 29 do Código Penal ao caso concreto, reconhecendo a responsabilidade penal de cada acusado de forma individualizada e autônoma, com base na conduta pessoal praticada por cada um.
+
+III – DISPOSITIVO
+
+Ante o exposto, julgo parcialmente procedente a pretensão punitiva estatal deduzida na denúncia e, por conseguinte, condeno os réus RAIMUNDO MARTINS DE SOUZA e MANOEL FRANCISCO DE SOUZA NUNES como incursos nas sanções do art. 40, caput, da Lei nº 9.605/1998.
+
+Passo à dosimetria.
+
+IV – DOSIMETRIA
+
+Considerando que a situação de ambos os réus é idêntica em todas as etapas da dosimetria, faço-as em conjunto. No ponto, destaco o seguinte entendimento jurisprudencial pertinente: “’A utilização da mesma fundamentação para se dosar a pena aos corréus em uma análise conjunta das circunstâncias judiciais, não viola a individualização da pena, desde que comunicáveis aos acusados” (HC 359.152/RN, Rel. Ministro JOEL ILAN PACIORNIK, Quinta Turma, julgado em 8/8/2017, DJe 18/8/2017).
+
+Passo à individualização da pena, nos termos do art. 5º, inciso XLVI, da Constituição Federal e art. 59 do Código Penal.
+
+Fase 1 – Pena-base (Art. 59, CP)
+
+A culpabilidade dos réus não ultrapassa o grau de reprovabilidade ordinariamente inerente à prática do crime imputado, não havendo nos autos qualquer elemento que demonstre especial censurabilidade das condutas sob o ponto de vista subjetivo.
+
+Ambos são primários, inexistindo registros de antecedentes criminais desabonadores.
+
+Não se colhem dos autos informações concretas a respeito da conduta social ou da personalidade dos acusados, motivo pelo qual tais vetores são considerados neutros na fixação da pena.
+
+Quanto aos motivos do crime, não há nos autos elementos que justifiquem valoração negativa, tratando-se de conduta típica que visa, conforme alegado, objetivos de subsistência, ainda que indevidamente invocados como excludentes.
+
+O comportamento da vítima, por sua natureza difusa e coletiva, é inaplicável aos delitos ambientais.
+
+As circunstâncias do crime são próprias do tipo penal e não apresentam peculiaridades que mereçam valoração autônoma.
+
+Contudo, no que se refere às consequências, estas se revelam especialmente reprováveis, tendo em vista que o desmatamento ocorreu na floresta amazônica – ecossistema de relevância ímpar
+
+no cenário ambiental nacional e global. A supressão de 156,24 hectares de floresta nativa, em unidade de conservação federal, além de atingir espécies de flora protegida (como a castanheira), repercute negativamente no equilíbrio climático, no regime de chuvas e na manutenção da biodiversidade.
+
+Tais efeitos extrapolam a dimensão local do dano, afetando toda a coletividade, inclusive regiões urbanas distantes, por comprometer serviços ecossistêmicos essenciais à vida humana e ao ambiente natural.
+
+Dessa forma, valoro negativamente as consequências do crime e, por essa razão, fixo a pena-base em 1 (um) ano e 2 (dois) meses de reclusão e multa, para cada réu, pelo delito previsto no art. 40 da Lei 9.605/1998.
+
+Fase 2 – Agravantes e Atenuantes
+
+Rejeito a aplicação da agravante prevista no art. 40-A, § 2º, da Lei 9.605/98, que prevê que a ocorrência de dano afetando espécies ameaçadas de extinção no interior das Unidades de Conservação de Proteção Integral será considerada circunstância agravante para a fixação da pena.
+
+Embora comprovada a adequação típica ao art. 40 da Lei de Crimes Ambientais, entendo que não houve a demonstração concreta e inequívoca de que o dano afetou espécies específicas e individualizadas, em extinção, a autorizar maior rigor na aplicação da pena.
+
+Ademais, reconheço também a atenuante da confissão espontânea.
+
+Ao ponderar acerca da prevalência entre a agravante e a atenuante, reduzo a pena em fração compatível, observada a razoabilidade e os critérios jurisprudenciais usuais, mais favoráveis ao réu, em com base nisso, partindo da pena-base de 1 ano e 2 meses de reclusão, fixo a pena provisória em 1 ano.
+
+IV.3. Causa de Aumento
+
+Não há causas de aumento aplicáveis.
+
+Assim, fixo a pena definitiva de 1 (um) anos de reclusão.
+
+V – DO REGIME DE CUMPRIMENTO DA PENA E DA SUBSTITUIÇÃO DA PENA PRIVATIVA
+
+DE LIBERDADE
+
+Em observância ao art. 33, §2º, “c”, do CP, fixo para início do cumprimento da pena privativa de liberdade, o regime aberto.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por uma pena restritiva de direito a seguir fixada (art. 44, §2º)
+
+Presentes os requisitos legais, substituo a pena privativa de liberdade aplicada por uma pena restritiva de direitos, nos termos do art. 44, §2º, do Código Penal, consistentes em prestação de serviços à comunidade ou a entidades públicas, nos moldes do art. 43, inciso IV, e art. 46, caput e §§ do Código Penal, à razão de 1 (uma) hora de tarefa por dia de condenação, a ser cumprida nas dependências de entidade a ser definida pelo Juízo da Execução.
+
+VI – DA PENA DE MULTA
+
+Não há previsão legal de imposição da pena cumulativa de multa.
+
+VII – DA FIXAÇÃO DO VALOR MÍNIMO DE INDENIZAÇÃO
+
+Nos termos do art. 387, inciso IV, do Código de Processo Penal, e em consonância com o pedido expresso do Ministério Público Federal, é cabível a fixação do valor mínimo para reparação dos danos ambientais causados pela infração penal.
+
+Considerando: a) a extensão da área desmatada (156,24 hectares); b) localização dentro de unidade de conservação federal (RESEX Chico Mendes), c) a relevância ecológica da floresta amazônica e das espécies afetadas; d) e a ausência de reparação voluntária do dano por parte dos réus, fixo o valor mínimo de indenização por danos ambientais em R$ 100.000,00 (cem mil reais), de forma solidária entre os réus, sem prejuízo da apuração do valor total do dano em sede cível, se assim for requerido pelas autoridades ambientais.
+
+VIII – DISPOSIÇÕES FINAIS
+
+Transitada em julgado a presente sentença:
+
+a) Lancem-se os nomes dos réus no rol de culpados;
+
+b) REGISTREM-SE os nomes dos réus no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeçam-se guias de execução definitiva, para encaminhamento dos condenados ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) PROCEDA-SE ao cálculo dos valores das custas processuais;
+
+e) Em cumprimento ao art. 72, §2º do CE, oficie-se o E. TRE da circunscrição de residência do(s) condenado(s), dando-lhe(s) ciência da sentença para que adote(m) as providências ao cumprimento do art. 15, III da CF/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) PROCEDA-SE a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) FAÇAM-SE as demais comunicações de praxe;
+
+Custas devidas pelos réus condenados (Lei n. 9.289/96, art. 6º).
+
+Intimem-se. Cumpra-se.
+
+Brasília, data da assinatura eletrônica.
+
+PAULO VITOR AVELINO SILVA BARROS
+
+Juiz Federal Substituto
+
+Em auxílio junto à SJAC
+
+Assinado eletronicamente por: PAULO VITOR AVELINO SILVA BARROS - 02/04/2025
+
+==================== JV-357 · Ação penal · Unidades de conservação · Condenação parcial ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-357
+Ação penal · Unidades de conservação · Condenação parcial
+Processo: 1009780-65.2021.4.01.3000
+Juízo: 1ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo D · Data: 05/04/2025
+Resultado: Condenação parcial
+Temas: Unidades de conservação; Fauna e pesca
+Pontos enfrentados: Art. 29 a 37 da Lei 9.605 (fauna); Suspensão condicional e acordo (ANPP, transação); Art. 38 a 50-A da Lei 9.605 (flora)
+Municípios citados: Rio Branco
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1ª Vara Federal Cível e Criminal da SJAC
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1009780-65.2021.4.01.3000
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JOAQUIM FLORENCIO DA SILVA e outros REPRESENTANTES POLO PASSIVO: LUCIANA DE ARAUJO ALMEIDA HOLANDA - AC3233
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação penal pública através da qual o Ministério Público Federal imputou a prática, em tese, do crime tipificado no art. 29, caput, c/c § 4º, V, da Lei n. 9.605/1998, e também do crime de porte ilegal de arma de fogo de uso permitido, tipificado no art. 14 da Lei n. 10.826/2003, a Domiciano Severino Filho, Raimundo Alves de Azevedo e Idelfonso Araújo Silva. Ademais, Joaquim Florêncio da Silva foi denunciado pela prática, em tese, do crime previsto no art. 29, caput, c/c § 4º, V, da Lei n. 9.605/1998s.
+
+A exordial acusatória narrou o seguinte:
+
+“No dia 29/08/2021, RAIMUNDO ALVES DE AZEVEDO, DOMICIANO SEVERINO FILHO, IDELFONSO ARAÚJO DA
+
+SILVA e JOAQUIM FLORÊNCIO DA SILVA foram presos em flagrante portando três espingardas e transportando grande quantidade de carne de animais da fauna silvestre, objeto de caça dos denunciados na Fazenda Talismã, interior da Reserva
+
+Extrativista - RESEX Chico Mendes, em Rio Branco/AC. A carne de caça pesava aproximadamente 61,2Kg, distribuídas em dois recipientes de isopor, e era constituída, segundo declarado pelos próprios denunciados, de porcos-do-mato (“Queixada”) e tatus. A caça havia sido feita pelo menos desde o dia o dia anterior, conforme os Termos de Qualificação e Interrogatório nº 4044284/2021, de JOAQUIM FLORÊNCIO DA SILVA, às fls.
+
+05/06; o de número 4044344/2021, de RAIMUNDO ALVES DE AZEVEDO, |às fls. 09/10; o de número 4044480/2021, de DOMICIANO SEVERINO FILHO, às fls. 12/13; e o de número 4044523/2021, de IDELFONSO ARAÚJO DA SILVA, às fls.
+
+15/16.
+
+Na mesma ocasião, foram apreendidas espingardas da marca ROSSI POMBO, calibre 20, nº de série SP266659, coletada de RAIMUNDO ALVES DE AZEVEDO ; uma marca TAURUS 023, de calibre 28, nº de série 5GW094735, na posse de DOMICIANO SEVERINO FILHO; e uma ROSSI POMBO, calibre 28, nº de série S836309, apreendida em poder de IDELFONSO ARAÚJO DA SILVA . Por sua vez, RAIMUNDO ALVES portava um registro de arma, vencido. Por fim, foram apreendidas diversas munições, deflagradas e não-deflagradas, conforme especificado no Termo de Apreensão nº 4044380/2021, às fls.
+
+18/20, pertencentes a RAIMUNDO ALVES DE AZEVEDO e IDELFONSO ARAÚJO DA SILVA, conforme consta no Laudo nº 799/2021 – SETEC/SR/PF/AC, pág. 1 a 19. A materialidade e a autoria delitiva estão provadas pelos documentos juntados aos autos do inquérito policial, em especial pelos Termos de Qualificação e Interrogatórios acima identificados, o Laudo nº 799/2021 – SETEC/SR/PF/AC, pág. 1 a 19; e o Termo de Apreensão nº 4044380/2021.”
+
+A denúncia foi recebida em face de Raimundo Alves Azevedo, Domiciano Severino Filho e Idelfonso Araújo Silva. Em relação a Joaquim Florêncio da Silva, constatou-se a presença dos requisitos inscritos no artigo 76 da Lei n. 9.099/1995 para transação penal (Id. 1005461846).
+
+Realizada audiência, Joaquim Florêncio da Silva aceitou a proposta de transação penal (Id. 1060867324), o que foi homologado pelo Juízo.
+
+Raimundo Alves Azevedo, Domiciano Severino Filho e Idelfonso Araújo Silva apresentaram resposta à acusação (Id. 1252229791).
+
+O feito foi remetido à 4ª Câmara de Coordenação e Revisão do Ministério Público Federal (Id. 1765100592), tendo o Parquet entendido pela ausência dos requisitos previstos para a celebração de acordo de não persecução penal (Id. 2132275911).
+
+Realizada audiência de instrução e julgamento (Id. 2152263563), foram colhidos os depoimentos das testemunhas de acusação Jeffrey da Silva Caetano e Wanderson de Araújo Aguiar, seguido do interrogatório de Raimundo Alves de Azevedo, Idelfonso Araújo da Silva e Domiciano Severino Filho, bem como foi julgada extinta a punibilidade de Joaquim Florêncio da Silva.
+
+Alegações finais apresentadas (Id. 2163891643 e Id. 2179682150).
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+1. Da imputação do crime do art. 14 da Lei n. 10.826/2003
+
+O princípio da consunção, consagrado na doutrina e na jurisprudência penal, opera como mecanismo de limitação da persecução penal, ao vedar a dupla punição pelo mesmo conteúdo fático quando um delito se configura como meio necessário ou etapa de preparação para a prática de outro. Tal aplicação se fundamenta na lógica da subsidiariedade e na proteção ao princípio do non bis in idem, evitando a responsabilização penal redundante por condutas que, embora formalmente típicas, revelam-se instrumentalizadas à prática de outra infração.
+
+No caso concreto, observa-se que o porte ilegal de arma de fogo de uso permitido ocorreu, na realidade, como meio para a consecução do crime de caça ilegal, previsto no artigo 29, caput, combinado com o § 4º, inciso V, da Lei n. 9.605/1998. Diante disso, impõe-se o reconhecimento da absorção do crime-meio (porte ilegal de arma de fogo) pelo crime-fim (crime ambiental), nos termos do princípio da consunção, o que conduz à absolvição dos réus quanto ao primeiro tipo penal, por ausência de tipicidade material autônoma.
+
+Tal compreensão encontra respaldo na jurisprudência do Superior Tribunal de Justiça, que, ao julgar o REsp 1.378.053/PR sob o rito dos repetitivos (Tema 933), admitiu que o crime mais grave pode ser absorvido quando se apresenta como meio executório necessário ao cometimento do delito principal.
+
+Com efeito, o réu se defende dos fatos descritos na denúncia e não da capitulação legal a eles atribuída, sendo viável a requalificação jurídica do delito nos termos do artigo 383 do Código de Processo Penal. Aplicando-se tal raciocínio ao caso presente, impõe-se o reconhecimento da consunção do crime de porte ilegal de arma de fogo pelo crime ambiental, dada sua condição de elemento preparatório indispensável à prática da caça ilegal.
+
+O próprio Ministério Público Federal, em suas alegações finais, reconheceu a pertinência da aplicação do princípio da consunção à hipótese, destacando que a conduta tipificada no artigo 14 da Lei n. 10.826/2003 não se configura de forma autônoma, mas sim como instrumento voltado à realização do tipo penal ambiental. Trata-se, portanto, de situação clássica de consunção, na qual o crime acessório é absorvido pelo crime principal.
+
+Assim sendo, mesmo na hipótese de eventual condenação pelo crime ambiental, é juridicamente inviável a imputação autônoma do crime de porte ilegal de arma de fogo no presente caso, sob pena de se incorrer em bis in idem material, devendo, portanto, ser afastada a possibilidade de dupla
+
+punição pelos mesmos fatos.
+
+2. Da imputação do crime art. 29, caput, c/c § 4º, inciso V, da Lei n. 9.605/1998
+
+O auto de prisão em flagrante, os termos de depoimento colhidos em sede policial e o relatório técnico da vigilância sanitária, associados à prova oral colhida em juízo, confirmam a materialidade e a autoria.
+
+Finda a instrução processual, restou comprovado nos autos que, no dia 29 de agosto de 2021, os réus Raimundo Alves de Azevedo, Domiciano Severino Filho e Idelfonso Araújo da Silva praticaram caça de animais silvestres no interior da Reserva Extrativista Chico Mendes, unidade de conservação federal localizada no município de Rio Branco/AC.
+
+Comprovou-se que, naquela ocasião, os acusados foram abordados por servidores do Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio enquanto saíam da área da reserva em uma caminhonete. Durante a fiscalização de focos de calor e potenciais focos de incêndio, os agentes ambientais Jeffrey da Silva Caetano (gerente de fogo da RESEX) e Wanderson (brigadista) avistaram o veículo conduzido pelos acusados, notando que da parte traseira do automóvel escorria líquido avermelhado com forte odor característico de carne animal. A abordagem foi realizada imediatamente. Ao procederem à revista no veículo, os agentes encontraram três espingardas, munições e dois recipientes de isopor contendo aproximadamente 61,2 kg de carne de caça silvestre. Esses fatos foram confirmados em audiência pelas testemunhas.
+
+Os materiais apreendidos foram levados à sede da Polícia Federal, ocasião em que foi lavrado o auto de prisão em flagrante. Os laudos periciais confirmaram a origem ilícita dos materiais: o relatório técnico de análise da carne identificou espécies da fauna silvestre (nambu azul, porco-do-mato e tatu), e o laudo de balística forense atestou que os armamentos apreendidos estavam aptos ao uso e funcionamento, incluindo: uma espingarda ROSSI Pombo, calibre .20; uma espingarda TAURUS 023, calibre .28; uma espingarda ROSSI Pombo, calibre .28; quatro munições calibre .20 (três originais e uma recarregada); seis munições calibre .28 (cinco estojos percutidos e uma recarregada sem percussão). Inconteste, pois, a materialidade.
+
+A autoria também restou comprovada.
+
+Durante a audiência, os próprios acusados confirmaram o deslocamento à área da RESEX. Declararam que acompanhavam o retorno de um homem conhecido como “Letinho”, morador da região, à sua residência após tratamento médico em Rio Branco. Afirmaram, no entanto, que acreditavam estar na Fazenda Talismã ou em área de colônia, e não necessariamente na unidade de conservação.
+
+Contudo, essa versão não encontra respaldo nas demais provas constantes dos autos. Os depoimentos prestados em juízo são contraditórios em relação
+
+aos prestados em sede policial, nos quais os réus reconheceram ter ciência da localização.
+
+Além disso, trata-se de indivíduos residentes em área urbana de Rio Branco, com ocupação e renda fixa (Raimundo declarou atuar como assessor parlamentar com salário de aproximadamente R$ 4.000,00; Idelfonso como vendedor com um salário-mínimo; e Domiciano como comerciante, com rendimentos entre R$ 2.000,00 e R$ 3.000,00). Tais circunstâncias enfraquecem qualquer alegação de que a caça tenha sido motivada por subsistência ou desconhecimento da natureza ambiental da área visitada.
+
+Verifica-se, com base nos elementos probatórios constantes dos autos, que os acusados se dirigiram premeditadamente à área da RESEX Chico Mendes munidos de armas e munições, com o fim específico de caçar. Não procede, assim, a alegação de que a caça teria sido motivada por necessidade de subsistência, conforme o previsto no art. 37, inciso I, da Lei n. 9.605/1998. Isso porque, conforme já pacificado pela jurisprudência, o conceito de subsistência pressupõe situação de emergência alimentar do agente ou de sua família, inexistente no caso concreto, dada a condição socioeconômica dos envolvidos, todos residentes na zona urbana de Rio Branco e economicamente ativos.
+
+Ademais, comprovou-se através dos interrogatórios que os acusados já deixaram a cidade portando armas de fogo e munições. Assim, restou evidenciado o dolo na prática da caça de animais silvestres em local proibido, o que se deu mediante a utilização de armamento em área protegida, configurando a violação dos bens jurídicos tutelados pela Lei n. 9.605/1998.
+
+Importante consignar, ainda, que os atos ilícitos ocorreram em mais de uma data, abrangendo, no mínimo, dois dias consecutivos, conforme depoimentos prestados em sede inquisitorial, versão confirmada com a prova oral colhida em juízo. Tal circunstância autoriza o reconhecimento da causa especial de aumento de pena prevista no art. 71 do Código Penal, em razão da continuidade delitiva, já que as condutas foram praticadas nas mesmas condições de tempo, lugar e modo de execução.
+
+Dessa forma, a materialidade e a autoria estão devidamente comprovadas nos autos, não havendo dúvidas quanto à prática, pelos acusados, dos delitos previstos nos 29, caput, c/c § 4º, inciso V, da Lei n. 9.605/1998, combinados com o art. 71 do Código Penal.
+
+A tipicidade das condutas praticadas pelos réus é, pois, evidente. Tendo eles, de maneira cônscia e voluntária, caçado espécimes nativos da fauna silvestre, sem a devida permissão, licença ou autorização da autoridade competente, suas condutas amoldam-se com perfeição ao disposto no art. 29 da Lei n. 9.605/1998.
+
+Por outro lado, restou comprovado que a condutas ocorreram na Reserva Extrativista Chico Mendes (RESEX), o que atrai a causa de aumento de pena do art. 29, § 4º, inciso V, da Lei n. 9.605/1998 c/c art. 14, inciso IV, da Lei n. 9.985/2000.
+
+Quanto ao elemento subjetivo doloso, verifico sua presença diante da finalidade de exercer a caça intencional. Os réus dirigiram-se ao local da
+
+infração munidos de armas e isopores a serem utilizados na empreitada, ficando demonstrada a intenção de caçar.
+
+Quanto à tese ventilada pela defesa, destaco que o art. 21 do CP trata do erro de proibição, ou seja, do erro de compreensão do agente quanto à ilicitude de um determinado comportamento, na medida em que supõe, equivocadamente, que a conduta que está praticando não é ilícita quando, na realidade, este agir é vedado legalmente.
+
+As circunstâncias do caso concreto demonstram que não há se falar em erro de proibição, uma vez que era possível aos réus compreenderem que estavam fazendo algo ilícito, considerando que se trata de região notoriamente conhecida, a saber a Reserva Extrativista Chico Mendes (RESEX), além do que os réus portavam armas com documentação vencida e não possuíam autorização para a caça.
+
+Além disso, para o reconhecimento da referida exculpante, não basta a mera alegação, por parte do agente, de desconhecimento da ilicitude da conduta, sendo imprescindível que ela seja corroborada por elementos probatórios que evidenciem a alegada ignorância, o que não se verifica no caso dos autos.
+
+Assim, afasto a alegação de erro de proibição, considerando que as provas nos autos indicam que os réus, livre e conscientemente, incidiram no tipo penal.
+
+Lado outro, não há que se falar em erro de tipo no presente caso, uma vez que os elementos colhidos durante a instrução processual demonstram que os réus tinham plena consciência de suas condutas. Não se comprovou, no caso, a falsa percepção da realidade. A alegação de desconhecimento acerca dos limites geográficos da Reserva Extrativista Chico Mendes não se sustenta diante das circunstâncias objetivas do deslocamento, notadamente do vínculo do indivíduo acompanhado (Letinho) com a própria localidade. Além disso, em sede policial, indicaram ter ciência da área em que se encontravam. Assim, não há margem para o reconhecimento de erro de tipo.
+
+Por derradeiro, não se aplica, no caso, o princípio da insignificância, considerando que a ofensividade da conduta não foi mínima, pois a carne de caça pesava aproximadamente 61,2Kg e envolvia mais de uma espécie animal.
+
+O fato praticado é, destarte, típico, ilício e culpável.
+
+III – DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva do Estado deduzida na exordial acusatória para CONDENAR Domiciano Severino Filho, Raimundo Alves de Azevedo e Idelfonso Araújo da Silva nas penas do art. 29, caput, c/c § 4º, inciso V, da Lei n. 9.605/1998, na forma do art. 71 do Código Penal, bem como para ABSOLVER os réus da imputação relacionada ao tipo do art. 14 da Lei n. 10.826/2003.
+
+IV – DOSIMETRIA
+
+Condenado os réus, passou a dosar-lhes a pena.
+
+1. Domiciano Severino Filho
+
+1ª Fase:
+
+No tocante à culpabilidade, compreendida como o grau de reprovabilidade da conduta do agente, verifica-se que essa se apresenta elevada, tendo em vista a utilização de arma de fogo com documentação irregular.
+
+Quanto aos antecedentes criminais, constata-se que não há condenações transitadas em julgado que possam ser utilizadas para agravamento da reprimenda.
+
+No que se refere à personalidade do agente, inexiste nos autos qualquer dado concreto que permita aferição negativa dessa circunstância judicial. Não se pode, portanto, proceder à valoração desfavorável desse vetor com base em presunções ou juízos genéricos.
+
+Da mesma forma, no que tange à conduta social do réu, não foram trazidos aos autos elementos que permitam concluir por comportamento socialmente reprovável, inexistindo fundamento idôneo para avaliação negativa neste ponto.
+
+Os motivos do crime revelam-se inerentes à própria dinâmica típica da infração ambiental imputada, não se evidenciando qualquer elemento que os torne particularmente reprováveis ou que extrapolem a normalidade do tipo penal.
+
+As circunstâncias do crime, por sua vez, também não destoam da prática ordinária da infração descrita, não sendo identificável qualquer fator externo que denote especial gravidade ou excepcionalidade que justifique sua valoração em desfavor do réu.
+
+As consequências do delito são inerentes à espécie.
+
+Por fim, quanto ao comportamento da vítima, ressalte-se que, por se tratar de crime ambiental, sem vítima determinada, tal vetor é inaplicável à espécie.
+
+Por isso, fixo a pena base em 7 meses de detenção e 12 dias-multa.
+
+2ª Fase:
+
+Na segunda fase, verifico como atenuante a confissão.
+
+Em relação às agravantes, verifico que os fatos se deram em um domingo.
+
+Nos termos do art. 67 do CP, prepondera, no caso, a confissão, por ser associada à personalidade do agente.
+
+Fixo a pena intermediária em 6 meses e 15 dias de detenção e 11 dias-multa.
+
+3ª Fase:
+
+Na terceira fase, não há causas de diminuição de pena.
+
+Por outro lado, aplica-se a causa de aumento do inciso V do § 4º do art. 29 da Lei 9.605/1998, visto que os fatos ocorreram em unidade de conservação.
+
+Aplica-se, ainda, o art. 71 do Código Penal. Comprovou-se que os réus caçaram pelo menos cinco animais (dois tatus, um nambu e duas ou três queixadas) em dois dias, entretanto as condutas se deram nas mesmas condições de tempo, lugar e maneira de execução, de forma que a pena deve ser aumentada no patamar de 1/3.
+
+Fixo a pena definitiva em fixada em 1 ano e 29 dias de detenção e 23 dias-multa.
+
+Fixo cada dia-multa em 1/30 (um trinta avos) do salário-mínimo vigente à época dos fatos, considerando a capacidade econômica do réu.
+
+Em observância ao art. 33, § 2º, “c”, c/c § 3º, do CP, fixo para início do cumprimento da pena privativa de liberdade o regime semiaberto, considerando a existência de uma circunstância judicial valorada negativamente na primeira fase da pena.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por duas restritivas de direito a seguir fixada (art. 44, § 2º, do CP):
+
+a) Prestação pecuniária de 5 (cinco) salários-mínimos a ser depositada na conta judicial vinculada à Vara Federal, de acordo com a Portaria 5634453, que foi estabelecida com fundamento na Resolução CJF n. 2014/00295 e na Resolução n. 154 do CNJ; e
+
+b) prestação de serviço, nos moldes do art. 43, inciso IV e art. 46, caput e parágrafos, do Código Penal, à proporção de 1 (uma) hora por dia de condenação, a ser desempenhada nas dependências da instituição a ser definida pelo Juízo da Execução, devendo a referida instituição informar sobre seu fiel cumprimento. Faculta-se ao condenado a possibilidade de cumprir o tempo total em tempo não inferior à metade da pena, na forma do §4º, do art. 46, do CP.
+
+Fique o condenado ciente de que o descumprimento injustificado das sanções
+
+impostas ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, § 4º, do Código Penal).
+
+Considerando que o réu permaneceu em liberdade durante toda a instrução, o montante da pena aplicada e o regime inicial de seu cumprimento, bem como a ausência de qualquer circunstância justificadora de suas segregações preventivas, deverá permanecer em liberdade.
+
+Fixo valor de R$ 9.000,00, a título de valor mínimo para a reparação do dano, com fundamento no art. 387, IV, do Código de Processo Penal.
+
+2. Raimundo Alves de Azevedo
+
+1ª Fase:
+
+No tocante à culpabilidade, compreendida como o grau de reprovabilidade da conduta do agente, verifica-se que essa se apresenta elevada, tendo em vista a utilização de arma de fogo com documentação irregular.
+
+Quanto aos antecedentes criminais, constata-se que não há condenações transitadas em julgado que possam ser utilizadas para agravamento da reprimenda.
+
+No que se refere à personalidade do agente, inexiste nos autos qualquer dado concreto que permita aferição negativa dessa circunstância judicial. Não se pode, portanto, proceder à valoração desfavorável desse vetor com base em presunções ou juízos genéricos.
+
+Da mesma forma, no que tange à conduta social do réu, não foram trazidos aos autos elementos que permitam concluir por comportamento socialmente reprovável, inexistindo fundamento idôneo para avaliação negativa neste ponto.
+
+Os motivos do crime revelam-se inerentes à própria dinâmica típica da infração ambiental imputada, não se evidenciando qualquer elemento que os torne particularmente reprováveis ou que extrapolem a normalidade do tipo penal.
+
+As circunstâncias do crime, por sua vez, também não destoam da prática ordinária da infração descrita, não sendo identificável qualquer fator externo que denote especial gravidade ou excepcionalidade que justifique sua valoração em desfavor do réu.
+
+As consequências do delito são inerentes à espécie.
+
+Por fim, quanto ao comportamento da vítima, ressalte-se que, por se tratar de crime ambiental, sem vítima determinada, tal vetor é inaplicável à espécie.
+
+Por isso, fixo a pena base em 7 meses de detenção e 12 dias-multa.
+
+2ª Fase:
+
+Na segunda fase, verifico como atenuante a confissão.
+
+Em relação às agravantes, verifico que os fatos se deram em um domingo.
+
+Nos termos do art. 67 do CP, prepondera, no caso, a confissão, por ser associada à personalidade do agente.
+
+Fixo a pena intermediária em 6 meses e 15 dias de detenção e 11 dias-multa.
+
+3ª Fase:
+
+Na terceira fase, não há causas de diminuição de pena.
+
+Por outro lado, aplica-se a causa de aumento do inciso V do § 4º do art. 29 da Lei 9.605/1998, visto que os fatos ocorreram em unidade de conservação.
+
+Aplica-se, ainda, o art. 71 do Código Penal. Comprovou-se que os réus caçaram pelo menos cinco animais (dois tatus, um nambu e duas ou três queixadas) em dois dias, entretanto as condutas se deram nas mesmas condições de tempo, lugar e maneira de execução, de forma que a pena deve ser aumentada no patamar de 1/3.
+
+Fixo a pena definitiva em fixada em 1 ano e 29 dias de detenção e 23 dias-multa.
+
+Fixo cada dia-multa em 1/30 (um trinta avos) do salário-mínimo vigente à época dos fatos, considerando a capacidade econômica do réu.
+
+Em observância ao art. 33, § 2º, “c”, c/c § 3º, do CP, fixo para início do cumprimento da pena privativa de liberdade o regime semiaberto, considerando a existência de uma circunstância judicial valorada negativamente na primeira fase da pena.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por duas restritivas de direito a seguir fixada (art. 44, § 2º, do CP):
+
+a) Prestação pecuniária de 5 (cinco) salários-mínimos a ser depositada na conta judicial vinculada à Vara Federal, de acordo com a Portaria 5634453, que foi estabelecida com fundamento na Resolução CJF n. 2014/00295 e na Resolução n. 154 do CNJ; e
+
+b) prestação de serviço, nos moldes do art. 43, inciso IV e art. 46, caput e parágrafos, do Código Penal, à proporção de 1 (uma) hora por dia de condenação, a ser desempenhada nas dependências da instituição a ser definida pelo Juízo da Execução, devendo a referida instituição informar sobre seu fiel cumprimento. Faculta-se ao condenado a possibilidade de cumprir o tempo total em tempo não inferior à metade da pena, na forma do §4º, do art. 46, do CP.
+
+Fique o condenado ciente de que o descumprimento injustificado das sanções impostas ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, § 4º, do Código Penal).
+
+Considerando que o réu permaneceu em liberdade durante toda a instrução, o montante da pena aplicada e o regime inicial de seu cumprimento, bem como a ausência de qualquer circunstância justificadora de suas segregações preventivas, deverá permanecer em liberdade.
+
+Fixo valor de R$ 9.000,00, a título de valor mínimo para a reparação do dano, com fundamento no art. 387, IV, do Código de Processo Penal.
+
+3. Idelfonso Araújo da Silva
+
+1ª Fase:
+
+No tocante à culpabilidade, compreendida como o grau de reprovabilidade da conduta do agente, verifica-se que essa se apresenta elevada, tendo em vista a utilização de arma de fogo com documentação irregular.
+
+Quanto aos antecedentes criminais, constata-se que não há condenações transitadas em julgado que possam ser utilizadas para agravamento da reprimenda.
+
+No que se refere à personalidade do agente, inexiste nos autos qualquer dado concreto que permita aferição negativa dessa circunstância judicial. Não se pode, portanto, proceder à valoração desfavorável desse vetor com base em presunções ou juízos genéricos.
+
+Da mesma forma, no que tange à conduta social do réu, não foram trazidos aos autos elementos que permitam concluir por comportamento socialmente reprovável, inexistindo fundamento idôneo para avaliação negativa neste ponto.
+
+Os motivos do crime revelam-se inerentes à própria dinâmica típica da infração ambiental imputada, não se evidenciando qualquer elemento que os torne particularmente reprováveis ou que extrapolem a normalidade do tipo penal.
+
+As circunstâncias do crime, por sua vez, também não destoam da prática ordinária da infração descrita, não sendo identificável qualquer fator externo que denote especial gravidade ou excepcionalidade que justifique sua valoração em desfavor do réu.
+
+As consequências do delito são inerentes à espécie.
+
+Por fim, quanto ao comportamento da vítima, ressalte-se que, por se tratar de crime ambiental, sem vítima determinada, tal vetor é inaplicável à espécie.
+
+Por isso, fixo a pena base em 7 meses de detenção e 12 dias-multa.
+
+2ª Fase:
+
+Na segunda fase, verifico como atenuante a confissão.
+
+Em relação às agravantes, verifico que os fatos se deram em um domingo.
+
+Nos termos do art. 67 do CP, prepondera, no caso, a confissão, por ser associada à personalidade do agente.
+
+Fixo a pena intermediária em 6 meses e 15 dias de detenção e 11 dias-multa.
+
+3ª Fase:
+
+Na terceira fase, não há causas de diminuição de pena.
+
+Por outro lado, aplica-se a causa de aumento do inciso V do § 4º do art. 29 da Lei 9.605/1998, visto que os fatos ocorreram em unidade de conservação.
+
+Aplica-se, ainda, o art. 71 do Código Penal. Comprovou-se que os réus caçaram pelo menos cinco animais (dois tatus, um nambu e duas ou três queixadas) em dois dias, entretanto as condutas se deram nas mesmas condições de tempo, lugar e maneira de execução, de forma que a pena deve ser aumentada no patamar de 1/3.
+
+Fixo a pena definitiva em fixada em 1 ano e 29 dias de detenção e 23 dias-multa.
+
+Fixo cada dia-multa em 1/30 (um trinta avos) do salário-mínimo vigente à época dos fatos, considerando a capacidade econômica do réu.
+
+Em observância ao art. 33, § 2º, “c”, c/c § 3º, do CP, fixo para início do cumprimento da pena privativa de liberdade, o regime semiaberto, considerando a existência de uma circunstância judicial valorada negativamente na primeira fase da pena.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por duas restritivas de direito a seguir fixada (art. 44, § 2º, do CP):
+
+a) Prestação pecuniária de 5 (cinco) salários-mínimos a ser depositada na conta judicial vinculada à Vara Federal, de acordo com a Portaria 5634453, que foi estabelecida com fundamento na Resolução CJF n. 2014/00295 e na Resolução n. 154 do CNJ; e
+
+b) prestação de serviço, nos moldes do art. 43, inciso IV e art. 46, caput e parágrafos, do Código Penal, à proporção de 1 (uma) hora por dia de condenação, a ser desempenhada nas dependências da instituição a ser definida pelo Juízo da Execução, devendo a referida instituição informar sobre seu fiel cumprimento. Faculta-se ao condenado a possibilidade de cumprir o tempo total em tempo não inferior à metade da pena,
+
+na forma do §4º, do art. 46, do CP.
+
+Fique o condenado ciente de que o descumprimento injustificado das sanções impostas ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, § 4º, do Código Penal).
+
+Considerando que o réu permaneceu em liberdade durante toda a instrução, o montante da pena aplicada e o regime inicial de seu cumprimento, bem como a ausência de qualquer circunstância justificadora de suas segregações preventivas, deverá permanecer em liberdade.
+
+Fixo valor de R$ 9.000,00, a título de valor mínimo para a reparação do dano, com fundamento no art. 387, IV, do Código de Processo Penal.
+
+V - PROVIDÊNCIAS FINAIS
+
+Transitada em julgado a presente sentença:
+
+a) Lance-se o nome do réu no rol de culpados;
+
+b) Registre-se o nome do réu no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeça-se guia de execução definitiva, para encaminhamento do condenado ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) Proceda-se ao cálculo dos valores das penas de multa e das custas processuais;
+
+e) Oficie-se ao Tribunal Regional Eleitoral da circunscrição de residência do condenado, dando-lhe ciência da sentença para que adote as providências ao cumprimento do art. 15, inciso III, da CRFB/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) Proceda-se a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento;
+
+h) Façam-se as demais comunicações de praxe.
+
+Custas devidas pelos réus condenados (art. 804 do CPP c/c art. 6º da Lei n. 9.289/1996).
+
+Publique-se. Registre-se. Intimem-se. Cumpra-se.
+
+NÍCOLAS GABRY DA SILVEIRA
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: NICOLAS GABRY DA SILVEIRA - 05/04/2025
+
+==================== JV-364 · Ação penal · Unidades de conservação · Condenação parcial ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-364
+Ação penal · Unidades de conservação · Condenação parcial
+Processo: 1011030-86.2019.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo D · Data: 09/04/2025
+Resultado: Condenação parcial
+Temas: Unidades de conservação; Prescrição e extinção da punibilidade; Fauna e pesca
+Pontos enfrentados: Prescrição; Receptação; Dosimetria da pena; Art. 29 a 37 da Lei 9.605 (fauna)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1011030-86.2019.4.01.3200
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ALBERTO GAMA PENHA e outros
+
+REPRESENTANTES POLO PASSIVO: LETICIA ALECRIM CAUPER - AM14834, ROMULO DE CASTRO FRANCA JUNIOR - AM16139 e ROGERIO DA SILVA RODRIGUES - AM9949
+
+SENTENÇA
+
+O Ministério Público Federal ofereceu denúncia em face de Eliziel Vieira da Cruz, Alberto Gama Penha, Agapito Bernardo Peixoto, Marcelo Cardoso dos Santos Filho, Reinaldo Rodrigues Nascimento e Gerly Lima de Castro pela prática, em tese, dos crimes previstos no art. 29, caput, §1º, III e §4º, I e V da Lei nº 9.605/1998, art. 180, §1º e art. 288, caput, ambos do Código Penal. O órgão ministerial alegou, em resumo, o seguinte: (a) No dia 23/09/2019, os acusados foram flagrados no interior do Parque Nacional do Jaú e da Reserva Extrativista do Rio Unini, transportando 2.329 ovos de quelônios, 348 quelônios vivos e uma anta morta, com fins de comercialização ilegal. (b) Os denunciados não possuíam autorização para ingresso ou exploração das Unidades de Conservação, tratando-se de áreas protegidas de gestão federal, cuja competência é da Justiça Federal, conforme o art. 109, I da Constituição Federal. (c) A materialidade e autoria delitivas foram evidenciadas pelos autos de prisão em flagrante, autos de infração ambiental, registros fotográficos, depoimentos dos réus e testemunhas.
+
+Com base nesses fatos, o Ministério Público Federal requereu: (a) O recebimento e autuação da denúncia; (b) A citação dos denunciados para apresentação de resposta à acusação; (c) A aplicação do rito ordinário previsto no art. 394, §1º, I, do CPP; (d) A produção de todas as provas admitidas em direito; (e) A oitiva das testemunhas arroladas.
+
+Foi proferida decisão (ID 108690889) em 12/11/2019, determinando: (a) O recebimento da denúncia com fulcro no art. 396 do CPP; (b) A citação dos réus para
+
+oferecimento de resposta à acusação no prazo de 10 dias; (c) A alteração da classe processual para “Ação Penal – Procedimento Ordinário”; (d) Diligências complementares para citação e localização dos acusados em comunidades rurais de difícil acesso.
+
+Apresentaram resposta à acusação (ID 1304946252), em 05/09/2022, os réus Alberto Gama Penha, Eliziel Vieira da Cruz, Reinaldo Rodrigues Nascimento. (a) A defesa preliminar não arguiu nulidades processuais, nem pediu absolvição sumária nesta fase; (b) Reservou-se ao direito de manifestação sobre o mérito após a instrução, mediante memoriais escritos.
+
+Permaneceram não citados até então os réus Agapito Bernardo Peixoto, Marcelo Cardoso dos Santos Filho, Gerly Lima de Castro. (a) Foram relatadas dificuldades logísticas para cumprimento das citações, em razão do isolamento geográfico das comunidades de residência; (b) O MPF, por meio de manifestação datada de 13/04/2023 (ID 1571197356), reiterou o pedido de desmembramento da ação.
+
+Foi proferida decisão (ID 1925559190), em 28/11/2023, determinando: (a) O desmembramento do processo em relação aos réus não citados; (b) O prosseguimento da ação penal principal apenas com os réus Eliziel Vieira da Cruz, Alberto Gama Penha e Reinaldo Rodrigues Nascimento; (c) A designação de audiência de instrução e julgamento em formato virtual (Microsoft Teams); (d) A intimação do MPF para informar o endereço funcional das testemunhas.
+
+Em 16/10/2024, foi realizada audiência de instrução e julgamento (ata registrada): (a) Presentes o MPF e os réus citados, acompanhados de seus defensores; (b) Foram ouvidas as testemunhas de acusação Evilásio Siqueira Figueira e Joed de Oliveira Vieira; (c) Procedeu-se aos interrogatórios dos réus; (d) Não foram requeridas diligências complementares ao final da instrução.
+
+Foi aberto prazo para alegações finais sucessivas: (a) O MPF apresentou alegações em 05/11/2024, requerendo a condenação dos réus pelos crimes descritos na denúncia; (b) A defesa apresentou memoriais em 25/11/2024, pleiteando o reconhecimento da prescrição da pretensão punitiva quanto aos crimes ambientais; a absolvição pelo crime de associação criminosa, por ausência de provas e falta de demonstração de vínculo estável entre os réus; a aplicação do art. 386, II e VII, do CPP.
+
+É o relatório. DECIDO.
+
+II. FUNDAMENTAÇÃO
+
+2.1. Pressupostos de Admissibilidade
+
+A presente ação penal preenche os pressupostos processuais e condições da ação, estando apta a receber julgamento de mérito.
+
+A denúncia ofertada pelo Ministério Público Federal atende aos requisitos do artigo 41 do Código de Processo Penal, contendo exposição clara, individualizada e circunstanciada dos fatos imputados aos réus, com a devida capitulação legal, o que permitiu o pleno exercício do contraditório e da ampla defesa. A narrativa é compatível com os elementos informativos constantes dos autos e foi recebida por decisão judicial
+
+fundamentada (ID 108690889) em 12/11/2019, com base no artigo 396 do CPP.
+
+Foram regularmente citados os réus Eliziel Vieira da Cruz, Alberto Gama Penha e Reinaldo Rodrigues Nascimento, que apresentaram resposta à acusação no prazo legal, por meio de defensor constituído, sem alegações de nulidade ou requerimentos de absolvição sumária.
+
+Durante a fase instrutória, foi observada a regularidade dos atos processuais, com a realização da audiência de instrução e julgamento por videoconferência, na qual foram ouvidas as testemunhas de acusação e procedidos os interrogatórios dos réus. Não foram formulados requerimentos de diligências complementares ao final da instrução, sendo os autos encaminhados para alegações finais sucessivas.
+
+Ressalte-se que o feito foi desmembrado em relação aos réus Agapito Bernardo Peixoto, Marcelo Cardoso dos Santos Filho e Gerly Lima de Castro, cuja citação não foi possível por razões logísticas, conforme decisão judicial (ID 1925559190), o que não compromete a higidez do presente feito em relação aos réus regularmente citados.
+
+Não há vícios formais ou materiais que comprometam a validade da ação penal ou impeçam o seu prosseguimento. Verifica-se, portanto, a presença dos pressupostos processuais objetivos e subjetivos, da legitimidade das partes e do interesse de agir, o que autoriza o regular prosseguimento do feito.
+
+2.2. Prejudiciais de Mérito
+
+A defesa técnica dos réus Eliziel Vieira da Cruz, Alberto Gama Penha e Reinaldo Rodrigues Nascimento suscitou, em sede de alegações finais, a ocorrência da prescrição da pretensão punitiva estatal em relação aos crimes ambientais imputados, previstos no art. 29, caput e §1º, III c/c §4º, I e V da Lei nº 9.605/1998, bem como, no caso específico do réu Eliziel, em relação ao crime de associação criminosa (art. 288 do Código Penal), tendo em vista a aplicação da causa especial de redução do prazo prescricional prevista no art. 115 do Código Penal.
+
+De acordo com os autos, os fatos delituosos ocorreram em 23/09/2019, tendo a denúncia sido recebida em 12/11/2019. Desde então, até a data da apresentação das alegações finais defensivas (25/11/2024), transcorreram mais de cinco anos, sem que tenha havido causa interruptiva do prazo prescricional quanto aos referidos delitos. Ressalte-se que não houve sentença penal condenatória até aquele marco, nem outra causa interruptiva prevista no art. 117 do Código Penal que impeça a fluência normal da prescrição.
+
+Nos termos do art. 29 da Lei 9.605/98, o crime ambiental imputado tem pena máxima de um ano, que, somada à causa de aumento do §4º (em Unidade de Conservação), pode alcançar um ano e seis meses. Assim, consoante o art. 109, V, do Código Penal, o prazo prescricional para esse delito é de quatro anos. Para o réu Eliziel Vieira da Cruz, que contava com menos de 21 anos à época dos fatos (nascido em 11/09/2000), o prazo deve ser reduzido pela metade, nos termos do art. 115 do Código Penal, resultando em dois anos.
+
+Quanto ao crime de associação criminosa (art. 288 do Código Penal), com pena máxima de três anos, aplica-se o prazo prescricional de oito anos, conforme o art. 109, IV, do Código Penal, que também se reduz à metade para Eliziel, alcançando quatro anos. Considerando-se o lapso temporal transcorrido sem causa interruptiva, igualmente se configura a prescrição da pretensão punitiva em relação a esse delito quanto ao referido réu.
+
+Dessa forma, acolho a prejudicial de mérito suscitada pela defesa, reconhecendo:
+
+A extinção da punibilidade dos réus Eliziel Vieira da Cruz, Alberto Gama Penha e Reinaldo Rodrigues Nascimento, com fundamento no art. 107, IV, do Código Penal, em relação ao crime ambiental descrito no art. 29 da Lei 9.605/98.
+
+A extinção da punibilidade do réu Eliziel Vieira da Cruz quanto ao crime de associação criminosa (art. 288, CP), com base no mesmo fundamento legal, em virtude da redução prescricional do art. 115 do CP.
+
+2.3. Mérito
+
+Crime de Associação Criminosa (art. 288 do CP)
+
+Em relação ao crime de associação criminosa (CP, art. 288, caput), pelo substrato fático e jurídico colhido após a instrução processual, não é possível concluir, com o grau de certeza necessário para fundamentar uma sentença condenatória, que os réus efetivamente praticaram esse delito, porque ausente a demonstração de vínculo estável e permanente entre os réus, indispensável para a configuração do crime em questão.
+
+Com efeito, “[...] para caracterização do delito de associação criminosa, indispensável a demonstração de estabilidade e permanência do grupo formado por três ou mais pessoas, além do elemento subjetivo especial consistente no ajuste prévio entre os membros com a finalidade específica de cometer crimes indeterminados. Ausentes tais requisitos, restará configurado apenas o concurso eventual de agentes, e não o crime autônomo do art. 288 do Código Penal” (STJ, RHC 76678, 5ª Turma, Rel. Reynaldo Soares da Fonseca, DJE 24.05.2017).
+
+A prática de crimes determinados e da mesma espécie atrai a figura do concurso de pessoas, não o tipo da associação criminosa, que se refere à reunião estável (não esporádica) para o cometimento de delitos indeterminados.
+
+Nesse contexto, não há nos autos acervo probatório seguro que permita extremar o contato eventual e esporádico entre os acusados para o cometimento de ilícitos com aquele vínculo estável e permanente necessário para a caracterização do delito de associação criminosa.
+
+Portanto, diante desse quadro, deve prevalecer o princípio do in dubio pro reo , impondo-se, como imperativo constitucional decorrente da presunção de inocência, a absolvição dos réus quanto à imputação referente ao crime de associação criminosa (CP, art. 288, caput).
+
+Crime de Receptação Qualificada (art. 180, §1º, CP)
+
+A materialidade do delito remanescente — receptação qualificada, tipificado no art. 180, §1º, do Código Penal — encontra-se plenamente demonstrada pelos elementos probatórios constantes dos autos.
+
+O auto de prisão em flagrante relata a apreensão de considerável quantidade de animais silvestres, consistentes em 2.329 ovos de quelônios, 348 quelônios vivos e uma anta morta, em poder dos réus, no interior de canoas localizadas dentro dos limites do Parque Nacional do Jaú e da Reserva Extrativista do Rio Unini, ambas Unidades de Conservação de gestão federal.
+
+O fato foi documentado por autos de infração ambiental nºs 026794-B a 026799-B, lavrados pelos agentes ambientais federais, bem como pelo Auto de Apresentação e Apreensão nº 382/2019-SR/PF/AM, que descreve detalhadamente os bens apreendidos, a localização dos flagranteados e as circunstâncias do fato. Além disso, foram juntados aos autos registros fotográficos, que corroboram a materialidade do crime e retratam visualmente os animais e ovos capturados, acondicionados nas embarcações e em sacos plásticos.
+
+As testemunhas presenciais Evilásio Siqueira Figueira e Joed de Oliveira Vieira, ambos agentes públicos que participaram da operação, confirmaram em juízo a dinâmica da abordagem e o conteúdo das apreensões, reiterando a presença dos réus no momento do flagrante e a natureza do material transportado.
+
+Ainda que se reconheça a extinção da punibilidade em relação aos crimes ambientais, a materialidade da receptação qualificada persiste, pois a posse dos espécimes da fauna silvestre, cuja captura é vedada e que possuem valor econômico relevante, configura objeto material do delito, independentemente da origem da captura, especialmente diante da inequívoca natureza ilícita e da ausência de documentação comprobatória de origem regular.
+
+Portanto, a materialidade delitiva quanto ao crime de receptação qualificada resta satisfatoriamente comprovada, com base nos documentos oficiais produzidos por agentes públicos no exercício de suas funções e demais provas coligidas aos autos.
+
+A autoria do crime de receptação qualificada, previsto no art. 180, §1º, do Código Penal, é igualmente demonstrada de forma satisfatória em relação aos réus Eliziel Vieira da Cruz, Alberto Gama Penha e Reinaldo Rodrigues Nascimento.
+
+Todos foram flagrados no interior de Unidade de Conservação Federal, transportando significativa quantidade de espécimes da fauna silvestre — em especial ovos e quelônios — sem qualquer autorização legal, em contexto que evidencia o intuito de comercialização. A versão apresentada pelos réus em seus interrogatórios judiciais, de que estariam no local por necessidade de subsistência, não se sustenta frente ao
+
+volume dos materiais apreendidos, absolutamente incompatível com o consumo individual ou familiar.
+
+As provas produzidas na fase judicial, especialmente os depoimentos dos agentes públicos que realizaram o flagrante, confirmam que os réus atuavam de forma conjunta, deslocando-se em embarcações distintas, mas em coordenação entre si, com condutas convergentes na coleta, acondicionamento e transporte dos animais e ovos capturados. As testemunhas Evilásio e Joed, policiais militares integrantes do Batalhão Ambiental, narraram que os réus tentaram desligar os motores e esconder-se no mato ao perceberem a aproximação das equipes de fiscalização, o que reforça a consciência da ilicitude da conduta.
+
+No tocante ao elemento subjetivo, restou evidenciado o dolo direto, consubstanciado na posse e transporte de animais silvestres com inequívoca destinação comercial, cientes da ilicitude e da proibição legal. A alegada ausência de conhecimento da origem ilícita ou da ilicitude do material não se sustenta diante das circunstâncias do flagrante, do volume das apreensões e do local dos fatos — área protegida de difícil acesso, sabidamente restrita à exploração autorizada.
+
+A conduta se amolda, assim, à figura penal da receptação qualificada, pois detinham, transportavam e ocultavam bens cuja obtenção se dera mediante infração penal, com a finalidade de venda, o que caracteriza o requisito da atividade comercial ou industrial exigido pelo §1º do art. 180 do CP.
+
+Em relação ao réu Eliziel Vieira da Cruz, embora tenha à época menos de 21 anos, tal condição repercute apenas na dosimetria da pena, não sendo causa excludente de culpabilidade. Sua participação no transporte e manejo direto dos animais e ovos apreendidos foi confirmada pelas provas testemunhais e pelos registros fotográficos constantes nos autos.
+
+Dessa forma, restam suficientemente demonstradas a autoria e o dolo dos réus quanto ao crime de receptação qualificada, nos termos do art. 180, §1º, do Código Penal.
+
+III. DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva do Estado deduzida na exordial acusatória para:
+
+DECLARAR EXTINTA A PUNIBILIDADE dos réus ELIZIEL VIEIRA DA CRUZ, ALBERTO GAMA PENHA e REINALDO RODRIGUES NASCIMENTO em razão da prescrição da pretensão punitiva do crime previsto no art. 29 da Lei nº 9.605/1998, com fundamento no art. 107, IV, c/c art. 109, V, ambos do Código Penal;
+
+DECLARAR EXTINTA A PUNIBILIDADE do réu ELIZIEL VIEIRA quanto ao crime de associação criminosa (art. 288, CP), também por reconhecimento da prescrição da pretensão punitiva, com fundamento no art.
+
+107, IV, do Código Penal c/c art. 115 do mesmo diploma legal;
+
+ABSOLVER, com fundamento no art. 386, VII, do Código de Processo Penal, os réus ALBERTO GAMA PENHA e REINALDO RODRIGUES NASCIMENTO do crime previsto no art. 288, caput, do Código Penal, por não existir prova suficiente para a condenação.
+
+CONDENR os réus ELIZIEL VIEIRA DA CRUZ, ALBERTO GAMA PENHA e REINALDO RODRIGUES NASCIMENTO pela prática do crime previsto no art. 180, § 1º, do Código Penal (receptação qualificada), com fundamento no art. 387 do Código de Processo Penal.
+
+IV. DOSIMETRIA
+
+Passo à individualização das penas dos réus condenados, nos termos do art. 5º, XLVI, da Constituição Federal e dos arts. 59 e seguintes do Código Penal, observando-se as particularidades de cada agente.
+
+Réu Eliziel Vieira da Cruz
+
+Na primeira fase, considerando as diretrizes do art. 59 do Código Penal, verifico que a culpabilidade, a conduta social, a personalidade do agente, os motivos e as circunstâncias do crime não se revelam excepcionais a ponto de justificar aumento da pena-base, razão pela qual devem ser aqui consideradas de forma neutra. Da mesma forma, os antecedentes serão tratados como neutros, não havendo nos autos registro de condenação criminal transitada em julgado até o momento da sentença. O comportamento da vítima, por sua vez, é irrelevante na dinâmica do delito em questão.
+
+As consequências do crime, no entanto, revelam-se gravosas, diante da expressiva quantidade de espécimes da fauna silvestre transportados (2.329 ovos de quelônios, 348 quelônios vivos e uma anta morta), com relevante impacto ambiental, inclusive pela destruição de ovos que não puderam ser reintroduzidos na natureza. Diante disso, elevo a pena-base em 1/6 sobre o mínimo legal, fixando-a em 3 (três) anos e 6 (seis) meses de reclusão.
+
+Na segunda fase, vislumbro a atenuante da menoridade relativa, uma vez que o réu contava com menos de 21 anos à data dos fatos (art. 65, I, do CP). Reconheço, ainda, a atenuante da confissão espontânea.Aplico, todavia,apenas a redução de 1/6, em observância à Súmula 231 do STJ, resultando em pena intermediária de 3 (três) anos de reclusão.
+
+Na terceira fase, inexistem causas de aumento ou de diminuição. Assim, fixo a pena definitiva em 3 (três) anos de reclusão.
+
+Réu Alberto Gama Penha
+
+Na primeira fase, pelas mesmas razões já expostas — neutralidade das demais circunstâncias judiciais e desfavorabilidade quanto às consequências do crime — fixo a pena-base em 3 (três) anos e 6 (seis) meses de reclusão.
+
+Na segunda fase, reconheço a atenuante da confissão espontânea.
+
+Aplicada a fração de 1/6, a pena intermediária resulta em3 (três) anos de reclusão.
+
+Na terceira fase, não há causas de aumento ou diminuição. Assim, fixo a pena definitiva em 3 (três) anos e 6 (seis) meses de reclusão.
+
+Réu Reinaldo Rodrigues Nascimento
+
+Na primeira fase, igualmente se reconhece a neutralidade da maioria das circunstâncias judiciais, sendo as consequências do delito desfavoráveis, nos moldes já fundamentados. Assim, elevo a pena-base em 1/6 sobre o mínimo legal, fixando-a em 3 (três) anos e 6 (seis) meses de reclusão.
+
+Na segunda fase, reconheço a atenuante da confissão espontânea.
+
+Aplicada a fração de 1/6, a pena intermediária resulta em3 (três) anos de reclusão.
+
+Na terceira fase, também não há causas modificadoras da pena. Assim, fixo a pena definitiva em 3 (três) anos e 6 (seis) meses de reclusão.
+
+Quanto à pena de multa, o crime de receptação qualificada admite a aplicação cumulativa de pena privativa de liberdade e pena de multa. A fixação da multa deve observar o número de dias-multa e o valor de cada dia-multa. Com fundamento no art. 49, caput, e parágrafo 1º, do Código Penal, e atento ao princípio da proporcionalidade, fixo a pena de multa em 10 dias-multa, no mínimo legal.
+
+O valor unitário do dia-multa é fixado no mínimo legal, correspondente a 1/30 (um trigésimo) do salário-mínimo vigente ao tempo dos fatos (novembro de 2019), conforme permite o §1º do art. 49 do CP. Tal parâmetro revela-se adequado diante da ausência de informações nos autos sobre a real capacidade econômica dos réus e respeita o critério de individualização da pena.
+
+Ressalto que a multa possui função repressiva e preventiva, e sua aplicação no presente caso se justifica como instrumento complementar de desestímulo à prática de receptação em contexto ambiental, que, embora tipificada no Código Penal, apresenta relevante impacto socioambiental.
+
+Nos termos do art. 33, §2º, alínea “c”, do Código Penal, estabelece-se o regime inicial aberto para todos os réus condenados, pois:
+
+As penas fixadas não ultrapassam 4 (quatro) anos de reclusão;
+
+Os réus são primários, sem antecedentes desabonadores nos autos;
+
+As circunstâncias judiciais (art. 59 do CP) não revelam maior reprovação.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por duas restritivas de direito a seguir fixadas (art. 44, §2º):
+
+Prestação pecuniária de 10 (dez) salários mínimos, a ser destinada para o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), para aplicação em projetos ambientais, com fundamento no art. 12 da Resolução nº 433/2021 do CNJ, que assim dispõe: “os recursos oriundos de prestações pecuniárias vinculadas a crimes ambientais poderão ser direcionados à entidade pública ou privada com finalidade social voltada à proteção do meio ambiente, observando-se as demais regras previstas na Resolução CNJ no 154/2012”;
+
+prestação de serviço, nos moldes do art. 43, inciso IV e art. 46, caput e parágrafos, do Código Penal, à proporção de 1 (uma) hora por dia de condenação, a ser desempenhada nas dependências da instituição a ser definida pelo Juízo da Execução, devendo a referida instituição informar sobre seu fiel cumprimento. Faculta-se aos condenados a possibilidade de cumprir o tempo total em tempo não inferior à metade da pena, na forma do §4º, do art. 46, do CP.
+
+Ficam os condenados cientes de que o descumprimento injustificado das sanções impostas ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, § 4º, do Código Penal).
+
+Deixo de fixar valor mínimo para reparação de eventuais danos causados pelo delito (art. 387, IV, do CPP), pois não há nos autos elementos suficientes à determinação do dano causado pelos réus.
+
+Transitada em julgado a presente sentença:
+
+a) Lance(m)-se o nome do réu no rol de culpados;
+
+b) REGISTRE-SE o nome dos réus no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeça(m)-se guia(s) de execução definitiva, para encaminhamento do(s) condenado(s) ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) PROCEDA-SE ao cálculo dos valores das penas de multa e das custas processuais;
+
+e) Em cumprimento ao art. 72, §2º do CE, oficie-se o E. TRE da circunscrição de residência do(s) condenado(s), dando-lhe(s) ciência da sentença para que adote(m) as providências ao cumprimento do art. 15, III da CF/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) PROCEDA-SE a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) FAÇAM-SE as demais comunicações de praxe;
+
+Custas devidas pelos réus condenados (art. 804 do CPP).
+
+Intimem-se. Cumpra-se.
+
+Brasília/DF, 09 de abril de 2025.
+
+ALIANA RUBIM CABRAL CAPELETTO
+
+Juíza Federal Substituta em auxílio à 7ª Vara Federal Ambiental e Agrária da SJAM
+
+Assinado eletronicamente por: ALIANA RUBIM CABRAL CAPELETTO - 09/04/2025
+
+==================== JV-382 · Ação penal · Unidades de conservação · Condenação ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-382
+Ação penal · Unidades de conservação · Condenação
+Processo: 1012391-59.2020.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 09/04/2025
+Resultado: Condenação
+Temas: Unidades de conservação; Fauna e pesca; Insignificância e tipicidade; Prescrição e extinção da punibilidade
+Pontos enfrentados: Princípio da insignificância; Art. 29 a 37 da Lei 9.605 (fauna); Suspensão condicional e acordo (ANPP, transação); Dosimetria da pena
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1012391-59.2020.4.01.3700
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:VALDEMAR FARIAS PIRES
+
+REPRESENTANTES POLO PASSIVO: ANDERSON MARQUES LIMA - PI6391 e MARIA DO SOCORRO PEREIRA MARTINS MARQUES - PI13245
+
+SENTENÇA
+
+O Ministério Público Federal ofereceu denúncia em face de Valdemar Farias Pires pela prática, em tese, do crime previsto no art. 34, parágrafo único, II, da Lei n.º 9.605/98, que tipifica a pesca em período no qual seja proibida ou em lugares interditados por órgão competente, com petrechos ou métodos não permitidos.
+
+Segundo narrado, no dia 28 de julho de 2019, na zona de amortecimento do Parque Nacional dos Lençóis Maranhenses, em Barreirinhas/MA, o denunciado foi flagrado chefiando a embarcação “PIRES”, onde se encontrou rede de arrasto para camarão, técnica de pesca proibida. A denúncia destaca que Valdemar possui histórico de reincidência específica, conforme processo anterior (n.º 55066-30.2015.4.01.3700), o que impediria a concessão de benefícios despenalizadores.
+
+A materialidade e autoria estariam comprovadas por documentos oficiais do ICMBio, notadamente o Auto de Infração n.º 018170, o Relatório de Fiscalização e os depoimentos das testemunhas do órgão ambiental. A competência da Justiça Federal é justificada pelo fato de o delito ter ocorrido em unidade de conservação federal, atraindo o interesse da União.
+
+Diante disso, o Ministério Público Federal requereu o recebimento da denúncia, a citação do réu para apresentar resposta à acusação, o regular prosseguimento da ação penal e a condenação do acusado, com a ressalva de que não seria cabível a suspensão condicional do processo, nos termos do art. 89 da Lei n.º 9.099/95.
+
+O juízo recebeu a denúncia em 10/3/2020 (ID n.º 193824365), que determinou a citação do réu para apresentar resposta no prazo legal de dez dias. Consta ainda a determinação de que, em caso de inércia, a Defensoria Pública da União ou defensor nomeado atuaria na defesa técnica do acusado.
+
+A defesa prévia foi apresentada em 2 de fevereiro de 2022 pelos advogados constituídos, (ID n.º 911481164) sustentando, em síntese, a inépcia da denúncia por ausência de norma integrativa clara e por não individualizar a conduta do réu. Alegou ausência de prova da materialidade, uma vez que não houve apreensão de pescado, e afirmou que as fotos apresentadas não demonstram o uso efetivo da rede.
+
+Pleiteou a aplicação do princípio da insignificância, considerando a baixa reprovabilidade da conduta, a ausência de dano ambiental e o histórico favorável do réu. A defesa também apontou erro de tipo, afirmando que não havia delimitação visível da área protegida e que a embarcação não dispunha de instrumentos de navegação como GPS. Foram arroladas testemunhas de defesa e requerido, alternativamente, o benefício da suspensão condicional do processo, sustentando sua admissibilidade mesmo em hipótese de reincidência.
+
+Em petição apresentada em 14 de março de 2022, o Ministério Público Federal rebateu os argumentos defensivos (ID n.º97521272). Asseverou que a denúncia é formalmente válida, por conter a norma integrativa do tipo penal e apresentar descrição individualizada da conduta. Quanto ao princípio da insignificância, sustentou sua inaplicabilidade aos crimes ambientais, por se tratar de delitos formais e de perigo presumido, cuja reiteração compromete a proteção ambiental. Sobre a alegação de ausência de dolo, o parquet entendeu tratar-se de questão meritória, a ser analisada após a instrução, com base no princípio do in dubio pro societate. Requereu o regular prosseguimento do feito e a produção de provas.
+
+O juízo rejeitou a preliminar de inépcia e afastou a incidência do princípio da insignificância (ID n.º 1019866797). O magistrado entendeu que a eventual ausência de dolo não seria evidente a ponto de justificar a absolvição sumária, sendo matéria de prova. Determinou, assim, o prosseguimento da ação penal e designou audiência de instrução e julgamento. A defesa foi intimada a informar a qualificação completa e e-mails das testemunhas no prazo de quinze dias.
+
+A audiência de instrução foi realizada em 16 de novembro de 2022, às 11h, de forma remota (ID n.º 1394961755). Foram ouvidas as testemunhas do Ministério Público Federal, Danúbia Borges Melo e Yuri Teixeira Amaral, bem como as testemunhas da defesa, Jailton Lima Sousa e Roberto Santos Alves. Na sequência, foi realizado o interrogatório do réu. Concedeu-se prazo sucessivo de três dias para a apresentação de alegações finais por escrito, após o que os autos deveriam ser conclusos para sentença.
+
+O Ministério Público Federal apresentou suas alegações finais (ID n.º 1410966775), defendendo a condenação do réu, destacando que a materialidade e a autoria foram demonstradas pelos documentos constantes dos autos, pelos depoimentos das testemunhas de acusação e pela confissão do réu, que afirmou continuar praticando o tipo de pesca em questão. Ressaltou tratar-se de crime formal, que independe de resultado danoso, e que a conduta praticada viola norma ambiental destinada à proteção
+
+de ecossistemas sensíveis. Pugnou pela consideração dos maus antecedentes do acusado e requereu a aplicação das agravantes previstas no art. 15, II, alíneas “e” e “m” da Lei n.º 9.605/98.
+
+A defesa apresentou suas alegações finais (ID n.º 1433693754), argumentando que os elementos probatórios são frágeis e que a denúncia é genérica e baseada em operação de fiscalização ampla, sem individualização da conduta atribuída ao réu. Destacou que a área em que ocorreu o suposto flagrante é ocupada há décadas por pescadores artesanais, sem sinalização clara da proibição. Reiterou a tese de insignificância, a ausência de dolo e a possibilidade de erro de tipo. Requereu a absolvição com base no art. 386 do Código de Processo Penal ou, alternativamente, a concessão do sursis processual diante das peculiaridades do caso.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+Cuida-se de ação penal pública incondicionada promovida pelo Ministério Pública Federal em face de Valdemar Farias Pires, imputando-lhe a prática do crime previsto no art. 34, § único, II, da Lei n.º 9.605/98, por suposta pesca com petrecho em área ambientalmente protegida.
+
+Verifico que estão presentes os pressupostos processuais e as condições da ação, na medida em que o órgão ministerial é parte legítima para a propositura da ação penal, a denúncia foi regularmente oferecida, contendo exposição dos fatos delituosos com todas as suas circunstâncias (art. 41 do Código de Processo Penal), bem como subsunção legal da conduta, qualificação do acusado e rol de testemunhas.
+
+Inexiste qualquer vício de citação ou irregularidade formal que macule o andamento do feito, sendo certo que o acusado foi regularmente citado, apresentou defesa técnica por advogado constituído e participou de todas as fases do processo, inclusive com ampla produção de prova oral.
+
+Ademais, não se constata qualquer hipótese de extinção da punibilidade, tampouco causas impeditivas do exercício da ação penal, razão pela qual entendo presentes os pressupostos de admissibilidade e regularidade formal do processo penal. Concluo, portanto, pela regularidade do feito sob o ponto de vista formal, estando a demanda apta ao exame do mérito.
+
+DA PREJUDICIAL DE MÉRITO: DA SUSPENSÃO CONDICIONAL DO
+
+PROCESSO:
+
+A defesa técnica postulou, de forma subsidiária, a concessão do benefício da suspensão condicional do processo, nos termos do art. 89 da Lei n.º 9.099/95, sustentando, em síntese, a possibilidade de aplicação sucessiva do sursis processual, mesmo após benefício anterior, e alegando ausência de dolo, boa-fé do réu e reduzida reprovabilidade da conduta.
+
+O Ministério Público Federal, por sua vez, manifestou-se expressamente pela inadmissibilidade do benefício, com fundamento na reincidência específica do réu,
+
+consubstanciada no processo n.º 0055066-30.2015.4.01.3700, no qual se concedeu sursis anteriormente, havendo extinção da punibilidade pelo cumprimento das condições impostas.
+
+A jurisprudência majoritária dos Tribunais Superiores tem assentado que o art. 89 da Lei n.º 9.099/95 exige o preenchimento cumulativo de requisitos objetivos e subjetivos, dentre os quais a ausência de condenação anterior por crime ou de benefício idêntico anteriormente concedido. A concessão sucessiva do sursis processual, embora discutida em doutrina, encontra óbice na sua finalidade preventiva e pedagógica, especialmente quando o novo fato revela reiteração da mesma conduta delitiva.
+
+No caso concreto, restou evidenciado que o réu foi beneficiado anteriormente com a suspensão condicional do processo por infração da mesma natureza, praticada em área próxima à atual e também com petrecho irregular, conforme confessado pelo próprio acusado em juízo. Ademais, afirmou já ter sido autuado três vezes pela pesca no mesmo local.
+
+No presente caso, o comportamento antijurídico após o encerramento de benefício anterior denota incompatibilidade com os pressupostos subjetivos exigidos para nova concessão do sursis. Trata-se de circunstância que evidencia ausência de comprometimento com o cumprimento da norma penal e a intenção de permanência no mesmo padrão de conduta, o que afasta a plausibilidade da medida despenalizadora. Diante disso, rejeita-se o pedido de suspensão condicional do processo.
+
+DO MÉRITO:
+
+DO DELITO DO ART. 34, § ÚNICO, II, DA LEI N.º 9.605/98:
+
+A materialidade delitiva encontra-se amplamente comprovada nos autos, por meio de elementos probatórios consistentes e harmônicos entre si. Consta do processo o Auto de Infração Ambiental n.º 018170-B, lavrado por fiscais do ICMBio no dia 28 de julho de 2019, na zona de amortecimento do Parque Nacional dos Lençóis Maranhenses, em Barreirinhas/MA, apontando a embarcação “PIRES” como flagrada em atividade de pesca com o uso de rede de arrasto para camarão, técnica vedada em área protegida na esfera federal.
+
+Além do auto de infração, foi juntado aos autos o Relatório de Fiscalização, produzido pela equipe do ICMBio, em que se descreve de maneira objetiva o local da fiscalização, o tipo de equipamento encontrado, e a circunstância de que a embarcação operava dentro dos limites da área de exclusão, conforme os critérios geográficos estabelecidos pelas normas ambientais aplicáveis.
+
+O depoimento prestado pela testemunha Danúbia Borges Melo, servidora do ICMBio, confirma a lavratura do auto e a vinculação da infração à embarcação em questão. Embora tenha declarado não recordar com precisão se o pescado estava a bordo, confirmou a identificação do acusado como responsável pelo barco e a constatação de prática irregular de pesca em área restrita. Apontou também a ausência de sinalização física, mas referiu que há reuniões com as comunidades locais a respeito das normas ambientais.
+
+O analista ambiental Yuri Teixeira Amaral, também testemunha de acusação, confirmou a operação fiscalizatória, bem como a delimitação da área por critérios técnicos e geográficos, esclarecendo que, embora inexistente a demarcação física por boias ou marcos náuticos, as comunidades pesqueiras locais são rotineiramente informadas sobre os limites da zona de amortecimento. Informou ainda que a própria colônia de pescadores solicita a atuação da fiscalização ambiental, reconhecendo a legalidade da vedação imposta.
+
+Ainda que não tenha havido apreensão de pescado, tal circunstância não descaracteriza a materialidade do crime imputado, tendo em vista tratar-se de crime formal, cuja consumação se dá com o uso do petrecho proibido, independentemente da obtenção de resultado lesivo efetivo. Nesse sentido, a jurisprudência tem se firmado pela desnecessidade da prova do dano ambiental para configuração da infração penal prevista no art. 34, § único, inciso II, da Lei n.º 9.605/98.
+
+A própria confissão do réu, em juízo, de que utilizava a rede de arrasto para pesca de camarão, na mesma região onde já fora anteriormente autuado, reforça a consistência do conjunto probatório e corrobora os documentos administrativos juntados aos autos. Assim, resta inequivocamente comprovada a materialidade do delito, conforme narrado na denúncia.
+
+A autoria delitiva também está suficientemente demonstrada nos autos, recaindo sobre o acusado Valdemar Farias Pires a responsabilidade penal pela prática do delito ambiental tipificado no art. 34, § único, inciso II, da Lei n.º 9.605/98. Durante a audiência de instrução e julgamento, o réu, interrogado, confessou espontaneamente a prática da pesca com rede de arrasto para camarão, bem como a localização de sua embarcação na região compreendida como zona de amortecimento do Parque Nacional dos Lençóis Maranhenses. Reconheceu ser mestre da embarcação “PIRES”, com autoridade sobre os tripulantes e responsável pela condução das atividades de pesca. Declarou, ainda, que essa foi a segunda autuação pela mesma infração, tendo sido autuado em três ocasiões distintas por idêntica conduta.
+
+Não obstante alegue ausência de dolo, sustentando desconhecimento sobre a exata delimitação da área de exclusão ambiental, suas declarações revelam ciência prévia sobre o caráter proibitivo da conduta, ao afirmar, reiteradamente, que continua a pescar na mesma área “porque é o único meio de sustento que possui”. Nesse ponto, a acusação rebate afirmando que "o que se proíbe não é a atividade pesqueira em si, mas sim a forma com que ela é realizada pelo acusado (pesca de arrasto em local não permitido)".
+
+Os depoimentos das testemunhas de defesa também não afastam a responsabilidade penal do réu. A testemunha Roberto Santos dos Alves admitiu que Valdemar era o comandante da embarcação, e que a embarcação não dispunha de instrumentos de navegação. Já Jailton Lima Sousa alegou costume no uso daquela área para pesca, mas tampouco apresentou qualquer justificativa idônea que evidenciasse erro escusável ou ausência de consciência da ilicitude.
+
+As testemunhas de acusação, por sua vez, confirmaram que Valdemar foi abordado durante fiscalização ambiental rotineira, e que a prática de pesca com rede de
+
+arrasto em área protegida já havia sido alvo de reuniões informativas com as comunidades pesqueiras locais, inclusive com o envolvimento da colônia de pesca, o que reforça a difusão prévia do conhecimento normativo ambiental entre os pescadores da região.
+
+Não se trata, portanto, de atuação ocasional ou acidental, mas de conduta reiterada, praticada com consciência do caráter proibido da atividade e sem a mínima adoção de cautelas ou esforços para se abster da prática delituosa.
+
+A alegação defensiva de que o réu não possuía instrumentos de navegação, embora verdadeira, não elide sua culpabilidade, pois não é razoável admitir que o comandante de embarcação habilitado desconheça os limites operacionais da sua atividade, especialmente quando já autuado anteriormente por fato idêntico na mesma área.
+
+Ademais, a aplicação do princípio da insignificância no âmbito dos crimes ambientais deve ser vista com extrema cautela e excepcionalidade, diante da natureza difusa e transindividual do bem jurídico tutelado. A jurisprudência consolidada do Supremo Tribunal Federal e do Superior Tribunal de Justiça tem reconhecido que tais delitos são regidos por normas penais de proteção preventiva, voltadas à preservação de ecossistemas sensíveis, razão pela qual a ausência de resultado lesivo direto não afasta a tipicidade da conduta.
+
+No caso em tela, o réu utilizava rede de arrasto para camarão, petrecho sabidamente predatório, em zona de amortecimento de unidade de conservação federal, o que agrava a reprovabilidade da conduta. Some-se a isso o fato de que Valdemar Farias Pires já havia sido autuado administrativamente por infrações da mesma natureza em outras ocasiões, inclusive na mesma área, conforme confessado em juízo, revelando habitualidade e desrespeito reiterado às normas de proteção ambiental.
+
+Essa reincidência administrativa, ainda que não configure tecnicamente agravante penal autônoma, afasta a mínima ofensividade da conduta exigida para incidência da insignificância, e evidencia uma postura deliberada de desconsideração às restrições legais, comprometendo a função pedagógica da norma penal. Diante disso, conclui-se que não se trata de conduta atípica ou de irrelevante lesividade, mas sim de prática reiterada e consciente, em afronta ao ordenamento jurídico ambiental, sendo inviável o acolhimento do princípio da insignificância no presente caso.
+
+Com efeito, a conduta do acusado mostra-se plenamente dolosa, com ciência da ilicitude e voluntariedade em sua execução, estando plenamente demonstrada sua autoria e responsabilidade penal.
+
+DO DISPOSITIVO:
+
+Ante o exposto, julgo PROCEDENTE a pretensão punitiva deduzida na denúncia para condenar VALDEMAR FARIAS PIRES, como incurso nas sanções do art. 34, § único, inciso II, da Lei n.º 9.605/98, à pena de 1 (um) ano e 2 (dois) meses de detenção, a ser cumprida em regime inicial aberto.
+
+Passo à individualização da pena, nos termos do art. 5º, XLVI da Constituição Federal e dos arts. 59 e 68 do Código Penal, observando os critérios estabelecidos para a dosimetria.
+
+Na primeira fase, analisando as circunstâncias judiciais do art. 59 do Código Penal, verifica-se que a culpabilidade é elevada, pois o réu, apesar de ser pescador profissional e residir na região, foi autuado em outra oportunidade pela prática da mesma infração ambiental, inclusive na mesma área de proteção. Isso demonstra maior reprovabilidade de sua conduta, extrapolando o juízo negativo inerente ao tipo penal.
+
+As demais circunstâncias (antecedentes, conduta social, personalidade, motivos, circunstâncias e consequências do crime) não apresentam elementos desfavoráveis ou merecedores de exasperação. Assim, fixo a pena-base em 1 (um) ano e 2 (dois) meses de detenção, valorando negativamente apenas a culpabilidade.
+
+Na segunda fase, incide a atenuante da confissão espontânea, reconhecida na fase de interrogatório do acusado, nos termos do art. 65, III, "d", do Código Penal. Por outro lado, incide também a agravante prevista no art. 15, inciso II, alínea “e” da Lei n.º 9.605/98, pois o fato ocorreu em zona de amortecimento de unidade de conservação federal, sujeita a regime especial de uso. Em relação à agravante da alínea "m", verifica-se que não restou comprovada a materialidade atinente ao emprego de métodos cruéis para abate ou captura de animais. Tendo em vista a compensação entre a agravante e a atenuante, mantenho a pena em 1 (um) ano e 2 (dois) meses de detenção.
+
+Na terceira fase, não há causas de aumento ou diminuição de pena a serem aplicadas. Assim, a pena privativa de liberdade é fixada definitivamente em 1 (um) ano e 2 (dois) meses de detenção.
+
+Nos termos do art. 33, §2º, "c", do Código Penal, fixo o regime inicial de cumprimento da pena no regime aberto, por se tratar de réu condenado a pena inferior a 4 (quatro) anos e ausentes circunstâncias que recomendem regime mais gravoso.
+
+Verifico estarem presentes os requisitos do art. 44 do Código Penal, motivo pelo qual substituo a pena privativa de liberdade por penas restritivas de direitos, a seguir fixadas:
+
+a) Prestação pecuniária de 2 (dois) salários mínimos, a ser destinada à entidade pública ou privada com finalidade social voltada à proteção do meio ambiente, em projetos ambientais, com fundamento no art. 12 da Resolução n.º 433/2021 do CNJ, que assim dispõe: “os recursos oriundos de prestações pecuniárias vinculadas a crimes ambientais poderão ser direcionados à entidade pública ou privada com finalidade social voltada à proteção do meio ambiente, observando-se as demais regras previstas na Resolução CNJ no 154/2012”;
+
+b) prestação de serviço, nos moldes do art. 43, inciso IV e art. 46, caput e parágrafos, do Código Penal, à proporção de 1 (uma) hora por dia de condenação, a ser desempenhada nas dependências da instituição a ser definida pelo Juízo da Execução, devendo a referida instituição informar sobre seu fiel cumprimento. Faculta-se ao condenado a possibilidade de cumprir o tempo total em tempo não inferior à metade da pena, na forma do §4º, do art. 46, do CP.
+
+Fique o condenado ciente de que o descumprimento injustificado das sanções impostas ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, § 4º, do Código Penal).
+
+Não houve pedido do Ministério Público para fixação de valor mínimo para reparação do dano ambiental, razão pela qual deixo de aplicar a medida prevista no art. 387, IV, do Código de Processo Penal.
+
+Custas processuais pelo réu condenado, nos termos do art. 6º da Lei n.º 9.289/96.
+
+Transitada em julgado a presente sentença:
+
+a) Lance-se o nome do réu no rol de culpados;
+
+b) Registre-se o nome do réu no SINIC (Sistema Nacional de Informações Criminais) e no INFODIP, conforme Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeça-se guia de execução definitiva, para cumprimento da pena substitutiva imposta;
+
+d) Proceda-se ao cálculo das custas processuais;
+
+e) Oficie-se ao TRE da circunscrição de residência do réu, nos termos do art. 15, III da Constituição Federal;
+
+f) Oficie-se ao órgão estadual de cadastro dos dados criminais;
+
+g) Realize-se audiência admonitória para fixação das condições da pena restritiva e início do cumprimento;
+
+h) Façam-se as demais comunicações de praxe.
+
+Após o trânsito em julgado para o Ministério Público Federal, remetam-se os autos conclusos para análise de eventual prescrição da pretensão punitiva estatal.
+
+Publique-se. Registre-se. Intimem-se.
+
+De Brasília/DF para São Luís/MA, 09 de abril de 2025.
+
+GABRIELA BUARQUE PEREIRA DE CARVALHO
+
+Juíza Federal Substituta
+
+Assinado eletronicamente por: GABRIELA BUARQUE PEREIRA DE CARVALHO - 09/04/2025
+
+==================== JV-421 · Ação penal · Unidades de conservação · Condenação ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-421
+Ação penal · Unidades de conservação · Condenação
+Processo: 1025644-28.2021.4.01.3200
+Juízo: Juizado Especial Criminal Adjunto à 7ª Vara Federal da SJAM (Manaus/AM)
+Tipo: Sentença tipo D · Data: 12/04/2025
+Resultado: Condenação
+Temas: Unidades de conservação; Desmatamento, flora e madeira; Insignificância e tipicidade
+Pontos enfrentados: Embargo da área; Art. 38 a 50-A da Lei 9.605 (flora); Suspensão condicional e acordo (ANPP, transação); Dosimetria da pena
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO FEDERAL
+
+Seção Judiciária do Amazonas
+
+Juizado Especial Criminal Adjunto à 7ª Vara Federal da SJAM
+
+Autos: 1025644-28.2021.4.01.3200
+
+Classe: Ação Penal - Procedimento Sumaríssimo (10944)
+
+Autor: Ministério Público Federal (Procuradoria)
+
+Réu: Silvio Leite Luiz
+
+SENTENÇA
+
+1 – RELATÓRIO
+
+Trata-se de ação penal de competência do Juizado Especial Criminal Adjunto à 7ª Vara Federal da Seção Judiciária do Amazonas, movida pelo MINISTÉRIO PÚBLICO FEDERAL em face de SILVIO LEITE LUIZ, denunciado pela prática do crime previsto no artigo 48 da Lei nº 9.605/1998, consistente em, supostamente, impedir a regeneração natural de vegetação nativa em área embargada por órgão ambiental federal. Consta da peça acusatória que, no dia 16 de agosto de 2020, em vistoria realizada por agentes do ICMBio na Fazenda Globo, situada na gleba pública federal Curuquetê, localizada na zona de amortecimento do Parque Nacional Mapinguari, no município de Lábrea/AM, foi constatado o descumprimento de embargo ambiental anteriormente imposto ao réu, com base no Auto de Infração nº 020998-A, lavrado ainda em 13 de fevereiro de 2014, em virtude do desmatamento de 66,61 hectares de floresta nativa sem autorização do órgão competente.
+
+O Ministério Público Federal, com base nas informações constantes do procedimento investigatório correspondente ao PIC nº 1.13.000.000167/2021-08, narrou que o réu, mesmo ciente da medida de embargo da área embargada — homologada com notificação recebida em 5 de julho de 2019 — continuou explorando economicamente o local, ali mantendo pastagens e gado bovino, conforme registrado por imagens, laudos técnicos e novos autos de infração lavrados em razão do descumprimento da medida administrativa e da supressão da regeneração natural. Em razão disso, foram lavrados os autos de infração JRTM3GAU e 9RS61VYQ, com suporte em registros fotográficos e relatórios elaborados por agentes do ICMBio, os quais também confirmaram os fatos em sede de oitiva. A autoria restou vinculada ao acusado por conta da sua confissão administrativa quanto à posse da área, além da inexistência de qualquer regularização dominial perante os órgãos competentes, como o INCRA ou o CAR.
+
+Considerando os elementos constantes do inquérito e a ausência de violência ou grave ameaça, o Parquet propôs transação penal, nos termos do artigo 76 da Lei nº 9.099/1995, nos autos da ação penal nº 1025644-28.2021.4.01.3200. A proposta formulada previa prestação pecuniária no valor de R$ 33.305,00 — calculado à razão de R$ 500,00 por hectare — a ser destinada a entidade pública atuante na área ambiental, além da cessação imediata da atividade econômica na área embargada e da obrigação de elaborar e implementar plano de recuperação da área degradada (PRAD) em até 90 dias, após sua aprovação pelo IPAAM. Contudo, em audiência preliminar realizada em 16 de agosto de 2022, o réu recusou expressamente a proposta do Ministério Público Federal, como registrado na ata constante do ID 1386369249.
+
+A Defensoria Pública da União apresentou a resposta à acusação (ID 1601580392), requerendo, preliminarmente, o reconhecimento de suas prerrogativas institucionais, como o prazo em dobro e a intimação pessoal, além da concessão da gratuidade de justiça. Pleiteou, ainda, a intimação do Ministério Público para manifestação sobre eventual possibilidade de propositura de Acordo de Não Persecução Penal (ANPP), com base no artigo 28-A do Código de Processo Penal, sustentando que os requisitos legais estavam presentes e que sua omissão acarretaria nulidade processual por cerceamento de defesa. Em relação ao mérito da acusação, optou por não adentrar na análise dos fatos, adotando estratégia de defesa tática, com reserva para manifestação nas fases posteriores do processo.
+
+A denúncia foi recebida em 02/10/2023 (ID 1688806975). A decisão também rejeitou o pedido de ANPP formulado pela defesa, sob o fundamento de que, tratando-se de crime de competência do Juizado Especial, a transação penal — já ofertada e recusada — seria o instituto cabível e suficiente à finalidade despenalizadora, não sendo admissível a utilização do ANPP na fase processual em curso. Rechaçou, ainda, a possibilidade de absolvição sumária, por ausência de qualquer das hipóteses previstas no artigo 397 do CPP.
+
+Em audiência, realizada em 03/07/2024 (ID 2135500708), foram colhidos os depoimentos das testemunhas de acusação Antônio Elson Portela e Emilson Pereira Tavares, com compromisso legal.
+
+O Ministério Público Federal apresentou suas alegações finais em 02/09/2024 (ID 2146128876), reiterando a narrativa da denúncia e apontando que os documentos de venda apresentados pela defesa não teriam eficácia jurídica para afastar a responsabilidade penal do réu, sobretudo por tratar-se de contrato particular não registrado e lavrado. Destacou, ainda, que, mesmo após a suposta venda, o réu continuou exercendo posse sobre a área, fato confessado em interrogatório. Argumentou que o fato era típico, ilícito e culpável, e que a dimensão da área desmatada (66,61 ha), somada ao contexto de dano ambiental à Amazônia, afastaria a aplicação do princípio da insignificância. Ao final, requereu a condenação do acusado pela prática do crime previsto no artigo 48 da Lei n.º 9.605/1998, bem como a fixação de valor mínimo para reparação dos danos ambientais no montante de R$ 1.010.485,02, com base no valor por hectare previsto na Portaria IBAMA nº 118/2022.
+
+A Defensoria Pública da União apresentou suas alegações finais em 25/11/2024 (ID 2160045928), suscitando, preliminarmente, nulidade processual por
+
+cerceamento de defesa, em razão do indeferimento da oitiva de testemunha relevante, cuja ausência na audiência teria se dado por dificuldades técnicas e não por inércia da parte. No mérito, sustentou que não haveria provas suficientes da autoria delitiva, sobretudo porque os fiscais não confirmaram que o réu ainda era o responsável pela área no momento da vistoria de 2020. Aduziu, também, que o crime imputado exigiria prova pericial formal, ausente nos autos, o que inviabilizaria a demonstração da materialidade, em especial diante da previsão dos artigos 158 e 159 do CPP. Requereu a absolvição com base no artigo 386, VII, do CPP. Subsidiariamente, pleiteou a aplicação da atenuante de colaboração prevista no artigo 14, IV, da Lei n.º 9.605/1998, fixação da pena-base no mínimo legal, regime aberto e substituição da pena privativa de liberdade por restritivas de direitos.
+
+Encerrada a instrução e apresentadas as alegações finais pelas partes, os autos foram conclusos para sentença.
+
+É o relatório.
+
+2 – FUNDAMENTAÇÃO
+
+2.1. PRELIMINAR DE CERCEAMENTO DE DEFESA
+
+A defesa arguiu nulidade por cerceamento de defesa, em razão do indeferimento da oitiva de testemunha não arrolada e ausente à audiência por supostos problemas de conexão.
+
+A preliminar não merece prosperar, porquanto a testemunha não foi intimada para comparecer e seria apresentada de forma espontânea, além do fato de não ter comparecido à audiência. A defesa teve outras oportunidades para juntar o rol de testemunhas e não o fez.
+
+Assim, em atenção ao art. 563 do CPP, não houve demonstração de prejuízo concreto à defesa do acusado, o que seria necessário ao reconhecimento da nulidade em questão.
+
+Por essas razões, aplico o brocardo Pas de nullité sans grief e rejeito a preliminar suscitada.
+
+2.2. MÉRITO
+
+2.2.1. MATERIALIDADE
+
+A materialidade está demonstrada pelo Auto de Infração nº 020998-A, pelos Autos de Infração JRTM3GAU e 9RS61VYQ, pelo relatório técnico do ICMBio e por fotografias da área embargada. A vistoria de 16/08/2020 confirmou o uso da área com pastagem e gado, obstando a regeneração.
+
+Diante dos documentos apresentados, especialmente pelos registros fotográficos (ID de n. 770974983, página 25), observa-se a ausência de vegetação com a presença de gado na área embargada, o que impossibilita e dificulta a regeneração natural da floresta, razão pela qual entendo presente a materialidade delitiva.
+
+Ressalto que a prova pericial não é necessária para fins de se comprovar a materialidade do fato. Os elementos probatórios decorrentes dos órgãos de fiscalização são suficientemente aptos à comprovação da materialidade delitiva no caso, pois delimitam com precisão a área, evidenciando com imagens o descumprimento do termo de embargo.
+
+2.2.2. AUTORIA
+
+A autoria foi comprovada pelos relatórios de fiscalização, auto de infração e termo de embargo, ligando o réu a área. No momento da autuação o réu confirmou que residia na Fazenda Globo.
+
+Com relação às alegações de que não era proprietário do imóvel quando da vistoria realizada, a qual auferiu o descumprimento do termo de embargo, consigno que a documentação apresentada pelo réu não ilide a sua propriedade sobre a terra, ônus processual que lhe incumbia para sustentar sua tese defensiva, com base no art. 156 do Código de Processo Penal.
+
+A tese não merece prosperar, porquanto o mero instrumento particular de compra e venda não é apto a afastar a relação de domínio do réu com a terra, visto que não possui o condão de transferir a propriedade, consoante a lei civil. A mera promessa de compra e venda não permite concluir que o imóvel teve sua propriedade, de fato, transferida, com o procedimento correto, ou seja, mediante escritura pública registrada em Registro de Imóveis.
+
+Ademais, há informações de que o réu exerce atividade de pecuária na região, conforme mencionado em seu interrogatório. Assim, não se desincumbiu o réu de seu ônus probatório de demonstrar que não exercia poderes de domínio sobre a terra, o que impediria o uso alternativo do solo por meio de atividade pecuária.
+
+2.2.3. TIPICIDADE FORMAL
+
+Dispõe o art. 48, da Lei n. 9.605/98:
+
+Art. 48. Impedir ou dificultar a regeneração natural de florestas e demais formas de vegetação:
+
+Pena - detenção, de seis meses a um ano, e multa.
+
+A elementar típica “impedimento de regeneração de floresta” está devidamente caracterizada, pois o polígono que fora ambientalmente embargado pelo Auto de Infração n. 020998-A, lavrado em 13/02/2024, foi violado pelo réu, havendo, portanto, comprovação de que a violação do embargo impediu a regeneração da cobertura florística.
+
+No caso em tela, o réu foi autuado por fiscalização do ICMBio em 13/02/2014, sendo lavrado o Auto de Infração nº 020998-A pelo desmatamento de 66,61 hectares de floresta nativa em imóvel rural, sem a devida autorização do órgão ambiental competente, sendo embargada a área objeto de desmatamento.
+
+Em 05/07/2019 o réu foi notificado do julgamento proferido nos autos do processo administrativo nº 02632.000007/2014-24, instaurado no âmbito do ICMBio para apuração da infração constante no referido Auto de Infração nº 020998-A. Posteriormente, na data de 16/08/2020, foi realizada vistoria no local da infração, oportunidade na qual restou constatado pelo órgãos fiscalizatórios que o embargo não estava sendo cumprido, visto que não havia vegetação nativa que caracterizasse a regeneração natural.
+
+Consoante se depreende de fotografias anexadas ao relatório de fiscalização (ID de n. 770974983, página 25), quando da vistoria no local havia pastagens com rebanho de bovinos. Em decorrência disso, foram lavrados contra Silvio Leite Luiz os Autos de Infração JRTM3GAU e 9RS61VYQ, respectivamente, em razão do descumprimento do embargo anteriormente imposto e do impedimento da regeneração natural da vegetação.
+
+Denoto, por essas razões, que o tipo objetivo está evidenciado, pois o réu impediu, ou pelo menos dificultou, a regeneração natural da vegetação existente no local, ao descumprir o termo de embargo da área e utilizá-la para uso alternativo do solo.
+
+2.2.3.1. ELEMENTO SUBJETIVO DO TIPO
+
+O tipo subjetivo consiste no dolo do agente, exigido pelo delito do art. 48, da
+
+Lei n. 9.605/98. No caso, o réu agiu com vontade livre, consciente e direta no sentido de impedir a regeneração da área, ao utilizá-la para criação de bovinos e pastagens, mesmo cientificado acerco do termo de embargo da área.
+
+Portanto, reconheço a existência de dolo na conduta de impedir regeneração natural de floresta, diante da finalidade de exercer atividade econômica intencional (pecuária).
+
+Outrossim, não é aplicável à hipótese o princípio da insignificância. O crime de bagatela constitui causa extralegal de exclusão da tipicidade material da conduta, com fundamento na subsidiariedade do direito penal. A finalidade do instituto é a de que o jus puniendi estatal se preocupe com ações efetivamente lesivas a bens jurídicos relevantes, forte no princípio da ofensividade e da alteridade penal.
+
+Contudo, o bem jurídico tutelado no presente caso é de natureza coletiva e transindividual, sendo essa a sadia qualidade da vida humana, por intermédio da proteção do meio ambiente, direito fundamental de terceira dimensão, sob uma ótica antropocêntrica de tutela penal.
+
+A conduta do réu é dotada de lesividade pluriofensiva a bens jurídicos relevantes, considerando-se, especialmente, a área de 66,61 hectares de floresta nativa desmatada e o dever anexo de não utilização dessa área, proveniente do termo de embargo, descumprido.
+
+Desse modo, não é possível considerar materialmente atípica a conduta ora em análise, haja vista a grande extensão de terra cuja regeneração foi impedida ou dificultada.
+
+2.2.4. EXCLUDENTE DE ILICITUDE E DE CULPABILIDADE
+
+A defesa alegou que a área objeto do auto de infração já não seria mais de sua responsabilidade na época da vistoria de 2020, juntando contrato particular de compra e venda para comprovar a alegação.
+
+Conforme mencionado quando da análise da autoria, a tese não merece prosperar, porquanto o mero instrumento particular de compra e venda não é apto a afastar a relação de domínio do réu com a terra, visto que não possui o condão de transferir a propriedade, consoante a lei civil.
+
+A mera promessa de compra e venda não permite concluir que o imóvel teve sua propriedade, de fato, transferida, com o procedimento correto, ou seja, mediante escritura pública registrada em Registro de Imóveis.
+
+Assim, não se desincumbiu o réu de seu ônus probatório de demonstrar que não exercia poderes de domínio sobre a terra, o que impediria o uso alternativo do solo por meio de atividade pecuária. Ademais, há informações de que o réu exerce atividade
+
+de pecuária na região, conforme mencionado em seu interrogatório.
+
+De mais a mais, o réu é culpável, tendo em vista a sua imputabilidade, potencial consciência da ilicitude de sua conduta, sendo que era razoável no caso exigir-se conduta diversa.
+
+Esse o quadro, não havendo outras teses defensivas a serem analisadas, a condenação do acusado é medida que se impõe.
+
+3. DISPOSITIVO
+
+Ante o exposto, rejeito a preliminar de cerceamento de defesa e, no mérito, JULGO PROCEDENTE a pretensão contida na inicial acusatória para o fim de CONDENAR o réu SILVIO LEITE LUIZ pela prática do crime previsto no art. 48, da Lei n. 9.605/98, com fundamento no art. 387, do Código de Processo Penal.
+
+4. DOSIMETRIA
+
+Passo a individualizar as penas do réu, utilizando o sistema trifásico de Nelson Hungria, previsto pelo art. 68 do Código Penal, de forma fundamentada, a luz do art. 93, inciso IX, da Constituição Federal.
+
+Na primeira fase de aplicação de pena, a culpabilidade com que se houve não desborda da reprovação própria do crime que cometeu.
+
+O réu não possui maus antecedentes.
+
+Não há elementos para se aferir a conduta social e a personalidade do réu que, assim, não podem ser computadas como circunstâncias judiciais favoráveis ou desfavoráveis.
+
+Não há o que ser valorado com relação ao motivo.
+
+As circunstâncias e as consequências do crime são próprias do tipo, nada tendo a se valorar como fator extrapenal.
+
+Não há que se falar em comportamento da vítima, porquanto o sujeito passivo do crime, em última análise, é o meio ambiente.
+
+Portanto, considerando que não há circunstâncias judiciais do art. 59, do CP desfavoráveis ao réu, fixo a pena-base para o delito previsto no art. 48, da Lei n. 9.605/98, em 6 (seis) meses de detenção.
+
+Na segunda fase, reconheço a presença da agravante prevista pelo art. art. 15, II, “l”, da Lei 9.605/98, porquanto o agente cometeu a infração penal no interior de espaço territorial especialmente protegido. A Gleba Curuquetê é um bem da União especialmente protegido, pois constitui zona de amortecimento do Parque Nacional Mapinguari, unidade de conservação federal de proteção integral, consoante o art. 8º, inciso III e 11, da Lei n. 9.985/2000. Não há atenuantes a serem reconhecidas. Desse modo, fixo a pena-provisória em 07 meses de detenção, mediante o aumento de 1/6 sobre a pena-base.
+
+Na terceira fase, não há causas de aumento e de diminuição de pena.
+
+Por essas razões, fixo a pena definitiva do réu em 07 meses de detenção, em relação ao delito previsto no art. 48, da Lei n. 9.605/98.
+
+Fixo a PENA DE MULTA no mínimo legal, ou seja, 12 (doze) dias-multa, à razão de metade do salário-mínimo vigente à época dos fatos, devidamente atualizado, na forma do art. 49, §2º do Código Penal.
+
+Estabeleço o regime aberto como o inicial para cumprimento de pena, em observância ao art. 33, §2º, “c”, do CP.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena privativa de liberdade foi inferior a um ano, substituo-a por 1 (uma) pena restritiva de direitos (art. 44, §2º, do CP): prestação de serviço, nos moldes do art. 43, inciso IV e art. 46, caput e parágrafos, do Código Penal, à proporção de 1 (uma) hora por dia de condenação, a ser desempenhada nas dependências da instituição a ser definida pelo Juízo da Execução, devendo a referida instituição informar sobre seu fiel cumprimento.
+
+Fique o condenado ciente de que o descumprimento injustificado das sanções impostas ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, §4º, do Código Penal).
+
+Tendo em vista a ausência dos requisitos do art. 77 do Código Penal, deixo de suspender a pena.
+
+5. DISPOSIÇÕES FINAIS
+
+Em atenção ao art. art. 387, inciso IV, do CPP, deixo de fixar danos mínimos, pois, embora tenha havido requerimento ministerial, seria necessária dilação probatória, sob o crivo do contraditório e da ampla defesa, para fins de quantificação.
+
+Considerando que o réu permaneceu em liberdade durante toda a instrução, o montante da pena aplicada e o regime inicial de seu cumprimento, bem como a ausência de qualquer circunstância justificadora de suas segregações preventivas, deverá permanecer em liberdade, em observação ao art. 387, §1º, do Código de Processo Penal.
+
+Não há aplicação de detração penal à espécie.
+
+Custas devidas pelo réu condenado, forte no art. 6º da Lei n. 9.289/96.
+
+Após o trânsito em julgado:
+
+a) inscreva-se o nome do réu no rol de culpados;
+
+b) registre-se o nome do réu no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ nº 06/2020;
+
+c) expeça-se guia de execução definitiva, para encaminhamento do condenado ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) proceda-se ao cálculo dos valores das penas de multa e das custas processuais;
+
+e) oficie-se o Egrégio TRE da circunscrição de residência do condenado, dando-lhe ciência da sentença para que adote as providências ao cumprimento do art. 15, inciso III da CF/88;
+
+f) oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) proceda-se a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) façam-se as demais comunicações de praxe;
+
+Publique-se. Registre-se. Intimem-se.
+
+Manaus/AM, 12 de abril de 2025.
+
+ALEXSANDER KAIM KAMPHORST
+
+Juiz Federal Substituto em auxílio
+
+Assinado eletronicamente por: ALEXSANDER KAIM KAMPHORST - 12/04/2025

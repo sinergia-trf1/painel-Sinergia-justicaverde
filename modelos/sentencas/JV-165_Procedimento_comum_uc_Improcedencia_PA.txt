@@ -1,0 +1,125 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-165
+Procedimento comum (anulatória e outras) · Unidades de conservação · Improcedência
+Processo: 1000969-06.2024.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Improcedência
+Temas: Unidades de conservação; Auto de infração, multa e embargo; Desmatamento, flora e madeira; APP e reserva legal
+Pontos enfrentados: Cadastro Ambiental Rural (CAR)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000969-06.2024.4.01.3908
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: EDIVANA MORONA
+
+REPRESENTANTES POLO ATIVO: CARLA SANTORE - PA12445
+
+POLO PASSIVO:INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação anulatória ajuizada por EDIVANA MORONA em face do Instituto Brasileiro de Meio Ambiente e dos Recursos Renováveis – IBAMA, objetivando a anulação do Auto de Infração nº ZCW282H6 e Termo de Embargo nº F3DR8AAJ.
+
+Alega, em síntese, que foi autuado pelo IBAMA pela suposta conduta de “Dificultar a regeneração de 55,79ha de vegetação nativa no interior de FLONA do JAMANXIN”. No entanto, aponta que a área em questão encontrava-se consolidada, visto que o desmatamento teria ocorrido antes de criação da unidade de conservação e da vigência do novo Código Florestal, que dispensa a restauração de área consolidada antes de 2008, permitindo medidas compensatórias do prejuízo, daí por que é atípica a conduta.
+
+Aduz que o único sustento probatório que o órgão autuante apresenta é a série temporal baseada em plataforma limitada. Não há fotos, visita in loco, nada que sustente a responsabilização da autuada pela conduta descrita no art. 48 do Decreto Federal nº. 6.514/2008.
+
+Postergada a análise do pedido de tutela provisória no ID 2134332805.
+
+Contestação apresentada no ID 2138367366.
+
+Réplica apresentada no ID 2169686324.
+
+Sem requerimento de outras provas.
+
+É o relatório. Decido.
+
+II. FUNDAMENTAÇÃO
+
+O cerne da controvérsia resume-se em analisar a legalidade do Auto de Infração nº ZCW282H6 e Termo de Embargo nº F3DR8AAJ, os quais culminaram no processo administrativo nº 02121.003165/2022-14.
+
+É cediço que os atos administrativos gozam de presunção de legitimidade e veracidade, sendo ônus do interessado fazer prova de fato apta a afastar as presunções legais e, quando for o caso, reclamar a sua nulidade.
+
+Não são quaisquer irregularidades que autorizam o Poder Judiciário a intervir na esfera administrativa, sendo certo que a anulação de um ato administrativo, por via judicial, pressupõe que tenha sido editado em desrespeito à lei ou evidenciada situação de abuso ou desvio na atuação dos fiscais ambientais.
+
+Ao analisar os autos do processo administrativo, não vislumbro qualquer ilegalidade na lavratura do auto de infração, uma vez que a conduta do ente estatal foi exercida dentro dos limites do seu dever-poder de fiscalização previsto na Constituição Federal (art. 225, §1º, inciso V, e § 3).
+
+O auto de infração foi lavrado com base nas cartas de imagens comparativas de cobertura ambiental retiradas por satélite, havendo a devida indicação da localização da infração (ID 2124858190, p. 13).
+
+Observa-se do relatório que foi identificado a degradação da área no período posterior à implantação da FLONA, isto é, pós 2006, sendo as imagens de satélite bastante fidedignas da degradação:
+
+A inexatidão quanto aos motivos do desmatamento - se por pastoreio intensivo ou uso continuado de fogo- não fragilizam o método utilizado para a constatação da degradação, visto que importante para a lavratura do auto de infração apenas a constatação da situação de impedimento de regeneração da área degradada, bem demonstrada no relatório de fiscalização.
+
+Saliente-se que a parte autora possui uma área total declarada de 735,99 hectares, dos quais encontram-se desmatados cerca de 302,00 hectares. A fiscalização ora impugnada se deteve ao desmatamento pós implantação da FLONA, daí a autuação referente aos 55,79ha.
+
+Ao contrário do que se alega, não se pode confundir o ato normativo de criação da unidade de conservação com ato de desapropriação das propriedades particulares inseridas no perímetro. A unidade de conservação permanece hígida, somente possível de ser extinta por lei específica,
+
+ainda que haja decurso do prazo para proceder com as desapropriações. Eventualmente pode-se falar em desapropriação indireta, mas fato é que a limitação administrativa subsistirá, devendo ser observada. Confira-se julgado a respeito:
+
+CONSTITUCIONAL, AMBIENTAL E PROCESSUAL CIVIL. AÇÃO ORDINÁRIA. PARQUE
+
+NACIONAL DAS NASCENTES DO RIO PARNAÍBA. DECRETO DE CRIAÇÃO. ALEGAÇÃO
+
+DE CADUCIDADE. NÃO OCORRÊNCIA. DISTINÇÃO ENTRE CRIAÇÃO DA UNIDADE DE
+
+CONSERVAÇÃO E DESAPROPRIAÇÃO. AUTUAÇÃO E EMBARGO POR
+
+DESMATAMENTO ILEGAL. LEGALIDADE. AUSÊNCIA DE INTERVENÇÃO DO
+
+MINISTÉRIO PÚBLICO FEDERAL NA PRIMEIRA INSTÂNCIA. INTERESSE PÚBLICO
+
+INDISPONÍVEL. NULIDADE DO PROCESSO. RECURSO PREJUDICADO. 1. A criação de unidade de conservação, como o Parque Nacional das Nascentes do Rio Parnaíba, por meio de decreto presidencial, não se confunde com o ato de desapropriação das propriedades particulares nela inseridas. A eventual caducidade do decreto, no que tange à desapropriação (art. 10 do Decreto-Lei 3.365/41), não implica a extinção da unidade de conservação, que somente pode ocorrer por lei específica, nos termos do art. 225, §1º, III da Constituição Federal e art. 22, §7º da Lei 9.985/2000 (Lei do Sistema Nacional de Unidades de Conservação da Natureza - SNUC). 2. As restrições de uso impostas às propriedades situadas em unidades de conservação decorrem diretamente da legislação ambiental, notadamente da Lei do SNUC, e não do decreto de utilidade pública para fins de desapropriação. Assim, permanecem válidas e eficazes as limitações administrativas mesmo após eventual caducidade da declaração expropriatória. 3. Comprovada a infração ambiental consistente no desmatamento ilegal de 260 hectares no interior do Parque Nacional, é legítima a autuação e o embargo impostos pelo IBAMA, no regular exercício do poder de polícia ambiental, nos termos dos arts. 70 e 72 da Lei 9.605/98 e arts. 3º e 101 do Decreto 6.514/2008. 4. A ausência de intervenção do Ministério Público Federal na primeira instância, em ação que envolve interesse público evidenciado pela natureza da lide (proteção ambiental), acarreta a nulidade do processo, nos termos dos arts. 178, I e 279 do CPC/2015. 5. Processo anulado de ofício a partir da citação. Apelação prejudicad (AC 0012637-17.2011.4.01.3400, DESEMBARGADOR FEDERAL EDUARDO FILIPE
+
+ALVES MARTINS, TRF1 - QUINTA TURMA, PJe 09/12/2024 PAG.)
+
+Consoante a jurisprudência do STJ, o Código Florestal não anistiou irrestritamente as infrações ou extinguiu a ilicitude de condutas anteriores a 22 de julho de 2008. Pelo contrário, a Corte Superior entende que a exigência de recuperação do meio ambiente degradado permanece em vigor, por meio de procedimento administrativo, após a inscrição do imóvel no Cadastro Ambiental Rural - CAR e a assinatura de Termo de Compromisso - TC, valendo este como título extrajudicial.
+
+No caso, o autor, embora inscrito no CAR, não demonstrou assinatura do Termo de Compromisso Ambiental (TCA), em conformidade com o disposto no art. 66 da Lei nº 12.651/2012, necessário à regularização da área. E a alegação de que a área estaria consolidada para uso agropecuário antes de 22 de julho de 2008 não encontra respaldo nos documentos apresentados, visto que não consta informações sobre a observância da cota de reserva legal devida na vigência do código anterior (50%). A par dessa situação prevista em lei (art. 68), não se pode albergar fato consumado na seara ambiental (STJ, súmula 613), a afastar o dever de regularização.
+
+Não bastasse, igualmente não comprovou existir autorização prévia para uso alternativo do solo, que pudesse demonstrar a regularidade do desmatamento à época e a consolidação da área antes do marco legal. Todas as autorizações anexadas são referentes a período posterior, e são expressas ao se restringir a manutenção de pasto, não permitindo supressão de vegetação, sem contar que não dispensam outras autorizações Federais, Estaduais ou Municipais no processo de licenciamento (ID 2124856740, p. 12), que sequer foram apresentadas pela parte autora para justificar a degradação e a perpetuação do cenário de impedimento de regeneração da área.
+
+A situação flagrada e que fundamentou a lavratura do auto é a de impedimento de regeneração
+
+da área degradada, que persiste até os dias atuais, incorrendo a parte autora em ilegalidade, nos termos do art. 48 do Decreto 6.514/08, sendo legítima a autuação.
+
+A penalidade de embargo de obra ou atividade, como sanção cabível ao cometimento de infrações ambientais, encontra previsão legal no art. 72, VII e IX da Lei nº. 9.605/1998 e no art. 51 da Lei nº. 12.651/2012 do Código Florestal, assim como nos art. 3º, VII; 15 e seguintes; e 101, II, todos do Decreto nº. 6.514/2008, e visa impedir a continuidade do dano ambiental, propiciar a regeneração do meio ambiente e dar viabilidade à recuperação da área degradada.
+
+Embora o embargo possa gerar dificuldades econômicas ao autor, o direito ambiental possui natureza difusa e prevalente, protegendo não apenas interesses individuais, mas o equilíbrio ecológico como um todo. A proteção ambiental encontra respaldo no art. 225 da Constituição Federal, e a aplicação de medidas administrativas é necessária para coibir infrações e preservar o meio ambiente.
+
+III. DISPOSITIVO
+
+Ante ao exposto, julgo IMPROCEDENTE os pedidos do autor, a teor do artigo 487, I, do Código de Processo Civil.
+
+Condeno a parte autora ao pagamento de custas e honorários em 10% do valor da causa (art. 85, §2º e §3º do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal. Eventual apelação terá efeito suspensivo (art. 1.012 CPC).
+
+Traslade-se cópia desta sentença para os autos da Execução Fiscal.
+
+Em momento oportuno, arquivem-se os autos.
+
+Cumpra-se. Intime-se.
+
+Itaituba, data e assinatura eletrônicas.
+
+FELIPE HANDRO
+
+Juiz Federal Substituto em auxílio à Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+Assinado eletronicamente por: FELIPE LIRA HANDRO - 03/04/2025

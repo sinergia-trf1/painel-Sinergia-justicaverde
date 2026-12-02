@@ -1,0 +1,129 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-578
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1019947-21.2024.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 08/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Inversão do ônus da prova; Ilegitimidade passiva
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1019947-21.2024.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JAIR BORGES
+
+REPRESENTANTES POLO PASSIVO: BRUNO LEONARDO MOREIRA E VIEIRA PINTO - RO3585
+
+DECISÃO
+
+Trata-se de Ação Civil Pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL em face de JAIR BORGES, imputando-lhe a responsabilidade pela supressão ilegal de 76,94 hectares de vegetação nativa amazônica no imóvel rural Sítio Planalto, situado na zona rural de Apuí/AM, dentro do PA Rio Juma (área da União sob responsabilidade do INCRA), entre 06/08/2019 e 22/05/2022, sem autorização ambiental.
+
+Requereu: (a) tutela de urgência para proibir o uso da área, suspender incentivos fiscais, acesso a crédito público e emissão de GTA, e autorizar apreensão de bens que impeçam a regeneração;
+
+(b) obrigação de fazer consistente na apresentação e execução de PRAD em 90 dias; (c) indenização por danos materiais de R$ 826.489,48; (d) confirmação das medidas de suspensão até a regeneração da área; (e) inversão do ônus da prova.
+
+A decisão liminar (ID 2135545371) deferiu os pedidos de urgência, proibindo a exploração da área e determinando a comunicação aos órgãos competentes, com designação de audiência de conciliação.
+
+O IBAMA apresentou Relatório de Fiscalização (ID 2133269667), com análise multitemporal de imagens e confirmação do desmatamento sem licença. Lavrou o Auto de Infração UV59HR7Y e o Termo de Embargo SA58MTE2.
+
+Realizada audiência de conciliação (ID 2161491835).
+
+O réu apresentou contestação (ID 2170727505), alegando ilegitimidade passiva por ter vendido o imóvel antes do início do dano, requerendo a improcedência da ação e intimação do comprador para integrar o polo passivo.
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+O MPF, em réplica (ID 2173488256), sustentou que Jair Borges constava como titular do CAR durante todo o período do dano, não comprovando a alegada venda. Reforçou a responsabilidade objetiva e propter rem.
+
+É o relatório. DECIDO.
+
+1. Preliminar de ilegitimidade passiva. A despeito da alegação do requerido, consta dos autos documentos a indicar suas relações com a área desmatada. Saber qual condição jurídica assume frente ao alegado dano ambiental é matéria que se confunde com o mérito propriamente dito. Ou seja, a existência ou não de causalidade entre sua condição jurídica na área desmatada e o dano ambiental discutido, bem como saber se concorreu ou contribuiu para a ocorrência dos danos ambientais descritos na inicial não é matéria que se pode determinar em análise de legitimidade, porquanto pressupõe valoração pormenorizada da prova, bem como análise exauriente da causa de pedir (próxima e remota) e correlatos pedidos.
+
+Desse modo, rejeito a preliminar de ilegitimidade passiva.
+
+2. Chamamento ao processo. Quanto ao requerimento de chamamento ao processo de Edivane Nunes da Silva, é importante observar que as hipóteses de intervenção de terceiros em sede de ação civil pública sofrem restrições próprias do sistema de tutela de direitos difusos e coletivos.
+
+O art. 130 do NCPC dispõe ser admissível o chamamento ao processo dos demais devedores solidários, quando o credor exigir de um ou de alguns o pagamento da dívida comum (inciso III). Assim, o chamamento ao processo é forma de intervenção de terceiro provocada pelo réu, conforme se observa dos incisos do artigo supracitado. Nos ensinamentos de Humberto Theodoro Júnior, “chamamento ao processo é o incidente pelo qual o devedor demandado chama para integrar o mesmo processo os coobrigados pela dívida, de modo a fazê-los também responsáveis pelo resultado do feito (art. 77). Com essa providência, o réu obtém sentença que pode ser executada contra o devedor principal ou os codevedores, se tiver de pagar o débito” (Curso de Direito Processual Civil . Teoria Geral do Direito Processual Civil e Processo de Conhecimento. Volume I. Rio de Janeiro: Forense, 2014, p. 173).
+
+Para Celso Agrícola Barbi a finalidade do instituto é “favorecer o devedor que está sendo acionado, porque amplia a demanda, para permitir a condenação também dos demais devedores, além de lhe fornecer, no mesmo processo, título executivo judicial para cobrar deles aquilo que pagar” (Comentários ao Código de Processo Civil. Rio de Janeiro: Forense, v. I, t. II, n. 434, p. 359).
+
+Segundo Humberto Theodoro Júnior, “no chamamento ao processo, o réu da ação primitiva convoca para a disputa judicial pessoa que, nos termos do art. 77, tem, juntamente com ele, uma obrigação perante o autor da demanda principal, seja como fiador, seja como coobrigado solidário pela dívida aforada. Vale dizer que só se chama ao processo quem, pelo direito material, tenha um nexo obrigacional com o autor”. E continua ao afirmar que “não se pode chamar ao processo, então, quem não tenha obrigação alguma perante o autor da ação primitiva (adversário daquele que promove o chamamento). Para a aplicação desse tipo de procedimento intervencional,
+
+há de, necessariamente, estabelecer-se um litisconsórcio passivo entre o promovente do chamamento e o chamado, diante da posição processual ativa daquele que instaurou o processo primitivo. Isto, contudo, não exclui a possibilidade de uma sentença final, ou de um saneador, que venha a tratar diferentemente os litisconsortes, ou seja, persiste a possibilidade de uma decisão que exclua o chamado ao processo da responsabilidade solidária no caso concreto e que, por isso, condene apenas o réu de início citado pelo autor” (Curso de Direito Processual Civil. Teoria Geral do Direito Processual Civil e Processo de Conhecimento. Volume I. Rio de Janeiro: Forense, 2014, p. 174) (g.n).
+
+Consoante leciona Nelson Nery Júnior, nas ações civis públicas que discutam responsabilidade objetiva do réu, é vedada a utilização da denunciação da lide e do chamamento ao processo (Código de Processo Civil Comentado e Legislação Extravagante. São Paulo: Ed. Revista dos Tribunais, 2014, p. 378).
+
+Sobre o tema, transcrevo julgado do TRF4, verbis:
+
+AÇÃO CIVIL PÚBLICA. RESPONSABILIDADE PELOS DANOS AMBIENTAIS CAUSADOS
+
+EM ÁREA DE PRESERVAÇÃO PERMANENTE SITUADA NA NASCENTE DO RIBEIRÃO
+
+TRÊS BOCAS. DESPEJO DE LIXO INDUSTRIAL E DE ARBORIZAÇÃO URBANA.
+
+ILEGITIMIDADE PASSIVA DO MUNICÍPIO DE ARAPONGAS. IMPOSSIBILIDADE
+
+JURÍDICA DO PEDIDO. CHAMAMENTO AO PROCESSO. CONDENAÇÃO À OBRIGAÇÃO
+
+DE FAZER. CUMULAÇÃO COM O PAGAMENTO DE INDENIZAÇÃO. VALOR DA
+
+INDENIZAÇÃO. MULTA DIÁRIA. O poder público municipal é parte legítima para responder pelos danos ambientais causados por ele indiretamente (art. 225, § 3º, da CF/88, que recepcionou os artigos 3º, IV, e 14, § 1º, da lei n.º 6.938/81). Responsabilidade que decorre tanto da obrigação de destinar de forma ambientalmente adequada os resíduos sólidos produzidos dentro do Município, quanto do dever de fiscalizar as atividades poluidoras realizadas por terceiros. O pedido é juridicamente possível tendo em vista que, além das medidas protetivas e preservativas (§ 1º, incisos I a VII, do artigo 225), a Constituição Federal prevê a possibilidade de responsabilização dos causadores de dano ao meio ambiente tanto na esfera penal, quanto nas esferas administrativa e civil (§ 3º, do referido artigo). Incabível o chamamento ao processo dos demais responsáveis, pois estabelecida a solidariedade passiva, configurando-se o litisconsórcio facultativo e não necessário. Verificado nos autos que as providências adotadas pelo Município não atenderam às recomendações feitas pelo IBAMA visando à recuperação da área utilizada como depósito de resíduo sólido urbano na nascente do Ribeirão Três Bocas, deve ser mantida a condenação à obrigação de fazer. Ausente o interesse de agir do Município em impugnar a obrigação específica de retirar o total dos resíduos depositados porque esta medida não foi determinada na sentença. A sentença elencou as ações necessárias para cumprimento da obrigação de fazer tal qual estavam descritas no parecer técnico do IBAMA, que, por sua vez, considerou como não recomendável a retirada dos cerca de 150.000 m³ de resíduos aterrados no local. A cumulação da obrigação de fazer com o pagamento de indenização é possível por força do art. 3º da Lei nº 7.347/85, que estabelece que a responsabilização pelos danos causados ao meio ambiente pode ocorrer por meio de condenação à obrigação de fazer ou não fazer ou ao pagamento de indenização. Hipótese em que a condenação ao pagamento de indenização se justifica na ocorrência de dano ambiental que se perpetuou por pelo menos 13 anos, de contaminação do Ribeirão Três Bocas, sendo que hoje as medidas adotadas visam à minimização do dano, pois não é mais recomendável a retirada de todos resíduos do local. Razoável e proporcional o valor fixado na sentença a título de indenização (R$ 25.000,00) considerando que não há parâmetro objetivo que determine a quantificação desses danos, que não foram ocasionados diretamente pelo Município e que a obrigação específica, por si só, representa um custo considerável para a municipalidade, que conta com recursos limitados. A fixação de multa para o caso de descumprimento da obrigação encontra amparo no art. 461, §5º, do Código de Processo Civil e tem pertinência
+
+devido à resistência do réu em atender às determinações judiciais impostas em decisão liminar. Sentença mantida. (APELREEX 50026270320114047001, Candido Alfredo Silva Leal Junior, TRF4-Quarta Turma, D.E. 05/06/2014). (g.n).
+
+No caso dos autos, a alegação do réu de que teria alienado o imóvel em 10/04/2019, antes do início do desmatamento (06/08/2019), não encontra respaldo probatório nos autos. Não houve juntada de contrato particular, escritura pública, termo de cessão, ou qualquer outro documento que comprove a transmissão da posse, da propriedade ou do domínio útil do imóvel rural denominado “Sítio Planalto”.
+
+Ressalta-se, ademais, nada obstante ser a responsabilidade ambiental solidária, em se tratando de litisconsórcio facultativo, a ação civil pública pode ser proposta contra um, todos ou qualquer dos responsáveis diretos e indiretos pelos danos ambientais causados. Isso sem prejuízo de que o requerido possa buscar ressarcimento regressivo contra quem entenda responsável, na eventual procedência dos pedidos.
+
+Sendo assim, indefiro o pedido de chamamento ao processo de Edivane Nunes da Silva.
+
+3. A redistribuição judicial do ônus da prova consiste na possibilidade de ser excepcionada a regra de distribuição prevista no art. 373 do CPC/15, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova,
+
+transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhe é próprio que não requer inversão.
+
+A petição inicial narrou que o requerido teria provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em Demonstrativo de Alteração na Cobertura Florestal.
+
+A possível atividade exercida pelo requerido (desmatamento) possui em tese finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental.
+
+Pelas razões acima expostas, compete ao requerido demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade.
+
+Diante do exposto:
+
+1. REJEITO a preliminar de ilegitimidade passiva do réu, e INDEFIRO o pedido de chamamento ao processo;
+
+2. DEFIRO o pedido de inversão do ônus da prova, atribuindo-se ao requerido José Borges a obrigação de comprovar que não causou o dano ambiental alegado na inicial.
+
+INTIMEM-SE as partes, iniciando-se pelo requerido, para se manifestarem acerca da produção das provas, no prazo de 15 (quinze) dias, especificando, fundamentadamente, a sua finalidade e necessidade, com a qualificação de eventuais testemunhas arroladas.
+
+Às providências.
+
+Brasília/DF, 08 de abril de 2025.
+
+ALIANA RUBIM CABRAL CAPELETTO
+
+Juíza Federal Substituta em auxílio à 7ª Vara Federal Ambiental e Agrária da SJAM
+
+Assinado eletronicamente por: ALIANA RUBIM CABRAL CAPELETTO - 08/04/2025

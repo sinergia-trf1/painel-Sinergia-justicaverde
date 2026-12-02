@@ -1,0 +1,106 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-200
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1001552-39.2020.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Inversão do ônus da prova
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1001552-39.2020.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA), INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+CURADOR: DANIELA STEFANNI REGIS DO AMARAL
+
+REU: PAULO LINS CANDIDO
+
+Advogado do(a) REU: DANIELA STEFANNI REGIS DO AMARAL - PA27325
+
+SENTENÇA
+
+Tipo A - Resolução CJF 535/2006
+
+I – RELATÓRIO
+
+Trata-se de Ação Civil Pública proposta pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de PAULO LINS CANDIDO, com objetivo de responsabilização civil por dano ambiental decorrente de desmatamento ilegal de 86 hectares de floresta nativa localizada na Amazônia Legal, no município de São Félix do Xingu/PA, sem a devida autorização do órgão ambiental competente.
+
+A petição inicial (ID 235127404) informa que o desmatamento foi identificado por cruzamento de dados dos sistemas PRODES/2018, CAR, SIGEF e SNCI, no âmbito do projeto Amazônia Protege. A área está vinculada ao Cadastro Ambiental Rural (CAR), em nome do réu, sob o código PA-1507300-63B2954B8A0C4FAFB6198C0B2939E97E.
+
+Requereram: (i) condenação à reparação in natura; (ii) indenização por danos materiais e morais coletivos; (iii) remoção de bens impeditivos à recuperação; (iv) declaração da área como patrimônio ambiental público; e (v) inversão do ônus da prova.
+
+O réu foi citado por edital (ID 949472673), tendo sido nomeada curadora especial (ID 93) que apresentou contestação por negativa geral (ID 1757218082), sem produção de provas.
+
+A prova documental é composta por laudos técnicos do IBAMA e do MPF, entre eles: Nota Técnica 02001.000483/2016-33 DBFLO/IBAMA, Guia Pericial SEAP/PGR nº 026456/2017 e o relatório PRODES 13201 (ID 235127408), estimando o custo de recuperação em R$ 10.742,00 por hectare, totalizando R$ 923.812,00.
+
+As partes manifestaram desinteresse na produção de outras provas, requerendo julgamento antecipado da lide.
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+Compulsando os autos, verifico que estão preenchidos os requisitos para o julgamento antecipado da lide, nos termos do art. 355, I, do CPC. A documentação trazida é suficiente para a formação do convencimento deste juízo.
+
+Conforme se extrai dos documentos técnicos constantes dos autos, especialmente o laudo do IBAMA (ID 235127408), restou comprovada a supressão de vegetação nativa por corte raso em área correspondente a 86 hectares de floresta na Amazônia Legal, sendo tal área vinculada ao Cadastro Ambiental Rural em nome do réu. Tal fato, além de juridicamente relevante, é determinante para a formação do convencimento deste juízo sobre a existência de dano ambiental de natureza difusa.
+
+A ausência de licença ambiental para a atividade desenvolvida, aliada à inexistência de prova em sentido contrário, impõe o reconhecimento da responsabilidade civil do demandado. Este juízo considera que estão plenamente configurados os pressupostos da responsabilidade objetiva ambiental, com base no art. 14, §1º, da Lei 6.938/81: dano, conduta e nexo causal.
+
+Embora a parte autora tenha sustentado a aplicação da teoria do risco integral, não é
+
+necessário, neste caso, recorrer à presunção do nexo de causalidade. O conjunto probatório é suficiente para permitir, com base em juízo próprio e fundamentado, a constatação da relação entre a conduta atribuída ao réu e o dano constatado.
+
+A aplicação do art. 225 da Constituição Federal, combinada com os dispositivos da Lei da Ação Civil Pública e da Lei da Política Nacional do Meio Ambiente, conduz, com base no juízo deste magistrado, à necessidade de determinação de medidas de reparação in natura e de compensação pecuniária pelos danos causados.
+
+Entendo, ainda, que a ofensa aos direitos difusos da coletividade justifica a fixação de valor a título de dano moral coletivo, conforme jurisprudência consolidada e com base na dimensão simbólica, punitiva e pedagógica da indenização.
+
+A inversão do ônus da prova, ainda que requerida pelos autores, encontra amparo também na análise judicial das peculiaridades da causa, sendo cabível para assegurar a efetividade da tutela jurisdicional, nos termos do art. 6º, VIII, do CDC, aplicado subsidiariamente.
+
+III – DISPOSITIVO
+
+Diante do exposto, com fundamento no art. 487, inciso I, do Código de Processo Civil, JULGO PROCEDENTE o pedido inicial para:
+
+Condenar o réu PAULO LINS CANDIDO ao pagamento de indenização por danos materiais ambientais no valor de R$ 923.812,00 (novecentos e vinte e três mil, oitocentos e doze reais), a ser atualizado monetariamente conforme o Manual de Cálculos da Justiça Federal da 1ª Região, desde o evento danoso (2018), com juros de mora a partir da citação, valores a serem depositados no fundo previsto no art. 13 da Lei nº 7.347/85;
+
+Condenar o réu ao pagamento de indenização por danos morais coletivos no valor de R$ 46.190,60 (quarenta e seis mil, cento e noventa reais e sessenta centavos), equivalente a 5% do valor da condenação por danos materiais, com correção monetária conforme o mesmo Manual de Cálculos e juros de mora desde o evento danoso, também com destinação ao fundo legal;
+
+Determinar ao réu a apresentação, em até 1 (um) ano, de Projeto de Recuperação de Área Degradada (PRAD), devidamente aprovado pelo órgão ambiental competente, a ser custeado e executado às suas expensas;
+
+Determinar que o réu apresente, a cada 06 (seis) meses, laudo ambiental ao IBAMA, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa, nos termos do art. 537 do CPC;
+
+Autorizar a averbação da presente condenação na matrícula do imóvel correspondente, se existente, bem como a suspensão do Cadastro Ambiental Rural (CAR) até a plena recuperação da vegetação nativa;
+
+Autorizar os órgãos ambientais competentes à remoção e destruição de bens móveis e/ou imóveis que impeçam a regeneração da floresta suprimida, inclusive com requisição de força policial, se necessário;
+
+Manter o embargo da área degradada, proibindo qualquer atividade produtiva ou ocupação antrópica, até a efetiva regeneração ambiental da vegetação nativa, atestada em laudo técnico final aprovado pelo órgão fiscalizador;
+
+Fixar multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento de qualquer das obrigações impostas nesta sentença, revertida ao fundo público ambiental competente, observada a possibilidade de revisão judicial em caso de desproporcionalidade;
+
+Homologar a inversão do ônus da prova, nos termos do art. 6º, VIII, do CDC, aplicado subsidiariamente à tutela ambiental, reconhecendo a suficiência técnica dos elementos probatórios coligidos nos autos.
+
+Sentença não sujeita a reexame necessário, nos termos do art. 496, § 3º, I, do CPC.
+
+Havendo recurso voluntário, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, do CPC) e, após, remetam-se os autos ao TRF da 1ª Região, independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em custas ou honorários, nos termos do entendimento firmado pelo STJ no EAREsp 962.250/SP.
+
+Publique-se. Registre-se. Intimem-se.
+
+Redenção/PA, datado e assinado digitalmente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 03/04/2025

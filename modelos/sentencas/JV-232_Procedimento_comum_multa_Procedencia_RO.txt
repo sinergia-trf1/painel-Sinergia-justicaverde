@@ -1,0 +1,111 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-232
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência
+Processo: 1002327-75.2025.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Nulidade do auto de infração; Tutela de urgência na sentença; Embargo da área
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002327-75.2025.4.01.4100
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: RITA DE CASSIA PEREIRA DA SILVA
+
+REPRESENTANTES POLO ATIVO: ANDERSON JUNIOR FERREIRA MARTINS - RO3466
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação declaratória de nulidade de ato administrativo cumulada com pedido de tutela antecipada ajuizada por Rita de Cássia Pereira da Silva em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. A autora alega que foi indevidamente autuada por suposta infração ambiental consistente no descumprimento de embargo ambiental. A área objeto da controvérsia está localizada na Fazenda Jardim, na BR 364, Km 257, entre os municípios de Rio Branco (AC) e Porto Velho (RO), abrangendo supostamente 245 hectares. Sustenta que a penalidade aplicada, constante no Auto de Infração nº 629391/D, é nula, pois derivada de Termo de Embargo (nº 376595/C) já anulado por decisão judicial. Aduz ainda que o processo administrativo respectivo (SEI nº 02024.001909/2012-84) apresenta vícios formais e materiais, especialmente a ausência de inspeção in loco, além da ocorrência de prescrição intercorrente em razão da paralisação administrativa entre os anos de 2016 e 2024.
+
+Com base nesses fundamentos, requereu, em sede de tutela de urgência, a suspensão da inscrição no CADIN, do protesto do título e de outras formas de cobrança administrativa. Postulou a declaração de nulidade do Auto de Infração nº 629391/D e do processo administrativo correspondente, bem como a declaração de insubsistência das penalidades aplicadas, inclusive as acessórias. Alternativamente, requereu o reconhecimento do direito de apresentar Plano de Recuperação de Área Degradada
+
+(PRAD) e a revisão judicial da multa.
+
+Liminar deferida (ID 2172063932).
+
+O IBAMA apresentou contestação (ID 2173751532), na qual sustenta a legalidade do Auto de Infração nº 629391/D, lavrado em 29/10/2012, quando o Termo de Embargo nº 376595/C ainda se encontrava em vigor, sendo sua nulidade declarada apenas posteriormente e sem trânsito em julgado à época da autuação. Defende a regularidade do processo administrativo, com respeito ao contraditório e à ampla defesa, e afirma que houve constatação in loco da infração, conforme relatório de fiscalização constante na página 11 do processo administrativo, além do registro de que a autuada se recusou a assinar a notificação (página 6 do PA). Rechaça a alegação de prescrição intercorrente ou de decadência administrativa.
+
+A parte autora apresentou réplica (ID 2174382013), na qual refuta os argumentos do IBAMA e reafirma a nulidade do auto de infração. Argumenta que a autarquia não comprovou a realização de diligência técnica no local e insiste na ocorrência de prescrição intercorrente, com base na Lei nº 9.873/1999, em razão da inatividade administrativa entre 2016 e 2024. Sustenta que a presunção de legitimidade do ato administrativo não afasta os vícios apontados e que a penalidade imposta é acessória ao embargo judicialmente anulado, razão pela qual deve ser igualmente anulada, nos termos do princípio da acessoriedade. Rebate a alegação de reserva do possível como fundamento para o descumprimento de prazos legais, citando jurisprudência do STF sobre a impossibilidade de invocação genérica desse princípio para afastar direitos fundamentais. Defende, por fim, que a conversão da multa é um poder-dever da Administração, e o Judiciário pode determinar sua aplicação na hipótese de omissão injustificada. Reiterou os pedidos de rejeição das preliminares, confirmação da tutela antecipada e julgamento procedente da ação, com a condenação do IBAMA à devolução das custas e ao pagamento de honorários advocatícios, nos termos do art. 85 do CPC.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II – Fundamentação
+
+As questões em debate neste caso concentram-se na análise da validade do Auto de Infração nº 629391/D, lavrado pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em decorrência de suposta desobediência a embargo ambiental. A parte autora sustenta a nulidade do auto por diversos fundamentos, dos quais será acolhido o relativo à prescrição intercorrente administrativa.
+
+Conforme documentação juntada aos autos, especialmente o Processo Administrativo SEI nº 02024.001909/2012-84 (Id. 2171162331), observa-se que o referido procedimento sancionador teve início com o auto lavrado em 29/10/2012. A autora aponta paralisação injustificada do processo a partir do ano de 2016, sem qualquer movimentação ou prática de atos impulsionadores pela Administração até o ano de 2024,
+
+quando houve nova cobrança.
+
+O artigo 1º, §1º, da Lei nº 9.873/1999, aplicável aos processos administrativos punitivos no âmbito federal, dispõe que:
+
+“Art. 1º [...]
+
+§1º O prazo de prescrição intercorrente será de 3 (três) anos, contados a partir da data em que o processo administrativo ficar paralisado por responsabilidade da Administração Pública.”
+
+No caso concreto, é incontroverso que a paralisação administrativa, sem prática de qualquer ato instrutório ou decisório, estendeu-se por período superior a 3 (três) anos, conforme reconhecido inclusive nos documentos juntados com a petição inicial. A ausência de qualquer justificativa plausível para essa inércia caracteriza hipótese de incidência da prescrição intercorrente.
+
+Analisando detidamente os autos do Processo Administrativo SEI nº 02024.001909/2012-84 (Id. 2171162331) , percebe-se que o feito ficou sem movimentação efetiva de 31/10/2016 (ID 2171162331 - página 65), data em que os autos foram conclusos para apreciação do recurso, até 20/08/2024 (ID 2171162331 - páginas 80/81), data do julgamento do recurso. Ademais, eventuais despachos exarados neste período não são suficientes para interomper o prazo prescricional, conforme entendimento do TRF1.
+
+ADMINISTRATIVO. PROCESSUAL CIVIL. AUTO DE INFRAÇÃO
+
+AMBIENTAL. PROCESSO ADMINISTRATIVO . MULTA. PRAZO
+
+PRESCRICIONAL PREVISTO NA LEI PENAL. PRESCRIÇÃO
+
+INTERCORRENTE. AUSÊNCIA DE CAUSA INTERRUPTIVA .
+
+LEVATAMENTO DO EMBARGO. POSSIBILIDADE. DEMORA EXCESSIVA
+
+NA CONCLUSÃO DO PROCESSO ADMINISTRATIVO. 1 . No processo administrativo para apuração de infração contra o meio ambiente, somente incide a prescrição intercorrente, regulada pelo § 2º do art. 21 do Decreto nº 6.514/2008, quando interrompida a prescrição da pretensão punitiva pela notificação do autuado, seja o prazo quinquenal indicado no Decreto 6.514/2008 ou o previsto na lei penal para o crime ambiental correspondente, indicado § 3º do art . 21 do Decreto nº 6.514/2008. 2. Não são causas interruptivas da prescrição intercorrente o mero encaminhamento dos autos à equipe técnica, a juntada de certidão de agravamento (positiva ou negativa) e despachos de simples expediente proferidos nos autos, sem conteúdo decisório ou de instrução, nos termos do entendimento firmado nesta Quinta Turma . 3. Na hipótese, entre a notificação entre a notificação postal (10-6-2008) e a manifestação instrutória (26-4-2013) transcorreu o prazo prescricional trienal, visto que os atos praticados não importaram em efetiva apuração do fato. 4. O levantamento do termo de embargo se justifica, vez que a prescrição para o exercício da pretensão punitiva da administração abrange a sanção administrativa como um todo, não se restringindo apenas à multa . O autuado não pode ficar à mercê de decisão do poder público, sem definição de sua situação em prazo razoável para a conclusão do processo administrativo. 5. Apelação desprovida.
+
+Honorários majorados em 2% (dois por cento) sobre o valor da causa, nos termos do § 11 do mesmo dispositivo, observado o critério de gradação estabelecido no § 5º do mesmo artigo .
+
+(TRF-1 - APELAÇÃO CIVEL: 10025902220204013603, Relator.:
+
+DESEMBARGADOR FEDERAL ALEXANDRE MACHADO VASCONCELOS,
+
+Data de Julgamento: 05/06/2024, QUINTA TURMA, Data de Publicação: PJe 05/06/2024 PAG PJe 05/06/2024 PAG)
+
+Não há alegação de ocorrência de causas suspensivas ou interruptivas no período, tampouco demonstração de que a suposta complexidade do feito ou limitações estruturais da autarquia fossem impeditivos para sua regular tramitação. A mera alegação genérica de escassez de pessoal, trazida na contestação, não é suficiente para afastar o dever legal de atuação tempestiva do Poder Público, sob pena de comprometer o devido processo legal administrativo.
+
+Dessa forma, reconhecida a extinção da pretensão punitiva por prescrição intercorrente, impõe-se o acolhimento do pedido declaratório de nulidade do Auto de Infração nº 629391/D e do Processo Administrativo SEI nº 02024.001909/2012-84, com a consequente insubsistência de todas as penalidades dele derivadas, inclusive o registro no CADIN, protestos e demais cobranças.
+
+III – Dispositivo
+
+Ante o exposto, com fundamento no art. 487, I, do Código de Processo Civil, julgo procedente o pedido inicial, para declarar a nulidade do Auto de Infração nº 629391/D, lavrado pelo IBAMA, em razão da ocorrência de prescrição intercorrente administrativa, nos termos do art. 1º, §1º, da Lei nº 9.873/1999.
+
+Custas ex lege.
+
+Condeno a ré ao pagamento de honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, nos termos do art. 85, §§2º e 3º, do Código de Processo Civil.
+
+Interposta a apelação, intime-se a parte contrária para apresentar contrarrazões. Após, remeta-se ao Tribunal. Não interposto recurso, certifique-se o trânsito em julgado.
+
+Intimem-se.
+
+Pedro Lucas Leite Lôbo Siebra
+
+Juiz Federal Substituto em auxílio à 5ª Vara da SJRO
+
+Assinado eletronicamente por: PEDRO LUCAS LEITE LOBO SIEBRA - 03/04/2025

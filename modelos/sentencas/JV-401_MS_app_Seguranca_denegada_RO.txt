@@ -1,0 +1,230 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-401
+Mandado de segurança · APP e reserva legal · Segurança denegada
+Processo: 1016465-81.2024.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Segurança denegada
+Temas: APP e reserva legal; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Auto de infração, multa e embargo
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Embargo da área; Obrigação propter rem; Ilegitimidade passiva
+Municípios citados: Campo Novo de Rondônia
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1016465-81.2024.4.01.4100
+
+CLASSE: MANDADO DE SEGURANÇA CÍVEL (120)
+
+POLO ATIVO: CATANEO & CIA LTDA - EPP
+
+REPRESENTANTES POLO ATIVO: ROSINEIDE TEIXEIRA ROLDAO - RO11095
+
+POLO PASSIVO:SUPERINTENDENTE INSTITUTO BRASILEIRO DO MEIO AMBIENTE (RO) e outros REPRESENTANTES POLO PASSIVO: ALESSANDRO AMARAL OLIVEIRA - MG134744
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de mandado de segurança cível impetrado por Cataneo & Cia Ltda – EPP em face do Técnico Ambiental, Mayk da Silva Sales, do Superintendente do IBAMA/RO, César Luiz da Silva Guimarães, ambos vinculados ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. A impetrante sustenta que foi autuada por suposto desmatamento de 72 hectares de floresta amazônica sem autorização, ocorrido no ano de 2004, em área localizada nos Lotes Rurais nº 110 e 111 da Gleba Buriti, no município de Campo Novo de Rondônia/RO, com área total de 3.651,1409 hectares. A autuação foi formalizada por meio do Auto de Infração nº 9115493-E, que substituiu o AI nº 675790-D, culminando na lavratura do Termo de Embargo nº 614.732-E, cuja ciência pela atual proprietária teria ocorrido apenas em 2016.
+
+Alega que aderiu ao Programa de Regularização Ambiental – PRA em 05 de maio de 2023, firmando com a SEDAM/RO, em 29 de novembro de 2023, o Termo de Compromisso nº 215/2023, que prevê o plano de recuperação ambiental (PRADA), cronograma físico de execução e medidas que atenderiam integralmente às exigências legais relativas à recomposição ambiental. A impetrante sustenta que, não obstante o cumprimento do compromisso firmado com o órgão estadual competente, o IBAMA passou a exigir, como condição para o desembargo da área rural, a reposição florestal de 100m³ por hectare, o que representaria custo estimado de R$ 180.000,00, contrariando o próprio teor do acordo e os dispositivos da Lei nº 12.651/2012. Afirma que tal exigência seria ilegal e abusiva, violando o direito líquido e certo de ver reconhecida a eficácia plena do Termo de Compromisso já em execução.
+
+Com base nesses fundamentos, a impetrante requereu, liminarmente, a suspensão imediata da exigência de reposição florestal como condição para o desembargo da área embargada. Ao final, pugnou pela concessão definitiva da segurança, com o reconhecimento da ilegalidade do ato impugnado e a determinação do desembargo da propriedade, atribuindo à causa o valor de R$ 350.000,00.
+
+A liminar foi deferida em decisão de ID 2154480408, ocasião em que se determinou a suspensão dos efeitos do Termo de Embargo nº 614.732-E e a exclusão da área da Lista de Áreas Embargadas do IBAMA. Determinou-se ainda a notificação da autoridade impetrada para cumprimento da ordem e apresentação de informações, bem como a intimação do Ministério Público Federal para manifestação.
+
+Em atendimento à decisão judicial, o IBAMA, por meio da Procuradoria Federal Especializada (PFE/IBAMA), apresentou suas informações (ID 2161185157), nas quais alegou, preliminarmente, a ilegitimidade passiva do Superintendente do IBAMA/RO, sustentando que o ato coator foi praticado por técnico ambiental competente, nos termos da Instrução Normativa IBAMA nº 19/2023. Apontou, ainda, a decadência do direito à impetração, sob o argumento de que o embargo foi aplicado e conhecido pela impetrante em 2016, sendo o mandado de segurança protocolado apenas em 15 de outubro de 2024, fora do prazo de 120 dias previsto no art. 23 da Lei nº 12.016/2009.
+
+No mérito, defendeu a legalidade da exigência de reposição florestal, com base nos arts. 13 e 14 do Decreto nº 5.975/2006, nos arts. 26, 31 e 33 da Lei nº 12.651/2012 e em diversas instruções normativas do MMA e do próprio IBAMA. Argumentou tratar-se de medida vinculada e integrante do poder-dever da Administração de reparar danos ambientais. Destacou ainda que a obrigação de recomposição florestal tem natureza propter rem, acompanhando o imóvel, e que o embargo tem caráter preventivo e legítimo, devendo subsistir até a demonstração efetiva da regularidade ambiental.
+
+O Ministério Público Federal, por sua vez, apresentou manifestação em 8 de janeiro de 2025, na qual opinou pela denegação da ordem (ID 2165678945). Fundamentou sua posição na legalidade da exigência de reposição florestal, mesmo diante da assinatura do Termo de Compromisso com a SEDAM/RO, destacando que a recuperação ambiental efetiva deve ser demonstrada por documentos idôneos, e que o levantamento do embargo depende de comprovação objetiva da reparação do dano. Invocou os princípios constitucionais da precaução, da prevenção e da reparação integral, bem como o princípio do poluidor-pagador.
+
+Contra a decisão liminar que determinara o desembargo, o IBAMA interpôs agravo de instrumento perante o Tribunal Regional Federal da 1ª Região (Processo nº 1044052-59.2024.4.01.0000) (ID 2164993381), sustentando, entre outros pontos, a decadência do direito de ação e a ilegalidade da ordem judicial de suspensão do embargo sem a devida comprovação da recuperação ambiental. A 12ª Turma do TRF1, por decisão monocrática do Juiz Federal convocado Mateus Benato Pontalti, proferida em 13 de janeiro de 2025, deferiu o pedido de antecipação de tutela recursal, suspendendo os efeitos da decisão liminar e restabelecendo a validade do Termo de Embargo nº 614.732- E (ID 2166253069).
+
+Custas recolhidas (IDs 2153689303 e 2153690600)
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II – Fundamentação
+
+As controvérsias postas nos autos dizem respeito à exigência, por parte do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, de reposição florestal como condição para o desembargo de área rural previamente embargada por supressão de vegetação nativa sem autorização, fato anterior a 22 de julho de 2008. A impetrante sustenta que, tendo aderido ao Programa de Regularização Ambiental – PRA e firmado o Termo de Compromisso nº 215/2023 com a SEDAM/RO, estaria desobrigada de atender à exigência, porquanto já em processo de recomposição ambiental pactuada com órgão competente.
+
+Cabe, portanto, examinar:
+
+(i) a tempestividade do mandado de segurança (decadência);
+
+(ii) a legitimidade passiva da autoridade impetrada;
+
+(iii) os efeitos jurídicos da adesão ao PRA e a vinculação da reposição florestal a esse instrumento;
+
+(iv) a legalidade do ato administrativo que condiciona o desembargo à comprovação da reposição florestal;
+
+(v) a responsabilidade da parte impetrante pela recomposição da área, à luz da natureza propter rem da responsabilidade ambiental.
+
+Preliminares processuais
+
+Da decadência
+
+Sustenta a autoridade impetrada que o presente mandado de segurança seria intempestivo, uma vez que o embargo originário data de 2016 e a impetração ocorreu
+
+apenas em outubro de 2024, extrapolando o prazo de 120 dias previsto no art. 23 da Lei nº 12.016/2009.
+
+Contudo, tal alegação não se sustenta.
+
+A jurisprudência do Superior Tribunal de Justiça tem afirmado, de forma reiterada, que o termo inicial do prazo decadencial deve ser a ciência efetiva e inequívoca do ato coator, ou seja, do ato que negou, impôs ou restringiu o direito supostamente líquido e certo da parte impetrante, não sendo suficiente a existência de ato anterior genérico (como o embargo de 2016), se o cerne da controvérsia é exigência superveniente, autônoma e de conteúdo próprio.
+
+ADMINISTRATIVO E PROCESSUAL CIVIL. AGRAVO INTERNO NO
+
+RECURSO EM MANDADO DE SEGURANÇA. CONCURSO PÚBLICO.
+
+EXTENSO LAPSO TEMPORAL . NOMEAÇÃO SOMENTE NO DIÁRIO
+
+OFICIAL. PRINCÍPIOS DA PUBLICIDADE E DA RAZOABILIDADE.
+
+VIOLAÇÃO. DECADÊNCIA . TERMO A QUO. CIÊNCIA INEQUÍVOCA DO
+
+ATO. 1. O acórdão de origem destoa da jurisprudência do STJ, que se firmou no sentido de que a nomeação em concurso público após considerável lapso temporal da homologação do resultado final, sem a notificação pessoal do interessado, viola os princípios da publicidade e da razoabilidade, não sendo suficiente a convocação para a fase posterior do certame, ou para a posse, apenas por meio do Diário Oficial . 2. Conforme jurisprudência desta Corte o termo inicial do prazo decadencial para impetração do mandado de segurança passa a fluir com a ciência inequívoca do ato que efetivamente se alega ter violado o direito líquido e certo do impetrante. 3. Agravo interno a que se nega provimento.
+
+(STJ - AgInt no RMS: 65383 MT 2020/0345704-0, Relator.: Ministro OG FERNANDES, Data de Julgamento: 31/05/2021, T2 - SEGUNDA TURMA, Data de Publicação: DJe 15/06/2021)
+
+No caso concreto, a exigência de reposição florestal como condição para o desembargo foi formalmente comunicada apenas em 13/08/2024, conforme consta da página 313 processo administrativo NUP 02024.005147/2024-29 (ID 2153342072 - página 313). A impetração deu-se em 15/10/2024, dentro, portanto, do prazo de 120 dias estabelecido pela legislação.
+
+Assim, afasta-se a preliminar de decadência, por ausência de suporte fático-jurídico.
+
+Da legitimidade passiva
+
+O IBAMA alega que a autoridade coatora apontada (Superintendente do IBAMA/RO) não teria praticado diretamente o ato impugnado, sendo este atribuído a servidor técnico (Mayk da Silva Sales), nos termos da Instrução Normativa IBAMA nº 19/2023, e requer, por isso, a extinção do feito sem resolução de mérito, com base nos incisos IV e VI do art. 485 do CPC.
+
+Entretanto, tal entendimento contraria a lógica do mandado de segurança e a própria estrutura do IBAMA. A jurisprudência é firme ao reconhecer que a autoridade coatora é aquela que possui competência funcional ou hierárquica para sustar ou revisar o ato administrativo impugnado, ainda que não tenha sido sua autora direta.
+
+PREVIDENCIÁRIO. PROCESSUAL. APELAÇÃO. MANDADO DE
+
+SEGURANÇA . BENEFÍCIO ASSISTENCIAL À PESSOA COM
+
+DEFICIENCIA. MARCAÇÃO DE PERÍCIA ADMINISTRATIVA.
+
+LEGITIMIDADE DO GERENTE EXECUTIVO DO INSS. EXTINÇÃO SEM
+
+RESOLUÇÃO DE MÉRITO . SENTENÇA REFORMADA. 1. Em sede de mandado de segurança, a autoridade coatora é aquela competente para corrigir a ilegalidade impugnada, ou seja, a autoridade que dispõe de meios para executar a ordem emanada no caso da concessão da segurança A competência no mandado de segurança é definida pela qualificação e pela hierarquia da autoridade apontada como coatora, e não pela natureza do ato impugnado. 2 . Em que pese o fato de que a Lei 14.261/2021, ao revogar o art. 19 da Lei 13.846/2019, tenha inserido os Cargos de Perito Médico Federal, Perito Médico da Previdência Social e Supervisor Médico-Pericial nos quadros do Ministério do Trabalho e Previdência, permanece a competência do Gerente Executivo do INSS para resolver em definitivo a contenda administrativa e sanar a suposta omissão ilegal, independentemente se a autarquia se valerá, para o desempenho de sua missão institucional, de servidores próprios ou de agentes vinculados a outras entidades federais, estaduais ou municipais (art . 3º do Anexo I do Decreto 10.995/2022). 3. O Gerente Executivo do INSS é a autoridade competente para deferimento, indeferimento, suspensão e cancelamento do benefício, tendo, portanto, legitimidade para figurar no polo passivo deste mandado de segurança, inclusive para adoção de medidas para obter a marcação de perícia administrativa . 4. Incabível o julgamento imediato do mérito da demanda, porquanto a causa ainda não está madura para julgamento, uma vez que ausente a notificação da autoridade impetrada, não se aplica a hipótese do art. 1.013, § 3º, do CPC . 5. Apelação provida. Sentença reformada para restabelecer a relação processual e determinar o retorno dos autos ao juízo de origem para o prosseguimento da demanda em face da autoridade impetrada originária indicada na petição inicial.
+
+(TRF-1 - (AMS): 10022192020234014002, Relator.: DESEMBARGADOR FEDERAL EULER DE ALMEIDA SILVA JUNIOR, Data de Julgamento:
+
+25/06/2024, NONA TURMA, Data de Publicação: PJe 25/06/2024 PAG PJe 25/06/2024 PAG)
+
+O Superintendente Regional, como dirigente máximo da unidade descentralizada do IBAMA, possui competência administrativa para reavaliar decisões de seus subordinados, inclusive manter, revogar ou modificar autos de infração, embargos e exigências técnicas. Trata-se, portanto, de autoridade com competência decisória plena, nos termos da Portaria IBAMA nº 2.372/2010 e da Lei nº 9.784/1999, arts. 2º e 3º.
+
+Dessa forma, rejeita-se a preliminar de ilegitimidade passiva, reconhecendo-se a regularidade da autoridade apontada.
+
+Do mérito
+
+O art. 59 da Lei nº 12.651/2012 (Novo Código Florestal) estabeleceu, para os desmatamentos ocorridos antes de 22/07/2008, mecanismo de regularização ambiental por meio da adesão ao Programa de Regularização Ambiental – PRA.
+
+Seu § 4º prevê:
+
+§ 4º No período entre a publicação desta Lei e o vencimento do prazo de adesão do interessado ao PRA, e enquanto estiver sendo cumprido o termo de compromisso, o proprietário ou possuidor não poderá ser autuado por infrações cometidas antes de 22 de julho de 2008, relativas à supressão irregular de vegetação em Áreas de Preservação Permanente, de Reserva Legal e de uso restrito.
+
+E o § 5º acrescenta:
+
+§ 5º A partir da assinatura do termo de compromisso, serão suspensas as sanções decorrentes das infrações mencionadas no § 4º deste artigo e, cumpridas as obrigações estabelecidas no PRA ou no termo de compromisso para a regularização ambiental das exigências desta Lei, nos prazos e condições neles estabelecidos, as multas referidas neste artigo serão consideradas como convertidas em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, regularizando o uso de áreas rurais consolidadas conforme definido no PRA.
+
+A impetrante aderiu ao PRA estadual em 05/05/2023 e firmou, em 29/11/2023, o Termo de Compromisso nº 215/2023 com a SEDAM/RO, incluindo PRADA, cronograma físico-financeiro e áreas de intervenção. No entanto, é imprescindível distinguir a suspensão de sanções administrativas punitivas, como multas e embargo, da obrigação principal de reparar o dano ambiental, que não se confunde com sanção, mas com responsabilidade ambiental objetiva.
+
+O Termo de Compromisso, por mais completo que seja, não tem força jurídica para suprimir obrigações ambientais que derivam diretamente da legislação federal, em especial as vinculadas à reposição florestal nos termos do Código Florestal e dos decretos regulamentares aplicáveis, como será analisado a seguir.
+
+Neste sentido é o entendimento do TRF1:
+
+AMBIENTAL E ADMINISTRATIVO. RITO ORDINÁRIO. DESMATAMENTO
+
+EM RESERVA LEGAL. AMAZÒNIA LEGAL . CERCEAMENTO DE DEFESA.
+
+NÃO CARACTERIZADA. TERMO DE EMBARGO DE ÁREA.
+
+MANUNTENÇÃO . AUTORIZAÇÃO PROVISÓRIA DE FUNCIONAMENTO
+
+DE ATIVIDADE RURAL (APF) E CADASTRO AMBIENTAL RURAL (CAR).
+
+NATUREZA AUTODECLARATÓRIA. PROVA INEQUÍVOCA DA
+
+REGULARIDADE DA ATIVIDADE. INEXISTÊNCIA . MANUTENÇÃO DO
+
+TERMO DE EMBARGO. HONORÁRIOS ARBITRADOS POR EQUIDADE.
+
+IMPOSSIBILIDADE. DEVER DE OBSERVÂNCIA DOS CRITÉRIOS
+
+PREVISTOS NO ART . 85, § 3º DO CPC. SENTENÇA REFORMADA EM PARTE. 1. insurge-se os apelantes em face de sentença que, nos autos da ação ordinária ajuizada, julgou improcedente os pedidos autorais, os quais objetivavam à anulação e levantamento dos termos de Embargos n .
+
+0298235-C e 0298236-C, por ter destruído 307,3 hectares de vegetação nativa, objeto de especial preservação (Amazônia Legal), sem autorização da autoridade ambiental competente, bem como condenou o autor ao pagamento de honorários advocatícios no valor de m R$ 50.000,00 (cinquenta mil reais). 2. "A dilação probatória é direcionada à formação do convencimento do julgador, constituindo faculdade que lhe compete indeferir eventuais provas que se mostrem desnecessárias ao julgamento da causa, notadamente em situações que envolvam matéria eminentemente de direito, em que as provas pretendidas não se mostram aptas a influir na tomada de decisão . O julgamento antecipado da lide em situações que não demandem dilação probatória não caracteriza cerceamento de defesa, tampouco enseja a necessidade de se declarar a nulidade da sentença, não se antevendo utilidade na produção de prova pericial ou testemunhal que se direcione a comprovar o direito de explorar imóvel inserido em unidade de conservação". Precedentes. 3. Nos termos do art . 6º do Decreto 7.830/2012, a natureza do Cadastro Ambiental Rural (CAR) e a Autorização Provisória de Funcionamento de Atividade Rural (APF) não são documentos aptos a comprovar a regularização ambiental de imóvel rural, tendo em vista a natureza autodeclaratória desses documentos. 4. "Nos termos do art . 17, § 3º, da Lei Complementar n. 140/2011, o Ibama tem competência para lavrar o auto de infração de que tratam os autos, diante da constatação da destruição de vegetação nativa sem autorização da autoridade ambiental competente e da omissão do autoridade ambiental estadual. 2. A Autorização Provisória de Funcionamento de Atividade Rural (APF), bem como o Cadastro Ambiental Rural (CAR), dada a natureza autodeclaratória, não tem condão, por si só, de comprovar a regularidade do desmate na área embargada, de modo a afastar a presunção de veracidade da autuação do Ibama, mormente considerando que, no caso, a APF somente foi emitida depois da autuação do órgão ambiental" . Precedentes. 5. Nos termos do artigo 59, § 5º do Código Florestal estipula é que a adesão ao PRA Programa de Regularização Ambiental suspende e torna provisoriamente sem efeito apenas as sanções e multas aplicadas em relação a área desmatadas antes de 22 de julho de 2008. A legislação não determina que a adesão ao PRA implica na suspensão dos termos de embargo, até porque os embargos de áreas desmatadas não têm natureza de sanção, mas sim de medida cautelar que visa a impedir o agravamento dos danos ambientais e a propiciar a regeneração e recuperação dos mesmos danos . 6. Cumpre ressaltar, ainda, que a área descrita nos autos encontra-se situada nos limites da Amazônia Legal, patrimônio nacional, nos termos do art. 225, § 4º, da Constituição Federal, inserida, assim, em área de especial proteção ambiental, competindo ao Poder Legislativo, dentro dos princípios constitucionais que regem o exercício do direito de propriedade, estabelecer normas, limitando ou proibindo o exercício de atividades que ameacem extinguir, em área legalmente protegida, as espécies raras da biota regional,
+
+sujeitando-se o infrator ao embargo das iniciativas irregulares, tais como a medida cautelar de apreensão do material e das máquinas usadas nessas atividades, com a obrigação de reposição e reconstituição, tanto quanto possível, da situação anterior e a imposição de multas (Lei nº 6.902/81, art . 9, d, e respectivo § 2º). 7. O benefício da assistência judiciária gratuita não tem por pressuposto o estado de miserabilidade da parte, mas sim a sua impossibilidade de arcar com as despesas processuais sem prejuízo do sustento próprio ou da família, condição esta a ser declarada, de próprio punho ou por intermédio de advogado legalmente constituído, assegurada a possibilidade de responsabilização em caso de falsidade. Não basta a declaração do interessado para que lhe seja assegurado o benefício da assistência judiciária gratuita, devendo ser perquirida, em cada caso concreto, por meio da documentação acostada e da qualificação da parte, a real condição financeira do Requerente . 8. A alegação de insuficiência de recursos é corroborada pelas documentações de protestos em seu nome. Diante de tais constatações, conclui-se não haver indícios de que o Apelante possua capacidade econômica de arcar com as despesas processuais sem prejuízo do seu próprio sustento e da sua família, observando-se, ademais, que antes do indeferimento do benefício não foi sequer oportunizada a apresentação de outros elementos comprobatórios da hipossuficiência financeira. 9 . Preconiza o CPC que o magistrado deve fixar o valor dos honorários observando os critérios previstos no art. 85, § 3º, considerando-se, assim, o valor da causa. O rol constante no art. 85, § 3º, é taxativo ao preconizar que o percentual de honorários advocatícios, deve ser aplicado de acordo com as faixas prescritas . Por sua vez, o § 6º do mesmo dispositivo estabelece que os limites e critérios previstos nos §§ 2º e 3º aplicam-se independentemente de qual seja o conteúdo da decisão, inclusive aos casos de improcedência ou de sentença sem resolução de mérito. 10. Apelo do IBAMA provido para reformar a sentença, reajustando os honorários advocatícios arbitrados. Honorários, fixados, nos percentuais mínimos de que trata as alíneas do § 3º do art . 85 do CPC, acrescidos de 2% (dois por cento) sobre o valor atualizado da causa, nos termos do § 11º do mesmo artigo da Lei processual, devendo sua cobrança ficar sob condição suspensiva de exigibilidade em razão do deferimento dos benefícios da gratuidade de justiça. 11. Apelação do autor provida parcialmente, apenas para deferir a justiça gratuíta e provimento integral à apelação do IBAMA.
+
+(TRF-1 - APELAÇÃO CIVEL: 00016671820174013603, Relator.:
+
+DESEMBARGADOR FEDERAL CARLOS AUGUSTO PIRES BRANDÃO,
+
+Data de Julgamento: 20/06/2024, QUINTA TURMA, Data de Publicação: PJe 20/06/2024 PAG PJe 20/06/2024 PAG)
+
+Neste contexto, a exigência da reposição florestal imposta pelo IBAMA está amparada na legislação e jurisprudência pátrias.
+
+Assim, a exigência imposta pelo IBAMA não é criação discricionária ou excesso de poder, mas mera aplicação vinculada de comando normativo.
+
+Note-se que o PRADA firmado no Termo com a SEDAM/RO contempla ações de recomposição ambiental dentro dos limites estaduais e vincula-se ao Cadastro Ambiental Rural – CAR. Todavia, não se comprovou nos autos que o referido plano tenha abrangido ou substituído as obrigações de reposição florestal previstas na legislação federal específica. Ao contrário, a exigência permanece, até que haja comprovação técnica e jurídica de sua equivalência — o que não foi apresentado.
+
+O embargo, como medida cautelar de proteção ambiental, não se confunde com sanção punitiva, mas sim com mecanismo de defesa ambiental baseado no princípio da precaução (art. 225 da Constituição Federal e art. 72, § 4º da Lei nº 9.605/1998). Sua revogação está condicionada à demonstração efetiva da regularidade ambiental da área, o que envolve o cumprimento de todas as obrigações impostas pelo IBAMA, inclusive a reposição florestal.
+
+Além disso, a impetrante afirma não ter sido responsável pela degradação ocorrida em 2004. Entretanto, como pacificado pela jurisprudência do Superior Tribunal de Justiça, a responsabilidade ambiental por dano ao meio ambiente é de natureza objetiva e propter rem: recai sobre o atual proprietário ou possuidor da área, ainda que não tenha sido o autor direto do ilícito.
+
+O simples fato de adquirir imóvel com passivo ambiental implica a obrigação de promovê-lo à regularidade, assumindo os encargos de recuperação. Trata-se de efeito jurídico do domínio ambientalmente comprometido.
+
+AMBIENTAL. PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DANO
+
+AMBIENTAL . DESMATAMENTO. RESPONSABILIDADE OBJETIVA E
+
+PROPTER REM. INDEFERIMENTO DA INVERSÃO DO ÔNUS DA PROVA.
+
+AUSÊNCIA DE IMPUGNAÇÃO . PRECLUSÃO. AUSÊNCIA DE
+
+IDENTIFICAÇÃO DO RESPONSÁVEL PELO DO DANO OU DA
+
+PROPRIEDADE DA ÁREA DEGRADADA. DESMONTRATIVO CAR.
+
+INFORMAÇÕES INSUFICIENTES . PEDIDO JULGADO IMPROCEDENTE.
+
+RECURSOS E REMESSA, TIDA POR INTERPOSTA, NÃO PROVIDOS.
+
+HONORÁRIOS ADVOCATÍCIOS RECURSAIS INCABÍVEIS. 1 . A questão controvertida diz respeito à existência de responsabilidade da parte ré em demanda na qual se busca a reparação de dano ao meio ambiente, decorrente de desmatamento ilegal, bem como à recuperação da área degradada, com base nas informações presentes no Cadastro Ambiental Rural (CAR), além do reconhecimento do nexo de causalidade necessário à responsabilização pretendida. 2. É pertinente ressaltar que o pedido de inversão do ônus da prova foi indeferida por decisão, não tendo a parte autora apelante interposto o recurso pertinente, estando a questão, portanto, preclusa. 3 . A responsabilidade por dano ambiental tem fundamento no art. 225, § 3.º, da CF/88, segundo o qual "as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados". 4 . O Superior Tribunal de Justiça, conferindo exegese à Lei da Política Nacional do Meio Ambiente, com os olhos voltados para a responsabilidade pelos atos que desrespeitam as normas ambientais, consignou que esta possui natureza objetiva, ou seja,
+
+independe da existência de culpa (Lei 6.938/81, art. 14, § 1.º), mormente quando comprovado o nexo causal entre a conduta e o dano . 5. Acerca da responsabilidade para a reparação de danos causados ao meio ambiente, a Corte Federativa editou a Súmula 623, dispondo que "[a]s obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor" (Primeira Seção, DJ 17/12/2018). 6. Na concreta situação dos autos, em que pese a inconteste existência do dano, não ficou demonstrada a responsabilidade ou materialidade da conduta imputada à parte ré, tampouco a sua propriedade ou posse sobre o imóvel em questão . 7. O demonstrativo do CAR juntado aos autos não identifica de maneira inequívoca a posse ou propriedade do demandado sobre a área degradada, sendo que da tela sistêmica também juntada não permite inferir ou realizar qualquer congruência com o referido demonstrativo. Ademais, o cadastro e o envio da documentação é feito exclusivamente por via eletrônica, não havendo previsão de mecanismos para se assegurar a real identidade das pessoas indicadas no CAR, tal como certificação digital ou comparecimento presencial para fins de validação da documentação. 8 . Remessa necessária, tida por interposta, e apelações não providas. 9. Incabível a majoração dos honorários de que trata o art. 85, § 11, do CPC/2015, visto que os honorários recursais não têm autonomia e existência independente da sucumbência fixada na origem e representam um acréscimo ao ônus estabelecido previamente, motivo por que na hipótese de descabimento ou de ausência de fixação anterior, inclusive em desfavor da parte recorrente, não há falar-se em tal verba . Precedentes do STJ.
+
+(TRF-1 - (AC): 10003417920174013902, Relator.: DESEMBARGADOR FEDERAL JOAO CARLOS MAYER SOARES, Data de Julgamento:
+
+07/01/2025, SEXTA TURMA, Data de Publicação: PJe 07/01/2025 PAG PJe 07/01/2025 PAG)
+
+Por todo o exposto, não merece prosperar o pleito autoral.
+
+III – Dispositivo
+
+Ante o exposto, Afasto, expressamente, as preliminares de decadência e de ilegitimidade passiva, reconhecendo a tempestividade da impetração e a legitimidade da autoridade apontada como coatora, e, no mérito, DENEGO A SEGURANÇA.
+
+Condeno a parte impetrante ao pagamento de custas processuais, se houver, sem honorários advocatícios, nos termos do art. 25 da Lei nº 12.016/2009.
+
+Interposta a apelação, intime-se a parte contrária para apresentar contrarrazões. Após, remeta-se ao Tribunal. Não interposto recurso, certifique-se o trânsito em julgado.
+
+Intimem-se.
+
+Pedro Lucas Leite Lôbo Siebra
+
+Juiz Federal Substituto em auxílio à 5ª Vara da SJRO
+
+Assinado eletronicamente por: PEDRO LUCAS LEITE LOBO SIEBRA - 03/04/2025

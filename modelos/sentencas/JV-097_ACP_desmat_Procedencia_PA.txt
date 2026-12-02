@@ -1,0 +1,124 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-097
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000125-41.2019.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR)
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1000125-41.2019.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA), INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE
+
+CURADOR: WANDERSON BRENO RIBEIRO DA SILVA
+
+REU: VALDIRENE MOURA DE ARAUJO
+
+Advogado do(a) REU: WANDERSON BRENO RIBEIRO DA SILVA - PA28238
+
+SENTENÇA
+
+Tipo A - Resolução CJF 535/2006
+
+I – RELATÓRIO
+
+Cuida-se de Ação Civil Pública ajuizada pelo Ministério Público Federal, com adesão do Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, em face de Valdirene Moura de Araújo, visando à responsabilização por danos ambientais decorrentes da supressão irregular de vegetação nativa localizada no Município de São Félix do Xingu/PA, área inserida na Amazônia Legal, sem autorização do órgão ambiental competente.
+
+Segundo os autos, foi identificado o desmatamento de 78,39 hectares de floresta nativa no ano de 2017, vinculado a imóvel cadastrado em nome da ré, conforme cruzamento de dados georreferenciados (PRODES, CAR, SIGEF, SNCI, INCRA e Programa Terra Legal). A vegetação suprimida integra o bioma amazônico, cuja proteção é imposta pela Constituição da República (art. 225, §4º).
+
+O Ministério Público Federal apresentou petição inicial, posteriormente emendada (ID 84470599), após despacho de emenda (ID 62056597). Diante da frustração das tentativas de citação pessoal, requereu-se a citação por edital (ID 1372667248), a qual foi deferida por despacho (ID 1605718858). Nomeado curador especial (ID 1972879679), este apresentou contestação por negativa geral (ID 2123228041).
+
+O ICMBio apresentou manifestações (IDs 79051064, 126972390, 1368661269, 1784979547,
+
+683350476), nas quais declarou desinteresse na atuação ativa. Determinado o retorno dos autos para conclusão (ID 315375885), vieram os autos para sentença.
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+1. Julgamento antecipado do mérito
+
+Estão presentes os pressupostos para julgamento com base no art. 355, I, do CPC. A matéria é de direito e os fatos estão suficientemente provados por meio documental, notadamente por laudos técnicos e imagens de satélite.
+
+2. Do dano ambiental
+
+A prova técnica constante dos autos, especialmente a análise geoespacial realizada pelo MPF com uso de ferramentas QGIS, SIGEO/MPF e dados públicos (PRODES/INPE), comprova o desmatamento de 78,39 hectares de floresta amazônica em área vinculada ao imóvel da ré.
+
+A vegetação nativa da Amazônia Legal é considerada patrimônio nacional (CF, art. 225, §4º), sujeita à proteção jurídica reforçada. A ausência de autorização para supressão da vegetação caracteriza a ilicitude do ato.
+
+3. Da responsabilidade objetiva e propter rem
+
+A responsabilidade civil por dano ambiental é objetiva (Lei nº 6.938/81, art. 14, §1º), adotando-se a teoria do risco integral. Sendo o dano decorrente da condição de proprietária do imóvel, aplica-se a responsabilidade propter rem, conforme entendimento pacificado pelo STJ (Súmula 623) e TRF1.
+
+Ainda que a defesa apresentada tenha sido genérica (ID 2123228041), a responsabilidade ambiental não exige demonstração de culpa. A ausência de impugnação técnica permite a valoração da prova unilateral, conforme entendimento jurisprudencial consolidado.
+
+4. Da reparação do dano
+
+4.1. Obrigação de fazer – recuperação ambiental
+
+Nos termos do art. 41 da Lei nº 12.651/2012, impõe-se à ré a obrigação de elaborar e executar, às suas expensas, Projeto de Recuperação de Área Degradada (PRAD), sujeito à aprovação do órgão competente.
+
+4.2. Indenização por danos materiais
+
+Adota-se como parâmetro a Nota Técnica do IBAMA (02001.000483/2016-33), que fixa em R$ 10.742,00 o custo médio por hectare desmatado.
+
+Cálculo: R$ 10.742,00 x 78,39 ha = R$ 841.862,38
+
+Este valor representa o custo estimado de recomposição da área degradada, segundo critério técnico reiteradamente aceito pelos tribunais.
+
+4.3. Danos morais coletivos
+
+A jurisprudência reconhece que o dano ambiental acarreta também lesão à esfera extrapatrimonial da coletividade (dignidade ecológica). Fixo a indenização em 5% do valor dos danos materiais: R$ 42.093,12, valor que se mostra proporcional e compatível com precedentes do TRF1 (TRF-1 - (AC): 10000823720194013604, Relator.: DESEMBARGADOR FEDERAL ALEXANDRE LARANJEIRA, Data de Julgamento: 01/04/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 01/04/2024 PAG PJe 01/04/2024 PAG).
+
+5. Ponderação de princípios
+
+Conforme exige a Constituição (art. 225), o direito ao meio ambiente ecologicamente equilibrado deve prevalecer diante da utilização econômica da propriedade, quando esta comprometer o bem coletivo, justificando a restrição ao exercício do domínio e outras medidas coercitivas aqui impostas. A sentença equilibra, portanto, o princípio da função socioambiental da propriedade com o princípio da reparação integral.
+
+III – DISPOSITIVO
+
+Diante do exposto, com fundamento no art. 487, I, do CPC, JULGO PROCEDENTE o pedido inicial para:
+
+Condenar a ré ao pagamento de indenização por danos materiais no valor de R$ 841.862,38, a ser atualizado monetariamente conforme o Manual de Cálculos da Justiça Federal da 1ª Região, desde o evento danoso (2017), com juros de mora a partir da citação, valores a serem depositados no fundo previsto no art. 13 da Lei nº 7.347/85;
+
+Condenar a ré ao pagamento de indenização por danos morais coletivos no valor de R$ 42.093,12, com correção monetária nos termos do mesmo Manual de Cálculos, a partir da data desta sentença (Súmula 362/STJ), e juros de mora desde o evento danoso, também com depósito no fundo legal;
+
+Determinar à ré a apresentação, em até 1 (um) ano, de Projeto de Recuperação de Área Degradada (PRAD), a ser aprovado pelo órgão ambiental e executado às suas custas;
+
+Determinar que os réus apresentem laudo ambiental ao IBAMA a cada 06 (seis) meses , para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+Autorizar a averbação da condenação na matrícula do imóvel, se existente, bem como a suspensão do Cadastro Ambiental Rural (CAR) até a completa recuperação da área;
+
+Autorizar os órgãos ambientais à remoção e destruição de bens que impeçam a regeneração da floresta suprimida;
+
+Manter o embargo da área degradada, proibindo qualquer atividade produtiva até a efetiva regeneração da vegetação nativa;
+
+Fixar multa diária de R$ 10.000,00 em caso de descumprimento, revertida ao fundo público ambiental competente.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Redenção/PA, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 02/04/2025

@@ -1,0 +1,128 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-111
+Ação civil pública · Licenciamento · Procedência
+Processo: 1000331-61.2018.4.01.3300
+Juízo: 3ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 25/04/2025
+Resultado: Procedência
+Temas: Licenciamento; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prescrição na esfera cível
+Pontos enfrentados: Recuperação da área e PRAD; Prescrição
+Municípios citados: Salinópolis, Jaguaripe
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+3ª Vara Federal Cível da SJBA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000331-61.2018.4.01.3300
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:MARCELO DE OLIVEIRA GUIMARAES
+
+REPRESENTANTES POLO PASSIVO: BRUNA CURY RIBEIRO GATTO - BA47713 e ADRIANO ALMEIDA FONSECA - BA13868
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL (MPF) contra MARCELO DE OLIVEIRA GUIMARÃES, objetivando a reparação de danos ambientais na Ilha de Saraíba, Jaguaripe/BA, decorrentes de construções irregulares realizadas sem licença ambiental, incluindo muro de alvenaria e outras estruturas. O MPF pleiteia a retirada das construções, apresentação de PRAD e indenização por danos ambientais.
+
+Em contestação (id. 5208524), o réu alega prescrição e defende que as intervenções visaram a preservação ambiental, sustentando que a retirada do muro causaria mais danos que sua manutenção.
+
+O MPF sustenta que o laudo apresentado pelo réu não tem respaldo técnico adequado e que a manutenção do muro contraria o princípio do in dubio pro natura. O MPF reitera a necessidade da retirada do muro para permitir a recuperação ambiental e garantir a integridade ecológica da área, conforme exigido pelos órgãos ambientais competentes.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+II. 1) PREJUDICIAL DE MÉRITO - PRESCRIÇÃO
+
+O réu alega a prescrição da pretensão do MPF, fundamentando-se no prazo decenal previsto no Código Civil, sob o argumento de que os danos ambientais teriam ocorrido em 2004 e a ação foi ajuizada apenas em 2017. Entretanto, é entendimento consolidado que a reparação civil de dano ambiental é imprescritível, dada a natureza difusa e o interesse público envolvido na proteção do meio ambiente. Nesse sentido:
+
+AMBIENTAL. AÇÃO CIVIL PÚBLICA. PRELIMINARES AFASTADAS.
+
+LICENÇA AMBIENTAL EMITIDA POR ÓRGÃO ESTADUAL . LIMITES
+
+TERRITORIAIS DO MUNICÍPIO DE SALINÓPOLIS. ÓRGÃO COMPETENTE.
+
+LICENÇA VÁLIDA. Lei nº 6 .938/8. resolução CONAMA nº 237/97. ÁREA DE PRESERVAÇÃO PERMANENTE. ÁREA ANTROPIZADA . POSSIBILIDADE
+
+DE REGULARIZAÇÃO. AUSÊNCIA DE DEMONSTRAÇÃO E
+
+ESPECIFICAÇÃO DE DANO PRODUZIDO. DESPROPORCIONALIDADE.
+
+SENTENÇA MANTIDA . APELAÇÕES DO IBAMA E DO MINISTÉRIO
+
+PÚBLICO DESPROVIDAS. 1. Tratam-se de apelações em face de sentença proferida em ação civil pública ajuizada pelo Ministério Público Federal, em litisconsórcio ativo com o IBAMA, que julgou improcedentes os pedidos formulados, ressaltando a competência do órgão estadual e municipal para realizar o licenciamento ambiental do empreendimento, reservando a competência federal apenas em caráter supletivo. 2 . Preliminar de ilegitimidade passiva dos réus que deve ser rejeitada, posto que o auto de infração é datado da mesma época em que eles ainda eram os proprietários.
+
+Assim, os proprietários seriam responsáveis por eventual obrigação de recuperar a área degradada. Quanto à alegação de prescrição, também não merece subsistir, já que não há previsão legal para a prescrição em matéria ambiental. Com efeito, a obrigação de recuperação ambiental é imprescritível, pois são relações de caráter continuado, em que o dano ambiental se renova dia a dia . 3. A ampliação concretizada pelos réus encontrava-se regular, diante da existência de licença de instalação expedida pela Secretaria Estadual de Meio Ambiente do Estado do Pará, sendo esse o órgão competente para a finalidade, dispondo também de alvará emitido pela Prefeitura de Salinópolis, autorizando as obras de ampliação em debate. Lei nº 6.938/81 e Resolução CONAMA nº 237/97 . No caso concreto, as obras objeto de análise se circunscreviam aos limites territoriais do Município de Salinópolis, não ultrapassando o impacto o território do Estado do Pará. Assim, configura-se a competência do Estado do Pará para emitir licença para o empreendimento. 4. Conforme se observa dos documentos juntados aos autos, apesar de estar encravada em área de preservação ambiental, trata-se de área antropizada . 5. Resta indispensável ao acatamento do pleito indenizatório a especificação e demonstração do dano produzido, o que não ocorreu no caso em análise.
+
+Embora haja uma modificação dessa paisagem, não é possível especificar o valor do dano. Também não há a especificação da ocorrência de danos à fauna e à flora locais, não havendo que se impingir aos réus, portanto, a obrigação de pagar quantia a esse título . 6. Julgo improcedente o pedido, nego provimento às apelações do Ministério Público e do IBAMA (TRF-1 - ACP: 00125423920114013900, Relator.: DESEMBARGADOR FEDERAL SOUZA PRUDENTE, Data de Julgamento: 20/05/2022, 5ª Turma, Data de Publicação: PJe 20/05/2022 PAG PJe 20/05/2022).
+
+Assim, afasto a questão prejudicial levantada e passo a analisar o mérito.
+
+II.2) MÉRITO
+
+O art. 225, § 3º da Constituição Federal, em conjunto com o art. 14, § 1º da Lei n. 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+Essa tutela constitucional, que impõe ao Poder Público e a toda coletividade o dever de defender e preservar, para as presentes e futuras gerações, o meio ambiente ecologicamente equilibrado, essencial à sadia qualidade de vida, como direito difuso e fundamental, feito bem de uso comum do povo ( CF, art. 225, caput), já instrumentaliza, em seus comandos normativos, o princípio da precaução (quando houver dúvida sobre o potencial deletério de uma determinada ação sobre o ambiente, toma-se a decisão mais conservadora, evitando-se a ação) e a consequente prevenção (pois uma vez que se possa prever que uma certa atividade possa ser danosa, ela deve ser evitada) ( CF, art. 225, § 1º, IV)" (TRF-1 - AI: 00058259520164010000, Relator.: DESEMBARGADOR FEDERAL JIRAIR ARAM MEGUERIAN, Data de Julgamento: 17/12/2018, SEXTA TURMA, Data de Publicação: 01/02/2019)
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado de sua Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10.
+
+Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária p a r c i a l m e n t e p r o v i d a ( R E O 0 0 0 0 8 7 5 - 8 5 . 2 0 1 8 . 4 . 0 1 . 3 9 0 8 , DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL
+
+KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+No caso, os autos tratam de Ação Civil Pública ajuizada pelo Ministério Público Federal (MPF) contra Marcelo de Oliveira Guimarães, visando à reparação de danos ambientais decorrentes de intervenções irregulares realizadas na Ilha de Saraíba, município de Jaguaripe/BA. As obras foram realizadas sem a devida licença ambiental e incluem muro de alvenaria, edificações térreas, piscina, ciclovia, lago artificial, campo de futebol e píer.
+
+Além disso, o réu sustenta que as construções realizadas visam à preservação da área e que a retirada do muro poderia comprometer o ecossistema local, apresentando laudo técnico que defende a permanência do muro. Todavia, o laudo foi contestado pelo MPF, pois foi elaborado por profissional que não possui qualificação específica na área de ecossistemas costeiros.
+
+Consta nos autos o Relatório de Fiscalização Ambiental – RFA nº 0994/2023-52983, elaborado por técnicos do INEMA, em cumprimento à requisição judicial para verificação in loco da situação ambiental da referida ilha e análise do PRAD (Plano de Recuperação de Área Degradada) apresentado pelo réu. Tal inspeção realizada pelo INEMA na Ilha de Saraíba revelou que o muro de alvenaria, construído ao redor da ilha, constitui fator de degradação ambiental, impedindo o fluxo ecológico natural e o desenvolvimento da vegetação nativa, especialmente o manguezal. O laudo técnico concluiu que o muro serve apenas para proteger as edificações erguidas no local e não para a preservação ambiental, sendo imprescindível a sua retirada para a restauração do ecossistema.
+
+A inspeção ocorreu em 26 de janeiro de 2023, das 08h às 15h, tendo sido constatadas diversas alterações ambientais, com destaque para a construção de um muro de alvenaria em quase todo o perímetro da ilha, o que configura, conforme relatório, barreira ao fluxo ecológico natural e impedimento à regeneração da vegetação nativa, a exemplo do manguezal. Apurou-se que a vegetação da ilha encontra-se descaracterizada, com predominância de espécies exóticas, como coqueiros, grama esmeralda, pinheiros, e amendoeiras, sendo estas incompatíveis com a vegetação insular nativa. Também foram identificadas áreas com vegetação preservada de manguezal, principalmente fora do perímetro murado.
+
+Em análise técnica ao PRAD apresentado pelo réu, o relatório indicou que o plano não é aceitável para fins de regularização da intervenção e ocupação da ilha, pois contém incongruências e omissões. Dentre os pontos críticos identificados, destacam-se: a não indicação da área total a ser recuperada e das poligonais correspondentes; a proposta de manutenção do muro, apontado como principal fator de degradação; a ausência de especificação das espécies exóticas a serem erradicadas; e a proposição de medidas inadequadas, como a prevenção de incêndios e de acesso de animais domésticos, tidas como desnecessárias diante das características do ecossistema insular isolado. Outros aspectos considerados deficientes no PRAD foram a falta de detalhamento do uso de inseticidas e fungicidas biodinâmicos e a ausência de apresentação de indicadores e variáveis para o monitoramento da recuperação ambiental.
+
+Ao final, a equipe técnica do INEMA concluiu que o PRAD apresentado pelo réu não atende às exigências técnicas e legais, sendo necessária sua readequação com base nas diretrizes indicadas na notificação nº 2023-005525/TEC/NOT-1278, que foram elencadas no relatório.
+
+G
+
+G
+
+II - DISPOSITIVO
+
+Diante do exposto, com fulcro no inciso I do art. 487 do CPC, julgo procedente o pedido formulado na petição inicial para DETERMINAR:
+
+A retirada integral do muro de alvenaria da Ilha de Saraíba e a demolição das demais construções irregulares indicadas no Relatório de Fiscalização Ambiental – RFA nº 0994/2023-52983 no prazo de 30 dias, sob pena de multa diária no valor de R$ 1.000,00 (mil reais).
+
+A apresentação de PRAD perante o INEMA conforme orientações na notificação nº 2023- 005525/TEC/NOT-1278, no prazo de 30 dias, sob pena de multa diária no valor de R$ 1.000,00 (mil reais).
+
+Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel. Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada eletronicamente.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 25/04/2025

@@ -1,0 +1,106 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-082
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1000024-94.2020.4.01.3605
+Juízo: não identificado (Barra do Garças/MT)
+Tipo: Sentença · Data: não identificada
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Nulidade do auto de infração; Tutela de urgência na sentença; Responsabilidade objetiva e risco integral
+Municípios citados: Ribeirão Cascalheira
+Texto integral como publicado no PJe. Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+1 Relatório
+
+Ronan José de Souza ajuizou ação anulatória de multa ambiental em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, aduzindo ter sido autuado em 25/10/2011, por suposta queima irregular de 42,47 hectares de área agropastoril, localizada na Fazenda Mata Azul, zona rural do município de Ribeirão Cascalheira/MT, conforme o Auto de Infração nº 642698-D, lavrado pelo IBAMA, com fundamento em relatório de fiscalização produzido na ocasião. A multa inicialmente aplicada foi de R$ 42.470,00, posteriormente atualizada para R$ 80.196,10 e inscrita em dívida ativa.
+
+O autor sustenta, contudo, que não foi responsável pelo incêndio, atribuindo sua origem a causas naturais (raios durante tempestade). Argumenta que o processo administrativo padece de nulidades, notadamente o indeferimento da produção de prova testemunhal e a intimação por edital para apresentação de alegações finais, mesmo havendo endereço certo.
+
+Alega ainda a ocorrência de prescrição intercorrente administrativa superior a cinco anos, com fundamento na Lei nº 9.873/1999 e no Decreto nº 6.514/2008. Requereu, inicialmente, a concessão de justiça gratuita, tutela de urgência para suspensão da exigibilidade do crédito ambiental, suspensão da execução fiscal correlata e o levantamento de eventuais restrições cadastrais, bem como a anulação do auto de infração e da correspondente certidão da dívida ativa, além da condenação do IBAMA ao pagamento de indenização por danos morais no valor de R$ 20.000,00. Subsidiariamente, requereu a redução da penalidade imposta (id. 263599863) Foi proferida decisão interlocutória em 26/06/2020, deferindo parcialmente a tutela de urgência pleiteada, para suspender os efeitos do Auto de Infração nº 642698-D e da Execução Fiscal nº 1000024-94.2020.4.01.3605, determinando a juntada da decisão à execução fiscal e a citação do IBAMA para apresentação de contestação (id. 264214859)
+
+O IBAMA apresentou contestação em 02/07/2020, sustentando, preliminarmente, a ausência de comprovação da hipossuficiência econômica do autor, impugnando o pedido de justiça gratuita (id. 269428882)
+
+No mérito, defendeu a regularidade da autuação, instruída com relatório de fiscalização e fotografias da área queimada, bem como a legalidade do processo administrativo, com tramitação regular e sem paralisação superior a três anos. Afirmou a validade do auto de infração, a inexistência de prescrição e a impossibilidade de gradação da multa, por se tratar de valor fixo previsto em norma regulamentar. Requereu a improcedência dos pedidos iniciais. Na mesma peça, o IBAMA formulou reconvenção com fundamento no art. 343 do CPC e nos arts. 5º, IV, e 1º, I, da Lei nº 7.347/85, pleiteando o reconhecimento da responsabilidade objetiva do autor pelos danos ambientais causados e a consequente condenação à obrigação de fazer consistente na recuperação da área degradada. Fundamentou sua pretensão reconvencional na Constituição Federal (art. 225), na Lei nº 6.938/81 (arts. 2º e 4º), na Lei nº 7.347/85 (art. 21), e no Código de Defesa do Consumidor (art. 84), invocando a teoria do risco criado como base da responsabilidade ambiental. Em decisão proferida em 01/10/2020, rejeitou-se o juízo de retratação em agravo de instrumento interposto pelo IBAMA contra a decisão que concedeu a tutela de urgência, mantendo a suspensão dos efeitos do auto de infração e da execução fiscal. Indeferiu-se o pedido de tutela de urgência na reconvenção por ausência de elementos mínimos que justificassem o embargo da atividade, a indisponibilidade de bens ou a suspensão de incentivos fiscais. Por outro lado, deferiu-se o pedido de inversão do ônus da prova em favor do IBAMA, atribuindo ao autor o dever de demonstrar que não causou o dano ambiental ou que promoveu sua recuperação. Determinou-se, ainda, a intimação do autor para apresentar impugnação à contestação, resposta à reconvenção, manifestação sobre interesse na produção de provas e comprovação de hipossuficiência econômica, se ainda pretendesse o benefício da gratuidade da justiça (id. 302467361) Em 11/12/2020, o autor apresentou impugnação à contestação e contestação à reconvenção. Reiterou os argumentos de prescrição intercorrente administrativa e de nulidade do processo por cerceamento de defesa. Juntou comprovante de pagamento de custas e manifestou desistência do pedido de justiça gratuita. Sustentou, ainda, a inadmissibilidade da reconvenção, por ausência de conexão entre os pedidos principal e reconvencional, e a necessidade de demonstração de dolo ou culpa para a imposição de sanção administrativa. No mérito, afirmou a ausência de nexo causal entre sua conduta e o incêndio, apontando como causa provável a incidência de raios. Destacou que se trata de pequeno produtor rural, com área consolidada antes de 22/07/2008, em região agropastoril e sem vegetação nativa protegida. Requereu a extinção da reconvenção sem resolução do mérito e, alternativamente, sua improcedência. Indicou testemunhas e requereu a produção de provas documentais e testemunhal (id. 398559379) Por petição protocolada em 14/12/2021, o autor apresentou manifestação sobre a produção de provas, reiterando o interesse na produção de prova testemunhal e documental. Justificou a necessidade da prova oral para demonstrar a origem natural do incêndio (raios), a ausência de nexo causal entre sua conduta e o dano ambiental, bem como a regeneração espontânea da área. Ratificou o pedido de deferimento das provas e a possibilidade de indicação posterior de outros elementos probatórios, se necessário (id. 859453084) Foram apresentadas alegações finais pelas partes. O autor, em petição de 28/06/2024, reafirmou a prescrição intercorrente, apontando inércia da Administração entre 01/11/2011 e 07/12/2016, e a nulidade do processo administrativo por cerceamento de defesa, com indeferimento de prova testemunhal e intimação por edital. Destacou a ausência de análise das circunstâncias pessoais na aplicação da penalidade, como escolaridade, patrimônio e ausência de resistência à fiscalização. Alegou que a prova testemunhal produzida confirmou a origem natural do fogo e a regeneração rápida da pastagem atingida. Pleiteou a nulidade do auto de infração, a extinção do crédito e a condenação do IBAMA por danos morais. Subsidiariamente, requereu a redução da multa e a improcedência da reconvenção (id. 2134896542) O IBAMA, por sua vez, apresentou alegações finais em 17/09/2024, defendendo a validade do auto de infração e do processo administrativo, a inexistência de nulidades e a regularidade da notificação por edital, conforme as normas vigentes à época. Sustentou que a responsabilidade ambiental é objetiva e que a presunção de legalidade do ato administrativo não foi elidida. Requereu a improcedência integral dos pedidos da petição inicial e a condenação do autor ao pagamento de custas e honorários advocatícios (id. 9 2148233475). É o relatório.
+
+II – Fundamentação
+
+1. Preliminares processuais
+
+1.1. Da Justiça Gratuita
+
+A controvérsia relativa à concessão da gratuidade da justiça resta prejudicada, diante da desistência expressa da parte autora em sua petição de impugnação à contestação e contestação à reconvenção (ID 263604910), ocasião em que juntou comprovante de recolhimento das custas processuais devidas.
+
+Dessa forma, verifica-se a renúncia voluntária ao benefício anteriormente concedido, razão pela qual não há controvérsia remanescente a ser apreciada quanto ao ponto.
+
+2. Mérito da ação principal
+
+2.1. Da alegada prescrição intercorrente administrativa Quanto à questão de fundo do processo, a primeira controvérsia diz respeito à alegada prescrição intercorrente administrativa, prevista no art. 1º, §1º, da Lei nº 9.873/1999, segundo o qual:
+
+“§ 1º § 1o  Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso.”
+
+Nos autos, a parte autora sustenta que o processo administrativo permaneceu paralisado por mais de cinco anos entre 01/11/2011 e 07/12/2016, o que atrairia a prescrição intercorrente do direito da Administração Pública de impor a penalidade. Contudo, tal assertiva não resiste à análise objetiva dos autos administrativos, notadamente o processo nº 02567.000836/2011-95.
+
+Conforme se extrai do documento de ID 263562946, consta nos autos manifestação da Gerência Executiva (GEREX), datada de 30/05/2014, com conteúdo inequivocamente instrutório. A citada manifestação (nº 419/BCG/GEREX) analisa a defesa do autuado e, em seguida, determina a intimação para alegações finais – ato sequencial essencial à conclusão do processo sancionador.
+
+Dessa forma, não se pode afirmar que houve inércia da Administração. A interpretação conforme à jurisprudência consolidada do TRF1 reforça a regularidade da tramitação administrativa:
+
+"Atos voltados à instrução do processo administrativo não caracterizam inércia da administração, devendo ser considerados aptos à interrupção do prazo trienal da prescrição intercorrente" (AC 1003018-33.2022.4.01.3603, Rel. Des. Federal ANA CAROLINA ALVES ARAUJO ROMAN, TRF1 - 12ª Turma, PJe, j. 11/12/2024).
+
+É forçoso concluir, portanto, que o prazo trienal para a configuração da prescrição intercorrente não se consumou.
+
+A alegação do autor, nesse ponto, deve ser rejeitada.
+
+2.2 Da nulidade do processo administrativo por cerceamento de defesa O ponto central da controvérsia diz respeito à regularidade procedimental do processo administrativo ambiental que culminou na lavratura e manutenção do Auto de Infração nº 642698-D.
+
+Do exame detido dos autos administrativos (ID 263562946), verifica-se que, ao apresentar sua defesa prévia, o autor expressamente requereu a produção de prova testemunhal, conforme admitido de forma inequívoca à p. 57 do id. mencionado, na ocasião da manifestação instrutória nº 419/BCG/GEREX. Essa solicitação foi ignorada pela autoridade administrativa, que deixou de decidir expressamente sobre o requerimento. Após a manifestação defensiva, a autoridade instrutora elaborou a já citada manifestação nº 419/BCG/GEREX, em 30/05/2014, na qual, sem decisão formal ou fundamentação, determinou diretamente a intimação do autuado para apresentação de alegações finais. Todavia, essa intimação foi realizada por edital, não obstante constasse dos autos endereço completo e atual do autuado.
+
+Pois bem.
+
+O Decreto nº 6.514/2008, de acordo com a redação à época da autuação e da instrução do feito, previa em seu art. 122, parágrafo único (redação anterior ao Decreto nº 9.760/2019), a possibilidade de intimação por edital, para fins de alegações finais.
+
+A compreensão do STJ, por sua vez, a esse respeito, é no sentido de que, mesmo na redação anterior do Decreto 6.514/2008, mostra-se possível declaração judicial de nulidade processual decorrente da intimação editalícia para apresentação de alegações finais, se comprovado prejuízo concreto à defesa do autuado.” (REsp n. 1.933.440/RS, Rel. Min. Paulo Sérgio Domingues, Primeira Turma, julgado em 16/4/2024, DJe de 10/5/2024.) E é exatamente essa a hipótese dos autos, pois, logo após a manifestação instrutória nº 419/BCG/GEREX, sobreveio, sem qualquer deliberação expressa da autoridade administrativa acerca do pedido de produção de prova testemunhal, a intimação por edital para apresentação de alegações finais. Tal circunstância não apenas inviabilizou a realização da prova requerida, mas também impediu que o autuado pudesse se insurgir formalmente contra a indeferimento tácito da prova, agravando o prejuízo à sua defesa. O prejuízo ao Demandante fica ainda mais claro quando em vista o fato de a decisão que apreciou o recurso apresentado na via administrativa (id. 263562946, p. 97 – Decisão nº 17/2017/SUPES-MT), ao julgar a mencionada defesa, ter fundamentado a condenação com base na responsabilidade objetiva, novamente ignorando tacitamente o pedido de produção de prova, em entendimento que colide com a orientação já sedimentada pelo Superior Tribunal de Justiça, para quem: “A aplicação de penalidades administrativas não obedece à lógica da responsabilidade objetiva da esfera cível (para reparação dos danos causados), mas deve obedecer à sistemática da teoria da culpabilidade.” (REsp 1.251.697/PR, Rel. Min. Mauro Campbell Marques, DJe 17/04/2012)
+
+Restando configurado o prejuízo concreto, impõe-se o reconhecimento da nulidade do processo administrativo, com a consequente desconstituição do auto de infração e dos efeitos dele decorrentes, inclusive inscrição em dívida ativa.
+
+2.3. Do pedido de indenização por danos morais O pedido de reparação por danos morais fundou-se na inscrição do nome do autor no CADIN e no protesto do CPF, supostamente com base em título indevido. Contudo, tal alegação não prospera.
+
+Embora o auto de infração tenha sido anulado nesta decisão, é certo que, à época da inscrição e protesto, existia título executivo extrajudicial formalmente válido, fundado em processo administrativo em curso, dotado de presunção de legalidade.
+
+Assim, não verifico ilicitude na conduta da Administração quanto à inscrição do nome do autor no CADIN e posterior protesto, já que, a rigor, no momento em que ultimados a Administração possuía legítima título extrajudicial.
+
+3. Da inadmissibilidade da reconvenção
+
+A reconvenção apresentada pelo IBAMA não reúne os requisitos processuais necessários à sua admissibilidade, razão pela qual não deve ser conhecida.
+
+Com efeito, embora os fatos que fundamentam a reconvenção guardem relação temporal e territorial com a demanda principal, a pretensão reconvencional formulada pelo ente autárquico possui natureza jurídica substancialmente diversa. O que se deduz na peça reconvencional é, em verdade, uma ação civil pública ambiental, fundada na responsabilidade civil objetiva por suposto dano ambiental, com fundamento na Lei nº 7.347/85 e na Lei nº 6.938/81. Assim, a reconvenção veiculada pelo IBAMA versa sobre matéria autônoma, que não se confunde com o mérito da ação anulatória, de índole eminentemente jurídico-administrativa. Trata-se, portanto, de pretensão que deveria ser proposta de maneira autônoma, em ação própria, respeitando o rito e os pressupostos previstos na legislação específica.
+
+Além disso, a reconvenção padece de incompatibilidade procedimental, pois a demanda principal segue o rito comum do Código de Processo Civil, enquanto a reconvenção tem por base o rito da Lei nº 7.347/85, regente das ações civis públicas, sendo inaplicável o art. 343 do CPC na hipótese de cumulação de pretensões fundadas em regimes processuais distintos e com finalidade jurisdicional incompatível. Nesse sentido a sedimentada jurisprudência do TRF 1: PROCESSO CIVIL. AGRAVO DE INSTRUMENTO. SENTENÇA PROFERIDA PELO JUÍZO A QUO. PERDA DO OBJETO. AGRAVO INTERNO. AÇÃO ANULATÓRIA DE MULTA AMBIENTAL. PEDIDO DE RECONVENÇÃO OPOSTA PELO IBAMA. INADMISSIBILIDADE. INCOMPATIBILIDADE PROCEDIMENTAL. RECURSO DESPROVIDO. AGRAVO INTERNO PREJUDICADO. 1. Trata-se de Agravo de Instrumento interposto pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA contra decisão que indeferiu o pedido de reconvenção pleiteado pelo instituto. 2. A reconvenção pleiteada tem natureza de ação civil pública que versa sobre matéria autônoma, não se confundindo com o mérito da demanda anulatória. Assim, permanece o questionamento acerca da legitimidade da autarquia ambiental para o oferecimento de reconvenção nos autos da ação ordinária principal, independentemente da prolação de sentença pelo juízo a quo. 3. Em análise à reconvenção interposta pelo IBAMA, observa-se que há incompatibilidade de ritos, tendo em vista que a ação principal é regida pelo procedimento comum previsto no Código de Processo Civil, já a reconvenção pelo procedimento previsto na Lei nº 7.347/85. 4. O IBAMA busca através da reconvenção, a inauguração de uma lide totalmente distinta, uma vez que o objeto da reconvenção é a comprovação de dano ambiental, que, para tanto, será exigida ampla dilação probatória, mostrando assim ausência de conexão com a ação principal. 5. Agravo de Instrumento desprovido. Agravo Interno prejudicado. AG 1029857-06.2023.4.01.0000, Rel. Des. Federal EDUARDO MARTINS, TRF1 - 5ª Turma, PJe, j. 23/03/2025.
+
+Importa ainda destacar que o objeto da reconvenção é a apuração e responsabilização por dano ambiental, o que exige a produção de prova técnica, testemunhal e pericial extensa — circunstância que desnatura a conexão com a demanda originária, cujo objeto é restrito à análise da validade de ato administrativo sancionador. Nessas condições, evidencia-se que o IBAMA busca inaugurar uma lide própria, dissociada da ação principal, o que não se coaduna com os limites e finalidades da reconvenção. Portanto, a ausência de conexão lógica e jurídica entre os pedidos — para além da mera coincidência fática —, aliada à diversidade de ritos e à pretensão de instaurar verdadeira demanda autônoma de responsabilidade civil ambiental, conduz à inadmissibilidade da reconvenção, devendo esta ser extinta sem resolução de mérito, nos termos do art. 485, inc. IV, do CPC.
+
+4 Dispositivo
+
+Ante o exposto, julgo parcialmente procedentes os pedidos formulados na ação anulatória proposta por Ronan José de Souza em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, para:
+
+a) declarar a nulidade do processo administrativo sancionador nº 02567.000836/2011-95;
+
+b) anular o Auto de Infração nº 642698-D e, por conseguinte, determinar a exclusão da inscrição correspondente da dívida ativa, bem como o cancelamento de eventuais restrições dele decorrentes, inclusive protesto e inscrição no CADIN;
+
+c) julgar improcedente o pedido de indenização por danos morais formulado na ação principal;
+
+d) não conhecer da reconvenção proposta pelo IBAMA, julgando-a extinta sem resolução de mérito, na forma do art. 485, inc. IV, do CPC.
+
+Considerando que o autor expressamente desistiu da gratuidade da justiça e comprovou o recolhimento das custas (ID 263604910), reputo superada a controvérsia acerca da justiça gratuita.
+
+Condeno o IBAMA ao pagamento de honorários advocatícios, nos importes mínimos previstos no art. 85, § 3º, CPC, incidentes sobre o valor da dívida relativa ao Auto de Infração nº 642698-D.
+
+P.R.I.
+
+Transitada em julgado, arquivem-se.
+
+Brasília/DF, data da movimentação
+
+Deivisson Manoel de Lima
+
+Juiz Federal Substituto em auxílio à 7ª VF/SJDF

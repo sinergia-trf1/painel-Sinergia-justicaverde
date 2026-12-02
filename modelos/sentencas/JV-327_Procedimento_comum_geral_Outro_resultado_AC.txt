@@ -1,0 +1,117 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-327
+Procedimento comum (anulatória e outras) · Outros temas · Outro resultado
+Processo: 1007001-69.2023.4.01.3000
+Juízo: 2ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Outro resultado
+Temas: Outros temas
+Pontos enfrentados: Tutela de urgência na sentença
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+2ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1007001-69.2023.4.01.3000
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: ELENORTE COMERCIO DE MATERIAIS ELETRICOS LTDA - EPP
+
+REPRESENTANTES POLO ATIVO: MARCELO FEITOSA ZAMORA - SP361773
+
+POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I- RELATÓRIO
+
+Trata-se de ação declaratória cumulada com pedido de tutela de urgência ajuizada por Elenorte Indústria e Comércio de Materiais Elétricos Ltda. em face da União Federal (Fazenda Nacional), com o objetivo de afastar a condição da autora como sujeito passivo do Imposto sobre a Propriedade Territorial Rural (ITR) em relação ao imóvel de NIRF 4.336.799-2, denominado “Seringal São João I”, e de cancelar os lançamentos tributários correspondentes.
+
+A autora afirma que o imóvel foi vendido à empresa AGE Construções e Comércio Ltda. por meio de distrato de compra e venda registrado em 24 de agosto de 2012, o que retiraria dela qualquer vínculo de titularidade sobre o bem. Contudo, mesmo após o distrato, o imóvel permaneceu cadastrado em seu nome no sistema CAFIR da Receita Federal, resultando em obrigações tributárias e acessórias indevidas. Sustenta que protocolou pedido administrativo de alteração cadastral junto à Receita Federal em março de 2023, mas que não houve qualquer análise ou resposta até o ajuizamento da demanda.
+
+Foi proferida decisão judicial deferindo parcialmente a tutela de urgência, determinando a suspensão da exigibilidade de obrigações relativas ao imóvel e impedindo a cobrança, protesto ou inscrição em dívida ativa em face da autora, mas sem determinar a alteração cadastral, em razão de ainda estar em curso o prazo de 360 dias previsto no artigo 24 da Lei nº 11.457/2007 para apreciação administrativa.
+
+Em contestação, a União alegou ausência de interesse processual, sustentando que a parte autora não demonstrou negativa administrativa nem constituição de crédito tributário. Informou que a autora, desde 2012, apresentou declarações de ITR relativas ao imóvel, configurando autodeclaração de titularidade, e que a matrícula n.º 283 utilizada como prova foi anulada por sentença da 3ª Vara da Seção Judiciária do Acre, em ação anterior ajuizada pela AGE Construções e Comércio Ltda., na qual se reconheceu que o imóvel em questão estaria sobreposto a terras da União situadas no Estado do Amazonas. Referida sentença ainda se encontra pendente de julgamento de apelação. A contestação também argumentou que a atividade fiscalizatória da Receita Federal está amparada pelo Código Tributário Nacional e pela Constituição, e que não houve lançamento ou exigência fiscal passível de suspensão.
+
+A União manifestou-se posteriormente informando que não possuía outras provas a produzir além das constantes dos autos.
+
+A autora apresentou réplica, reafirmando a existência do erro cadastral e defendendo que o risco de lançamento tributário justifica a tutela deferida. Argumentou que a sentença que anulou a matrícula do imóvel ainda não transitou em julgado e, portanto, não pode ser utilizada para afastar sua tese. Asseverou que a exigência de prévio indeferimento administrativo é inaplicável ao caso, não havendo impedimento à judicialização da controvérsia em razão do princípio da inafastabilidade da jurisdição. Por fim, requereu o julgamento de procedência da ação com base na documentação já juntada aos autos.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+A controvérsia gira em torno da legitimidade da exigência de obrigações tributárias relativas ao Imposto sobre a Propriedade Territorial Rural (ITR).
+
+Da preliminar de Inafastabilidade da Jurisdição e da Desnecessidade de Prévio Indeferimento Administrativo
+
+Nos termos do artigo 5º, inciso XXXV, da Constituição Federal, “a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito”. Trata-se do princípio da inafastabilidade da jurisdição, que assegura ao jurisdicionado o direito de submeter ao Poder Judiciário qualquer controvérsia jurídica, independentemente de esgotamento da via administrativa.
+
+Portanto, não há exigência legal ou jurisprudencial que condicione o ajuizamento de ação declaratória à existência de indeferimento formal do requerimento administrativo, bastando a demonstração de omissão estatal ou da existência de ameaça concreta a direito da parte autora — como se verifica no presente caso, diante da
+
+vinculação indevida da autora ao imóvel no sistema CAFIR e do risco de exigência fiscal indevida.
+
+Rejeita-se, assim, a preliminar de ausência de interesse processual.
+
+III - Mérito
+
+1. Do Instituto Jurídico – Sujeição Passiva do ITR e Obrigação Tributária
+
+Nos termos do artigo 121, inciso I, do Código Tributário Nacional (CTN), sujeito passivo da obrigação tributária principal é, em regra, a pessoa que tem relação pessoal e direta com o fato gerador, nos termos da legislação aplicável. Especificamente em relação ao ITR, o artigo 4º da Lei nº 9.393/1996 estabelece que o contribuinte é o “proprietário, o titular do domínio útil ou o possuidor a qualquer título do imóvel”.
+
+Assim, a sujeição passiva do ITR depende da verificação da titularidade de fato e de direito do imóvel rural no momento da ocorrência do fato gerador, não bastando a simples indicação do nome do contribuinte no cadastro da Receita Federal. Ressate-se que o registro imobiliário prevalece sobre os dados cadastrais administrativos, os quais não gozam de presunção absoluta de veracidade e podem conter erros ou desatualizações.
+
+A responsabilidade tributária independe, portanto, da mera presença do nome do contribuinte no sistema CAFIR, sendo necessário comprovar que, de fato, à época do fato gerador, a pessoa física ou jurídica detinha a titularidade, domínio útil ou posse do imóvel.
+
+2. Da Situação Concreta
+
+No caso em exame, os documentos juntados aos autos evidenciam de forma inequívoca que a autora não detinha, à época do ajuizamento da ação, vínculo de titularidade com o imóvel de NIRF nº 4.336.799-2.
+
+Consta da matrícula do imóvel (ID 1691749452) que, após sua aquisição em 13/12/2011, a autora desfez o negócio por meio de distrato formalmente celebrado e registrado em 24/08/2012, o que acarretou a reversão da titularidade do bem à empresa AGE CONSTRUÇÕES E COMÉRCIO LTDA. Tal fato jurídico está plenamente documentado e encontra respaldo no registro público, conferindo presunção de veracidade e oponibilidade erga omnes (art. 215 do Código Civil).
+
+Não obstante isso, o imóvel continuou vinculado ao nome da autora no sistema CAFIR, conforme demonstra a certidão de ID 1691749449, emitida em 14/02/2023. Essa incongruência entre a realidade registral e o cadastro administrativo deu ensejo a diversas obrigações tributárias e acessórias em desfavor da autora, caracterizando situação de ilegalidade.
+
+De forma diligente, a autora protocolou requerimento administrativo junto à Receita Federal (possivelmente autuado sob o nº 13031.143028/2023-10, conforme indicado no ID 1691749453), em 13/03/2023, pleiteando a regularização cadastral do imóvel. Tal requerimento, no entanto, permanecia sem qualquer análise até a data do
+
+ajuizamento da presente ação, circunstância confirmada inclusive por documento oficial da própria Receita (ID 1691742994), fato que a União não contestou de maneira eficaz.
+
+Ainda, consta dos autos que a Receita Federal, em 31/01/2023, intimou a parte autora para apresentação de documentos relativos à titularidade do imóvel (ID 1691749451), revelando que, até aquela data, a Administração não havia concluído qualquer procedimento definitivo de alteração cadastral ou reconhecimento da cessação da titularidade pela autora.
+
+Assim, embora não tenha havido constituição definitiva de crédito tributário, a permanência do nome da autora no sistema CAFIR representa ameaça concreta de futuras exigências fiscais, inclusive no que se refere à malha fiscal do ITR. Tal risco justifica não apenas o ajuizamento da presente ação declaratória, mas também a concessão da tutela de urgência, que foi corretamente deferida, ainda que de forma parcial.
+
+Quanto à alegação da União sobre a sentença que anulou a matrícula do imóvel em ação judicial distinta, ajuizada pela empresa AGE, trata-se de decisão ainda pendente de trânsito em julgado, não produzindo, portanto, efeitos erga omnes nem podendo ser invocada para infirmar a titularidade da autora no período compreendido entre o distrato e o presente processo. A própria União reconhece que a sentença está sob o crivo do duplo grau de jurisdição, e sua simples existência não afasta os efeitos jurídicos do registro imobiliário regularmente mantido.
+
+Por fim, deve-se ressaltar que a autora, ao ajuizar a presente ação, não pretende se furtar a obrigações legítimas, mas sim corrigir erro material de natureza administrativa, com o objetivo de afastar obrigações fiscais indevidas. A conduta da parte autora revela boa-fé objetiva e zelo pelo correto cumprimento das normas fiscais, não havendo qualquer indício de má-fé ou tentativa de evasão tributária.
+
+IV- DISPOSITIVO
+
+Diante do exposto, resolvo o mérito, com apoio no art. 487, I, do CPC para julgar procedente o pedido feito na inicial para:
+
+a) Declarar que a parte autora não é sujeito passivo do Imposto sobre a Propriedade Territorial Rural (ITR) relativo ao imóvel de NIRF nº 4.336.799-2, denominado “Seringal São João I”, a partir de 24/08/2012;
+
+b) Determinar o cancelamento de eventuais lançamentos tributários emitidos em nome da autora com base em referido imóvel, posteriores à mencionada data;
+
+Condeno a ré ao pagamento das custas processuais e honorários advocatícios, fixados em 10% sobre o valor da causa, conforme o disposto no art. 85, §2º, do CPC.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

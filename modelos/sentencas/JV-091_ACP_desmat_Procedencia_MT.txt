@@ -1,0 +1,252 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-091
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000099-73.2019.4.01.3604
+Juízo: Vara Federal Cível e Criminal da SSJ de Diamantino-MT (Diamantino/MT)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Responsabilidade objetiva e risco integral; Recuperação da área e PRAD; Obrigação propter rem; Inversão do ônus da prova; Dano moral coletivo; Cadastro Ambiental Rural (CAR)
+Municípios citados: Nova Maringá
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Diamantino-MT
+
+Vara Federal Cível e Criminal da SSJ de Diamantino-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1000099-73.2019.4.01.3604
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA), INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REU: ADELICIO ZAMBONI, JACOB LOURENCO TESSARI, SERLY DUMMER BUSS
+
+Advogado do(a) REU: MARIELLE DA SILVA FERNANDES - MT19863/O Advogados do(a) REU: ADRYELI APARECIDA DA COSTA MIRANDA - MT18771/O, SELNA BEATRIZ DA COSTA - MT11558/B
+
+Advogado do(a) REU: SERGIO DRESSLER BUSS - MT5431/A
+
+SENTENÇA
+
+Tipo A - Resolução CJF 535/2006
+
+I – Relatório
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal e pelo IBAMA contra Adelício Zamboni, Jacob Lourenço Tessari e Serly Dummer Buss, visando à reparação por suposto desmatamento ilegal de 680,02 hectares de floresta nativa no Município de Nova Maringá/MT, conforme identificado pelo sistema PRODES/INPE. A ação integra o Projeto Amazônia Protege (ID 46064961).
+
+Os três réus apresentaram contestações. Adelício Zamboni alegou que não houve desmate, mas apenas aceiro de 3,68 ha, e apontou erro técnico quanto à sua responsabilização (ID 955872159). Serly Dummer Buss sustentou que o desmate ocorreu sob autorização válida
+
+da SEMA/MT e que mantém reserva legal superior a 80% (ID 1204548265). Jacob Lourenço Tessari afirmou que a área de sua fazenda foi convertida em 2003, anterior à lei de 2012, e contestou a delimitação feita pelo PRODES, apontando sobreposição com propriedade vizinha (ID 2014738694).
+
+Em réplica, o IBAMA refutou as alegações defensivas, reafirmando a suficiência das provas periciais satelitais, a responsabilidade civil objetiva e propter rem, e a possibilidade de cumulação de obrigação de fazer com indenização material e moral coletiva, com base na jurisprudência do STJ (ID 2132574756).
+
+II – Fundamentação
+
+1. Preliminares
+
+1.1. Inépcia da Petição Inicial
+
+A inépcia da inicial deve ser rejeitada. A petição proposta pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) apresenta, com precisão, os fatos relevantes, o nexo de imputação individualizado para cada réu e os fundamentos jurídicos pertinentes, conforme exige o art. 319 do CPC.
+
+A narrativa encontra-se plenamente compatível com o rito da ação civil pública, cuja natureza coletiva e difusa afasta a exigência de demonstração exaustiva e individualizada da conduta de cada réu, bastando a correlação objetiva entre a área degradada e a titularidade ou posse da terra.
+
+A metodologia adotada no âmbito do Projeto Amazônia Protege, com base em alertas do sistema PRODES/INPE, permite identificar desmatamentos georreferenciados e correlacionados com dados fundiários obtidos de bases públicas como CAR, SIGEF, SNCI e Terra Legal.
+
+Conforme reconhecido por precedentes do STJ e TRFs, o uso de imagens de satélite para instrução de ações civis públicas ambientais é plenamente admitido, sendo válido como prova técnica inicial suficiente para deflagrar a jurisdição.
+
+Ademais, o juízo, ao deferir a inversão do ônus da prova (ID 54694634), reconheceu a idoneidade do acervo técnico apresentado na inicial.
+
+Portanto, ausente qualquer vício formal, a petição inicial deve ser conhecida em sua integralidade.
+
+1.2. Ilegitimidade Passiva
+
+Afasto igualmente a preliminar de ilegitimidade passiva arguida por Adelicío Zamboni e Jacob Tessari.
+
+O art. 14, §1º da Lei nº 6.938/1981 consagra a responsabilidade objetiva, fundada no risco integral, o que implica a desnecessidade de comprovação de dolo ou culpa, bastando a ocorrência do dano e sua vinculação objetiva ao imóvel.
+
+O mesmo diploma define como poluidor toda pessoa física ou jurídica, de direito público ou privado, responsável, direta ou indiretamente, por atividades causadoras de degradação ambiental (art. 3º, IV).
+
+Acrescenta-se a essa responsabilidade a natureza propter rem, segundo a qual o proprietário ou possuidor atual da área degradada responde pelos danos ali verificados, ainda que não tenha praticado o ato lesivo.
+
+Assim, considerando que os documentos dos autos vinculam materialmente os réus à titularidade ou posse das áreas degradadas no momento da supressão (2017), resta configurada sua legitimidade passiva ad causam, conforme será individualmente demonstrado.
+
+2. Mérito
+
+As questões suscitadas nos autos dizem respeito à responsabilização civil ambiental por desmatamento ilegal ocorrido em área de vegetação nativa da Amazônia Legal, sem autorização do órgão competente, com fundamento no regime jurídico da Política Nacional do Meio Ambiente (Lei nº 6.938/81), nos princípios constitucionais ambientais (art. 225 da CF), e no sistema processual de tutela coletiva.
+
+A análise demanda a apreciação de três eixos fundamentais: (i) a existência do dano ambiental, (ii) o nexo de causalidade com o espólio réu e (iii) a extensão da responsabilidade civil, incluindo a cumulação de obrigações de fazer e de indenizar, além da validade da inversão do ônus da prova.
+
+2.1. Réu: Adelicío Zamboni
+
+A defesa do réu assenta-se na alegação de que a área de 44,25 ha atribuída como desmatada não lhe pertence ou corresponderia a aceiro de 3,68 ha na divisa com a propriedade vizinha, a Sra. Serly Dummer Buss (ID 955872159).
+
+Contudo, a versão apresentada não se sustenta diante do demonstrativo de alteração da cobertura vegetal elaborado pelo IBAMA (ID 46064961) e ratificado na réplica (ID 2132574756). O sistema PRODES delimita a supressão com georreferenciamento, cruzando os dados com o CAR e identificando a Fazenda Zamboni como área afetada.
+
+O argumento de que se trataria de aceiro não se sustenta por três razões técnicas:
+
+a extensão de 3,68 ha é absolutamente incompatível com a prática de aceiro legal (art. 4º, IV, §1º do Decreto nº 2.661/1998);
+
+não há autorização ambiental específica para a abertura;
+
+o réu não juntou qualquer croqui técnico que comprove sua alegação.
+
+Ademais, a defesa de Adelicío Zamboni sustenta, entre outros pontos, que a
+
+legitimidade para aferir a existência de dano ambiental e para requerer medidas de reparação caberia exclusivamente ao órgão ambiental licenciador, e não ao Ministério Público Federal. Afirma, em síntese, que a ausência de apuração administrativa pelo IBAMA ou por autoridade estadual invalidaria a pretensão civil ora deduzida.
+
+No entanto, o ordenamento jurídico brasileiro confere ao Ministério Público Federal legitimidade ativa plena para ajuizar ações civis públicas visando à tutela do meio ambiente, com fundamento nos arts. 127 e 129, III, da Constituição Federal e no art. 5º, I e §1º, da Lei nº 7.347/1985.
+
+A legitimação do MPF decorre de seu papel institucional de defesa dos interesses difusos e coletivos, categoria na qual se insere a proteção ambiental. Como amplamente reconhecido pela doutrina e jurisprudência pátria, a atuação do MPF não depende de provocação ou chancela prévia de órgão ambiental.
+
+Nesse sentido, a pretensão veiculada na presente ação é autônoma em relação à atividade administrativa sancionadora, razão pela qual não há necessidade de que o desmatamento tenha sido previamente identificado, embargado ou multado por qualquer autoridade licenciadora.
+
+Portanto, à luz dos elementos constantes nos autos, restam satisfeitos os pressupostos legais para a responsabilização civil ambiental do réu Adelicío Zamboni, a saber:
+
+a ocorrência de dano ambiental (supressão de vegetação nativa em 2017);
+
+a vinculação objetiva da área degradada à propriedade do réu;
+
+a ausência de autorização válida para a supressão vegetal.
+
+Tais circunstâncias bastam para atrair a aplicação da responsabilidade objetiva e propter rem, conforme prevista no art. 14, §1º da Lei nº 6.938/1981, independentemente de qualquer manifestação administrativa prévia.
+
+3.2. Ré: Serly Dummer Buss
+
+A ré reconhece o desmatamento da área de 655,92 ha, mas sustenta sua legalidade, amparando-se na Autorização de Desmatamento nº 4330/2016 expedida pela SEMA/MT, e na atual Autorização Provisória de Funcionamento Rural – APF nº 41897/2020.
+
+Entretanto, a mera existência de autorização expedida em 2016, sem comprovação de que o desmate tenha ocorrido à época ou que a licença tenha sido prorrogada, não exime a responsabilidade.
+
+Segundo o art. 26 da Lei nº 12.651/2012, toda supressão de vegetação nativa na Amazônia Legal, a partir de 25 de maio de 2012, exige autorização específica e válida do órgão ambiental competente.
+
+No caso, o PRODES identificou a supressão em 2017, e não consta nos autos prova de autorização ativa para esse período. A APF de 2020 refere-se apenas ao funcionamento da atividade rural, e não tem natureza de licença prévia ou de supressão vegetal.
+
+Importante ressaltar que a ausência de embargo administrativo ou de infração não impede a propositura da ação civil, tampouco descaracteriza a existência do dano. O direito ambiental adota a premissa de que a reparação é devida sempre que houver supressão indevida da função ecológica da vegetação, independentemente de sanção administrativa ou penal.
+
+Assim, considerando a ausência de autorização vigente à época do fato, a vasta extensão da área desmatada e a posição da ré como coproprietária do imóvel, impõe-se a sua condenação nos exatos termos do pedido.
+
+3.3. Réu: Jacob Lourenço Tessari
+
+O réu defende-se com base em dois pilares:
+
+(i) que a área de 1,95 ha já estava consolidada desde 2003;
+
+(ii) que houve erro de georreferenciamento por parte do sistema PRODES, que teria incluído área de terceiros (ID 2014738694).
+
+Ambas as alegações carecem de prova robusta. A consolidação de uso, prevista no art. 61-A do Código Florestal, exige comprovação inequívoca de que a conversão da vegetação nativa ocorreu até 22 de julho de 2008, o que não se verifica nos autos.
+
+O laudo técnico particular apresentado é unidirecional e carece de chancela institucional. Não há imagens históricas, ortofotos ou laudo pericial judicial que atestem a conversão da vegetação em 2003.
+
+Quanto à suposta falha do algoritmo do PRODES, trata-se de alegação genérica e não demonstrada, contrária à presunção de confiabilidade do sistema de monitoramento reconhecido inclusive em julgados do STJ e do TRF1. Conforme salientado na réplica (ID 2 1 3 2 5 7 4 7 5 6 ) ,
+
+a
+
+á r e a
+
+f o i
+
+a s s o c i a d a
+
+a o
+
+C A R
+
+M T - 5 1 0 8 9 0 7 -
+
+6A3A848940F74218BF4D44C912664C23, de titularidade do próprio réu, e localiza-se integralmente na Fazenda São José, conforme matrícula e croqui apresentados.
+
+Ainda que exista autorização de desmate expedida em 2016 (válida até 2018), não há prova de que a supressão de 1,95 ha se insira no polígono autorizado, nem que tenha ocorrido dentro do prazo de validade.
+
+Dessa forma, igualmente restam preenchidos os requisitos da responsabilidade objetiva e propter rem.
+
+3.4. Da Possibilidade de Cumulação de Pedidos
+
+Admito a possibilidade de cumulação da obrigação de fazer (recuperação ambiental), com indenização por danos materiais e morais coletivos, conforme reconhecido no REsp 1198727/MG (Rel. Min. Herman Benjamin).
+
+A cumulação atende ao princípio da reparação integral do dano ecológico e reflete a natureza multifacetada da degradação ambiental: exige-se a recomposição, mas também a compensação pelo desequilíbrio causado e pela ofensa à coletividade e ao patrimônio comum.
+
+3.5. Inversão do Ônus da Prova
+
+A inversão do ônus da prova foi corretamente deferida com base no princípio da precaução, aplicável por analogia ao art. 6º, VIII, do CDC e autorizado pelo art. 21 da Lei nº 7.347/85, conforme destacado pelo IBAMA (ID 2132574756) e reconhecido em decisão interlocutória (ID 54694634).
+
+Trata-se de instrumento legítimo para superação das assimetrias técnicas e informacionais que permeiam o processo ambiental. A ausência de impugnação tempestiva à decisão impede sua rediscussão neste momento processual.
+
+4. Dever de Reparação e Indenização
+
+4.1. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+4.2. Indenização por Danos Materiais
+
+Foi requerida a indenização por danos materiais, pelos réus, nos seguintes valores: Adelício Zamboni no montante de R$ 475.226,08; Jacob Lourenço Tessari no montante de R$ 20.946,90 e Serly Dummer Buss no montante de R$ 7.045,892,64.
+
+Conforme explanado acima, o dano ambiental narrado na inicial encontra-se devidamente comprovado, não havendo dúvida da supressão florestal, assim como não subsiste controvérsia acerca da autoria/responsabilidade pelo dano. No tocante a quantificação do dano material, a Nota Técnica 02001.000483/2016-33 DBFLO/IBAMA dispõe para cada hectare de área desmatada o valor a ser indenizado é de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais).
+
+Sendo assim, o cálculo matemático apresentado pelo MPF (multiplicação da área desmatada 702,11 ha x R$ 10.742,00 = R$ 7.542.065,62), é razoável para recuperação do imóvel degradado.
+
+Importante frisar que, a despeito de o cálculo apresentado pelo Parquet ter sido produzido unilateralmente, pois confeccionado sem intervenção do réu, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada 702,11 ha pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade do demandado.
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL (198): 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe 25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206- 64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+4.3. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 377.103,28 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802-23.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+III - Dispositivo
+
+Diante do exposto, com fundamento no art. 487, I, do CPC, julgo procedente a Ação Civil Pública movida pelo Ministério Público Federal para:
+
+1. Condenar os réus ao pagamento de indenização por danos materiais, conforme descrito a seguir, a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração) (Art. 398, do Código Civil e Súmula n.º 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública):
+
+1.a. Adelício Zamboni: responsável pelo desmatamento de 44,24 hectares. Valor da condenação por danos materiais: R$ 475.226,08.
+
+1.b. Jacob Lourenço Tessari: responsável pelo desmatamento de 1,95 hectares. Valor da condenação por danos materiais: R$ 20.946,90.
+
+1.c. SerlyDummerBuss: responsável pelo desmatamento de 655,92 hectares.
+
+Valor da condenação por danos materiais: R$ 7.045.892,64.
+
+2. Condenar os réus ao pagamento de indenização por danos morais coletivos no valor correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública):
+
+2.a Adelício Zamboni: R$ 23.761,30.
+
+2.b Jacob Lourenço Tessari: R$ 1.047,35.
+
+2.c SerlyDummerBuss: R$ 352.294,63.
+
+3. Condenar os réus à recomposição da área degradada indicada na inicial (702,11 ha). Os réus deverão apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+4. Determinar que o réu apresente laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+5. Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+6. Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+7. Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+8. Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Diamantino-MT, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 02/04/2025

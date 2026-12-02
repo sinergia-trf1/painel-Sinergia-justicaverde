@@ -1,0 +1,228 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-435
+Procedimento comum (anulatória e outras) · Licenciamento · Improcedência
+Processo: 1045555-15.2020.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Improcedência
+Temas: Licenciamento; Auto de infração, multa e embargo; Prova, perícia e imagens de satélite; Desmatamento, flora e madeira
+Pontos enfrentados: Embargo da área
+Municípios citados: Açailândia
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1045555-15.2020.4.01.3700
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MESSIAS CARVALHO DA SILVA
+
+REPRESENTANTES POLO ATIVO: NATALIA ROS FERNANDES LIMA - DF29790
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I. Relatório
+
+Trata-se de ação anulatória ajuizada por Messias Carvalho da Silva contra o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, visando à anulação do auto de Infração nº 9097216/E e do termo de embargo nº 626510/E, alicerçando a pretensão, em síntese: i) na ilegalidade da atuação da autarquia ambiental federal; ii) na ausência de subsunção dos fatos ao tipo capitulado no auto de infração; iii) na violação aos princípios do contraditório e da ampla defesa na esfera administrativa; iv) na desproporcionalidade da manutenção do embargo; e, v) na ilegalidade da aplicação dos juros de mora e correção desde a data da infração.
+
+O IBAMA apresentou contestação (Id 346049882), defendendo a legitimidade do exercício de sua competência fiscalizatória, a higidez da autuação e contrapondo-se na íntegra aos demais argumentos dispostos na petição inicial.
+
+Em decisão autuada no Id 346673902 consta o deferimento parcial do pedido de tutela provisória formulado para determinar o imediato desembargo da área objeto de discussão nos autos.
+
+Proferida decisão de saneamento no Id 363754906, com determinação de produção de prova pericial para esclarecimento se o desmatamento operado na área seria de floresta ou de vegetação secundária e para determinar qual bioma em que ocorrida a supressão.
+
+Laudo pericial apresentado no Id 1852936149.
+
+As partes se manifestaram acerca das conclusões periciais nos Ids 1934285675 e 1935341169, reiterando as teses anteriormente formuladas.
+
+Determinação de conclusão dos autos para sentença em 15/3/2024 (Id 2086198662).
+
+É o relatório.
+
+II. Fundamentação
+
+Controvertem as partes acerca da validade do auto de infração nº 9097216/E e do termo de embargo nº 626510/E, haja vista que, segundo entende o autor, referidos atos padeceriam de vícios relacionados à observância do devido processo legal administrativo, fato refutado pela autarquia ré.
+
+No que diz com a legitimidade para o exercício da atribuição fiscalizatória e aplicação de sanção (i), tal qual ocorridas na espécie, a competência material do IBAMA encontra fundamento de validade nas disposições da LC n. 140/2011, na qual consagrado um regime de cooperação entre os órgãos ambientais. O art. 17 do citado diploma assim estabelece:
+
+Art. 17. Compete ao órgão responsável pelo licenciamento ou autorização, conforme o caso, de um empreendimento ou atividade, lavrar auto de infração ambiental e instaurar processo administrativo para a apuração de infrações à legislação ambiental cometidas pelo empreendimento ou atividade licenciada ou autorizada.
+
+§ 1º Qualquer pessoa legalmente identificada, ao constatar infração ambiental decorrente de empreendimento ou atividade utilizadores de recursos ambientais, efetiva ou potencialmente poluidores, pode dirigir representação ao órgão a que se refere o caput, para efeito do exercício de seu poder de polícia.
+
+§ 2º Nos casos de iminência ou ocorrência de degradação da qualidade ambiental, o ente federativo que tiver conhecimento do fato deverá determinar medidas para evitá-la, fazer cessá-la ou mitigá-la, comunicando imediatamente ao órgão competente para as providências cabíveis.
+
+§ 3º O disposto no caput deste artigo não impede o exercício pelos entes federativos da atribuição comum de fiscalização da conformidade de empreendimentos e atividades efetiva ou potencialmente poluidores ou utilizadores de recursos naturais com a legislação ambiental em vigor, prevalecendo o auto de infração ambiental lavrado por órgão que detenha a atribuição de licenciamento ou autorização a que se refere o caput.
+
+O art. 17, § 3º destacado foi questionado por meio da ADI 4.757/DF, tendo o Supremo Tribunal Federal dado a este dispositivo interpretação conforme a Constituição para estabelecer que: "a prevalência do auto de infração lavrado pelo órgão originalmente competente para o licenciamento ou autorização ambiental não exclui a atuação supletiva de outro ente federado, desde que comprovada omissão ou insuficiência na tutela fiscalizatória".
+
+Ao contrário do que pretende fazer crer o autor, não incumbe ao IBAMA fazer prova da omissão dos demais órgãos fiscalizadores para só então exercer sua tutela fiscalizatória, compreensão que, acaso prevalecesse, importaria em manifesta afronta ao federalismo cooperativo e fundado risco de esvaziamento dos princípios da prevenção e da precaução, aplicáveis na temática ambiental.
+
+Uma vez constatados danos ao meio ambiente, o exercício do poder de polícia ambiental pelo IBAMA se legitima, reservando-se a momento ulterior a averiguação do auto de infração que deve prevalecer na hipótese.
+
+A questão encontra-se pacificada, tal como reprisado pelo Superior Tribunal de Justiça, quando recente julgamento do AgInt no AREsp 1.624.736-MS, ocorrido em 2/12/2024: “O Instituto Brasileiro do Meio Ambiente (Ibama) possui o dever-poder de fiscalizar e exercer poder de polícia diante de qualquer atividade que ponha em risco o meio ambiente, ainda que a competência para o licenciamento seja de outro órgão público”.
+
+Rejeito, portanto, a tese de que violada a regra de competência fiscalizatória e sancionatória pelo IBAMA.
+
+Em alegação subsequente, o demandante assevera que os atos administrativos em discussão não deveriam mais prevalecer, porquanto inexistente subsunção dos fatos à infração capitulada pelo agente autuante (ii). Segundo sustenta a área não se encontra compreendida no bioma amazônico e se caracteriza como antropizada em data anterior a 2008.
+
+O AI n. 9097216/E descreve a conduta ilícita “Destruir 83,84 hectares de florestas nativas na região amazônica objeto de especial preservação, sem licença outorgada pelo órgão ambiental competente”, promovendo-lhe o enquadramento como violação ao art. 50 do Decreto n. 6.514/2008 (Id 336851487, p. 10). Eis a conformação do dispositivo:
+
+Art. 50. Destruir ou danificar florestas ou qualquer tipo de vegetação nativa ou de espécies nativas plantadas, objeto de especial preservação, sem autorização ou licença da autoridade ambiental competente:
+
+Multa de R$ 5.000,00 (cinco mil reais) por hectare ou fração.
+
+A questão controversa há que ser dirimida pelas conclusões da prova pericial
+
+executada na área sob discussão, conforme laudo presente no Id 1852936149. Transcrevem-se os trechos de relevância:
+
+1. A perita deverá esclarecer se houve a realização de desmatamento/destruição de 83,84 hectares de floresta (ou outra formação nativa ou eventual formação florestal sucessora, em adiantado estágio de regeneração), na Fazenda Boa Vista, córrego Paranguetê, Município de Açailândia, neste Estado, conforme apontado pela fiscalização ambiental (Auto de Infração n. 9097216/E e relatório de fiscalização - ID 336851473), ou se a atividade realizada no local se tratou de supressão de vegetação apenas secundária (capoeira), por se tratar supostamente de área rural já consolidada, com intervenções e atividades realizadas desde antes de 22.07.2008 (deverá a perita, para tanto, identificar/individualizar os períodos em que houve a supressão de vegetação e/ou o exercício de atividades na área, desde época anterior a 2008, inclusive através de imagens de satélite, bem como esclarecer, se for o caso, o estágio da sucessão da vegetação cujo desmatamento foi imputado ao autor);
+
+Resposta: A área embargada compõe partes das Fazendas Boa Vista, São José e Bom Retiro, Sítio Água Viva e Sítio São José perfazendo uma área de 83,84ha (Figuras 01 e 02). Essas áreas não se enquadram na categoria de área consolidada (com intervenções e atividades realizadas desde antes de 22.07.2008 (BRASIL, 2012).
+
+(…)
+
+Em visita técnica, in loco, ocorrida em 30 de junho de 2023, foi realizada uma inspeção no interior da área remanescente, destinada a Reserva Florestal dos imóveis rurais (Fazenda Bom Retiro, Sítio Água Viva, Sítio São José, Fazenda Boa Vista, Fazenda São José), bem como na área circunvizinha, onde foi possível observar a presença de elementos que subsidiaram a perícia técnica na caracterização florestal da área.
+
+Foram observados a presença de indivíduos arbóreos de importância econômica , de estrato elevado e dossel superior formado, com idade estimada superior a 25 anos, originários da vegetação primária, com distribuição geográfica isoladas, o que pode ser compreendido, como um indicativo de que, a época da exploração madeireira ocorrida na região, foram considerados indivíduos juvenis, com potencial para uso comercial futuro. Por tanto, é correto afirmar, que ocorreu supressão da vegetação, compatível com as caraterísticas de exploração madeireira, de forma seletiva, porém em época anterior a 22/07/2008.
+
+Foram encontrados no interior do fragmento florestal remanescente, indivíduos de vegetação primária como Cedro Rosa, Cumarú, Jarana, Ipê, que são espécies características de vegetação primária.
+
+Em comparativo, as imagens do Landsat 5 do ano 25/07/2003, composição RBG,
+
+para as áreas das fazendas, indicaram que a área embargada era vegetada nesse ano (Figura 06). Na data de 20/08/2008 a imagem Landsat 5, composição RBG, para as áreas das fazendas indicaram que a área embargada continuava vegetada (Figura 07), ainda em aspectos comparativos, as imagens do Google Satélite em ano anterior a 2015, é possível observar que o perfil vegetal da área embargada, é o mesmo da área remanescente (destinado a Reserva Florestal), com comportamento secundário homogêneo e indivíduos arbóreos de estrato elevado com distribuição geográfica isolada, o que foi constatado in loco e com o aerolevantento de drone (Figuras 08 e 09).
+
+Por tanto, é correto afirmar, que a supressão vegetal da área objeto da perícia, ocasionada em 2015, ocorreu em vegetação secundária, com enquadramento no Estágio Médio de Sucessão, conforme CONAMA n° 32/94, Art 3°, item II.
+
+Destaca-se que foram encontradas evidências recorrentes de focos de queimadas (especialmente ocorridas nos anos de 2003, 2005 e 2008, conforme
+
+acervo do INPE (Figura 10), e aspectos de intervenções antrópica como ramais
+
+e pátios (clareiras) característicos de exploração madeireira, e até evidências de construção habitacional como esteios ainda fincados no solo, além de presença de espécies frutíferas no entorno.
+
+(…)
+
+2. A perita deverá esclarecer o bioma em que houve a supressão da vegetação.
+
+Resposta: As fazendas foco da perícia estão situadas no bioma Amazônia, conforme Zoneamento Ecológico Econômico da Amazônia (IMESC, 2019) (Figura 01).
+
+(…)
+
+3. A perita deverá esclarecer todo e qualquer ponto que, sob o aspecto estritamente técnico, reputar indispensável à solução do conflito.
+
+Resposta: A área embargada trata-se de uma área rural não consolidada, conforme Lei Federal nº 12.651 (BRASIL, 2012), trata-se de uma área remanescente do fragmento florestal, onde ocorreu a supressão vegetal ocasionada em 2015, objeto dessa perícia, ocorreu em vegetação secundária, com enquadramento no Estágio Médio de Sucessão, conforme CONAMA n° 32/94, Art 3°, item II.
+
+Os excertos em destaque revelam de modo incontrastável a ocorrência de supressão de floresta, incluindo “indivíduos arbóreos de estrato elevado com distribuição geográfica isolada”, no ano de 2015, na área sobre a qual incidiu o termo de embargo neste feito impugnado. De igual modo, não resultam dúvidas sobre o enquadramento do polígono no bioma amazônico.
+
+As conclusões encerradas pelo trabalho técnico pericial, portanto, afiguram-se suficientes para infirmar a alegação do demandante de que a vegetação objeto de supressão era capoeira, em estágio inicial de regeneração.
+
+O contexto retratado aliado à circunstância de que não se vislumbra dos autos elementos que demonstrem que a parte autora detivesse autorização ou licença da autoridade competente para consecução da supressão permitem o convencimento de que o fato constatado pelas autoridades ambientais se amolda objetivamente ao ilícito descrito no art. 50 do Decreto n. 6.514/2008, pelo que de rigor a rejeição da tese inicial também neste particular.
+
+A suposta violação aos princípios do contraditório e da ampla defesa na esfera administrativa (iii) é abordada pelo autor na perspectiva de que os atos decisórios em seu desfavor proferidos pelo IBAMA padeceriam de ausência de adequada motivação, porque não teriam analisado as provas apresentadas nos autos.
+
+O contraditório e a ampla defesa se perfazem quando se se observam, num dado caso concreto, suas três dimensões: 1) o direito de informação dos envolvidos; 2) o direito de manifestação quantos aos elementos do processo; e, 3) o direito de ver seus argumentos considerados pelo julgador.
+
+Dito isto e voltando à atenção ao delimitado na petição inicial, extrai-se que a irresignação do demandante consiste, em verdade, no exato mesmo aspecto tratado na questão antecedente apreciada, qual seja, a errônea capitulação da infração administrativa que não guardaria conformidade com a realidade fática. Confira-se (Id 336851455, p. 19):
+
+Conforme demonstrado pelos fatos expostos, não houve adequada motivação dos atos decisórios prolatados, tampouco houve qualquer análise das provas colacionadas aos autos do processo administrativo sancionatório pelo Requerente especificamente no que tange ao tipo de vegetação e bioma incidentes na área autuada, tendo restado os elementos de defesa ignorados a despeito de qualquer motivação (violação aos arts. 2º, 3º, III, 29, 38, §1º e §2º, Lei nº 9.784/99).
+
+Não há nos autos elementos que conduzam ao convencimento no sentido pretendido pelo autor. Ao revés, para além da fundamentação disposta anteriormente rechaçando a alegada incorreção da capitulação realizada pela autoridade fiscalizadora, há que se consignar que as decisões dispostas no Id 336851487, p. 10-11, 48 e 70-71 não se apresentam destituídas de motivação.
+
+Faz-se necessário rememorar, com a licença da obviedade do que se anota, que o direito de ver seus argumentos considerados pela autoridade julgadora não implica o acatamento dos argumentos e/ou da defesa vertidos pela parte interessada, restando tão somente a garantia de que a autoridade responsável pela apreciação dos fatos deva exercer o seu convencimento motivado em face dos elementos informativos constantes dos autos, o que, em arremate, pode resultar em acolhimento ou rejeição do quanto pedido.
+
+Nessa linha de intelecção e por não visualizar a exteriorização de vícios nos atos decisórios, não acato a alegação de violação do contraditório e da ampla defesa.
+
+A respeito da suscitada desproporcionalidade da manutenção do embargo (iv), a controvérsia versa acerca da regularização da área embargada para atividades agrossilvopastoris por meio da Licença Única de Regularização Ambiental (LUAR), na forma prevista na Portaria SEMA n. 13/2013, questão que merece ser analisada a partir da perspectiva da sistemática da competência de fiscalização em matéria ambiental.
+
+No antes citado modelo cooperativo instituído em nossa federação em matéria de fiscalização ambiental, os entes operam de maneira independente, a despeito de cooperarem entre si. As autuações realizadas pelas autarquias federais de fiscalização ambiental não são invalidadas por atos de outras instâncias federativas, mormente quando observados os requisitos materiais e procedimentais para sua lavratura.
+
+Nesse cenário, a expedição de licenças estaduais ou municipais de regularização para determinado imóvel ou empreendimento não tem o condão de, automaticamente, sustar os efeitos e quanto menos invalidar os autos de infração federal para a mesma área. Eventual reverberação deletéria dessas licenças sobre os efeitos das autuações anteriores validamente aplicadas precisa ser concretamente demonstrada.
+
+Em outras palavras, a licença ambiental de regularização não afasta, por si só, os embargos aplicados sobre a área em anterior autuação. Ela pode, no entanto, impedir que esses embargos surtam efeitos, não por invalidá-los, porque lavrados sem vícios, mas por haver, eventualmente, incompatibilidade entre o processo de regularização da área e a vedação ao seu uso (embargo). Essa incompatibilidade, contudo, precisa ser concretamente comprovada pela parte interessada, na medida em que, como dito, a simples obtenção da licença não reabilita, automaticamente, o uso da área embargada.
+
+Os exatos termos da licença, notadamente suas condições e exigências, precisam ser cotejados com o teor do embargo que se pretende ver derrubado. E o conteúdo da licença, nesse contexto, só pode ser avaliado efetivamente a partir dos documentos que a fundamentam, a saber: os projetos apresentados, os relatórios ambientais simplificados – RAS e/ou os monitoramentos de impactos ambientais. Somente mediante a análise de tais documentos, trazidos preferencialmente por meio da apresentação da íntegra do processo administrativo em que concedida a licença de regularização, é que se pode saber se sua execução e suas condicionantes afetam o embargo aplicado.
+
+A simples leitura do instrumento da licença – desprovido dos documentos que a embasaram – não é suficiente para saber se o embargo da autuação é por ela afetado. Os projetos, relatórios e demais peças técnicas que as instruem é que permitem, por exemplo, apurar se a área embargada está nos polígonos suscetíveis de uso de acordo com suas
+
+condicionantes. Esses documentos devem, pois, definir as áreas que devem ser preservadas a título de reserva legal, as áreas sob regime de APP e as áreas consolidadas para efeitos dos marcos temporais das regras ambientais de transição. Sem acesso a esses elementos, não se pode afirmar que a licença de regularização tem alguma repercussão sobre a área embargada, sobretudo porque não se pode saber em que regime a área em questão fica sob a égide das condições dessa espécie de licenciamento póstumo de convalidação do passivo ambiental.
+
+No caso sob análise, a parte autora não juntou esses documentos necessários à aferição da regularização da área, limitando-se à juntada do instrumento da LUAR sem o procedimento que a gerou, cujo ônus lhe competia, de tal sorte que os termos da fiscalização do IBAMA devem ser mantidos. Com tais razões e considerando que a parte autora não se desincumbiu do ônus de comprovar as suas alegações (art. 373, do CPC), de rigor se torna o não acolhimento da tese inicial também quanto a este ponto.
+
+Pende, por último, a apreciação da apontada ilegalidade da aplicação dos juros de mora e correção desde a data da infração (v). Diz o demandante que a multa é inexigível e inexequível até que se conclua o trâmite do processo administrativo, razão pela qual não lhe poderiam ser acrescidos os ônus citados em período retroativo.
+
+A análise da questão prescinde de maiores dilações. A instauração do contencioso administrativo não possui efeito suspensivo sobre o débito, apenas impede seja ele inscrito em dívida ativa e que se promova a consequente execução fiscal, segundo o rito previsto na Lei n. 6.830/80. É inarredável, portanto, a conclusão de que, vencida a dívida, passam a incidir os efeitos do inadimplemento, inclusive a repercussão dos juros de mora e a compensação da perda de valor da moeda.
+
+Nesse sentido, confira-se os seguintes pronunciamentos do Superior Tribunal de Justiça no tema:
+
+ADMINISTRATIVO E PROCESSUAL CIVIL. AGRAVO INTERNO. VIOLAÇÃO AO
+
+ART. 1.022 DO CPC. ALEGAÇÃO GENÉRICA. SÚMULA 284/STF. PRESCRIÇÃO
+
+INTERCORRENTE AFASTADA. ATOS ADMINISTRATIVOS QUE IMPULSIONARAM
+
+O PROCEDIMENTO. REEXAME DE MATÉRIA FÁTICA. IMPOSSIBILIDADE.
+
+SÚMULA 7/STJ. JUROS DE MORA. TERMO INICIAL.
+
+1. Não se conhece da pretendida ofensa ao art. 1.022 do CPC (negativa de prestação jurisdicional declaratória) quando desacompanhada de razões que, com precisão, demonstrem o vício imputado ao acórdão embargado, não se prestando, a tal desiderato, alegações meram ente genéricas. Aplica-se, na hipótese, o óbice da Súmula 284/STF.
+
+2. No caso concreto, a alteração das premissas adotadas pela Corte de origem acerca da não ocorrência da prescrição intercorrente, tal como colocada a questão nas razões recursais, demandaria, necessariamente, novo exame do acervo fático-probatório constante dos autos, providência vedada em recurso especial, conforme o óbice previsto na Súmula 7/STJ.
+
+3. Nos termos da jurisprudência deste Sodalício, "negado o recurso administrativo pela ANS, a data de vencimento do crédito continua sendo aquela contida na primeira notificação, passando a incidir os juros de mora a partir do primeiro dia subsequente ao vencimento do prazo previsto para o pagamento da multa administrativa, conforme
+
+disposição do art. 61, §1º, da Lei n. 9.430/1996., conforme disposições do art. 61, §1º, da Lei n. 9.430/1996 c/c art. 37-A da Lei 10.552/2002" (AgInt no AREsp n. 1.494.736/RJ, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 29/5/2023, DJe de 2/6/2023).
+
+4. Agravo interno não provido.
+
+(AgInt no AREsp n. 1.716.010/RJ, relator Ministro Sérgio Kukina, Primeira Turma, julgado em 25/9/2023, DJe de 28/9/2023.)
+
+ADMINISTRATIVO. OPERADORA DE PLANO DE SAÚDE. AUTO DE INFRAÇÃO.
+
+ANS. PROCESSO ADMINISTRATIVO. MULTA. APLICAÇÃO. JUROS DE MORA.
+
+TERMO INICIAL.
+
+1. O art. 37-A da Lei n. 10.522/2002, com redação alterada pela Lei n. 11.941/2009, prevê que "os créditos das autarquias e fundações públicas federais, de qualquer natureza, não pagos nos prazos previstos na legislação, serão acrescidos de juros de mora, calculados nos termos e na forma da legislação aplicável aos tributos federais", qual seja, a Lei n. 9.430/1996.
+
+2. A interposição de recurso administrativo não afasta a incidência dos juros moratórios, ex vi do disposto nos arts. 2º e 5º do DecretoLei nº 1.736/1979, os quais devem incidir a partir do primeiro dia subsequente ao vencimento do prazo previsto para o pagamento da multa administrativa, conforme disposição do art. 61, §1º, da Lei n. 9.430/1996.
+
+3. A impossibilidade de a autarquia dar início aos atos executivos, para fins de cobrança de seu crédito, antes da conclusão definitiva do processo administrativo, não altera a data do vencimento da dívida não tributária nem impede a constituição em mora do devedor, nos termos da legislação supramencionada.
+
+5. O precedente vinculante firmado no IAC n. 11 do STJ aplica-se tão somente às multas administrativas aplicadas pela Agência Nacional do Petróleo, Gás natural e biocombustíveis - ANP, em face do princípio da especialidade (Lei n. 9.847/1999). 6. Agravo conhecido para conhecer do recurso especial e negar-lhe provimento. (AREsp n. 1.574.873/RJ, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 18/10/2022, DJe de 22/11/2022.)
+
+A memória de cálculo integrada aos autos no Id 336851487, p. 123, guarda exata consonância com o entendimento retratado, haja vista que a aplicação da taxa SELIC tem por termo inicial 22/10/2015, correspondente à data de vencimento da dívida evidenciada no AI combatido (Id 336851473, p. 32). Desacolho, dessa forma, o suscitado pela parte autora.
+
+Por afastada a existência dos vícios que, segundo o demandante, maculariam a higidez do auto de infração e do termo de embargo, impositivo se torna a rejeição da pretensão vertida na inicial.
+
+III. Dispositivo
+
+Ante o exposto, julgo improcedente o pedido, extinguindo o processo com resolução do mérito, nos termos do art. 487, inciso I, do Código de Processo Civil.
+
+Revogo, por conseguinte, a tutela provisória deferida no Id 346673902.
+
+Condeno o autor ao pagamento das custas e de honorários sucumbenciais, estes calculados nos percentuais mínimos previstos no art. 85, § 3º, incisos I e II, seguindo-se a técnica de escalonamento determinada pelo § 5º do mesmo dispositivo legal (Quando, conforme o caso, a condenação contra a Fazenda Pública ou o benefício econômico obtido pelo vencedor ou o valor da causa for superior ao valor previsto no inciso I do § 3º, a fixação do percentual de honorários deve observar a faixa inicial e, naquilo que a exceder, a faixa subsequente, e assim sucessivamente).
+
+Preclusas as vias impugnatórias, certifique-se o trânsito em julgado. Nada sendo requerido em 30 dias, arquivem-se os autos.
+
+Publique-se. Intimem-se. Registro digital.
+
+Brasília-DF.
+
+(documento assinado eletronicamente)
+
+LUÍSA MILITÃO VICENTE BARROSO
+
+Juíza Federal
+
+Assinado eletronicamente por: LUISA MILITAO VICENTE BARROSO - 02/04/2025

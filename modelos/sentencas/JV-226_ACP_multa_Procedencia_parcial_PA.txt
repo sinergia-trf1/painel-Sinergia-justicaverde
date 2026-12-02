@@ -1,0 +1,534 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-226
+Ação civil pública · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1002133-45.2020.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Inversão do ônus da prova; Dano moral coletivo; Responsabilidade objetiva e risco integral; Cadastro Ambiental Rural (CAR); Recuperação da área e PRAD; Embargo da área; Ilegitimidade passiva; Dano interino ou intercorrente
+Municípios citados: Altamira, Itaituba, Novo Progresso
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002133-45.2020.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:MARIO SERGIO CARDOSO MELO e outros REPRESENTANTES POLO PASSIVO: FERNANDO HELEODORO BRANDAO - MT19221/O e FLAVIO BUENO PEDROZA - MT21797/O
+
+SENTENÇA
+
+Vistos em auxílio.
+
+Cuida-se de ação civil pública promovida pelo MINISTÉRIO PÚBLICO FEDERAL (MPF) e dirigida em face de MÁRIO SÉRGIO CARDOSO MELO e MÁRIO JÚNIOR ANTUNES MELO, colimando, inclusive em sede de urgência: (a) provimento mandamental para determinar que os requeridos se abstenham de promover degradação ambiental; (b) a sua condenação à obrigação de fazer consistente na recuperação da área degradada; (c) a sua condenação em obrigação de pagar valores relativos aos danos materiais e morais coletivos impingidos ao meio ambiente.
+
+Relata a inicial (id 376746877), em suma, que os requeridos foram responsáveis pela destruição de 1.734,32 hectares de floresta nativa, no interior da Floresta Nacional de Altamira, Unidade de Conservação Federal, no Município de Altamira/PA, conforme Auto de Infração n. CYW6N064.
+
+A medida de urgência foi deferida determinar que os demandados se abstenham de realizar novos desmatamentos, abertura de pastagens e/ou qualquer ato que agrida o meio ambiente na área objeto do presente processo fixando multa diária pelo descumprimento no valor de R$ 5.000,00 (id 462350881). No mesmo ensejo, foi ordenada a suspensão do CAR em relação à área onde se verificou o dano ambiental em causa uma vez que é documento obrigatório para expedição de autorizações e licenças ambientais, assim como para emissão de Guia de Transporte de Animal (GTA), além de créditos rurais de instituições financeiras e outros benefícios (id 462350881). Foi declarada a inversão do ônus da prova em desfavor dos réus.
+
+Citados, o réu MARIO SÉRGIO CARDOSO MELO apresentou sua
+
+contestação (id 904533064), argumentando, em síntese, a inépcia da petição inicial, diante da indicação equivocada da área supostamente desmatada. Também defende sua ilegitimidade passiva, dada a ausência de propriedade sobre a área apontada como lesionada. Pondera, ainda, a incompetência absoluta deste Juízo para apreciar a demanda. No mérito, advoga a improcedência dos pedidos formulados na inicial.
+
+Houve réplica (id 1097504748).
+
+O IBAMA externou seu interesse de ingressar no polo ativo da demanda (id 1465858862), o que contabilizou aceno positivo do MPF (id 1616223855), vindo os autos conclusos para sentença.
+
+É o breve relatório.
+
+Decido.
+
+I. Preliminares
+
+1. Da alegada incompetência deste Juízo
+
+A defesa do requerido sinaliza que conforme se pode denotar pela peça de ingresso, verifica-se que a área pertencente ao irmão do requerido, denominada Fazenda Nova Esperança, trata-se de uma área particular, localizada no Município de Itaituba – PA, tanto é que, existe o Cadastro Ambiental Rural da referida área, onde, trata-se de uma reserva Federal, obviamente referido documento não poderia ser emitido.
+
+Entretanto, a preliminar não merece trânsito.
+
+Com efeito, a competência, neste caso, é definida pelo critério pessoal, diante da presença no polo ativo do Ministério Público Federal (CF, art. 109, I), órgão integrante da estrutura da União, o que atrai a competência da Justiça Federal. Nesse sentido, os seguintes precedentes do TRF1:
+
+PROCESSUAL CIVIL. CONSTITUCIONAL E ADMINISTRATIVO. AGRAVO DE
+
+INSTRUMENTO. IMPROBIDADE ADMINISTRATIVA . DESVIO DE RECURSOS PÚBLICOS
+
+FEDERAIS. INTERESSE DO ENTE FEDERAL. MINISTÉRIO PÚBLICO NO POLO ATIVO
+
+DA DEMANDA. LETIGIMIDADE ATIVA . COMPETÊNCIA DA JUSTIÇA FEDERAL.
+
+AGRAVO PROVIDO. 1(...) 3. Havendo malversação de recursos federais, não há dúvidas que o MPF, órgão federal que detém atribuição para apurar desvios e malversação de verbas repassadas pela União, possui legitimidade ad causam para a propositura da ação originária. Daí que, como legitimado ativo, e tendo ajuizado a ação, a demanda deve tramitar perante a Justiça Federal, estando plenamente atendidos os requisitos exigidos pelo art. 109, I, da CF/88 . Precedentes no voto. 4. O MPF somente pode atuar quando existir um interesse federal envolvido no caso, tal como ocorre na ação originária. Se não houvesse esse interesse federal, o processo deveria ser extinto sem julgamento de mérito por ilegitimidade ativa, ou, em caso de legitimidade do Ministério Público Estadual, poderia ser remetido para a Justiça Estadual (...) (TRF-1 - AGRAVO DE INSTRUMENTO: 10404769220234010000, Relator.: DESEMBARGADOR FEDERAL WILSON ALVES DE SOUZA, Data de Julgamento: 08/02/2024, TERCEIRA TURMA, Data de Publicação: PJe 08/02/2024 PAG PJe 08/02/2024 PAG)
+
+Tangente às atribuições do MPF, a CF estabelece (art. 129, III) sua atribuição
+
+para a tutela dos direitos difusos, notadamente o meio ambiente:
+
+Art. 129. São funções institucionais do Ministério Público: (...)
+
+III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos;
+
+Na mesma linha, os arts. 1º, I c/c art. 5º, I, da L7.347/85, preconizam:
+
+Art. 1º Regem-se pelas disposições desta Lei, sem prejuízo da ação popular, as ações de responsabilidade por danos morais e patrimoniais causados: (Redação dada pela Lei nº 12.529, de 2011).
+
+l - ao meio-ambiente;
+
+Art. 5o Têm legitimidade para propor a ação principal e a ação cautelar: (Redação dada pela Lei nº 11.448, de 2007) (Vide Lei nº 13.105, de 2015) (Vigência)
+
+I - o Ministério Público; (Redação dada pela Lei nº 11.448, de 2007).
+
+Já a LC 75/93, em seu art. 6º, VII, b, preleciona:
+
+Art. 6º Compete ao Ministério Público da União:
+
+(...)
+
+VII - promover o inquérito civil e a ação civil pública para:
+
+(...)
+
+b) a proteção do patrimônio público e social, do meio ambiente, dos bens e direitos de valor artístico, estético, histórico, turístico e paisagístico;
+
+No caso concreto, os documentos apontam que o dano ambiental narrado atingiu a Floresta Nacional de Altamira criada pelo Decreto n. 2483/1998, de forma que os danos causados ao espaço legalmente protegido, sob a tutela do IBAMA, justificam a intervenção do Ministério Público Federal e, consequentemente, deste Juízo.
+
+No que se refere à competência territorial, tratando-se de dano causado em área sob a jurisdição desta Unidade, também fica igualmente certificada pelo teor do art. 2º, da L7.347/85:
+
+Art. 2º As ações previstas nesta Lei serão propostas no foro do local onde ocorrer o dano, cujo juízo terá competência funcional para processar e julgar a causa.
+
+Supero a preliminar.
+
+2. Da alegada ilegitimidade passiva
+
+A alegação de ilegitimidade passiva não merece trânsito, porquanto se considera poluidor, a pessoa física ou jurídica, de direito público ou privado, responsável, direta ou indiretamente, por atividade causadora de degradação ambiental (L6.938/81, art.
+
+3º, IV), de forma que o debate referente à propriedade da área degradada é irrelevante para fins de fixação de responsabilidade civil.
+
+Rejeito a preliminar.
+
+3. Da alegada inépcia da inicial
+
+Relativamente à inépcia da inicial, o autor argumenta que não houve uma indicação precisa da área objeto de degradação. Passando em revista a exordial (id 376746877), vislumbro que, a rigor, há trechos em que se vislumbra uma certa confusão relativamente à área objeto da demanda.
+
+No delineamento do objeto da ação, o MPF indica que a demanda se refere a uma destruição de 1.734,32 hectares de floresta nativa, no interior da Floresta Nacional de Altamira, unidade de conservação federal, Município de Altamira/PA, Distrito de Castelo dos Sonhos, conforme AI nº CYW6N064. Em outra passagem, menciona que as investigações principiaram na Fazenda Nova Esperança (CAR n° PA-1503606- 094A.5A13.37A8.40FA.AD72.EBCD.C610.4225).
+
+A despeito desse quadro, os documentos que instruem a petição inicial, notadamente aqueles que foram encartados conjuntamente com a Notícia de Fato - NF n. 1.23.008.000374/2020-57, permitem a correta compreensão do local do dano ambiental narrado pelo Ministério Público.
+
+Prova maior dessa realidade é que o réu questiona o próprio teor da causa de pedir do Ministério Público, de forma que a inicial atende os requisitos dos arts. 319 e 320, do CPC, permitindo a plena compreensão dos fatos.
+
+Afasto a preliminar.
+
+4. Da admissão do litisconsorte facultativo ulterior
+
+A orientação do STJ é no sentido de que é inadmitido o ingresso de litisconsortes ativos facultativos posteriormente à distribuição da ação, na medida em que isso implicaria um risco ao princípio do juiz natural:
+
+AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. PROCESSUAL CIVIL E
+
+TRIBUTÁRIO. AÇÃO DECLARATÓRIA OBJETIVANDO AFASTAR A EXIGIBILIDADE DA
+
+CONTRIBUIÇÃO AO PIS JULGADA PROCEDENTE EM FACE DA AUTORA. EXTENSÃO
+
+DO JULGADO . LITISCONSÓRCIO ATIVO FACULTATIVO. IMPROCEDÊNCIA DO
+
+PEDIDO. REQUERIMENTO SOMENTE DEPOIS DE AJUIZADO O FEITO E CONCEDIDA
+
+A LIMINAR NA RESPECTIVA CAUTELAR. VIOLAÇÃO DO PRINCÍPIO DO JUIZ NATURAL . ENTENDIMENTO DO TRIBUNAL DE ORIGEM QUE SE HARMONIZA COM A
+
+JURISPRUDÊNCIA DO STJ. AGRAVO REGIMENTAL DESPROVIDO. 1. O indeferimento do pedido de integração da lide de litisconsortes facultativos se deu porquanto o requerimento para o ingresso na ação cautelar ocorreu após a concessão da liminar e após as fases de citação, contestação e réplica, quando já estabilizada a relação jurídica processual . 2. A conclusão alcançada pela Corte Estadual, tal como retratada nos autos, se amolda ao que já decidiu o STJ em outras oportunidades, no sentido de que não se admite a formação de litisconsórcio ativo facultativo em momento posterior à distribuição da ação, para a preservação e a garantia do Princípio do Juiz Natural. Precedentes: REsp. 1 .221.872/RJ, Rel. Min. MAURO CAMPBELL MARQUES, DJe 23 .08.2011; AgRg no REsp.
+
+1.022 .615/RS, Rel. Min. HERMAN BENJAMIN, DJe 24.03 .2009; REsp. 931.535/RJ, Rel. Min . FRANCISCO FALCÃO, DJ 05.11.2007. 3 . Agravo Regimental desprovido. (STJ - AgRg no AREsp: 184951 SP 2012/0113099-0, Relator.: Ministro NAPOLEÃO NUNES MAIA FILHO, Data de Julgamento: 23/09/2014, T1 - PRIMEIRA TURMA, Data de Publicação: DJe 09/10/2014)
+
+No caso concreto, porém, é de se ver a peculiaridade do litisconsórcio ativo, que também é um legitimado extraordinário, o qual demanda em nome próprio direito alheio (referente à tutela do meio ambiente). Da mesma sorte, há que se ponderar que se trata de um litisconsórcio unitário (na medida em que o desfecho jurídico será idêntico para todos os demais legitimados extraordinários), de forma que entendo que essa orientação jurisprudencial merece ser, excepcionalmente, afastada para o trato de ações coletivas.
+
+Admito, assim, o ingresso do IBAMA no polo ativo da presente demanda, forte no §2º, do art. 5º, da L7.347/85 (fica facultado ao Poder Público e a outras associações legitimadas nos termos deste artigo habilitar-se como litisconsortes de qualquer das partes).
+
+Retifique-se a autuação.
+
+II. Mérito
+
+1. Da responsabilidade civil em matéria ambiental
+
+Diz o art. 225, §3º, da CF:
+
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações (...)
+
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+Já o art. 14, §1º, da L6.938/81, preconiza:
+
+Art 14 - Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental sujeitará os transgressores:
+
+(...)
+
+§ 1º - Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade. O Ministério Público da União e dos Estados terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente.
+
+E, igualmente, o art. 927, do CC:
+
+Art. 927. (...) Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida
+
+pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+
+A par desses dispositivos, entende-se que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral. Não são admitidas excludentes de responsabilidade, tais como o caso fortuito, a força maior, fato de terceiro ou culpa exclusiva da vítima (STJ. 2ª Seção. REsp 1354536-SE, Rel. Min. Luis Felipe Salomão, julgado em 26/3/2014. Recurso repetitivo. Info 538). Tal é a orientação do TRF1:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. AMBIENTAL. AÇÃO DE REPARAÇÃO CIVIL
+
+DECORRENTE DE DANOS PROVOCADOS AO MEIO AMBIENTE. GRATUIDADE DE
+
+JUSTIÇA . DEFERIMENTO COM EFEITOS EX NUNC. INDEPENDÊNCIA ENTRE AS
+
+INSTÂNCIAS PENAL, CIVIL E ADMINISTRATIVA. RESPONSABILIDADE CIVIL OBJETIVA. ART . 225, § 4º, DA CONSTITUIÇÃO FEDERAL. OBRIGAÇÃO PROPTER REM.
+
+INDENIZAÇÃO POR DANOS MATERIAIS E MORAIS. CABIMENTO . SENTENÇA PENAL
+
+ABSOLUTÓRIA POR INSUFICIÊNCIA DE PROVAS. AUSÊNCIA DE REPERCUSSÃO NA
+
+ESFERA CÍVEL. (...) 4. O STJ, em julgamento submetido ao rito do recurso repetitivo Tema Repetitivo 707 -, firmou entendimento no sentido de que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar. (REsp n . 1.986.814/PR, relatora Ministra NANCY ANDRIGHI, Terceira Turma, julgado em 4/10/2022, DJe de 18/10/2022 (...) (TRF-1 - APELAÇÃO CIVEL: 10066374320194014001, Relator.: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, Data de Julgamento:
+
+27/03/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 27/03/2024 PAG PJe 27/03/2024 PAG)
+
+Basta, para a configuração da responsabilidade, portanto, a existência de uma conduta (comissiva ou omissiva), um dano e um liame de causalidade entre o prejuízo ambiental e o ato perpetrado.
+
+Relativamente à possibilidade de cumulação de pedidos, a compreensão do STJ é na linha de que, quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (STJ, Súmula 629). Da mesma sorte, as obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor (STJ, Súmula 623).
+
+Especificamente quanto aos danos impingidos ao meio ambiente, eles podem ser sistematizados, à luz da orientação do Superior Tribunal de Justiça, da seguinte forma:
+
+Dano
+
+propriamente dito
+
+Dano
+
+remanescente
+
+Dano
+
+interino
+
+Corrigido,
+
+em caráter preferencial,
+
+pela restauração da
+
+situação anterior à
+
+conduta.
+
+É um dano
+
+definitivo, prolongado
+
+no tempo após os
+
+e s f o r ç o s
+
+d a
+
+recuperação ao estado
+
+anterior.
+
+É um dano,
+
+temporário, provisório,
+
+que ocorre entre a
+
+causação da lesão em
+
+s i e a r e p a r a ç ã o
+
+integral, havendo ou
+
+n ã o
+
+d a n o
+
+A respeito dessas espécies de danos ambientais, a doutrina pondera:
+
+(...) a reparação integral do dano ao meio ambiente deve compreender não apenas o prejuízo causado ao bem ou recurso ambiental atingido, como também, na lição de Helita Barreira Custódio, toda a extensão dos danos produzidos em consequência do fato danoso, o que inclui os efeitos ecológicos e ambientais da agressão inicial a um bem ambiental corpóreo que estiverem no mesmo encadeamento causal, como, por exemplo, a destruição de espécimes, habitats, e ecossistemas inter-relacionados com o meio afetado; os denominados danos interinos, vale dizer, as perdas de qualidade ambiental havidas no interregno entre a ocorrência do prejuízo e a efetiva recomposição do meio degradado; os danos futuros que se apresentarem como certos, os danos irreversíveis à qualidade ambiental e os danos morais coletivos resultantes da agressão a determinado bem ambiental.” (MIRRA, Álvaro Luiz Valery. Ação Civil Pública e a Reparação do Dano Ambiental. 2ª ed., São Paulo: Editora Juarez de Oliveira, 2004, fl. 314).
+
+“E se a restauração integral do meio ambiente lesado, com a consequente reconstituição completa do equilíbrio ecológico, depender de lapso de tempo prolongado, necessário que se compense tal perda: é o chamado lucro cessante ambiental, também conhecido como dano interino ou intercorrente.” (FREITAS, Cristina Godoy de Araújo. Valoração do dano ambiental: algumas premissas. In: Revista do Ministério Público do Estado de Minas Gerais. Edição Especial Meio Ambiente: A Valoração de Serviços e Danos Ambientais, 2011, p. 11).
+
+No mesmo sentido, a compreensão do STJ:
+
+(...). A restauração in natura nem sempre é suficiente para reverter ou recompor integralmente, no terreno da responsabilidade civil, o dano ambiental causado, daí não exaurir o universo dos deveres associados aos princípios do poluidor-pagador e da reparação in integrum. 4. A reparação ambiental deve ser feita da forma mais completa possível, de modo que a condenação a recuperar a área lesionada não exclui o dever de indenizar, sobretudo pelo dano que permanece entre a sua ocorrência e o pleno restabelecimento do meio ambiente afetado (= dano interino ou intermediário), bem como pelo dano moral coletivo e pelo dano residual (= degradação ambiental que subsiste, não obstante todos os esforços de restauração). 5. A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos ilegalmente auferidos. (...) STJ. 2ª Turma. REsp 1.180.078/MG, Rel. Min. Herman Benjamin, julgado em 2/12/2010.
+
+Relativamente ao chamado dano moral coletivo, nas palavras do Ministro Mauro Campbell, é a lesão na esfera moral de uma comunidade, isto é, a violação de direito transindividual de ordem coletiva, valores de uma sociedade atingidos do ponto de vista jurídico, de forma a envolver não apenas a dor psíquica, mas qualquer abalo remanescente.
+
+T e m p o r
+
+objetivo promover o
+
+retorno do status quo.
+
+O
+
+d a n o
+
+residual compensa a
+
+n a t u r e z a
+
+p e l a
+
+impossibilidade de
+
+retorná-la ao estado
+
+anterior à lesão.
+
+O
+
+d a n o
+
+intercorrente compensa
+
+a n a t u r e z a p e l o s
+
+prejuízos causados
+
+entre o ato degradante
+
+e sua reparação.
+
+negativo à moral da coletividade, pois o dano é, na verdade, apenas a consequência da lesão à esfera extrapatrimonial de uma pessoa.
+
+Nos dizeres do Ministro Ricardo Villas Boas Cuêva, o dano moral coletivo é o resultado de uma lesão à esfera extrapatrimonial (moral) de determinada comunidade. Ocorre quando o agente pratica uma conduta que agride, de modo totalmente injusto e intolerável, o ordenamento jurídico e os valores éticos fundamentais da sociedade em si considerada, provocando uma repulsa e indignação na consciência coletiva.
+
+O dano moral coletivo reverencia, portanto, uma espécie autônoma e específica de bem jurídico extrapatrimonial, não correlata com aquela amparada pelos danos morais individuais. Sua configuração em caso de violação aos direitos ambientais é acolhida pela dicção do TRF1:
+
+CIVIL, CONSTITUCIONAL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL.
+
+AMAZÔNIA LEGAL . FRAUDES NO SISTEMA DOF/IBAMA. OPERAÇÃO OURO VERDE II.
+
+INDENIZAÇÃO POR DANOS MATERIAIS. AJUSTE DO QUANTUM INDENIZATÓRIO .
+
+MÉDIA DO VALOR DE MERCADO DA MADEIRA. INDENIZAÇÃO POR DANOS MORAIS
+
+COLETIVOS. POSSIBILIDADE. MEIO AMBIENTE . BEM DIFUSO. PREJUÍZO CAUSADO À COLETIVIDADE. SENTENÇA REFORMADA. (...). 4. Considerando-se a natureza de bem difuso do meio ambiente, é pacífico o entendimento do Superior Tribunal de Justiça quanto à possibilidade de condenação por danos morais coletivos sempre que constatada prática ilícita que viole valores e interesses fundamentais de uma coletividade ( REsp 1820000/SE, Rel . Ministro HERMAN BENJAMIN, Segunda Turma, julgado em 17/09/2019, DJe 11/10/2019), bastando a prática de ato ilícito, que cause prejuízo à coletividade, passível de gerar a obrigação de indenizar. 5. (...) (TRF-1 - AC: 00121812720084013900, Relator.: DESEMBARGADOR FEDERAL JAMIL ROSA DE JESUS OLIVEIRA, Data de Julgamento: 06/03/2023, 6ª Turma, Data de Publicação: PJe 08/03/2023 PAG PJe 08/03/2023 PAG)
+
+Enfeixadas essas premissas, passo à análise do caso.
+
+2. Do caso concreto
+
+No caso concreto, o Ministério Público narra que, em diligência realizada em 21/07/2020, a Delegacia Especializada em Conflitos Agrários e Meio Ambiente, em colaboração com outros órgãos, deslocou-se até a Fazenda Nova Esperança (CAR n. PA- 1503606- 094A.5A13.37A8.40FA.AD72.EBCD.C610.4225) com a finalidade de verificar ocorrência de desmatamento constatado por meio de imagens de satélite.
+
+Lá aportando, foram identificados danos ambientais consistentes em um desmatamento de 1.734,32 hectares, no interior da Floresta Nacional de Altamira, unidade de conservação federal, bem como com barracões utilizadas como base aos desmatadores, galões contendo combustível, óleo para uso em motosserra e outros elementos comprobatórios de ocorrência atual de desmatamentos na área.
+
+Na ocasião, foram apreendidos diversos petrechos para a devastação ambiental, nomeadamente: 04 (quatro) motosserras, vasta quantidade de combustível e óleo para motosserra, 01 (um) rádio comunicador (marca VOYAGER, modelo VR-D920), 01 (uma) placa solar, 01 (uma) bateria para utilização do rádio, 01 (uma) motocicleta HONDA/BROS, vermelha, sem placa, chassi 9C2KD05500R230444.
+
+Uma das testemunhas ouvida na ocasião (André Felix de Souza Filho)
+
+afirmou que um grande número de funcionários trabalha para a Fazenda Nova Esperança, sob a condução de MÁRIO SÉRGIO CARDOSO MELO e seu irmão (MÁRIO JÚNIOR ANTUNES MELO), ambos pecuaristas.
+
+Eis as provas documentais que embasam a pretensão ministerial:
+
+a) no Auto de Infração n. 9204917 (id 390411874, fl. 3), indicando a destruição de 302,2 (trezentos e dois) hectares de vegetação nativa na região amazônica objeto de especial preservação, sem autorização ou licença de autoridade ambiental competente, apontando-se como responsável MÁRIO SÉRGIO CARDOSO MELO;
+
+b) no Termo de Embargo n. 752581, vinculado ao auto de infração n.
+
+9204917 (id 390411874, fl. 7, apontando também como responsável MÁRIO SÉRGIO CARDOSO MELO;
+
+c) No Relatório de Apuração de Infrações Administrativas Ambientais (id 390411874, fl. 07), minudenciando a responsabilidade do réu MÁRIO SÉRGIO CARDOSO MELO e a extensão do dano ambiental perpetrado;
+
+d) No Auto de Infração n. CYW6N064 (id 390411874, fl. 54), indicando a infração, cometida por MÁRIO JÚNIOR ANTUNES MELO de prática de destruir 1.774,32 hectares de floresta nativa na região Amazônica, objeto de especial preservação, sem autorização da autoridade ambiental, conforme polígono com coordenadas anexo ao processo.
+
+Há, portanto, fortes elementos documentais que atestam a conduta causadora de degradação ambiental levada a efeito pelos requeridos.
+
+Nessa ordem de ideias, tais elementos permitem concluir pela efetiva responsabilidade dos réus na degradação ambiental narrada na inicial, especialmente considerando que houve inversão do ônus da prova na decisão de id 462350881:
+
+(...)
+
+Outrossim, há presunção de legalidade e veracidade do AI nº CYW6N064, lavrado em desfavor de MARIO SERGIO CARDOSO MELO (id. 390411874 - Pág. 54), assim como Relato de Ocorrência, Termos de Depoimentos (id. 390411874 - Pág. 21/37), devendo a área objeto de autuação e interdição ficar preservada, uma vez que a manutenção da biodiversidade dentro de padrões sustentáveis, incontestavelmente, garante o oferecimento, pela natureza, de fatores ambientais essenciais à vida e ao sustento do ser humano, como água, solo, clima equilibrado.
+
+Friso que foi constatada da destruição de 1.724,32 hectares de floresta nativa na região Amazónica, objeto de especial, preservação, sem autorização da autoridade ambiental competente, cuja área era explorada pelos requeridos MARIO SERGIO CARDOSO e MARIO JUNIOR ANTUNES MELO para futura criação de pasto, destaco depoimento da testemunha ANDRE FELIX DE SOUZA FILHO (id. 390411874 - Pág. 30):
+
+trabalha para o Sr. MÁRIO SÉRGIO, conhecido por "BARÃO", na fazenda deste, não sabendo informar o nome do ramal em que está situada e nem da localidade, afirmando que é a mesma que estava sendo fiscalizada na data de hoje pelos órgãos ambientais; QUE trabalha na construção de cerca, retirando "juquira", alegando fazer serviços gerais, percebendo R$100,00 (cem reais) por diária trabalhada, desde o mês de
+
+fevereiro/2020; QUE na data de hoje (21.07.2020), por volta das 15h00, encontrava-se na companhia do filho de seu patrão MÁRIO VICTOR FERNANDES CARDOSO MELO (conhecido por "BARAOZINHO"), trafegando no veículo VW/AMAROK, BRANCA PLACAS 0KE8948, no ramal situado ao lado da terra fiscalizada, ocasião em que foi abordado por urna equipe da Polícia Civil; QUE prontamente MÁRIO VICTOR atendeu a ordem de parada, descendo do veículo juntamente com o depoente; QUE os policiais questionaram sobre a área ao lado, tendo VICTOR afirmado estar em nome de seu tio (MÁRIO JÚNIOR) e que era trabalhada em conjunto com MÁRIO SÉRGIO; QUE presenciou toda a colaboração por parte do VICTOR com relação as perguntas realizadas pelo policiais; QUE tinha conhecimento que VICTOR era menor de idade, não sabendo informar quem teria entregue o veiculo ao mesmo; QUE presenciou o momento em que os policiais flagraram o uso de rádio comunicador no interior do veículo AMAROK, sendo VICTOR questionado acerca do documento para uso, o que não fora apresentado; QUE diante da situação, os policiais solicitaram que o depoente e VICTOR lhes acompanhassem; QUE se dirigiram a Fazenda Sapucaia, onde estavam outros integrantes dos órgãos que compõe a Operação, ocasião em que novamente presenciou VICTOR colaborando com informações junto ao responsável da SEMAS; QUE após breve conversa, todos deslocaram-se a sede do município de Novo Progresso, ocasião em que no caminho, passou a colaborar com a equipe da Polícia Civil com informações, no sentido de ter conhecimento do desmatamento na área para futura criação de pasto, da existência da casa como apoio na frente do ramal em que fora abordado e do uso de rádios comunicadores entre os acampados, a casa de apoio e o responsável pela Fazenda (MÁRIO SÉRGIO); QUE relatou que os fogos de artifícios encontrados na casa de apoio seriam utilizadas para avisar aos acampados a presença de fiscais ambientais ou policiais na área; QUE no momento em que se deslocava para a sede de Novo Progresso, as equipes depararam-se com o veiculo do patrão do depoente, sendo o mesmo abordado; QUE não acompanhou a conversa entre os Agentes e seu patrão; QUE tomou conhecimento que o veiculo TOYOTA/HILUX. BRANCA estava com rádio comunicador também; QUE não tem qualquer envolvimento com desmatamento na área. (grifou-se).
+
+Ocorre que a concessão da tutela de evidência, conforme o dispositivo ao norte transcrito, somente pode ser concedida liminarmente nas hipóteses dos incisos II e III, o que não se observa na espécie.
+
+Todavia, em perfunctória análise, verifico de plano, a presença dos requisitos autorizadores da tutela de urgência, consubstanciada pela demora, no que tange ao cessamento das atividades lesivas ao meio ambiente na área embargada.
+
+No que concerne aos seus pressupostos, além da identidade do pedido de antecipação da tutela com o pedido constante na inicial, existem outros aferíveis a partir do próprio artigo 300 do CPC, quais sejam, a prova inequívoca daquilo que é alegado na petição inicial quanto à necessidade de proteção ao meio ambiente, albergada em um juízo de verossimilhança por parte do magistrado, fundado num receio de dano irreparável ou abuso de defesa ou o manifesto intento protelatório por parte do réu.
+
+Nesse caminho, extrai-se do art. 225 da Carta Magna de 1988 que o meio ambiente desfruta de especial proteção. A atuação administrativa, portanto, não impede o controle judicial das condutas e atividades lesivas ao meio ambiente. Aliás, como já se posicionou a Corte Suprema, a tutela contra as atividades lesivas ao meio ambiente não se esgota no fato já consumado, mas se prolonga no sentido de evitar a intensificação de seus efeitos.
+
+Relativamente ao pedido de inversão do ônus da prova, é justificado pela interpretação sistemática, ontológica e teleológica do art. 21 da Lei nº 7.347/1985, no sentido de que esse dispositivo, ao se referir ao Título III da Lei nº 8.078/1990, disse menos do que queria (Lex minus quam voluit), pois, em verdade, queria dizer que se aplica à LACP as “normas processuais” do CDC, o que abrange a regra relativa à inversão do ônus da prova, que tem
+
+caráter nitidamente processual.
+
+A inversão do ônus da prova ora aplicada fundamenta-se também no denominado princípio da precaução, norteador do Direito Ambiental, segundo o qual a ausência de certeza científica absoluta não deve servir de pretexto para procrastinar a adoção de medidas efetivas visando a evitar a degradação do meio ambiente. Com base neste princípio, o critério da certeza é substituído pelo critério da probabilidade, com vistas a resguardar, o máximo possível, a integridade do ambiente, eximindo o autor da ação civil pública ambiental de provar o receio de dano. A incerteza científica milita em favor do meio ambiente, carregando-se ao interessado o ônus de provar que as intervenções realizadas não ocasionaram os alegados danos ambientais.
+
+É o entendimento do Superior Tribunal de Justiça, colacionado a seguir:
+
+AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. PROCESSUAL CIVIL.
+
+DIREITO CIVIL E DIREITO AMBIENTAL. CONSTRUÇÃO DE USINA HIDRELÉTRICA.
+
+REDUÇÃO DA PRODUÇÃO PESQUEIRA. SÚMULA Nº 7/STJ. NÃO CABIMENTO.
+
+DISSÍDIO NOTÓRIO. RESPONSABILIDADE OBJETIVA. DANO INCONTESTE. NEXO
+
+CAUSAL. PRINCÍPIO DA PRECAUÇÃO. INVERSÃO DO ÔNUS DA PROVA. CABIMENTO.
+
+PRECEDENTES. 1. (...). 2. (...). 3. A Lei nº 6.938/81 adotou a sistemática da responsabilidade objetiva, que foi integralmente recepcionada pela ordem jurídica atual, de sorte que é irrelevante, na espécie, a discussão da conduta do agente (culpa ou dolo) para atribuição do dever de reparação do dano causado, que, no caso, é inconteste. 4. O princípio da precaução, aplicável à hipótese, pressupõe a inversão do ônus probatório, transferindo para a concessionária o encargo de provar que sua conduta não ensejou riscos para o meio ambiente e, por consequência, aos pescadores da região. 5. Agravo regimental provido para, conhecendo do agravo, dar provimento ao recurso especial a fim de determinar o retorno dos autos à origem para que, promovendo-se a inversão do ônus da prova,proceda-se a novo julgamento. (AGARESP 201201507675. Relator: RICARDO VILLAS BÔAS CUEVA. STJ – TERCEIRA TURMA. DJE DATA:27/02/2013
+
+Dito isso, levando-se em consideração a dificuldade de constatação e avaliação dos danos ambientais, entendo que os documentos apresentados pelo Parquet são suficientes para antecipação parcial dos efeitos da tutela com vistas a determinar que os demandados se abstenham de realizar novos desmatamentos.
+
+Ante tais ponderações, defiro, em parte, o pedido de tutela antecipada, para determinar que os demandados se abstenham de realizar novos desmatamentos, abertura de pastagens e/ou qualquer ato que agrida o meio ambiente na área objeto do presente processo fixando multa diária pelo descumprimento no valor de R$ 5.000,00.
+
+Relativamente ao Cadastro Ambiental Rural, determino a suspensão do CAR em relação à área onde se verificou o dano ambiental em causa uma vez que é documento obrigatório para expedição de autorizações e licenças ambientais, assim como para emissão de Guia de Transporte de Animal (GTA), além de créditos rurais de instituições financeiras e outros benefícios, devendo-se oficiar à SEMAS para que cumpra esta determinação.
+
+Por fim, tendo em vista que, em sede de direito ambiental vige a responsabilidade objetiva do poluidor, declaro a inversão do ônus da prova a este.
+
+Desta sorte, competiria aos requeridos, no curso da instrução, elidir a presunção de veracidade que militava em favor dos autos de infração que foram lavrados em seu desfavor. Calaram, porém, no decorrer da tramitação.
+
+De outro norte, identifico que, pelos mesmos fatos aqui apurados, foi aforada a Ação Penal n. 1001201-57.2020.4.01.3908, tendo sido a sentença proferida naqueles
+
+autos selado a prova de materialidade e de autoria de ambos os acusados. Importo a fundamentação lá expendida para reputar demonstrado o fato narrado na inicial:
+
+Cuida-se de Ação Penal movida pelo Ministério Público Federal em desfavor de MARIO SERGIO CARDOSO MELO, devidamente qualificado nos autos, dando-o como incurso nas sanções previstas no art. 40 c/c 40-A e art. 48, todos da Lei n. 9.605/98, por, supostamente, suprimir aproximadamente 1700 hectares de vegetação no interior de unidade de conservação federal no interior da Floresta Nacional de Altamira/PA e impedir regeneração de florestas previamente suprimidas, referente ao Termo de Embargo n. 752581.
+
+Narra a denúncia que, em diligência realizada em 21/07/2020, equipe da Delegacia Especializada em Conflitos Agrários e Meio Ambiente, em colaboração com outros órgãos públicos, deslocou-se até a Fazenda Nova Esperança com a finalidade de verificar a ocorrência de desmatamento constatado por meio de imagens de satélite.
+
+Relata que, ao chegar no local, os fiscais se depararam com um desmatamento de 1.734,32 hectares, no interior da Floresta Nacional de Altamira, unidade de conservação federal, bem como barracões utilizados como base aos desmatadores, galões contendo combustível, óleo para uso em motosserra e outros indicativos de ocorrência atual de desmatamentos na área.
+
+Indica que foram apreendidos quatro motosserras, vasta quantidade de combustível e óleo para motosserra, um rádio comunicador, uma placa solar, uma bateria para utilização do rádio, uma motocicleta Honda/Bros.
+
+Informa que, no ato da fiscalização, a equipe da SEMAS detectou a derrubada de diversas árvores de lei, tais como castanheira, vasta área destruída no interior de floresta, corte de árvores em área de preservação permanente, utilização de motosserra, desmatamento ao redor de nascente de rio, e estocagem de madeira de forma ilegal.
+
+Aduz que a testemunha André Félix de Souza Filho afirmou que um grande número de funcionários trabalha para a Fazenda Nova Esperança, sob direção do denunciado, a quem reconhece como seu patrão, bem como que o desmatamento era praticado com o objetivo de criar pastagem para bovinos.
+
+Relata que o condutor do flagrante aduziu que o responsável pela área era conhecido por Barão (MARIO SERGIO CARDOSO MELO) e seu irmão JÚNIOR, ambos pecuaristas, os quais faziam uso de um veículo camionete de cor branca e carreta para levar alimentos e objetos diversos aos desmatadores.
+
+Assevera que o denunciado MÁRIO SÉRGIO CARDOSO MELO não apenas é o proprietário da área objeto da perpetração de crimes ambientais, mas igualmente que empreendia as condutas delitivas, organizava e dirigia as atividades criminosas.
+
+Informa que se constatou que Mario Sérgio, no dia 22/06/2019, foi autuado por destruir 302,02 hectares de vegetação nativa na região amazônica, objeto de especial preservação, sem autorização ou licença da autoridade ambiental, consoante o AI n. 9204917, processo Administrativo 02048.001185/2019- 77, lavrando-se o Termo de embargo n. 752581.
+
+Afirma que, após a autuação em junho de 2019 pela prática de desmatamento de floresta no patamar de aproximadamente 300 hectares, o denunciado fora flagrado em conduta idêntica – em área diversa, mas contínua àquela – superando os impressionantes 1.700 hectares.
+
+Destaca que, quando da lavratura do AI n. 9204917 e do Termo de embargo n. 752581, o denunciado foi cientificado da ilicitude da conduta, bem como da interdição da área para que se possibilitasse a regeneração da vegetação, fatos estes ignorados, uma vez que
+
+continuou a expandir a área, utilizando-se grande logística (trabalhadores, motosserras, rádios comunicadores etc.) para o desmatamento ilegal.
+
+(...)
+
+2.1.1. MARTERIALIDADE
+
+O Ministério Público Federal apresentou, como prova da materialidade, Of. N. 105/2020 – DECA/DEMA-Altamira e anexos (id. 330464891); Relatório de monitoramento RM- 08191645-A/2020/CFISC (id. 330471380 - Pág. 1/11); Relatório de Fiscalização (id. 330471380 - Pág. 12/41); IPL 562/2020 (id. 331217352 e id. 331217380); e Laudo Técnico n. 455/2021-ANPMA/CNP (id. 506890353).
+
+Como não houve irresignação pelos réus sobre os documentos apresentados ou acerca da existência dos fatos narrados, entendo presente a materialidade delitiva.
+
+2.1.2. AUTORIA
+
+O réu MARIO JUNIOR ANTUNES MELO confessou a autoria do crime ambiental no interrogatório, informando que contratou uma pessoa para realizar o desmatamento (id. 1487918853 e id. 1487918893). Logo, comprovada a sua autoria.
+
+Em relação ao réu MARIO SERGIO CARDOSO MELO, este informou, em interrogatório (id. 1487918893 e id. 1487960862), que realizou a limpeza da área. Desse modo, considerando que houve limpeza de área de floresta secundária e nativa, pois nasceu espontaneamente, ou seja, trata-se floresta natural em formação, em regeneração ou “outras formas de vegetação”, para efeito da Lei n. 9.605/98, também entendo presente a sua autoria delitiva.
+
+Já havendo um pronunciamento da justiça criminal, selando a materialidade e autoria (inclusive com atuação dolosa) das mesmas condutas aqui narradas, forçoso reconhecer a procedência dos pedidos.
+
+3. Análise da defesa (id 904533064).
+
+A defesa controverte alguns aspectos da pretensão ministerial.
+
+Num primeiro momento, defende a impossibilidade de calcar a quantificação do dano num auto de infração e no auto de infração lavrado unilateralmente pelo órgão ambiental.
+
+Entrementes, imperativo ressaltar que, desde maio de 2021, o CNJ, por intermédio da Recomendação n. 99, recomenda à magistratura brasileira a utilização de dados de sensoriamento remoto e de informações obtidas por satélite na instrução probatória de ações ambientais cíveis ou criminais:
+
+Art. 1o Recomendar a utilização, pelos magistrados, de dados de sensoriamento remoto e de informações obtidas por satélite em conjunto com os demais elementos do contexto probatório, quando for necessário para a instrução probatória de ações ambientais cíveis e criminais.
+
+Em acréscimo, o teor do art. 11 da Resolução CNJ n. 433 reforçou a autorização às magistradas e aos magistrados quanto à possibilidade de se considerarem as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório de ações judiciais ambientais:
+
+Art. 11. Os(As) magistrados(as) poderão considerar as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório das ações judiciais ambientais.
+
+Não há obstáculo, portanto, para a aferição do dano ambiental mediante captação de imagens via satélite. O auto de infração, na mesma ordem de ideias, goza de presunção de veracidade e legitimidade, de sorte que é de se ver que competiria à defesa repudiar o seu conteúdo, mediante provas idôneas.
+
+Referente ao argumento de que o Código Florestal permite o desmatamento de 20% (vinte por cento) da área, ex vi do art. 12, I, a, da L12.561/2012, entendo-o insuficiente. É que competiria à defesa dos réus apontar que o dano causado estava dentro desses patamares (e, portanto, acobertado pela legalidade). Nada foi provado neste aspecto.
+
+Afasto dita argumentação.
+
+Avançando, quanto às objeções no tocante à teoria do risco integral, reputo que não possui incidência no caso concreto, especialmente considerando que há provas de uma conduta dolosa dos agentes para a prática do fato, conforme acentuado na Ação Penal n. 1001201-57.2020.4.01.3908.
+
+Noutro giro, referente à alegada impossibilidade de se cumular as obrigações de recuperar e de indenizar, a alegação esbarra na compreensão remansosa do STJ no sentido de que quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (STJ, Súmula 629).
+
+As objeções quanto ao dano material serão apreciadas em tópico apartado, a seguir.
+
+4. Dos danos materiais
+
+Relativamente à quantificação dos danos materiais, o Ministério Público Federal posicionou-os em R$ 18.522.645,44 (dezoito milhões, quinhentos e vinte e dois mil, seiscentos e quarenta e cinco reais e quarenta e quatro centavos), ancorando-se na Nota Técnica n. 02001.000483/2016-33 DBFLO/IBAMA (id 376707920).
+
+Reputo que a metodologia adotada pelo Ministério Público é adequada e não foi controvertida a contento pelos requeridos. A defesa aponta o cálculo do dano como irracional, desproporcional, carente de razoabilidade. Porém, não houve uma objeção específica e detalhada quanto à metodologia utilizada.
+
+De efeito, a Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA foi criada em um trabalho multidisciplinar, com a conclusão de arbitramento do valor indenizável de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais) para cada hectare na Amazônia, ao levar em consideração a proteção dos fatores relacionados ao meio ambiente contra a extração de madeira e o desmatamento a corte raso. Segundo a orientação do TRF1, ela pode ser acolhida quando não houver dados mais precisos a respeito do dano causado
+
+Nesses parâmetros valorativos, inclino-me em acatar o valor da indenização proposta pelo MPF.
+
+5. Dos danos morais coletivos
+
+Quanto ao pedido de indenização por danos morais difusos, restou demonstrada a ocorrência da alegada lesão, na medida em que o flagrante dano ambiental decorrente da conduta ilícita dos requeridos afeta tanto os indivíduos que habitam e/ou retiram seu sustento da Região Amazônica, como também todos aqueles que fazem jus a um meio ambiente sadio e equilibrado, vale dizer, a sociedade brasileira, de modo geral, impondo-se, dessa forma, o seu ressarcimento, na espécie dos autos (AC 1000667-18.2017.4.01.4200, Des. Federal SOUZA PRUDENTE, TRF1 - QUINTA TURMA, PJe 07/06/2023).
+
+Acolhendo essa proposição, entendo adequado fixar os danos morais coletivos em R$ 50.000,00 (cinquenta mil reais), para cada um dos demandados.
+
+Isso porque o critério de 5% (cinco por cento), geralmente acatado pela orientação do TRF1, tornaria sua satisfação inexequível, ante a falta de recursos para fazer frente aos danos morais e materiais estabelecidos neste ato.
+
+6. Das tutelas específicas
+
+Diante da identificação dos danos ambientais, acolho o pedido do Ministério Público na imposição de obrigação de fazer, consistente na determinação de recuperação da área degradada.
+
+A possibilidade de cumulação com a obrigação de pagar já foi certificada na fundamentação deste ato.
+
+Já o pedido em condenação de obrigação de não fazer em abster-se definitivamente de realizar desmatamentos, fixando-se multa diária por descumprimento no valor de multa diária de R$ 50.000,00 (cinquenta mil reais), a meu ver, não pode ser acolhido, na medida em que se trata de uma obrigação ex lege. Ademais, no curso do processo não aportaram provas de uma reiteração de conduta que permitisse o deferimento de uma tutela de inibição do ilícito, de sorte que o pedido, neste aspecto, não merece trânsito.
+
+Finalmente, tangente à imposição de perda ou suspensão da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público, merece ser acolhido.
+
+A restrição ao acesso às linhas de crédito oficiais e aos benefícios fiscais ao infrator ambiental, além de serem sanções punitivas administrativas previstas no § 8º do art. 72 da Lei n. 9.605 /98, é medida judicial aceita (TRF1, AG 181712020124010000 , Des. Federal JIRAIR ARAM MEGUERIAN , Sexta Turma, e-DJF1 de 12.02.2014).
+
+Diante da gravidade do dano ambiental detectado, o qual, inclusive, foi capitulado como uma conduta criminosa nos autos da Ação Penal correlata, justificada a
+
+imposição da medida aos requeridos.
+
+Dispositivo
+
+ANTE O EXPOSTO, confirmo parcialmente a liminar anteriormente concedida, afastando-a apenas quanto à obrigação de não fazer e:
+
+1) rejeito as preliminares invocadas
+
+2) admito o ingresso do IBAMA no polo ativo da presente demanda, forte no §2º, do art. 5º, da L7.347/85. Retifique-se a autuação.
+
+3) no mérito, julgo parcialmente procedentes os pedidos formulados na inicial (CPC, art. 487, I), para o efeito de:
+
+(3.1) condenar os réus, em caráter solidário, ao pagamento de em R$ 18.522.645,44 (dezoito milhões, quinhentos e vinte e dois mil, seiscentos e quarenta e cinco reais e quarenta e quatro centavos), à guisa de reparação de danos, valor que deverá ser devidamente corrigido, desde a data do evento último evento danoso (21/07/2020) (CC, art. 398; STJ, Súmula 54), conforme os critérios de indexação monetária e juros estabelecido pelo Manual de Cálculos da Justiça Federal, cujo valor deverá ser revertido em favor do fundo de que cuida o art. 13, da L7347/85;
+
+(3.2) condenar os réus, individualmente, ao pagamento de R$ 50.000,00 (cinquenta mil reais) à guisa de danos morais coletivos, os quais deverão ser devidamente corrigidos desde este arbitramento (STJ, Súmula 362), conforme os critérios de indexação monetária e juros estabelecido pelo Manual de Cálculos da Justiça Federal, cujo valor deverá ser revertido em favor do fundo de que cuida o art. 13, da L7347/85;
+
+(3.3) condenar os réus à obrigação de fazer, consistente na recuperação in natura do dano ambiental, mediante a elaboração de projeto de recuperação da área degradada (PRAD), a ser apresentado ao órgão ambiental em até 30 (trinta) dias, observadas as adequações técnicas eventualmente exigidas para a recuperação integral do meio ambiente no local do dano, com a implementação integral do PRAD a ser aprovado pelo IBAMA, iniciando a execução em até 60 (sessenta) dias após a respectiva aprovação e comprovando periodicamente nos autos as medidas adotadas para esta finalidade até o término do cronograma estipulado, sob pena de multa de R$ 1.000,00 (mil reais) diários por dia de descumprimento involuntário;
+
+(3.4) impor aos réus a penalidade de suspensão das linhas de crédito e possibilidade de contratar com o Poder Público, pelo prazo de 3 (três) anos, nos termos do art. 72, §8º, da L9.605/98, determinando-se que seja oficiado, após o trânsito em julgado deste ato, a União, Estado do Pará e Município de Itaituba e Altamira a respeito da medida.
+
+Determino, ainda, a expedição de ofício ao Cartório de Registro de Imóveis competente para que se faça a averbação da sentença na matrícula respectiva, por aplicação do artigo 167, I, alínea 21, da L6.015/73, com vistas a salvaguardar o interesse público e a boa-fé objetiva.
+
+Em razão da simetria, descabe a condenação em honorários advocatícios e custas da parte requerida em ação civil pública, quando inexistente má-fé, de igual sorte como ocorre com a parte autora, por força da aplicação do art. 18 da L7.347/1985. (STJ, AgInt nos EREsp n. 1.544.693/CE, Rel. Ministra Laurita Vaz, Corte Especial, julgado em 13/8/2019, DJe 22/8/2019; AgInt no AREsp n. 506.723/RJ, Rel. Ministro Og Fernandes, Segunda Turma, julgado em 9/5/2019, DJe 16/5/2019 e AgInt nos EDcl no AgInt nos EDcl no AREsp n. 317.587/SP, Rel. Ministro Sérgio Kukina, Primeira Turma, julgado em 26/3/2019, DJe 1º/4/2019.
+
+Diante da rejeição do pedido de obrigação de não fazer, submeto esta decisão à remessa oficial, aplicando-se o teor do art. 19 da L4.4717/65.
+
+Publicação e registro automático. Intimem-se.
+
+Brasília/DF, 2 de abril de 2025.
+
+PABLO KIPPER AGUILAR
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: PABLO KIPPER AGUILAR - 02/04/2025

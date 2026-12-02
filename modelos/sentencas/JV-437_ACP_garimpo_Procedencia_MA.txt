@@ -1,0 +1,196 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-437
+Ação civil pública · Garimpo e mineração · Procedência
+Processo: 1045809-17.2022.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência
+Temas: Garimpo e mineração; Licenciamento; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Recuperação da área e PRAD; Revelia
+Municípios citados: Pinheiro
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1045809-17.2022.4.01.3700
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: UNIÃO FEDERAL
+
+POLO PASSIVO:CARLOS CESAR PEREIRA
+
+Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+S E N T E N Ç A
+
+I - Relatório
+
+Trata-se de ação civil pública ajuizada pela União Federal em face de Carlos César Pereira, tendo por objeto a responsabilização civil do réu, com fundamento na prática de lavra clandestina de argila no Município de Pinheiro/MA, sem prévia autorização da Agência Nacional de Mineração (ANM) e sem licenciamento ambiental, violando assim tanto a legislação ambiental quanto a minerária.
+
+A parte autora alega que, conforme apurado em fiscalização realizada pela ANM, a lavra clandestina gerou tanto dano patrimonial à União quanto dano ambiental difuso, uma vez que o bem explorado (argila) é recurso mineral de titularidade da União, ao passo que a exploração irregular teria causado degradação da área correspondente a 1.319 m², com profundidade de 3 metros, totalizando 3.957 m³ de material extraído.
+
+Requer, com fundamento na Constituição Federal (arts. 20, 176 e 225), na Lei 6.938/1981, na Lei 7.347/1985 e no Código Civil (arts. 884 e 927), a condenação do réu ao ressarcimento patrimonial no valor de R$ 31.181,16, e à recuperação da área degradada, mediante apresentação de PRAD (Plano de Recuperação de Área Degradada) a ser aprovado por órgão ambiental estadual competente. Alternativamente,
+
+requereu o pagamento do valor equivalente à recomposição, a ser revertido ao Fundo Nacional do Meio Ambiente. Pede ainda a concessão de tutela provisória de evidência para indisponibilidade de bens do réu, no limite do dano estimado, a fim de garantir a eficácia do provimento final.
+
+Por meio da decisão interlocutória ID 1297515788 foi indeferido o pedido de tutela provisória, ao argumento de ausência de indícios de dilapidação patrimonial ou de risco à utilidade do processo.
+
+Posteriormente, o Ministério Público Federal, na condição de fiscal da lei, apresentou o parecer PR-MA-MANIFESTAÇÃO-3309/2023 (ID 1519096855), no qual reconheceu a legitimidade da União quanto ao pleito de ressarcimento, mas arguiu sua ilegitimidade para requerer judicialmente a recuperação ambiental. Por tal fundamento, pugnou pela extinção parcial da ação quanto ao pedido ambiental,.
+
+A União, por seu turno, (ID 1905954192), impugnou o entendimento do MPF , reafirmando sua legitimidade para ajuizar a presente ação com base na Constituição Federal (arts. 23 e 225), na Lei Complementar 140/2011 e na Lei 7.347/1985.
+
+Por meio da decisão interlocutória ID 2116812658, o juízo rejeitou a alegação de ilegitimidade ativa da União,
+
+Citado pessoalmente, o requerido não contestou o feito, razão pela teve sua revelia decretada no expediente ID 2146145299.
+
+É o relatório.
+
+II - Fundamentação
+
+A presente ação civil pública, conforme relatado, tem por escopo a reparação de danos decorrentes da extração de argila sem a devida autorização legal, consubstanciados no ressarcimento de danos materiais ao patrimônio mineral da União, bem como na recomposição dos danos ambientais causados pela atividade ilícita.
+
+O fatos narrados na inicial apresentam-se incontroversos, já que o requerido, pessoalmente citado, não apresentou defesa, aplicando-se os efeitos da revelia previstos no art. 344 do CPC: Se o réu não contestar a ação, será considerado revel e presumir-se-ão verdadeiras as alegações de fato formuladas pelo autor.
+
+A conduta ilícita se encontra descrita no relatório de fiscalização (PARECER Nº 118/2022/NPFAM-MA/GER-MA) acostado ao id 1288605769 - Pág. 6, nos seguintes termos:
+
+Ao acessarmos a área de propriedade do Sr. Carlos César Pereira, fomos recebidos por sua esposa, a Sra. Ana Lurdes Pereira Costa, em razão de seu marido se encontrar hospitalizado naquele município. A Sra. Ana Lurdes nos informou que a extração da Argila tinha o objetivo de fazer o nivelamento do terreno e que na oportunidade comercializaram o material extraído. Informou que as atividades de extração não tinham autorização da ANM nem tão pouco a devida Licença Ambiental de Operação. Obtivemos as coordenadas
+
+geográficas do local por meio de averiguação em aparelho de GPS, onde foi localizada a frente de lavra (Ponto 01: 02°33’22,5”S/45°08’54,3”W). Desta forma, a atividade foi considerada clandestina, ocasião em que fora aplicado o Auto de Paralisação AP 155/2021 – Em desfavor do Sr. Carlos César Pereira, documento que foi assinado e recebido por sua companheira a Sra. Ana Lurdes Pereira Costa.
+
+(...)
+
+A extração de Argila no momento da vistoria encontrava-se com as atividades paralisadas, conforme mapa e fotos do anexo fotográfico, foi realizada por meio de escavadeira, que no mesmo ciclo fazia carregamento dos caminhões dos compradores. A área lavrada não apresentando indícios de recuperação ambiental no momento da vistoria.
+
+(...)
+
+3. CONCLUSÃO/RECOMENDAÇÃO Em demanda solicitada pela chefia do setor de fiscalização visando atender solicitação do Ministério Público de Pinheiro/MA, foi realizada na localidade Pacas no Município de Pinheiro/MA, constatamos que CARLOS CÉSAR PEREIRA realizou atividades de lavra clandestina de Argila/Barro sem a devida a autorização da ANM e sem licença ambiental, cujo volume extraído foi estimado em 3.957 m³ (três mil, novecentos e cinquenta e sete metros cúbicos). Considerando o preço da tabela de pauta da SEFAZ/MA (Portaria 201/2021) de 7,88 R$/m³ para o bem mineral em comento, obtém-se valor total da venda de R$ 31.181,16 (Trinta e um mil cento e oitenta e um reais e dezesseis centavos).
+
+Referido relatório se encontra ainda instruído com o Auto de Paralisação n. 155 (id 1288605769 - Pág. 9) e com diversas imagens fotográficas da área explorada, as quais demonstram as largas proporções da extração ilegal do mineral.
+
+Demonstrados os contornos da prática ilícita, passo à apreciação dos pedidos formulados.
+
+Do Ressarcimento Patrimonial à União Federal
+
+Nos termos do art. 176 da Constituição Federal, os recursos minerais no Brasil se constituem propriedade da União e sua exploração pelos particulares se encontra condicionada à prévia autorização, concessão ou licença expedida pelo órgão competente, in casu, a Agência Nacional de Mineração (AMN).
+
+Em se tratando da extração de argila pelo proprietário do solo, aplicável o regime de licenciamento na forma prevista pela Lei n. 6.567/78, in verbis:
+
+Art. 1º Poderão ser aproveitados pelo regime de licenciamento, ou de autorização e concessão, na forma da lei:
+
+III - argilas para indústrias diversas; (Redação dada pela Lei nº 13.975, de 2020)
+
+Art . 2º - O aproveitamento mineral por licenciamento é facultado exclusivamente ao proprietário do solo ou a quem dele tiver expressa autorização, salvo se a jazida situar-se em imóveis pertencentes a pessoa jurídica de direito público, bem como na hipótese prevista no § 1º do art. 10.
+
+Art . 3º - O licenciamento depende da obtenção, pelo interessado, de licença específica, expedida pela autoridade administrativa local, no município de situação da jazida, e da efetivação do competente registro no Departamento Nacional da Produção Mineral... (atual ANM).
+
+Por outro lado, a inobservância ao regramento supra, por meio da conduta de exploração de argila sem o devido licenciamento pela AMN, se constitui crime em contra o patrimônio, conduta descrita no art. 2º da Lei n. 8.176/91 nos seguintes termos:
+
+Art. 2° Constitui crime contra o patrimônio, na modalidade de usurpacão, produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo. Pena: detenção, de um a cinco anos e multa.
+
+A par das sanções de cunho penal, deve ainda o infrator proceder ao ressarcimento do patrimônio mineral usurpado, haja vista que a conduta de extração ilegal, para fins comerciais e obtenção de lucro, enseja enriquecimento ilícito às custas do patrimônio nacional, afigurando-se se claramente causa de danos materiais indenizáveis. Não há que se olvidar o que preleciona o art. 927 do Código Civil, com seguinte redação: "Quem causar dano a outrem por ato ilícito deve repará-lo".
+
+Pela pertinência, trago à colação parte do voto proferido pela Desembargadora Federal Daniele Maranhão no julgamento da AC 0055302- 12.2011.4.01.3800, publicado no e-DJF1 24/01/2020:
+
+A lavra irregular de recursos minerais, sabidamente pertencente à União (art. 20, IX, da Constituição Federal), gera prejuízo ao patrimônio público, já que sua extração se concretiza sem a necessária autorização e sem pagamento de qualquer importância pela exploração, sem aqui abordar os danos ao meio ambiente e a lesão a interesses difusos Além disso, a necessidade de adoção de medidas dissuasórias quanto à prática irregular da atividade, ampara-se no fato de que a exploração de recursos minerais sem autorização frustra a necessidade de controle por parte do poder público quanto ao usufruto desse recurso não renovável, além de gerar danos ambientais pela exploração fora dos padrões exigidos com o propósito de minorar os efeitos da atividade.
+
+No tocante ao valor a ser fixado a título de indenização pelos danos materiais em tela, a União houve por adotar, como parâmetro para sua fixação, o valor de mercado alcançado pela argila ilegalmente extraída, nos termos de jurisprudência sobre o tema.
+
+Nesse passo, tendo a ANM estimado em 3.957 m³ (três mil, novecentos e cinquenta e sete metros cúbicos), o volume extraído, o valor da indenização deverá corresponder ao preço de venda da argila, consoante fixado em tabela da SEFAZ/MA, no valor de 7,88 R$/m³.
+
+Esta é a recomendação da ANM constante do PARECER Nº 118/2022/NPFAM-MA/GER-MA (id 1288605769, fls. 07).
+
+Considerando o preço da tabela de pauta da SEFAZ/MA (Portaria 201/2021) de 7,88 R$/m³ para o bem mineral em comento, obtém-se valor total da venda de R$ 31.181,16 (Trinta e um mil cento e oitenta e um reais e dezesseis centavos).
+
+Adoto, portanto, o valor indicado pela autora na exordial, fixando em R$ 31.181,16 (trinta e um mil cento e oitenta e um reais e dezesseis centavos) o montante a ser pago pelo demandado a título de ressarcimento pelos danos causados ao patrimônio da União, em decorrência da extração ilegal de 3.957 m³ (três mil, novecentos e cinquenta e sete metros cúbicos) de argila.
+
+Da Recomposição dos Danos Ambientais
+
+A disciplina legal atinente à atividade de mineração, para além da previsão de exigências de cunho administrativo, demanda ainda a observância de parâmetros ambientais para que a atividade possa ser exercida em plena consonância com ordenamento jurídico pátrio, uma vez que se trata de atividade potencialmente poluidora e apta a causar degradação ambiental.
+
+Tais parâmetros devem estar previsto no licenciamento ambiental, cujo escopo principal é o de evitar, ou mitigar, os impactos ambientais negativos decorrentes da atividade mineradora, sem prejuízo de iniciativas voltadas à recuperação de áreas degradadas pela atividade, bem como de indenização/reparação pelos danos ambientais causados, tudo na forma prevista pela Lei da Política Nacional do Meio Ambiente (Lei n. 6.931/81), Art. 2º, VIII, Art. 9º, IV, Art. 10 e Art. 14, § 1º.
+
+No tocante à atividade mineradora, o Decreto n. 9.406/2018, que regulamenta o Código de Mineração (Decreto-Lei n. 227/1967), traz previsão específica sobre as responsabilidades ambientais do minerador, com a seguinte redação:
+
+Art. 5º (...)
+
+§ 2º O exercício da atividade de mineração implica a responsabilidade do minerador pela: (Redação dada Pelo Decreto nº 10.965, de 2022)
+
+I - prevenção, mitigação e compensação dos impactos ambientais decorrentes dessa atividade, incluídos aqueles relativos ao bem-estar das comunidades envolvidas e ao desenvolvimento sustentável no entorno da mina; (Incluído Pelo Decreto nº 10.965, de 2022)
+
+IV - recuperação ambiental das áreas impactadas. (Incluído Pelo Decreto nº 10.965, de 2022)
+
+Sobre a exigência de apresentação de plano de recuperação de área degrada, o Decreto n. 97.632/1989, o qual regulamentou o Artigo 2°, inciso VIII, da Lei n° 6.938/1981, fixa as seguintes obrigações:
+
+Art. 1° Os empreendimentos que se destinam à exploração de recursos minerais deverão, (...), submeter à aprovação do órgão ambiental competente, plano de recuperação de área degradada.
+
+Art. 2° Para efeito deste Decreto são considerados como degradação os processos resultantes dos danos ao meio ambiente, pelos quais se perdem ou se reduzem algumas de suas propriedades, tais como, a qualidade ou capacidade produtiva dos recursos ambientais.
+
+Art. 3° A recuperação deverá ter por objetivo o retorno do sítio degradado a uma forma de utilização, de acordo com um plano preestabelecido para o uso do solo, visando a obtenção de uma estabilidade do meio ambiente.
+
+Por fim, observe-se ainda que, para o licenciamento da atividade de extração de argila, o Decreto n. 9.406/2018 estabelece que:
+
+Art. 39 (...)
+
+§ 1º A efetivação do registro de licenciamento pela ANM em área livre, desde que devidamente instruído em conformidade com os procedimentos e os requisitos estabelecidos em Resolução da ANM, será concluída no prazo de sessenta dias, contado da data de apresentação da licença ambiental competente.
+
+É de se concluir, portanto, que nenhuma atividade mineradora, ainda que se constitua em simples extração de argila para fins diversos, prescinde do prévio licenciamento ambiental e da apresentação do plano de recuperação de área degradada, sob pena de incorrer em infração administrativa, bem como no crime de natureza ambiental tipificado no artigo 55 da Lei n. 9.605/98.
+
+No caso dos autos, a conduta ilegal do demando, além de violar toda a disciplina jurídica ao norte exposta, causou a degradação da qualidade ambiental da área explorada, em face da alteração adversa de suas características (art. 3º, III, da Lei n. 6.931/81).
+
+Destaque-se, nesse sentido, que as imagens acostadas aos autos comprovam, dentre outros elementos, a remoção total da cobertura vegetal da área, com prejuízo à fauna e à flora locais, a alteração da qualidade do solo, o qual se tornou compactado e exposto à erosão, além da evidente degradação da paisagem natural. Não há dúvida, portanto, da perda de propriedades da área, com o comprometimento da capacidade produtiva dos recursos ambientais uma vez ali existentes. (Decreto n. 97.632/1989, Art. 2º).
+
+Assim, nos termos da legislação supra transcrita, com destaque para o art. 14, §1º, da Lei n. 6.931/81, encontra-se o requerido sujeito à obrigação de reparar os danos causados, independentemente da existência de culpa ou dolo.
+
+Sobre a responsabilidade civil ambiental, o Superior Tribunal de Justiça já teve oportunidade de assentar em sede de Recurso Especial Repetitivo, no Tema n. 707, segundo o qual a responsabilidade por dano ambiental é objetiva e em sua modalidade
+
+mais rigorosa, ou seja, pelo risco integral, sendo, portanto, incabível a oposição de excludente de ilicitude: “a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato (...).” (STJ- Segunda Seção- Recurso Especial 1374284 / Mg Ministro Relator Luis Felipe Salomão, julgado em 27/08/2014, DJe 05/09/2014)
+
+Conforme já exaustivamente exposto, o requerido extraiu sem licença ambiental, e sem a apresentação de plano de recuperação, 3.957 m³ (três mil, novecentos e cinquenta e sete metros cúbicos) de argila, causando a degradação da qualidade ambiental da área explorada. Portanto, é evidente o dano ambiental decorrente da conduta descrita, bem como o nexo de causalidade entre a conduta da requerido e o dano perpetrado.
+
+Os pedidos formulados, portanto, merecem integral acolhida.
+
+III. Dispositivo
+
+Diante do exposto, JULGO PROCEDENTE o pedido, nos termos do art. 487, inciso I, do Código de Processo Civil, para condenar Carlos César Pereira:
+
+i) na obrigação específica de fazer, consistente na recuperação da área degradada mediante cumprimento de Plano de Recuperação de Áreas Degradadas – PRAD;
+
+ii) referida obrigação será cumprida mediante a tomada das seguintes medidas:
+
+a) a elaboração e a apresentação de PRAD à Secretaria de Estado do Meio Ambiente e Recursos Naturais do Maranhão (SEMA), realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que a SEMA verifique o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá sob pena de multa diária de R$ 200,00 (duzentos reais), em caso de descumprimento das obrigações acima enumeradas pelo requerido;
+
+c) a SEMA terá o prazo de 90 (noventa) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência; e
+
+d) o requerido deve comunicar, por escrito, à ANM e à União Federal, em São Luís/MA, da submissão do projeto de recuperação da área desmatada à SEMA/MA, para fiscalização, para fins de controle dos prazos ora estipulados;
+
+iii) na hipótese do réu já não mais ser o proprietário ou posseiro da área degradada, condeno-o ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição de área degradada equivalente, em local a ser indicado pela SEMA/MA, devendo ser cumprido nos mesmos prazos e forma indicadas no item ii);
+
+iv) ao pagamento à União Federal de indenização por danos materiais, em decorrência da extração ilegal de 3.957 m³ (três mil, novecentos e cinquenta e sete metros cúbicos) de argila, fixada no valor de R$ 31.181,16 (trinta e um mil cento e oitenta e um reais e dezesseis centavos), a ser atualizado, nos termos do Manual de Cálculos da Justiça Federal, com juros desde a data do evento danoso; considero como a data do evento danoso (extração ilegal de argila) para fins de atualização da indenização objeto da presente condenação, a data da lavratura do Auto de Paralisação n. 155;
+
+Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel.
+
+Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Registre-se. Intimem-se.
+
+São Luís/MA, data de assinatura do documento.
+
+assinatura digital
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal em Auxílio
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

@@ -1,0 +1,246 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-202
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1001568-90.2020.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Obrigação propter rem; Imagens de satélite (PRODES/DETER); Dano moral coletivo; Responsabilidade objetiva e risco integral; Recuperação da área e PRAD
+Municípios citados: Cumaru do Norte
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+1.
+
+2.
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1001568-90.2020.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA), INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REU: ELISLETI VENTURA DE SOUZA, JOSE RUBENS MACHADO
+
+Advogado do(a) REU: TARLYS HENRIQUE CARNEIRO ASSUNCAO - TO4812
+
+SENTENÇA EM MUTIRÃO
+
+(NOS TERMOS DA PORTARIA COGER 15/2025)
+
+I - Relatório
+
+Trata-se de ação civil pública por dano ambiental, ajuizada pelo Ministério Público Federal (MPF) com posterior ingresso do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) como litisconsorte ativo, em face de José Rubens Machado e Elisleti Ventura de Souza, no âmbito do Projeto Amazônia Protege, iniciativa que visa à responsabilização civil objetiva de agentes causadores de desmatamentos ilegais na Amazônia Legal.
+
+Os demandantes imputam aos demandados a responsabilidade civil por desmatamento não autorizado de 318,17 hectares (trezentos e dezoito hectares e dezessete ares) de vegetação nativa, ocorrido no município de Cumaru do Norte, Estado do Pará, durante o período compreendido entre agosto de 2017 e julho de 2018. A ação baseia-se em detalhada análise técnica elaborada conjuntamente pelo MPF e IBAMA (ID 235363376), que estabeleceu a vinculação das áreas degradadas aos Cadastros Ambientais Rurais (CARs) registrados em nome dos réus, na seguinte proporção:
+
+José Rubens Machado: titular do CAR nº PA-1502764-47C4990FDC824C09F8FCB9BC6BDF2FF0, com área desmatada diretamente vinculada ao seu cadastro de 38 (trinta e oito) hectares; Elisleti Ventura de Souza: titular do CAR nº PA-1502764-CDDDD552C48F4BF7B70692421C312E8D,
+
+com área desmatada diretamente vinculada ao seu cadastro de 1 (um) hectare.
+
+Devidamente citados, ambos os réus apresentaram contestação. A ré Elisleti Ventura de Souza (ID 1668508973) negou a prática do dano ambiental, atribuindo o desmatamento a incêndio provocado por terceiros, fato que, segundo alega, teria sido devidamente registrado em boletim de ocorrência (anexado sob ID 1668508980). Argumentou ainda que o incêndio teria ocorrido em 2019, posteriormente ao período indicado na inicial como de ocorrência do desmatamento (2017-2018). Invocou sua condição de agricultora familiar em situação de vulnerabilidade socioeconômica, pleiteando a improcedência da ação.
+
+Por sua vez, o réu José Rubens Machado (ID 1670369988), em síntese, não contestou diretamente a existência do dano ambiental, mas alegou que havia alienado informalmente parte substancial da posse da área antes da ocorrência do desmatamento, especificamente no ano de 2015, embora admitindo não ter providenciado a atualização do Cadastro Ambiental Rural. Sustentou também ser pequeno produtor rural em condição de fragilidade socioeconômica, envolvido em disputas possessórias na região (Processo nº 000003- 15.2006.8.14.0045, em trâmite na Vara Agrária competente), argumentando que não poderia ser responsabilizado por danos em áreas que já não estavam sob seu controle efetivo quando da ocorrência do desmatamento.
+
+O Ministério Público Federal apresentou réplica (ID 2124166613), reafirmando a responsabilidade objetiva e propter rem dos réus, destacando que a manutenção dos respectivos nomes nos registros do CAR, sem providências administrativas para sua retificação, atrai o dever de reparação ambiental. Enfatizou ainda que a responsabilidade civil ambiental independe de culpa e é solidária entre todos os causadores do dano, diretos ou indiretos, sendo irrelevantes questões possessórias subjacentes para fins de reparação do dano ambiental.
+
+O IBAMA, na qualidade de litisconsorte ativo, manifestou-se (ID 2124351047) ratificando integralmente as razões expostas pelo Ministério Público Federal, pugnando pela procedência integral dos pedidos formulados na inicial.
+
+Os réus arrolaram testemunhas (ID 2127816390) visando comprovar as alegações de suas contestações, em especial a transferência da posse antes do desmatamento, hipossuficiência e não autoria do dano.
+
+Os autos vieram conclusos para julgamento.
+
+É o relatório. Decido.
+
+II – Fundamentação
+
+1. Da desnecessidade de dilação probatória
+
+O processo comporta julgamento antecipado do mérito, nos termos do art. 355, I, do CPC, tendo em vista que as questões controvertidas são predominantemente de direito e as provas documentais juntadas aos autos são suficientes para o deslinde da controvérsia.
+
+A materialidade do dano ambiental está evidenciada pelo laudo técnico baseado no monitoramento PRODES/INPE de 2018, que identificou o desmatamento de 318,17 hectares de vegetação nativa na Amazônia Legal sem autorização ambiental.
+
+A prova testemunhal requerida pelos réus não se mostra necessária para a solução da controvérsia, considerando a natureza objetiva e propter rem da responsabilidade civil ambiental, que prescinde da comprovação de autoria direta do dano, bastando o vínculo com o imóvel, já devidamente comprovado pelo Cadastro Ambiental Rural (CAR).
+
+Nesse sentido, o art. 370, parágrafo único, do CPC/2015 autoriza o juiz a indeferir "as diligências
+
+inúteis ou meramente protelatórias", situação que se verifica no caso concreto, uma vez que a prova testemunhal não teria o condão de modificar o dever de reparação ambiental, considerando a natureza propter rem da obrigação e o vínculo formal dos réus com o imóvel.
+
+Por tais razões, não havendo necessidade de dilação probatória, passo ao julgamento antecipado do mérito, com fulcro no art. 355, I, do CPC.
+
+2. Da Responsabilidade Civil Ambiental – Natureza Objetiva e Propter Rem
+
+O sistema jurídico brasileiro consagra, em matéria ambiental, um regime especial de responsabilidade civil, caracterizado pela adoção conjunta de três pilares fundamentais: (i) responsabilidade objetiva, (ii) teoria do risco integral e (iii) natureza propter rem da obrigação.
+
+A Constituição Federal, em seu art. 225, §3º, estabelece que "as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados". Em complemento, o art. 14, §1º, da Lei nº 6.938/81 (Política Nacional do Meio Ambiente), prevê expressamente que "é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade".
+
+Referidos dispositivos normativos consagram a responsabilidade objetiva em matéria ambiental, tornando prescindível a demonstração de dolo ou culpa para configuração do dever de reparar. Basta, portanto, a demonstração do dano e do nexo de causalidade entre a conduta e o resultado para caracterização da responsabilidade civil.
+
+Além disso, a responsabilidade civil ambiental possui natureza propter rem, ou seja, adere ao título de domínio ou posse, sendo transmitida ao sucessor, independentemente de este ter sido ou não o causador direto do dano. O adquirente de imóvel rural em que já ocorreu degradação ambiental assume o ônus de recuperar a área, ainda que não tenha contribuído para o desmatamento. Da mesma forma, aquele que mantém vínculo formal com o imóvel (como o registro no CAR) atrai para si o dever de reparação (Tema 1.024 STJ).
+
+No caso concreto, é incontroversa a ocorrência de desmatamento ilegal de 318,17 hectares no município de Cumaru do Norte/PA, entre agosto de 2017 e julho de 2018, conforme comprovado pelas imagens de satélite e laudos técnicos anexados aos autos.
+
+Da mesma forma, restou demonstrada a vinculação direta de parte dessa área desmatada (38 hectares) ao Cadastro Ambiental Rural de José Rubens Machado e outra parte (1 hectare) ao CAR de Elisleti Ventura de Souza, conforme Laudo PRODES-8575.
+
+Foi anexado aos autos o Laudo Técnico PRODES-8575, elaborado pela equipe técnica do Projeto Amazônia Protege, que confirmou, com maior precisão técnica, a vinculação direta de 38 (trinta e oito) hectares de área desmatada ao CAR de José Rubens Machado e 1 (um) hectare ao CAR de Elisleti Ventura de Souza, como parcelas individualizadas da área total desmatada de 318,17 hectares.
+
+Os réus não comprovaram a regularidade do desmatamento, ou seja, não apresentaram autorização administrativa para supressão de vegetação emitida pelo órgão ambiental competente. Tampouco produziram documentos idôneos que comprovassem sua desvinculação formal da área antes da ocorrência do dano.
+
+A alegada alienação informal da posse por José Rubens Machado não se fez acompanhar de prova documental suficiente, nem de providências administrativas para retificação ou cancelamento do CAR. Da mesma forma, Elisleti Ventura de Souza não apresentou prova técnica que permitisse vincular o incêndio relatado em boletim de ocorrência (datado de 2019) ao desmatamento detectado em período anterior (2017-2018).
+
+Importa ressaltar que a manutenção do registro no CAR, sem providências para sua atualização, configura
+
+manifestação de domínio ou posse sobre o imóvel rural, atraindo a responsabilidade propter rem pela reparação dos danos ambientais verificados na área.
+
+Assim, com base no conjunto probatório dos autos e nos consolidados princípios jurídicos aplicáveis à matéria, resta configurada a responsabilidade civil objetiva dos réus, na proporção das áreas vinculadas aos seus respectivos CARs (José Rubens: 38 hectares; Elisleti: 1 hectare).
+
+3. Da Análise do Conflito Fundiário Invocado por José Rubens Machado
+
+O réu José Rubens Machado invocou, em sua defesa, a existência de ação possessória agrária (Processo nº 000003-15.2006.8.14.0045), na qual discute o direito de posse sobre a área em litígio, alegando ter perdido o controle efetivo sobre parte substancial do imóvel antes da ocorrência do desmatamento, em razão de esbulho ou turbação possessória.
+
+Tal argumento, contudo, não constitui óbice ao prosseguimento da presente ação civil pública, tampouco afasta a responsabilidade ambiental do réu. Isso porque, conforme já explicitado, a responsabilidade civil ambiental não depende de domínio ou posse legítima, mas de vínculo material ou formal com o imóvel, que permanece caracterizado pela manutenção do CAR em nome do réu.
+
+O Cadastro Ambiental Rural nº PA-1502764-47C4990FDC824C09F8FCB9BC6BDF2FF0, emitido originalmente em 2012 e atualizado em período posterior, permanece ativo em nome de José Rubens Machado, vinculando-o formalmente à área de 38 hectares identificada como desmatada no Laudo PRODES-8575.
+
+Assim, o conflito fundiário invocado pelo réu José Rubens Machado, embora possa ser relevante em outras searas jurídicas, não constitui excludente de responsabilidade no âmbito da reparação ambiental, razão pela qual mantenho sua responsabilização na proporção da área vinculada ao seu cadastro (38 hectares).
+
+4. Da Sobreposição com o Sistema Nacional de Cadastro de Imóveis (SNCI) e FORTEX Engenharia
+
+O Laudo PRODES-8575, embora confirme a vinculação direta de áreas desmatadas aos CARs dos réus (José Rubens: 38 hectares; Elisleti: 1 hectare), também aponta a existência de sobreposição cadastral com área registrada no Sistema Nacional de Cadastro de Imóveis (SNCI) em nome da empresa FORTEX Engenharia Ltda., a qual, segundo o documento técnico, seria formalmente responsável pela totalidade da área no referido sistema.
+
+Tal circunstância, contudo, não elide a responsabilidade dos réus pelas parcelas vinculadas aos seus respectivos CARs. A responsabilidade ambiental é fracionável e solidária, permitindo a responsabilização de cada agente conforme sua parcela de contribuição para o dano, sem prejuízo de eventual responsabilização futura de outros envolvidos.
+
+A existência de múltiplos cadastros sobrepostos para a mesma área é, infelizmente, situação recorrente na região amazônica, fruto da histórica desorganização fundiária e da multiplicidade de sistemas cadastrais com finalidades distintas. No entanto, tal sobreposição não constitui óbice à responsabilização daqueles cujo vínculo com o imóvel e com o dano restou demonstrado nos autos, como é o caso dos réus.
+
+É importante destacar que o Cadastro Ambiental Rural (CAR) constitui instrumento de regularização ambiental, previsto no art. 29 da Lei nº 12.651/2012 (Código Florestal), por meio do qual o proprietário ou possuidor declara, sob responsabilidade civil e penal, as características ambientais de seu imóvel rural. A inscrição no CAR, portanto, constitui declaração unilateral que vincula seu titular, gerando presunção relativa de domínio ou posse para fins ambientais.
+
+1.
+
+2.
+
+No presente caso, o vínculo entre os CARs dos réus e as áreas especificamente desmatadas foi tecnicamente comprovado, por meio do cruzamento de dados georreferenciados, permitindo sua responsabilização individual pelas parcelas do dano que lhes são diretamente atribuíveis, sem prejuízo da responsabilidade de terceiros por outras parcelas da área total desmatada (318,17 hectares).
+
+5. Dever de Reparação e e Indenização
+
+5.1. Recuperação da área degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. Os réus deverão promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+5.2. Indenização por Danos Materiais Ambientais
+
+A reparação integral do dano ambiental compreende não apenas a obrigação de recompor o meio ambiente degradado (obrigação de fazer), mas também o dever de indenizar pelos danos materiais e morais coletivos decorrentes da degradação, na forma preconizada pelo art. 4º, VII, da Lei nº 6.938/81, que estabelece como objetivo da Política Nacional do Meio Ambiente "a imposição, ao poluidor e ao predador, da obrigação de recuperar e/ou indenizar os danos causados".
+
+Para a valoração econômica do dano material ambiental, adoto como critério técnico o parâmetro estabelecido pelo IBAMA na Nota Técnica nº 02001.000483/2016-33 DBFLO, que fixou o valor de R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais) por hectare de vegetação nativa desmatada na Amazônia Legal.
+
+Referido parâmetro técnico-científico, elaborado por órgão especializado da Administração Pública Federal, considera variáveis ecológicas e econômicas relevantes, como serviços ecossistêmicos, biodiversidade, estoque de carbono e funções socioambientais da floresta, tendo sido reconhecido como adequado por precedentes do Tribunal Regional Federal da 1ª Região em casos análogos:
+
+APELAÇÃO CÍVEL 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206- 64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade dos demandados.
+
+Aplicando-se o parâmetro técnico às áreas individualmente vinculadas aos réus, fixo o montante da indenização por danos materiais ambientais da seguinte forma:
+
+Para José Rubens Machado (38 hectares): 38 ha × R$ 10.742,00 = R$ 408.196,00 (quatrocentos e oito mil, cento e noventa e seis reais);
+
+Para Elisleti Ventura de Souza (1 hectare): 1 ha × R$ 10.742,00 = R$ 10.742,00 (dez mil, setecentos e
+
+1.
+
+2.
+
+1.
+
+quarenta e dois reais).
+
+5.3. Indenização por Danos Morais Coletivos
+
+O Superior Tribunal de Justiça pacificou o entendimento de que o dano ambiental, por sua natureza difusa, comporta também a reparação moral coletiva, uma vez que atinge valores imateriais da comunidade, como a qualidade de vida, o equilíbrio ecológico e o valor intrínseco da biodiversidade. Nesse sentido, consolidou-se a Súmula 629 do STJ, segundo a qual "Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou de não fazer cumulada com a de indenizar".
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+No caso concreto, a supressão ilegal de vegetação nativa em área de especial proteção ambiental (Amazônia Legal) afeta negativamente a qualidade de vida da coletividade, o equilíbrio ecológico regional e serviços ecossistêmicos essenciais, como regulação climática, preservação de recursos hídricos e conservação da biodiversidade, causando inequívoco dano moral coletivo.
+
+Para a fixação do quantum indenizatório, considero os seguintes parâmetros: (i) extensão individualizada do dano atribuível a cada réu; (ii) relevância ambiental da área degradada; (iii) capacidade econômica dos ofensores; e (iv) necessidade de que o valor possua caráter pedagógico, sem constituir enriquecimento sem causa.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802- 3.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+Considerando tais parâmetros, fixo a indenização por danos morais coletivos em 5% (cinco por cento) do valor dos danos materiais, proporcionalmente à responsabilidade de cada réu:
+
+José Rubens Machado: R$ 408.196,00 × 5% = R$ 20.409,80 (vinte mil, quatrocentos e nove reais e oitenta centavos);
+
+Elisleti Ventura de Souza: R$ 10.742,00 × 5% = R$ 537,10 (quinhentos e trinta e sete reais e dez centavos).
+
+Os valores das indenizações por danos materiais e morais coletivos deverão ser revertidos ao Fundo de Defesa dos Direitos Difusos (FDD), conforme previsão do art. 13 da Lei nº 7.347/85, com destinação preferencial a projetos de recuperação ambiental na região amazônica.
+
+III – Dispositivo
+
+Diante do exposto, com fulcro no art. 487, I, do Código de Processo Civil, JULGO PROCEDENTE a presente ação civil pública, para:
+
+Em relação ao réu JOSÉ RUBENS MACHADO:
+
+CONDENÁ-LO ao pagamento de indenização por danos materiais ambientais no valor de R$ 408.196,00 (quatrocentos e oito mil, cento e noventa e seis reais), a ser atualizado (correção monetária e juros)
+
+2.
+
+3.
+
+1.
+
+2.
+
+3.
+
+1.
+
+2.
+
+3.
+
+4.
+
+com aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do Fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública);
+
+CONDENÁ-LO ao pagamento de indenização por danos morais coletivos no valor de R$ 20.409,80 (vinte mil, quatrocentos e nove reais e oitenta centavos), correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+DETERMINAR que apresente laudo ambiental, ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada (38 hectares), sob pena de aplicação de multa (art. 537 do CPC).
+
+Em relação à ré ELISLETI VENTURA DE SOUZA:
+
+CONDENÁ-LA ao pagamento de indenização por danos materiais ambientais no valor de R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais), a ser atualizado (correção monetária e juros) com aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do Fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública);
+
+CONDENÁ-LA ao pagamento de indenização por danos morais coletivos no valor de R$ 537,10 (quinhentos e trinta e sete reais e dez centavos), correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+DETERMINAR que apresentelaudo ambiental, ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada (1 hectare), sob pena de aplicação de multa (art. 537 do CPC).
+
+Determinações adicionais:
+
+Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação
+
+de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Local, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

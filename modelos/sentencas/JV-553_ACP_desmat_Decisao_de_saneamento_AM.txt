@@ -1,0 +1,94 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-553
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1008216-67.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 17/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Citação por edital; Cadastro Ambiental Rural (CAR); Inversão do ônus da prova; Imagens de satélite (PRODES/DETER); Projeto Amazônia Protege; Nexo causal
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1008216-67.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:PABLO SEIDEL DOMINGOS e outros
+
+REPRESENTANTES POLO PASSIVO: JHONATAN KLACZIK - RO9338
+
+DECISÃO
+
+I – RELATÓRIO
+
+Trata-se de Ação Civil Pública por dano ambiental ajuizada pelo Ministério Público Federal, com a adesão do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de Carlos Roberto Rufatto, Cleire Domingos Mazario Rufatto, Creuza Elaine dos Santos e Pablo Seidel Domingos. Alega a parte autora que os réus são responsáveis por desmatamento ilegal de 121,31 hectares de floresta primária em área situada no Município de Lábrea/AM, conforme registrado no sistema PRODES/INPE, referente ao ano de 2018. Pleiteia-se, na petição inicial (ID 231751879), a condenação dos demandados à reparação dos danos ambientais causados, inclusive mediante recomposição da vegetação e pagamento de indenização por danos materiais e morais coletivos.
+
+A inicial apresenta como fundamento técnico os dados produzidos no âmbito do Projeto “Amazônia Protege”, consistentes na sobreposição entre imagens de satélite e os registros do Cadastro Ambiental Rural (CAR), bem como cruzamento com bases públicas de dados fundiários. A responsabilidade individual de cada réu é atribuída com base na coincidência entre os polígonos desmatados e as áreas registradas em nome dos mesmos nos sistemas oficiais.
+
+Em decisão datada de 13/05/2020 (ID 235035869) oi indeferido o pedido de inversão liminar do ônus da prova, determinando que tal análise fosse realizada em momento oportuno, durante o saneamento do feito. Na mesma decisão, foi dispensada a audiência de conciliação, diante da atuação extrajudicial conciliatória do MPF. Determinou-se, ainda, a citação dos réus.
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Contestação foi apresentada por Carlos Roberto Rufatto, Cleire Domingos Mazario Rufatto e Pablo Seidel Domingos (ID 389384962), na qual alegam, em síntese, a inexistência de responsabilidade pelo dano apontado, ausência de individualização dos fatos na inicial, necessidade de inclusão da União, Estado do Amazonas e do próprio IBAMA no polo passivo, e impugnam o pedido de inversão do ônus da prova.
+
+Em seguida, o MPF apresentou manifestação informando que a ré Creuza Elaine dos Santos não foi localizada (ID 679087973), requerendo sua citação por edital. O IBAMA anuiu ao pedido (ID 683993951). A decisão judicial proferida em 07/06/2022 (ID 1092009779) deferiu a citação por edital.
+
+Após o decurso de prazo sem manifestação, foi decretada a revelia de Creuza Elaine dos Santos e determinada a nomeação da Defensoria Pública da União como curadora especial (ID 1401312773). A DPU apresentou contestação em nome da ré (ID 1447664348), suscitando preliminar de nulidade da citação por edital, ausência de comprovação do dano, nexo causal e conduta, além de impugnar os pedidos indenizatórios.
+
+Em 24/11/2023, foi reconhecida a nulidade da citação por edital anteriormente realizada, determinando nova tentativa de localização da ré, inclusive por meio de INFOJUD, SISBAJUD, RENAJUD e ofício a concessionária de energia (ID 1929828681). Em ato ordinatório datado de 16/02/2024 (ID 2038929194), a Secretaria Judicial procedeu ao cumprimento dessas diligências.
+
+Na sequência, audiência de conciliação foi designada para o dia 20/06/2024 (ID 2128714588), sendo posteriormente realizada (ID 2133854456), sem acordo entre as partes. Apenas os réus Carlos, Cleire e Pablo compareceram.
+
+Ato contínuo, o MPF manifestou ciência da realização da audiência e da citação da ré Creuza, requerendo o prosseguimento do feito com a declaração da inversão do ônus da prova e, ao final, a procedência dos pedidos (ID 2135010915).
+
+Nova contestação em nome de Creuza foi protocolada pela DPU, agora com base na citação válida (ID 2135019927), reiterando os argumentos anteriores, acrescidos de elementos probatórios como contrato de compra e venda anterior ao desmatamento alegado e cadastros de hipossuficiência econômica.
+
+Em resposta, o MPF apresentou réplica específica à nova contestação (ID 2148099950), na qual refutou a preliminar de inépcia da inicial, reiterou os fundamentos técnicos do Projeto Amazônia Protege e reafirmou a validade jurídica do uso do CAR e das imagens de satélite como prova suficiente de autoria. Ressaltou, ainda, a natureza propter rem da obrigação ambiental e a aplicabilidade da responsabilidade objetiva. Requereu a rejeição das preliminares e a procedência integral da ação.
+
+É o relatório. Decido.
+
+I – Da Preliminar de Inépcia da Petição Inicial
+
+A parte ré sustenta que a petição inicial seria inepta por ausência de individualização dos fatos , além da suposta ausência de indicação da conduta praticada e do nexo causal com o dano ambiental.
+
+A alegação não merece acolhimento. A petição inicial cumpre os requisitos do art. 319 do Código de Processo Civil, expondo com clareza os fatos, fundamentos jurídicos e os pedidos, bem como anexando documentação técnica que embasa a pretensão autoral. Os documentos produzidos no âmbito do Projeto Amazônia Protege – em especial o Demonstrativo de Alteração da Cobertura Vegetal, as imagens do PRODES/INPE e a vinculação com o Cadastro Ambiental Rural (CAR) –
+
+demonstram, de forma idônea, a área afetada, sua extensão e o vínculo com os demandados.
+
+Rejeito, portanto, a preliminar de inépcia da petição inicial.
+
+II – Das Demais Preliminares
+
+As demais preliminares suscitadas, como a nulidade da citação por edital da ré Creuza Elaine dos Santos, foram superadas com a realização de nova citação válida e apresentação de contestação tempestiva pela Defensoria Pública da União. Outras matérias arguidas, como a ausência de nexo de causalidade, ausência de processo administrativo ou inadequação da cumulação de pedidos, dizem respeito ao mérito e não configuram causas de extinção do feito sem julgamento.
+
+Assim, INDEFIRO todas as preliminares suscitadas pelas partes rés.
+
+III – Da Inversão do Ônus da Prova
+
+Nos termos do art. 373, §1º, do CPC, c/c o art. 6º, VIII, do Código de Defesa do Consumidor (aplicado analogicamente) e art. 21 da Lei n.º 7.347/85, defiro o pedido de inversão do ônus da prova.
+
+A inversão mostra-se adequada, considerando-se a natureza coletiva do direito tutelado, o princípio da precaução e a assimetria técnica entre os órgãos ambientais e os réus. Trata-se de medida que visa assegurar a efetividade da tutela ambiental, compatível com os precedentes dos Tribunais Superiores.
+
+IV – Determinação
+
+Intimem-se as partes para, no prazo comum de 15 (quinze) dias, especificarem as provas que pretendem produzir, justificando sua pertinência e necessidade.
+
+Após, conclusos para deliberação sobre o prosseguimento do feito.
+
+Publique-se. Intimem-se. Cumpra-se.
+
+Brasília – DF, data da assinatura digital.
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 17/04/2025

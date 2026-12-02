@@ -1,0 +1,132 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-510
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1001534-18.2020.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Decisão · Data: 22/04/2025
+Resultado: Decisão: deferimento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Imagens de satélite (PRODES/DETER)
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1001534-18.2020.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JOSE RAIMUNDO DE CARVALHO e outros REPRESENTANTES POLO PASSIVO: CARLOS EDUARDO TEIXEIRA CHAVES - PA12088, ERICK LOPES CAETANO - MA20020, FERNANDA DE SOUZA TEODORO - PA12069, GIULIA ALMEIDA PRADO LORDEIRO SROCZYNSKI - PA25466, RAYNERY RARISON OLIVEIRA SIQUEIRA - PA22652-B e RODRIGO SOUZA VASCONCELOS - GO42071
+
+DECISÃO EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal contra José Raimundo de Carvalho e Jurandir Ferreira da Costa, visando à responsabilização por desmatamento ilegal de área situada no município de São Félix do Xingu/PA, conforme identificado por imagens de satélite do sistema PRODES/INPE.
+
+Após a apresentação de contestações por José Raimundo (ID 1103918290) e pelo curador especial de Jurandir Ferreira da Costa (ID 1809320663), o autor apresentou réplica (ID 2124453605), refutando as preliminares arguidas e requerendo a inclusão, no polo passivo, do Espólio de Ivo Borges de Araújo e de Thiago Borges de Araújo.
+
+Na sequência, ambas as defesas foram intimadas a especificar as provas que pretendem produzir (ID 2121839267), tendo José Raimundo manifestado interesse na produção de prova pericial técnica e depoimento pessoal dos denunciados e do próprio réu (IDs 2127995501 e 2132633052).
+
+1. Preliminares
+
+1.1. Competência da Justiça Federal
+
+Rejeito a preliminar de incompetência da Justiça Federal.
+
+O dano ambiental ocorreu em área da Amazônia Legal, bem de interesse da União, nos termos do art. 225, §4º da Constituição Federal. Além disso, a competência federal justifica-se pela utilização de dados do sistema PRODES/INPE na identificação do desmatamento, pela aplicação do Acordo de Paris sobre compromissos internacionais do Brasil quanto à redução do desmatamento, e pela proximidade da área com terras indígenas, conforme apontado pelo MPF. Ademais, o Superior Tribunal de Justiça firmou entendimento de que o Ministério Público Federal PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+tem legitimidade para promover ação civil pública ambiental na Justiça Federal, conforme precedentes (REsp nº 440.002/SE, Rel. Min. TEORI ALBINO ZAVASCKI).
+
+1.2. Legitimidade Ativa do Ministério Público Federal Rejeito a preliminar de ilegitimidade ativa do MPF.
+
+A Constituição Federal, em seu art. 129, III, e a Lei nº 7.347/85, art. 5º, conferem ao Ministério Público legitimidade para propor ação civil pública em defesa do meio ambiente. Tratando-se de dano ambiental na Amazônia Legal, reconhecida como patrimônio nacional, está configurado o interesse federal, sendo plenamente cabível a atuação do MPF.
+
+1.3. Legitimidade Passiva de José Raimundo de Carvalho Rejeito a preliminar de ilegitimidade passiva de José Raimundo de Carvalho.
+
+A responsabilidade ambiental é objetiva, solidária e propter rem, conforme consolidado na jurisprudência do STJ (REsp 650.728/SP). A obrigação de reparar o dano ambiental vincula-se à propriedade ou posse do imóvel, sendo transmitida ao adquirente.
+
+No caso em análise, conforme a certidão de matrícula (ID 1103932749), José Raimundo permanecia como proprietário registral do imóvel até 2020, mesmo após a alegada venda informal em 2007. A transferência de propriedade imobiliária apenas se concretiza com o registro (art. 1.245, §1º, do Código Civil). Além disso, os dados do CAR e SIGEF vinculam o imóvel ele. Portanto, aplica-se a teoria da asserção, sendo a questão da transferência da posse matéria de mérito, não de legitimidade.
+
+2. Admissibilidade da Denunciaão da Lide
+
+Trata-se de pedido de denunciação da lide formulado pelo réu José Raimundo de Carvalho (ID 1103918290), com fundamento no art. 125, II e art. 128 do Código de Processo Civil, em desfavor do espólio de Ivo Borges de Araújo e de Thiago Borges de Araújo, em razão de contrato de compra e venda da Fazenda Nossa Senhora do Perpétuo Socorro e cláusula expressa de responsabilidade pelos passivos ambientais assumidos pelos compradores.
+
+O Ministério Público Federal, manifestou-se favoravelmente ao ingresso dos denunciados no polo passivo, sugerindo, inclusive, sua inclusão como litisconsortes passivos da lide principal, em vez de simples terceiros chamados à garantia (ID 2124453605).
+
+A análise dos autos revela a presença dos requisitos legais exigidos para o acolhimento do pedido:
+
+Há vínculo jurídico contratual entre o réu e os denunciados, firmado em 2007, com aditamentos posteriores em 2015 e 2016 (IDs 1103932754 e 1103932757), o qual contém cláusulas expressas de assunção de obrigações e responsabilidades, inclusive ambientais.
+
+O réu junta ainda prova de cessão de créditos e ajuizamento de execução decorrente da inadimplência dos denunciados (IDs 1103932763 e 1103932769), o que reforça a existência de relação jurídica de regresso.
+
+A presença dos denunciados como eventuais responsáveis diretos ou corresponsáveis pelo dano ambiental impõe a sua inclusão no polo passivo, sob pena de eventual prejuízo ao direito de regresso e de comprometimento da ampla defesa.
+
+O art. 128 do CPC dispõe que:
+
+G
+
+G
+
+G
+
+G
+
+“Admitida a denunciação da lide, o denunciado será citado para contestar o pedido do autor e o do denunciante, no prazo de 15 (quinze) dias.”
+
+No entanto, considerando a manifestação do MPF no sentido de que a posição dos denunciados se amolda melhor à de litisconsortes passivos, e não à de terceiros garantidores, a fim de assegurar maior efetividade da jurisdição e ampliar o escopo do contraditório, acolho parcialmente o pedido formulado.
+
+3. Das provas
+
+A presente ação civil pública foi instruída com robusto conjunto documental, composto por:
+
+Relatórios técnicos do Projeto Amazônia Protege;
+
+Imagens de satélite geradas a partir da base do PRODES/INPE – 2018;
+
+Sobreposição cartográfica com dados do CAR, SIGEF e SNCI;
+
+Autos de infração e embargos lavrados pelo IBAMA.
+
+Tais elementos são suficientes para a demonstração da materialidade do dano ambiental alegado, bem como para a correta identificação da área degradada e sua vinculação aos dados fundiários associados aos réus.
+
+3.1. Da Desnecessidade da Perícia Técnica
+
+Consoante entendimento consolidado no âmbito do TRF da 1ª Região, em especial no julgamento da ApCiv 1000400-93.2019.4.01.3903, e do Superior Tribunal de Justiça no REsp 2065347/PE, a utilização de tecnologia de sensoriamento remoto e a documentação administrativa oriunda de órgãos oficiais (IBAMA, INPE) são provas idôneas e suficientes à demonstração do dano ambiental, sobretudo em áreas de difícil acesso e degradação extensiva.
+
+Nesse contexto, a perícia judicial, além de inócua, representaria diligência desnecessária, nos termos do art. 370, parágrafo único, do CPC.
+
+Assim, indefiro a produção da prova técnica.
+
+3.2. Da Desnecessidade da Prova Testemunhal
+
+Também não se justifica a produção de prova testemunhal neste feito.
+
+A presente ação está fundada na responsabilidade civil ambiental objetiva, solidária e propter rem, a qual prescinde de prova de culpa e vincula o proprietário formal, o possuidor ou aquele que, de qualquer modo, se beneficie da exploração econômica da área degradada. A controvérsia relativa à suposta transferência informal da posse ou domínio entre os réus e terceiros não interfere na configuração da obrigação de recompor o dano, a qual se funda no risco integral, nos termos do art. 225, §3º da Constituição Federal e do art. 14, §1º da Lei nº 6.938/81. Sendo assim, a prova testemunhal pretendida não altera o conteúdo fático-jurídico relevante à solução da lide.
+
+Indefiro, portanto, a produção de prova testemunhal.
+
+Conclusão
+
+Ante o exposto,com fundamento no art. 125, II, c/c art. 128 e art. 7º do CPC, DEFIRO o pedido de denunciação da lide, com o seguinte enquadramento:
+
+I – Determino a inclusão do espólio de Ivo Borges de Araújo e de Thiago Borges de Araújo como litisconsortes passivos necessários;
+
+II – Determino a citação dos litisconsortes. Expeçam-se cartas precatórias, se necessário.
+
+Indefiro as preliminares arquidas pelas partes.
+
+Indefiro a produção de prova pericial e prova testemunhal
+
+Após o cumprimento das citações e transcorrido o prazo legal para manifestação, voltem os autos conclusos para sentença.
+
+Local, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

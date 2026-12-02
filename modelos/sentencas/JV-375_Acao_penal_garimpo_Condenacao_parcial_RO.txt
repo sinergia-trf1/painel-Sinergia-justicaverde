@@ -1,0 +1,325 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-375
+Ação penal · Garimpo e mineração · Condenação parcial
+Processo: 1011996-31.2020.4.01.4100
+Juízo: 7ª Vara Federal Criminal da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo D · Data: 23/04/2025
+Resultado: Condenação parcial
+Temas: Garimpo e mineração; Unidades de conservação; Prescrição e extinção da punibilidade; Desmatamento, flora e madeira
+Pontos enfrentados: Dosimetria da pena; Crime de usurpação (Lei 8.176/91); Prescrição; Art. 55 da Lei 9.605 (lavra)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+7ª Vara Federal Criminal da SJRO
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1011996-31.2020.4.01.4100
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:FILEMON COSTA AZEVEDO e outros
+
+REPRESENTANTES POLO PASSIVO: MARIA DA CONCEICAO SOUZA VERA - RO573 e SAMUEL MEIRELES DE MEIRELES - RO10641
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+Trata-se de ação penal instaurada pelo MINISTÉRIO PÚBLICO FEDERAL em face de FILEMON COSTA AZEVEDO, VAMBERSON JOSÉ MAGALHÃES DE AZEVEDO, ELMAR COSTA AZEVEDO e BENEVALTO JOSÉ COSTA AZEVEDO, imputando-lhes a prática dos crimes previstos no art. 55 da Lei n.º 9.605/98 e no art. 2º da Lei n.º 8.176/91, em concurso formal (art. 70 do Código Penal).
+
+Segundo a denúncia, no dia 14 de setembro de 2017, no interior da Área de Proteção Ambiental (APA) Rio Madeira, em Porto Velho/RO (coordenadas 08º41'47" W e 063º55'12" S), os denunciados teriam operado, com uso de dragas, a extração de minério de ouro, sem licença ambiental ou autorização legal, bem como armazenado mercúrio metálico, substância tóxica utilizada para a extração do ouro.
+
+A conduta teria sido flagrada durante operação conjunta da Polícia Militar Ambiental, SEDAM e Marinha, sendo apreendidas oito balsas em funcionamento, além de frascos de mercúrio e diversos apetrechos típicos da atividade garimpeira. FILEMON, VAMBERSON e LUIZ HENRIQUE DA SILVA MORAES foram presos em flagrante. ELMAR e BENEVALTO não estavam no local no momento da abordagem, mas foram denunciados em razão da suposta condição de responsáveis ou proprietários das balsas.
+
+A denúncia foi recebida em 30 de março de 2020. O processo foi desmembrado do feito n.º 1003455- 43.2019.4.01.4100, em razão da ausência de citação dos ora denunciados.
+
+Após pesquisa infrutífera de novos endereços, o MPF requereu e o Juízo deferiu a citação por edital. FILEMON, VAMBERSON e ELMAR apresentaram resposta à acusação. BENEVALTO permaneceu não localizado, tendo seu feito desmembrado e suspenso, nos termos do art. 366 do CPP.
+
+FILEMON e ELMAR apresentaram defesa técnica conjunta (ID 877319556), sustentando: a) absorção do crime
+
+da Lei 8.176/91 pelo art. 55 da Lei 9.605/98 (princípio da consunção); b) incidência do princípio da insignificância; c) ausência de culpabilidade, por suposto desconhecimento da atividade ilícita no local; d) questionamento dos depoimentos policiais. VAMBERSON, por sua vez, apresentou defesa reservando argumentação para momento posterior (ID 902768062).
+
+Realizaram-se audiências de instrução nos dias 07/11/2023 e 04/12/2023. Foram ouvidas as testemunhas arroladas pelo MPF: três policiais militares do Batalhão Ambiental. Os réus FILEMON e VAMBERSON exerceram o direito ao silêncio. ELMAR prestou interrogatório, no qual afirmou que não estava no local, que residia em área rural de difícil acesso, e que possuía autorização de extração vinculada à cooperativa COEMFAM – documento apresentado posteriormente por meio de fotografia (ID 1991333166).
+
+O MPF apresentou alegações finais (ID 2031446154), requerendo a condenação dos réus FILEMON, VAMBERSON e ELMAR pela prática dos crimes descritos na denúncia. Sustentou estarem presentes materialidade e autoria, tendo como provas a prisão em flagrante, apreensão de mercúrio e funcionamento das dragas. Considerou configurado concurso formal e pediu aplicação das agravantes legais pertinentes, notadamente em razão do uso de mercúrio e operação em unidade de conservação ambiental.
+
+Em suas alegações finais, o MPF destacou para fins de dosimetria: a) as circunstâncias e consequências negativas do crime do art. 2º, Lei 8.176/91; b) as consequências negativas e a agravante do art. 15, II, e, Lei 9.605/98; c) a organização e promoção da atividade por ELMAR (art. 62, I, CP).
+
+Em resposta, a defesa de ELMAR COSTA AZEVEDO (ID 2042402664) reiterou a tese de crime único e ausência de responsabilidade pessoal, defendendo que a conduta caberia à pessoa jurídica da cooperativa. Sustentou também erro de tipo e ausência de dolo específico, além de ausência de justa causa para ação penal. Requereu, em ordem sucessiva: a) extinção do processo sem julgamento de mérito (art. 395, II, CPP); b) absolvição sumária por erro de tipo ou erro de proibição; c) aplicação de pena mínima com sursis.
+
+A defesa de FILEMON e VAMBERSON (ID 2085023675) reiterou a negativa de autoria, alegando que os réus estavam apenas visitando familiares e que a draga sequer estava em funcionamento no momento da operação. Impugnaram a ausência de provas materiais (fotos, vídeos), invocaram o princípio do in dubio pro reo e requereram: a) absolvição por insuficiência de provas (art. 386, VII, CPP); b) subsidiariamente, pena no mínimo legal com concessão de suspensão condicional do processo (art. 89 da Lei 9.099/95).
+
+É o relatório. Decido.
+
+II - Fundamentação
+
+1 - DA PRESCRIÇÃO DO CRIME DO ART. 55 DA LEI Nº 9.605/1998
+
+Preliminarmente, cumpre analisar a ocorrência de prescrição apontada pelas defesas.
+
+O crime previsto no art. 55, caput, da Lei nº 9.605/1998 possui pena máxima de 1 (um) ano de detenção, além de multa. De acordo com o artigo 109, inciso V, do Código Penal, o prazo prescricional para crimes com pena máxima não superior a 1 (um) ano é de 4 (quatro) anos.
+
+Conforme se verifica dos autos, a denúncia foi recebida em 30.03.2020 (ID 338952924 - Pág. 204), marco interruptivo da prescrição, nos termos do art. 117, I, do Código Penal. Desde então até a presente data, já transcorreram mais de 4 (quatro) anos, sem que tenha ocorrido outro marco interruptivo da prescrição.
+
+Assim, deve ser reconhecida a prescrição da pretensão punitiva estatal em relação ao crime ambiental (art. 55, caput, da Lei nº 9.605/1998), nos termos do art. 107, IV, do Código Penal, com a consequente extinção da punibilidade dos réus quanto a este delito.
+
+Permanece, portanto, apenas a análise do crime previsto no art. 2º, caput, da Lei nº 8.176/1991, cujo prazo prescricional é maior, por possuir pena máxima de 5 (cinco) anos de detenção.
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+2 - DO CRIME DE USURPAÇÃO (ART. 2º DA LEI Nº 8.176/1991)
+
+2.1 - Da materialidade
+
+A materialidade do crime previsto no art. 2º da Lei 8.176/91 (exploração de matéria-prima pertencente à União sem autorização legal) encontra-se devidamente comprovada pelos seguintes elementos de prova:
+
+Auto de prisão em flagrante, com descrição detalhada da abordagem e constatação da exploração mineral ilegal (ID 338952924 - Pág. 13-24);
+
+Boletim de ocorrência ambiental, registrando os fatos e a apreensão dos materiais (ID 338952924 - Pág. 39-41);
+
+Auto de apreensão e depósito dos maquinários utilizados na extração mineral (ID 338952924 - Pág. 42- 53);
+
+Laudo de perícia criminal federal nº 0207/2018, confirmando que o material apreendido com os réus era mercúrio metálico, utilizado na extração de ouro (ID 338952924 - Pág. 144-150);
+
+Laudo de perícia criminal nº 0196/2018, atestando que as coordenadas da apreensão estavam dentro da APA Rio Madeira e em área com processo minerário (886.287/2010) para ouro, porém sem alvará de lavra expedido;
+
+Depoimentos dos policiais que efetuaram a prisão em flagrante, confirmando que as dragas estavam em pleno funcionamento no momento da abordagem, equipadas com "esteira, motor de caminhão, extrator de areia do fundo do rio e outros apetrechos para extração de minério".
+
+Os documentos e perícias realizadas comprovam que os réus estavam explorando minério de ouro, bem pertencente à União, sem autorização legal, mediante uso de dragas equipadas com "esteira, motor de caminhão, extrator de areia do fundo do rio e outros apetrechos para extração de minério", conforme descrito no auto de prisão em flagrante.
+
+Ressalte-se que o laudo pericial confirmou que o material apreendido se tratava de "mercúrio metálico armazenado em 04 (quatro) frascos pequenos", substância utilizada no processo de extração de ouro. Esse material foi encontrado na posse dos réus VAMBERSON e FILEMON, reforçando a materialidade do delito.
+
+Os depoimentos dos policiais militares ambientais, tanto na fase policial quanto em juízo, embora não recordassem detalhes específicos da operação devido ao tempo transcorrido, confirmaram a realização de operações na APA Rio Madeira em 2017, onde constataram a presença de dragas em plena atividade de extração mineral.
+
+A documentação apresentada pela defesa de ELMAR COSTA AZEVEDO (ID 1991333166) não comprova a existência de licença ou autorização para a extração mineral no local do flagrante. Trata-se apenas de um credenciamento junto à "Cooperativa dos extrativistas minerais familiar de Manicoré" (COEMFAM), sem especificação da área autorizada e sua distância em relação ao local da abordagem.
+
+Portanto, a materialidade do crime de usurpação de bens da União (art. 2º da Lei 8.176/91) está fartamente demonstrada nos autos.
+
+2.2 - Da autoria
+
+A autoria delitiva em relação a cada um dos réus encontra-se igualmente comprovada:
+
+a) Filemon Costa Azevedo
+
+Foi preso em flagrante durante a operação, encontrado sozinho na balsa/draga no momento da abordagem policial, onde também foi localizado mercúrio metálico. Em seu depoimento à autoridade policial (fls. 16/17), declarou que trabalhava com garimpo há 18 anos e que a balsa pertencia a seu irmão ELMAR COSTA
+
+AZEVEDO. Reconheceu saber que a embarcação estava em área de proteção ambiental onde é proibido o garimpo. Durante a instrução judicial, optou por exercer seu direito ao silêncio.
+
+A tese defensiva de que FILEMON estaria apenas "de passagem" na draga, visitando familiares, não se sustenta diante do conjunto probatório. Se assim fosse, não estaria sozinho na embarcação, nem teria em sua posse mercúrio, substância específica para garimpagem. Ademais, segundo os policiais, todas as dragas abordadas estavam em funcionamento no momento da operação.
+
+b) Vamberson José Magalhães de Azevedo
+
+Foi preso em flagrante, abordado em outra draga também em operação e contendo mercúrio. Em seu depoimento à autoridade policial, afirmou que trabalhava com garimpo há 5 anos e que a balsa pertencia ao seu pai BENEVALTO JOSÉ COSTA AZEVEDO. Também reconheceu saber que a área era de proteção ambiental e que o garimpo era proibido. Na fase judicial, igualmente exerceu seu direito ao silêncio.
+
+A tese defensiva de que VAMBERSON estaria apenas visitando o local não encontra respaldo nas provas dos autos. A presença do mercúrio e sua permanência na draga em funcionamento indicam sua participação direta na exploração ilegal.
+
+c) Elmar Costa Azevedo
+
+Embora não tenha sido preso em flagrante, foi identificado por seu irmão FILEMON como proprietário da balsa/draga em que este foi encontrado pela equipe de fiscalização.
+
+Em seu interrogatório judicial, confirmou que era proprietário da balsa e que recebia 40% dos lucros extraídos. Alegou possuir autorização para funcionamento da balsa/draga em outro local, mas não demonstrou qual seria essa área autorizada nem sua proximidade com o local do flagrante. Afirmou que não autorizou a ida à APA Rio Madeira e que a navegação ficava a cargo do gerente da balsa e da equipe, tese que não se sustenta diante do conjunto probatório.
+
+O documento apresentado pela defesa (ID 1991333166) refere-se a um credenciamento junto à "Cooperativa dos extrativistas minerais familiar de Manicoré" (COEMFAM), mas não comprova autorização específica para extração mineral na APA Rio Madeira, que é uma unidade de conservação onde a atividade é proibida.
+
+Na audiência de instrução, as testemunhas de acusação (policiais ambientais) confirmaram que participaram de operações na APA do Rio Madeira em 2017 e que as abordagens eram realizadas essencialmente em balsas/dragas em plena atividade no leito do rio. Embora não tenham se recordado das especificidades da operação em questão, devido ao tempo transcorrido, seus depoimentos corroboram as declarações prestadas na fase policial.
+
+Cabe ressaltar que os depoimentos dos policiais, tanto na fase inquisitorial quanto judicial, estão em harmonia com os demais elementos de prova. O conjunto probatório é conclusivo quanto à efetiva exploração de ouro realizada pelos réus em área de preservação ambiental, sem qualquer autorização legal para tanto.
+
+As condutas dos réus se subsumem perfeitamente ao tipo penal do art. 2º da Lei nº 8.176/1991, que prevê:
+
+"Art. 2º Constitui crime contra o patrimônio, na modalidade de usurpação, produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo."
+
+Não procede a tese de erro de tipo alegada pela defesa de ELMAR, pois, como proprietário da draga e beneficiário dos lucros da extração, tinha o dever de conhecer a localização exata de seu equipamento e as limitações legais para a atividade. A alegação de que "não autorizou" a ida à Área de Proteção Ambiental não é crível, considerando o custo do equipamento e seu interesse direto nos resultados econômicos da operação.
+
+a.
+
+Quanto à alegação de que a responsabilidade deveria recair sobre a pessoa jurídica (cooperativa), verifica-se que a legislação brasileira adota o sistema da dupla imputação, segundo o qual a responsabilização da pessoa jurídica não exclui a das pessoas físicas, autoras ou coautoras do mesmo fato.
+
+2.3 – Das demais teses defensivas
+
+As demais teses defensivas também não merecem acolhimento pelos seguintes fundamentos:
+
+Ausência de provas: As defesas de FILEMON e VAMBERSON alegam insuficiência probatória, o que não procede diante do robusto conjunto de provas já mencionado. Não se trata de condenação baseada exclusivamente em elementos do inquérito policial, mas em provas que foram submetidas ao contraditório durante a instrução criminal, com oitiva das testemunhas de acusação e interrogatório do réu ELMAR. O fato de dois réus terem optado pelo silêncio não impede a valoração das demais provas produzidas nos autos.
+
+Alegação de desconhecimento da ilegalidade por parte de ELMAR: A tese de que ELMAR não tinha conhecimento de que sua embarcação estava sendo utilizada em área de proteção ambiental não se sustenta. Como proprietário que recebia 40% dos lucros, é inverossímil que não tivesse ciência do local de operação de sua balsa, especialmente considerando que seu próprio irmão FILEMON estava operando-a no momento do flagrante. Ademais, a documentação apresentada pela defesa (ID 1991333166) não comprova autorização para atividade minerária em qualquer localidade, sendo mero credenciamento junto a uma cooperativa.
+
+Suposta autorização de lavra em outro local: A alegação de que possuía autorização para mineração em área diversa, ainda que fosse comprovada, não elidiria a prática criminosa constatada no local do flagrante. A existência de autorização para atuar em determinada área não concede permissão para exploração mineral em qualquer outro local, especialmente em área de proteção ambiental.
+
+Não há que se falar, portanto, em absolvição, estando plenamente comprovada a materialidade e autoria do crime de usurpação de matéria-prima pertencente à União.
+
+2.4. Concurso de crimes
+
+Considerando a extinção da punibilidade em relação ao crime ambiental (art. 55 da Lei 9.605/98), torna-se prejudicada a análise do concurso formal entre os crimes inicialmente imputados. Assim, remanesce apenas a imputação relativa ao crime do art. 2º da Lei 8.176/91.
+
+III – Dispositivo
+
+Ante o exposto:
+
+1. DECLARO EXTINTA A PUNIBILIDADE de FILEMON COSTA AZEVEDO, VAMBERSON JOSÉ MAGALHÃES DE AZEVEDO e ELMAR COSTA AZEVEDO em relação ao crime previsto no art. 55 da Lei nº 9.605/1998, em razão da prescrição da pretensão punitiva estatal, nos termos do art. 107, IV, c/c art. 109, V, ambos do Código Penal.
+
+2. JULGO PROCEDENTE a pretensão punitiva estatal para CONDENAR os réus FILEMON COSTA AZEVEDO, VAMBERSON JOSÉ MAGALHÃES DE AZEVEDO e ELMAR COSTA AZEVEDO nas sanções do art. 2º da Lei nº 8.176/1991.
+
+Passo à dosimetria da pena, conforme o sistema trifásico.
+
+Para o réu FILEMON COSTA AZEVEDO
+
+Analisando as circunstâncias do art. 59 do Código Penal, verifico que:
+
+A culpabilidade é normal à espécie, não ultrapassando aquela já considerada para o tipo penal;
+
+b.
+
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+h.
+
+a.
+
+b.
+
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+h.
+
+Os antecedentes são favoráveis, conforme certidões de antecedentes criminais juntadas aos autos; Não há elementos suficientes para valoração da conduta social;
+
+Não há elementos para valoração negativa da personalidade;
+
+Os motivos são inerentes ao tipo penal, o lucro fácil obtido com a exploração ilegal de recursos minerais; As circunstâncias do crime extrapolam a normalidade do tipo penal, tendo em vista que a extração ocorreu em área de proteção ambiental e com utilização de mercúrio, substância altamente nociva ao meio ambiente e à saúde humana;
+
+As consequências do crime são graves, considerando o dano potencial à ordem econômica e ao meio ambiente, mesmo que não tenham sido mensuradas no caso concreto;
+
+O comportamento da vítima não se aplica ao caso.
+
+Considerando a presença de duas circunstâncias judiciais desfavoráveis (circunstâncias e consequências), fixo a pena-base em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa.
+
+Na segunda fase, não há agravantes ou atenuantes.
+
+Na terceira fase, não há causas de aumento ou diminuição.
+
+Torno a pena DEFINITIVA em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa, fixando o valor do dia-multa em 1/30 do salário mínimo vigente à época dos fatos.
+
+Regime inicial: aberto, nos termos do art. 33, §2º, "c", do Código Penal.
+
+Substituição da pena: presentes os requisitos do art. 44 do CP, substituo a pena privativa de liberdade por duas restritivas de direitos, consistentes em prestação de serviços à comunidade e prestação pecuniária no valor de dois salários mínimos, a ser destinada a entidade a ser indicada pelo juízo da execução.
+
+Para o réu VAMBERSON JOSÉ MAGALHÃES DE AZEVEDO
+
+Na primeira fase, analisando as circunstâncias judiciais do art. 59 do CP:
+
+A culpabilidade é normal à espécie, não ultrapassando aquela já considerada para o tipo penal; Os antecedentes são favoráveis, conforme certidões de antecedentes criminais juntadas aos autos; Não há elementos suficientes para valoração da conduta social;
+
+Não há elementos para valoração negativa da personalidade;
+
+Os motivos são inerentes ao tipo penal, o lucro fácil obtido com a exploração ilegal de recursos minerais; As circunstâncias do crime extrapolam a normalidade do tipo penal, tendo em vista que a extração ocorreu em área de proteção ambiental e com utilização de mercúrio, substância altamente nociva ao meio ambiente e à saúde humana;
+
+As consequências do crime são graves, considerando o dano potencial à ordem econômica e ao meio ambiente, mesmo que não tenham sido mensuradas no caso concreto;
+
+O comportamento da vítima não se aplica ao caso.
+
+Considerando a presença de duas circunstâncias judiciais desfavoráveis (circunstâncias e consequências), fixo a pena-base em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa.
+
+Na segunda fase, não há agravantes ou atenuantes.
+
+Na terceira fase, não há causas de aumento ou diminuição.
+
+Torno a pena DEFINITIVA em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa, fixando o valor do dia-multa em 1/30 do salário mínimo vigente à época dos fatos.
+
+a.
+
+b.
+
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+h.
+
+Regime inicial: aberto, nos termos do art. 33, §2º, "c", do Código Penal.
+
+Substituição da pena: presentes os requisitos do art. 44 do CP, substituo a pena privativa de liberdade por duas restritivas de direitos, consistentes em prestação de serviços à comunidade e prestação pecuniária no valor de dois salários mínimos, a ser destinada a entidade a ser indicada pelo juízo da execução.
+
+Para o réu ELMAR COSTA AZEVEDO:
+
+Na primeira fase, analisando as circunstâncias judiciais do art. 59 do CP:
+
+A culpabilidade é normal à espécie, não ultrapassando aquela já considerada para o tipo penal; Os antecedentes são favoráveis, conforme certidões de antecedentes criminais juntadas aos autos; Não há elementos suficientes para valoração da conduta social;
+
+Não há elementos para valoração negativa da personalidade;
+
+Os motivos são inerentes ao tipo penal, o lucro fácil obtido com a exploração ilegal de recursos minerais; As circunstâncias do crime extrapolam a normalidade do tipo penal, tendo em vista que a extração ocorreu em área de proteção ambiental e com utilização de mercúrio, substância altamente nociva ao meio ambiente e à saúde humana;
+
+As consequências do crime são graves, considerando o dano potencial à ordem econômica e ao meio ambiente, mesmo que não tenham sido mensuradas no caso concreto;
+
+O comportamento da vítima não se aplica ao caso.
+
+Considerando a presença de duas circunstâncias judiciais desfavoráveis (circunstâncias e consequências), fixo a pena-base em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa.
+
+Na segunda fase, há a agravante do art. 62, I, do CP, por ter promovido e organizado a atividade criminosa, na qualidade de proprietário da balsa que recebia 40% dos lucros, aumentando sua pena em 3 (três) meses de detenção e 5 (cinco) dias-multa, totalizando 1 (um) ano e 9 (nove) meses de detenção e 20 (vinte) dias-multa.
+
+Na terceira fase, não há causas de aumento ou diminuição.
+
+Torno a pena DEFINITIVA em 1 (um) ano e 9 (nove) meses de detenção e 20 (vinte) dias-multa, fixando o valor do dia-multa em 1/30 do salário mínimo vigente à época dos fatos.
+
+Regime inicial: aberto, nos termos do art. 33, §2º, "c", do Código Penal.
+
+Substituição da pena: presentes os requisitos do art. 44 do CP, substituo a pena privativa de liberdade por duas restritivas de direitos, consistentes em prestação de serviços à comunidade e prestação pecuniária no valor de três salários mínimos, a ser destinada a entidade a ser indicada pelo juízo da execução.
+
+Providências Finais
+
+Concedo aos réus o direito de recorrer em liberdade, caso já não estejam presos por outro motivo.
+
+Condeno os réus ao pagamento das custas processuais, pro rata.
+
+Oportunamente, após o trânsito em julgado desta sentença:
+
+a) Lance-se o nome dos réus no rol dos culpados; b) Comunique-se à Justiça Eleitoral, para os fins do art. 15, III, da Constituição Federal; c) Expeçam-se as guias de recolhimento para execução das penas; d) Comunique-se ao Instituto de Identificação para o necessário registro; e) Procedam-se às demais comunicações e anotações de estilo.
+
+Publique-se. Registre-se. Intimem-se.
+
+Local, data e assinatura registradas eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 23/04/2025

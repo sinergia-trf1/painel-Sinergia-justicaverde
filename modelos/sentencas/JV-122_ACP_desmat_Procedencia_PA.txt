@@ -1,0 +1,198 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-122
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000466-76.2019.4.01.3902
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Santarém-PA (Santarém/PA)
+Tipo: Sentença tipo A · Data: 01/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Nexo causal; Imagens de satélite (PRODES/DETER); Dano moral coletivo; Recuperação da área e PRAD; Terra pública e Terra Legal; Projeto Amazônia Protege; Responsabilidade objetiva e risco integral
+Municípios citados: Novo Progresso
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Santarém-PA
+
+2ª Vara Federal Cível e Criminal da SSJ de Santarém-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000466-76.2019.4.01.3902
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS -
+
+IBAMA e outros
+
+POLO PASSIVO:ARI INACIO MULLER e outros
+
+REPRESENTANTES POLO PASSIVO: FRANCISCO GONCALVES OLIVEIRA - PA26453
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de AÇÃO CIVIL PÚBLICA ajuizada pelo Ministério Público Federal e Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de ARI INÁCIO MULLER e EDSON OLIVEIRA DA SILVA, por meio da qual objetiva a condenação do réu: a) ao cumprimento de obrigação de fazer consistente em recompor a área degradada mediante sua não utilização para que seja propiciada a regeneração natural bem como apresentação de PRAD perante a autoridade administrativa competente na seguinte proporção: ARI INÁCIO MULLER na área de 50,11 hectares e EDSON OLIVEIRA DA SILVA na área de 13,5 hectares; b) à obrigação de pagar quantia certa, correspondente ao dano material derivado do desmatamento da seguinte forma: ARI INÁCIO MULLER no montante de R$ 538.281,62 e EDSON OLIVEIRA DA SILVA no montante de R$ 145.017,00; c) ao pagamento de dano moral difuso da seguinte forma: ARI INÁCIO MULLER no montante de R$ 269.140,81 e EDSON OLIVEIRA DA SILVA no montante de R$ 72.508,50; d) bem como a proibição de novas intervenções na área e a condenação ao pagamento de custas processuais, honorários advocatícios e juros legais desde a citação.
+
+Os autores alegam, em resumo, que houve desmatamento ilegal de floresta primária na região amazônica, pelos demandados, sem autorização dos órgãos ambientais competentes. A área afetada pelo desmatamento compreende 65.22 hectares, situado no Município Placas, com as coordenadas de latitude - 3,96721357894 e longitude -54,7093858468 no centróide da área desmatada, conforme identificado por meio de imagens de satélite e relatório técnico do IBAMA (PRODES 590365). Indicam que o desmatamento causou danos expressivos ao ecossistema amazônico, à biodiversidade e à integridade do bioma, com comprometimento da regeneração natural da área.
+
+Os réus foram identificados como responsáveis pelo desmatamento, com base na vinculação de seus CPFs aos Cadastros Ambientais Rurais (CARs) de imóveis localizados na área degradada, sendo 50,11 ha atribuídos a Ari Inácio Muller e 13,5 ha a Edson Oliveira da Silva). O autor ressalta que o “desmatamento total é diferente do desmatamento imputado ao réu em virtude de o MPF, com base no princípio da boa-fé, delimitar o pedido para cada réu dentro do espaço de interseção entre a propriedade privada de cada demandado e o desmatamento total”.
+
+A petição inicial destaca que os danos ambientais decorrem de ocupação irregular de terras públicas, e que as condutas dos réus restaram evidenciadas a partir do cruzamento de informações fundiárias e ambientais, sobretudo com base nos registros do Cadastro Ambiental Rural (CAR), em que constam os CPFs dos requeridos como vinculados a imóveis nas áreas sobrepostas aos polígonos de desmatamento detectados via satélite. Segundo o laudo técnico do IBAMA (Relatório Amazônia Protege – PRODES 590365), o desmatamento ocorreu no ano de 2017 e atingiu uma área não regularizada, sem cobertura legal para uso alternativo do solo.
+
+A inicial veio acompanhada de relatório técnico do IBAMA (ID 32529066), elaborado com base em dados do sistema PRODES/INPE, o qual identificou por sensoriamento remoto a supressão de vegetação nativa e vinculou tal ocorrência a imóveis cujos registros no CAR são associados aos réus. Após determinação judicial para complementação da inicial, os autores apresentaram os documentos referentes ao CAR (ID 35604963 e 52830947).
+
+Regularmente citados, os réus apresentaram contestação conjunta (ID 80614094).
+
+Preliminarmente, alegaram incompetência absoluta da Justiça Federal, sob o argumento de que o suposto dano teria ocorrido em área sob jurisdição estadual, bem como inépcia da petição inicial por ausência de individualização das condutas e elementos objetivos que comprovassem o vínculo entre os requeridos e a área degradada. Sustentaram ainda a ilegitimidade passiva, por entenderem que não são os responsáveis diretos pelo desmatamento: Ari Inácio Muller teria apenas intermediado a venda de um lote (ID 80619102), enquanto Edson Oliveira da Silva seria substalecido em área da Gleba 42, sem titularidade formal (ID 80619103). Também contestaram a legitimidade ativa do IBAMA, invocando o art. 18 do CPC. No mérito, defenderam a improcedência da ação por ausência de nexo causal, falta de provas técnicas individualizadas e ausência de má-fé. Postularam, ao final, a concessão do benefício da justiça gratuita, a produção de provas pericial e oral, e a oitiva de testemunhas.
+
+Réplicas apresentadas pelo Ministério Público Federal (ID 84440050) e pelo IBAMA (108180867).
+
+Decisão interlocutória (ID 108448849), o qual foram rejeitadas as preliminares de incompetência do juízo e da Justiça Federal e a preliminar de inépcia da inicial. O juízo indeferiu a prova pericial requerida pela defesa, por considerar que os documentos constantes dos autos eram suficientes para a compreensão da matéria fática. Deferiu, contudo, a produção da prova oral, com expedição de carta precatória para a colheita dos depoimentos pessoais dos réus e das testemunhas indicadas. Deferida Gratuidade de Justiça.
+
+Carta precatória expedida, porém sem cumprimento.
+
+Decisão (ID 2149162923) determinando a intimação dos autores para manifestação específica sobre os documentos apresentados na contestação.
+
+Manifestação do Ministério Público Federal (ID 2150084384) e do IBAMA (ID 2150799936).
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+O julgamento antecipado da lide mostra-se plenamente cabível no presente caso, nos termos do artigo 355, inciso I, do Código de Processo Civil. As partes tiveram oportunidade de se manifestar sobre todos os elementos constantes dos autos, estando o feito suficientemente instruído com provas documentais e técnicas que permitem a formação do convencimento do juízo. A produção de prova pericial foi indeferida por ser desnecessária, diante da robustez dos documentos já apresentados, enquanto a prova oral, apesar de deferida, deixou de ser realizada por inércia dos próprios réus, que não indicaram endereços atualizados nem manifestaram interesse no seu prosseguimento. Diante disso, encontra-se caracterizada a hipótese legal de prescindibilidade de outras provas, viabilizando o julgamento de mérito de forma antecipada.
+
+Antes de iniciar a fundamentação, destaco que a análise do caso observará a regra estática de distribuição do ônus da prova prevista no art. 373 do CPC.
+
+É que a matéria já foi decidida em decisão interlocutória proferida nos autos, inexistindo motivo para reexame. Frise-se que a inversão do ônus é regra de instrução, e não de julgamento, não se revelando sob adequado adotar qualquer inversão por ocasião da sentença.
+
+Quanto às preliminares suscitadas na contestação, a saber: Incompetência da Justiça Federal e inépcia da petição inicial —, todas foram objeto de análise e rejeição por meio da decisão interlocutória proferida nestes autos sob o ID 108448849. Inexistindo alteração fática ou jurídica superveniente que justifique reexame da matéria, mantenho integralmente os fundamentos ali expendidos, por seus próprios termos.
+
+Firmadas tais premissas, passo ao julgamento.
+
+II.1. Preliminar de Ilegitimidade Passiva
+
+Nos termos do art. 14, §1º, da Lei nº 6.938/81, a responsabilidade por dano ambiental é objetiva, bastando o nexo entre a conduta (ou omissão) e o resultado lesivo. Ademais, trata-se de responsabilidade de natureza propter rem, conforme consolidado pela Súmula 623 do STJ: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor”.
+
+Os réus figuram como responsáveis pelos cadastros ambientais rurais (CAR) vinculados às áreas objeto de desmatamento, conforme demonstrado nos documentos ID 35604963 (Ari Inácio Muller) e ID 52830947 (Edson Oliveira da Silva). Ainda que os réus aleguem não serem os proprietários ou ocupantes diretos, a vinculação direta de seus CPFs aos cadastros das áreas degradadas evidencia o vínculo jurídico e fático suficiente para fins de responsabilização ambiental.
+
+Rejeito, portanto, a preliminar.
+
+II.2. Preliminar de Ilegitimidade Ativa do IBAMA
+
+A tese de ilegitimidade ativa do IBAMA não encontra amparo legal. Trata-se de autarquia federal com competência constitucional e infraconstitucional para a proteção de bens ambientais da União. A legitimação para propositura da ação civil pública ambiental decorre da conjugação do art. 5º, IV, da Lei nº 7.347/85, com o art. 225, §1º, inciso VII, da Constituição Federal.
+
+Refugo a preliminar.
+
+II.3. Da responsabilidade civil ambiental
+
+No presente caso, a materialidade do dano encontra-se demonstrada. O laudo técnico produzido no âmbito do projeto Amazônia Protege (ID 32529066) identificou a supressão irregular de vegetação nativa no bioma amazônico, situada em terra pública federal, sem qualquer autorização dos órgãos ambientais competentes. Dessa área, 65,22 hectares foram atribuídos aos réus, por meio do cruzamento de imagens de satélite do sistema PRODES/INPE com as informações autodeclaradas no CAR (ID 35604963 e ID 52830947). A metodologia aplicada envolve o georreferenciamento dos polígonos de desmatamento, a confrontação com o banco de dados fundiário (SIGEF/SNCI/INCRA) e a identificação da ausência de licenciamento ambiental.
+
+A supressão de vegetação em área de floresta amazônica densa, sem licença válida, configura infração ambiental e gera responsabilidade civil pela reparação integral do dano (art. 225, § 3º, da CF/88).
+
+A responsabilidade civil por danos ambientais no ordenamento jurídico brasileiro é objetiva, conforme estabelece o art. 14, § 1º, da Lei nº 6.938/1981, adotando-se a teoria do risco integral. Exige-se, para a responsabilização, tão somente a comprovação do dano ambiental e do nexo de causalidade entre este e a conduta atribuída ao réu, sendo irrelevante a apuração de culpa ou dolo.
+
+Basta a comprovação do dano ambiental e da relação de responsabilidade com o imóvel onde ele se deu. Conforme reiterado pelos autores, os réus constam como declarantes e responsáveis legais nos cadastros vinculados às áreas degradadas.
+
+O art. 29 da Lei nº 12.651/2012 estabelece que o CAR deve conter a identificação do titular da posse ou propriedade, bem como as coordenadas geográficas do imóvel. As informações autodeclaradas são de responsabilidade do declarante. Assim, é incompatível com o princípio da boa-fé processual e com a vedação ao venire contra factum proprium que os réus, após declararem voluntariamente sua vinculação à área, neguem tal relação perante o juízo.
+
+O Cadastro Ambiental Rural (CAR) é um registro público, eletrônico, de abrangência nacional, instituído junto ao órgão ambiental competente, cuja inscrição é obrigatória para todos os imóveis rurais, conforme dispõe o artigo 29 da Lei nº 12.651/2012. Tem por finalidade integrar as informações ambientais das propriedades e posses rurais, compondo uma base de dados estratégica para o controle, o monitoramento, o planejamento ambiental e econômico e o combate ao desmatamento.
+
+No presente caso, os autores comprovaram, por meio de documentação oficial obtida junto ao Sistema de Cadastro Ambiental Rural - SICAR/PA, a vinculação dos réus aos cadastros das áreas objeto do desmatamento indicado no relatório técnico Amazônia Protege – PRODES. A vinculação foi feita por meio dos respectivos CPFs dos réus aos registros autodeclaratórios das áreas degradadas.
+
+Diante dessa vinculação formal, caberia aos réus o ônus de comprovar, de forma efetiva, a ausência de nexo com o dano ambiental apontado. Contudo, os documentos apresentados — consistentes em contrato particular de compra e venda e declaração de substabelecimento — não contêm qualquer croqui, coordenadas geográficas, certificação fundiária ou prova técnica que contradiga os dados constantes do CAR. Limitam-se a afirmar, de modo genérico, que os réus seriam apenas intermediário ou cessionário informal de posse, o que, por si só, não é hábil a afastar o vínculo jurídico assumido perante o órgão ambiental.
+
+A natureza declaratória e pública do CAR, somada à presunção de veracidade das informações prestadas pelo declarante, impõe a responsabilização ambiental dos réus, conforme os princípios da boa-fé objetiva e da vedação ao comportamento contraditório. A simples negação posterior do vínculo declarado não é
+
+suficiente para elidir os efeitos jurídicos que dele decorrem.
+
+A prova técnica que embasa a imputação de responsabilidade ambiental neste feito é robusta, detalhada e validada institucionalmente pelo IBAMA, autarquia federal com competência legal para fiscalização ambiental e produção de relatórios técnicos em procedimentos de apuração de ilícitos ambientais. Trata-se do Relatório Amazônia Protege – PRODES nº 590365 (ID 32529066), elaborado com base em metodologia científica reconhecida e amplamente consolidada no âmbito do monitoramento remoto da cobertura florestal da Amazônia Legal.
+
+O documento indica, de forma precisa e georreferenciada, a supressão irregular de vegetação nativa em área de floresta pública federal, dos quais 63,61 hectares foram atribuídos aos réus com base no cruzamento de dados do sistema PRODES/INPE, do Cadastro Ambiental Rural (CAR), do SIGEF e de registros fundiários públicos.
+
+A análise técnica indica não apenas a ausência de autorização para o desmatamento, mas também a localização da área em zona de domínio da União, sem qualquer vínculo a projetos de assentamento, o que agrava a relevância jurídica e ecológica do impacto.
+
+O desmatamento em área de floresta amazônica primária compromete de forma grave a capacidade de regeneração natural do ecossistema, afetando a biodiversidade local, a estabilidade climática regional e os serviços ecossistêmicos essenciais prestados por aquele bioma. A gravidade do dano é realçada pela natureza difusa do bem jurídico lesado e pela magnitude da área suprimida, o que impõe o reconhecimento da ocorrência de significativa degradação ambiental passível de responsabilização civil.
+
+Dessa forma, estão perfeitamente configurados o dano ambiental significativo e o nexo causal com a conduta imputada ao réu, impondo-se sua responsabilização civil com base na legislação ambiental vigente e nos princípios da precaução, prevenção e reparação integral.
+
+II.4. Obrigação de fazer.
+
+O pedido de obrigação de fazer, consistente na apresentação e execução do Plano de Recuperação da Área Degradada (PRAD), deve ser acolhido. Trata-se de medida que visa restabelecer, tanto quanto possível, as condições ambientais anteriores à intervenção ilícita, conforme exigido pela legislação ambiental brasileira.
+
+A obrigação de restaurar a área degradada está expressamente prevista no art. 225, §3º da Constituição Federal, no art. 14, §1º da Lei nº 6.938/81 (Política Nacional do Meio Ambiente) e no art. 41 da Lei nº 9.605/98 (Lei de Crimes Ambientais). A legislação impõe ao degradador não apenas o dever de cessar a atividade lesiva, mas também o de reparar o dano ambiental causado, de forma integral, preferencialmente por meio da restauração in natura do ecossistema afetado.
+
+Os relatórios técnicos do IBAMA e os elementos constantes da petição inicial indicam que o dano é passível de recomposição. A vegetação suprimida pertence ao bioma amazônico, em área de floresta pública federal não destinada, e sua recuperação, ainda que custosa, é tecnicamente viável.
+
+O PRAD deverá ser apresentado pelo réus ao IBAMA, na seguinte proporção: ARI INÁCIO MULLER na área de 50,11 hectares e EDSON OLIVEIRA DA SILVA na área de 13,5 hectares a ser elaborado por profissional habilitado. O plano deve ser apresentado no prazo e condições a serem fixados na fase de liquidação, mediante aprovação do órgão ambiental competente, atendendo aos critérios técnicos exigidos pelo órgão ambiental federal. Após sua aprovação, deverá ser executado integralmente, sob fiscalização do ente
+
+competente.
+
+II.5. Dano material
+
+Os valores apurados pelo IBAMA com base na Nota Técnica, correspondem à valoração técnica do prejuízo causado ao meio ambiente pela supressão ilegal da vegetação. A quantificação do dano ambiental em valor monetário visa a recompor, na medida do possível, o prejuízo coletivo, nos termos do princípio da reparação integral.
+
+A indenização por dano material não se confunde com a obrigação de fazer e é cumulável com esta, conforme pacificado pelo Superior Tribunal de Justiça na Súmula 629:
+
+Súmula 629 STJ - Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.
+
+Portanto, é cabível a condenação dos réus: ARI INÁCIO MULLER ao pagamento da quantia de R$ 538.281,62 e EDSON OLIVEIRA DA SILVA ao pagamento da quantia de R$ 145.017,00. Valores corrigidos monetariamente desde a data do laudo e acrescida de juros legais a contar da citação, inexistindo qualquer fundamento técnico capaz de infirmar o valor quantificado pela autarquia.
+
+II.6. Dano moral coletivo
+
+A indenização por dano moral coletivo também deve ser acolhida. O desmatamento irregular de 63,61 hectares de floresta amazônica, situado em terra pública federal não destinada, sem qualquer autorização dos órgãos ambientais competentes, configura violação direta e grave ao direito fundamental ao meio ambiente ecologicamente equilibrado, consagrado no art. 225 da Constituição Federal. Trata-se de bem de uso comum do povo, de natureza difusa, cuja proteção transcende os aspectos patrimoniais, alcançando valores éticos e culturais da sociedade brasileira.
+
+A jurisprudência pátria vem consolidando o entendimento de que o dano moral coletivo se configura não apenas pela afetação concreta de um grupo determinado, mas também pela lesão à ordem jurídica e aos valores fundamentais compartilhados por toda a coletividade. A destruição não autorizada de parcela significativa de floresta amazônica, reconhecida internacionalmente como patrimônio ambiental da humanidade, compromete a função ecológica do território e fere valores constitucionais de preservação intergeracional, sustentabilidade e dignidade ambiental.
+
+A jurisprudência do TRF1 e do STJ tem reconhecido o cabimento da indenização por dano moral coletivo independentemente da demonstração de dor ou sofrimento individual, bastando a comprovação do ilícito ambiental relevante. É o que se extrai do seguinte precedente, que ora aplico por analogia:
+
+Ementa: DIREITO AMBIENTAL. AÇÃO CIVIL PÚBLICA. DESMATAMENTO ILEGAL. FLORESTA AMAZÔNICA. RESPONSABILIDADE OBJETIVA. NEXO DE CAUSALIDADE COMPROVADO. REPARAÇÃO INTEGRAL DO
+
+DANO. OBRIGAÇÃO DE FAZER. INDENIZAÇÃO POR DANOS MATERIAIS E MORAIS COLETIVOS.
+
+RECURSO PARCIALMENTE PROVIDO. I. CASO EM EXAME 1. Apelação interposta pelo Ministério Público Federal contra sentença que julgou improcedente ação civil pública movida contra Gercioney Narciso da Costa, sob o fundamento de inexistência de prova suficiente do vínculo do réu com a posse ou propriedade da área degradada, afastando-se, assim, a comprovação do nexo de causalidade entre sua conduta e o desmatamento de 822,940 hectares na Floresta Nacional de Altamira, no município de Novo Progresso/PA. II. QUESTÃO EM DISCUSSÃO 2. Há duas questões em discussão: (i) verificar se há comprovação do nexo de causalidade entre a conduta do réu e o dano ambiental, ensejando sua responsabilização objetiva; e (ii) determinar se é cabível a condenação do réu à recomposição da área degradada e ao pagamento de indenizações por danos materiais e morais coletivos. III. RAZÕES DE DECIDIR 3. A responsabilidade civil por dano ambiental é objetiva, baseada
+
+na teoria do risco integral, sendo suficiente a comprovação do dano e do nexo de causalidade para a responsabilização do poluidor, independentemente de culpa. 4. O réu admitiu a posse da área e a autoria do desmatamento tanto no âmbito do processo administrativo quanto na contestação judicial, restando comprovado o nexo de causalidade entre sua conduta e o dano ambiental. 5. A Constituição Federal e a legislação ambiental impõem a obrigação de reparação integral do dano ambiental, permitindo a cumulação da obrigação de fazer (recomposição da área degradada) com indenizações por danos materiais e morais coletivos. 6. O Superior Tribunal de Justiça consolidou o entendimento de que a obrigação de recompor o meio ambiente degradado não exclui a condenação pecuniária por danos materiais e morais coletivos, dada a impossibilidade de plena recuperação do ecossistema afetado. 7. O dano moral coletivo decorre da afetação negativa ao equilíbrio ambiental e à qualidade de vida da coletividade, sendo cabível sua reparação no percentual de 5% do valor dos danos materiais. 8. A fixação do valor da indenização por danos materiais deve ocorrer em sede de liquidação de sentença, observando critérios técnicos e o princípio da proporcionalidade. IV. DISPOSITIVO E TESE 9. Recurso parcialmente provido. Tese de julgamento: 1. A responsabilidade civil por dano ambiental é objetiva, sendo suficiente a comprovação do dano e do nexo de causalidade para a responsabilização do poluidor. 2. A obrigação de recomposição da área degradada pode ser cumulada com a condenação ao pagamento de indenização por danos materiais e morais coletivos. 3. O dano moral coletivo decorre da afetação negativa ao meio ambiente ecologicamente equilibrado e deve ser fixado com base na proporcionalidade e razoabilidade, observando precedentes jurisprudenciais. Dispositivos relevantes citados: CF/1988, art. 225, caput e § 4º; Lei nº 6.938/1981, art. 14, § 1º; Lei nº 7.347/1985, art. 3º; Decreto nº 6.514/2008, arts. 49 e 60. Jurisprudência relevante citada: STJ, REsp nº 1.374.284/MG, Rel. Min. Luis Felipe Salomão, Segunda Seção, j. 27.08.2014; STJ, Súmula nº 629; STJ, REsp nº 1.145.083/MG, Rel. Min. Herman Benjamin, Segunda Turma, j. 27.09.2011.
+
+(AC 1000626-49.2020.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL
+
+KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 21/03/2025 PAG.) (grifou-se)
+
+Seguindo o critério fixado na decisão acima, arbitro a indenização por danos morais coletivos no montante de 5% (cinco por cento) do valor do dano material, totalizando: R$ 26.914,08 para o réu ARI INÁCIO MULLER e R$ 7.250,85 para o réu EDSON OLIVEIRA DA SILVA. A correção monetária sobre o valor da indenização do dano moral deve incidir da data do arbitramento (súmula 362 do STJ) e acrescido de juros legais desde a citação.
+
+II.7. Destinação dos valores
+
+Os valores decorrentes da condenação por danos materiais e morais coletivos deverão ser destinados ao Fundo de Defesa de Direitos Difusos, nos termos do art. 13 da Lei nº 7.347/1985.
+
+III – DISPOSITIVO
+
+Diante do exposto, JULGO PROCEDENTES os pedidos formulados na inicial, com fundamento no art. 487, I, do Código de Processo Civil, para:
+
+Condenar os réus à obrigação de fazer, consistente na apresentação e execução de Plano de Recuperação da Área Degradada – PRAD, na seguinte proporção: ARI INÁCIO MULLER na área de 50,11 hectares e EDSON OLIVEIRA DA SILVA na área de 13,5 hectares. O plano deve ser elaborado por profissional habilitado, no prazo e condições a serem fixados na fase de liquidação, mediante aprovação do órgão ambiental competente, sob pena de multa diária a ser igualmente fixada oportunamente.
+
+Condenar os réus: ARI INÁCIO MULLER ao pagamento da quantia de R$ 538.281,62 e EDSON OLIVEIRA DA SILVA ao pagamento da quantia de R$ 145.017,00. Valores corrigidos monetariamente desde a data do laudo e acrescida de juros legais a contar da citação.
+
+Condenar os réus ao pagamento de indenização por dano moral coletivo, no montante de 5% (cinco por cento) do valor do dano material, totalizando: R$ 26.914,08 para o réu ARI INÁCIO MULLER e R$ 7.250,85 para o réu EDSON OLIVEIRA DA SILVA. A correção monetária sobre o valor da indenização do dano moral deve incidir da data do arbitramento (súmula 362 do STJ) e acrescido de juros legais desde a citação.
+
+Determinar que os valores das indenizações por danos materiais e morais coletivos sejam revertidos ao Fundo de Defesa de Direitos Difusos, nos termos do art. 13 da Lei nº 7.347/1985.
+
+Condeno os réus ao pagamento das custas processuais.
+
+Deixo de condenar ao pagamento de honorários advocatícios, em atenção ao disposto no art. 18 da Lei nº 7.347/1985 e à orientação jurisprudencial do STJ no sentido de que não são cabíveis honorários em favor do autor em ação civil pública, salvo comprovada má-fé da parte ré, hipótese não verificada nos autos.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+VERÔNICA APARECIDA DA COSTA
+
+Juíza Federal Substituta
+
+Em auxílio a SSJ de Santarém-PA
+
+Assinado eletronicamente por: VERONICA APARECIDA DA COSTA - 01/04/2025

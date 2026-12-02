@@ -1,0 +1,296 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-154
+Ação civil pública · Fauna e pesca · Improcedência
+Processo: 1000829-86.2020.4.01.3301
+Juízo: Vara Federal Cível e Criminal da SSJ de Ilhéus-BA (Ilhéus/BA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Improcedência
+Temas: Fauna e pesca; Dano ambiental e responsabilidade civil; Dano moral coletivo
+Pontos enfrentados: Nexo causal; Responsabilidade objetiva e risco integral; Dano moral coletivo
+Municípios citados: Camaçari
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ilhéus-BA
+
+Vara Federal Cível e Criminal da SSJ de Ilhéus-BA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000829-86.2020.4.01.3301
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: COLONIA DE PESCADORES E AQUICULTORES Z 17 DE CAMAMU
+
+REPRESENTANTES POLO ATIVO: JOAO GABRIEL PIMENTEL LOPES - DF40637 e ANA CARLA FARIAS DE OLIVEIRA - BA33605
+
+POLO PASSIVO:UNIÃO FEDERAL
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de Ação Civil Pública ajuizada pela Colônia de Pescadores e Aquicultores Z-17 de Camamu em face da União Federal, com fundamento na Lei nº 7.347/1985 e nos artigos 81 e 91 do Código de Defesa do Consumidor, visando à tutela de direitos individuais homogêneos dos pescadores e marisqueiras prejudicados pelo desastre ambiental causado pelo derramamento de óleo no litoral brasileiro, ocorrido a partir de agosto de 2019.
+
+A parte autora alegou que o desastre afetou gravemente a subsistência e o modo de vida tradicional das comunidades pesqueiras da região de Camamu/BA, provocando queda abrupta na renda, insegurança alimentar e danos materiais e morais coletivos e individuais. Apontou, ainda, a omissão da União quanto à ativação tardia do Plano Nacional de Contingência e à inércia administrativa frente aos problemas cadastrais relacionados ao Registro Geral da Atividade Pesqueira – RGP.
+
+Requereu, liminarmente, o pagamento emergencial de R$ 1.996,00, em duas parcelas, aos pescadores e marisqueiras vinculados à entidade autora, ainda que com registro pendente, além da concessão de pagamento mensal de um salário mínimo até o restabelecimento das atividades econômicas. No mérito, pleiteou a condenação da União ao pagamento de danos morais coletivos, danos morais individuais e danos materiais (lucros cessantes e danos emergentes), com base no rendimento médio do ano de 2018. Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+Em decisão id. 250966508, a tutela de urgência foi deferida parcialmente pelo juízo, determinando o pagamento do auxílio emergencial a pescadores com RGP ativo, suspenso ou com protocolo de solicitação válido até 28/11/2019. Foi fixado o prazo de 30 dias úteis para cumprimento, sob pena de multa de R$ 50.000,00. Posteriormente, essa decisão foi revogada (id. 1836507649), sob o fundamento de que a MP nº 908/2019 teve sua vigência encerrada em 07/05/2020, razão pela qual a pretensão seria apreciada como pedido de indenização por perdas e danos.
+
+Em sua contestação id. 300773874, a União alegou ausência de responsabilidade direta ou indireta pelo desastre, afirmando que adotou medidas administrativas compatíveis com a sua esfera de competência, inclusive a edição da MP nº 908/2019. Defendeu a legalidade dos critérios exigidos pela norma, notadamente a exigência de inscrição ativa no RGP, e apontou riscos de fraudes e pagamentos indevidos caso a liminar fosse mantida. Impugnou os pedidos indenizatórios e suscitou preliminares de ilegitimidade ativa e ausência de interesse de agir.
+
+A parte autora apresentou réplica id. 403295389, sustentando a legitimidade da colônia para representar a coletividade pesqueira, mesmo não filiada formalmente, e rebatendo os argumentos da União quanto à suficiência das medidas adotadas.
+
+Após a fase de instrução, foi indeferida a produção de prova oral e as partes foram intimadas a apresentar memoriais (id. 1474485355).
+
+Em parecer id. 1889421176, o Ministério Público Federal manifestou-se favoravelmente à procedência parcial dos pedidos, reconhecendo a responsabilidade da União como poluidora indireta, por omissão administrativa, e recomendando a fixação de indenização pelos danos causados à comunidade pesqueira afetada, excluindo apenas os pedidos desproporcionais ou que envolvam redefinição de política pública.
+
+É o relatório.
+
+1. Das Preliminares
+
+1.1. Da adequação da via eleita – cabimento da ação civil pública
+
+A Ação Civil Pública é cabível para a tutela de direitos coletivos lato sensu, nos termos da Lei nº 7.347/85, especialmente quando se trata de proteção ao meio ambiente, à ordem urbanística, ao patrimônio cultural e aos direitos das populações tradicionais. Ainda que alguns pedidos formulados na exordial apresentem reflexos de cunho individual – como os relacionados ao pagamento emergencial –, a causa de pedir é estruturada com base em alegações de lesões a direitos difusos e coletivos, decorrentes da atuação estatal (ou sua omissão) frente à comunidade pesqueira tradicional.
+
+Ademais, o próprio Supremo Tribunal Federal reconhece a possibilidade de cumulação de pedidos coletivos com efeitos reflexos individuais em sede de ACP, desde que o núcleo da controvérsia esteja ancorado em direitos transindividuais.
+
+Porquanto, restou evidenciado que o sindicato autor está atuando em defesa de direitos individuais homogêneos de seus associados, tendo em vista a origem comum, e cuja pretensão, para além de reparar danos materiais, ventila a existência de danos morais coletivos, sendo a ação civil pública ação judicial adequada e suficiente a tal desiderato (art. 1º, IV, da Lei 7.347/85 c/c art. 81, parágrafo único, incisos I e II CDC).
+
+Afasto a preliminar apontada.
+
+1.2. Da legitimidade passiva da União Federal
+
+Sustenta a parte ré que a União não possui responsabilidade direta sobre os fatos descritos na inicial, argumentando que a atuação ambiental seria de competência do IBAMA, do ICMBio ou do Estado da Bahia. Contudo, a Constituição Federal de 1988 estabelece, no art. 225, §1º, que incumbe ao Poder Público, em todas as suas esferas, preservar e restaurar os processos ecológicos essenciais e assegurar o manejo ecológico das espécies e ecossistemas.
+
+A União, enquanto entidade central da Administração Pública federal, exerce função normativa, coordenadora e fiscalizadora das políticas ambientais nacionais, conforme a Lei nº 6.938/81. A ausência de ação ou de controle em face da atuação de órgão estadual, quando há indícios de impacto federal (como ocorre em projetos localizados em zona costeira, com navegação em águas da União), enseja sim a possibilidade de análise de sua conduta sob a ótica da responsabilidade administrativa.
+
+Desse modo, reconheço a legitimidade passiva da União no presente feito, não sendo possível afastar, de plano, a análise de eventual omissão estatal qualificada.
+
+1.3. Da alegada necessidade de litisconsórcio passivo necessário
+
+A jurisprudência é pacífica ao reconhecer que, em Ação Civil Pública, a parte autora pode eleger o réu que entende responsável, sendo facultativa a inclusão de outros entes federativos, especialmente quando os pedidos não exigem a formação de decisão uniforme contra todos. O art. 7º da Lei nº 7.347/85 respalda essa interpretação.
+
+Neste sentido:
+
+PROCESSO CIVIL. ADMINISTRATIVO. AGRAVO INTERNO NO AGRAVO EM RECURSO
+
+ESPECIAL. AUSÊNCIA DE OMISSÃO, OBSCURIDADE, CONTRADIÇÃO OU ERRO
+
+MATERIAL. ILEGITIMIDADE PASSIVA. SÚMULA 7/STJ. SUCESSÃO DE EMPRESAS.
+
+REVISÃO DAS PREMISSAS DO ACÓRDÃO. NÃO CABIMENTO. DANO AMBIENTAL.
+
+LITISCONSÓRCIO FACULTATIVO.
+
+1. (....).
+
+2(....).
+
+3. A jurisprudência do Superior Tribunal de Justiça compreende que, em se tratando "de dano ambiental, mesmo quando presente eventual responsabilidade solidária, não se faz necessária a formação de litisconsórcio" (REsp 1.676.477/RJ, Rel. Min. Herman Benjamin, Segunda Turma, julgado em 3/10/2017, DJe 11/10/2017).
+
+4. Agravo interno a que se nega provimento.
+
+(AgInt no AREsp 877.793/DF, Rel. Ministro OG FERNANDES, SEGUNDA TURMA, julgado em 27/08/2019, DJe 06/09/2019)
+
+Outrossim, integra a União o Plano Nacional de Contingência para Incidentes e Poluição por óleo em águas sob Jurisdição nacional – PNC, sendo, além disso, responsável pelo pagamento do auxílio-
+
+emergencial aqui reclamado, o que torna ainda mais patente a sua legitimidade, face os fatos aqui narrados.
+
+Assim, afasto a preliminar de litisconsórcio passivo necessário.
+
+2. Mérito
+
+A controvérsia tratada nos autos se estabelece em derredor do desastre ambiental verificado a partir do surgimento das manchas de óleo que começaram a aparecer nas primeiras praias do nordeste no início de setembro de 2019, e dos alegados prejuízos daí sofridos por parte de pescadores artesanais/marisqueiros, substituídos processuais no bojo desta demanda, ao argumento de que sobrevivendo da pesca e da venda do pescado, a qual teria sido fortemente afetada, mesmo que a totalidade de peixes não tenha sofrido ação direta do óleo, sofreram os dados narrados.
+
+Os autores entendem que devem ser indenizados em razão da responsabilidade da ré por dano ao meio ambiente decorrente de suas omissões.
+
+Com efeito, em se tratando de responsabilidade do Estado, esta é de índole objetiva, prevista no art. 37 §6º da CF/88. Especificamente em relação à responsabilidade fundada em dano ambiental, além de objetiva, esta se afigura solidária e ilimitada, com previsão na Lei 6.938/81. A Administração Pública tem o dever de conservar o meio ambiente e se o terceiro vier a sofrer qualquer dano decorrente de omissão do agente público nessa vigilância, tem, por conseguinte, o dever se reparar esse dano. Mas, mesmo não se exigindo, no caso em questão, a comprovação da culpa faz-se mister a demonstração da omissão e do nexo causal entre alguma omissão das rés (União) e o evento danoso.
+
+No entanto, mesmo em se tratando de responsabilidade objetiva, imperioso se afigura a demonstração do nexo de causalidade entre a conduta Estatal e os danos experimentados.
+
+No que tange a responsabilidade comissiva do Estado, tenho que resta refutada, porquanto identificada a origem do derramamento de óleo no litoral brasileiro, não podendo ser a si atribuída.
+
+Quanto à omissiva da União, fundada na falta/atraso do serviço, tenho que não restou igualmente demonstrada, se extraindo, ao reverso, das provas coligidas aos autos e dos sites oficiais, que a ré fora diligente desde que aparecerem as primeiras manchas de óleo.
+
+Consoante apresentado nos autos pela União Federal, ciente da existência de manchas no litoral, foram empenhado esforços conjuntos das instituições federais, estaduais e até auxílio de voluntários para acompanhamento da situação: "desde que as primeiras manchas surgiram, o Grupo de Acompanhamento e Avaliação (GAA), composto pelo Ibama, ANP e Marinha, vem realizando ações para a retirada do óleo encontrado nas praias"
+
+Sobre esta questão, consta, ainda, do site do Ministério da Defesa, Marinha do Brasil:
+
+... a Marinha do Brasil iniciou uma investigação complexa, contando com a participação de diversas instituições, técnicas,, científicas e especializadas, brasileiras e estrangeiras, exigindo conhecimento em várias áreas de estudo: oceanografia, meteorologia, química do petróleo e seus derivados, modelagem matemática, estatística e criminalística. A MB tem trabalhado de forma cooperativa com o inquérito criminal instaurado pela Polícia Federal e realizado reuniões com representantes da CPI do Óleo, de modo a mantê-los a par da complexidade do trabalho e da evolução sobre a apuração desse inédito incidente.
+
+Sob coordenação do GAA, entre setembro de 2019 e fevereiro de 2020, foram recolhidos mais
+
+de 5.000 toneladas de óleo e resíduos oleosos, entre os estados do Maranhão e Rio de Janeiro, devidamente destinados, observando protocolos ambientais. No mesmo período, a MB realizou a Operação “Amazônia Azul – Mar Limpo é Vida”, em três fases, com emprego maciço de meios e pessoal, em coordenação com os entes supramencionados.
+
+(...)
+
+Adicionalmente, a MB está atuando junto a organismos internacionais para aperfeiçoar dispositivos e normas jurídicas, notadamente a Carta das Nações Unidas sobre o Direito do Mar (CNUDM) e a Convenção Internacional para a Prevenção da Poluição por Navios (MARPOL). No âmbito nacional, alterações nas Normas da Autoridade Marítima (NORMAM) foram efetuadas, como as de "Embarcações Empregadas na Navegação em Mar Aberto" e do "Tráfego e da Permanência das Embarcações nas Águas sob Jurisdição Nacional", tornando obrigatório que não somente os navios nacionais, mas também os estrangeiros, em trânsito, operação e permanência na Amazônia Azul e na Área de Busca e Salvamento Marítimo (Área SAR)
+
+brasileira, operem continuamente os seus equipamentos de identificação automática.
+
+Ressalta-se também que a chamada pública do CNPqMCTI para apoio financeiro a projetos que contribuam para a geração de conhecimentos sobre o derramamento de óleo teve a contribuição direta da Coordenação Científica criada no âmbito do GAA, demonstrando que as ações estabelecidas na esfera governamental estão em curso.
+
+Foi também publicada no site do Ministério do Meio Ambiente, em 16 de outubro de 2019, a seguinte nota:
+
+O governo federal está tomando todas as medidas para a identificação, o recolhimento e a destinação correta do óleo que atinge o litoral do nordeste brasileiro, além das investigações para descobrir a origem do vazamento.
+
+As ações do Plano Nacional de Contingência (PNC) e do Grupo de Acompanhamento e Avaliação (GAA) estão em pleno funcionamento. A operação mobiliza vários órgãos do governo federal, como IBAMA, ICMBio, Polícia Federal, ANP, Petrobras, Exército Brasileiro, Força Aérea Brasileira, Universidades Federais e mais todos os recursos disponibilizados pelos estados e municípios, além do terceiro setor.
+
+Mais de 1000 homens, helicópteros, aviões e barcos estão sendo empregados nas operações de retirada de óleo venezuelano das praias do Nordeste, desde o início de setembro.
+
+“Estamos fazendo o monitoramento por meio de satélites brasileiros e estrangeiros e aeronaves com radar. Helicópteros do Ibama e Marinha fazem a verificação visual. Todas as formas de monitoramento estão sendo adotadas”, afirmou o Ministro Ricardo Salles quando realizou nesta quarta-feira (22) nova vistoria em áreas do litoral nordestino atingidas pela mancha de óleo. Ele sobrevoou a costa dos estados da Bahia, Sergipe e Alagoas. É a segunda inspeção feita em menos de dez dias. No dia 7, ele já tinha ido a Sergipe.
+
+Verifica-se, portanto, que parte ré mobilizou, coordenou e adotou políticas públicas para a preservação e conservação dos recursos marítimos e mitigou os riscos ambientais. E, deve ser levado em consideração que dificulta as ações dos réus o fato de o problema do derramamento do óleo ser de origem desconhecida, não se sabendo o que ocasionou nem de onde veio, embora, de acordo com análises laboratoriais realizadas pelo IBAMA ter ficado comprovado que o óleo não foi produzido no Brasil.
+
+Consta, ainda, no site do IBAMA, in verbis:
+
+Mas como o poluidor não é conhecido, o Ibama requisitou à Petrobras, empresa que opera diversos empreendimentos de petróleo e gás offshore, o emprego de recursos técnicos e logísticos disponíveis para o enfrentamento da emergência.
+
+Desde o início do aparecimento das manchas no litoral, técnicos do Instituto monitoram as áreas atingidas pelo óleo e produzem relatórios regulares sobre as condições verificadas em campo. É o Ibama que dá direcionamento das ações de resposta à fauna, orienta sobre a destinação de resíduos e sobre a limpeza das praias, definindo prazos das ações de limpeza e quais os ambientes devem ser priorizados.
+
+Registre-se que os autores apontam medidas que deveriam ser adotadas, como barreiras de contenção em diversos níveis, a Biorremediação e a execução de plano de área degradada. Entretanto, o só fato de os réus não terem adotadas as medidas indicadas pelos autores não significa que houve omissão. Cabem aos órgãos responsáveis definir quais os métodos adequados. A Justiça Federal de Sergipe, inclusive, negou o pedido de a instalação de barreiras, tendo a Juíza entendido que não seria efetiva e poderia potencializar danos. O IBAMA, por sua vez, explicou, naquela oportunidade, que “nos casos em que o óleo derramado é de origem conhecida e sua dispersão é prevista, a instalação de barreiras em águas calmas é tecnicamente recomendável para proteger pontos sensíveis, como manguezais. Contudo, se os manguezais já estiverem oleados, a medida poderá provocar o efeito inverso e impedir a depuração natural do ambiente".
+
+É de se frisar também que, por meio do Decreto 8127/13, foi instituído o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional que, de acordo com seu art.1º, “fixa responsabilidades, estabelece estrutura organizacional e define diretrizes, procedimentos e ações, com o objetivo de permitir a atuação coordenada de órgãos da administração pública e entidades públicas e privadas para ampliar a capacidade de resposta em incidentes de poluição por óleo que possam afetar as águas sob jurisdição nacional, e minimizar danos ambientais e evitar prejuízos para a saúde pública.”
+
+Este decreto está em vigor. Dispõe o art.4º do Decreto que integram a estrutura organizacional do PNC: Autoridade Nacional; Comitê-Executivo; Grupo de Acompanhamento e Avaliação; e Comitê de Suporte. Assim, o fato de a União, através do Decreto Federal n. 9.759/2019, ter desativado 02(dois) comitês e 01 grupo que integravam o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Água (PNC), não significa que o Plano Nacional de Contingência (PNC) para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional não foi posto em prática.
+
+O acionamento imediato do PNC não significa que o problema seria saneado, resolvido. Observe-se que não há um manual do PNC, o que dificulta se executar o plano de forma eficaz, imediatamente. Ademais, exigir que a União acionasse o PNC no aparecimento da primeira mancha de óleo seria de um rigor excessivo, desproporcional. Ninguém poderia, naquela ocasião, imaginar a sua dimensão do dano. É fácil fazer essa cobrança depois que se sabe que aquela primeira mancha, na verdade, seria o início de um desastre ambiental. Ressalte-se que acionar o PNC gera custos e, como afirma o IBAMA, na sua contestação, para “se ter uma ideia da dimensão dos recursos mobilizados, apenas as medidas coordenadas diretamente pelo PNC envolveram 1,5 mil militares, 15 navios, dois helicópteros, um avião da Força Aérea, 21 equipes de inspeção naval, além de cinco centros de comando, que até outubro de 2019 já tinha realizado mais de 1.062 inspeções. Esses trabalhos foram feitos em conjunto entre a Marinha, IBAMA, ICMBio e Capitania dos Portos.”
+
+Também não se pode relacionar o dano ocorrido com o fato de o departamento responsável pela definição de estratégias para emergências ambientais no Ministério do Meio Ambiente ter permanecido sem qualquer chefia por seis meses, pois, como visto acima, os réus tomaram providências desde o primeiro momento em que se teve notícia do surgimento das manchas de óleo.
+
+Assim, mesmo que os autores afirmem que tais medidas não foram suficientes à total contenção do derramamento de óleo bruto na faixa litorânea do país — o que, em grande parte se deve à complexidade da situação, uma vez que tal óleo, cujo derramamento se deu em águas oceânicas internacionais, não se
+
+encontra apenas na superfície, o que dificulta sobremaneira sua remoção —, não se pode afirmar que os réus foram omissos, que deixaram de agir, que não adotaram as providências necessárias.
+
+É certo que a responsabilidade civil por danos ambientais independe de culpa é, portanto, objetiva, estando em vigor a lei 6938/81, que trata do sistema da responsabilidade objetiva em matéria ambiental. E, a Administração Pública tem o dever de conservar o meio ambiente e se o terceiro vier a sofrer qualquer dano decorrente de omissão do agente público nessa vigilância, tem, por conseguinte, o dever se reparar esse dano. Mas, mesmo não se exigindo, no caso em questão, a comprovação da culpa faz-se mister a demonstração da omissão e do nexo causal entre alguma omissão das rés (União e IBAMA) e o evento danoso .
+
+Faz-se mister ainda ressaltar que ainda que tivesse ocorrido omissão, o que efetivamente não ocorreu, para gerar o direito à indenização deveria restar configurado o nexo de causalidade e somente existiria nexo de causalidade se a omissão dos agentes públicos fosse determinante para a ocorrência do dano, o que não foi o caso pois sequer houve, repita-se, omissão. As condutas do IBAMA e da União, à evidência, não foram a causa necessária, direta e imediata dos danos, consubstanciados nos prejuízos decorrentes da redução da atividade pesqueira.
+
+Frise-se, ainda, que a jurisprudência predominante no STJ é no sentido de que, “em matéria de proteção ambiental, há responsabilidade civil do Estado quando a omissão de cumprimento adequado do seu dever de fiscalizar for determinante para a concretização ou o agravamento do dano causado pelo seu causador direto” (REsp 1.581.124/SP, Rel. Min. Humberto Martins, Segunda Turma, julgado em 7/4/2016, DJe 15/4/2016). A Tese 8 do STJ é inclusive bastante clara: Em matéria de proteção ambiental, há responsabilidade civil do Estado quando a omissão de cumprimento adequado do seu dever de fiscalizar for determinante para a concretização ou o agravamento do dano causado.
+
+Ademais, oficialmente a atividade pesqueira não foi suspensa por ato da Secretaria de Aquicultura e Pesca, tendo o Ministério da Agricultura, Pecuária e Abastecimento – MAPA, por meio da Secretaria de Defesa Agropecuária – SDA com o apoio da SAP, coordenado análises de contaminantes para os pescados das áreas atingidas pelo derramamento de óleo, e os resultados de tais análises não indicaram restrições ao consumo do pescado no litoral brasileiro.
+
+Registre-se que já em novembro do ano de 2019, ou seja, logo após o aparecimento das manchas de óleo, foi divulgada uma análise pelo Laboratório Federal de Defesa Agropecuária em Santa Catarina na qual se constatou que não havia risco do consumo de pescado das regiões atingidas pelo óleo. A propósito, é de se observar a nota oficial da Secretaria de Defesa Agropecuária, in verbis:
+
+Em atenção à contaminação das praias do litoral nordestino por manchas de óleo, o Ministério da Agricultura, Pecuária e Abastecimento (Mapa) informa que foram disponibilizados resultados de análise de Hidrocarbonetos Policíclicos Aromáticos (HPA) – principais indicadores de contaminação por derivados de petróleo - para mais 48 amostras de pescado. A segunda amostragem, coletada no período de 06 a 08 de novembro, foi encaminhada para a unidade avançada do Laboratório Federal de Defesa Agropecuária em Santa Catarina (SLAV-SC/LFDA- RS).
+
+Até o momento, somando-se com a primeira rodada de análises realizadas pelo Laboratório de Estudos Marinhos e Ambientais (LabMAM) da PUC-RJ, foram obtidos 68 resultados de pescado, referentes à amostragem de peixes (Albacora Azul, Albacora Laje, Ariacó, Badejo Sirigado, Budião, Cioba, Dourado, Garoupa, Guaiúba, Pargo Ferreiro, Piraúna, Saramonete e Vermelho), camarões de captura (Rosa e Sete Barbas), camarões de cultivo (Cinza) e lagostas (Verde e Vermelha) coletadas em estabelecimentos sob Inspeção Federal e capturados nos estados da Bahia, Ceará, Pernambuco, Paraíba e Rio Grande do Norte.
+
+Das 68 amostras analisadas, 66 apresentaram resultados abaixo dos níveis de preocupação à saúde definidos pela Agência Nacional de Vigilância Sanitária (Anvisa). Duas amostras de peixes apresentaram valores acima desses níveis.
+
+Uma é referente ao peixe Albacora Branca (Thunnus alalunga), predador migratório de alto mar, e a outra ao Budião (Sparisoma sp.), que se alimenta em recifes de corais. Os valores de HPAs encontrados foram 9,51 e 7,95 microgramas de Benzo(a)pireno - Equivalente (BaPE)/kg, respectivamente. O valor de referência definido pela Anvisa, como nível de preocupação, é acima de 6 microgramas de Benzo(a)pireno - Equivalente (BaPE)/kg para peixes.
+
+Considera-se, até o momento, que esses resultados não alteram a avaliação do risco do consumo de pescado das regiões oleadas. Essas são as primeiras análises encontradas acima dos níveis de preocupação e não há uma série histórica para se estabelecer um comparativo de contaminação de pescados antes e depois do derramamento de óleo. Entretanto, o Mapa irá direcionar nova estratégia de monitoramento do pescado por espécie ou habitat e região afetada. (fonte: site do Ministério da Agricultura, Pecuária e Abastecimento).
+
+E, uma outra análise, com amostras foram coletadas nos estados da Bahia, do Ceará, de Pernambuco e do Rio Grande do Norte, nos dias 29 e 30 de outubro, também realizada pelo Laboratório de Estudos Marinhos e Ambientais da PUC/RJ, por solicitação do Ministério da Agricultura, Pecuária e Abastecimento (Mapa), concluiu que os resultados revelam níveis baixos dos HPAs detectados em peixes e lagostas, não representando riscos para o consumo humano.
+
+Assim, inobstante os lamentáveis danos materiais — decorrentes da redução de consumo dos pescados em razão da desconfiança dos clientes — e ambientais, forçoso concluir que não há nexo de causalidade entre a conduta dos entes estatais e os prejuízos individuais suportados, não havendo, pois, que se falar em direito à percepção de indenização perante os requeridos.
+
+No livro a Defesa dos Interesses difusos em juízo, o autor Hugo Nigro Mazzilli, diz com precisão:
+
+“.... não se pode negar que, em tese, as pessoas jurídicas de direito público interno, mesmo quando não sejam diretamente as causadoras da lesão ao direito difuso, também podem ser colocadas no polo passivo da relação processual, bem como pode ser responsabilizadas, conforme o caso, de forma solidária pelo dano ocorrido.
+
+Entretanto, devem-se evitar exageros neste posicionamento. É preciso ter a cautela de distinguir os casos concretos, para não carrear sempre para o Estado a responsabilidade de todos os danos, olvidando seus verdadeiros causadores diretos. Caso contrário, estaríamos a fazer em última análise com que o povo não só suportasse a lesão, como, paradoxalmente, a indenizasse .”
+
+Não há nos autos elementos que permitam reconhecer a União como agente poluidor direto ou indireto. A parte autora sustenta omissão administrativa na ativação do Plano Nacional de Contingência (PNC), mas a União comprovou que adotou providências institucionais no enfrentamento do desastre, inclusive mediante a edição da Medida Provisória nº 908/2019, a atuação de suas forças técnicas, ambientais e de segurança, e o acionamento de medidas emergenciais nos municípios afetados.
+
+A responsabilização objetiva da União, nos termos do art. 14, §1º da Lei nº 6.938/81 e art. 37, §6º da Constituição, exige, ao menos, a comprovação do nexo causal entre a alegada omissão estatal e o dano suportado, o que não restou configurado. Os documentos apresentados são genéricos, compostos majoritariamente por reportagens, declarações comunitárias e registros não validados, o que torna insustentável o juízo de responsabilização da União como poluidora indireta.
+
+Ademais, a teoria do risco integral não se aplica indistintamente ao Estado quando este não figura como causador direto do dano ambiental, devendo-se preservar a análise dos pressupostos da responsabilidade civil, especialmente o nexo causal.
+
+A pretensão de condenação da União ao pagamento de danos morais coletivos e individuais, bem como de danos materiais por lucros cessantes e danos emergentes, não encontra respaldo nos autos. Não há prova individualizada dos danos, tampouco documentos idôneos que permitam aferir, de forma minimamente segura, a extensão do prejuízo sofrido, o vínculo com a atividade pesqueira regular ou a existência de nexo direto com a atuação da União.
+
+Assim, não havendo responsabilidade da União pelos fatos narrados, indevido o pagamento de indenização pelos danos morais experimentados, bem como de danos materiais por lucros cessantes e danos emergentes.
+
+2.1. Do pagamento do Auxílio Emergencial/Prestações Pecuniárias
+
+Pleiteiam, ainda, a parte autora a concessão de prestação pecuniária destinada a garantia da subsistência a todos os pescadores profissionais artesanais e marisqueiras que integram direta e indiretamente a entidade autora e que estejam direta ou indiretamente impactados pelo derramamento de óleo no litoral da Bahia, em especial aqueles que não foram beneficiados pela Medida Provisória n° 908/2019.
+
+Insurgem-se contra a Medida Provisória nº908/2019, que já perdeu a vigência, pois entendem que esta restringiu o benefício emergencial àqueles que estavam com cadastro ativo no RGP e tinham domicílio em município constante de relação indicada pelo IBAMA até a data da publicação da referida medida provisória.
+
+Com efeito, a Medida Provisória 908/2019 instituiu o “Auxilio Emergencial Pecuniário para os pescadores profissionais artesanais inscritos e ativos no Registro Geral da Atividade Pesqueira, domiciliados nos Municípios afetados pelas manchas de óleo”.
+
+Ocorre, contudo, que os critérios estabelecidos pela Medida Provisória n. 908/2019 são razoáveis e proporcionais, na medida em que delimita os beneficiários a partir de parâmetros objetivos, visando atender especificamente aqueles que tenham sido prejudicados no exercício da atividade pesqueira artesanal regular.
+
+Na exposição de motivos do aludido ato normativo constaram as seguintes razões:
+
+7. Segundo informações do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, aproximadamente 100 municípios, distribuídos nos 9 estados da costa do nordeste brasileiro, foram atingidos pelas manchas de óleo, com diferentes níveis de impacto. 8. Considerando que diversas localidades pesqueiras estão entre tais localidades atingidas, faz-se necessário o auxílio financeiro aos pescadores que habitam essas áreas. Embora não haja uma proibição oficial do consumo e comercialização do pescado em virtude das manchas de óleo, a atividade de pesca está inviabilizada, pois a precaução impera entre pescadores e consumidores das regiões afetadas. Diversos municípios listados pelo IBAMA têm entre suas principais atividades econômicas o turismo, porém, devido às informações veiculadas na imprensa, os turistas estão evitando o consumo, prejudicando ainda mais a situação econômica do pescador dessas áreas atingidas. 9. Diante da situação em que se encontra os pescadores dos municípios atingidos pelo óleo, é de fundamental importância que a União os auxiliem a fim de minimizar os impactos sociais e econômicos desastrosos advindos pela chagada do óleo no litoral brasileiro. 10. O Auxílio garantirá que cerca de 57.869 (cinquenta e sete mil oitocentos e sessenta e nove) pescadores do Nordeste sejam beneficiados com o pagamento de duas parcelas de um salário
+
+mínimo cada e custará à União cerca de R$ 115.506.524,00 (cento e quinze milhões, quinhentos e seis mil quinhentos e vinte e quatro reais). Esse recurso permitirá que os pescadores afetados tenham uma fonte econômica alternativa enquanto o exercício da atividade pesqueira estiver comprometido. 11. Informa-se, ainda, que o pagamento do Auxílio Emergencial Pecuniário não deve comprometer outros benefícios pagos pela União ao pescador contemplado pelo Auxílio e, uma vez identificados os responsáveis pelo derramamento do petróleo, estes deverão ressarcir os gastos realizados pelo Governo Federal. 12. Em relação aos aspectos operacionais, observa-se que, uma vez instituído o auxílio, sua operacionalização deverá ser realizada pela Caixa Econômica Federal. 13. Senhor Presidente, essas são as razões que justificam a edição da Medida Provisória que ora submetemos à sua elevada apreciação.
+
+Atenta a isto, a Medida Provisória n. 908/2019 instituiu o auxílio, restringindo os beneficiários àqueles com inscrição ativa no RGP e, ao restringir o pagamento do auxílio emergencial aos pescadores inscritos ativos e estabelecer o critério geográfico como parâmetro, a Medida Provisória n. 908/2019 atendeu a razoabilidade, uma vez que considerou como destinatários quem foi efetivamente prejudicado no exercício da atividade pesqueira que era cotidianamente desempenhada em área que foi atingida pela mancha de óleo. Por outro lado, também atendeu a proporcionalidade, visto que limitou àqueles com registro ativo, como forma de beneficiar apenas aqueles que comprovadamente estavam desempenhando a atividade pesqueira ao tempo do desastre ambiental.
+
+Não está a União desassistida de razão quando alega que não agiu ilicitamente quanto a prestação do auxilio emergencial apenas para pescadores artesanais registrados no Registro Geral da Atividade Pesqueira, já que em dito registro existiam muitas pessoas que não tinham a atividade pesqueira artesanal como único meio de sobrevivência, de modo que o recebimento do seguro-defeso e do auxílio emergencial objeto desta causa era ilícito e lesava o Erário federal.
+
+Neste sentido trecho da anexa NOTA TÉCNICA Nº 225/2020/CGRAP_2/DEMAP/SAP/MAPA (aplicada subsidiariamente a esta causa):
+
+5.2. Da Avaliação da Controladoria Geral da União. 5.2.1. Em dezembro de 2016 a Controladoria Geral da União publicou Relatório de Avaliação da Execução de Programa de Governo nº 09/2016 e o Relatório de Avaliação da Execução de Programa de Governo nº 70/2017 sobre o Registro Geral da Atividade Pesqueira - RGP, no qual foram analisadas, dentre outras questões, o processo de concessão da licença para pescador profissional artesanal, a segurança do sistema informatizado de Registro Geral da Atividade Pesqueira e a veracidade das informações constantes do RGP. 5.2.2. A avaliação da CGU sobre o registro do pescador artesanal foi de que 66% dos fiscalizados que seriam exclusivamente pescadores, tidos como aqueles que receberam o seguro-defeso, não obtém renda apenas da pesca, resultando em acesso indevido ao benefício, que representou gasto de R$ 2 bilhões ao governo federal apenas em 2015. 5.2.3. Quanto ao sistema informatizado do Registro Geral da Atividade Pesqueira, foi verificada inadequação pois os controles existentes são vulneráveis e não evitam a possibilidade de ocorrência de falhas no cadastro dos pescadores, nem mitigam os riscos de exploração das vulnerabilidades para a realização. 5.2.4. Foram verificados problemas nas superintendências que impactam diretamente no RGP, como falhas na análise da documentação apresentada pelos requerentes na ocasião de sua inscrição, a conformidade dos dados inseridos no SisRGP, a manutenção/revalidação das licenças, seu registro no sistema e formalização e armazenamento inadequado de processos físicos no âmbito do RGP. 5.2.5. Diante do constatado nesse Relatório, concluíram que o registro do pescador não possui efetividade, sob o aspecto de que informação registrada não é confiável para reverter em benefícios para a gestão pesqueira, e é ineficiente em nível intolerável para justificar a manutenção da política pública, em face do referido percentual de prejuízos refletidos no seguro-defeso, irregularidade essa agravada tanto pelo risco assumido pelo MAPA ao não fiscalizar o registro e pela ausência de definição de critério objetivo de renda para caracterizar a pesca com fins comerciais, quanto pela inexistência de penalidades para as colônias e demais entidades representativas que apresentam documentação não fidedigna para registro pelo Ministério. 5.2.6. Disto, foi proferido
+
+Acórdão do TCU nº 1999/2016, que avaliou a eficácia dos controles internos adotados nos procedimentos de inscrição e manutenção de licenças de pescador profissional artesanal no Registro Geral da Atividade Pesqueira (RGP), e determinou a esta Pasta a apresentação de Plano de Ação contendo medidas a serem adotadas para a mitigação de inconformidades do RGP, com indicação dos responsáveis e prazos para implementação dessas medidas. 44. A mesma nota técnica aqui citada demonstra a regular atuação do Ente político federal no que pertine ao cumprimento dos termos da Medida Provisória nº. 908/2019, permitindo o gozo do benefício apenas para aqueles com registro ativo, dada a impossibilidade de deferi-lo às pessoas com registro cancelado ou suspenso por irregularidade, excluindo, ainda, as pessoas que não devem ter registro de pescador artesanal (como os(as) marisqueiros(as) e os demais coletores(as) de crustáceos e frutos do mar), bem assim os registrados que não foram afetados pelo derramamento de óleo, in verbis: 6. CRITÉRIOS DA MEDIDA PROVISÓRIA Nº 908/2019. 6.1. Primeiramente, é importante destacar a mudança prevista pela Governo Federal sobre o tipo de benefício que seria direcionado ao público específico dos pescadores profissionais artesanais, o qual foi inicialmente escolhida a medida de paralisação da atividade de pesca, e aumento das parcelas de Seguro-Desemprego do Pescador Artesanal - SDPA. Porém, o Governo Federal verificou que não havia necessidade de paralisação da atividade de pesca, uma vez que não havia sido identificada contaminação do pescado a ser explorado e consumido. 6.2. Caso fosse instituída tal ação, os pescadores profissionais artesanais que não são efetivamente contemplados com o SDPA não receberiam nenhum tipo de benefício. Com a abertura do Auxílio para todos os pescadores profissionais artesanais, independente do SDPA, foi possível atingir um número maior de afetados. 6.3. Ainda, enfatiza-se o fato de que, quando da discussão e elaboração da medida de auxílio, foi disponibilizado um orçamento fixo, que deveria atender o máximo de beneficiários de uma única vez, considerando que deveriam ser aqueles das áreas afetadas e seriam um valor fixo de R$ 1.996,00 para cada beneficiário. Tal cálculo foi extremamente relevante para o desenvolvimento das contabilizações e definição dos critérios a serem utilizados para o pagamento. 6.4. Considerando o esclarecido nos itens anteriores, foi publicada a Medida Provisória nº 908, de 28 de novembro de 2019 (10232798). Nela, foram estabelecidos os critérios para o pagamento do Auxílio Emergencial Pecuniário, quais sejam: I - Pescadores Profissionais Artesanais inscritos e ativos no SisRGP; II - Atuação declarada da área marinha ou estuarina; III - Domiciliados nos municípios afetados pelas manchas de óleo conforme listagem publicada do IBAMA; IV - Pagamento do valor de R$ 1.996,00 (em uma ou duas parcelas iguais). 6.5. A relação dos Pescadores Profissionais Artesanais que estão inscritos e ativos (em situação DEFERIDA) foi retirada do Sistema Informatizado do Registro Geral da Atividade Pesqueira - SisRGP, sistema atualmente em funcionamento que gerencia e controla as licenças dos pescadores, o qual contém todas as informações pessoais dos pescadores profissionais artesanais, bem como informações adicionais da forma de atuação (área de atuação, produto de pesca pretendido, embarcado/desembarcado, etc.). Foram localizados os pescadores profissionais artesanais em situação DEFERIDA, ou seja, aqueles cujas licenças encontram-se regularizadas perante esta Secretaria de Aquicultura e Pesca do Ministério da Agricultura, Pecuária e Abastecimento - MAPA. 6.6. Cabe informar que "marisqueiras" são Pescadoras Profissionais Artesanais como todos os outros, considerando o tipo de atividade realizado de forma comercial, estabelecido em Legislação Vigente, conforme especificações legais supracitadas. 6.7. Não foram considerados pescadores de subsistência, pois os mesmos não possuem obrigatoriedade de se registrarem perante esta SAP/MAPA. Ademais, não há, na SAP/MAPA, a competência de manutenção ou controle ou monitoramento desta categoria. Ainda, conforme já esclarecido acima, não foi identificada contaminação do pescado nas áreas atingidas pelo derramamento, o que não impedia a continuidade da atividade de pesca, seja ela profissional ou de subsistência. Desta maneira, a atividade de pesca em si não foi paralisada; houve manifestações de diminuição do consumo e comercialização, porém não houve paralisação efetiva da pesca, o que, efetivamente, não afetaria a atividade de subsistência. 6.8. Ainda, não é possível estimar ou localizar ou controlar pescadores profissionais artesanais "indiretamente" impactados pelo derramamento do óleo, pois a comprovação pode ser de maneira ampla e não especificada, não sendo possível identificar com clareza todos os pescadores atingidos, já que não é possível confirmar quais deles tiveram a comercialização afetada pelo derramamento, uma vez que todos podem se declarar atingidos. 6.9. Por outro lado, foi identificado que as manchas não chegaram aos interiores dos Estados, onde também há um grande número de pescadores profissionais
+
+artesanais atuando nas áreas de Rios, Lagos/Lagoas, Açudes e/ou Reservatórios. Nestes locais, da mesma maneira que nos estuários e no mar, a atividade de pesca não foi afetada, e não havia recursos para abarcar o pagamento de um público que não foi diretamente afetado pelas manchas em seu local de trabalho. 6.10. Assim sendo, considerando os estudos técnicos da invasão das manchas no mar e nos estuários diretamente ligados ao mar, foram escolhidos os pescadores profissionais artesanais cujos locais de trabalho foram diretamente afetados pelas manchas de óleo. 6.11. Foram utilizados os dados de municípios publicados no sítio eletrônico do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, o qual é o órgão do Governo Federal que tem identificado os locais dos municípios que tem sido verificada a presença de manchas de óleo. A SAP/MAPA vem monitorando as listagens do IBAMA, e foi verificada a entrada e saída de locais o municípios diariamente, conforme as manchas não eram mais identificadas. Porém, desde a primeira listagens do IBAMA, a SAP/MAPA incluiu em sua lista de municípios todos aqueles que já apareceram pelo menos uma vez nas listas o IBAMA. Assim sendo, não foi utilizada somente a listagem do IBAMA do dia 29 de novembro de 2019, dada da publicação da MP nº 908/2019, mas também todas as listas anteriores, e todos os municípios atingidos pelo menos uma vez pelas manchas. 6.12. Desta maneira, houve um aumento significativo do público de pescadores profissionais artesanais que serão beneficiados com o Auxílio Emergencial Pecuniário, uma vez que alguns municípios que não constam na lista do dia 29.11.19 foram devidamente inseridos na contagem, já que foram atingidos anteriormente. Municípios que entraram posteriormente à publicação da MP 908/2019 não foram considerados, já que a MP estabeleceu que "Para fins do disposto no caput, os Municípios afetados constam de relação disponível no sítio eletrônico do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis, até a data de publicação desta Medida Provisória.". 6.13. Porém, como não é de competência desta SAP/MAPA a fiscalização e identificação dos problemas ambientais e socioeconômicos causados pelas manchas de óleo, foi somente utilizada a listagem oficial governamental, a do IBAMA do Ministério do Meio Ambiente - MMA, que não contempla outros municípios limítrofes, onde não foram identificadas manchas de óleo. 6.14. Finalmente, sobre o pagamento, conforme publicado na Medida Provisória nº 911, de 10 de dezembro de 2019, foram disponibilizados somente R$ 131.702.068,00 (cento e trinta e um milhões, setecentos e dois mil e sessenta e oito reais) para atendimento desta demanda específica de auxílio aos pescadores profissionais artesanais. 6.15. Considerando o total de pescadores profissionais artesanais atuantes de áreas de mar e/ou estuário, inscritos e ativos no SisRGP, domiciliados nos municípios atingidos pelas manchas de óleo publicadas pelo IBAMA, e o valor estabelecido na MP nº 908/2019, de R$1.996,00 para cada pescador elegível, todo o orçamento previsto será gasto. 6.16. A SAP/MAPA ressalta que o pagamento direcionado destas Medidas Provisórias não impede o Governo Federal, em seu âmbito e competências, de disponibilizar outros orçamentos de auxílio para outras categorias profissionais ou sociais que tenham sido atingidas pelas manchas de óleo. Porém, a SAP /MAPA ressalta que, no que lhe compete, que é a categoria dos Pescadores Profissionais Artesanais, o Auxílio Emergencial Pecuniário irá beneficiar 65.983 (sessenta e cinco mil, novecentos e oitenta e três) pescadores profissionais artesanais cujas áreas de trabalho foram diretamente afetadas pelas manchas. Ainda, destaca-se que o RGP não identifica os locais de pesca dos pescadores, caso eles se movimentem entre municípios limítrofes para realizar sua atuação. 6.17. Para identificar o quantitativo de pescadores profissionais artesanais identificados como ativos atuantes de áreas de mar e/ou estuário e que residam nos municípios atingidos da Listagem do IBAMA, foi necessária uma extração extra-oficial perante à DATAPREV (empresa que gerencia e sustenta o SisRGP), para que houvesse a devida identificação daqueles pescadores dignos de recebimento do Auxílio, em conformidade com o que estabelece a MP nº 908/2019. Tal fato se deu devido às dificuldades de extração individual por parte dos servidores junto ao SisRGP, o que seria impeditivo para cumprimento adequado dos critérios da MP. 6.18. Desta forma, conforme a extração dos dados concedida e de acordo com os critérios estabelecidos na MP n° 908/2019 foram identificados 24.440 (vinte e quatro mil, quatrocentos e quarenta) pescadores para o recebimento do Auxílio Emergencial Pecuniário no Estado da Bahia, sendo no município de Camaçari/BA, 27 (vinte e sete) pescadores profissionais artesanais (10232827). 6.19. Os dados podem ser verificados na listagem em Anexo Pescadores_Camaçari_BA (10233018) na qual constam todos os registros identificados de pescadores no SisRGP residentes no município de Camaçari/BA presentes na aba "REGISTROS EM GERAL" e utilizando os filtros nas colunas SITUAÇÃO como "DEFERIDA" e a coluna ÁREA com as opções "Estuário, Mar; Mar", sendo
+
+estes alguns critérios estabelecidos pela MP nº 908/2019, identificamos os pescadores aptos para o recebimento do Auxílio (vide a aba da planilha CONTEMPLADOS MP_908-2019). 6.20. Importante salientar que não foram consideradas as licenças em situação SUSPENSA ou CANCELADA, por serem consideradas licenças cujos pescadores profissionais artesanais descumpriram a legislação vigente, ou já solicitaram o cancelamento da licença por não mais atuarem na atividade de pesca. Além disso não foram consideradas licenças em situação de pendências de análises como em situação de RASCUNHO, SOLICITADO ou VALIDADO.
+
+(Destaques não constam do original).”
+
+Na verdade verifica-se que os critérios para o auxílio emergencial, instituído pela MP n. 908/2019, foram lastreados em dados objetivos, levando em consideração os pescadores artesanais inscritos e ativos no SisRGP. Nada mais razoável, considerando-se a situação emergencial a exigir do Poder Público uma pronta resposta à altura do imenso desafio que se colocou naquele momento.
+
+A parte autora sustenta a inoperância do sistema SisRGP e a impossibilidade de regularização, porém não apresenta comprovação técnica suficiente que aponte omissão dolosa ou culposa da União nesse aspecto. A adoção de critérios objetivos, em contexto de calamidade e urgência, não pode ser desconsiderada sob o risco de comprometer a isonomia, a segurança jurídica e o controle sobre os recursos públicos.
+
+Colhe êxito o argumento da ré de que não é possível estimar ou localizar ou controlar pescadores profissionais artesanais "indiretamente" impactados pelo derramamento do óleo, pois a comprovação pode ser de maneira ampla e não especificada, não sendo viável identificar com clareza todos os pescadores atingidos, já que não é possível confirmar quais deles tiveram a comercialização afetada pelo derramamento, uma vez que todos podem se declarar atingidos.
+
+Pretende a associação autora, na verdade, a ampliação do alcance da Medida Provisória nº 908/2019, de modo a conferir, no seu dizer, tratamento isonômico a todos os que foram supostamente atingidos pelo desastre, com a extensão do auxílio emergencial aos pescadores não inscritos e/ou ativos no Registro Geral da Atividade.
+
+Tal pretensão, entretanto, não pode ser acolhida, uma vez que a ampliação material da Medida Provisória nº 908, de 2019, por decisão judicial implicaria a substituição do legislador pelo Poder Judiciário, prática vedada pelo princípio da separação dos poderes, a teor do art. 2º da Constituição Federal, como alegado pela ré.
+
+Tenho, deste modo, como razoável o estabelecido na Medida Provisória nº 908/2019 no sentido de que deve ser considerado para a concessão do benefício o fato de o pescador ser domiciliado em Município afetado pelas manchas de óleo, uma vez que a intensidade de contaminação variou em cada localidade e a inviabilidade da produção pesqueira não ocorreu em todos os municípios. Logo, parece desproporcional estender o benefício a todos os pescadores pelo só fato de seres pescadores no Estado da Bahia.
+
+Embora não se negue que a concessão de auxílio emergencial a determinada categoria permite presumir um reconhecimento estatal quanto à existência de impacto ambiental em múltiplas localidades, a adoção de política pública assistencial não implica qualquer admissão de culpa relacionada ao evento, nem afasta a necessidade de comprovação efetiva do dano alegado.
+
+Ainda que assim não fosse, o que pretende a parte autora, na prática, é ampliar o alcance de programa governamental, sob o argumento de que o cadastro estaria desatualizado, o que, em princípio, violaria o princípio constitucional da seletividade que norteia as políticas públicas de assistência social (CF/88, art. 194, III).
+
+Com isso, ficam prejudicados os pedidos no sentido de compelir a União a identificar e cadastrar todos os pescadores profissionais artesanais e marisqueiras.
+
+Nesse norte, este pleito de pagamento de prestação pecuniária para cada um dos substituídos enquanto impossibilitados de desenvolverem as suas atividades, a exemplo da normatização em torno do seguro desemprego em períodos de defeso, não pode ser admitido, porque além de não haver similitude com as situações abarcadas pela norma, não mais se verificou impedimentos à atividade econômica dos substituídos, eis que não foi identificada contaminação do pescado nas áreas atingidas pelo derramamento, o que redundou na continuidade da atividade de pesca, seja ela profissional ou de subsistência.
+
+Como bem ponderado pela ré, se a atividade de pesca em si não foi paralisada, apesar da notória diminuição do consumo e comercialização, não se pode acolher a pretensão indenizatória com base na legislação atinente ao seguro desemprego.
+
+Deste modo, de todo conjunto dos autos, extrai-se que as alegações vertidas na exordial não foram corroboradas na instrução do processo, razão pela qual a improcedência é medida que se impõe neste caso.
+
+Ressalte-se, por fim, que embora o Ministério Público Federal, em parecer de id. 247438861, ratificada em alegações finais id. 1889421176, tenha opinado pelo deferimento parcial dos pedidos liminares e reconhecido a possibilidade de extensão do auxílio emergencial previsto na MP nº 908/2019 a determinadas categorias de pescadores artesanais representados pela autora, tal manifestação não vincula este Juízo, nos termos do art. 6º do Código de Processo Civil.
+
+No caso concreto, a ausência de norma legal autorizadora para ampliação dos critérios fixados pela MP nº 908/2019, aliada à insuficiência probatória quanto ao nexo de causalidade entre conduta estatal e exclusão dos supostos beneficiários, impede o acolhimento da tese ministerial.
+
+III- Dispositivo
+
+Diante de todo o exposto, julgo improcedente o pedido, com o que extingo o processo com base no art. 487, I, do CPC e mantenho a revogação da tutela de urgência anteriormente deferida;
+
+Sem custas e sem honorários em face do que dispõem os arts. 17 e 18, da Lei nº 7.347/1985.
+
+Na hipótese de interposição voluntária de recurso de apelação, fica de logo determinada a intimação do apelado para, querendo, contrarrazoar, no prazo legal. Ante eventual interposição de recurso adesivo, retornem os autos ao apelante, nos termos do art. 1.010, § 2º, CPC/15.
+
+Caso tenham sido suscitadas, em preliminar de contrarrazões, questões resolvidas na fase de conhecimento e insuscetíveis de impugnação via agravo de instrumento, fica, ainda, determinada a intimação da parte adversa para, querendo, manifestar-se a seu respeito em quinze dias (art. 1.009, § 2º, CPC/15).
+
+Cumpridas as formalidades legais, os autos deverão ser imediatamente remetidos ao Tribunal ad quem.
+
+Sentença sujeita ao reexame necessário.
+
+Registre-se. Intimem-se.
+
+Brasília-DF, (data da assinatura eletrônica).
+
+(assinado digitalmente)
+
+HIRAM ARMENIO XAVIER PEREIRA
+
+Juiz Federal
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

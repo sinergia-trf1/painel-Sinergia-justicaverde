@@ -1,0 +1,104 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-534
+Decisão · Ação civil pública · Auto de infração, multa e embargo
+Processo: 1004374-11.2022.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Decisão · Data: 08/05/2024
+Resultado: Decisão interlocutória
+Temas: Auto de infração, multa e embargo; Prova, perícia e imagens de satélite; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR)
+Municípios citados: Novo Aripuanã
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+PROCESSO: 1004374-11.2022.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS
+
+RENOVAVEIS - IBAMA
+
+POLO PASSIVO:SINVAL LUCENA GUEDES
+
+REPRESENTANTES POLO PASSIVO: ALCIMAR ALMEIDA SENA - AM2788, PRISCILLA SADALA SENA BENTES - AM8103 e MICHEL FARAH SADALA SENA - AM9438 DECISÃO
+
+Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA ajuizou ação civil pública reparatória de dano ambiental com pedidos liminares em face de Sinval Lucena Guedes. Segundo a inicial, o réu teria promovido o desmatamento ilegal de 255,73 hectares de floresta nativa no bioma Amazônico, sem a devida autorização do órgão ambiental competente. A área desmatada está localizada na Gleba Federal Sucuriju, no município de Novo Aripuanã, Estado do Amazonas, com coordenadas geográficas 07018'53,06"S e 60039'44,81"W, integrando zona de especial proteção na Amazônia Legal. Mesmo após o embargo administrativo, constatou-se o uso alternativo do solo na região impactada.
+
+O IBAMA lavrou o Auto de Infração no 9180114-E, em 18 de maio de 2019, instaurando o Processo Administrativo no 02024.003154/2019-29, culminando na aplicação de multa no valor de R$ 1.270.000,00. O dano ambiental foi evidenciado por meio de análises multitemporais de imagens de satélite (PRODES e SENTINEL 2), sobrevoo técnico, Cadastro Ambiental Rural — CAR, mapa georreferenciado e registros fotográficos, compondo robusto conjunto probatório.
+
+Diante dos fatos, o autor requereu, liminarmente, a proibição da exploração econômica da área, a suspensão de beneficios fiscais e acesso a crédito rural, a indisponibilidade de bens até o montante do valor da causa (R$ 5.819.201,36), arresto de bens móveis, bem como a averbação da existência da demanda na matrícula do imóvel. Requereu, ainda, a condenação do réu à obrigação de fazer, consistente na recuperação ambiental da área degradada mediante a apresentação e execução de Plano de Recuperação de Area Degradada — PRAD, e à obrigação de pagar, compreendendo: indenização por dano moral coletivo no valor de R$ 1.939.733,79; custeio da reparação in natura, estimada em R$ 3.879.467,57; e indenização pelos danos interinos, residuais e enriquecimento ilícito, cujos valores seriam apurados em fase de liquidação.
+
+Em 21 de março de 2022, foi proferida decisão liminar deferindo os pedidos urgentes. Determinou-se a suspensão da exploração da área degradada, com imposição de pousio, suspensão dos incentivos fiscais e acesso a crédito público, indisponibilidade de bens até o valor da causa, bem como a averbação da ação na matrícula do imóvel. Também foram expedidos oficios aos órgãos competentes e deferida vista ao Ministério Público Federal, que passou a atuar como fiscal da ordem jurídica.
+
+O IBAMA juntou diversos documentos técnicos, entre os quais se destacam:
+
+imagens de satélite Sentinel 2 e Landsat 8, relatório técnico com registros fotográficos, Nota Técnica no 40/2019/COREC/CGBIO/DBFLO, Parecer Técnico no 166/2021 -COAPI/CENIMA, e 0 CAR do
+
+imóvel rural
+
+registrado
+
+sob
+
+código
+
+no
+
+o
+
+780E6D2CFEDA47BCB87A455A43F68251.
+
+1303304-
+
+O requerido foi citado, tendo constituído advogado. Todavia, deixou de apresentar contestação no prazo legal. Em decisão datada de 3 de outubro de 2023, foi declarada a revelia do réu, nos termos do art. 346, parágrafo único, do Código de Processo Civil, reconhecendo-se, ainda, a inversão do ônus da prova, cabendo ao réu comprovar a legalidade das atividades ambientais realizadas e a posse das licenças cabíveis. A decisão também determinou a intimação das partes para se manifestarem sobre eventual interesse na produção de provas, no prazo de 15 dias, iniciando-se pelo réu. O Ministério Público Federal foi novamente intimado para acompanhar o feito.
+
+Posteriormente, o Ministério Público Federal solicitou a elaboração de laudo técnico pericial para verificar possível litispendência com a Ação Civil Pública no 1008800- 37.2020.4.01.3200, também ajuizada contra o mesmo réu, versando sobre supressão de vegetação nativa na mesma localidade.
+
+Nas alegações finais, apresentadas em 27 de junho de 2024, o IBAMA reiterou integralmente os pedidos formulados na petição inicial, destacando a revelia do réu, a responsabilidade objetiva decorrente do risco integral e a suficiência do conjunto probatório para a condenação. Sustentou a necessidade de reparação integral do dano ambiental e o cabimento das indenizações requeridas.
+
+O réu, por sua vez, apresentou alegações finais em 19 de agosto de 2024, por meio de advogado regularmente constituído, arguindo, preliminarmente, litispendência, ilegitimidade passiva e prescrição quinquenal, com base no art. 21 do Decreto no 6.514/2008. No mérito, alegou ausência de nexo causal entre sua conduta e o dano, afirmando que o verdadeiro responsável seria terceiro identificado como Alcides Guizoni ("Durepox"). Relatou que tentou denunciar o desmatamento às autoridades competentes, mas que teria sofrido ameaças por parte de criminosos ambientais. Sustentou a inexistência de prova de autoria, invocando jurisprudência do TRFI nesse sentido. Ao final, requereu a extinção do feito com base na litispendência ou, subsidiariamente, a improcedência dos pedidos iniciais por ausência de responsabilidade, ou, ainda, a aplicação de atenuantes administrativas previstas no art. 14 do Decreto no 6.514/2008.
+
+O Laudo Técnico no 0528/2024, elaborado pelo Centro Nacional de Perícias do MPF e assinado em 8 de maio de 2024, confirmou a sobreposição geográfica de 249,97 hectares entre os polígonos descritos nas duas ações civis públicas, equivalentes a 97% da área detectada pela imagem de satélite do Prodes. Verificou-se que ambos os processos tratam do mesmo evento de desmatamento, com diferença temporal de apenas oito dias nas imagens analisadas.
+
+Com base nas conclusões do referido laudo e nos fundamentos legais previstos nos artigos 337, SI 0 e 20, e 485, inciso V, do Código de Processo Civil, o Ministério Público Federal, em manifestação datada de 22 de outubro de 2024, requereu a extinção do presente feito sem resolução do mérito, por litispendência com a ACP de 2020, que possui identidade de partes, causa de pedir e objeto, além de ser mais antiga.
+
+A presente ação encontra-se atualmente em fase de análise do pedido de extinção formulado pelo Ministério Público Federal, em razão da litispendência com a ACP no 1008800- 37.2020.4.01.3200, a qual se encontra em trâmite.
+
+É 0 relatório. DECIDO.
+
+Vieram aos autos manifestação do Ministério Público Federal (ID 2154440113), que suscita a existência de litispendência entre o presente feito (ACP no 1004374-11.2022.4.01.3200) e a ACP no 1008800-37.2020.4.01.3200, em trâmite perante este juízo, destacando que ambas as ações tratam do mesmo evento de desmatamento e possuem identidade de partes, causa de pedir e pedido.
+
+Ressalta-se, no entanto, quena presente ação foi deferida medida liminar (ID 971334164), impondo restrições significativas à posse e uso da área desmatada, bem como outras medidas de cunho constritivo, enquanto na ACP mais antiga (no 1008800-37.2020.4.01.3200) não há registro de deferimento de medidas de urgência similares.
+
+Diante disso, intime-se o Autor — IBAMA — para, no prazo de 10 (dez) dias, manifestar-se sobre a manifestação ministerial que requer a extinção do feito sem resolução de mérito por litispendência, especialmente à luz do deferimento da liminar nestes autos e da ausência de tutela provisória na ACP mais antiga.
+
+Intime-se o Ministério Público Federal para, no prazo de 10 (dez) dias, manifestar-se especialmente à luz do deferimento da liminar nestes autos e da ausência de tutela provisória na ACP mais antiga.
+
+Após, com ou sem manifestação, voltem conclusos para decisão.
+
+Publique-se. Intime-se.
+
+Andressa Goebel Pillon
+
+Juíza Federal Substituta
+
+Brasília/DF, 3 de abril de 2025.
+
+03/04/2025 09:46:42
+
+ID do documento: 2180209626
+
+IMPRIMIR
+
+250403094641951 ooooc
+
+GERAR PDF

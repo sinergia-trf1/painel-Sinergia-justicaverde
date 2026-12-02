@@ -1,0 +1,108 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-323
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Procedência
+Processo: 1006715-86.2023.4.01.4101
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO (Ji-Paraná/RO)
+Tipo: Sentença tipo A · Data: 12/04/2025
+Resultado: Procedência
+Temas: Dano ambiental e responsabilidade civil
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ji-Paraná-RO
+
+2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1006715-86.2023.4.01.4101
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+AUTOR: SOSAL COMERCIO DE PRODUTOS AGROPECUARIOS LTDA - EPP
+
+Advogados do(a) AUTOR: OSVALDO NAZARENO SILVA BARBOSA - RO6944, WILSON DE PAULO RIBEIRO - RO13544
+
+REU: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+Trata-se de ação anulatória de débito fiscal ajuizada por Sosal Comércio de Produtos Agropecuários Ltda – EPP contra o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com o objetivo de declarar a inexistência de obrigação de recolher a TCFA, sob alegação de que a empresa não exerce atividade potencialmente poluidora (ID 1928693666).
+
+A parte autora sustenta que houve equívoco na sua classificação junto ao Cadastro Técnico Federal, sendo autuada com base em atividade que jamais exerceu, qual seja, torrefação de café e produção de alimentos. Requereu a nulidade do débito e do auto de infração, apresentando documentos e alegando que o fato gerador da TCFA não se configura em seu caso.
+
+A justiça gratuita foi indeferida por decisão judicial, com fundamento na ausência de
+
+comprovação da hipossuficiência por se tratar de pessoa jurídica, sendo determinada a intimação para pagamento das custas sob pena de cancelamento da distribuição (ID 2071622187).
+
+O IBAMA apresentou contestação defendendo a legalidade da cobrança, com base na previsão legal (Lei 6.938/81), na jurisprudência do STF e na inscrição da autora em atividade listada no Anexo VIII da norma. Alegou que o fato gerador é periódico e independe de fiscalização in loco (ID 2126574697).
+
+Na réplica, a autora reafirma que nunca desenvolveu atividade poluidora, que a cobrança é baseada em erro cadastral e que não houve prova concreta de exercício de atividade sujeita à TCFA. Invocou precedentes do STJ que exigem prova do efetivo exercício da atividade e reiterou pedido de anulação do débito e produção de prova testemunhal (ID 2129735104).
+
+II – Saneamento
+
+Produção de Provas
+
+Nos termos do art. 355, I e II, do CPC, o julgamento antecipado do mérito é cabível, pois não há necessidade de produção de outras provas além das já constantes nos autos, que são suficientes para formar o convencimento do juízo.
+
+III - Fundamentação
+
+A questão posta em juízo está apta a julgamento, razão pela qual o promovo nesta oportunidade processual, com base no art. 355, I, do Código de Processo Civil, destacando que não há necessidade de produção de outras provas além das que constam dos autos, como se pode observar das manifestações das partes.
+
+Pretende a parte requerente anular procedimento administrativo instaurado em seu desfavor pelo IBAMA, referentemente à exigibilidade da Taxa de Controle e Fiscalização Ambiental – TCFA, relativa ao período de 2021 a 2023, inserta na hipótese de incidência de prática de atividade prevista no item 16 do Anexo VIII da Lei nº 6.938/81, com a redação da Lei nº 10.165/00, referente à “fabricação de alimentos e bebidas”.
+
+O cerne da controvérsia reside em saber se a atividade efetivamente exercida pela parte autora enquadra-se entre aquelas consideradas potencialmente poluidoras ou utilizadoras de recursos naturais e, portanto, sujeitas ao recolhimento da TCFA.
+
+Nos termos do art. 17-B da Lei nº 6.938/81, o fato gerador da TCFA é "o exercício regular do poder de polícia conferido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA para controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais". Como estabelecido pelo art. 17-C, o sujeito passivo da exação é a pessoa física ou jurídica que exerça as atividades listadas no Anexo VIII da referida norma.
+
+A constitucionalidade desse tributo já foi reconhecida pelo STF, como se extrai da ementa abaixo:
+
+Agravo regimental em recurso extraordinário. Direito tributário e ambiental. Taxa de Controle e Fiscalização Ambiental (TCFA). IBAMA. Proteção do meio ambiente. Competência
+
+comum a todos os entes da federação. Acórdão em sintonia com a jurisprudência. Precedentes. 1. O Supremo Tribunal Federal já assentou a constitucionalidade da Taxa de Controle e Fiscalização Ambiental (TCFA) ante a competência comum das unidades federadas quanto à proteção do meio ambiente. Não destoa dessa orientação a compreensão do Tribunal de Origem de que, tendo o IBAMA, à luz da LC n º 140/11, competência supletiva para fiscalizar atividade que, embora licenciada por órgão estadual, gere risco de dano ambiental, é válida a cobrança da taxa em questão. 2. Agravo regimental ao qual se nega provimento, com imposição de multa de 1% (um por cento) do valor atualizado da causa (art. 1.021, § 4º, do CPC). 3. É inaplicável a majoração dos honorários prevista no art. 85, § 11, do novo Código de Processo Civil, uma vez que não houve o arbitramento de honorários sucumbenciais pela Corte de Origem.(RE 1.397.536, rel. DIAS TOFFOLI, p. 28.11.2022)
+
+Todavia, a presunção de legalidade não exime o Poder Público da correta verificação do enquadramento fático da atividade exercida, sob pena de tornar exigível tributo sem fato gerador.
+
+No caso dos autos, os documentos apresentados pela parte autora – especialmente o contrato social e as alterações posteriores (IDs citados na inicial), além da documentação administrativa juntada – evidenciam que a empresa atua no comércio varejista de produtos agropecuários industrializados, como ferramentas, rações, sementes, medicamentos veterinários e produtos afins, sem que haja qualquer atividade de produção ou industrialização de alimentos ou bebidas. Tais atividades não estão compreendidas no Anexo VIII da Lei nº 6.938/81, o que afasta a configuração do fato gerador da TCFA.
+
+Nesse ponto, merece destaque o seguinte precedente do TRF da 4ª Região, plenamente aplicável ao caso:
+
+TRIBUTÁRIO. TCFA. FATO GERADOR. EXERCÍCIO DE ATIVIDADE
+
+POTENCIALMENTE POLUIDORA OU UTILIZADORA DE RECURSOS NATURAIS . NÃO
+
+OCORRÊNCIA. INEXIGIBILIDADE DO TRIBUTO. 1. A mera inscrição da empresa no Cadastro Técnico Federal do IBAMA não autoriza a cobrança da TCFA, sendo necessária a efetiva ocorrência do fato gerador do tributo, conforme o art . 17-B da Lei nº 6.938/81, isto é, o exercício de uma das atividades potencialmente poluidoras ou utilizadoras de recursos naturais previstas na legislação. 2. Hipótese em que, dentre as atividades descritas no contrato social vigente na época dos fatos geradores, nenhuma corresponde direta ou indiretamente à atividade elencada na notificação de lançamento. (TRF-4 - AC: 50024289420194047002 PR, Relator.: LUCIANE AMARAL CORRÊA MÜNCH, Data de Julgamento: 14/06/2023, PRIMEIRA TURMA)
+
+Logo, não havendo nos autos prova de que a parte autora exerceu, no período em análise, qualquer das atividades descritas no Anexo VIII, impõe-se reconhecer a inexistência de fato gerador da TCFA.
+
+IV - Dispositivo
+
+Diante do exposto, JULGO PROCEDENTE o pedido formulado por Sosal Comércio de Produtos Agropecuários Ltda – EPP para:
+
+a) declarar a nulidade do crédito tributário referente à Taxa de Controle e Fiscalização
+
+Ambiental – TCFA, representado pela CDA nº 132419;
+
+b) anular o ato administrativo que enquadrou a parte autora como praticante de atividade sujeita à TCFA, por indevido enquadramento fático da atividade exercida;
+
+c) determinar ao IBAMA que se abstenha de praticar quaisquer atos tendentes à inscrição da autora em cadastros restritivos de crédito, bem como à imposição de penalidades decorrentes da cobrança ora anulada.
+
+Sem condenação em custas, conforme o disposto na legislação vigente.
+
+CONDENO o IBAMA ao pagamento de honorários advocatícios, nos termos do art. 85, § 4º, III, do CPC, fixados em 10% sobre o valor atualizado da causa.
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal. Eventual apelação terá efeito suspensivo (art. 1.012 do CPC).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Ji-Paraná-RO, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 12/04/2025

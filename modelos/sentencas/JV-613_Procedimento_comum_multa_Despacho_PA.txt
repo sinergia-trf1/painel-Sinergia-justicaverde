@@ -1,0 +1,124 @@
+DESPACHO DO PROJETO JUSTIÇA VERDE · JV-613
+Despacho · Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo
+Processo: 1005596-74.2024.4.01.3901
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Marabá-PA (Marabá/PA)
+Tipo: Despacho · Data: 10/04/2025
+Resultado: Despacho
+Temas: Auto de infração, multa e embargo
+Pontos enfrentados: Tutela de urgência na sentença; Embargo da área
+Municípios citados: Rondon do Pará
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1005596-74.2024.4.01.3901
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: DIOMIRO ALVES VILELA
+
+REPRESENTANTES POLO ATIVO: SILVIA LAIS CORDEIRO QUEIROZ - PA017499
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REPRESENTANTES POLO PASSIVO: LEONARDO LIMA NAZARETH ANDRADE - BA16017
+
+SENTENÇA
+
+Relatório
+
+Trata-se de ação com PEDIDO DE TUTELA ANTECIPADA ANTECEDENTE para suspensão do termo de embargo, ajuizada por DIOMIRO ALVES VILELA em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. O autor alega ser proprietário do imóvel rural denominado Fazenda Galera do Grão, situado no Município de Rondon do Pará/PA, com área total de 319,75 hectares, devidamente registrado no Cadastro Ambiental Rural sob o número PA- 1506187-2E163B4C3B4E48BAA873778B60AC8EB6.
+
+Sustenta que efetuou a supressão de vegetação secundária em estágio de regeneração na área de 209,29 hectares, conforme autorização emitida pela Prefeitura de Rondon do Pará, com base na Autorização para Limpeza de Vegetação nº 012/2021, vigente até 28/06/2022. Além disso, junta à inicial a Licença de Atividade Rural nº 031/2021, com validade até 28/10/2024, bem como o Cadastro Técnico Federal (CTF/APP), conforme certificado emitido em 29/07/2024.
+
+O autor, alegando prejuízos de ordem econômica e impossibilidade de comercialização da produção agrícola e obtenção de crédito bancário, ingressou com a presente ação em 31/07/2024, requerendo, em sede de tutela antecipada antecedente, a imediata suspensão dos efeitos do Termo de Embargo e a exclusão do seu nome e do PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Marabá-PA
+
+2ª Vara Federal Cível e Criminal da SSJ de Marabá-PA Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+imóvel da lista pública de áreas embargadas do IBAMA. Requereu, também, prazo para aditar a petição inicial para fins de formulação do pedido principal.
+
+Em 02/10/2024, foi proferida decisão liminar (ID 2143835325), pela qual o juízo concedeu a tutela pleiteada, determinando a suspensão dos efeitos do Termo de Embargo LO2OGIIS, a exclusão do nome e do imóvel do autor da Lista de Áreas Embargadas do IBAMA, e a citação do réu para contestar no prazo legal, nos termos do art. 306 do CPC. Além disso, determinou-se que o autor apresentasse o pedido principal em até 30 dias, conforme art. 308 do CPC.
+
+Em 21/10/2024, o IBAMA apresentou contestação (ID 2154366311).
+
+Já em 22/11/2024, o réu apresentou nova manifestação com conteúdo de contestação à ação principal (ID 2159726482), argumentando a perda de eficácia da liminar com base no art. 303, §2º do CPC, visto que o autor não aditou a petição inicial no prazo legal. Requereu a extinção do processo sem resolução do mérito, além da manutenção do embargo ambiental em razão da persistente irregularidade da área.
+
+Devidamente intimado (2151221189), o autor deixou transcorrer o prazo sem manifestação.
+
+É o relatório. Decido.
+
+Fundamentação
+
+O procedimento da ação de Tutela Antecipada Antecedente é regido pelos arts. 303 e seguintes do Código de Processo Civil:
+
+Art. 303. Nos casos em que a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao requerimento da tutela antecipada e à indicação do pedido de tutela final, com a exposição da lide, do direito que se busca realizar e do perigo de dano ou do risco ao resultado útil do processo.
+
+§ 1º Concedida a tutela antecipada a que se refere o caput deste artigo:
+
+I - o autor deverá aditar a petição inicial, com a complementação de sua argumentação, a juntada de novos documentos e a confirmação do pedido de tutela final, em 15 (quinze) dias ou em outro prazo maior que o juiz fixar;
+
+(...)
+
+Art. 308. Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo autor no prazo de 30 (trinta) dias, caso em que será apresentado nos mesmos autos em que deduzido o pedido de tutela cautelar, não dependendo do adiantamento de novas custas processuais.
+
+(...)
+
+Art. 309. Cessa a eficácia da tutela concedida em caráter antecedente, se:
+
+I - o autor não deduzir o pedido principal no prazo legal;
+
+Compulsando os autos, percebe-se que o autor tomou ciência da intimação
+
+em 03/10/2024, conforme dados dos expedientes no sistema PJe, tendo transcorrido tempo suficiente para apresentar o pleito principal, porém, deixou de apresentá-lo em tempo hábil.
+
+Dessa forma, a consequência é a cessação da eficácia da medida cautelar concedida.
+
+Implica, ainda, a extinção do feito por falta de interesse, visto que, embora regularmente intimado para formular o pedido principal da demanda, quedou-se inerte, caracterizando-se o descumprimento da determinação judicial. Nesse sentido:
+
+AGRAVO INTERNO. PROCESSUAL CIVIL. TUTELA CAUTELAR ANTECEDENTE
+
+ORIGINÁRIA. AUSÊNCIA DE INTERESSE PROCESSUAL. TUTELAS DE
+
+URGÊNCIA REQUERIDAS EM CARÁTER ANTECEDENTE. NECESSÁRIA
+
+VINCULAÇÃO A PEDIDO PRINCIPAL. HIPÓTESES TAXATIVAS DE COMPETÊNCIA
+
+ORIGINÁRIA DO TRIBUNAL. PLEITO DE NATUREZA RECURSAL. PREVISÃO
+
+LEGAL DE INCIDENTE PARA ATRIBUIÇÃO DE EFEITO SUSPENSIVO À
+
+APELAÇÃO. RECURSO DESPROVIDO. 1. O regular desenvolvimento da relação jurídico-processual é formado pelo binômio utilidade-necessidade, ou seja, é preciso demonstrar tanto a necessidade da tutela jurisdicional, como a utilidade do provimento pretendido para solução da lide, inclusive por meio da adequação da via eleita para sua satisfação. Desse modo, a intervenção do Poder Judiciário apenas se revela necessária quando há resistência de uma parte em se submeter à pretensão requerida pela parte adversa. 2. O manejo da tutela antecipada requerida em caráter antecedente se restringe ao quanto disciplinado nos artigos 303 e 304 do Código de Processo Civil, posto que prevista na situação em que "a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao requerimento da tutela antecipada e à indicação do pedido de tutela final, com a exposição da lide, do direito que se busca realizar e do perigo de dano ou do risco ao resultado útil do processo". Na mesma esteira a tutela cautelar requerida em caráter antecedente, nos termos dos artigos 305 a 310 do Código de Processo Civil, volta-se a um "direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do processo". Em ambas hipóteses, a medida precária objeto do ajuizamento em caráter antecedente está diretamente vinculada a uma demanda principal, posto que é requisito do procedimento, sob pena de sua extinção sem resolução de mérito e cessação da eficácia da decisão proferida em caráter precário, o aditamento da petição inicial para veiculação do pedido principal, com sua causa de pedir. 3. As ações de competência originária deste Tribunal Regional Federal da 3ª Região estão restritas às hipóteses previstas no artigo 108, inciso I, da Constituição. 4. No caso concreto, segundo os limites do princípio congruência, a presente ação cautelar requerida em caráter antecipado visa à "reforma" da sentença proferida no bojo de mandado de segurança impetrado em 1º grau de jurisdição, cuja segurança foi denegada em sentença pendente de apreciação de recurso de apelação. Em verdade, pretende a parte a atribuição do "efeito suspensivo ativo para apelação" que, embora não previsto no CPC, tem sua aceitação sedimentada pela doutrina e jurisprudência, de sorte que bastaria à parte ajuizar o incidente previsto no artigo 1.012, § 3º, I, do CPC, de pedido de efeito suspensivo à apelação. Ainda que assim não fosse, a pretensão veiculada tem nítido caráter recursal, haja vista que, justamente, visa obter, por meios oblíquos e em juízo de valor perfunctório, aquilo que se negou em sentença, fruto de juízo de valor exauriente. 5. Evidente a ausência de pedido principal que pudesse ser, originariamente, conhecido por este Tribunal, incabível o manejo de prévia demanda de tutela, antecipada ou cautelar, em caráter antecedente. 6. Não demonstrado, portanto, qualquer equívoco, abuso ou ilegalidade na decisão recorrida, de rigor sua manutenção. 7. Em face da citação da União decorrente da interposição do presente recurso, condeno a parte autora no pagamento de honorários advocatícios no percentual mínimo do § 3º do artigo 85 do CPC, de acordo com o escalonamento de
+
+seus incisos, que deverá incidir sobre o valor da causa, devidamente atualizado e acrescido de juros de mora, conforme estabelecido do Manual de Cálculos e Procedimentos para as dívidas civis, até sua efetiva requisição (juros) e pagamento (correção). 8. Agravo interno desprovido. (TUTELA CAUTELAR ANTECEDENTE - TutCautAnt 5024291-51.2023.4.03.0000, Desembargador Federal CARLOS EDUARDO DELGADO, TRF3 - 3ª Turma, Intimação via sistema DATA: 26/03/2024)
+
+PROCESSUAL CIVIL E AMBIENTAL. TUTELA CAUTELAR EM CARÁTER
+
+ANTECEDENTE. AUSÊNCIA DE PEDIDO PRINCIPAL. EXTINÇÃO DO PROCESSO.
+
+1. O pedido de imediata liberação dos pescados apreendidos, mediante prestação de caução, tem natureza cautelar não satisfativa, pois visa a assegurar o não perecimento do direito enquanto perdurar discussão acerca da legalidade da autuação (e do auto de infração subsequente). 2. A extinção do feito é justificada, porquanto (2.1) a ação foi ajuizada em 11/06/2018; (2.2) a razoável duração do processo também é assegurada ao(à) réu(é) (artigo 5º, inciso LXXVIII, da Constituição Federal); (2.3) ao(à) autor(a) foi oportunizada inúmeras vezes a formulação do pedido principal - que até o momento não foi efetivamente deduzido; (2.4) o processo não pode perdurar ad aeternum, e (2.5) a despeito da extinção do feito, o depósito judicial efetuado nos autos foi vinculado ao processo administrativo em que se discute a autuação, não estando descartada eventual ação indenizatória na hipótese de o(a) autor(a) vir a obter êxito em futura demanda anulatória. (TRF4, AC 5006280- 27.2018.4.04.7208, 4ª Turma, Relatora VIVIAN JOSETE PANTALEÃO CAMINHA, julgado em 08/03/2023)
+
+Dispositivo
+
+Ante o exposto, com base nos artigos 308 e 309, do Código de Processo Civil, declaro EXTINTO o processo sem resolução de mérito, na forma do artigo 485, VI, do CPC, e determino a CESSAÇÃO dos efeitos da medida liminar concedida.
+
+Condeno o autor ao pagamento das custas finais e honorários advocatícios (princípio da causalidade), ora fixados em 10% sobre o valor da causa.
+
+Comunique-se a(o) e. Relator(a) do Agravo de Instrumento nº 1040642- 90.2024.4.01.0000, acerca da sentença prolatada nestes autos.
+
+Apresentada apelação por uma das partes, intime-se o apelado para contrarrazões no prazo de 15 (quinze) dias e remetam-se os autos ao segundo grau independentemente de juízo de admissibilidade (art. 1.010 do CPC).
+
+Intimem-se as partes.
+
+Transitado em julgado, oportunamente, arquivem-se.
+
+Marabá/PA, datado e assinado eletronicamente.
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal em Auxílio
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 10/04/2025

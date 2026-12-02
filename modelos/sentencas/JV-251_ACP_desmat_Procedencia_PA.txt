@@ -1,0 +1,208 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-251
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1002979-57.2023.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil; Dano moral coletivo
+Pontos enfrentados: Recuperação da área e PRAD; Dano moral coletivo; Valor por hectare (Nota Técnica IBAMA); Responsabilidade objetiva e risco integral; Nexo causal; Embargo da área
+Municípios citados: Itaituba
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+PROCESSO: 1002979-57.2023.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ANTONIO ROSILAN TAVARES DA CRUZ
+
+REPRESENTANTES POLO PASSIVO: HELIO ANTONIO MACHADO - PA5395-B
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de AÇÃO CIVIL PÚBLICA ajuizada pelo Ministério Público Federal em face de Antônio Rosilan Tavares da Cruz, por meio da qual objetiva a condenação do réu: a) ao cumprimento de obrigação de fazer consistente na recuperação integral do meio ambiente, quanto à área supostamente degradada, b) à obrigação de pagar quantia certa, correspondente ao dano material derivado do desmatamento, no montante de R$ 410.698,88 (quatrocentos e dez mil, seiscentos e noventa e oito reais e oitenta e oito centavos), e c) ao pagamento de danos morais coletivos.
+
+Narra o Parquet que, em 05/04/2022, o IBAMA autuou o réu pela destruição de 38,233 hectares de floresta amazônica nativa, em área situada na Gleba Federal Arraia, no município de Itaituba/PA, sem a devida autorização do órgão ambiental competente, conforme registrado no Auto de Infração nº TEN966P1 e no Termo de Embargo nº ZR6JJ55C.
+
+O desmatamento foi constatado por agentes do IBAMA a partir do alerta GIPAM 030.0012 e confirmado em fiscalização in loco, que resultou na lavratura de relatório técnico CZLX5HX. Na ocasião, foi identificado um trator de esteira em atividade, conduzido por indivíduo que declarou ter sido contratado por “Rosilan”. Outras pessoas presentes também apontaram o réu como proprietário da área. No local, foram encontrados veículos, combustível e equipamentos utilizados no desmatamento. O próprio réu compareceu ao local e se apresentou como proprietário, alegando estar apenas realizando "limpeza de pasto".
+
+Sustenta o MPF que a conduta do réu configura dano ambiental de grande proporção, atentando contra o direito fundamental ao meio ambiente ecologicamente equilibrado, previsto no art. 225 da Constituição, e requer: (i) obrigação de fazer, consistente na apresentação e execução de PRAD (Plano de Recuperação da Área Degradada); (ii) indenização por dano material no valor de R$ 410.698,88, com base na Nota Técnica DBFLO/IBAMA; (iii) condenação por dano moral coletivo; (iv) imposição de sanções acessórias previstas no art. 14 da Lei nº 6.938/1981; (v) inversão do
+
+ônus da prova; (vi) destinação dos valores ao Fundo de Defesa de Direitos Difusos.
+
+O réu apresentou contestação (ID 2146885305), suscitando, preliminarmente, a ausência de interesse processual, ao argumento de que ainda não há decisão administrativa definitiva quanto ao auto de infração lavrado pelo IBAMA. No mérito, sustenta que a área já se encontra em regeneração natural e que a imposição de PRAD seria desproporcional frente à sua condição financeira, pleiteando que eventual recomposição ocorra de forma natural. Requer, ainda, o indeferimento da condenação em danos materiais e morais, a não aplicação das sanções acessórias, a rejeição do pedido de inversão do ônus da prova e, ao final, a total improcedência da ação.
+
+O IBAMA foi intimado e manifestou desinteresse em integrar a lide como litisconsorte ativo (ID 2131481366).
+
+O réu apresentou manifestação sobre as provas (ID 2170743293), indicando três testemunhas e requerendo a produção da prova testemunhal, com o objetivo de esclarecer as circunstâncias dos fatos narrados na inicial e as condições da área supostamente degradada. Além disso, pleiteou a concessão de prazo para juntada de documentos.
+
+Contudo, entendo que a produção de prova oral se revela desnecessária ao deslinde da controvérsia, haja vista que a materialidade do dano ambiental e sua autoria encontram-se suficientemente demonstradas por meio da prova documental acostada aos autos, especialmente os documentos administrativos elaborados pelo IBAMA.
+
+No mais, a principal tese defensiva apresentada — regeneração natural da área e desproporcionalidade da imposição do PRAD — demanda valoração jurídica de fatos incontroversos, e não oitiva de testemunhas sobre circunstâncias já documentadas.
+
+Não é outro, frise-se, o entendimento majoritário que tem sido adotado nas varas de atuação ambiental da 1ª Região.
+
+Por fim, a responsabilidade ambiental, nos termos do art. 14, § 1º, da Lei nº 6.938/1981, é objetiva, prescindindo da análise de dolo ou culpa, sendo suficiente a comprovação do dano e do nexo causal.
+
+A oitiva das testemunhas indicadas, portanto, não acrescentaria elementos relevantes à formação do convencimento judicial, razão pela qual rejeito o pedido de produção de prova testemunhal, nos termos do art. 370, § único, do CPC, e determino o julgamento antecipado da lide, com fundamento no art. 355, I, do Código de Processo Civil.
+
+Quanto ao prazo para juntada de documentos, o réu deveria tê-lo feito por ocasião da contestação, e ainda poderia ter juntado até posteriormente, revelando-se desnecessária a concessão de novo prazo para tal providência.
+
+O feito deve, portanto, ser imediatamente julgado, na forma do art. 355, I, do CPC.
+
+É o essencial a relatar.
+
+II – FUNDAMENTAÇÃO
+
+Antes de iniciar a fundamentação, destaco que a análise do caso observará a regra estática de distribuição do ônus da prova prevista no art. 373 do CPC.
+
+É que a matéria já foi decidida em decisão interlocutória proferida nos autos, inexistindo motivo para reexame. Frise-se que a inversão do ônus é regra de instrução, e não de julgamento, não se
+
+G
+
+G
+
+G
+
+revelando adequado adotar qualquer inversão por ocasião da sentença.
+
+Firmada tal premissa, passo ao julgamento.
+
+II.1. Preliminar de ausência de interesse processual
+
+A alegação de ausência de interesse processual, sob o argumento de que ainda não teria havido decisão administrativa definitiva sobre o auto de infração lavrado pelo IBAMA, não merece acolhimento.
+
+A jurisprudência consolidada dos tribunais superiores reconhece que a responsabilidade civil por dano ambiental independe da conclusão do processo administrativo, uma vez que são autônomas e cumulativas as instâncias de responsabilização — administrativa, civil e penal — conforme previsto no art. 225, § 3º, da Constituição da República.
+
+Não é excesso recordar que o Superior Tribunal de Justiça tem reiteradamente afirmado que a instauração ou andamento do processo administrativo ambiental não constitui condição de procedibilidade para o ajuizamento de ação civil pública.
+
+De igual forma, a responsabilidade civil por danos ambientais possui natureza reparatória e não sancionatória, de modo que não se verifica sobreposição de sanções, mas sim a atuação em campos distintos do ordenamento jurídico. A aplicação de multa ou embargo na via administrativa não exclui a obrigação de reparar o meio ambiente lesado, que é imprescritível, irrenunciável e de ordem pública, tampouco impede a condenação do réu ao pagamento de danos morais.
+
+Não se trata, portanto, de violação ao princípio do non bis in idem, mas do cumprimento da diretriz constitucional de responsabilização integral por condutas lesivas ao meio ambiente, por todos os meios juridicamente previstos.
+
+A via judicial pode ser acionada desde que haja elementos mínimos de prova da ocorrência do dano, o que se verifica no caso concreto.
+
+Rejeito, portanto, a preliminar.
+
+II.2. Da responsabilidade civil ambiental
+
+A responsabilidade civil por danos ambientais no ordenamento jurídico brasileiro é objetiva, conforme estabelece o art. 14, § 1º, da Lei nº 6.938/1981, adotando-se a teoria do risco integral. Exige-se, para a responsabilização, tão somente a comprovação do dano ambiental e do nexo de causalidade entre este e a conduta atribuída ao réu, sendo irrelevante a apuração de culpa ou dolo.
+
+No presente caso, a materialidade do dano encontra-se robustamente demonstrada pela farta prova documental constante dos autos, com destaque para:
+
+o Auto de Infração nº TEN966P1, que descreve a destruição de 38,233 hectares de floresta nativa amazônica, sem qualquer autorização ambiental (ID 1953386164);
+
+o Termo de Embargo nº ZR6JJ55C, que impede a continuidade das atividades na área degradada (ID 1953386164);
+
+e, sobretudo, o Relatório de Fiscalização CZLX5HX (ID 1953386164), documento técnico minucioso elaborado por equipe de fiscalização do IBAMA, com base em georreferenciamento, imagens de satélite e vistoria in loco.
+
+Esse relatório descreve com precisão que o desmatamento ocorreu à corte raso, com evidente finalidade de conversão da área para formação de pastagem e criação de gado, havendo
+
+modificação completa da cobertura vegetal entre os meses de janeiro e março de 2022. A equipe de fiscalização, ao acessar a área, deparou-se com tratores em operação, 600 litros de diesel, bomba de abastecimento, veículos e trabalhadores, configurando estrutura material voltada à supressão da vegetação.
+
+Foi identificado no local o tratorista Antônio da Silva Moura, que declarou expressamente ter sido contratado por “Rosilan” para realizar o desmatamento, afirmando estar operando na área há mais de 30 dias e já ter desmatado de 30 a 40 hectares. Posteriormente, o próprio Antônio Rosilan Tavares da Cruz compareceu à área e se apresentou como proprietário, limitando-se a alegar que realizava apenas “limpeza de pasto”.
+
+Além disso, foi lavrado termo de apreensão de bens, incluindo maquinário pesado, e o réu foi nomeado depositário fiel, o que reforça ainda mais sua vinculação fática e jurídica com os eventos narrados.
+
+Importa destacar que a autoria do dano não foi objeto de impugnação específica na contestação. Em nenhum momento o réu nega que a área lhe pertence, tampouco que autorizou ou contratou os serviços de desmatamento. Toda a argumentação defensiva limita-se a alegações jurídicas sobre a desnecessidade de PRAD, a suficiência da regeneração natural e a alegada desproporcionalidade das indenizações pleiteadas. Tal circunstância permite reconhecer a configuração de fato incontroverso (CPC, art. 374, III), reforçada por prova administrativa idônea e não ilidida por qualquer meio de prova contrário.
+
+Por fim, deve-se ressaltar que o próprio relatório técnico (ID 1953386164, vide trecho que aborda “Danos Ambientais”), ao avaliar a extensão do impacto ecológico, conclui pela impossibilidade de regeneração espontânea com garantia de retorno do estado ambiental anterior, assinalando perda de biodiversidade local, comprometimento da fauna, erosão do solo, entre outros.
+
+Dessa forma, estão configurados o dano ambiental significativo e o nexo causal com a conduta imputada ao réu, impondo-se sua responsabilização civil com base na legislação ambiental vigente e nos princípios da precaução, prevenção e reparação integral, revelando-se desnecessário apurar o ânimo do sujeito e eventuais excludentes de responsabilidade, dada a vertente do risco integral da responsabilidade objetiva.
+
+II.3. Obrigação de fazer.
+
+O pedido de obrigação de fazer, consistente na apresentação e execução do Plano de Recuperação da Área Degradada (PRAD), deve ser acolhido.
+
+A recuperação do meio ambiente degradado é dever constitucional e legal do poluidor, nos termos do art. 225, § 3º, da CRFB e do art. 14, § 1º, da Lei nº 6.938/1981. A alegação de que a regeneração natural já estaria em curso não elide a obrigação legal de recomposição ativa e planejada da área degradada, sob pena de perpetuação do estado lesivo.
+
+Friso que tal alegação não se encontra lastreada por nenhum documento técnico ou avaliação pericial que demonstre a suficiência ecológica dessa recomposição passiva. Não há nos autos laudo, vistoria ou parecer de órgão ambiental que ateste a viabilidade, extensão ou estágio da eventual regeneração natural, tampouco sua equivalência funcional em relação à vegetação suprimida. A simples paralisação das atividades na área embargada não conduz automaticamente à reversão integral do dano, especialmente quando se trata de área de 38,233 hectares, em bioma de alta complexidade ecológica.
+
+Ademais, a jurisprudência citada pela defesa diz respeito a hipóteses em que ficou demonstrada tecnicamente a suficiência da regeneração natural, o que não se aplica ao presente caso.
+
+Por essa razão, não se vislumbra desproporcionalidade na imposição do PRAD, o qual é medida ambientalmente adequada e juridicamente exigível, sendo instrumento normativo amplamente reconhecido pela legislação e pela jurisprudência como meio idôneo de viabilizar a recomposição ambiental planejada, com monitoramento técnico e validação por parte do órgão competente.
+
+Quanto ao argumento de que o PRAD seria excessivamente oneroso em razão da hipossuficiência do réu, cumpre destacar que o dever de reparar o dano ambiental é de natureza objetiva, real e propter rem, insuscetível de mitigação em razão da condição econômica do infrator, sob pena de institucionalização da degradação por quem não possa arcar com os custos da recomposição.
+
+De todo modo, a eventual consideração da situação financeira do réu poderá ser ponderada na fase de cumprimento de sentença, seja para eventual parcelamento da obrigação ou para fixação de cronograma escalonado, sem prejuízo da integral reparação do bem jurídico lesado.
+
+Assim, deve o réu ser condenado à apresentação de PRAD, a ser elaborado por profissional habilitado e submetido à aprovação do órgão ambiental competente, no prazo a ser fixado em sede de liquidação da sentença, sob pena de multa diária.
+
+II.4. Dano material
+
+O valor de R$ 410.698,88, apurado pelo IBAMA com base na Nota Técnica DBFLO/IBAMA, corresponde à valoração técnica do prejuízo causado ao meio ambiente pela supressão ilegal da vegetação. A quantificação do dano ambiental em valor monetário visa a recompor, na medida do possível, o prejuízo coletivo, nos termos do princípio da reparação integral.
+
+A indenização por dano material não se confunde com a obrigação de fazer e é cumulável com esta, conforme pacificado pelo Superior Tribunal de Justiça na Súmula 629: “Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.”
+
+Portanto, é cabível a condenação do réu ao pagamento da quantia de R$ 410.698,88, corrigida monetariamente desde a data do laudo e acrescida de juros legais a contar da citação, inexistindo qualquer fundamento técnico capaz de infirmar o valor quantificado pela autarquia.
+
+Friso que o valor decorre da multiplicação do valor devido por hectare (consoante critérios técnicos) com a área desmatada, não havendo motivo relevante para desconsiderar tal metodologia de cálculos.
+
+II.5. Dano moral coletivo
+
+A indenização por dano moral coletivo também deve ser acolhida. O desmatamento de área extensa de floresta amazônica, sem autorização legal, configura violação à dimensão extrapatrimonial do direito difuso ao meio ambiente equilibrado, gerando sentimento de violação da ordem jurídica e afronta à coletividade.
+
+A jurisprudência do TRF1 e do STJ tem reconhecido o cabimento da indenização por dano moral coletivo independentemente da demonstração de dor ou sofrimento individual, bastando a comprovação do ilícito ambiental relevante. É o que se extrai do seguinte precedente, que ora aplico por analogia:
+
+A reparação por dano moral coletivo decorrente de danos ambientais é um instituto que deve ser empregado como resposta a qualquer violação do direito a um meio ambiente equilibrado e, para que seja estabelecido, não é necessário que seja: a) demonstrada a extensão
+
+a.
+
+b.
+
+c.
+
+econômica da degradação causada e b) apresentadas evidências de sofrimento ou prejuízo, principalmente quando se trata de desmatamento no bioma amazônico.
+
+(TRF1, AC 1000544-58.2019.4.01.4100, Rel. Juiz Federal Wilton Sobrinho da Silva, 11ª Turma, j. 17/03/2025)
+
+Seguindo o critério fixado na decisão acima, arbitro a indenização por danos morais coletivos no montante de 5% (cinco por cento) do valor do dano material, totalizando R$ 20.534,94, valor que deverá ser igualmente corrigido monetariamente e acrescido de juros legais desde a citação.
+
+II.6. Sanções acessórias (art. 14 da Lei nº 6.938/1981)
+
+Não há pedido expresso de condenação do réu às sanções previstas no citado artigo.
+
+II.7. Destinação dos valores
+
+Os valores oriundos das condenações por danos materiais e morais coletivos deverão ser revertidos em favor de fundo que será escolhido por ocasião do cumprimento de sentença/liquidação.
+
+III – DISPOSITIVO
+
+Diante do exposto, julgo procedentes os pedidos formulados na inicial, com fundamento no art. 487, I, do Código de Processo Civil, para:
+
+Condenar o réu à obrigação de fazer, consistente na apresentação e execução de Plano de Recuperação da Área Degradada – PRAD, a ser elaborado por profissional habilitado, no prazo e condições a serem fixados na fase de liquidação, mediante aprovação do órgão ambiental competente, sob pena de multa diária a ser igualmente fixada oportunamente. Condenar o réu ao pagamento de indenização por dano material no valor de R$ 410.698,88 (quatrocentos e dez mil, seiscentos e noventa e oito reais e oitenta e oito centavos), a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), limitada aos valores requeridos para os danos materiais na inicial, devidamente corrigidos. Considero como a data do evento danoso (infração ambiental) para fins de atualização da indenização objeto da presente condenação, a data mais antiga do demonstrativo ou imagem de satélite que comprova o dano;
+
+Condenar o réu ao pagamento de indenização por dano moral coletivo, arbitrada em R$ 20.534,94 (vinte mil, quinhentos e trinta e quatro reais e noventa e quatro centavos), correspondente a 5% do valor do dano material, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), .
+
+Os valores oriundos das condenações por danos materiais e morais coletivos deverão ser revertidos em favor de fundo que será escolhido por ocasião do cumprimento de sentença/liquidação.
+
+Condeno o réu ao pagamento das custas processuais.
+
+Deixo de condenar ao pagamento de honorários advocatícios, em atenção ao disposto no art. 18 da Lei nº 7.347/1985 e à orientação jurisprudencial do STJ no sentido de que não são cabíveis
+
+honorários em favor do autor em ação civil pública, salvo comprovada má-fé da parte ré, hipótese não verificada nos autos.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+PAULO VITOR AVELINO SILVA BARROS
+
+Juiz Federal Substituto
+
+Em auxílio junto à SJPA
+
+Assinado eletronicamente por: PAULO VITOR AVELINO SILVA BARROS - 02/04/2025

@@ -1,0 +1,149 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-424
+Ação civil pública · Auto de infração, multa e embargo · Improcedência
+Processo: 1030019-04.2023.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Nexo causal; Responsabilidade objetiva e risco integral
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1030019-04.2023.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:HERMASA NAVEGACAO DA AMAZONIA LTDA
+
+REPRESENTANTES POLO PASSIVO: ANDRE PINTO DA ROCHA OSORIO GONDINHO - SP310327, ANDRE FROSSARD DOS REIS ALBUQUERQUE - RJ135640, CASSIO CHAVES CUNHA - PA12268, ARTUR RAIMUNDO CARBONE - RJ001295-A, CESAR CHRISOSTOMO MENDONCA JUNIOR - RJ172520, RODRIGO BORGES COSTA PEREIRA - RJ115206 e LUIS CARLOS ALVES DE ALMEIDA JUNIOR - RJ161263
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de Ação Civil Pública com pedido de tutela de urgência, proposta inicialmente pelo Ministério Público do Estado do Amazonas em face de Hermasa Navegação da Amazônia Ltda., visando à responsabilização por danos ambientais decorrentes de suposto descarte de óleo e resíduos no Rio Amazonas, nas proximidades do Pontão e outras áreas em Itacoatiara/AM. A ação foi posteriormente ratificada pelo Ministério Público Federal, por se tratar de bem de titularidade da União.
+
+Na origem, o Juízo da Comarca de Itacoatiara/AM deferiu tutela de urgência (ID 1716999950, fls. 34/37), determinando, entre outras medidas, a cessação imediata da conduta poluidora, intimação da requerida, publicação da decisão em rádios locais e comunicações às autoridades ambientais e policiais competentes.
+
+O Tribunal de Justiça do Estado do Amazonas concedeu efeito suspensivo parcial ao agravo interposto pela ré (ID 1716999989, fls. 05/10), suspendendo apenas o item relativo à divulgação em rádios locais.
+
+Na contestação (ID 1716999989, fls. 14/34), a parte requerida, HERMASA,
+
+apresentou contestação negando qualquer descarte irregular de óleo ou resíduos no Rio Amazonas. Alegou inexistência de conduta ilícita atribuível à empresa ou a seu gerente, Roberto Dal Maso, destacando a ausência de autuações e apresentando certidões negativas do IBAMA e do IPAAM. Sustentou que não há prova de dano ambiental, nem de nexo causal com suas atividades, baseando-se apenas em denúncia anônima não confirmada por diligências técnicas.
+
+Afirmou atuar em conformidade com a legislação ambiental, anexando documentos que comprovam sua regularidade: Licença de Operação nº 461/14-02 (IPAAM), certificação ISO 14001, Plano de Emergência Individual (PEI), e comprovação de gestão socioambiental, com coleta seletiva e controle de resíduos. Requereu a improcedência da ação, a produção de provas e o encaminhamento de futuras intimações aos advogados constituídos.
+
+O Juízo Estadual declinou da competência (ID 1716999991), remetendo os autos à Justiça Federal. Recebido o feito, este Juízo (ID 2087142650) fixou a competência federal, ratificou os atos anteriores e determinou a produção de provas.
+
+O MPF juntou o Auto de Infração nº 132/2023, lavrado pela Marinha do Brasil, por derramamento de óleo em 03/11/2020, além de documentos complementares (ID 2129177906). Posteriormente, declarou não possuir outras provas (ID 2137943912).
+
+A ré, por sua vez (ID 2141760759), alegou que o referido derramamento foi um incidente pontual e acidental, comunicado espontaneamente à autoridade competente, sem relação com os fatos denunciados.
+
+Na fase final, o Juízo determinou (ID 2150614438) a apresentação de razões finais.
+
+O Ministério Público Federal, em suas alegações finais (ID 2155652150), reiterou os termos da inicial, destacando a responsabilidade civil objetiva da requerida , com base na Lei nº 6.938/81. Apontou a existência de nexo de causalidade entre a conduta da ré e o dano ambiental, notadamente diante da notificação da Marinha e da representação da Defensoria Pública, além de provas fotográficas e audiovisuais que indicariam a prática reiterada de descarte de óleo. Ao final, pugnou pela condenação da ré nos termos da inicial.
+
+A requerida, por sua vez, apresentou alegações finais (ID 2158123450, conforme representação), nas quais:
+
+a) Sustenta a fragilidade probatória da inicial, fundada em denúncia anônima vaga, sem dados objetivos (local, data, embarcação envolvida);
+
+b) Alega que o Termo de Declaração de seu funcionário André Achiles Valentini foi interpretado de forma incorreta, já que este apenas mencionou desconhecer qualquer descarte e ter sido informado da notificação da Marinha;
+
+c) Argumenta que a autuação da Marinha em 2020 não se refere aos fatos da inicial, sendo decorrente de falha técnica isolada, prontamente comunicada e
+
+controlada, conforme documentos juntados;
+
+d) Reforça que não há prova de reincidência, não há nexo causal comprovado e não há dano mensurável tecnicamente identificado;
+
+e) Defende que sua atuação é pautada por boas práticas ambientais, sendo pioneira no uso de biodiesel B100 e detentora de licenças e certificações.
+
+Ao final, requereu a improcedência total dos pedidos formulados na inicial.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+A presente ação civil pública foi proposta com base na alegada prática de danos ambientais pela empresa Hermasa Navegação da Amazônia Ltda., decorrente de suposto descarte irregular de óleo e resíduos no Rio Amazonas, nas proximidades de Itacoatiara/AM. A controvérsia central gira em torno da responsabilização civil da ré por tais danos, à luz da legislação ambiental em vigor.
+
+1. Do instituto da responsabilidade civil ambiental
+
+A Constituição Federal estabelece, em seu art. 225, § 3º, que as condutas e atividades lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados. Essa regra funda a responsabilidade civil ambiental como objetiva, conforme amplamente reconhecido pela doutrina e pela jurisprudência, tendo como principal fundamento o risco da atividade.
+
+A Lei nº 6.938/81, que institui a Política Nacional do Meio Ambiente, reforça esse entendimento ao prever, em seu art. 14, §1º:
+
+"Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade."
+
+Assim, basta a comprovação de três elementos para a configuração da responsabilidade objetiva: (i) a ocorrência de dano ambiental; (ii) a atividade do agente como causa direta ou indireta do dano; e (iii) o nexo de causalidade entre ambos.
+
+Cabe ao autor o ônus de demonstrar esses elementos mínimos. A responsabilidade objetiva não dispensa a prova da ocorrência do dano e da vinculação com a conduta do agente, sendo insuficiente a mera suposição ou conjectura.
+
+2. Da análise do caso concreto
+
+No caso dos autos, o Ministério Público Federal aduz que a requerida praticou reiteradamente condutas de descarte irregular de resíduos no Rio Amazonas, com base em representação da Defensoria Pública, denúncia anônima, provas
+
+fotográficas e audiovisuais, bem como Auto de Infração lavrado pela Marinha do Brasil.
+
+A requerida, por sua vez, contesta veementemente a veracidade e suficiência dessas provas, alegando que: (i) a denúncia que deu origem à investigação é anônima e genérica, sem identificação de datas, local exato ou embarcação envolvida; (ii) o Auto de Infração da Marinha refere-se a um incidente isolado, ocorrido em 03/11/2020, que foi comunicado espontaneamente e devidamente controlado pela própria empresa; (iii) o Termo de Declaração do funcionário André Achiles Valentini foi interpretado de forma equivocada, não havendo confissão ou reconhecimento de irregularidade; (iv) não há provas técnicas que atestem a reincidência ou que façam a ligação direta entre a empresa e os danos relatados.
+
+De fato, ao analisar o conteúdo do auto de infração nº 132/2023, verifica-se que o episódio descrito remonta a um vazamento pontual de óleo em 2020, sendo este prontamente comunicado pela empresa à autoridade competente, sem qualquer menção a reincidência ou agravamento posterior. Tampouco consta nos autos qualquer laudo técnico ou perícia ambiental que indique, com razoável grau de certeza, a continuidade da prática poluidora ou a existência de danos mensuráveis.
+
+As imagens e vídeos apresentados pelo MPF, embora sirvam como indicativos para investigação, não bastam, por si só, para comprovar a autoria ou a habitualidade da conduta imputada, especialmente diante da negativa expressa da empresa, da ausência de elementos objetivos que relacionem o material à embarcação da requerida, e do histórico de boas práticas ambientais comprovado documentalmente (uso de biodiesel B100, licenças ambientais vigentes, relatórios de sustentabilidade, plano de emergência individual etc.).
+
+Ressalta-se que a responsabilidade objetiva não afasta o dever de demonstração mínima dos fatos constitutivos do direito alegado, nos termos do art. 373, inciso I, do Código de Processo Civil. A inversão do ônus da prova prevista em matéria ambiental não implica presunção absoluta de culpabilidade, sobretudo quando a parte ré apresenta documentação robusta de conformidade ambiental.
+
+Portanto, não havendo prova clara do nexo causal entre os alegados danos e a atividade da ré, e diante da plausibilidade da tese defensiva — de que o único incidente ambiental registrado foi episódico, controlado, notificado e tecnicamente solucionado —, não se configura a responsabilidade civil pleiteada pelo autor.
+
+De fato, ao analisar o conteúdo do auto de infração nº 132/2023 (ID 2129177909), verifica-se que o episódio descrito remonta a um vazamento pontual de óleo ocorrido em 03/11/2020, tendo sido comunicado espontaneamente pela própria empresa à autoridade competente, o que revela postura colaborativa com os órgãos de fiscalização e mitiga qualquer presunção de omissão.
+
+Além disso, cumpre ressaltar que as fotos e vídeos acostados aos autos não comprovam a autoria da conduta imputada (ID 2129177906, link), tampouco estabelecem qualquer vínculo direto com as embarcações ou operações da empresa ré. São registros genéricos, sem metadados, sem localização precisa ou identificação dos envolvidos. Não há comprovação, tampouco indícios minimamente sólidos de que tais
+
+imagens se refiram a ações da requerida.
+
+Importa destacar ainda que o único elemento técnico constante nos autos é o referido Auto de Infração (ID 2129177909), lavrado com base exclusivamente na comunicação do acidente pela própria ré, não havendo notícia de atuação repressiva autônoma por parte da Marinha do Brasil ou de qualquer outro órgão ambiental.
+
+Não foi realizada prova pericial na fase judicial, tampouco sob o crivo do contraditório, o que enfraquece a pretensão autoral no tocante à prova do dano, do nexo e da autoria.
+
+Ademais, os documentos juntados no pelo próprio autor da ação indicam que a situação de vazamento de óleo foi prontamente paralisada e controlada (ID2129177909), com a adoção de medidas emergenciais compatíveis com o plano de gerenciamento de incidentes da empresa. Os elementos constantes nos autos, inclusive os relatórios internos e documentos técnicos, apontam que se tratou de uma falha técnica isolada, já sanada, sem qualquer indicativo de reincidência.
+
+Dessa forma, não se verificam os requisitos essenciais para a responsabilização civil por dano ambiental, quais sejam: o dano comprovado, o nexo causal e a autoria. Não há prova de reincidência, não há nexo causal demonstrado entre os fatos narrados e a atuação da empresa, e tampouco há dano ambiental mensurável tecnicamente identificado.
+
+Ainda que vigente a teoria da responsabilidade objetiva, é imprescindível que a parte autora produza, ao menos, um conjunto probatório mínimo e coerente, o que não se verifica neste caso. A fragilidade do conjunto probatório inviabiliza a condenação da parte ré, razão pela qual a improcedência dos pedidos é medida que se impõe.
+
+III. DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTE o pedido, resolvendo o mérito, nos termos do art. 487, II, do CPC
+
+Sem custas e honorários sucumbenciais, dada a natureza do feito, aplicando-se, por analogia, o art. 18 da Lei nº 7.347/85.
+
+A sentença de improcedência na ação civil pública, por aplicação analógica do art. 19 da Lei nº 4.717 /65, submete-se ao reexame necessário - STJ, REsp 1.578.981/MG.
+
+Interposto recurso voluntário, intime-se a parte recorrida para, no prazo legal, apresentar contrarrazões, remetendo-se imediatamente o feito para o E. TRF da 1ª Região, ao qual caberá o juízo de admissibilidade, nos termos do artigo 1.010, § 3º, do CPC.
+
+Transitado em julgado, sem modificações e nada sendo requerido, arquivem-se os autos com baixa na distribuição e anotações de estilo.
+
+O registro é automático no processo virtual. Publique-se.
+
+Intime-se as partes desta sentença.
+
+Brasília/DF, datado digitalmente.
+
+(sentença assinada digitalmente)
+
+LAÍS DURVAL LEITE
+
+Juíza Federal
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

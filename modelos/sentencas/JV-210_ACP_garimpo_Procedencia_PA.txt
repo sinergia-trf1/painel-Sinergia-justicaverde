@@ -1,0 +1,388 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-210
+Ação civil pública · Garimpo e mineração · Procedência
+Processo: 1001778-93.2024.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 11/04/2025
+Resultado: Procedência
+Temas: Garimpo e mineração; Dano ambiental e responsabilidade civil; Licenciamento; Unidades de conservação
+Pontos enfrentados: Indisponibilidade de bens; Recuperação da área e PRAD; Dano moral coletivo; Cadastro Ambiental Rural (CAR); Nexo causal; Obrigação propter rem
+Municípios citados: Itaituba
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001778-93.2024.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:LUIZ SILVA DE SOUZA e outros
+
+REPRESENTANTES POLO PASSIVO: GEOVAN PAES DE SOUZA - PA19568
+
+SENTENÇA
+
+O Ministério Público Federal ajuizou ação civil pública em face de Luiz Silva de Souza, Estado do Pará, Agência Nacional de Mineração – ANM e Município de Itaituba/PA.
+
+Alega, em síntese que: (a) houve a prática de atividade de lavra garimpeira irregular em área situada no município de Itaituba/PA, em desacordo com a legislação ambiental aplicável; (b) que a área afetada encontra-se no bioma amazônico, sendo protegida por legislação específica; (c) que a atividade ilícita resultou em degradação de aproximadamente 3,136 hectares, com desmatamento, alteração da cobertura vegetal, abertura de cavas e desvio do curso d’água, sem medidas mitigadoras; (d) que os danos ocorreram de forma continuada no período de outubro de 2018 a setembro de 2023, conforme análise multitemporal por geoprocessamento e imagens de satélite.
+
+Com base nesses fatos, requereu: (a) em sede de tutela de evidência, a cessação imediata de toda atividade de garimpagem ilegal na área objeto da ação; (b) a condenação dos requeridos à obrigação de não fazer, consistente na abstenção de quaisquer atividades de lavra na região sem o devido licenciamento; (c) a recuperação ambiental da área degradada, mediante execução de PRAD; (d) a condenação ao pagamento de indenização pelos danos ambientais materiais e morais coletivos, no valor de R$ 7.254.949,00.
+
+A atividade foi objeto de autuação pelo IBAMA, por meio do Auto de Infração nº S98LPVTU, de 11/12/2023, com imposição de multa administrativa de R$ 310.500,00 em desfavor de Luiz Silva de Souza.
+
+A SEMAS/PA informou, no curso do inquérito civil, que não há registro de licenciamento ambiental válido em nome do réu no sistema SIMLAM. A ANM, por sua vez, confirmou a existência da Permissão de Lavra Garimpeira (PLG) nº 853.280/1995 válida até 01/10/2026, mas sem confirmação fiscalizatória regional.
+
+Os réus, Estado do Pará e Município de Itaituba, foram apontados como corresponsáveis por omissão fiscalizatória, especialmente diante da delegação indevida de competência para licenciamento ambiental ao ente municipal, nos termos da Resolução COEMA nº 120/2015 e da posterior Resolução COEMA nº 162/2021.
+
+A Agência Nacional de Mineração – ANM também foi incluída no polo passivo, por alegada omissão quanto à sua função fiscalizatória e reguladora das atividades de lavra garimpeira, em especial no que se refere ao cumprimento das exigências de licenciamento ambiental prévio.
+
+O Ministério Público Federal baseia seus pedidos nos arts. 127 e 129, III, da Constituição Federal, no art. 225, § 3º da CF/88, na Lei da Ação Civil Pública (Lei nº 7.347/85), na Lei nº 6.938/81 (Política Nacional do Meio Ambiente), bem como em tratados internacionais ratificados pelo Brasil, como o Acordo de Paris.
+
+O Estado do Pará apresentou contestação sustentando: a) preliminar de ilegitimidade passiva, ao argumento de que não possui responsabilidade direta pela degradação ambiental objeto da ação, pois a competência para licenciamento da atividade em questão foi validamente delegada ao Município de Itaituba por meio da Resolução COEMA nº 162/2021;
+
+(b) ausência de nexo causal entre a conduta estatal e o dano ambiental apontado; (c) que requereu sua migração para o polo ativo da demanda, com fundamento no art. 6º, §3º, da Lei nº 4.717/65.
+
+A ANM apresentou contestação alegando: (a) que sua competência fiscalizatória se restringe à regularidade minerária, e não à fiscalização ambiental, a cargo dos órgãos ambientais; (b) que a PLG nº 853.280/1995 está vigente e formalmente regular, não havendo omissão de sua parte.
+
+Luiz Silva de Souza apresentou contestação argumentando: (a) que não há prova de sua responsabilidade direta pela suposta degradação ambiental; (b) que a autuação administrativa foi baseada exclusivamente em análise remota, sem inspeção in loco, laudo técnico ou oitiva de testemunhas; (c) que não houve demonstração do nexo causal entre sua atuação e o dano ambiental, sendo indevida a imputação de responsabilidade com base apenas na titularidade da PLG; (d) que o valor da causa é desproporcional e desprovido de base técnica; (e) que não há elementos para condenação por dano moral coletivo; (f) que pugna pela improcedência da ação, requerendo ainda a produção de prova testemunhal e pericial.
+
+O Município de Itaituba apresentou contestação alegando: (a) ausência de responsabilidade direta ou solidária pela degradação ambiental narrada; (b) que a atribuição de competência para licenciamento ambiental obedeceu aos parâmetros da Lei Complementar nº 140/2011 e normas estaduais, e que o município dispõe de órgão ambiental e conselho municipal constituídos; (c) que, conforme a legislação federal e estadual aplicável, compete ao Estado do Pará o licenciamento de atividades que afetem unidades de conservação ou cujos impactos ultrapassem limites territoriais municipais; (d) que a APA do Tapajós, por ser unidade de conservação, afasta a competência municipal para o licenciamento do garimpo em questão.
+
+É o relatório.
+
+II – Fundamentação
+
+O processo encontra-se em condições de ser sentenciado, uma vez que, apesar de se tratar de questão de direito e de fato, não decorre da instrução dos autos a necessidade de produção de outras provas além daquelas já juntadas, razão pela qual passo ao julgamento antecipado da lide na forma do art. 355, I, do CPC.
+
+Preliminares
+
+Da legitimidade passiva do Estado do Pará
+
+A preliminar de ilegitimidade passiva do Estado do Pará deve ser rejeitada. Nos termos da jurisprudência consolidada, a legitimidade passiva deve ser analisada “in status assertionis”, ou seja, com base nos fatos narrados na petição inicial.
+
+No caso, o Ministério Público Federal imputa ao Estado conduta omissiva na fiscalização ambiental, especialmente pela delegação da competência de licenciamento ao Município de Itaituba, sem a devida análise dos impactos regionais e sem exigir EIA/RIMA.
+
+Tais alegações demonstram, em tese, potencial violação do dever constitucional de proteção ambiental (art. 225, §1º, IV, da CF/88), razão pela qual a presença do Estado no polo passivo é juridicamente admissível.
+
+Também não se acolhe o pedido de ingresso no polo ativo, pois o réu é apontado como corresponsável pela degradação.
+
+Em que pese o fato de que o processo de licenciamento ambiental ser tarefa da Administração Pública, cumpre ao Judiciário examinar a compatibilização dos respectivos atos com o ordenamento jurídico vigente, mediante o exercício do controle jurisdicional dos atos administrativos, sem que tal venha a se configurar ingerência indevida na discricionariedade administrativa. Cumpre, então, aferir a legalidade da autuação da Secretaria Municipal de Meio Ambiente de Itaituba/PA na condução do processo de licenciamento ambiental de Permissão de Lavra Garimpeira na APA Tapajós.
+
+II.1. MÉRITO
+
+II.1.1.DISCIPLINA LEGAL E JURISPRUDENCIAL DA TUTELA DO MEIO
+
+AMBIENTE:
+
+A Constituição Federal preceitua, no art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações. O meio ambiente equilibrado é um bem difuso, inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+A fim de melhor gerir a utilização sustentável do meio ambiente, foram criadas unidades de conservação (UCs), áreas territoriais com recursos ambientais relevantes que são legalmente instituídas pelo Poder Público para fins de conservação. Dentre as UCs, a Reserva Biológica (REBIO) é uma área de domínio público que tem como objetivo a preservação integral da biota e dos atributos naturais. Com efeito, a natureza jurídica das ReBios é de proteção integral, e possuem como objetivo a preservação integral da biota e demais atributos naturais existentes em seus limites, sem interferência humana direta ou modificações ambientais, excetuando-se as medidas de recuperação de seus ecossistemas alterados e as ações de manejo necessárias para recuperar e preservar o equilíbrio natural, a diversidade biológica e os processos ecológicos naturais" (art. 10 da lei n. 9.985/00), portanto, não comportam o livre funcionamento de empreendimentos, ainda que de fins educacionais, sendo certaanecessidade de desapropriação das áreas da ReBio e não a criação de novas edificações que reforcem, ainda que indiretamente, a permanência de pessoas no interior da UC.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta (Amado, Frederico in Direito Ambiental. Juspodivm. BA. 2020). Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados; e, textualmente, resguardou especial tratamento à Floresta Amazônica, senão vejamos:
+
+Art. 225. (...)§ 4º - A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de
+
+condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+
+Note-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa. A matéria já foi pacificada pelo Superior Tribunal de Justiça, na Súmula n. 623:
+
+As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O Tribunal Regional Federal da 1ª Região, em recente decisão (AC 1005976-24.2020.4.01.4100 -PJe 16/07/2024) seguiu o entendimento da Corte Superior:
+
+Aresponsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+É cediço que, para responsabilização civil, torna-se indispensável a presença de três requisitos, a saber: (i) o ato ilícito (omissivo ou comissivo e culposo ou doloso), (ii) o dano experimentado pela vítima e (iii) nexo de causalidade entre o dano sofrido e a conduta ilícita. Os elementos da responsabilidade civil ambiental podem ser extraídos do art. 14, §1º da Lei da Política Nacional do Meio Ambiente (Lei nº 6.938/1981), de maneira que o responsável pelo ilícito ambiental, por meio das atividades consideradas lesivas ao meio ambiente, pessoa física ou jurídica, fica sujeito à obrigação de reparar os danos causados, independentemente da existência de culpa ou dolo. O Superior Tribunal de Justiça já teve oportunidade de assentar em sede de recurso especial repetitivo, o Tema n. 707, segundo o qual a responsabilidade por dano ambiental é objetiva e em sua modalidade mais rigorosa, ou seja, pelo risco integral, sendo, portanto, incabível a oposição de excludente de ilicitude:
+
+a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar; b) em decorrência do acidente, a empresa deve recompor os danos materiais e morais causados e c) na fixação da indenização por danos morais, recomendável que o arbitramento seja feito caso a caso e com moderação, proporcionalmente ao grau de culpa, ao nível socioeconômico do autor, e, ainda, ao porte da empresa, orientando-se o juiz pelos critérios sugeridos pela doutrina e jurisprudência, com razoabilidade, valendo-se de sua
+
+experiência e bom senso, atento à realidade da vida e às peculiaridades de cada caso, de modo que, de um lado, não haja enriquecimento sem causa de quem recebe a indenização e, de outro, haja efetiva compensação pelos danos morais experimentados por aquele que fora lesado.” (STJ- SEGUNDA SEÇÃO- RECURSO ESPECIAL 1374284 / MG MINISTRO RELATOR LUIS FELIPE SALOMÃO, julgado em 27/08/2014, DJe 05/09/2014).
+
+Além disso, a responsabilidade civil é solidária, ou seja, a sanção civil da indenização pode ser imputada, em pé de igualdade e de forma integral, a todos aqueles que, de qualquer forma, tenham contribuído para a consumação do dano ambiental, pouco importando, aqui, a maior ou a menor participação do poluidor para o ato lesivo, bem como a maior ou menor instrução do poluidor a respeito de sua atividade predatória do meio ambiente. Enfim, estando comprovada a autoria da lesão ao meio ambiente, quem quer que seja o poluidor/proprietário/posseiro da área degradada, sempre, tem o dever legal e constitucional de arcar com a responsabilidade civil ambiental em sua inteireza. A responsabilidade ambiental, consoante previsto no art. 14, §1º, da Lei de Política Nacional de Meio Ambiente, tem a obrigação de reparar o poluidor direto e indireto, isto é, todos aqueles que de alguma forma contribuíram para a existência danosa da conduta são responsáveis pela reparação.
+
+Registre-se, ainda, nos termos da jurisprudência consolidada pelo Superior Tribunal de Justiça, a Administração Pública responde solidariamente pelos danos ambientais decorrentes de sua omissão no dever de fiscalização, sendo tal responsabilidade de execução subsidiária (Súmula 652/STJ). Essa responsabilização tem como fundamento o dever-poder de implementação das normas ambientais, que é vinculado, indisponível e irrenunciável, extraído diretamente da Constituição Federal (arts. 23, VI e VII, e 225) e da Lei nº 6.938/81 (arts. 2º, I e V, e 14, § 1º). Assim, os entes públicos que se omitem no controle e repressão de atividades potencialmente poluidoras — ainda que indiretamente — integram o polo passivo da ação civil pública como poluidores por omissão, nos termos do art. 3º, IV, da Lei da Política Nacional do Meio Ambiente. Essa omissão, quando demonstrada, acarreta a responsabilização objetiva e solidária do ente público, ainda que sua execução se dê de forma subsidiária, com preservação do direito de regresso e da ordem de preferência na responsabilização do causador direto.
+
+II.1.2 ANÁLISE PROBATÓRIA SOBRE OS FATOS E A ATRIBUIÇÃO DA
+
+RESPONSABILIDADE: resolução das controvérsias.
+
+A materialidade do dano ambiental encontra-se suficientemente demonstrada nos autos, por meio de prova técnica robusta, consistente em relatório de fiscalização ambiental com análise multitemporal de geoprocessamento e imagens de satélite, que documenta a ocorrência de desmatamento, alteração da cobertura vegetal, abertura de cavas e desvio de curso d’água na área localizada no Município de Itaituba/PA, nas coordenadas 6° 44' 59.03" S e 56° 39' 25.83" W. O relatório abrange o período compreendido entre outubro de 2018 e setembro de 2023, e atesta
+
+a degradação de 3,136 hectares no bioma amazônico, com impactos visíveis e contínuos. Trata-se de área sensível, de expressiva relevância ecológica, cuja degradação afeta a estabilidade dos processos ecológicos essenciais, violando o dever constitucional de proteção ao meio ambiente (art. 225 da CF/88). A emissão do Auto de Infração nº S98LPVTU, pelo IBAMA, e a imposição de multa administrativa de R$ 310.500,00 também corroboram a ocorrência de infração ambiental concreta, reforçando a existência do dano materializado de forma autônoma e suficiente, independentemente de prova pericial complementar neste momento processual.
+
+Inarredável, portanto, a conclusão de que a conduta do requerido gerou dano ambiental de grandes proporções, o que merece a reprimenda jurídica requerida na peça inaugural.
+
+IMPACTO REGIONAL DAS ATIVIDADES DE LAVRA GARIMPEIRA DE
+
+MINÉRIO DE OURO NA ÁREA DE PROTEÇÃO AMBIENTAL DO TAPAJÓS
+
+Na última década, as atividades de mineração localizadas na Bacia do Tapajós, sofreram um aumento alarmante de mais 300%. No ano de 2010, área ocupada pelos garimpos era de 21.437 ha, sendo que, no ano de 2020, essa área foi ampliada para 68.351 ha, conforme é possível observar, a partir do mapeamento coordenado por Pedro Walfir, professor da UFPA (Universidade Federal do Pará) disponíveis no site MapBiomas1.
+
+A intensificação da mineração em áreas proteção ambiental tem, sobretudo, causado impactos de âmbito regional, uma vez que a forma como a atividade garimpeira tem sido executada no Rio Tapajós e proximidades tem o condão de causar o assoreamento de rios, com danos à fauna e flora aquática. Os estudos técnicos elaborados pelos Peritos da Polícia Federal, no LAUDO nº 091/2018– UTEC/DPF/SNM/PA, indicam que: (...) Considerando que o aporte de sedimentos tem como origem os garimpos de aluvião, e que esse aporte, no leito do rio Tapajós, é em volume muito significativo, o assoreamento da calha do rio Tapajós é uma questão de tempo. Como foi mostrado, se extrapolado para um ano o aporte é da ordem de 7 milhões de toneladas de sedimentos por ano, o que certamente tem grande potencial de dano.
+
+Apenas para efeito de comparação, o rompimento das barragens de rejeitos de mineração ocorrido em novembro de 2015 em Mariana-MG, na mina da SAMARCO, despejou um total de aproximadamente 42 milhões de metros cúbicos de rejeito na bacia do rio Doce, ou, considerando uma densidade média dos rejeitos de 2,0 g/cm 3 , aproximadamente 84 milhões de toneladas de rejeito despejados na bacia do Rio Doce naquele acidente, que geraram um impacto tremendo no rio. (…) Importante ressaltar que, conforme exposto no banco de dados já apresentado, apenas uma ínfima parte das áreas possui autorização de lavra, ou seja, possui também o licenciamento ambiental plenamente estruturado e aprovado.
+
+Dessa forma, a maioria desses garimpos não se submete a regras que o obrigue a tomar precauções para evitar a contaminação por metais pesados ou outros
+
+produtos tóxicos, evitar o carreamento de sedimentos aos cursos d’água, dentre outros problemas ambientais. (…) Como já foi descrito no corpo do laudo, a questão da poluição, em especial por mercúrio, não deve ser mensurada apenas através dos sedimentos, como foi feito neste laudo.
+
+Trata-se de um problema bastante complexo, que envolve principalmente a contaminação dos peixes e consequente contaminação das populações ribeirinhas. Não foi possível, no âmbito deste laudo, descrever a dimensão do problema, porém existe vasta bibliografia que aponta tanto a efetiva presença de mercúrio em níveis acima do considerado seguro nos peixes para consumo humano, quanto a fonte de contaminação ser o mercúrio utilizado nos garimpos e aquele colocado no sistema pela erosão do solo e despejo dos sedimentos nos rios, também em grande parte causada pela atividade garimpeira. (grifo nosso)
+
+Para evitar desastres irreversíveis, mitigar os impactos ambientais e garantir um desenvolvimento sustentável, compatibilizando o fomento de atividades de exploração dos recursos minerais e a preservação do meio ambiente hígido, que a Constituição Federal de 1998 incumbiu ao Poder Público em todos os espaços federados o dever de defender e preservar o meio ambiente ecologicamente equilibrado.
+
+Dentre os deveres, constitucionalmente, impostos ao Poder Público para assegurar a efetividade do comando constitucional, tem-se a exigência: “na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, de estudo prévio de impacto ambiental, a que se dará publicidade”. Infraconstitucionalmente, a Lei Complementar nº 140/2011, estabeleceu o critério de competência administrativa comum para o licenciamento ambiental e autorização para supressão da vegetação em Unidades de Conservação.
+
+A competência, em regra, para o licenciamento é atribuída ao órgão ambiental do ente federativo instituidor da Unidade de Conservação, exceto em relação aos Áreas de Proteção Ambiental (APA’s). Nesse sentido, o art. 12, prevê que: Art. 12. Para fins de licenciamento ambiental de atividades ou empreendimentos utilizadores de recursos ambientais, efetiva ou potencialmente poluidores ou capazes, sob qualquer forma, de causar degradação ambiental, e para autorização de supressão e manejo de vegetação, o critério do ente federativo instituidor da unidade de conservação não será aplicado às Áreas de Proteção Ambiental (APAs). Parágrafo único. A definição do ente federativo responsável pelo licenciamento e autorização a que se refere o caput, no caso das APAs, seguirá os critérios previstos nas alíneas “a”, “b”, “e”, “f” e “h” do inciso XIV do art. 7o, no inciso XIV do art. 8o e na alínea “a” do inciso XIV do art. 9o.
+
+Sobre a competência dos entes federativos considerando o critério relativo ao impacto causado, prevê a Lei Complementar nº 140/2011, nos art.4º, inciso V, art. 8º, inciso XIV, art. 9º, inciso XIV que, in verbis: Art. 4o Os entes federativos podem valer-se, entre outros, dos seguintes instrumentos de cooperação institucional: (…) V - delegação de atribuições de um ente federativo a outro, respeitados os requisitos
+
+previstos nesta Lei Complementar; (…) Art. 8o São ações administrativas dos Estados: XIV - promover o licenciamento ambiental de atividades ou empreendimentos utilizadores de recursos ambientais, efetiva ou potencialmente poluidores ou capazes, sob qualquer forma, de causar degradação ambiental, ressalvado o disposto nos arts. 7o e 9o; (…)
+
+Art. 9o São ações administrativas dos Municípios: (…) XIV - observadas as atribuições dos demais entes federativos previstas nesta Lei Complementar, promover o licenciamento ambiental das atividades ou empreendimentos: a) que causem ou possam causar impacto ambiental de âmbito local, conforme tipologia definida pelos respectivos Conselhos Estaduais de Meio Ambiente, considerados os critérios de porte, potencial poluidor e natureza da atividade; ou b) localizados em unidades de conservação instituídas pelo Município, exceto em Áreas de Proteção Ambiental (APAs);
+
+Em igual sentido, a Resolução COEMA nº 162 da SEMA/PA, que estabelece as atividades de impacto ambiental local, para fins de licenciamento ambiental, de competência dos Municípios no âmbito do Estado do Pará, em seu art. 4, §3º, inciso I, dispõe que: Art.4º Estão sujeitas ao licenciamento ambiental municipal as atividades ou empreendimentos relacionados no Anexo I, II e III, partes integrantes desta Resolução, bem como as atividades ou empreendimentos localizados em unidades de conservação instituídas pelo Município. (...) §3º As atividades ou empreendimentos listados nos Anexos I e II não serão classificadas como de impacto ambiental local, quando: I – os impactos diretos ultrapassarem os limites territoriais de um município; ou II- localizadas em unidades de conservação instituídas pela União ou pelo Estado, à exceção das unidades de conservação na categoria Áreas de Proteção Ambiental (APA's). Além do mais, a resolução acima referida, em seu ANEXO I - 153 Tipologias de impacto local até o limite definido pelo porte do empreendimento, estabelece que, quanto às atividades de pesquisa, lavra e beneficiamento mineral, e, especificamente, quanto à Permissão de Lavra Garimpeira, a área a ser licenciada pelo município é limitada até 500 hectares requeridos, sendo que essa atividade é classificada como de grande potencial poluidor/degradador (tipologia III).
+
+Claramente, observa-se que a que a Secretaria Municipal de Meio Ambiente de Itaituba extrapolou os limites impostos pela Lei Complementar nº 140/2011, nos art.4º, inciso V, art. 8º, inciso XIV, art. 9º, inciso XIV ao realizar o licenciamento de atividade que causa impacto ambiental que excede o âmbito local, considerando o porte, potencial poluidor e a natureza da atividade desenvolvida na APA do Tapajós.
+
+É evidente a omissão dos órgão ambiental municipal e estadual. Eventuais licenças expedidas pela Secretaria Municipal de Meio Ambiente de Itaituba carecem de legalidade, uma vez que a apreciação do licenciamento das atividades de lavra garimpeira requeridas é de atribuição da SEMAS-PA, tendo em vista que o impacto causado excede o âmbito local, seja pela extensão das áreas, seja por exceder os limites de territoriais um município, seja pelo alto potencial degradador da atividade licenciada.
+
+O Município de Itaituba foi omisso no dever de fiscalizar e coibir a lavra irregular na área da APA do Tapajós, permitindo ou tolerando atividade sem licenciamento ambiental válido e sem exigência de EIA/RIMA. Ainda que questionasse a validade da delegação de competência pelo Estado, tal delegação não exime o Município da obrigação de zelar pelo meio ambiente. Tal conduta viola o art. 225, §1º, IV, da Constituição Federal e configura omissão relevante, nos termos da Lei nº 6.938/81.
+
+CONTROLE DIFUSO DE CONSTITUCIONALIDADE DA CLASSIFICAÇÃO
+
+DO LICENCIAMENTO AMBIENTAL DE ATIVIDADE DE MINERAÇÃO COMO
+
+ATIVIDADE DE IMPACTO LOCAL DE COMPETÊNCIA DE MUNICIPAL
+
+No exercício da competência em matéria ambiental relativas à proteção do meio ambiente, a vige a cooperação entre a União, os Estados, o Distrito Federal e os municípios, consoante o previsto no art. 23, inciso VI e VII, parágrafo único, da Constituição Federal de 1988, in verbis:
+
+Art. 23. É competência comum da União, dos Estados, do Distrito Federal e dos Municípios: VI - proteger o meio ambiente e combater a poluição em qualquer de suas formas; VII - preservar as florestas, a fauna e a flora; Parágrafo único. Leis complementares fixarão normas para a cooperação entre a União e os Estados, o Distrito Federal e os Municípios, tendo em vista o equilíbrio do desenvolvimento e do bem-estar em âmbito nacional.
+
+A Lei Complementar nº 140/2011, que fixou as normas para regulamentar a cooperação entre a União, Estados, o Distrito Federal e os municípios, estabeleceu os limites para as ações administrativas ambientais dos municípios.
+
+Para fins de atuação dos municípios no exercício da competência ambiental, prevalece os princípios da prevalência do interesse e da subsidiariedade, implicando em inconstitucionalidade a norma que dispuser de maneira contraria a esse preceito.
+
+A competência ambiental administrativa dos municípios para promover o licenciamento ambiental de atividades ou empreendimentos foi regulamentada expressa e amplamente pela Lei Complementar nº 140/2011, no art. 9º, inciso XIV, alínea a e b, in verbis:
+
+Art. 9º São ações administrativas dos Municípios: (...) XIV - observadas as atribuições dos demais entes federativos previstas nesta Lei Complementar, promover o licenciamento ambiental das atividades ou empreendimentos: a) que causem ou possam causar impacto ambiental de âmbito local, conforme tipologia definida pelos respectivos Conselhos Estaduais de Meio Ambiente, considerados os critérios de porte, potencial poluidor e natureza da atividade; ou b) localizados em unidades de conservação instituídas pelo Município, exceto em Áreas de Proteção Ambiental (APAs);
+
+Assim, Lei Complementar nº 140/2011, em seu art. 9º, inciso XIV, alínea a,
+
+estabeleceu como critérios expressos para a classificação de impacto local os seguintes critérios: porte, potencial poluidor e natureza da atividade, os quais conjugados não permitem a conclusão de ser atividade de extração de minério licenciada pelo município de Itaituba de impacto local. Vejamos. A Lei nº 6.938 de 1981 que dispõe sobre a Política Nacional do Meio Ambiente em seu Anexo VIII: em seu Anexo I classificou a atividade de extração e tratamento de minerais como de alto potencial poluidor: pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento; lavra garimpeira, perfuração de poços e produção de petróleo e gás natural. Em igual sentido, a Lei Estadual nº 7.596 de 29/12/2011 do Estado do Pará que instituiu o Cadastro Técnico Estadual de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais e a Taxa de Fiscalização Ambiental em seu Anexo I também classificou a atividade de extração e tratamento de minerais como de alto potencial poluidor: pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento; lavra garimpeira, perfuração de poços e produção de petróleo e gás natural.
+
+Contrariando o entendimento acima, o Estado do Pará, ao disciplinar as atividades de impacto local para fins de licenciamento ambiental dos municípios, por meio da Resolução COEMA nº 162 da SEMA/PA, em seu art. 4, §3º, inciso I, dispôs que:
+
+Art. 4º Estão sujeitas ao licenciamento ambiental municipal as atividades ou empreendimentos relacionados no Anexo I, II e III, partes integrantes desta Resolução, bem como as atividades ou empreendimentos localizados em unidades de conservação instituídas pelo Município. § 1º O Anexo I apresenta as tipologias classificadas como de impacto local, passíveis de licenciamento ambiental municipal até os limites estabelecidos nesta Resolução. § 2º O Anexo II e III apresentam as tipologias classificadas como de impacto local em que todos os portes são de competência do Município promover o licenciamento. § 3º As atividades ou empreendimentos listados nos Anexos I e II não serão classificadas como de impacto ambiental local, quando: I - os impactos diretos ultrapassarem os limites territoriais de um município; ou II - localizadas em unidades de conservação instituídas pela União ou pelo Estado, à exceção das unidades de conservação na categoria Áreas de Proteção Ambiental (APA's).
+
+Ao estabelecer as atividades de impacto ambiental local, para fins de fixar competência dos municípios nos processos de licenciamentos ambientais, subverteu a lógica sistêmica das normas gerais nacionais, ao fixar que a atividade de extração de minério na modalidade Permissão de Lavra Garimpeira até 500 hectares é de impacto local, embora seja classificada como de grande potencial poluidor/degradador, consoante previsto no Anexo I – 153 da Resolução COEMA nº 162 da SEMA/PA, que versa sobre as tipologias de impacto local até o limite definido pelo porte do
+
+empreendimento, salvo quando exceder os limites territoriais de um município ou localizadas em unidades de conservação instituídas pelas União ou Estados. A própria legislação que trata do regime de permissão de lavra garimpeira, o qual prevê a extração de substâncias minerais com aproveitamento imediato do jazimento mineral, limitou a área permissionada a 50 hectares para requerente individual, salvo quando outorgada a cooperativa de garimpeiros, posteriormente fixado em 1.000 hectares, nos termos do art. 5º, inciso III, da Lei nº 7.805 de 1989, que regulamenta o regime de permissão de lavra e art. 4º, VI, da Portaria nº 178/2004 do DNMP.
+
+Tanto a Lei nº 6.938 de 1981 que dispõe sobre a Política Nacional do Meio Ambiente em seu Anexo VIII, quanto a Legislação Estadual: a) Lei Estadual nº 7.596 de 29/12/2011 e própria Resolução COEMA em seu Anexo I classificaram a atividade de extração e tratamento de minerais como de alto potencial poluidor. Inclusive, a Instrução Normativa do CONAMA nº 1 de 23 de janeiro de 1986, no rol exemplificativo estabelecido no art. 2º, inciso IX, dispôs que as atividades de extração de minério dependem a elaboração de estudo de impacto ambiental e de relatório de impacto ambiental.
+
+O critério quantitativo se mostra completamente desarrazoado ao considerar como de impacto local a exploração de minério em regime de Permissão de Lavra Garimpeira de área de até 500 hectares, quantidade 10 vezes superior ao estipulado para a exploração por requerente individual e metade do estipulado para cooperativa de garimpeiros. No caso concreto, a área licenciada pela Secretaria de Meio Ambiente do Município de Itaituba dentro da APA do Tapajós excede, inclusive, o limite fixado para a exploração por cooperativa de garimpeiros.
+
+A Resolução COEMA nº 162 da SEMA/PA não pode exceder os limites e desrespeitar os critérios estabelecido pela pela Lei Complementar nº 140/2011 e a Lei n. 6.938/1981, instituidora da Política Nacional do Meio Ambiente e do Sistema Nacional do Meio Ambiente, que, por expressa determinação da Constituição, regulamenta a disposição das competências administrativas relativas ao exercício das medidas protetivas ao meio ambiente.
+
+Desse modo, é patente à afronta pelo Conselho Estadual do Meio Ambiente do Estado do Pará (COEMA) ao dispositivo constitucional para fins de subverter de por meio de normativo infralegal a lógica do sistema cooperativo em matéria de proteção ambiental por meio do desvirtuamento e desrespeito aos parâmetros fixados pela Lei Complementar nº 140/2011 e a Lei n. 6.938/1981, instituidora da Política Nacional do Meio Ambiente e do Sistema Nacional do Meio Ambiente. Além do mais, a eventual delegação da competência em favor do município pelo Estado deverá ser precedida de Convênio e observar a existência de condições materiais para exercê-las comprovadamente, uma vez que, se o município não dispuser de estrutura e corpo técnico especializado e suficiente frente às demandas, restará ausente a capacidade técnica para licenciar, conforme se extrai do art. 5º, parágrafo único, da Lei Complementar nº 140/2011, in verbis:
+
+Artigo 5º. O ente federativo poderá delegar, mediante convênio, a
+
+execução de ações administrativas a ele atribuídas nesta Lei Complementar, desde que o ente destinatário da delegação disponha de órgão ambiental capacitado a executar as ações administrativas a serem delegadas e de conselho de meio ambiente. Parágrafo único. Considera-se órgão ambiental capacitado, para os efeitos do disposto no caput, aquele que possui técnicos próprios ou em consórcio, devidamente habilitados e em número compatível com a demanda das ações administrativas a serem delegadas.
+
+Há que se declarar a incompetência do município de Itaituba para fins de licenciar as atividades envolvendo a extração de minério dada a competência originária da União e dos Estados, a depender do critério de impacto regional ou nacional ou, ainda, Unidades de Conservação por eles instituídas.
+
+Nesse viés, declaro, de forma incidental, a inconstitucionalidade do art. 4º, anexo I, da Resolução COEMA nº 162 da SEMA/PA, quanto ao enquadramento da PESQUISA, LAVRA E BENEFICIAMENTO MINERAL UNIDADE LIMITE POTENCIAL
+
+POLUIDOR/ DEGRADADOR Lavra garimpeira (PLG) – minerais garimpáveis, área maior ou igual 500, potencial poluidor degradador III como atividade de impacto local, a ser licenciada pelos municípios.
+
+SIMPLIFICAÇÃO DE LICENCIAMENTO. AUSÊNCIA DE AUTORIZAÇÃO
+
+DO ÓRGÃO GESTOR DA UNIDADE DE CONSERVAÇÃO. PROTEÇÃO
+
+DEFICIENTE. PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL.
+
+De igual modo, as licenças ambientais para tais tipos de atividades também devem ser precedidas apresentação de Estudo de Impacto Ambiental e Relatório do Impacto Ambiental, assim como serem submetidas à prévia autorização do ICMbio, uma vez que somente o órgão gestor será capaz de aferir se o empreendimento será prejudicial ou não para os objetivos da Unidade de Conservação, a qual sequer possui plano de manejo.
+
+A Constituição Federal no seu artigo 225, §1°, inc. IV estabeleceu para fins de assegurar o direito ao meio ambiente ecologicamente equilibrado o dever ao Poder Público de “exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade”. Ademais, a Constituição Federal também no § 2º do art. 225 reforça o potencial dano ao meio ambiente pelo exercício de atividade mineradora ao prever a necessidade da recuperação ambiental por aqueles que explorarem recursos minerais.
+
+Os entes federados devem respeitar o padrão normativo estabelecido pelas normas gerais, não lhes sendo permitido legislar ou atuar aquém do piso legal protetivo mínimo fixado para tutela do meio meio ambiente hígido, sob pena de desvirtuar o princípio cooperativo e assim como ensejar a violação do princípio da proteção deficiente. A simplificação do processo de licenciamento é hipótese excepcional, admitida apenas para atividades de pequeno potencial de impacto ambiental, conforme previsto no § 1º do art. 12 da Resolução Conama n. 237/1997.
+
+Consoante amplamente consignado, especificamente sobre o regime de permissão de lavra garimpeira, Lei n. 7.805/1989, na qual se dispõe sobre o regime de permissão de lavra garimpeira, há previsão da necessidade de prévio licenciamento ambiental pelo órgão competente, mesmo que para o regime favorecido de lavra garimpeira: Art. 15. Cabe ao Poder Público favorecer a organização da atividade garimpeira em cooperativas, devendo promover o controle, a segurança, a higiene, a proteção ao meio ambiente na área explorada e a prática de melhores processos de extração e tratamento. Art. 16. A concessão de lavras depende de prévio licenciamento do órgão ambiental competente.
+
+No julgamento da Ação Direta de Inconstitucionalidade n. 6.650, a Relatora, a Ministra Cármen Lúcia (Tribunal Pleno, DJ 16.4.2001), assim se manifestou: Plenário Virtual - minuta de voto - 16/04/2021 00:00: (...) O licenciamento ambiental não é procedimento meramente burocrático do Poder Público, mas “ um dos processos preventivos mais relevantes em tema de proteção ao meio ambiente” (ANTUNES, Paulo de Bessa. Federalismo e competências ambientais no Brasil . 2. ed. São Paulo: Atlas, 2015. p. 94), pelo qual a Administração Pública exerce o poder de polícia em matéria ambiental de forma preventiva. Não é lícito ao legislador estadual nem, no caso, ao legislador catarinense, portanto, dissentir da sistemática definida em normas gerais pela União, dispensando e adotando licenças simplificadas que, de forma inequívoca, tornarão mais frágeis e ineficazes a fiscalização e o controle da Administração Pública sobre empreendimentos e atividades potencialmente danosos ao meio ambiente. Ao estabelecer dispensa e simplificação de licenciamento ambiental às atividades de mineração, o legislador catarinense esvaziou o procedimento de licenciamento ambiental estabelecido na legislação nacional, em ofensa ao art. 24 da Constituição da República. (…) A exigência de licença ambiental para empreendimentos e atividades potencialmente danosos ao meio ambiente deve ser vista como medida tipicamente preventiva, pela qual se permite ao Poder Público o controle e a fiscalização do cumprimento da legislação ambiental. Nas normas estaduais impugnadas, portanto, não apenas se invadiu competência da União para editar normas gerais sobre proteção do meio ambiente, como se infringiu o dever de proteção imposto pelo art. 225 da Constituição da República, estabelecendo-se procedimento de licenciamento ambiental menos eficaz na proteção ambiental que o delineado pela legislação nacional. (…) (grifo nosso).
+
+Infraconstitucionalmente, a necessidade de elaboração de Estudo de Impacto Ambiental decorre da Instrução Normativa CONAMA nº 1 de 23 de janeiro de 1986, a qual dispõe em seu rol exemplificativo estabelecido no art. 2º, inciso IX: Art. 2º Dependerá de elaboração de estudo de impacto ambiental e respectivo relatório de impacto ambiental - RIMA, a serem submetidos à aprovação do órgão estadual competente, e da Secretaria Especial do Meio Ambiente - SEMA157 em caráter supletivo, o licenciamento de atividades modificadoras do meio ambiente, tais como: (...) IX - Extração de minério, inclusive os da classe II, definidas no Código de Mineração; (…) A Lei nº 6.938 de 1981 que dispõe sobre a Política Nacional do Meio Ambiente em seu Anexo VIII: em seu Anexo I classificou a atividade de extração e tratamento de minerais como de alto potencial poluidor: pesquisa mineral com guia de
+
+utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento; lavra garimpeira, perfuração de poços e produção de petróleo e gás natural.
+
+Em igual sentido, a Lei Estadual nº 7.596 de 29/12/2011 que instituiu o Cadastro Técnico Estadual de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais e a Taxa de Fiscalização Ambiental em seu Anexo I também classificou a atividade de extração e tratamento de minerais como de alto potencial poluidor: pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento; lavra garimpeira, perfuração de poços e produção de petróleo e gás natural.
+
+Dessa obrigação decorre, inclusive, a necessidade de autorização do órgão responsável pela administração UC, consoante estabeleceu o art. 1º, da Resolução CONAMA nº 428/2010: Art. 1. O licenciamento de empreendimentos de significativo impacto ambiental que possam afetar Unidade de Conservação (UC) específica ou sua Zona de Amortecimento (ZA), assim considerados pelo órgão ambiental licenciador, com fundamento em Estudo de Impacto Ambiental e respectivo Relatório de Impacto Ambiental (EIA/RIMA), só poderá ser concedido após autorização do órgão responsável pela administração da UC ou, no caso das Reservas Particulares de Patrimônio Natural (RPPN), pelo órgão responsável pela sua criação.
+
+A Lei nº 9.985/2000, que institui o Sistema Nacional de Unidades de Conservação da Natureza, em seu art. 36, §3º, também estabelece a obrigatoriedade da prévia autorização do órgão gestor sempre a atividade afetar a unidade de conservação, vejamos: Art. 36. Nos casos de licenciamento ambiental de empreendimentos de significativo impacto ambiental, assim considerado pelo órgão ambiental competente, com fundamento em estudo de impacto ambiental e respectivo relatório - EIA/RIMA, o empreendedor é obrigado a apoiar a implantação e manutenção de unidade de conservação do Grupo de Proteção Integral, de acordo com o disposto neste artigo e no regulamento desta Lei.(Regulamento) (...) § 3º Quando o empreendimento afetar unidade de conservação específica ou sua zona de amortecimento, o licenciamento a que se refere o caput deste artigo só poderá ser concedido mediante autorização do órgão responsável por sua administração, e a unidade afetada, mesmo que não pertencente ao Grupo de Proteção Integral, deverá ser uma das beneficiárias da compensação definida neste artigo.
+
+No caso concreto, o processo de licenciamento em questão deveria ter sido precedido da elaboração de EIA-RIMA a fim de ser submetido ao órgão estadual competência e precedido da autorização do órgão gestor responsável pela administração da Unidade de Conservação. Padecendo, assim, de vício de nulidade, por inobservância da prescrição legal.
+
+O DNPM sustenta ser incompetente para analisar e controlar a correção do procedimento de licenciamento ante a ausência de previsão legal para apresentação dos processos de licenciamento ambiental à autarquia, somente sendo
+
+necessária a apresentação das licenças expedidas.
+
+Nesse sentido, sustenta que eventual responsabilidade por dano ambiental causado deverá ser imputada ao órgão licenciador, uma vez que não lhe caberia fazer incursão técnicas acerca do mérito de autorização ou licença ambiental.
+
+A inicial indica que o requerido foi omisso no seu dever de fiscalização tendo em vista que deferiu lavra garimpeira para a área de preservação ambiental, sem a realização de Estudo de Impacto Ambiental.
+
+Com efeito, a Lei nº 13.575/2017 em seu art. 2º, inciso XI, estabelece que compete ao DNPM, in verbis:
+
+Art. 2º A ANM, no exercício de suas competências, observará e implementará as orientações e diretrizes fixadas no Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração), em legislação correlata e nas políticas estabelecidas pelo Ministério de Minas e Energia, e terá como finalidade promover a gestão dos recursos minerais da União, bem como a regulação e a fiscalização das atividades para o aproveitamento dos recursos minerais no País, competindo-lhe:
+
+XI - fiscalizar a atividade de mineração, podendo realizar vistorias, notificar, autuar infratores, adotar medidas acautelatórias como de interdição e paralisação, impor as sanções cabíveis, firmar termo de ajustamento de conduta, constituir e cobrar os créditos delas decorrentes, bem como comunicar aos órgãos competentes a eventual ocorrência de infração, quando for o caso;
+
+No caso, a omissão na atividade de fiscalização, assim como a desconformidade no procedimento de licenciamento ambiental com a legislação ambiental correlata/anulação das licenças ambientais expedidas, implicará na nulidade da Permissões de Lavra Garimpeira expedidas pelo DNPM.
+
+II.1.3. CONSEQUÊNCIAS JURÍDICAS
+
+A responsabilidade civil ambiental deve ser compreendida o mais amplamente possível, de modo que a condenação a recuperar a área prejudicada não exclua o dever de indenizar – juízos retrospectivo e prospectivo. A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização, em vez de considerar lesão específica já ecologicamente restaurada ou a ser restaurada, põe o foco em parcela do dano que, embora causada pelo mesmo comportamento pretérito do agente, apresenta efeitos deletérios de cunho futuro, irreparável ou intangível.
+
+Essa degradação transitória, remanescente ou reflexa do meio ambiente inclui: (i) o prejuízo ecológico que medeia, temporalmente, o instante da ação ou omissão danosa e o pleno restabelecimento ou recomposição da biota, vale dizer, o
+
+hiato passadiço de deterioração, total ou parcial, na fruição do bem de uso comum do povo (dano interino ou intermediário), algo frequente na hipótese, p. ex., em que o comando judicial, restritivamente, se satisfaz com a exclusiva regeneração natural e a perder de vista da flora ilegalmente suprimida, (ii) a ruína ambiental que subsista ou perdure, não obstante todos os esforços de restauração (dano residual ou permanente), e (iii) o dano moral coletivo. Também deve ser reembolsado ao patrimônio público e à coletividade o proveito econômico do agente com a atividade ou empreendimento degradador, a mais-valia ecológica ilícita que auferiu (p. ex., madeira ou minério retirados irregularmente da área degradada ou benefício com seu uso espúrio para fim comercial, agrossilvopastoril, turístico etc.). Nesse sentido, a jurisprudência do Superior Tribunal de Justiça (REsp 1180078/MG, Rel. Ministro Herman Benjamin, Segunda Turma, julgado em 02/12/2010, DJe 28/02/2012):
+
+A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos ilegalmente auferidos.
+
+Assim, além da obrigação de recuperação ativa da área (elaboração de Plano de Recuperação de Áreas Degradadas – PRAD, cercamento da área, monitoramento, dentre outras medidas que compõem a pretensão de condenação em obrigação de fazer), deve a parte réinterromper uso da área (obrigação de não fazer), inclusive com autorização para que as autoridades de fiscalização ambiental promovam a remoção de qualquer empecilho à regeneração natural (recuperação passiva).
+
+Considerada a clara caracterização da atividade ilícita contra o meio ambiente perpetrada pela parte ré, surge a necessidade de determinação de abstenção imediata da prática, diretamente ou por intermédio de terceiros, da referida atividade, sob pena de ser utilizada, inclusive, força policial para tanto. A requerida resta, portanto, proibida de explorar a atividade descrita na inicial sem as devidas autorizações ambientais, bem como determino a imediata proibição de plantação, comércio de produtos agrícolas, madeiras ou pastoris, inclusive bovinos, na respectiva área.
+
+No que se refere à obrigação de recuperação integral da área danificada, não há nos autos elementos que demonstrem que a restauração in natura da área (art. 2º, XIV, Lei nº 9.985/00) não seja viável, de tal sorte que é dever da parte ré promover o integral reflorestamento da área atingida ou área semelhante. O projeto de reflorestamento deve ser elaborado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença, o qual deve ser submetido à imediata aprovação do ICMBio ou do IBAMA, que deverá analisá-lo e aprová-lo no prazo de 60 (sessenta) dias, mediante concomitante comunicação ao Ministério Público Federal (MPF), em Santarém/PA. O referido projeto deve conter cronograma,
+
+com etapas definidas – não superior a 1 (um) ano – para a restauração ambiental, a fim de que o ICMBio/IBAMA e/ou o MPF verifique(m) o efetivo cumprimento do projeto.
+
+Nas hipóteses de descumprimento de obrigação de fazer de recuperação da área degradada é possível converter esta obrigação de fazer em seu equivalente pecuniário (art. 499 do Código de Processo Civil), valor que deve ser liquidado a partir da NOTA TÉCNICA n. 2001.000483/2016-33 DBFLO/IBAMA que apresenta metodologia de cálculo que toma por referência o custo de recuperação da área, custo de cercamento, custo de plantio de mudas/semeadura direta, custo de manutenção e monitoramento, limitado aos valores requeridos na inicial. O estudo realizado na referida nota técnica fixou R$ 10.742,00 (dez mil setecentos e quarenta e dois reais) como parâmetro do valor indenizável para cada hectare desmatado na Amazônia. Para a adequada recomposição da área, no caso de mora, deve o requerido ser condenado a não usar a área degradada ilegalmente, com a recuperação passiva da área (regeneração que ocorre pelas dinâmicas próprias da natureza e sem intervenção humana).
+
+Também como consequência ao dano ambiental causado pela parte ré, deve-se promover a suspensão de financiamentos e incentivos fiscais e de acesso a linhas de crédito. De acordo com o art. 72, § 8º, IV, da Lei 9.605/98, a perda ou suspensão da participação em linhas de financiamento em estabelecimentos oficiais de créditos, correspondem a umas das sanções restritivas de direito aplicadas a infrações ambientais. Outro dispositivo que prever a perda ou restrição de incentivos e benefícios fiscais é o art. 14, II e III, da Lei nº 6.938/81.
+
+Cabe destacar que a referida medida corresponde à sanção imposta a quem não cumprir as medidas necessárias à preservação ou não corrigir os danos ambientais causados pela degradação ambiental. Fato que pressupõe condenação do requerido. No caso, a parte ré foi a responsável pelo dano ambiental anotado na inicial, logo, entendo preenchidos os requisitos legais para ser decretada a perda do direito de participação em linhas de financiamento oferecidas por estabelecimentos oficiais de crédito ao réu, relativa à área degradada objeto deste processo.
+
+Ainda, não se pode olvidar de suspender, de forma cautelar, o cadastro ambiental rural do imóvel objeto destes autos. O Cadastro Ambiental Rural – CAR é um “registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento” (Art. 29 da lei n° 12.651/2012). Dessa forma, como consequência jurídica necessária da condenação em obrigações específicas, impõe-se que o CAR da propriedade onde verificado o dano ambiental seja bloqueado, a fim de evitar regularização fraudulenta do imóvel para a prática de novos atos contra o meio ambiente.
+
+No que se refere à seara das indenizações pecuniárias decorrentes do dano ora apurado, são lícitos os pedidos aduzidos pelo autor de recomposição da lesão ao meio ambiente concomitante à indenização pecuniária, não sendo esta
+
+medida substitutiva, necessariamente, da obrigação de reparação in natura do dano, sob o argumento de configuração de bis in idem. A jurisprudência do Superior Tribunal de Justiça há muito reconhece a existência do dano ambiental em suas variadas dimensões, admitindo a cumulação da obrigação de fazer ou não fazer com a obrigação de pagar. O entendimento foi objeto da Súmula n. 629: “Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.” No mesmo sentido recente decisão do Tribunal Regional Federal da 1ª Região, ao assentar que
+
+Em matéria de danos ambientais, para os quais os requeridos não fizeram prova de pronta recuperação ou reparação, tem-se como cabível a cumulação dos deveres de reparar e de indenizar.(TRF - PRIMEIRA REGIÃO - DÉCIMA-SEGUNDA TURMA - APELAÇÃO CIVEL (AC)
+
+0000955-35.2016.4.01.3903 - DESEMBARGADORA FEDERAL
+
+RELATORA ANA CAROLINA ALVES ARAUJO ROMAN- PJe 05/07/2024).
+
+Com efeito, é cabível a cumulação da obrigação de fazer (reparação da área desmatada) com as obrigações de dar (dano material e moral), não se configurando a dupla punição pelo mesmo fato. O §3º do art. 225 da Constituição Federal, o inciso VII do art. 4º, e o § 1º do art. 14, os últimos ambos da Lei nº 6.938/81, são claros quanto à necessidade de reparação integral do dano ambiental, de modo que se afigura legal a cumulação da obrigação de recuperação in natura do meio ambiente degradado com a compensação indenizatória em espécie.
+
+A possibilidade técnica, no futuro (prestação jurisdicional prospectiva), de restauração in natura nem sempre se mostra suficiente para reverter ou recompor integralmente, no terreno da responsabilidade civil, as várias dimensões do dano ambiental causado; por isso não exaure os deveres associados aos princípios do poluidor-pagador e da reparação integral.
+
+A recusa de aplicação ou aplicação parcial dos princípios do poluidor-pagador e da reparação integral arrisca projetar, moral e socialmente, a nociva impressão de que o ilícito ambiental compensa. Daí a resposta administrativa e judicial não passar de aceitável e gerenciável "risco ou custo do negócio", acarretando o enfraquecimento do caráter dissuasório da proteção legal, verdadeiro estímulo para que outros, inspirados no exemplo de impunidade de fato, mesmo que não de direito, do infrator premiado, imitem ou repitam seu comportamento deletério.
+
+Assim, além das obrigações de fazer e não fazer e todas as medidas a elas relacionadas, cabe, cumulativamente, o pagamento da indenização pelos danos materiais gerados pela atividade ilícita. O valor do dano material ambiental foi estimado pelo Ministério Público Federal em R$ 6.944.449,00, com base em memorial de cálculo que considera a perda dos serviços ecossistêmicos e os custos integrais de recomposição da área degradada. Não houve impugnação específica pelo réu quanto aos critérios técnicos adotados, o que autoriza sua aceitação como verossímil. Embora Luiz Silva de Souza detenha PLG válida perante a ANM, a
+
+atividade é considerada ilegal por ter sido exercida sem licenciamento ambiental, o que a torna incompatível com a legislação ambiental vigente. O REsp 1.923.855/SC do STJ reforça que, em casos de extração mineral irregular, a indenização deve ser integral, sob pena de esvaziamento do dever de reparação e estímulo à reincidência.
+
+Também é efeito do dano ambiental a agressão injustificada à coletividade, baseada na vontade de auferir lucro explorando terra pública, de modo a transgredir o direito fundamental à sadia qualidade de vida. Note-se que o tempo em que o processo natural de crescimento das espécies exigirá para que se atinja o nível antes existente, é proporcional à vantagem que o infrator auferiu com valor da madeira extraída das árvores maduras pelo tempo subtraído da floresta. No tocante ao dano moral difuso, no caso dos autos, o valor indenizatório deve reparar a significativa perda de nutrientes e do próprio solo como reflexos do dano ambiental, os reflexos na população local, a perda de capital natural, incremento de dióxido de carbono na atmosfera, diminuição da disponibilidade hídrica.
+
+Desse modo, o valor da indenização por danos morais coletivos deve ser fixado com base na gravidade do dano, no grau de culpa do ofensor e no porte socioeconômico do causador do dano, de modo a ser suficiente para reprovar a conduta ilícita. Nos termos da jurisprudência do STJ: “1. Os danos morais coletivos são presumidos. É inviável a exigência de elementos materiais específicos e pontuais para sua configuração. 2. A configuração dessa espécie de dano depende da verificação de aspectos objetivos da causa. Trata-se de operação lógica em que os fatos conhecidos permitem ao julgador concluir pela ocorrência de fatos desconhecidos (STJ - REsp: 1940030 SP 2021/0038297-6, Data de Julgamento: 16/08/2022, T2 – Segunda Turma, Data de Publicação: DJe 06/09/2022).
+
+É intolerável, pois, à sociedade, a conduta de quem age como se fosse dono absoluto dos recursos naturais, ante os efeitos nefastos à saúde e ao bem-estar humano, decorrentes do dano ambiental em exame, o qual, em razão de sua extensão, tem potencial capacidade de extinguir espécies da flora e da fauna. A mera exploração de bem público, mediante a destruição da floresta, sem autorização do órgão ambiental competente, é suficiente para causar abalo negativo à moral da coletividade, configurando-se dano moral coletivo. Desta forma, considerando as particularidades do caso em comento, em especial a extensão e as consequências do dano, e o entendimento firmado pela Décima Segunda Turma do TRF1, fixo a indenização por danos morais coletivos a serem pagos pelo réu no patamar de 5% do valor da condenação dos danos materiais (AC 00121804220084013900 Desembargadora Federal Rosana Noya Alves Weibel KaufmannPJe 05/07/2024).
+
+A imposição da indisponibilidade de bens ao infrator ambiental objetiva possibilitar a reparação do dano causado. Assim, insta salientar que em razão do princípio da precaução, quando envolve a incolumidade do meio ambiente e havendo risco de danos irreversíveis à fauna e a flora, é cogente que se proteja o direito coletivo no intuito da reparação do dano ambiental. Trata-se de medida cautelar voltada a resguardar interesse coletivo e dar efetividade à recuperação do meio ambiente degradado, decorrente de grave e reprovável conduta lesiva à cobertura
+
+florestal de Área de Preservação Permanente, Zona de Amortecimento de Parque Nacional.
+
+Com efeito, decisão da Décima Segunda Turma do Tribunal Regional da 1ª Região (AC 1029316-70.2023.4.01.0000, PJe 23/04/2024) acompanhou jurisprudência do STJ, para dispensar, na hipótese (gravidade dos prejuízos causados), a demonstração de eventual dilapidação patrimonial pelo agente causador do dano: “A indisponibilidade de bens é medida que se impõe para ressarcimento proporcional dos danos ambientais verificados, a partir do qual se pretende a recuperação do meio ambiente. Trata-se de medida de caráter cautelar, voltada à salvaguarda dos interesses de índole ambiental. Precedentes. 6. Há crucial distinção entre o propósito de fiscalização administrativa e a busca de tutela jurisdicional adequada para, no âmbito da responsabilidade civil, viabilizar a proteção, preservação e recuperação do meio ambiente. 7. No Superior Tribunal de Justiça há entendimento no sentido de que a indisponibilidade dos bens não se condiciona à comprovação de dilapidação de patrimônio. "A decretação de indisponibilidade de bens não se condiciona à comprovação de dilapidação efetiva ou iminente de patrimônio, porquanto tal medida consiste em 'tutela de evidência, uma vez que o periculum in mora não é oriundo da intenção do agente dilapidar seu patrimônio e, sim, da gravidade dos fatos e do montante do prejuízo causado ao erário, o que atinge toda a coletividade'" (STJ, REsp 1.319.515/ES, Rel. Min. Napoleão Nunes Maia Filho, Rel. p/ acórdão Min. Mauro Campbell Marques, DJe 21.9.2012).”
+
+Nesse contexto, deve ser decretada indisponibilidade dos bens do requerido até o limite necessário à reparação do dano, somados os valores do dano material e do dano coletivo. Finalmente, é importante ressaltar que a indisponibilidade dos bens do réu não retira dele o direito de usufruí-los, apenas proíbe a alienação/transferência desses bens.
+
+III – DISPOSITIVO
+
+Diante do exposto, confirmando os efeitos da tutela,JULGO PROCEDENTE o pedido, nos termos do art. 487, inciso I, do Código de Processo Civil, para CONDENAR o réus, nos seguintes termos:
+
+i) abstenção da prática, diretamente ou por intermédio de terceiros, de prosseguir o desmatamento da área objeto destes autos, à exceção das medidas de recomposição ambiental aprovadas pelo órgão ambiental competente.
+
+ii) obrigação específica de fazer, consistente na recomposição e restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área degradada, indicada na petição inicial;
+
+iii) referida obrigação será cumprida mediante a tomada das seguintes medidas:
+
+a) A elaboração e a apresentação de PRAD – Projeto de Recuperação de
+
+Área Degradada ao órgão ambiental competente, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano – para a recuperação ambiental, a fim de que o órgão ambiental competente e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá pena de multa diária de R$ 500,00 (quinhentos reais), em caso de descumprimento das obrigações acima enumeradas pelo requerido;
+
+c) o órgão ambiental competente terá o prazo de 60 (sessenta) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência; e
+
+d) a parte requerida deve comunicar, por escrito, o Ministério Público Federal (MPF), em Santarém/PA, da submissão do projeto de recuperação da área desmatada ao órgão ambiental competente, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+iv) Na impossibilidade de cumprir a obrigação específica de fazer, condeno-a (a) ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição ou restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área desmatada equivalente à descrita na inicial, em local a ser indicado pelo órgão ambiental competente e/ou MPF, devendo ser cumprido nos mesmos prazos e forma indicadas no item iii), sendo admissível a recuperação ambiental (art. 2º, XIII, Lei nº 9.985/00) alternativa dessa mesma área, caso a restauração seja impossível ou (b) ao pagamento do equivalente pecuniário;
+
+v) ao pagamento de indenização por danos materiais pelo ilícito ambiental, degradação da área pela atividade garimpeira, no valor R$ 6.944.449,00 (seis milhões, novecentos e quarenta e quatro mil, quatroentos e quarenta e nove reais), a ser atualizado (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública). Considero como a data do evento danoso (infração ambiental) para fins de atualização da indenização objeto da presente condenação, a data do Auto de Infração, nos casos de fiscalização no local / a data mais antiga do demonstrativo ou imagem de satélite que comprova o dano / data do demonstrativo de alteração de cobertura vegetal. Neste caso, 10/08/2018 (Auto de Infração).
+
+vi) ao pagamento de danos morais coletivos, no valor de R$ 310.500,00 trezentos e dez mil e quinhentos reais), correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser
+
+aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+vii) a perda ou suspensão da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público, referentes à área degradada, comunicando-se a decisão a todas as autoridades com competência nestas áreas, para tanto expeça-se ofício ao BACEN.
+
+viii) indisponibilidade de bens móveis e imóveis do requerido, em montante suficiente para garantir a recuperação do dano ambiental, fixado inicialmente em R$ 7.254.949 (sete milhões duzentos e cinqüenta e quatro mil novecentos e quarenta e nove), correspondente à soma das indenizações por dano material e moral coletivo. Para efetivar essa medida determino:
+
+a) a inclusão de indisponibilidade de bens do réu por meio do sistema Central Nacional de Indisponibilidade de Bens – CNIB, nos termos do Provimento n. 39/2014-CNJ, autorizado pelo art. 837 do CPC;
+
+b) a realização de pesquisas de bens em nome do requerido no sistema INFOJUD;
+
+c) a restrição de alienação dos bens móveis por meio do sistema RENAJUD; e
+
+d) a indisponibilidade de valores depositados em conta corrente e poupança por meio do sistema SISBAJUD.
+
+ix) Como efeito automático desta sentença, determino a averbação de tais determinações no CAR da área (coordenadas geográficas 6° 44' 59.03" S, 56° 39' 25.83" W), devendo constar:
+
+1. número deste processo;
+
+2. valor dos danos ambientais devidos pela área;
+
+3. valor do dano moral coletivo devido pela área;
+
+4. que a área está sob restrição de incentivos e benefícios fiscais pelo Poder Público;
+
+5. que a área está suspensa de participação em linhas de financiamento em estabelecimentos oficiais de crédito; e
+
+6. que essas medidas perduram até a comprovação do pagamento integral, recuperação do dano ambiental e integral regulamentação ambiental da área.
+
+Uma via desta decisão valerá como ofício ao órgão responsável pelo
+
+cumprimento da averbação da restrição do CAR.
+
+x) Reconheço a responsabilidade solidária do Estado do Pará, do Município de Itaituba e da ANM pelos danos ambientais, com execução subsidiária, em razão da omissão no dever de fiscalização, nos termos da Súmula 652 do STJ.
+
+Condeno os requeridos em custas processuais, nos termos do art. 82 do Código de Processo Civil. Deixo de condená-los em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ RESP 201202166746/RESP 201101142055).
+
+Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Brasília – DF.
+
+Fagner Gonzaga de Souza
+
+Juiz Federal Substituto
+
+Em auxílio
+
+Assinado eletronicamente por: FAGNER GONZAGA DE SOUZA - 11/04/2025

@@ -1,0 +1,328 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-073
+Ação civil pública · Garimpo e mineração · Procedência
+Processo: 0049034-77.2013.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Garimpo e mineração; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Indisponibilidade de bens; Recuperação da área e PRAD; Dano moral coletivo; Cadastro Ambiental Rural (CAR); Responsabilidade objetiva e risco integral; Obrigação propter rem; Nexo causal
+Municípios citados: Grajaú
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 0049034-77.2013.4.01.3700
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:EDIVALDO MUNIZ CANEDO e outros
+
+REPRESENTANTES POLO PASSIVO: NELSON WILIANS FRATONI RODRIGUES - BA24290, EMANUELA GOMES GUEDES - MA11995 e MARCELLA ABDALLA COSTA - MA7525
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal em face de L. DE SÁ PINTO & CIA. LTDA – ME (atualmente denominada VIDA CRISTÃ APLICATIVOS LTDA) e EDIVALDO MUNIZ CANEDO, com o objetivo de responsabilização pelos danos ambientais decorrentes da suposta lavra clandestina de gipsita na localidade de Boa Vista, zona rural do Município de Grajaú/MA, em área objeto apenas de alvará de pesquisa mineral, sem autorização de lavra emitida pelo DNPM.
+
+Na inicial, o Ministério Público Federal sustenta que os réus promoveram extração irregular de gipsita em área correspondente a cerca de 9.226 m², com movimentação de solo e retirada de aproximadamente 50.760 toneladas de minério, em desacordo com o título minerário vigente. Relata que a atividade causou diversos danos ambientais, como supressão de vegetação nativa, alteração do relevo, compactação do solo, represamento de curso d’água e depreciação da área para uso agrícola, sem qualquer providência de recuperação ambiental após a cessação das operações.
+
+Requer a condenação dos réus à obrigação de fazer consistente na elaboração e execução de Plano de Recuperação de Área Degradada (PRAD), a ser aprovado e supervisionado pelo IBAMA, bem como ao ressarcimento dos danos materiais e morais decorrentes da lesão ambiental provocada.
+
+A inicial foi instruída com documentação extraída do Inquérito Civil Público n.º 1.19.000.001744/2012-66, no qual constam relatórios do DNPM (nºs 14/2011 e 24/2011), Auto de Paralisação nº 29/2011, laudo pericial da Polícia Federal (Laudo nº 55/2013), memorial fotográfico, e provas técnicas que indicam a exploração de gipsita sem autorização.
+
+Em contestação, a empresa L. DE SÁ PINTO & CIA. LTDA alegou não ter responsabilidade
+
+pelos fatos, sustentando que, à época da fiscalização, não mantinha mais atividades no local, e que havia formalizado sua desistência junto à SEMA em abril de 2012. Aduziu que a lavra não existiu e que os atos observados corresponderiam a atividades preliminares relacionadas à pesquisa mineral. Argumentou ainda a inexistência de nexo de causalidade entre a conduta atribuída à empresa e os danos alegados, requerendo a improcedência da ação.
+
+O corréu EDIVALDO MUNIZ CANEDO, por sua vez, apresentou contestação afirmando que possuía alvará de pesquisa regularmente expedido pelo DNPM (nº 12.232/2006) e que sua atuação se limitou à realização de trabalhos técnicos compatíveis com essa fase do procedimento minerário. Admitiu movimentação de solo e uso de maquinário, mas negou ter havido extração comercial do minério. Argumentou ausência de provas de lavra e inexistência de dano diretamente relacionado à sua conduta.
+
+Ambos os réus impugnaram o Laudo Pericial Judicial, alegando sua nulidade por ausência de intimação dos assistentes técnicos indicados. Requereram, subsidiariamente, a realização de nova perícia.
+
+O laudo pericial judicial, elaborado por perita doutora em Geociências, concluiu pela existência de lavra mineral clandestina com dano ambiental significativo, estimando o volume extraído em 50.743 m³, e a área degradada em 9.226 m². Classificou os impactos como diretos, negativos e reversíveis, com exceção da perda de fauna, e estimou o valor da indenização ambiental em R$ 995.178,50.
+
+O Ministério Público Federal, em manifestação sobre o laudo judicial, reiterou a responsabilização civil dos requeridos, com base na responsabilidade objetiva ambiental e no princípio do poluidor-pagador, enfatizando que a perícia confirmou o conteúdo das provas técnicas constantes do inquérito civil e dos autos policiais, bem como os próprios depoimentos dos réus.
+
+A defesa, por sua vez, reiterou os pedidos de nulidade do laudo e de improcedência da ação, sustentando que não houve lavra autorizada, tampouco exploração em volume que caracterizasse dano ambiental de grande monta. Reiteraram que a ausência de intimação dos assistentes técnicos comprometeu o contraditório.
+
+O Ministério Público Federal, em alegações finais complementares, reforçou que o réu Canedo, em depoimento pessoal, admitiu a exploração sem autorização e reconheceu os danos, ainda que tentasse justificar como prática corriqueira na região. Requereu a procedência integral dos pedidos iniciais.
+
+Os réus, em suas alegações finais, reiteraram suas defesas, destacando a ausência de intenção dolosa, a licitude da pesquisa realizada, e a suposta irregularidade formal do laudo judicial. Requereram a improcedência da ação e, subsidiariamente, a realização de nova perícia judicial.
+
+Em seguida, vieram os autos conclusos.
+
+É o relatório.
+
+II. FUNDAMENTAÇÃO
+
+II.1. DAS QUESTÕES PRELIMINARES PROCESSUAIS
+
+A preliminar de nulidade da perícia judicial, arguida por ambos os réus, deve ser rejeitada. Sustentam os demandados que não houve intimação formal de seus assistentes técnicos para acompanhamento da diligência, o que teria comprometido o contraditório e violado os arts. 466 e 473 do CPC. A alegação não merece acolhida.
+
+Conforme exposto nas decisões interlocutórias de IDs 1707091464 e 1732219912, o juízo garantiu prévia ciência da perícia por meio de publicação regular no Diário da Justiça Eletrônico, com menção expressa aos patronos constituídos. A ausência de intimação nominal do assistente técnico não configura vício formal invalidante, especialmente porque a parte teve oportunidade ampla para apresentar quesitos, impugnações e se manifestar sobre o laudo após sua juntada.
+
+Ademais, a jurisprudência reconhece que o laudo pericial, embora relevante, não vincula o magistrado, nos termos do art. 479 do CPC, e pode ser livremente valorado à luz do conjunto probatório dos autos (art. 371, CPC).
+
+Reafirmo, assim, a regularidade e a força probatória do laudo pericial judicial e rejeito a preliminar.
+
+II.2. DO MÉRITO
+
+II.2.1. DISCIPLINA LEGAL E JURISPRUDENCIAL DA TUTELA DO MEIO AMBIENTE: o meio ambiente e sua proteção.
+
+A Constituição Federal preceitua, no art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+O meio ambiente equilibrado é um bem difuso, inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta (Amado, Frederico in Direito Ambiental. Juspodivm. BA. 2020).
+
+Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+Note-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa. A matéria já foi pacificada pelo SUPERIOR TRIBUNAL DE JUSTIÇA, na Súmula n. 623:
+
+“As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recente decisão (AC 1005976- 24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior:
+
+“A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+II.2.2. PRESSUPOSTOS PARA RESPONSABILIZAÇÃO PELO DANO AMBIENTAL:
+
+responsabilidade civil pelo dano material causado ao meio ambiente.
+
+É cediço que, para responsabilização civil, torna-se indispensável a presença de três requisitos, a saber: (i) o ato ilícito (omissivo ou comissivo e culposo ou doloso), (ii) o dano experimentado pela vítima e (iii) nexo de causalidade entre o dano sofrido e a conduta ilícita.
+
+Os elementos da responsabilidade civil ambiental podem ser extraídos do art. 14, §1º da Lei da Política Nacional do Meio Ambiente (Lei nº 6.938/1981), de maneira que o responsável pelo ilícito ambiental, por meio das atividades consideradas lesivas ao meio ambiente, pessoa física ou jurídica, fica sujeito à obrigação de reparar os danos causados, independentemente da existência de culpa ou dolo.
+
+O Superior Tribunal de Justiça já teve oportunidade de assentar em sede de recurso especial repetitivo, o Tema n. 707, segundo o qual a responsabilidade por dano ambiental é objetiva e em sua modalidade mais rigorosa, ou seja, pelo risco integral, sendo, portanto, incabível a oposição de excludente de ilicitude:
+
+“a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar; b) em decorrência do acidente, a empresa deve recompor os danos materiais e morais causados e c) na fixação da indenização por danos morais, recomendável que o arbitramento seja feito caso a caso e com moderação, proporcionalmente ao grau de culpa, ao nível socioeconômico do autor, e, ainda, ao porte da empresa, orientando-se o juiz pelos critérios sugeridos pela doutrina e jurisprudência, com razoabilidade, valendo-se de sua experiência e bom senso, atento à realidade da vida e às peculiaridades de cada caso, de modo que, de um lado, não haja enriquecimento sem causa de quem recebe a indenização e, de outro, haja efetiva compensação pelos danos morais experimentados por aquele que fora lesado.” (STJ- SEGUNDA SEÇÃO- RECURSO ESPECIAL 1374284 / MG MINISTRO RELATOR LUIS FELIPE
+
+SALOMÃO, julgado em 27/08/2014, DJe 05/09/2014).
+
+Além disso, a responsabilidade civil é solidária, ou seja, a sanção civil da indenização pode ser imputada, em pé de igualdade e de forma integral, a todos aqueles que, de qualquer forma, tenham contribuído para a consumação do dano ambiental, pouco importando, aqui, a maior ou a menor participação do poluidor para o ato lesivo, bem como a maior ou menor instrução do poluidor a respeito de sua atividade predatória do meio ambiente.
+
+Enfim, estando comprovada a autoria da lesão ao meio ambiente, quem quer que seja o poluidor/proprietário/posseiro da área degradada, sempre, tem o dever legal e constitucional de arcar com a responsabilidade civil ambiental em sua inteireza.
+
+A responsabilidade ambiental, consoante previsto no art. 14, §1º, da Lei de Política Nacional de Meio Ambiente, tem a obrigação de reparar o poluidor direto e indireto, isto é, todos aqueles que de alguma forma contribuíram para a existência danosa da conduta são responsáveis pela reparação.
+
+II.2.3. ANÁLISE PROBATÓRIA SOBRE OS FATOS E A ATRIBUIÇÃO DA
+
+RESPONSABILIDADE.
+
+A atividade minerária no Brasil é disciplinada pelo Decreto-Lei n.º 227/67 (Código de Mineração), que impõe a necessidade de título autorizativo específico para cada fase do aproveitamento mineral, sendo vedada a lavra sem outorga formal da União, nos termos do art. 22 da Constituição Federal e do art. 55 da Lei 9.605/98.
+
+No caso em exame, restou incontroverso que a única autorização existente na área afetada era o Alvará de Pesquisa n.º 12.232/2006, expedido pelo Departamento Nacional de Produção Mineral (DNPM), em nome do réu Edivaldo Muniz Canedo. Trata-se de autorização com finalidade restrita à obtenção de dados geológicos e técnicos sobre a jazida, sem permissão para lavra ou comercialização do minério.
+
+A fiscalização do DNPM (Relatórios n.º 14/2011 e 24/2011), bem como o Auto de Paralisação n.º 29/2011 e o Laudo Criminal n.º 55/2013 da Polícia Federal, confirmam que a atividade exercida no local extrapolava em muito os limites da pesquisa mineral, com remoção efetiva de grandes volumes de gipsita, sem qualquer respaldo legal.
+
+Toda a cadeia probatória dos autos aponta para a ocorrência de extração mineral significativa em área com autorização apenas para pesquisa.
+
+A Polícia Federal estimou a extração de 21.600 m³ (aproximadamente 50.760 toneladas de gipsita). A perícia judicial, por sua vez, quantificou 50.743 m³, apontando que a exploração ocorreu entre o fim de 2009 e o início de 2010, com paralisação confirmada em 2011. Outrossim, os documentos coligidos aos autos atestam, de forma convergente, que:
+
+- A área lavrada alcançou aproximadamente 9.226 m²;
+
+- Houve significativa supressão de vegetação, alteração do relevo, compactação do solo, perda de capacidade agrícola e represamento de curso d’água (Riacho Barbosa);
+
+- Não houve qualquer ação concreta de recuperação ambiental, apesar da existência de PRAD elaborado pela própria empresa em 2010.
+
+A magnitude dos danos ambientais foi tecnicamente qualificada como direta, negativa e permanente, embora reversível, com exceção da perda de fauna. As imagens de satélite (2005, 2009, 2013, 2016, 2018) e os registros fotográficos atestam a progressiva degradação da área e a ausência de qualquer ação concreta de recuperação, apesar da existência do PRAD mencionado.
+
+Ademais, o próprio réu Edivaldo Canedo, em depoimento prestado no inquérito, admitiu que houve extração de cerca de 11.000 toneladas de gipsita, com a justificativa de arcar com os custos da pesquisa e regularização do processo. Tal argumento reforça o desvio de finalidade do título minerário, configurando a lavra clandestina, prevista como infração administrativa e penal nos termos do art. 55 da Lei 9.605/98 e art. 2º da Lei 8.176/91 (usurpação de bens minerais da União).
+
+Nesse sentido, restou inequivocamente comprovada a ocorrência de lavra mineral clandestina, sem licença ambiental e sem guia de utilização válida, com desvio das finalidades do Alvará de Pesquisa regularmente emitido e clara violação à legislação minerária e ambiental vigente.
+
+Ressalte-se que, como já exaustivamente esclarecido no item anterior, a responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.
+
+Assim, ambos os réus são responsáveis solidariamente pelos danos causados, EDIVALDO MUNIZ CANEDO, por ter admitido, em juízo e no inquérito, a extração de gipsita para custear as despesas da própria pesquisa, reconhecendo a prática da lavra sem autorização e sem cumprimento de qualquer exigência legal, e VIDA CRISTÃ APLICATIVOS LTDA (antiga L. DE SÁ PINTO & CIA. LTDA), por ser a detentora da infraestrutura, responsável pelo local e pela elaboração do PRAD, com atuação conivente e colaborativa, conforme demonstrado nos documentos da SEMA, nos contratos e nas provas técnicas.
+
+II.2.4. DEVER DE RECOMPOSIÇÃO DA ÁREA DEGRADADA: obrigação de fazer e/ou não fazer.
+
+A responsabilidade civil ambiental deve ser compreendida o mais amplamente possível, de modo que a condenação a recuperar a área prejudicada não exclua o dever de indenizar – juízos retrospectivo e prospectivo.
+
+A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização, em vez de considerar lesão específica já ecologicamente restaurada ou a ser restaurada, põe o foco em parcela do dano que, embora causada pelo mesmo comportamento pretérito do agente, apresenta efeitos deletérios de cunho futuro, irreparável ou intangível.
+
+Essa degradação transitória, remanescente ou reflexa do meio ambiente inclui: (i) o prejuízo ecológico que medeia, temporalmente, o instante da ação ou omissão danosa e o pleno restabelecimento ou recomposição da biota, vale dizer, o hiato passadiço de deterioração, total ou parcial, na fruição do bem de uso comum do povo (dano interino ou intermediário), algo frequente na hipótese, p. ex., em que o comando judicial, restritivamente, se satisfaz com a exclusiva regeneração natural e a perder de vista da flora ilegalmente suprimida, (ii) a ruína ambiental que subsista ou perdure, não obstante todos os esforços de restauração (dano residual ou permanente), e (iii) o dano moral coletivo.
+
+Também deve ser reembolsado ao patrimônio público e à coletividade o proveito econômico do agente com a atividade ou empreendimento degradador, a mais-valia ecológica ilícita que auferiu (p. ex., madeira ou minério retirados irregularmente da área degradada ou benefício com seu uso espúrio para fim comercial, agrossilvopastoril, turístico etc.). Nesse sentido, a jurisprudência do Superior Tribunal de Justiça (REsp 1180078/MG, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 02/12/2010, DJe 28/02/2012):
+
+“A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos ilegalmente auferidos.”
+
+Assim, além da obrigação de recuperação ativa da área, deve a parte ré interromper uso da área (obrigação de não fazer), inclusive com autorização para que as autoridades de fiscalização ambiental promovam a remoção de qualquer empecilho à regeneração natural (recuperação passiva).
+
+Considerada a clara caracterização da atividade ilícita contra o meio ambiente perpetrada pela
+
+parte ré, surge a necessidade de determinação de abstenção imediata da prática, diretamente ou por intermédio de terceiros, da referida atividade, sob pena de ser utilizada, inclusive, força policial para tanto. A requerida resta, portanto, proibida de explorar a atividade descrita na inicial sem as devidas autorizações ambientais.
+
+No que se refere à obrigação de recuperação integral da área danificada, não há nos autos elementos que demonstrem que a restauração in natura da área (art. 2º, XIV, Lei nº 9.985/00) não seja viável, de tal sorte que é dever da parte ré promover o integral reflorestamento da área atingida ou área semelhante.
+
+O projeto de recuperação deve ser elaborado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença, o qual deve ser submetido à imediata aprovação do ICMBIO ou do IBAMA, que deverá analisá-lo e aprová-lo no prazo de 60 (sessenta) dias, mediante concomitante comunicação ao Ministério Público Federal (MPF). O referido projeto deve conter cronograma, com etapas definidas – não superior a 1 (um) ano - para a restauração ambiental, a fim de que o ICMBIO/IBAMA e/ou o MPF verifique(m) o efetivo cumprimento do projeto.
+
+Para a adequada recomposição da área, no caso de mora, deve o requerido ser condenado a não usar a área degradada ilegalmente, com a recuperação passiva da área (regeneração que ocorre pelas dinâmicas próprias da natureza e sem intervenção humana).
+
+II.2.5. SUSPENSÃO DE FINANCIAMENTOS E INCENTIVOS FISCAIS E DE ACESSO A
+
+LINHAS DE CRÉDITO
+
+De acordo com o art. 72, § 8º, IV, da Lei 9.605/98, a perda ou suspensão da participação em linhas de financiamento em estabelecimentos oficiais de créditos, correspondem a umas das sanções restritivas de direito aplicadas a infrações ambientais. Outro dispositivo que prever a perda ou restrição de incentivos e benefícios fiscais é o art. 14, II e III, da Lei nº 6.938/81.
+
+Cabe destacar que a referida medida corresponde à sanção imposta a quem não cumprir as medidas necessárias à preservação ou não corrigir os danos ambientais causados pela degradação ambiental, fato que pressupõe a condenação dos requeridos.
+
+Logo, entendo preenchidos os requisitos legais para ser decretada a perda do direito de participação em linhas de financiamento oferecidas por estabelecimentos oficiais de crédito aos réus, relativa à área degradada objeto deste processo.
+
+II.2.6. DA SUSPENSÃO CAUTELAR DO CADASTRO AMBIENTAL RURAL (CAR)
+
+O Cadastro Ambiental Rural – CAR é um “registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento” (Art. 29 da lei n° 12.651/2012).
+
+Dessa forma, como consequência jurídica necessária da condenação em obrigações específicas, impõe-se que o CAR da propriedade onde verificado o dano ambiental seja bloqueado, a fim de evitar regularização fraudulenta do imóvel para a prática de novos atos contra o meio ambiente.
+
+II.2.7. EXTENSÃO/FIXAÇÃO DA INDENIZAÇÃO
+
+II.2.7.1. Reparação pelos danos materiais
+
+São lícitos os pedidos aduzidos pelo autor de recomposição da lesão ao meio ambiente concomitante à indenização pecuniária, não sendo esta medida substitutiva, necessariamente, da obrigação de reparação in natura do dano, sob o argumento de configuração de bis in idem.
+
+A jurisprudência do Superior Tribunal de Justiça há muito reconhece a existência do dano ambiental em suas variadas dimensões, admitindo a cumulação da obrigação de fazer ou não fazer com a obrigação de pagar. O entendimento foi objeto da Súmula n. 629: “Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.” No mesmo sentido recente decisão do TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, ao assentar que:
+
+“Em matéria de danos ambientais, para os quais os requeridos não fizeram prova de pronta recuperação ou reparação, tem-se como cabível a cumulação dos deveres de reparar e de indenizar.” (TRF - PRIMEIRA REGIÃO - DÉCIMA-SEGUNDA TURMA - APELAÇÃO CIVEL (AC)
+
+0000955-35.2016.4.01.3903 - DESEMBARGADORA FEDERAL RELATORA ANA CAROLINA
+
+ALVES ARAUJO ROMAN- PJe 05/07/2024).
+
+Com efeito, é cabível a cumulação da obrigação de fazer (reparação da área degradada) com as obrigações de dar (dano material e moral), não se configurando a dupla punição pelo mesmo fato. O §3º do art. 225 da Constituição Federal, o inciso VII do art. 4º, e o § 1º do art. 14, os últimos ambos da Lei nº 6.938/81, são claros quanto à necessidade de reparação integral do dano ambiental, de modo que se afigura legal a cumulação da obrigação de recuperação in natura do meio ambiente degradado com a compensação indenizatória em espécie.
+
+A possibilidade técnica, no futuro (prestação jurisdicional prospectiva), de restauração in natura nem sempre se mostra suficiente para reverter ou recompor integralmente, no terreno da responsabilidade civil, as várias dimensões do dano ambiental causado; por isso não exaure os deveres associados aos princípios do poluidor-pagador e da reparação integral.
+
+A recusa de aplicação ou aplicação parcial dos princípios do poluidor-pagador e da reparação integral arrisca projetar, moral e socialmente, a nociva impressão de que o ilícito ambiental compensa. Daí a resposta administrativa e judicial não passar de aceitável e gerenciável "risco ou custo do negócio", acarretando o enfraquecimento do caráter dissuasório da proteção legal, verdadeiro estímulo para que outros, inspirados no exemplo de impunidade de fato, mesmo que não de direito, do infrator premiado, imitem ou repitam seu comportamento deletério.
+
+Assim, além das obrigações de fazer e não fazer e todas as medidas a elas relacionadas, cabe, cumulativamente, o pagamento da indenização pelos danos materiais gerados pela atividade ilícita.
+
+II.2.7.2. Da Valoração do Dano Ambiental
+
+Como mencionado, a reparação dos danos materiais decorrentes da exploração ilegal de recursos minerais deve observar os princípios da responsabilidade objetiva ambiental e do poluidor-pagador, previstos no art. 225, §3º, da Constituição Federal e no art. 14, §1º, da Lei nº 6.938/81.
+
+No presente caso, constata-se que a degradação ambiental gerada pela lavra irregular de gipsita foi objeto de valoração em duas oportunidades processuais, com metodologias distintas, porém convergentes quanto à existência de expressivo prejuízo ao meio ambiente.
+
+Durante a fase pré-processual, no âmbito do Inquérito Policial nº 0775/2012-4 – SR/DPF/MA, foi elaborado o Laudo Pericial Criminal Federal nº 55/2013, o qual estimou que o volume de gipsita extraído da
+
+jazida localizada na zona rural do município de Grajaú/MA alcançou aproximadamente 21.600 m³, correspondentes a cerca de 50.760 toneladas do mineral. Com base nesse volume e na média de preço de mercado da tonelada à época (R$ 19,00), foi apurado um valor total de R$ 964.440,00 (novecentos e sessenta e quatro mil quatrocentos e quarenta reais) como compensação material devida.
+
+Posteriormente, no curso da instrução processual, foi realizada a Perícia Judicial Técnica Ambiental, com elaboração de laudo pericial assinado por profissional habilitada, a qual empregou metodologia consagrada entre os órgãos ambientais brasileiros: o método DEPRN (desenvolvido pela Secretaria do Meio Ambiente do Estado de São Paulo). Essa perícia, mais abrangente, considerou não apenas o volume extraído, mas a totalidade dos impactos causados ao meio ambiente — incluindo degradação do solo, perda de vegetação nativa, alteração da paisagem, fuga de fauna e risco geotécnico (escorregamento de massa).
+
+Com base nessa abordagem ecossistêmica, a perícia judicial estimou em R$ 995.178,50 (novecentos e noventa e cinco mil cento e setenta e oito reais e cinquenta centavos) o valor da indenização devida.
+
+Observa-se, portanto, que ambos os laudos, embora distintos em metodologia, atestam a significativa degradação ambiental decorrente da atividade de lavra sem o devido título autorizativo. O laudo da Polícia Federal, centrado no valor de mercado da substância mineral indevidamente extraída, e o laudo judicial, fundamentado na recomposição ambiental integral da área, conduzem a mesma conclusão: a necessidade de indenização em valor próximo à cifra de R$ 1 milhão de reais.
+
+Dessa forma, a condenação ao pagamento da indenização por dano material ambiental se impõe como medida reparatória, compensatória e preventiva e, para o arbitramento do valor desse dano, adoto a estimativa apurada na perícia judicial (R$ 995.178,50) – mais recente e abrangente – como base para a condenação.
+
+II.2.7.3. Reparação pelos Danos Morais Coletivos
+
+Também é efeito do dano ambiental a agressão injustificada à coletividade, baseada na vontade de auferir lucro explorando terra pública, de modo a transgredir o direito fundamental à sadia qualidade de vida.
+
+No tocante ao dano moral difuso, no caso dos autos, o valor indenizatório deve reparar a significativa perda de nutrientes e do próprio solo como reflexos do dano ambiental, os reflexos na população local, a perda de capital natural, entre outros efeitos deletérios da degradação ambiental promovida pelos réus.
+
+Desse modo, o valor da indenização por danos morais coletivos deve ser fixado com base na gravidade do dano, no grau de culpa do ofensor e no porte socioeconômico do causador do dano, de modo a ser suficiente para reprovar a conduta ilícita. Nos termos da jurisprudência do STJ: “1. Os danos morais coletivos são presumidos. É inviável a exigência de elementos materiais específicos e pontuais para sua configuração. 2. A configuração dessa espécie de dano depende da verificação de aspectos objetivos da causa. Trata-se de operação lógica em que os fatos conhecidos permitem ao julgador concluir pela ocorrência de fatos desconhecidos (STJ - REsp: 1940030 SP 2021/0038297-6, Data de Julgamento: 16/08/2022, T2 - SEGUNDA TURMA, Data de Publicação: DJe 06/09/2022).
+
+É intolerável, pois, à sociedade, a conduta de quem age como se fosse dono absoluto dos recursos naturais, ante os efeitos nefastos à saúde e ao bem-estar humano, decorrentes do dano ambiental em exame.
+
+A mera exploração de bem público, mediante a extração mineral sem autorização do órgão
+
+ambiental competente, é suficiente para causar abalo negativo à moral da coletividade, configurando-se dano moral coletivo.
+
+Desta forma, considerando as particularidades do caso em comento, em especial a extensão e as consequências do dano, e o entendimento firmado pela DÉCIMA-SEGUNDA TURMA DO TRF1, fixo a indenização por danos morais coletivos a serem pagos pelo réu no patamar de 5% do valor da condenação dos danos materiais (AC 00121804220084013900 DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN PJe 05/07/2024).
+
+II.2.7.4. Decretação da Indisponibilidade de Bens e Valores
+
+A imposição da indisponibilidade de bens ao infrator ambiental objetiva possibilitar a reparação do dano causado. Assim, insta salientar que em razão do princípio da precaução, quando envolve a incolumidade do meio ambiente e havendo risco de danos irreversíveis à fauna e a flora, é cogente que se proteja o direito coletivo no intuito da reparação do dano ambiental.
+
+Trata-se de medida cautelar voltada a resguardar interesse coletivo e dar efetividade à recuperação do meio ambiente degradado, decorrente de grave e reprovável conduta lesiva. Com efeito, decisão da DÉCIMA-SEGUNDA TURMA DO TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO (AC 1029316- 70.2023.4.01.0000, PJe 23/04/2024) acompanhou jurisprudência do STJ, para dispensar, na hipótese (gravidade dos prejuízos causados), a demonstração de eventual dilapidação patrimonial pelo agente causador do dano:
+
+“(...) A indisponibilidade de bens é medida que se impõe para ressarcimento proporcional dos danos ambientais verificados, a partir do qual se pretende a recuperação do meio ambiente. Trata-se de medida de caráter cautelar, voltada à salvaguarda dos interesses de índole ambiental. Precedentes. 6. Há crucial distinção entre o propósito de fiscalização administrativa e a busca de tutela jurisdicional adequada para, no âmbito da responsabilidade civil, viabilizar a proteção, preservação e recuperação do meio ambiente. 7. No Superior Tribunal de Justiça há entendimento no sentido de que a indisponibilidade dos bens não se condiciona à comprovação de dilapidação de patrimônio. "A decretação de indisponibilidade de bens não se condiciona à comprovação de dilapidação efetiva ou iminente de patrimônio, porquanto tal medida consiste em 'tutela de evidência, uma vez que o periculum in mora não é oriundo da intenção do agente dilapidar seu patrimônio e, sim, da gravidade dos fatos e do montante do prejuízo causado ao erário, o que atinge toda a coletividade'" (STJ, REsp 1.319.515/ES, Rel. Min. Napoleão Nunes Maia Filho, Rel. p/ acórdão Min. Mauro Campbell Marques, DJe 21.9.2012).”
+
+Nesse contexto, deve ser decretada indisponibilidade dos bens dos requeridos até o limite necessário à reparação do dano, somados os valores do dano material e do dano coletivo. Finalmente, é importante ressaltar que a indisponibilidade dos bens dos réus não retira deles o direito de usufruí-los, apenas proíbe a alienação/transferência desses bens.
+
+III. DISPOSITIVO
+
+Diante do exposto, JULGO PROCEDENTE o pedido, na forma do art. 487, inciso I, do Código de Processo Civil, para condenar solidariamente os réus nos seguintes termos:
+
+i) Obrigação específica de não-fazer consistente em abster-se de realizar a extração mineral irregular, sob pena de multa no valor de R$ 5.000,00 em cada evento de descumprimento verificado, sem prejuízo da apreensão dos equipamentos utilizados;
+
+ii) Obrigação específica de fazer, consistente na recomposição e restauração ambiental (art. 2º, XIV, Lei nº 9.985/00) da área indicada na petição inicial (art. 2º, XIV, Lei nº 9.985/00), sob pena de multa diária de R$ 5.000,00 (cinco mil reais);
+
+iii) Referida obrigação será cumprida mediante a tomada das seguintes medidas:
+
+a) a elaboração e a apresentação de PRAD – Projeto de Recuperação de Área Degradada ao órgão ambiental competente, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano – para a recuperação ambiental, a fim de que o órgão ambiental competente e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá pena de multa diária de R$ 500,00 (quinhentos reais), em caso de descumprimento das obrigações acima enumeradas pelo requerido;
+
+c) o órgão ambiental competente terá o prazo de 60 (sessenta) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência; e
+
+d) a parte requerida deve comunicar, por escrito, ao MPF, em São Luís/MA, a submissão do projeto de recuperação da área desmatada ao órgão ambiental competente, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+iv) Na hipótese em que a parte requerida já não mais seja proprietária ou posseira da área degradada, condeno-a ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição ou restauração de área degradada equivalente à descrita na inicial, em local a ser indicado pelo órgão ambiental competente e/ou MPF, devendo ser cumprido nos mesmos prazos e forma indicadas no item ii), sendo admissível a recuperação ambiental alternativa dessa mesma área, caso a restauração seja impossível;
+
+v) Ao pagamento de indenização por danos materiais pelo ilícito ambiental, no importe de R$ 995.178,50 (novecentos e noventa e cinco mil cento e setenta e oito reais e cinquenta centavos, valor limitado ao pedido na inicial, a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública).
+
+Considero como a data do evento danoso (infração ambiental), para fins de atualização da indenização objeto da presente condenação, a data do primeiro registro oficial de constatação e autuação da lavra irregular, o que, nestes autos, é 23/11/2011 (Auto de Paralisação nº 29/2011).
+
+vi) Ao pagamento de danos morais coletivos, no valor de R$ 49.758,92 (quarenta e nove mil setecentos e cinquenta e oito reais e noventa e dois centavos), correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+vii) A perda ou suspensão da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público, comunicando-se a decisão a todas as autoridades com competência nestas áreas, para tanto expeça-se ofício ao BACEN;
+
+viii) A indisponibilidade de bens móveis e imóveis dos requeridos, em montante suficiente para garantir a recuperação inicial do dano ambiental, fixado inicialmente em R$ 1.044.937,42 (um milhão quarenta e quatro mil novecentos e trinta e sete reais e quarenta e dois centavos). Para efetivar a medida determino:
+
+a) a inclusão de indisponibilidade de bens dos réus por meio do sistema Central Nacional de Indisponibilidade de Bens – CNIB, nos termos do Provimento n. 39/2014-CNJ, autorizado pelo art. 837 do CPC;
+
+b) a realização de pesquisas de bens em nome dos requeridos no sistema INFOJUD;
+
+c) a restrição de alienação dos bens móveis por meio do sistema RENAJUD; e
+
+d) a indisponibilidade de valores depositados em conta corrente e poupança por meio do sistema SISBAJUD.
+
+Como efeito automático desta sentença, determino a averbação de tais determinações no CAR da área, devendo constar:
+
+1. número deste processo;
+
+2. valor dos danos ambientais devidos pela área;
+
+3. que a área está sob restrição de incentivos e benefícios fiscais pelo Poder Público;
+
+4. que a área está suspensa de participação em linhas de financiamento em estabelecimentos oficiais de crédito; e
+
+5. que essas medidas perduram até a comprovação do pagamento integral, recuperação do dano ambiental e integral regulamentação ambiental da área.
+
+Uma via desta decisão valerá como ofício ao órgão responsável pelo cumprimento da averbação da restrição do CAR.
+
+Como forma de garantir o cumprimento da tutela específica ou alternativa, assim como forma educacional de promoção aos deveres fundamentais ao meio ambiente, concedo a TUTELA ANTECIPADA DE OFÍCIO, com fundamento no art. 139, IV c/c art. 300 e art. 536, do CPC e art. 11, da Lei nº 7347/85, para DETERMINAR a imediata proibição de exploração mineral, bem como de plantação, comércio de produtos agrícolas, madeiras ou pastoris, inclusive bovinos, na respectiva área.
+
+Uma via desta decisão valerá como ofício à SEMA e ao órgão de controle agropecuário do Estado para o fim de dar cumprimento à tutela antecipada.
+
+Condeno os requeridos em custas processuais, nos termos do art. 82 do Código de Processo Civil. Deixo de condená-los em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ RESP
+
+201202166746/RESP 201101142055).
+
+Com o trânsito em julgado, cumpridas as determinações, arquive-se oportunamente.
+
+Publique-se. Intime-se. Sentença automaticamente registrada no e-CVD.
+
+Brasília/DF, data no rodapé.
+
+(assinado eletronicamente)
+
+FILIPE DE OLIVEIRA LINS
+
+Juiz Federal Substituto em Auxílio à 8ª Vara Federal Ambiental e Agrária da SJMA
+
+Assinado eletronicamente por: FILIPE DE OLIVEIRA LINS - 03/04/2025

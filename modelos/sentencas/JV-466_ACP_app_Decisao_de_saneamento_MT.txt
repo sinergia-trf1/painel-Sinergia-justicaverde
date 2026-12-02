@@ -1,0 +1,97 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-466
+Decisão · Ação civil pública · APP e reserva legal
+Processo: 1000048-62.2019.4.01.3604
+Juízo: Vara Federal Cível e Criminal da SSJ de Diamantino-MT (Diamantino/MT)
+Tipo: Decisão · Data: 02/04/2025
+Resultado: Decisão de saneamento
+Temas: APP e reserva legal; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira; Auto de infração, multa e embargo
+Pontos enfrentados: Cadastro Ambiental Rural (CAR)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000048-62.2019.4.01.3604
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ROBERTO PEREIRA e outros
+
+REPRESENTANTES POLO PASSIVO: ALEXANDRE MAGNO ZARPELLON - MT25838/O e DOUGLAS VICENTE DE FREITAS - MT26150/O
+
+DECISÃO
+
+Trata-se de Ação Civil Pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL em face de ROBERTO PEREIRA e INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA (INCRA), objetivando a reparação de dano ambiental consistente na destruição de 55,30 hectares de vegetação nativa do Bioma Amazônico, no Lote 318 do Projeto de Assentamento Tapurah/Itanhangá, conforme Auto de Infração nº 598950-D lavrado pelo IBAMA em 19/06/2013.
+
+O INCRA apresentou contestação (ID 253542476), alegando preliminarmente litispendência com a ACP nº 1000194-06.2019.4.01.3604, além de carência de interesse de agir pelo MPF em razão da existência de Termo de Compromisso firmado entre o INCRA e o MPF.
+
+O requerido ROBERTO PEREIRA, após contestação apresentada (ID 2015565684), suscitou questão de ordem em 29/04/2024 (ID 2124597026), requerendo o chamamento do feito à ordem para reconhecimento de: (i) litispendência; (ii) carência do interesse de agir; (iii) condição de pequeno produtor rural em atividade de subsistência; e (iv) consolidação da área.
+
+A autarquia manifestou-se por meio de petição intercorrente (ID 2141819826), apresentando Ofício nº 48587/2024 que declara a liberação das cláusulas resolutivas do Título de Domínio do requerido, além de informações técnicas sobre a inexistência de desmatamento entre 2008 e 2021.
+
+O MPF, em manifestação (ID 2141854722), defendeu a continuidade da ação, refutando a litispendência e esclarecendo tratar-se de continência, já reconhecida judicialmente com a reunião dos processos. Informou que o pedido formulado nesta ação difere da ACP nº 1000194- 06.2019.4.01.3604, pois nesta não consta pedido de indenização por dano material no valor de R$ 593.925,18, presente apenas na outra ação. Também ressaltou que o pedido de desembargo da área não é objeto desta demanda, devendo ser feito por meio autônomo perante o órgão ambiental competente.
+
+Passo a analisar as questões processuais suscitadas pelos requeridos:
+
+1. Da litispendência
+
+A preliminar de litispendência deve ser afastada. A controvérsia já foi objeto de pronunciamento PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Diamantino-MT
+
+Vara Federal Cível e Criminal da SSJ de Diamantino-MT
+
+judicial nos autos da ACP nº 1000194-06.2019.4.01.3604, em que se reconheceu a existência de continência entre as ações, determinando-se o apensamento desta ACP àquela, por força do art. 55 do Código de Processo Civil. As ações tratam do mesmo fato gerador (desmatamento do Lote 318) e envolvem os mesmos réus, mas possuem pedidos distintos, de modo que não há identidade plena entre os elementos das demandas que caracterize litispendência nos termos do art. 337, §1º, do CPC. O argumento, portanto, está superado e não comporta nova apreciação.
+
+Assim, rejeito a preliminar de litispendência.
+
+2. Da carência do interesse de agir
+
+Os requeridos alegam a existência de TAC firmado entre MPF e INCRA que transferiria à autarquia a responsabilidade pela recuperação ambiental da área, além de adesão ao Programa de Regularização Ambiental (PRA) e regular inscrição no Cadastro Ambiental Rural (CAR).
+
+Conforme esclarecido pelo MPF em suas manifestações (ID 1661392991 e ID 2141854722), o TAC mencionado foi firmado em 2013 e expirou em 2020, sem prorrogação e com descumprimento pela autarquia. A mera existência de um TAC expirado não afasta o interesse processual na propositura de ação judicial visando o cumprimento das obrigações ambientais legais.
+
+Ademais, a simples adesão ao CAR e ao PRA não exime automaticamente o responsável pelo dano ambiental das obrigações de reparação. Tais instrumentos configuram-se como etapas do processo de regularização, não impedindo a persecução judicial das responsabilidades ambientais.
+
+O interesse de agir permanece evidente, uma vez que o dano ambiental apontado pelo Auto de Infração do IBAMA ainda carece de efetiva reparação, sendo necessária e útil a intervenção judicial para este fim.
+
+Rejeito, portanto, a preliminar de carência de interesse de agir.
+
+3. Da atividade de subsistência (art. 16 do Decreto 6.514/2008)
+
+O requerido Roberto sustenta sua condição de pequeno produtor rural em atividade de subsistência, com área inferior ao módulo fiscal local (95,33 ha contra 100 ha do módulo fiscal), apresentando documentos como DAP, Título de Domínio, CAF e inscrição no CadÚnico.
+
+Esta alegação, embora relevante para eventual discussão sobre a aplicabilidade de sanções administrativas de embargo, não constitui matéria prejudicial ao mérito da presente ação civil pública, que versa sobre responsabilidade civil por dano ambiental já constatado.
+
+A caracterização como atividade de subsistência poderá ser considerada na análise do mérito quanto às formas de reparação, mas não obsta o prosseguimento da ação civil pública ambiental.
+
+4. Da consolidação da área (art. 3º, IV, da Lei 12.651/2012)
+
+O requerido argumenta que a área foi ocupada antes de 22/07/2008 e configura área rural consolidada, estando sujeita ao regime especial previsto no Código Florestal.
+
+A discussão sobre a consolidação da área e a aplicação do regime diferenciado previsto na Lei 12.651/2012 constitui matéria de mérito que deverá ser analisada após a regular instrução processual, não se tratando de questão prejudicial ao prosseguimento do feito.
+
+As informações trazidas pelo INCRA, quanto à liberação das cláusulas resolutivas do Título de
+
+Domínio e à análise técnica sobre a inexistência de desmatamento entre 2008 e 2021, serão devidamente consideradas na fase própria de instrução e julgamento.
+
+Conclusão
+
+Ante o exposto, REJEITO as preliminares e questões de ordem suscitadas pelos requeridos, determinando o regular prosseguimento do feito em sua fase instrutória.
+
+Considerando o reconhecimento da continência entre esta ação e o processo nº 1000194- 06.2019.4.01.3604, bem como o apensamento já formalizado (ID 284903904), determino que ambos os feitos sejam julgados conjuntamente, nos termos do art. 57 do CPC - DEVENDO OS FEITOS OBSERVAREM TRÂMITE EM CONJUNTO (ACP nº 1000194-06.2019.4.01.3604).
+
+Intimem-se as partes para, no prazo comum de 15 (quinze) dias, especificarem as provas que pretendem produzir, justificando a pertinência e a finalidade, sob pena de preclusão.
+
+Após, voltem conclusos para saneamento do processo ou julgamento conforme o estado do processo, nos termos dos arts. 354 a 357 do CPC.
+
+Publique-se. Intimem-se. Cumpra-se.
+
+Diamantino–MT, data e assinatura eletrônicas.
+
+Juiz Federal
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 02/04/2025

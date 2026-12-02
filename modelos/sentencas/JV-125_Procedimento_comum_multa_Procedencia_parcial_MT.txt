@@ -1,0 +1,474 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-125
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1000489-06.2020.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Prescrição; Embargo da área; Inversão do ônus da prova; Tutela de urgência na sentença; Recuperação da área e PRAD; Obrigação propter rem; Cadastro Ambiental Rural (CAR); Nulidade do auto de infração
+Municípios citados: Querência
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT SENTENÇA TIPO "A"
+
+PROCESSO: 1000489-06.2020.4.01.3605
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MARCOS RODRIGUES DA CUNHA e outros REPRESENTANTES POLO ATIVO: PATRICIA SANTANA VIEIRA - G038121
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+l. RELATÓRIO
+
+Marcos Rodrigues da Cunha e Quintiliano Rodrigues da Cunha Júnior ajuizaram ação ordinária em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA. Alegam, em síntese, que foram lavrados autos de infração ambientais pelo réu em razão de suposto desmatamento sem licença e descumprimento de termo de embargo em área rural da Fazenda Tucumã, localizada no município de Querência/MT. A propriedade possui 4.000 hectares e está situada na zona de transição entre os biomas Cerrado e Amazônia Legal. Segundo relatório do IBAMA, a área desmatada corresponde a 427 hectares, conforme análise geoespacial. Os autores sustentam que se trata de área rural consolidada anteriormente ao ano de 2008, amparada por autorizações estaduais expedidas pela SEMA/MT, inclusive para a realização de queima controlada.
+
+No mérito, requerem o acolhimento dos seguintes pedidos: 1.
+
+Determinar o imediato DESEMBARGO da área de 427 hectares, constante do Termo de Embargo no 612721-C, ordenando a sua exclusão dos registros de áreas embargadas; 2. Determinar a imediata retirada dos nomes de MARCOS RODRIGUES DA CUNHA e QUINTILIANO RODRIGUES DA CUNHA JÚNIOR do CADIN — Cadastro Informativo de Créditos não Quitados do Setor Público Federal; 3. Declarar a prescrição intercorrente do Processo Administrativo IBAMA no 02567.000.008/2004-28 e, consequentemente, invalidar todos os atos subsequentes, tornando sem efeito o Termo de Embargo no 612721-C e os Autos de Infração 9134240-E (Marcos) e 9134238-E (Quintiliano), emitindo ordem judicial de desembargo da área; 4. Declarar a prescrição da pretensão executória da multa de R$ 85.400,00, oriunda do Auto de Infração no 407248-D, e apurada no
+
+Processo Administrativo IBAMA no 02567.000.008/2004-28, impedindo que a Administração Pública promova qualquer ato de execução; 5. Reconhecer a ocorrência de BIS IN IDEM, duplicidade de autuação por órgãos ambientais diferentes, Federal (IBAMA) e Estadual (FEMA), sobre o mesmo fato e mesma área, declarando que o pagamento da multa imposta pelo Estado substituiu a multa imposta pelo IBAMA , na forma do artigo 76 da Lei no 9.605/1998, bem como declarar a nulidade do Auto de Infração no 407248-D e dos atos subsequentes, tornando sem efeito o Termo de Embargo no 612721-C e os Autos de Infração 9134240-E (Marcos) e 9134238-E (Quintiliano), emitindo ordem judicial de desembargo da área; 6. Declarar a nulidade do Auto de Infração no 407248-D e dos atos dele decorrentes: Termo de Embargo no 612721-C e Autos de Infração 9134240-E (Marcos) e 9134238-E (Quintiliano), por ausência de indicação de coordenadas geográficas e de polígonos do perímetro da área autuada e embargada, ausência de vistoria in loco para constatar o suposto descumprimento de embargo, e ausência de prova do descumprimento do embargo, emitindo ordem judicial de desembargo da área; 7. Declarar a nulidade dos Autos de Infração 9134240-E (Marcos) e 9134238-E (Quintiliano), em razão da não observância da base de medida pertinente ao objeto jurídico lesado (hectares); 8. Declarar a nulidade do Termo de Embargo no 612721-C e dos Autos de Infração 9134240-E (Marcos) e 9134238-E (Quintiliano), em razão de terem sido lavrados após o transcurso da prescrição intercorrente, emitindo ordem judicial de desembargo da área; 9. Declarar a nulidade da lavratura e manutenção do Termo de Embargo no 612721-C, uma vez que ocorreu após a vigência do Novo Código Florestal, que instituiu as áreas rurais consolidadas, levando em consideração que os autores aderiram ao PRA — Programa de Regularização Ambiental, emitindo ordem judicial de desembargo da área; 10. Declarar a nulidade do Auto de Infração no 9134240-E, lavrado em desfavor de MARCOS, por não ter sido ele intimado do embargo da área, e por não ter sido garantido a ele o contraditório e a ampla defesa; 11. Declarar a nulidade das multas impostas nos Autos de Infração 407248-D, 9134240-E (Marcos) e 9134238-E (Quintiliano), por ausência de indicação dos motivos e critérios para a sua aplicação além do mínimo legal; 12. Na remota hipótese de não acolhimento dos pedidos anteriores, que seja reduzido para o mínimo legal as multas impostas nos Autos de Infração 407248-D, 9134240-E (Marcos) e 9134238-E (Quintiliano), convertendo-as em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente (art. 72, SC, Lei n. 9.605/98).
+
+Em 27/03/2020 (id 203985358), foi postergada a análise da medida de urgência. Posteriormente, em 21/06/2021, nova decisão suspendeu a exigibilidade da multa relativa ao Auto de Infração no 407248-D, manteve a eficácia do Termo de Embargo no 612721-C, inverteu o ônus da prova com base no princípio da precaução e indeferiu o pedido de tutela formulado na reconvenção apresentada pelo réu.
+
+O IBAMA apresentou contestação e reconvenção (id 242669405), na qual sustenta a validade dos autos de infração e do termo de embargo, mencionando, ainda, que os autos por descumprimento (n. 9134240-E e 9134238- E) foram lavrados com base na análise geoespacial atualizada. Na reconvenção, requereu a recomposição ambiental da área degradada, com fundamento na Nota Técnica no 40/2019. Alegou, em síntese: (a) litispendência parcial em relação ao
+
+Mandado de Segurança n.0 0001703-93.2013.4.01.3605 quanto ao pleito de cancelamento do Termo de Embargos n.0 612721 -C; (b) comprovação de autoria e materialidade da infração ambiental e impossibilidade da conversão da multa; (c) o processo administrativo obedeceu fielmente ao trâmite previsto na legislação aplicável, não havendo fundamento fático ou jurídico que lhe retire a plena validade. Requereu a antecipação dos efeitos da tutela, consistente em: (i) suspensão ou perda de incentivos ou benefícios fiscais; (ii) suspensão de acessos a linhas de créditos concedidas com recursos públicos, por instituições oficiais de crédito; (iii) decretar a indisponibilidade de bens móveis e imóveis da reconvinda, no valor de R$ 6.477.662,59. Ao final, que seja julgado procedente o pedido para, confirmando a liminar, condenar o Requerido em obrigação de fazer consistente em recuperar uma área de 427 hectares, com base em plano de recuperação de área degradada (PRAD) elaborado por técnico habilitado, com a devida ART (Anotação de Responsabilidade Técnica), a ser submetido ao IBAMA, preferencialmente em área de mesmo bioma localizada em Terra Indígena, Unidade de Conservação ou Projeto de Assentamento de Reforma Agrária a ser indicada pelo IBAMA. Juntou documentos.
+
+A parte autora apresentou réplica e contestação à reconvenção (id 300373390). Os autores impugnaram a reconvenção, alegando ausência de pressupostos processuais e impugnação ao valor da causa. Reiteraram, ainda, o pedido de análise da liminar anteriormente indeferida e requereram a produção de prova pericial, caso os mapas apresentados pelo IBAMA e pela SEMA/MT não fossem suficientes para o esclarecimento dos fatos.
+
+O pedido de tutela provisória de urgência foi parcialmente deferido (id 251335496) para: a) determinar a suspensão dos efeitos do Auto de Infração no 407248-D, quanto à exigibilidade da multa aplicada e a consequente baixa, no prazo de 05 (cinco) dias, de qualquer restrição de crédito em nome da parte autora decorrente da referida multa (CADIN, SERASA, Protesto Extrajudicial, etc); b) indeferir a tutela de urgência requerida pelo IBAMA na reconvenção; e c) deferir a inversão do ônus probatório na reconvenção para que o requerido/reconvindo empregue os meios que julgar necessários para provar a inocorrência de dano ao meio ambiente, ou a sua recuperação.
+
+A parte autora opôs embargos de declaração (id 607920378).
+
+O IBAMA apresentou réplica à contestação à reconvenção (id 619258854). Noticiou a interposição de agravo de instrumento (id 674447000). Em 14/06/2022, decisão integrativa (id 1145394758) rejeitou os embargos de declaração e a preliminar de ausência das condições da ação referente à reconvenção, bem como a impugnação do valor da causa referente à reconvenção.
+
+Os autores noticiaram a interposição de agravo de instrumento registrado sob o no 1023720-42.2022.4.01 .OOOO (id 1198954279).
+
+Decisão proferida pelo TRF-1a Região deferiu parcialmente o pedido de antecipação da tutela recursal formulado no Al 1023720-42.2022.4.01.0000.
+
+Em 16/01/2023 (id 1462068846), o TRFI proferiu decisão em sede de agravo de instrumento interposto pelos autores (Al 1023720-42.2022.4.01.0000), deferindo parcialmente a tutela recursal para suspender o embargo e determinar a exclusão dos seus nomes do CADIN. Manteve-se, entretanto, a inversão do ônus da prova e rejeitaram-se as demais alegações deduzidas no recurso. O MPF apresentou parecer como custos legis (id 1575269864), e opinou pela parcial procedência da inicial, apenas para declarar a inexigibilidade da multa e a baixa das restrições de crédito dela decorrentes, e pela procedência da reconvenção a fim de condenar os autores reconvindos em obrigação de fazer para que promovam a recuperação da área degradada.
+
+Negado provimento ao agravo de instrumento interposto pelo IBAMA, com fundamento no reconhecimento da prescrição do procedimento administrativo e na inexistência de elementos que evidenciem o perigo de dano ou o risco ao resultado útil do processo para justificar a determinação de bloqueio de bens do reconvindo (id 2125770362).
+
+E o relatório.
+
+II. FUNDAMENTAÇÃO
+
+1. Ação principal
+
+O cerne da demanda principal trata da regularidade do Processo Administrativo IBAMA no 02567.000.008/2004-28, que homologou a aplicação dos Autos de Infração 9134240-E e 9134238-E e Termo de Embargo no 612721-C, em razão de terem sido lavrados após o transcurso da prescrição intercorrente e por não ter respeitado o devido processo legal devido. Busca-se, ainda, seja reconhecida a prescrição da pretensão executória em relação a multa de R$ 85.400,00, apurada nos autos do mencionado processo administrativo A decisão liminar (id 251335496) reconheceu o decurso do prazo prescricional da pretensão executória e rejeitou a inicial com relação às teses do bis in idem e das coordenadas indicadas no termo de embargo, concluindo-se pela não ocorrência da prescrição intercorrente, nos seguintes termos: 1. Litispendência com o Mandado de Segurança n.0 1703-93.2013.4.01.3605. Termo de Embargo n.0 612721-C.
+
+Conforme se depreende da sentença proferida nos autos do Mandado de n.0
+
+Segurança
+
+1703-93.2013.4.01.3605
+
+(id
+
+200510349
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/documento/down10ad/TRF1/1g/1604906/200510349)-pág. 75/83),
+
+Quintiliano Rodrigues da Cunha Júnior impetrou ação mandamental em face do Gerente Executivo do IBAMA em Barra do Garças-MT, visando a extinguir os efeitos da medida de interdição/embargo do imóvel (Fazenda Tucumã) aplicado pela prática de ilícito ambiental.
+
+Na referida sentença, ficou assentada, quanto à alegação do bis in idem, em razão da autuação pela SEMA/MT, a ausência de prova inconteste nos autos de que a multa aplicada pelo órgão ambiental estadual teria se dado na mesma área
+
+embargada pelo IBAMA, acrescentando ainda que a autuação da SEMA/MT se deu em data posterior à do IBAMA.
+
+Desta feita, a segurança foi concedida para determinar que o IBAMA proferisse decisão administrativa do pedido de desembargo, no processo administrativo n.0 02567.000008/2004-28, no prazo de 30 (trinta) dias, sob pena de multa diária, sem prejuízo de ser novamente analisada a pertinência do levantamento do embargo, bem como para que se provesse a especificação do exato local da área embargada junto aos dados do impetrante publicados na internet, em lista oficial de áreas embargadas.
+
+Desta forma, registro que a presente demanda repete os termos do processo n.0 0001703-93.2013.4.01.3605 (https://pjelg.trfl.jus.br/pje/seam/resource/rest/pje-legacy/documento/down/oad/251335496#) quanto às teses do bis in idem e às coordenadas indicadas no termo de embargo, razão pela qual rejeito a inicial com relação às referidas teses.
+
+2. Tutela de Urgência. Suspensão do Termo de Embargo.
+
+No que respeita ao termo de embargo, tenho que a prescrição do processo administrativo não tem o condão de, isoladamente, gerar a suspensão do termo de embargo. Isso porque o embargo tem natureza autônoma em relação à multa, na medida em que sua função principal é permitir a regeneração do dano ambiental causado, cuja obrigação de reparação é propter rem, inclusive.
+
+Anota-se que a finalidade do embargo cautelar é impedir a continuidade do dano ambiental, propiciando a regeneração do meio ambiente e viabilizando a recuperação da área degradada. Vale lembrar que a defesa do meio ambiente — por meio de medidas preventivas, especialmente é um dos princípios
+
+constitucionais da ordem econômica, nos termos dos arts. 170 e 225 da Constituição Federal, prestando-se o instituto do embargo a materializar tal princípio.
+
+Com base nessas considerações, é de se ver que o embargo de área rural, como medida cautelar administrativa ambiental, deve perdurar até que o administrado desfaça a situação que lhe deu causa, seja, por exemplo, recuperando a área indevidamente desmatada ou apresentando licença ambiental válida que autorize o exercício da atividade.
+
+Dos documentos juntados aos autos, tenho que tanto o CAR quanto o Termo de Compromisso celebrado entre o autor e o órgão ambiental estadual não são hábeis a suspender os efeitos do Termo de Embargo Ambiental lavrado pelo IBAMA. Conforme apreciado pela autarquia ambiental na Decisão 1a Instância 87/2019-UT/JUÍNA-MT/SUPES-MT (id 248744848
+
+Homologatória
+
+n.0
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/documento/down10ad/TRF1/1g/1604906/248744848) - pág. 5/10), o CAR e a Autorização Provisória de Funcionamento omitiram extensão substancial de RLs efetivamente existentes na propriedade, subtraindo do proprietário dever de preservação ex-lege, portanto estão irregulares.
+
+Já, com relação ao Termo de Compromisso n.0 9385/2020 (id 200510362 (https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/documento/download/TRF1/1g/1604906/200510362)— pág. 30/32), não é possível verificar sobre que área da propriedade incidiu o TAC, sendo assim, não há como saber se o TAC abrange a mesma área objeto de litígio, não podendo o magistrado presumir tal situação em favor daquele que tem o ônus de demonstrar o fato constitutivo de seu direito.
+
+Com base nessas considerações, é de se ver que o embargo de área rural, como medida cautelar administrativa ambiental, deve perdurar até que o administrado desfaça a situação que lhe deu causa, seja, por exemplo, recuperando a área indevidamente desmatada ou apresentando licença ambiental válida que autorize o exercício da atividade.
+
+Por outro lado, a Autorização Provisória de Funcionamento de Atividade Rural (APF), bem como o Cadastro Ambiental Rural (CAR), em face do seu caráter autodeclaratório, não tem condão, por si só, de comprovar que a área embargada se trata de área consolidada, sendo autorizada a atividade desenvolvida pelo autor na região, de modo a afastar a presunção de veracidade da autuação do Ibama, mormente considerando que, no caso, a APF somente foi emitida depois da autuação do órgão ambiental.
+
+Desta forma, o embargo tem natureza autônoma em relação à multa, tendo em vista que sua principal função é permitir a regeneração do dano ambiental causado, cuja obrigação de reparação é propter rem.
+
+Por conseguinte, enquanto não houver a recuperação da área degradada, será legítima a conservação autônoma do embargo sobre a área.
+
+3. Prescrição Intercorrente. Pretensão Executória. Suspensão da Exigibilidade da Multa.
+
+Quanto à suspensão da cobrança, analiso o pleito de concessão da tutela de urgência.
+
+Ao apreciar, em sede de recursos repetitivos, o Recurso Especial 1.115.078/RS, o Superior Tribunal de Justiça esclareceu pontos relevantes sobre os prazos que a Fazenda tem para exercer o poder punitivo relacionado às ações de Polícia Administrativa (regra geral), daí se afirmar que, considerando o disposto no "caput" do artigo 10, no artigo 10-A (introduzido pela Lei 11.941/09), e no S 10 do artigo 10 da Lei 9.873/99 (resultado da conversão da MP 1.859-17/99), que há três prazos distintos a serem observados pelo poder público no que toca às penalidades relacionadas à atividade de Polícia Administrativa (ou Poder de Polícia): (i) prazo de cinco anos para apuração da infração e constituição do respectivo crédito (previsto no "caput" do art. 10), que em rigor tem natureza decadencial, e é contado da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado; (ii) prazo prescricional de cinco anos para a cobrança da penalidade pecuniária aplicada (previsto no artigo 10-A), contado da constituição definitiva do crédito, verificada com o término do processo administrativo de apuração da infração e constituição da dívida; (iii) três anos para a conclusão do procedimento administrativo já iniciado e paralisado (previsto S 10 do artigo 10), que tem natureza de prescrição intercorrente.
+
+O prazo (decadencial) para apuração da infração e constituição do crédito (pretensão punitiva), consoante estabelece o artigo 20 da Lei 9.873/99, interrompe-se: a) pela notificação ou citação do indiciado ou acusado, inclusive por meio de edital; b) por qualquer ato inequívoco, que importe apuração do fato; c) pela decisão condenatória recorrível; d) por qualquer ato inequívoco que importe em manifestação expressa de tentativa de solução conciliatória no âmbito interno da administração pública federal.
+
+O prazo prescricional (pretensão executória), de seu turno, interrompe-se, nos termos do artigo 20-A, da Lei 9.873/99: a) pelo despacho do juiz que ordenar a citação na execução fiscal; b) pelo protesto judicial; c) por qualquer ato judicial que constitua em mora o devedor; d) por qualquer ato inequívoco, ainda que
+
+extrajudicial, que implique o reconhecimento do débito pelo devedor; e) por qualquer ato inequívoco que importe manifestação expressa de tentativa conciliatória no âmbito interno da administração pública federal. Deve ser registrado ainda que a disciplina prevista na Lei 9.873/99 é aplicável somente às ações administrativas punitivas desenvolvidas no âmbito federal, não incidindo em relação"(a) às ações administrativas punitivas desenvolvidas por estados e municípios, pois o âmbito espacial da lei limita-se ao plano federal; (b) às ações administrativas que, apesar de potencialmente desfavoráveis aos interesses dos administrados, não possuem natureza punitiva, como as medidas administrativas revogatórias, as cautelares ou as reparatórias; e (c) por expressa disposição do art. 50, às ações punitivas disciplinares e às ações punitivas tributárias, sujeitas a prazos prescricionais próprios, a primeira com base na Lei 8.112/90 e a segunda com fundamento no Código Tributário Nacional." (RESP 1115078/RS, Rel. Ministro CASTRO MEIRA, PRIMEIRA SEÇÃO, julgado em 24/03/2010, DJe 06/04/2010).
+
+Por outro lado, relevante consignar igualmente que a Lei 9.873/99 dispôs sobre a questão de direito intertemporal, tendo o artigo 40 estabelecido que "Ressalvadas as hipóteses de interrupção previstas no art. 20, para as infrações ocorridas há mais de três anos, contados do dia 10 de julho de 1998, a prescrição operará em dois anos, a partir dessa data".
+
+Deve-se atentar, por fim, à regra específica constante do Decreto no 6.514/08, acerca do processo administrativo federal para apuração das infrações-e-sanções administrativas ao meio ambiente no que pertine aos prazos prescricionais, verbis:
+
+"Art. 21. Prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado.
+
+S 10 Considera-se iniciada a ação de apuração de infração ambiental pela administração com a lavratura do auto de infração.
+
+S 20 Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação.
+
+S 30 Quando o fato objeto da infração também constituir crime, a prescrição de que trata o caput reger-se-á pelo prazo previsto na lei penal. S 40 A prescrição da pretensão punitiva da administração não elide a obrigação de reparar o dano ambiental.
+
+Art. 22. Interrompe-se a prescrição:
+
+I - pelo recebimento do auto de infração ou pela cientificação do infrator por qualquer outro meio, inclusive por edital;
+
+II - por qualquer ato inequívoco da administração que importe apuração do fato; e
+
+III - pela decisão condenatória recorrível.
+
+Parágrafo único. Considera-se ato inequívoco da administração, para o efeito do que dispõe o inciso II, aqueles que impliquem instrução do processo. Art. 23. O disposto neste Capítulo não se aplica aos procedimentos relativos a Taxa de Controle e Fiscalização Ambiental de que trata o art. 17-B da Lei no 6.938, de 31 de agosto de 1981." (Destaquei)
+
+Conclui-se, portanto, que acerca dos prazos decadenciais e prescricionais aplicados às infrações ao meio ambiente no âmbito administrativo, que: (i) prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente (natureza decadencial); (ii) incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho;(iii) quando o fato objeto da infração também constituir crime, a prescrição do item "i" reger-se-á pelo prazo previsto na lei penal; (iv) prazo prescricional de cinco anos para a cobrança da penalidade pecuniária aplicada, contado da constituição definitiva do crédito, verificada com o término do processo administrativo de apuração da infração e constituição da dívida; (v) a prescrição da pretensão punitiva da administração não elide a obrigação de reparar o dano ambiental.
+
+Quanto à prescrição intercorrente, consoante nova orientação jurisprudencial do Tribunal Regional Federal da 1 a Região, a qual passo a adotar, quando o S 20 do art. 21 do Decreto n.0 6.514/2008 se refere a despacho, não se especifica que tipo de despacho é capaz de interromper a prescrição intercorrente, sendo certo que o legislador apontou que não cabe ao intérprete fazê-lo, inferindo-se que, qualquer despacho é capaz de interromper a prescdção intercorrente (MS 1022104- (https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje- 03.2020.4.01.0000
+
+legacy/documento/download/251335496#), Desembargadora Federal Ângela Catão, Trfl, PJe 07/10/2020 PAG; AC 1000043-20.2017.4.01.3601 (https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/documento/download/251335496#), Desembargador Federal Jirair Aram Meguerian, Tifl - Sexta Turma, PJe 18/03/2020 PAG.)
+
+Da análise dos autos, tenho como não caracterizada a ocorrência da prescrição intercorrente como afirmado pela parte autora no período de 26/12/2007 a 09/03/2012, nos autos do processo administrativo n.0 02567.000.008/2004-28, eis que ele não permaneceu paralisado conforme os seguintes atos proferidos: 1) 09/11/2008 -
+
+Despacho IBAMA N.0 924/2008-GAB/PRESI (id 200413442 (https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/document0/download/TRF1/1g/1604906/200413442) Despacho
+
+(id
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/documento/download/TRF1/1 g/1604906/200413442) 11/08/2010 -Despacho n.0
+
+1.004/10/EQT/SUPES/MT
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/document0/download/TRF1/1g/1604906/200413442) 16/08/2010 - Despacho 865/10 (id200413442 -
+
+025/2012/NUMAM/SEAMB/GEREXBG/MT
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-pág. 36); (id
+
+pág. 11);
+
+2)
+
+200413442
+
+pág. 15); 3)
+
+(id 200413442
+
+pág. 35); 4)
+
+5) Despacho n.0
+
+200413442
+
+legacy/document0/download/TRF1/1 g/1604906/200413442) - pág. 62/70). Desta forma, concluo pela não ocorrência da prescrição intercorrente no período aventado pela parte autora.
+
+No entanto, o prazo prescricional da pretensão executória teve início a partir da notificação do autor da decisão final do processo administrativo, em 25/03/2014, conforme
+
+Aviso
+
+Recebimento
+
+de
+
+id
+
+200510349
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-legacy/documento/download/TRF 1/1 g/ 1604906/200510349) -pág. 63,
+
+tendo
+
+ocorrido o trânsito em julgado do processo administrativo como certificado por meio do Despacho
+
+015286/2014/NUIP/SEDE/1BAMA
+
+(https://pje 1 g. trfl .jus. br/pje/seam/resource/rest/pje-id 200510349
+
+legacy/documento/download/TRF1/1g/1604906/200510349) -pág. 69. E, desde então, não houve o ajuizamento de ação pela Administração para promover a execução da multa por infração ambiental, tendo transcorrido, portanto, prazo superior a 05 (cinco) anos.
+
+4. Reconvenção. Tutela de Urgência.
+
+Os requisitos para o deferimento da tutela de urgência estão elencados no art. 300 do CPC/2015, que assim dispõe:
+
+"Art. 300. A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo.
+
+S 10Para a concessão da tutela de urgência, o juiz pode, conforme o caso, exigir caução real ou fidejussória idônea para ressarcir os danos que a outra parte possa vir a sofrer, podendo a caução ser dispensada se a parte economicamente hipossuficiente não puder oferecê-la.
+
+S 20A tutela de urgência pode ser concedida liminarmente ou após justificação prévia.
+
+S30A tutela de urgência de natureza antecipada não será concedida quando houver perigo de irreversibilidade dos efeitos da decisão. ' Da leitura do artigo referido, denota-se que dois são os requisitos que sempre devem estar presentes para a concessão da tutela de urgência: a) a probabilidade do direito pleiteado, isto é, uma plausibilidade lógica que surge da confrontação das alegações e das provas com os elementos disponíveis nos autos, do que decorre um provável reconhecimento do direito, obviamente baseada em uma cognição sumária; e b) o perigo de dano ou o risco ao resultado útil do processo caso não concedida, ou seja, quando houver uma situação de urgência em que se não se justifique aguardar o desenvolvimento natural do processo sob pena de ineficácia ou inutilidade do provimento final.
+
+In casu, não se vislumbra atendido, nessa quadra processual, os requisitos legais para concessão da tutela de urgência.
+
+Primeiramente, é importante ressaltar que a reconvenção em matéria ambiental proposta pelo IBAMA possui natureza de ação civil pública, uma vez que objetiva tutelar interesse difuso de proteção ao meio ambiente, atuando o Reconvinte na qualidade de legitimado extraordinário da coletividade.
+
+Desse viés, ressai que o sucesso da demanda dependerá da demonstração da responsabilidade civil do poluidor por danos ambientais. E essa responsabilidade é objetiva, dispensando a comprovação de dolo ou culpa do agente; solidária, podendo qualquer um dos poluidores ser demandado a recuperar totalmente o dano; e propter rem, possibilitando a cobrança ao atual proprietário de reparação de danos provocados pelos antigos donos.
+
+Por outro lado, a ação ordinária de anulação de ato administrativo traz pelo Autor/Reconvindo matéria de cunho eminentemente administrativo e, como tal, a responsabilidade administrativa por infração ambiental.
+
+Na reconvenção, o IBAMA pugnou pela concessão da tutela de urgência sob o fundamento da presença da probabilidade do direito, em razão da inequívoca degradação realizada pela parte reconvinda, e do risco ao resultado útil do processo, em permitir que a parte reconvinda continue a explorar a propriedade e perpetuar o grave dano ambiental.
+
+Pois bem. Após a conclusão do processo administrativo, entendo que a autarquia dispõe de mecanismos legais para impor sanção, inclusive com a possibilidade de coerção via processo de execução judicial das multas aplicadas.
+
+Com relação ao embargo judicial da área, tenho que a finalidade do embargo cautelar é impedir a continuidade do dano ambiental, propiciando a regeneração do meio ambiente e viabilizando a recuperação da área degradada. Vale lembrar que a defesa do meio ambiente — por meio de medidas preventivas, especialmente - é um dos princípios constitucionais da ordem econômica, nos termos dos arts. 170 e 225 da Constituição Federal, prestando-se o instituto do embargo a materializar tal princípio.
+
+Havendo embargo administrativo da área objeto da lide, desnecessário o embargo judicial, pois a administração pública tem o poder de autoexecutoridade do ato administrativo. Ressalte que o embargo administrativo não foi afastado por decisão precária ofertada por este Juízo, a descaracterizar, na espécie, qualquer utilidade na medida postulada, neste particular.
+
+No que concerne à suspensão de qualquer financiamento, linhas de crédito e incentivos fiscais, entendo que o reconvinte não possui interesse processual, haja vista que a Lei de Crimes Ambientais (Lei n.0 9.605/98), no capítulo em que trata das infrações administrativas, elenca uma série de penas, dentre elas as mencionadas, que podem ser aplicadas pela própria autoridade administrativa, mediante processo administrativo (art. 72, S 80, III e IV)
+
+O pedido de bloqueio de bens móveis e imóveis da parte autora não está acompanhado de provas de que o Reconvindo pretende se desfazer de seus bens para fugir de eventual obrigação ressarcitória, ou que tenham apontado indícios da insolvência do autor. Desta forma, sem a prova do periculumin mora, o pedido deve ser rejeitado.
+
+Esse o quadro, indefiro a antecipação dos efeitos da tutela da reconvenção. 5. Inversão do ônus probatório da reconvenção.
+
+Acerca do pedido para inverter o ônus da prova formulado na Reconvenção pelo IBAMA, verifico que, consoante entendimento pacífico do Superior Tribunal de Justiça, é cabível a inversão do ônus da prova em ação civil pública que verse sobre lesões ao meio ambiente, com base no princípio da precaução. Segundo a Corte "o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva" (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 10.12.2009, DJe 14.12.2009).
+
+No mesmo sentido, trago à colação julgados do Superior Tribunal de Justiça: "ADMINISTRATIVO. MEIO AMBIENTE. INVERSÃO DO ÔNUS DE PROVA.
+
+POSSIBILIDADE. INTERESSE PÚBLICO AMBIENTAL. DECISÃO
+
+MONOCRÁTICA EM SINTONIA COM O ENTENDIMENTO DESTA CORTE. 1
+
+- Ao deferir o pedido de inversão do ônus da prova, foi assim consignado pela decisão monocrática (fls. 18-19): "II - No que se refere ao pedido de inversão do ônus da prova, verificado o interesse público que recai sobre os direitos difusos ao meio ambiente equilibrado, que interfere diretamente na vida da população, acolho a cota ministerial para determinar a inversão do ônus da prova nos moldes em que prevê o art. 60, VIII do CDC. O Código de Proteção e Defesa do Consumidor não se restringiu à tutela dos interesse consumeiristas. O Título III desse importante diploma contém dispositivos de ordem processual que extrapolam o seu âmbito e se aplicam aos demais bens-interesses defensáveis via ação civil pública. [...] A aparência do direito defendido pelo Ministério Público recai sobre a parcial
+
+confissão dos requeridos e os laudos periciais apresentados. [...] Portanto, a aparência de veracidade das alegações ministeriais, reforçada pela previsão legal da Lei que trata da ACP em aplicar supletivamente outras legislações, dentre elas o CDC (art. 21 da Lei n. 7.347/85 c/c art. 60, VIII da Lei 8.078/90), inverto o ônus da prova." II - De início, cumpre destacar que o óbice sumular n. 7/STJ não se aplica à hipótese, pois a controvérsia foi dirimida diante dos invocados dispositivos de lei federal e sua interpretação, a considerar que a inversão do ônus da prova é perfeitamente cabível e admissível diante do interesse público ambiental debatido nos autos. Não se constata a necessidade de revolvimento probatório para deliberar sobre o tema. III - O entendimento preconizado pelo juízo monocrático a quo, encontra-se em perfeita sintonia com a jurisprudência do STJ. Neste sentido: Agint no AREsp 1100789/SP, Rel. Ministra ASSUSETE MAGALHÃES, SEGUNDA TURMA, julgado em 07/12/2017, DJe 15/12/2017; Agint no RESP 1322449/RJ, Rel. Ministro SÉRGIO KUKINA, PRIMEIRA TURMA, julgado em 22/08/2017, DJe 31/08/2017; Agint no AREsp 846.996/RO, Rel. Ministro RAUL ARAÚJO, QUARTA TURMA, julgado em 04/10/2016, DJe 19/10/2016. IV - Nesse mesmo sentido foi a manifestação ministerial (fls. 638-642). V - Agravo interno improvido. (AgRg no AREsp 1722404/MS, Rel. Ministro Francisco Falcão, Segunda Turma, julgado em 07/08/2018, DJe 15/08/2018)."
+
+Observa-se, portanto, que é pacífico o entendimento acerca do tema pelo Superior Tribunal de Justiça, cabendo, nestes autos, a inversão do ônus da prova a fim de que o réu/reconvindo demonstre que não causou o dano ao meio ambiente ou que este inexistiu.
+
+Desse modo, defiro o pedido de inversão do ônus da prova, para que o requerido empregue os meios que julgar necessários para provar a inocorrência de dano ao meio ambiente, ou a sua recuperação, ficando a parte autora/reconvinte advertida de que a inversão do ônus probatório não a desonera de produzir prova mínima dos fatos alegados.
+
+Firme nessas premissas, concluo por:
+
+a) deferir parcialmente a tutela de urgência e determinar a suspensão dos efeitos do Auto de Infração no 407248-D, quanto à exigibilidade da multa aplicada e a consequente baixa, no prazo de 05 (cinco) dias, de qualquer restrição de crédito em nome da parte autora decorrente da referida multa (CADIN, SERASA, Protesto Extrajudicial, etc);
+
+b) indeferir a tutela de urgência requerida pelo IBAMA na reconvenção; c) deferir a inversão do ônus probatório na reconvenção para que o requerido/reconvindo empregue os meios que julgar necessários para provar a inocorrência de dano ao meio ambiente, ou a sua recuperação;
+
+d) determinar a intimação do réu/reconvinte (IBAMA) para impugnar a contestação à reconvenção; assim como manifestar se há interesse na produção adicional de provas, justificando-as com clareza e objetividade em caso afirmativo. Prazo: 10 (dez) dias.
+
+e) determinar a intimação da autora/reconvinda para manifestar se há interesse na produção adicional de provas, justificando-as com clareza e objetividade em caso afirmativo. Prazo: 10 (dez) dias.
+
+f) a intimação do MPF para que manifeste o interesse em ingressar no polo ativo da reconvenção, tendo em vista tratar-se de ação civil pública.
+
+Referida decisão foi ajustada em sede recursal, por meio de agravo de instrumento interposto pela parte autora, nos seguintes termos: Tenho que o pedido de tutela de urgência merece ser deferido, em parte, limitada à possibilidade de suspensão do termo de embargo da área.
+
+Ao que se observa, a decisão agravada reconheceu a prescrição da pretensão punitiva, mas entendeu que a prescrição do processo administrativo não tem o condão de, isoladamente, gerar a suspensão do termo de embargo, à consideração de que o embargo tem natureza autônoma em relação à multa, na medida em que sua função principal é permitir a regeneração do dano ambiental causado, cuja obrigação de reparação é propter rem, inclusive.
+
+Com a devida venia, penso que esse entendimento não se sustenta, visto que a prescrição ocorrida é da infração como um todo, e não apenas da multa. Assim, não encontro justificativa plausível para desconstituir o auto de infração, em razão da prescrição, e manter o termo de embargo.
+
+Com relação aos demais temas, entretanto não assiste razão aos agravantes. No que concerne à possibilidade de inversão do ônus da prova em questões ambientais, atribuindo-se esse ônus ao empreendedor, tal compreensão encontra amplo amparo na jurisprudência.
+
+Nesse sentido, confira-se:
+
+CONSTITUCIONAL, ADMINISTRATIVO E PROCESSUAL CIVIL. AÇÃO
+
+CIVIL PÚBLICA. TRÁFEGO DE VEÍCULO EM RODOVIA FEDERAL COM
+
+EXCESSO DE PESO. TUTELA INIBITÓRIA. PROTEÇÃO DO PATRIMÔNIO
+
+PÚBLICO E DE INTERESSES DIFUSOS E COLETIVOS DOS USUÁRIOS
+
+DE RODOVIAS. INDEPENDÊNCIA ENTRE AS INSTÂNCIAS
+
+ADMINISTRATIVA E JUDICIAL. PRINCÍPIO DA INAFASTABILIDADE DA
+
+JURISDIÇÃO (CF, ARE 50, XXXV). INDENIZAÇÃO, A TÍTULO DE DANO
+
+MATERIAL E MORAL. CABIMENTO. PREJUDICIAL DE COISA JULGADA
+
+REJEITADA. (...)
+
+III - O colendo Superior Tribunal de Justiça decidiu que, "Em ação ambiental, impõe-se a inversão do ônus da prova, cabendo ao empreendedor, (...), responder pelo potencial perigo que causa ao meio ambiente, em respeito ao princípio da precaução. " (RESP 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013). (...).
+
+(AC 0032021-29.2012.4.01.3400/DF - Relator Desembargador Federal Souza Prudente - 5a Turma - e-DJFI de 17.04.2015, p. 250)
+
+PROCESSUAL CIVIL. AMBIENTAL. CUSTEIO DE PERÍCIA PARA AVALIAR
+
+SE HOUVE INVASÃO DE ÁREA DE PRESERVAÇÃO PERMANENTE.
+
+PRINCÍPIO DA PRECAUÇÃO. INVERSÃO DO ÔNUS DA PROVA.
+
+POSSIBILIDADE. REEXAME DO CONTEXTO FÁTICO-PROBATÓRIO.
+
+INCIDÊNCIA DA SÚMULA 7/STJ. RECURSO QUE NÃO ABRANGE TODOS
+
+OS FUNDAMENTOS DO ACÓRDÃO VERGASTADO. SÚMULA 538/STF.
+
+MULTA PROCESSUAL. INTERPOSIÇÃO DE AGRAVO INTERNO CONTRA
+
+DECISÃO MONOCRÁTICA. NECESSIDADE DE JULGAMENTO
+
+COLEGIADO PARA ESGOTAMENTO DA INSTÂNCIA. IMPOSIÇÃO DE
+
+SANÇÃO PROCESSUAL AFASTADA.
+
+MULTA INADEQUADA.
+
+PRECEDENTES DO STJ.
+
+1. Na hipótese dos autos, o Juízo originário consignou que a inversão do ônus da prova decorreu da aplicação do princípio da precaução,
+
+como noticiado pelo próprio recorrente à fl. 579/STJ.
+
+Nesse sentido, a decisão está em consonância com a orientação desta Corte Superior de que o princípio da precaução pressupõe a inversão do ônus probatório. (AgRg no AREsp 183.202/SP, Rel. Ministro Ricardo Villas Bôas Cueva, Terceira Turma, julgado em 10/11/2015, DJe 13/11/2015).
+
+2. O Tribunal de origem acrescentou que o ônus da prova recaiu sobre a parte recorrente, em razão de ter sido ela quem requerera a produção da prova pericial (fl. 563/e-STJ).
+
+6. Agravo Interno parcialmente provido apenas para afastar a multa processual.
+
+(Aglnt no AREsp 779.250/SP - Relator Ministro Herman Bejamin - Segunda Turma - DJe de 19.12.2016)
+
+AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL. AGRAVO DE
+
+INSTRUMENTO. CONSTRUÇÃO DE HIDRELÉTRICA. RIO MADEIRA.
+
+PESCADORES. INEXISTÊNCIA DE VIOLAÇÃO AO ARE 535 DO CPC/73.
+
+ALEGAÇÃO DE CONEXÃO E ILEGITIMIDADE ATIVA QUE DEMANDA
+
+REEXAME DE MATÉRIA FÁTICO-PROBATÓRIA. IMPOSSIBILIDADE.
+
+SÚMULA 7/STJ. INVERSÃO DO ÔNUS DA PROVA EM AÇÃO POR
+
+INDENIZAÇÃO POR DANO AMBIENTAL. LITIGÂNCIA DE MÁ-FÉ NÃO
+
+COMPROVADA. AGRAVO IMPROVIDO.
+
+3. A inversão do ônus da prova no que se refere ao dano ambiental está de acordo com a jurisprudência desta Corte, que já se manifestou no sentido de que, "tratando-se de ação indenizatória por dano ambiental, a responsabilidade pelos danos causados é objetiva, pois fundada na teoria do risco integral. Assim, cabível a inversão do ônus da prova" (AgRg no AREsp 533.786/RJ, Rel. Ministro ANTONIO CARLOS FERREIRA, Quarta Turma, julgado em 22/9/2015, DJe de 29/9/2015). 4. Para que haja condenação por litigância de má-fé, é necessária a comprovação do dolo da parte. No caso, a Corte estadual expressamente consignou que tal requisito não foi comprovado, de modo que, para alterar essa conclusão, seria necessário o reexame do conjunto fático-probatório. Incidência da Súmula 7/STJ.
+
+5. Agravo interno a que se nega provimento.
+
+(Aglnt no AREsp 846.996/RO - Relator Ministro Raul Araújo - Quarta Turma - DJe de 19.10.2016)
+
+Assim, não vislumbro, neste exame preliminar da controvérsia, ilegalidade na decisão agravada que, com base na jurisprudência e nos princípios ambientais aplicáveis à espécie, determinou a inversão do ônus da prova, transferindo para o empreendedor, em razão da responsabilidade objetiva pelo dano ambiental, o ônus de demonstrar que o seu empreendimento não causa dano específico. Da mesma forma, não diviso elementos que justifiquem a reforma da decisão no ponto que indeferiu a impugnação ao valor da causa, uma vez que o montante atribuído pelo Ibama corresponde ao benefício econômico pretendido, diante da alegação do dano ambiental praticado.
+
+Por fim, no que concerne às preliminares de falta de interesse de agir e de litispendência, as questões foram bem apreciadas pelo juízo a quo, não tendo os agravantes, nas razões do agravo de instrumento, argumentos suficientes a infirmar suas conclusões.
+
+Ante o exposto, exclusivamente quanto à suspensão do termo de embargo e à retirada do nome dos agravantes dos cadastros restritivos, tenho por demonstrados os requisitos autorizadores, razão por que defiro parcialmente o pedido de
+
+antecipação da tutela recursal.
+
+Diante do contexto, conclui-se que a prescrição atinge apenas a pretensão executória da multa, considerando que a prescrição ambiental abarca a responsabilização administrativa. Por outro lado, não há prescrição quanto ao dever de reparar o dano em si, que é imprescritível, conforme definido pelo STF em sede de repercussão geral:
+
+É imprescritível a pretensão de reparação civil de dano ambiental. STF. Plenário. RE 654833, Rel. Alexandre de Moraes, julgado em 20/04/2020 (Repercussão Geral — Tema 999) (Info 983).
+
+Por conseguinte, a pretensão de cobrança da multa administrativa decorrente do ilícito ambiental não conduz à anulação de todo o processo administrativo e, por consequência, do embargo imposto. Tal instrumento corresponde a medida cautelar administrativa destinada a permitir a regeneração do dano ambiental causado, sendo a obrigação de reparação imprescritível e propter rem. Nessa linha há julgados do TRFI que descartam a acessoriedade do Termo de Embargo e reconhecem a imprescritibilidade do dever de reconstituir o meio ambiente:
+
+ADMINISTRATIVO E AMBIENTAL. AGRAVO DE INSTRUMENTO. AUTO DE
+
+INFRAÇÃO. TERMO DE EMBARGO. IMPRESCRITIBILIDADE DO TERMO DE
+
+EMBARGO. RECURSO DESPROVIDO. 1. O termo de embargo é uma medida de cautela, inerente ao exercício do poder de polícia administrativo. Assim, defeitos formais ou a demora para a conclusão do processo administrativo não afastam a constatação, por parte da autoridade ambiental, da ocorrência de dano ao meio ambiente, cuja obrigação de recomposição é imprescritível. 2. No caso dos autos, a pretensão punitiva relativa ao auto de infração foi fulminada pela prescrição intercorrente. Todavia, o termo de embargo ambiental segue hígido. Precedentes. 3. Agravo de instrumento desprovido. 4. Agravo interno prejudicado. (AG 1023002-16.2020.4.01.0000, DESEMBARGADOR FEDERAL FLAVIO JAIME DE MORAES JARDIM, TRFI - SEXTA TURMA, PJe 20/03/2025 PAG.)
+
+DIREITO ADMINISTRATIVO E AMBIENTAL. INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS. MULTA. AUTO DE
+
+INFRAÇÃO. PRESCRIÇÃO INTERCORRENTE. PROCESSO ADMINISTRATIVO
+
+PARALISADO POR TEMPO SUPERIOR AO PRAZO PRESCRICIONAL
+
+APLICÁVEL AO CASO CONCRETO. APELAÇÃO NÃO PROVIDA. 1. Pretende o IBAMA a reforma da sentença por meio da qual o juízo de origem reconheceu a ocorrência de ocorrência da prescrição da pretensão punitiva relativa a paralisação de processo administrativo por tempo superior ao prazo prescricional intercorrente aplicável na espécie e julgou extinta sem resolução de mérito a reconvenção. 2. Dispõe o S 10 do art. 10 da Lei 9.873/1999 que "Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso". 3. Neste caso, lavrado o auto de infração em 28/09/2002 cujo último andamento administrativo interno que se teve notícia antes da notificação foi em 19/05/2003 e notificado o autuado para apresentar defesa administrativa em 02/08/2007, houve o decurso do prazo prescricional sem que houvesse a prática de "ato inequívoco, que importe apuração do fato", a teor do inciso II do art. 20 da Lei 9.873/1999, que interrompesse o curso do prazo prescricional. 4. Deste modo, os autos permaneceram paralisados por mais de três anos, sem nenhuma conduta que interrompesse o prazo prescricional, o que implica a prescrição do procedimento
+
+administrativo, uma vez que a simples movimentação do processo dentro dos setores da repartição não implica em sua interrupção. 5. Quanto ao termo de embargo, não acolho a tese de que a prescrição do processo administrativo não tem o condão de, isoladamente, gerar a suspensão dos termos de embargo, por ter, em tese, o embargo, natureza autônoma em relação à multa, ao contrário, acompanho o entendimento firmado pelo colegiado da Sexta Turma acerca do alcance da prescrição sobre o auto de autuação e o respectivo termo de embargado. 6. Apelação não provida.
+
+(AC 1006496-15.2023.4.01.3603, DESEMBARGADOR FEDERAL RAFAEL PAULO SOARES PINTO, TRFI - DÉCIMA-PRIMEIRA TURMA, Pule 19/03/2025 PAG.) Sendo assim, não há elementos hábeis a alterar o quadro fático e jurídico delineado à época da análise do pleito liminar, de modo que o raciocínio externado naquela oportunidade quanto ao mérito da causa se mantém. 2. Ação de reconvenção
+
+A reconvenção deve se submeter a determinados requisitos, os quais acaso não observados, redundarão em tumulto processual, comprometendo a finalidade precípua do instituto.
+
+Dentre tais requisitos, merecem destaque: i) a competência do magistrado para apreciar ambas as demandas; ii) a existência de uma causa pendente; iii) a compatibilidade de procedimentos; iv) a conexão entre a ação principal e a reconvenção.
+
+Ademais, como em qualquer outra ação, a reconvenção deve atender às condições da ação e aos pressupostos processuais estabelecidos em nosso ordenamento jurídico.
+
+É importante ressaltar que a reconvenção em matéria ambiental proposta pelo IBAMA possui natureza de ação civil pública, uma vez que objetiva tutelar interesse difuso de proteção ao meio ambiente, atuando o reconvinte na qualidade de legitimado extraordinário da coletividade.
+
+Desse viés ressai que o sucesso da demanda dependerá da demonstração da responsabilidade civil do poluidor por danos ambientais. E essa responsabilidade é objetiva, dispensando a comprovação de dolo ou culpa do agente; solidária, podendo qualquer um dos poluidores ser demandado a recuperar totalmente o dano; e propter rem, possibilitando a cobrança ao atual proprietário de reparação de danos provocados pelos antigos donos. Por outro lado, a ação ordinária de anulação de ato administrativo traz pelo Autor/Reconvindo matéria de cunho eminentemente administrativo e, como tal, a responsabilidade administrativa por infração ambiental.
+
+Para ilustrar, reproduzo recente julgado proferido pelo E. TRF 1 a Região acerca do tema, in verbis:
+
+ADMINISTRATIVO E PROCESSUAL CIVIL. AGRAVO DE
+
+INSTRUMENTO. AÇÃO ANULATÓRIA DE MULTA AMBIENTAL E DE
+
+TERMO DE EMBARGO. PEDIDO DE RECONVENÇÃO OPOSTO
+
+PELO IBAMA. NATUREZA DE AÇÃO CIVIL PÚBLICA. REQUISITOS
+
+AUTORIZADORES DA ANTECIPAÇÃO DA TUTELA. AUSENCIA.
+
+OBJETOS DISTINTOS. INCOMPATIBILIDADE PROCEDIMENTAL.
+
+MANUTENÇÃO DA DECISÃO AGRAVADA. RECURSO
+
+DESPROVIDO.
+
+1. Trata-se de agravo de instrumento interposto pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis
+
+IBAMA contra decisão
+
+interlocutória que, proferida nos autos da ação anulatória de multa ambiental e de termo de embargo, indeferiu o pedido de tutela de urgência formulado em sede de reconvenção.
+
+2. A reconvenção é instituto processual que tem por escopo a economia e a eficiência do processo, submetendo-se a condições próprias de admissibilidade e processamento, não sendo adequada a sua utilização em se tratando de lides que não guarde relação de conexão e que venha a retardar a solução da ação originária, nos termos do que dispõe o art. 343 do CPC.
+
+3. Na espécie dos autos, não há se falar em reforma da decisão agravada que indeferiu a antecipação da tutela na reconvenção, porquanto evidenciado que o IBAMA busca inaugurar uma lide que não se compatibiliza com o objeto inicial da ação originária, voltada à anulação de ato administrativo pautado no poder de polícia, enquanto que, pela reconvenção, objetiva-se a condenação do infrator por danos difusos ao meio ambiente, pretensão de natureza evidentemente distinta, regida pela Lei no 7.347/85 e que demanda procedimento próprio e instrução probatória independente e mais complexa.
+
+4. Não havendo dúvidas quanto ao não cabimento da reconvenção no bojo da ação anulatória, descabe falar-se em antecipação dos efeitos da tutela pretendida pelo IBAMA, que inclusive dispõe de mecanismos legais mais adequados para aplicar as medidas cautelares e impor as sanções pertinentes, sobretudo na seara administrativa.
+
+5. Agravo de instrumento a que se nega provimento. (grifou-se)
+
+(AGRAVO DE INSTRUMENTO (202) 1007706-17.2021.4.01.0000. Relator: DESEMBARGADOR FEDERAL CARLOS AUGUSTO PIRES BRANDÃO. 5a Turma.
+
+Julgado em 11/03/2024)
+
+Dessa forma, reputo inviável o recebimento da presente reconvenção, ante a incompatibilidade procedimental, caracterizando-se a inadequação da via eleita.
+
+III. DISPOSITIVO
+
+Ante o exposto, quanto à ação principal, confirmo a liminar e julgo parcialmente procedentes os pedidos iniciais, extinguindo o processo com resolução de mérito (art. 487, l, CPC), apenas para declarar a inexigibilidade da multa decorrente do Auto de Infração no 407248-D, determinando a baixa de qualquer restrição de crédito em nome da parte autora decorrente da referida multa.
+
+Quanto à reconvenção, indefiro a inicial (art. 330, III, CPC) e julgo extinto o processo sem resolução de mérito (art. 485, l, do CPC). Em face da sucumbência recíproca, condeno ambas as partes ao pagamento de honorários advocatícios na proporção de 50% para cada parte, respeitados os percentuais mínimos previstos no art. 85, S20 e S30, inciso l, do CPC/2015, sobre o valor atualizado da causa. As partes arcarão cada qual com metade das custas (o IBAMA em ressarcimento).
+
+Interposto recurso de apelação por uma das partes, intime-se a outra para apresentar contrarrazões no prazo de 15 (quinze) dias e, em seguida, encaminhem-se os autos ao Tribunal Região Federal da 1 a Região. Intimem-se. Transitada em julgado, dê-se baixa e arquivem-se os autos eletrônicos.
+
+Cristina Lazzari Souza
+
+Juíza Federal Substituta em Auxílio à Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+BARRA DO GARÇAS, 8 de abril de 2025.
+
+08/04/2025 21
+
+ID do documento: 2181132766
+
+IMPRIMIR
+
+25040821043472300002
+
+GERAR PDF

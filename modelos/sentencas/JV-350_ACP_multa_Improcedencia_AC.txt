@@ -1,0 +1,140 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-350
+Ação civil pública · Auto de infração, multa e embargo · Improcedência
+Processo: 1009102-50.2021.4.01.3000
+Juízo: 1ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Nexo causal; Obrigação propter rem; Imagens de satélite (PRODES/DETER); Terra pública e Terra Legal; Responsabilidade objetiva e risco integral; Inversão do ônus da prova; Cadastro Ambiental Rural (CAR)
+Municípios citados: Manoel Urbano
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1009102-50.2021.4.01.3000
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:MAIKON BARROS PEREIRA e outros
+
+REPRESENTANTES POLO PASSIVO: AYRES NEYLOR DUTRA DE SOUZA - AC1651
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação civil pública por dano ambiental ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL em face de JOSÉ MARIA PEREIRA e MAIKON BARROS PEREIRA, visando a responsabilização dos réus pelo desmatamento ilegal de 204,84 hectares de floresta nativa na Amazônia Legal, com pedido liminar de desocupação da área e inversão do ônus da prova.
+
+Alega o MINISTÉRIO PÚBLICO FEDERAL que os réus teriam desmatado ilegalmente uma área localizada no município de Manoel Urbano/AC, conforme apurado em laudo técnico da POLÍCIA FEDERAL e em diligência do IBAMA.
+
+JOSÉ MARIA teria declarado ao IBAMA ser o proprietário de aproximadamente 1.330 hectares, adquiridos em 2019, e que seu filho MAIKON era o responsável direto pela área. As imagens do PRODES/INPE, aliadas a dados fundiários e ambientais públicos (CAR, SIGEF, SNCI, Terra Legal), embasaram a conclusão pericial da prática de corte raso sem autorização legal. Defende o MPF a responsabilidade objetiva e solidária dos réus, com fundamento na obrigação ambiental propter rem, e requer, liminarmente, a desocupação da área e a inversão do ônus da prova.
+
+O juízo indeferiu o pedido de tutela de urgência. Considerou que não havia comprovação da responsabilidade direta dos réus pelo desmatamento e que não foram demonstradas práticas lesivas posteriores à aquisição da área em 2019. Também não verificou descumprimento ao termo de embargo ambiental e entendeu ausente justificativa para a inversão do ônus da prova naquele momento.
+
+Em contestação, os réus alegaram ilegitimidade passiva e ausência de nexo causal entre sua conduta e o dano. Sustentaram que adquiriram as posses com benfeitorias já existentes e que o desmatamento ocorreu entre 2015 e 2018, antes de sua entrada na área. Apresentaram laudo técnico elaborado por engenheiro florestal, apontando que os desmatamentos ocorreram majoritariamente entre 2015 e 2017. Alegaram, ainda, a impossibilidade de responsabilização com base na obrigação propter rem, por ausência de domínio legal sobre o imóvel e irregularidade fundiária da área. Requereram a improcedência do pedido, a produção de provas e a anulação do auto de infração.
+
+O laudo técnico apresentado pela defesa quantificou o desmatamento por imóvel e ano, e afirmou que as áreas analisadas estavam fora da titularidade legal dos réus, sendo que o embargo abrangeria parte de imóveis de terceiros e com sobreposição de registros no CAR. Concluiu-se, pela perícia particular, que os réus não poderiam ser responsabilizados pelo dano e que o PRODES não tem capacidade para identificar autores do desmatamento.
+
+O juízo indeferiu as preliminares de ilegitimidade passiva e carência de ação. Considerou que as alegações demandam dilação probatória, especialmente diante da tese de responsabilidade propter rem invocada pelo MPF. Declarou preclusa a matéria relativa à inversão do ônus da prova. Determinou que o MPF diligenciasse junto ao INCRA para obtenção de dados sobre a área litigiosa.
+
+O MPF juntou aos autos manifestação complementar (PR-AM- MANIFESTAÇÃO-5089/2024), com resposta do INCRA/AM, a qual indicava que a área não se encontrava em gleba pública federal sob domínio daquela superintendência, tampouco havia projeto de assentamento registrado no Amazonas, devendo a análise recair sobre a jurisdição do Acre.
+
+Posteriormente, o MPF apresentou novo ofício e documentação obtida junto ao INCRA/AC. O órgão informou que os réus não são assentados oficialmente, tampouco há registro de imóveis rurais vinculados aos seus CPFs no SNCR. Confirmou-se que a área embargada se insere no PROJETO DE ASSENTAMENTO RÁPIDO ALELUIA (PAR ALELUIA). Informou-se, ainda, que a titulação definitiva depende de regularização da situação do ocupante, cumprimento de requisitos legais e georreferenciamento da área.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+A presente ação civil pública ambiental tem por objeto a reparação de suposto dano ambiental consistente no desmatamento ilegal de 204,84 hectares de floresta nativa em área localizada no município de Manoel Urbano/AC, situada na Amazônia Legal.
+
+O Ministério Público Federal imputa aos réus a responsabilidade pela prática da infração, pleiteando a condenação solidária com base na responsabilidade objetiva ambiental, com fundamento na posse exercida sobre a área e na teoria da obrigação propter rem.
+
+Passo à análise da controvérsia, iniciando pelo enquadramento jurídico da responsabilidade por dano ambiental.
+
+A Constituição Federal de 1988, em seu artigo 225, §3º, estabelece que os responsáveis por condutas e atividades lesivas ao meio ambiente estarão sujeitos à responsabilização nas esferas administrativa, civil e penal. A responsabilidade civil, nos termos do artigo 14, §1º, da Lei nº 6.938/81, é objetiva, fundamentada na teoria do risco integral, sendo prescindível a demonstração de culpa. Para sua configuração, são exigidos três elementos: (i) o dano ambiental; (ii) o nexo de causalidade; e (iii) a conduta ou atividade lesiva atribuída ao agente.
+
+Ademais, a obrigação ambiental possui caráter propter rem, conforme já reconhecido pela jurisprudência pátria, admitindo-se a responsabilidade do proprietário ou possuidor atual, mesmo por dano preexistente, desde que demonstrada a efetiva titularidade (ainda que precária) e o vínculo com o imóvel lesado.
+
+No presente caso, porém, a controvérsia gira em torno da autoria do dano, do nexo de causalidade e da legitimidade passiva dos réus, considerando a alegação de que os desmatamentos ocorreram antes da aquisição/posse da área e que não possuem vínculo jurídico regular com o imóvel.
+
+O MPF fundamenta sua pretensão em laudo técnico da Polícia Federal, imagens de satélite do PRODES/INPE, dados fundiários do CAR, SIGEF, SNCI e Terra Legal, além de declarações prestadas ao IBAMA.
+
+Entretanto, os réus, em contestação, alegaram que não praticaram o desmatamento, uma vez que a supressão de vegetação ocorreu, segundo laudo técnico particular, e conforme constante no PRODES, entre os anos de 2015 e 2018, período anterior à alegada aquisição da posse da área, que teria ocorrido em 2019. Os réus também destacaram a irregularidade fundiária, afirmando não possuírem título dominial ou inscrição no SNCR, o que inviabilizaria o reconhecimento da posse legítima e, por consequência, a responsabilização ambiental.
+
+Examinando os elementos constantes dos autos, verifica-se que o laudo apresentado pela defesa (ID860788052) aponta que o desmatamento ocorreu majoritariamente entre 2015 e 2017, não divergindo o MPF deste ponto. Não há, nos
+
+autos, prova inequívoca de que os réus tenham praticado, concorrido ou anuído com o desmate. As imagens do PRODES, conquanto relevantes para a constatação da existência do dano ambiental, não são suficientes, por si sós, para individualizar a autoria ou estabelecer o nexo entre os réus e a conduta lesiva.
+
+Ademais, a inexistência de vinculação dos réus à área desmatada à época do desmate impede a formação do juízo de certeza quanto à autoria direta ou indireta do desmatamento.
+
+A jurisprudência reforça esse entendimento. No julgamento da Remessa Necessária Cível 10012447020194013603, o Tribunal Regional Federal da 1ª Região destacou que a responsabilização civil por dano ambiental exige a comprovação da autoria e do nexo causal. In verbis:
+
+ADMINISTRATIVO E AMBIENTAL. REMESSA NACESSÁRIA. AÇÃO CIVIL PÚBLICA.
+
+RESPONSABILIDADE CIVIL . DANO AMBIENTAL. DESMATAMENTO ILEGAL EM ÁREA
+
+DE ESPECIAL PRESERVAÇÃO DA FLORESTA AMAZÔNICA BRASILEIRA. AUSÊNCIA
+
+DE PROVAS DA AUTORIA E DO NEXO CAUSAL. POSSE E/OU PROPRIEDADE SOBRE
+
+A ÁREA DESMATADA . NÃO DEMONSTRAÇÃO. IMPROCEDÊNCIA DO PEDIDO INICIAL. SENTENÇA CONFIRMADA. 1 . Em reexame necessário, sentença que julgou improcedentes os pedidos formulados em ação civil pública proposta pelo Ministério Público Federal objetivando a responsabilização do réu pelo desmatamento descrito no auto de infração, com a imposição de obrigação de fazer, consistente em recuperar a área degradada, de não fazer, consistente em abster-se de realizar desmatamento, e de pagar indenizações por danos materiais e morais coletivos, além da suspensão do Cadastro Ambiental Rural em nome do requerido e de restrições quanto a créditos e incentivos fiscais. 2. Na espécie, a autoria da infração ambiental foi atribuída ao réu meramente por suposição, decorrente da relativa proximidade da área autuada com o perímetro do imóvel rural de sua propriedade. Não restou comprovada, no entanto, a sua efetiva posse ou propriedade sobre a área desmatada que se faz adjacente ao imóvel de sua propriedade, Tampouco se demonstrou alguma conduta específica ou nexo causal capaz de ensejar conclusão pela autoria do dano ambiental, de modo que não há que se falar, portanto, em responsabilidade civil ou dever de recomposição da área degradada nos moldes em que pleiteado na inicial . 3. Conforme bem demonstrado no laudo Laudo Técnico 667/2022-ANPMA/CNP a area objeto da ação, não foi alvo de desmatamento ilegal. 4. Registre-se, ademais, que o MPF, além de ter informado ao juízo de origem o desinteresse em prosseguir com a ação, reconheceu, a ausência de elementos que demonstrem ser o réu responsável pelo desmatamento objeto da causa, o que inviabiliza eventual condenação . 5. Esse o contexto processual, em que insuficientes elementos que atestem a responsabilidade do réu, no que diz respeito à sua autoria e causalidade, pelo dano ambiental a que se visa reparar, a hipótese é de confirmação da sentença que julgou improcedente o pedido. 6. Remessa necessária desprovida .
+
+(TRF-1 - REMESSA NECESSáRIA CíVEL: 10012447020194013603, Relator.:
+
+DESEMBARGADOR FEDERAL CARLOS AUGUSTO PIRES BRANDÃO, Data de Julgamento: 28/05/2024, QUINTA TURMA, Data de Publicação: PJe 28/05/2024 PAG PJe 28/05/2024 PAG) (grifo nosso).
+
+No caso concreto, verificou-se que o MPF não apresentou elementos que comprovassem que o réu era responsável pelo desmatamento objeto da ação, resultando na manutenção da sentença de improcedência.
+
+Adicionalmente, os elementos constantes da diligência realizada pelo IBAMA, ainda na fase inicial da apuração, corroboram a alegação defensiva de que os réus não
+
+estavam vinculados ao imóvel no período do desmatamento.
+
+Conforme registrado, os agentes ambientais identificaram os réus no local, ocasião em que José Maria Pereira apresentou contrato de compra e venda datado de 2019, mesmo ano em que a posse teria sido transmitida a Maikon Barros Pereira. A documentação foi anexada aos autos pelos próprio MPF, bem como pelos réus. Trata-se de data posterior aos eventos de desmatamento indicados pelas imagens do PRODES, que apontam supressão de vegetação entre os anos de 2015 a 2018.
+
+Dessa forma, inexiste nos autos qualquer documento ou prova que vincule os réus à área no período em que o dano foi causado, o que reforça a ausência de nexo de causalidade exigido para a responsabilização.
+
+Quanto à aplicação da obrigação propter rem, é importante observar que, embora a jurisprudência admita sua incidência mesmo sem domínio formal, exige-se ao menos a comprovação da posse legítima ou o exercício de domínio de fato vinculado à área.
+
+Nesse ponto, os ofícios do INCRA/AC são decisivos (ID2103321682 e ID2103321682): confirmam que os réus não são assentados oficialmente, tampouco há imóveis rurais registrados em seus nomes no SNCR. Ainda que se reconheça que a área se encontra dentro do PAR Aleluia, a titulação está pendente, e os réus não figuram como beneficiários reconhecidos, nem há comprovação de regularidade da posse perante o órgão fundiário.
+
+Desse modo, não se demonstrou a existência de vínculo jurídico suficiente entre os réus e a área objeto do dano que permita imputar-lhes a responsabilidade ambiental, mesmo sob a ótica da obrigação propter rem. Tampouco restou evidenciado que tenham dado causa ou contribuído para o dano ambiental apontado. Assim, a ausência de comprovação do domínio, da posse legítima e do nexo causal impede a responsabilização civil, ainda que sob o regime de risco integral.
+
+Diante de todo o exposto, a improcedência da ação é medida que se impõe.
+
+III - DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTES os pedidos formulados pelo Ministério Público Federal na presente ação civil pública ambiental, nos termos do artigo 487, inciso I, do Código de Processo Civil.
+
+Sem custas e sem condenação em honorários advocatícios em razão da natureza do feito (art. 18 da Lei nº 7.347/85).
+
+A sentença de improcedência na ação civil pública, por aplicação analógica do art. 19 da Lei nº 4.717 /65, submete-se ao reexame necessário - STJ, REsp 1.578.981/MG.
+
+Havendo interposição de recurso de apelação, intime-se a parte recorrida para apresentação de contrarrazões e, em seguida, remetam-se os autos ao E. Tribunal Regional Federal da 1ª Região, com as certificações necessárias.
+
+Transitado em julgado, arquivem-se os autos com baixa na distribuição e anotações de estilo.
+
+Registrado automaticamente. Publique-se. Intimem-se.
+
+Brasília/DF, datado digitalmente.
+
+(documento assinado digitalmente)
+
+LAÍS DURVAL LEITE
+
+Juíza Federal
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

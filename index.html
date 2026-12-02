@@ -261,15 +261,21 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="modelos">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <h1>Modelos de sentença</h1>
-  <p class="dica" style="font-size:15.5px;margin-top:-4px">Sentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral e com os dados de pessoas físicas substituídos por colchetes. Os mesmos textos já estão no pacote do Assessor com IA, na pasta sistema/sentencas_de_referencia.</p>
+  <p class="dica" style="font-size:15.5px;margin-top:-4px">Sentenças e decisões de primeiro grau do Justiça Verde e do Curso de Formação em Sentenças Ambientais, em texto integral, como publicadas no PJe. Filtre por tema, classe, resultado e local, ou procure por palavra. Os mesmos textos estão no pacote do Assessor com IA, na pasta sistema/sentencas_de_referencia, e no Buscador, na fonte "Sentenças do projeto".</p>
+  <div class="card filtros" id="md-filtros" style="padding:14px 16px">
+    <div class="linha"><input type="text" id="md-q" placeholder="ex.: dano interino, revelia, Lábrea, garimpo" autocomplete="off"><a class="btn" href="modelos/INDICE_SENTENCAS.txt" target="_blank" rel="noopener">Índice completo (.txt)</a></div>
+    <div class="linha"><select id="md-tipo"></select><select id="md-classe"></select><select id="md-tema"></select><select id="md-res"></select><select id="md-uf"></select><select id="md-sede"></select></div>
+  </div>
+  <div id="md-cont" class="dica" style="margin:10px 0"></div>
   <div id="md-lista"></div>
+  <div class="pag" id="md-pag"></div>
   <div class="card" style="margin-top:18px;padding:14px 18px">
-    <p style="margin:0"><span class="obra">Em construção</span> <span class="dica">O banco cresce com as sentenças do projeto.</span></p>
+    <p class="dica" style="margin:0">Tema, resultado e pontos enfrentados foram atribuídos por vocabulário, sem leitura individual: confira na leitura antes de usar. As sentenças lidas de cópia digitalizada trazem o aviso de OCR no cabeçalho.</p>
     <p class="dica" style="margin:8px 0 0"><b style="color:var(--ink)">Tem uma sentença que pode servir de modelo?</b> Na cabine do pacote, o botão "Exportar minutas" junta as suas minutas num arquivo para entregar à coordenação.</p>
     <div class="acoes" id="md-enviar" style="margin-top:8px"></div>
   </div>
 </section>
-<div id="md-leitor" class="leitor" style="display:none"><div class="leitor-cx"><div class="leitor-top"><div style="flex:1;min-width:0"><span class="rot">Modelo do projeto</span><b id="ml-tit"></b></div><button class="btn sm" id="ml-copiar">Copiar o texto</button><a class="btn sm" id="ml-baixar" download>Baixar .txt</a><button class="ibtn" id="ml-fechar" title="Fechar"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="leitor-dica" id="ml-dica"></div><div class="folha" id="ml-folha"></div></div></div>
+<div id="md-leitor" class="leitor" style="display:none"><div class="leitor-cx"><div class="leitor-top"><div style="flex:1;min-width:0"><span class="rot" id="ml-rot">Modelo do projeto</span><b id="ml-tit"></b></div><button class="btn sm" id="ml-copiar">Copiar o texto</button><a class="btn sm" id="ml-baixar" download>Baixar .txt</a><button class="ibtn" id="ml-fechar" title="Fechar"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="leitor-dica" id="ml-dica"></div><div class="folha" id="ml-folha"></div></div></div>
 
 <section class="page" id="repetitivos">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
@@ -282,10 +288,10 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <section class="page" id="buscar">
   <button class="voltar" data-ir="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>Início</button>
   <h1>Buscador de jurisprudência</h1>
-  <div class="bus-abas"><button data-ir="buscar" class="on">Ementas do STJ e do TRF1</button><button data-ir="repetitivos">Temas repetitivos do STJ</button></div>
+  <div class="bus-abas"><button data-ir="buscar" class="on">STJ, TRF1 e sentenças do projeto</button><button data-ir="repetitivos">Temas repetitivos do STJ</button></div>
   <div class="filtros">
     <div class="linha"><input type="text" id="q" placeholder="ex.: dano moral coletivo desmatamento" autocomplete="off"><button class="btn prim" id="b-buscar">Buscar</button><button class="btn" id="b-limpar">Limpar</button><button class="btn ajq" id="b-ajuda" title="Como pesquisar" aria-label="Como pesquisar">?</button></div>
-    <div class="linha"><select id="f-trib"><option value="STJ">STJ</option><option value="TRF1">TRF1</option><option value="">STJ e TRF1</option></select><select id="f-orgao"><option value="">Todos os órgãos</option></select><select id="f-tema"><option value="">Todos os temas</option></select><select id="f-de"></select><select id="f-ate"></select><select id="f-res" title="Resultado lido na parte final da ementa"><option value="">Qualquer resultado</option><option value="provido">Provido</option><option value="parcial">Parcialmente provido</option><option value="desprovido">Desprovido ou negado</option><option value="nao_conhecido">Não conhecido</option></select></div>
+    <div class="linha"><select id="f-trib"><option value="STJ">STJ</option><option value="TRF1">TRF1</option><option value="SENT">Sentenças do projeto</option><option value="">Todas as fontes</option></select><select id="f-orgao"><option value="">Todos os órgãos</option></select><select id="f-tema"><option value="">Todos os temas</option></select><select id="f-de"></select><select id="f-ate"></select><select id="f-res" title="Resultado lido na parte final da ementa"><option value="">Qualquer resultado</option><option value="provido">Provido</option><option value="parcial">Parcialmente provido</option><option value="desprovido">Desprovido ou negado</option><option value="nao_conhecido">Não conhecido</option></select></div>
   </div>
   <div class="linha modos" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="btn sm modo on" data-m="todos">Todos os termos</button><button class="btn sm modo" data-m="prox">Termos próximos</button><button class="btn sm modo" data-m="frase">Frase exata</button></div>
   <div class="card ajbusca" id="aj-busca" hidden><h2 style="margin-top:0">Como pesquisar</h2>
@@ -294,7 +300,8 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <div><b>ou</b><span>Escreva <b>ou</b> entre alternativas: <i>garimpo ou mineração</i>.</span></div>
 <div><b>Aspas</b><span>Para a expressão exata: <i>"dano moral coletivo"</i>.</span></div>
 <div><b>Modos</b><span><b>Todos os termos</b>: as palavras em qualquer lugar da ementa. <b>Termos próximos</b>: até 15 palavras de distância. <b>Frase exata</b>: tudo o que foi digitado, na ordem.</span></div>
-<div><b>Filtros</b><span>Tribunal, área (penal ou cível), tema e período. Em <b>resultado</b>, provido, parcialmente provido, desprovido ou não conhecido, lido na parte final da ementa. Provido não quer dizer favorável a um lado: confira de quem era o recurso. Acórdão cuja ementa não traz o resultado fica de fora quando esse filtro está ligado.</span></div></div>
+<div><b>Sentenças do projeto</b><span>No primeiro filtro, escolha <b>Sentenças do projeto</b> ou <b>Todas as fontes</b>. A busca corre no texto integral das sentenças e decisões do Justiça Verde, e o resultado mostra o trecho em que as palavras aparecem, com o botão para abrir a sentença inteira.</span></div>
+<div><b>Filtros</b><span>Fonte, área (penal ou cível), tema e período. Em <b>resultado</b>, provido, parcialmente provido, desprovido ou não conhecido, lido na parte final da ementa. Provido não quer dizer favorável a um lado: confira de quem era o recurso. Acórdão cuja ementa não traz o resultado fica de fora quando esse filtro está ligado.</span></div></div>
 <p class="dica" style="margin:10px 0 0">Exemplos: <button class="chip ex" data-ex="&quot;dano moral coletivo&quot;">"dano moral coletivo"</button> <button class="chip ex" data-ex="desmat$ reserva legal">desmat$ reserva legal</button> <button class="chip ex" data-ex="&quot;risco integral&quot;">"risco integral"</button> <button class="chip ex" data-ex="garimpo ou mineração">garimpo ou mineração</button></p></div>
   <div id="carga" class="carga"></div>
   <div id="trf-info" class="dica" style="display:none"></div>
@@ -334,6 +341,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 <nav class="tabs"><button data-p="inicio" class="on">Início</button><button data-p="buscar">Buscador</button><button data-p="analisar">Analisar</button><button data-p="normas">Biblioteca</button><button data-p="modelos">Modelos</button></nav>
 
 <script src="dados/meta.js"></script>
+<script src="dados/sentencas_info.js"></script>
 <script src="prompts.js"></script>
 <script>
 (function(){
@@ -362,7 +370,7 @@ const fdata=d=>d&&d.length===8?d.slice(6)+'/'+d.slice(4,6)+'/'+d.slice(0,4):'';
 const fpub=p=>String(p||'').replace(/\s+/g,' ').replace(/\s*DATA:\s*/,' de ').trim();
 const fnome=m=>String(m||'').toLowerCase().replace(/(^|[\s(])([a-zà-ú])/g,(a,b,c)=>b+c.toUpperCase()).replace(/\b(Da|De|Do|Dos|Das|E)\b/g,x=>x.toLowerCase());
 const femen=e=>String(e||'').replace(/\s*\n\s*/g,' ').replace(/\s{2,}/g,' ').trim();
-const link=a=>a.r?'https://scon.stj.jus.br/SCON/':((String(a.l||'').match(/^https?:\S+/)||[''])[0]);
+const link=a=>a.t==='SENT'?new URL(a.arq,location.href).href:a.r?'https://scon.stj.jus.br/SCON/':((String(a.l||'').match(/^https?:\S+/)||[''])[0]);
 const numCurto=a=>String(a.c||'').split(/\s+(?:no|nos|na|nas)\s+/).pop().trim()+' '+String(a.n||'').replace(/\D/g,'');
 const jul=a=>a.j||fdata(a.d);const relat=a=>a.t==='TRF1'?a.m:'Min. '+fnome(a.m);
 const cita=a=>a.ct||('(STJ, '+a.c+' n. '+fnum(a.n)+', Rel. Min. '+fnome(a.m)+', '+a.o+', julgado em '+fdata(a.d)+(a.p?', '+fpub(a.p):'')+'.)');
@@ -373,7 +381,7 @@ function inicio(){
   $('#base-txt').textContent='A base reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, organizados por tribunal e por tema, além de '+M.repetitivos+' temas repetitivos do STJ.';
   $('#base-tam').textContent='('+M.zipPasta+' MB)';$('#tema-tam').textContent='('+M.zipTema+' MB)';
   $('#resumo-txt').textContent='A base para download reúne '+S+' acórdãos do STJ e '+T+' do TRF1 em matéria ambiental e correlata, de '+M.anoMin+' a '+M.anoMax+', além de '+M.repetitivos+' temas repetitivos do STJ. O buscador desta página cobre os dois tribunais; o TRF1 é carregado por período, do mais recente para o mais antigo.';
-  const k=[[S,'acórdãos do STJ'],[T,'acórdãos do TRF1'],[M.repetitivos,'temas repetitivos do STJ'],[4,'fluxos de análise e revisão']];
+  const SI=window.JV_SENTINFO||{};const k=[[S,'acórdãos do STJ'],[T,'acórdãos do TRF1'],[(SI.total||0).toLocaleString('pt-BR'),'sentenças e decisões do projeto'],[M.repetitivos,'temas repetitivos do STJ'],[4,'fluxos de análise e revisão']];
   $('#kpis').innerHTML=k.map(x=>'<div class="card kpi"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
   $('#rodape').textContent='Base gerada em '+M.gerado+'.';
   $('#f-orgao').innerHTML='<option value="">Penal e cível</option><option value="__penal">Matéria penal</option><option value="__civel">Matéria cível</option>';
@@ -414,6 +422,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   else if(b.dataset.copia!=null)copiar(b.dataset.copia,b);
   else if(b.dataset.em!=null){const a=resultado[+b.dataset.em];copiar(femen(a.e)+'\n'+cita(a),b);}
   else if(b.dataset.ci!=null){copiar(cita(resultado[+b.dataset.ci]),b);}
+  else if(b.dataset.sent!=null){const a=resultado[+b.dataset.sent];abreTexto({t:a.c+' · '+(a.n||a.i),a:a.arq,sent:1});}
   else if(b.dataset.mais!=null){const d=b.closest('.res').querySelector('.em');const a=resultado[+b.dataset.mais];d.innerHTML=marca(femen(a.e));b.remove();}
 });
 
@@ -450,18 +459,20 @@ function buscar(){
   });
   pagina=0;mostrar();
 }
+function trecho(a){const t=femen(a.e);if(!termos.length)return a.x||t.slice(0,600);const n=norm(t);let p=-1;for(const w of termos){const i=n.indexOf(norm(w));if(i>=0&&(p<0||i<p))p=i;}if(p<0)return a.x||t.slice(0,600);const ini=Math.max(0,n.lastIndexOf(' ',Math.max(0,p-260)));return (ini>0?'[...] ':'')+t.slice(ini,ini+620).trim()+' [...]';}
+function cartaoSent(a,i){return '<div class="card res"><div class="cab"><span class="num"><a href="'+esc(a.arq)+'" target="_blank" rel="noopener">'+esc(a.c)+' · '+esc(a.n||a.i)+'</a></span><span class="meta"><b>Sentença do projeto</b> · '+esc(a.o||'')+(a.loc?' · '+esc(a.loc):'')+(a.j?' · '+esc(a.j):'')+' · '+esc(a.sr)+'</span></div><div class="em">'+marca(trecho(a))+'</div><div class="acoes"><button class="btn sm prim" data-sent="'+i+'">Abrir a sentença</button><a class="btn sm" href="'+esc(a.arq)+'" download>Baixar .txt</a><button class="btn sm" data-ci="'+i+'">Copiar referência</button>'+a.h.map(h=>TEMA[h]?'<span class="tag">'+esc(TEMA[h].nome)+'</span>':'').join('')+'</div></div>';}
 function mostrar(){
   const n=resultado.length, ini=pagina*POR, fim=Math.min(n,ini+POR);
-  $('#contagem').textContent=n?n.toLocaleString('pt-BR')+' acórdãos, do mais recente para o mais antigo. Exibindo '+(ini+1)+' a '+fim+'.':'Nenhum acórdão com esses critérios. Tente menos palavras ou retire um filtro.';
-  $('#lista').innerHTML=resultado.slice(ini,fim).map((a,j)=>{const i=ini+j,e=femen(a.e),curto=e.length>620;const l=link(a);
+  $('#contagem').textContent=n?n.toLocaleString('pt-BR')+' julgados, do mais recente para o mais antigo. Exibindo '+(ini+1)+' a '+fim+'.':'Nenhum julgado com esses critérios. Tente menos palavras ou retire um filtro.';
+  $('#lista').innerHTML=resultado.slice(ini,fim).map((a,j)=>{const i=ini+j;if(a.t==='SENT')return cartaoSent(a,i);const e=femen(a.e),curto=e.length>620;const l=link(a);
     return '<div class="card res"><div class="cab"><span class="num">'+(l?'<a href="'+l+'" target="_blank" rel="noopener"'+(/ConsultaPublica/.test(l)?' data-pje="'+esc(fnum(a.n).replace(/\/[A-Z]{2}$/,''))+'"':a.r?' data-pje="'+esc(numCurto(a))+'"':'')+'>'+esc(a.c)+' '+fnum(a.n)+'</a>':esc(a.c)+' '+fnum(a.n))+(/ConsultaPublica/.test(l)?' <span class="tag" title="Ao clicar, o número é copiado; cole no campo de número da consulta pública do PJe">PJe: cole o número</span>':a.r?' <span class="tag" title="Ao clicar, abre a pesquisa de jurisprudência do STJ e o número já fica copiado: cole no campo de pesquisa">STJ: cole '+esc(numCurto(a))+'</span>':'')+'</span><span class="meta"><b>'+a.t+'</b> · '+esc(a.o)+' · Rel. '+esc(relat(a))+' · julgado em '+jul(a)+(a.p?' · '+esc(fpub(a.p)):'')+'</span></div><div class="em">'+marca(curto?e.slice(0,620)+' [...]':e)+'</div><div class="acoes">'+(curto?'<button class="btn sm" data-mais="'+i+'">Ementa completa</button>':'')+'<button class="btn sm" data-em="'+i+'">Copiar ementa e citação</button><button class="btn sm" data-ci="'+i+'">Copiar citação</button>'+a.h.map(h=>'<span class="tag">'+esc(TEMA[h].nome)+'</span>').join('')+'</div></div>';}).join('');
   document.querySelectorAll('[data-pje]').forEach(x=>x.addEventListener('click',()=>{try{navigator.clipboard.writeText(x.dataset.pje)}catch(e){}}));
   $('#b-baixar').style.display=n?'':'none';const tp=Math.ceil(n/POR);$('#pag').innerHTML=tp>1?'<button class="btn sm" id="pa" '+(pagina?'':'disabled')+'>Anterior</button><span class="meta">Página '+(pagina+1)+' de '+tp+'</span><button class="btn sm" id="pp" '+(pagina<tp-1?'':'disabled')+'>Próxima</button>':'';
   if($('#pa'))$('#pa').onclick=()=>{pagina--;mostrar();$('#buscar').scrollIntoView();};
   if($('#pp'))$('#pp').onclick=()=>{pagina++;mostrar();$('#buscar').scrollIntoView();};
 }
-$('#b-baixar').onclick=()=>{const LIM=300,sel=resultado.slice(0,LIM);const cab='JURISPRUDÊNCIA AMBIENTAL · STJ E TRF1 · PROJETO SINERGIA · JUSTIÇA VERDE\nFontes: Portal de Dados Abertos do STJ e base de jurisprudência do TRF1. Ementas no texto da fonte.\nCritérios: '+($('#q').value||'sem palavras')+' | '+($('#f-orgao').selectedOptions[0].text)+' | '+($('#f-tema').selectedOptions[0].text)+'\nJulgados neste arquivo: '+sel.length+(resultado.length>LIM?' (os '+LIM+' mais recentes de '+resultado.length+')':'')+'\n';
-  const corpo=sel.map((a,i)=>'\n==================== JULGADO '+(i+1)+' ====================\nTRIBUNAL: '+a.t+'\nIDENTIFICAÇÃO: '+a.c+' n. '+fnum(a.n)+' | '+a.o+' | Rel. '+relat(a)+' | julgado em '+jul(a)+' | '+fpub(a.p)+'\nCITAÇÃO: '+cita(a)+'\nCONSULTA: '+link(a)+(/ConsultaPublica/.test(link(a))?' (consulta pública do PJe: pesquisar pelo número do processo)':a.r?' · pesquisar: '+numCurto(a):'')+'\nEMENTA:\n'+femen(a.e)+'\n').join('');
+$('#b-baixar').onclick=()=>{const LIM=300,sel=resultado.slice(0,LIM);const cab='JURISPRUDÊNCIA AMBIENTAL · STJ, TRF1 E SENTENÇAS DO PROJETO · PROJETO SINERGIA · JUSTIÇA VERDE\nFontes: Portal de Dados Abertos do STJ, base de jurisprudência do TRF1 e sentenças do Projeto Justiça Verde. Ementas e sentenças no texto da fonte; das sentenças, as 30 primeiras vão em texto integral.\nCritérios: '+($('#q').value||'sem palavras')+' | '+($('#f-orgao').selectedOptions[0].text)+' | '+($('#f-tema').selectedOptions[0].text)+'\nJulgados neste arquivo: '+sel.length+(resultado.length>LIM?' (os '+LIM+' mais recentes de '+resultado.length+')':'')+'\n';
+  let nSent=0;const corpo=sel.map((a,i)=>a.t==='SENT'?'\n==================== JULGADO '+(i+1)+' ====================\nFONTE: Sentença do Projeto Justiça Verde ('+a.i+')\nIDENTIFICAÇÃO: '+a.c+' | processo n. '+a.n+' | '+a.o+(a.loc?' | '+a.loc:'')+(a.j?' | '+a.j:'')+' | resultado: '+a.sr+'\nCITAÇÃO: '+a.ct+'\nCONSULTA: '+link(a)+'\n'+(++nSent<=30?'TEXTO INTEGRAL:\n'+a.e:'RESUMO (texto integral no link acima):\n'+(a.x||''))+'\n':'\n==================== JULGADO '+(i+1)+' ====================\nTRIBUNAL: '+a.t+'\nIDENTIFICAÇÃO: '+a.c+' n. '+fnum(a.n)+' | '+a.o+' | Rel. '+relat(a)+' | julgado em '+jul(a)+' | '+fpub(a.p)+'\nCITAÇÃO: '+cita(a)+'\nCONSULTA: '+link(a)+(/ConsultaPublica/.test(link(a))?' (consulta pública do PJe: pesquisar pelo número do processo)':a.r?' · pesquisar: '+numCurto(a):'')+'\nEMENTA:\n'+femen(a.e)+'\n').join('');
   const u=URL.createObjectURL(new Blob(['\ufeff'+cab+corpo],{type:'text/plain;charset=utf-8'}));const l=document.createElement('a');l.href=u;l.download='jurisprudencia_ambiental_STJ_'+($('#f-tema').value||'busca')+'.txt';document.body.appendChild(l);l.click();l.remove();};
 $('#b-buscar').onclick=buscar;$('#q').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});let tq;$('#q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(buscar,280);});
 $$('.modo').forEach(b=>b.onclick=()=>{modo=b.dataset.m;$$('.modo').forEach(x=>x.classList.toggle('on',x===b));buscar();});
@@ -473,7 +484,7 @@ $('#b-limpar').onclick=()=>{$('#q').value='';['#f-orgao','#f-tema','#f-de','#f-a
 
 
 /* ajuda: reconhece palavras e indica o destino */
-const DEST={buscar:['Buscador de ementas','STJ e TRF1, por palavra, tema e período'],pesquisar:['Caderno ambiental no Gemini Notebook','perguntar em português comum'],base:['Assessor ambiental com IA','pacote com análise, base fechada e cabine'],analisar:['Analisar um processo','prompts por tipo de processo'],modelos:['Modelos de sentença','sentenças do projeto para abrir, copiar e baixar'],normas:['Biblioteca de pesquisa','leis, súmulas, CNJ, dados, estudos e fóruns'],repetitivos:['Temas repetitivos','teses do STJ'],'f:penal':['Fluxo da ação penal','extração, prescrição, questões, relatório e minuta'],'f:acp':['Fluxo da ação civil pública','extração, questões, relatório e minuta'],'f:cumpr':['Fluxo do cumprimento de sentença','obrigações, providências, relatório e minuta'],'f:rev':['Revisar sentença','confere a minuta pronta contra o processo antes de assinar']};
+const DEST={buscar:['Buscador de ementas','STJ e TRF1, por palavra, tema e período'],pesquisar:['Caderno ambiental no Gemini Notebook','perguntar em português comum'],base:['Assessor ambiental com IA','pacote com análise, base fechada e cabine'],analisar:['Analisar um processo','prompts por tipo de processo'],modelos:['Modelos de sentença','sentenças e decisões do projeto por tema, resultado e local'],normas:['Biblioteca de pesquisa','leis, súmulas, CNJ, dados, estudos e fóruns'],repetitivos:['Temas repetitivos','teses do STJ'],'f:penal':['Fluxo da ação penal','extração, prescrição, questões, relatório e minuta'],'f:acp':['Fluxo da ação civil pública','extração, questões, relatório e minuta'],'f:cumpr':['Fluxo do cumprimento de sentença','obrigações, providências, relatório e minuta'],'f:rev':['Revisar sentença','confere a minuta pronta contra o processo antes de assinar']};
 const REGRAS=[[/revis|revisar|cr[ií]tico|conferir a minuta|antes de assinar/,['f:rev','base']],[/repetitiv|tese firmada|tema repetitivo/,['repetitivos','buscar']],[/legisla|\blei\b|leis|norma|instru[cç][aã]o normativa|decreto|ibama|icmbio|chico mendes|conama|resolu[cç]|artigo|estudo|doutrina|f[oó]rum|cnj|inpe|dados|s[uú]mula|biblioteca|estat[ií]stic|dado|n[uú]mero|desmatamento|prodes|deter|not[ií]cia|caso|senten[cç]a ambiental/,['normas']],[/prescri|penal|crime|den[uú]ncia|\br[eé]u\b|acr\b/,['f:penal','buscar']],[/cumprimento|execu[cç]|obriga[cç][aã]o de fazer|astreinte/,['f:cumpr','modelos']],[/a[cç][aã]o civil|\bacp\b|dano|indeniza/,['f:acp','buscar']],[/modelo|exemplo|sentenças? assinad/,['modelos']],[/minut|redig|escrev|senten[cç]|decis/,['f:acp','f:penal','base']],[/analis|processo|pe[cç]as|extra[cç]/,['analisar']],[/claude|pasta|baixar/,['base']],[/gemini|caderno|notebook/,['pesquisar']],[/jurisprud|julgad|precedente|ementa|ac[oó]rd|stj|trf1|s[uú]mula|pesquis/,['buscar','base','pesquisar']]];
 function ajuda(q){const n=norm(q);let d=[];for(const [r,ds] of REGRAS){if(r.test(n)){d=ds;break;}}
   if(d.length&&/minut|redig|senten/.test(n)&&!d.includes('modelos'))d=d.concat('modelos');
@@ -498,14 +509,38 @@ bib();
 $$('[data-bib]').forEach(b=>b.onclick=()=>{ir('normas');$$('.lado button').forEach(x=>x.classList.toggle('on',x.dataset.bib===b.dataset.bib));bbCat=b.dataset.bib;$$('#bb-cats .chip').forEach(x=>x.classList.toggle('on',x.dataset.cat===bbCat));$('#nm-q').value='';bib();});
 /* modelos do projeto: lista e leitor */
 const MODELOS=[{t:'Ação civil pública · desmatamento em terra pública federal',d:'Recuperação da área por PRAD, indenização por dano interino e residual por hectare e antecipação da tutela na sentença. Procedente.',tg:['Ação civil pública','Desmatamento','Amazonas'],o:'7ª Vara Federal Ambiental e Agrária da SJAM · Processo 0000223-97.2014.4.01.3200 · 19/09/2017',a:'modelos/ACP_desmatamento_terra_publica_Apui_AM.txt'}];
-$('#md-lista').innerHTML=MODELOS.map((m,i)=>'<div class="card" style="margin-bottom:12px"><div class="mdc"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><div style="flex:1;min-width:0"><b>'+esc(m.t)+'</b><div class="dica" style="margin-top:4px">'+esc(m.d)+'</div><div>'+m.tg.map(x=>'<span class="tg">'+esc(x)+'</span>').join('')+'</div><div class="dica" style="font-size:12.5px;margin-top:6px">'+esc(m.o)+'</div><div class="acoes" style="margin-top:10px"><button class="btn prim" data-md="'+i+'">Abrir</button><a class="btn" href="'+m.a+'" download>Baixar .txt</a></div></div></div></div>').join('');
+/* catálogo das sentenças do projeto */
+let MDP=0,mdCarregado=false;const MDPOR=20;
+function mdOpc(id,rot,vals){const v=$(id).value;$(id).innerHTML='<option value="">'+rot+'</option>'+vals.map(x=>'<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>').join('');$(id).value=v;}
+function conta(l,f){const m={};l.forEach(x=>[].concat(f(x)).forEach(k=>{if(k)m[k]=(m[k]||0)+1;}));return Object.entries(m).sort((a,b)=>b[1]-a[1]);}
+function mdMontaFiltros(){const L=window.JV_SENT||[];
+ mdOpc('#md-tipo','Sentenças, decisões e despachos',conta(L,x=>x.tp).map(e=>[e[0],e[0]+' ('+e[1]+')']));
+ mdOpc('#md-classe','Todas as classes',conta(L,x=>x.c).map(e=>[e[0],e[0]+' ('+e[1]+')']));
+ mdOpc('#md-tema','Todos os temas',conta(L,x=>x.h).map(e=>[e[0],(TEMA[e[0]]?TEMA[e[0]].nome:e[0])+' ('+e[1]+')']));
+ mdOpc('#md-res','Qualquer resultado',conta(L,x=>x.r).map(e=>[e[0],e[0]+' ('+e[1]+')']));
+ mdOpc('#md-uf','Todos os estados',conta(L,x=>x.un).map(e=>[e[0],e[0]+' ('+e[1]+')']));
+ const uf=$('#md-uf').value;mdOpc('#md-sede','Todas as subseções',conta(L.filter(x=>!uf||x.un===uf),x=>x.s).map(e=>[e[0],e[0]+' ('+e[1]+')']));}
+function mdFiltra(){const L=window.JV_SENT||[];const q=norm($('#md-q').value).split(/\s+/).filter(w=>w.length>1),tp=$('#md-tipo').value,c=$('#md-classe').value,h=$('#md-tema').value,r=$('#md-res').value,uf=$('#md-uf').value,se=$('#md-sede').value;
+ return L.filter(x=>(!tp||x.tp===tp)&&(!c||x.c===c)&&(!h||x.h.indexOf(h)>=0)&&(!r||x.r===r)&&(!uf||x.un===uf)&&(!se||x.s===se)&&(!q.length||(x._s||(x._s=norm([x.t,x.n,x.o,x.s,x.un,x.mu.join(' '),x.pt.join(' '),x.x,x.id].join(' '))))&&q.every(w=>x._s.indexOf(w)>=0)));}
+function mdDesenha(){const l=mdFiltra(),n=l.length,tp=Math.ceil(n/MDPOR);if(MDP>=tp)MDP=0;const ini=MDP*MDPOR;
+ $('#md-cont').textContent=n?n.toLocaleString('pt-BR')+' peças'+(n>MDPOR?', exibindo '+(ini+1)+' a '+Math.min(n,ini+MDPOR):'')+'. Do mais recente para o mais antigo.':'Nenhuma peça com esses critérios.';
+ const ref=MDP===0&&!$('#md-q').value&&!$('#md-tipo').value&&!$('#md-classe').value&&!$('#md-tema').value&&!$('#md-res').value&&!$('#md-uf').value?mdCartao({t:MODELOS[0].t,x:MODELOS[0].d,tg:MODELOS[0].tg,o:MODELOS[0].o,a:MODELOS[0].a,ref:1}):'';
+ $('#md-lista').innerHTML=ref+l.slice(ini,ini+MDPOR).map(x=>mdCartao({t:x.id+' · '+x.t,x:x.x,tg:[x.c,x.un+(x.s?' · '+x.s:'')].concat(x.mu.length?['Municípios: '+x.mu.join(', ')]:[]).concat(x.pt.slice(0,4)),o:'Processo '+(x.n||'não identificado')+' · '+(x.o||'')+(x.j?' · '+x.j:'')+(x.ocr?' · lida por OCR':''),a:x.a})).join('');
+ $('#md-pag').innerHTML=tp>1?'<button class="btn sm" id="mpa" '+(MDP?'':'disabled')+'>Anterior</button><span class="meta">Página '+(MDP+1)+' de '+tp+'</span><button class="btn sm" id="mpp" '+(MDP<tp-1?'':'disabled')+'>Próxima</button>':'';
+ if($('#mpa'))$('#mpa').onclick=()=>{MDP--;mdDesenha();$('#modelos').scrollIntoView();};if($('#mpp'))$('#mpp').onclick=()=>{MDP++;mdDesenha();$('#modelos').scrollIntoView();};}
+function mdCartao(m){return '<div class="card" style="margin-bottom:12px"><div class="mdc"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><div style="flex:1;min-width:0">'+(m.ref?'<span class="tag">Modelo de referência, anonimizado</span> ':'')+'<b>'+esc(m.t)+'</b><div class="dica" style="margin-top:4px">'+esc(String(m.x||'').slice(0,340))+(String(m.x||'').length>340?' [...]':'')+'</div><div>'+m.tg.filter(Boolean).map(x=>'<span class="tg">'+esc(x)+'</span>').join('')+'</div><div class="dica" style="font-size:12.5px;margin-top:6px">'+esc(m.o)+'</div><div class="acoes" style="margin-top:10px"><button class="btn prim" data-mdt="'+esc(m.t)+'" data-mda="'+esc(m.a)+'"'+(m.ref?'':' data-mds="1"')+'>Abrir</button><a class="btn" href="'+esc(m.a)+'" download>Baixar .txt</a></div></div></div></div>';}
+function mdAbre(){if(mdCarregado){mdDesenha();return;}$('#md-cont').textContent='Carregando as sentenças do projeto.';const sc=document.createElement('script');sc.src='dados/sentencas_meta.js';sc.onload=()=>{mdCarregado=true;mdMontaFiltros();mdDesenha();};sc.onerror=()=>{$('#md-cont').textContent='Não foi possível carregar a lista de sentenças.';};document.body.appendChild(sc);}
+['#md-tipo','#md-classe','#md-tema','#md-res','#md-sede'].forEach(i=>$(i).onchange=()=>{MDP=0;mdDesenha();});
+$('#md-uf').onchange=()=>{$('#md-sede').value='';mdMontaFiltros();MDP=0;mdDesenha();};
+let mdq;$('#md-q').addEventListener('input',()=>{clearTimeout(mdq);mdq=setTimeout(()=>{MDP=0;mdDesenha();},250);});
 let MDTXT='';
 function mdHtml(t){const corpo=t.split('----------------------------------------------------------------');const cab=corpo.length>1?corpo[0]:'';const tx=corpo.length>1?corpo.slice(1).join(''):t;
  return cab.trim().split('\n').filter(Boolean).map(l=>'<p class="m">'+esc(l)+'</p>').join('')+tx.replace(/\r/g,'').split('\n').filter(l=>l.trim()).map(l=>{let c='';if(/^>\s?/.test(l)){c='q';l=l.replace(/^>\s?/,'');}else if(l.trim().length<=90&&l===l.toLocaleUpperCase('pt-BR')&&/[A-ZÁÉÍÓÚÇ]/.test(l))c='t';return '<p'+(c?' class="'+c+'"':'')+'>'+esc(l.trim())+'</p>';}).join('');}
-async function abreModelo(i){const m=MODELOS[i];$('#ml-tit').textContent=m.t;$('#ml-baixar').href=m.a;$('#ml-dica').innerHTML='<b>Para usar como modelo:</b> no pacote do Assessor com IA ele já está em sistema/sentencas_de_referencia e a IA o consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Troque sempre os dados entre colchetes pelos do seu caso.';
+async function abreModelo(i){return abreTexto(MODELOS[i]);}
+async function abreTexto(m){$('#ml-tit').textContent=m.t;$('#ml-baixar').href=m.a;$('#ml-rot').textContent=m.sent?'Sentença do projeto':'Modelo do projeto';$('#ml-dica').innerHTML=m.sent?'<b>Para usar como modelo:</b> no pacote do Assessor com IA ela já está em sistema/sentencas_de_referencia (o INDICE.txt da pasta diz o arquivo) e a IA a consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Nunca traga para a minuta fatos, nomes ou valores deste processo.':'<b>Para usar como modelo:</b> no pacote do Assessor com IA ele já está em sistema/sentencas_de_referencia e a IA o consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Troque sempre os dados entre colchetes pelos do seu caso.';
  $('#ml-folha').innerHTML='<p class="m">Carregando...</p>';$('#md-leitor').style.display='flex';document.body.style.overflow='hidden';
  try{MDTXT=await (await fetch(m.a)).text();$('#ml-folha').innerHTML=mdHtml(MDTXT);$('#ml-folha').scrollTop=0;}catch(e){$('#ml-folha').innerHTML='<p class="m">Não foi possível abrir o texto. Use "Baixar .txt".</p>';}}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-md]');if(b)abreModelo(+b.dataset.md);});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-md]');if(b)abreModelo(+b.dataset.md);const c=e.target.closest('[data-mda]');if(c)abreTexto({t:c.dataset.mdt,a:c.dataset.mda,sent:!!c.dataset.mds});});
 const fechaLeitor=()=>{$('#md-leitor').style.display='none';document.body.style.overflow='';};
 $('#ml-fechar').onclick=fechaLeitor;$('#md-leitor').addEventListener('click',e=>{if(e.target.id==='md-leitor')fechaLeitor();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#md-leitor').style.display!=='none')fechaLeitor();});
 $('#ml-copiar').onclick=()=>copiar(MDTXT.split('----------------------------------------------------------------').slice(-1)[0].replace(/^>\s?/gm,'').trim(),$('#ml-copiar'));
@@ -518,17 +553,20 @@ inicio();prompts();
 let pedido=false, trfN=0, trfCarregando=false;
 const RES=[['nao_conhecido',/\b(nao[ -]conhecid[oa]s?|nao se conhece|nao conheco)\b/g],['parcial',/\b(parcialmente provid[oa]s?|provid[oa]s? em parte|parcial provimento|parcialmente acolhid[oa]s?|parcialmente procedente|concedida em parte|parcialmente concedida)\b/g],['desprovido',/\b(desprovid[oa]s?|improvid[oa]s?|nao provid[oa]s?|negad[oa] provimento|nega(?:-se)? provimento|negou-se provimento|rejeitad[oa]s?|denegad[oa]|nao acolhid[oa]s?|mantida a sentenca|sentenca mantida|desprovimento|indeferid[oa]|nao merece provimento|nego provimento)\b/g],['provido',/(?<!nao )(?<!parcialmente )(?<!parecer )\b(provid[oa]s?(?! em parte)|acolhid[oa]s?|concedida(?! em parte)|dado provimento|da(?:-se)? provimento|deu-se provimento|dou provimento|sentenca reformada)\b/g]];
 function resultadoDe(a){if(a._r!==undefined)return a._r;const t=norm(femen(a.e)).trim().slice(-260);let best='',bp=-1;for(const [k,rx] of RES){rx.lastIndex=0;let m;while((m=rx.exec(t))){if(m.index+m[0].length>bp){if(k==='provido'&&/(nao|des|im)$/.test(t.slice(Math.max(0,m.index-4),m.index).trim()))continue;bp=m.index+m[0].length;best=k;}}}return a._r=best;}
-const prep=l=>{l.forEach(a=>{if(a._s)return;a._s=norm(femen(a.e)+' '+a.c+' '+a.n+' '+String(a.n).replace(/[.\-\/]/g,'')+' '+a.m);});window.JV.acordaos.sort((x,y)=>x.d<y.d?1:x.d>y.d?-1:0);};
+const prep=l=>{l.forEach(a=>{if(a._s)return;if(a.t==='SENT'){a._r='';a.ct=a.c+', processo n. '+a.n+', '+a.o+(a.j?', '+a.j:'')+'. Sentença do Projeto Justiça Verde ('+a.i+').';}a._s=norm(femen(a.e)+' '+a.c+' '+a.n+' '+String(a.n).replace(/[.\-\/]/g,'')+' '+a.m);});window.JV.acordaos.sort((x,y)=>x.d<y.d?1:x.d>y.d?-1:0);};
 function garante(){if(pedido)return;pedido=true;$('#carga').textContent='Carregando a base.';
   carregar(['repetitivos.js'].concat(ARQ.map(a=>'acordaos_'+a+'.js')),()=>{prep(window.JV.acordaos);pronto=true;$('#carga').textContent='';repetitivos();buscar();});}
-function trfInfo(){const F=M.trf1||[],el=$('#trf-info');if($('#f-trib').value==='STJ'||!F.length){el.style.display='none';return;}el.style.display='';
+function trfInfo(){const F=M.trf1||[],el=$('#trf-info');if($('#f-trib').value==='STJ'||$('#f-trib').value==='SENT'||!F.length){el.style.display='none';return;}el.style.display='';
   const ate=trfN?F[trfN-1].de:'';const prox=F[trfN];
   el.innerHTML=(trfN?'TRF1 carregado: julgados de '+ate+' em diante. ':'')+(trfCarregando?'Carregando julgados do TRF1.':(prox?'<button class="btn sm" id="trf-mais">Carregar também '+(prox.de===prox.ate?prox.de:prox.de+' a '+prox.ate)+' ('+prox.n.toLocaleString('pt-BR')+' julgados)</button>':'Toda a base do TRF1 está carregada.'));
   const m=$('#trf-mais');if(m)m.onclick=trfMais;}
 function trfMais(){const F=M.trf1||[];if(trfCarregando||trfN>=F.length)return;trfCarregando=true;trfInfo();
   carregar([F[trfN].arq],()=>{trfN++;trfCarregando=false;prep(window.JV.acordaos);$('#carga').textContent='';trfInfo();if(pronto)buscar();});}
-$('#f-trib').onchange=()=>{if($('#f-trib').value!=='STJ'&&!trfN)trfMais();trfInfo();buscar();};
-const ir0=ir;ir=function(p){ir0(p);if(p==='buscar'||p==='repetitivos')garante();if(p==='analisar'&&typeof fluxo==='function')fluxo(null);};
+let sentOk=false,sentCarregando=false;
+function sentCarrega(){if(sentOk||sentCarregando)return;sentCarregando=true;const S=window.JV_SENTINFO||{arquivos:[]};$('#carga').textContent='Carregando as sentenças do projeto.';
+  carregar(S.arquivos.slice(),()=>{sentOk=true;sentCarregando=false;prep(window.JV.acordaos);$('#carga').textContent='';if(pronto)buscar();});}
+$('#f-trib').onchange=()=>{const v=$('#f-trib').value;if((v==='TRF1'||v==='')&&!trfN)trfMais();if(v==='SENT'||v==='')sentCarrega();trfInfo();buscar();};
+const ir0=ir;ir=function(p){ir0(p);if(p==='buscar'||p==='repetitivos')garante();if(p==='modelos')mdAbre();if(p==='analisar'&&typeof fluxo==='function')fluxo(null);};
 $$('nav.tabs button').forEach(b=>b.onclick=()=>ir(b.dataset.p));
 $$('[data-ir]').forEach(b=>b.onclick=e=>{e.preventDefault();ir(b.dataset.ir);});
 if(location.hash&&document.getElementById(location.hash.slice(1)))ir(location.hash.slice(1));

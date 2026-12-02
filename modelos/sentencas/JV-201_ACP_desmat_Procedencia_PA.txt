@@ -1,0 +1,198 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-201
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1001555-91.2020.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Revelia; Imagens de satélite (PRODES/DETER); Recuperação da área e PRAD; Dano moral coletivo; Nexo causal; Inversão do ônus da prova
+Municípios citados: São Félix do Xingu, Pacajá
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1001555-91.2020.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: CICERO ALVES DE SOUSA, JOAO PEREIRA DA SILVA
+
+Advogados do(a) REU: ALFREDO BERTUNES DE ARAUJO - GO35515, JOSE HENRIQUE BONELA DINON - PA31611
+
+SENTENÇA
+
+Tipo A - Resolução CJF 535/2006
+
+I - Relatório
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal e pelo IBAMA contra João Pereira da Silva e Cícero Alves de Sousa, por suposto desmatamento ilegal de floresta amazônica no município de São Félix do Xingu/PA, com base em dados do PRODES/INPE e Cadastro Ambiental Rural – CAR (ID 235205853).
+
+A contestação de João Pereira da Silva (ID 659075953) alegou inépcia da inicial e inexistência de vínculo territorial entre a propriedade do réu (situada em Pacajá/PA) e a área desmatada . Defendeu a necessidade de prova pericial in loco, a incompatibilidade entre indenização e reparação direta, e contestou a metodologia de cálculo dos danos e o cabimento do dano moral coletivo.
+
+O juízo decretou a revelia de Cícero Alves de Sousa e, com base no princípio da precaução,
+
+determinou a inversão do ônus da prova (ID 1135926254). O MPF apresentou réplica (ID 1195604247), reiterando os pedidos e defendendo a suficiência da documentação geoespacial anexada.
+
+Em manifestação posterior (ID 1289356266), o réu João Pereira da Silva requereu perícia técnica especializada, sugerindo a realização prévia de análise técnica pelo MPF, como ocorreu em outro processo semelhante (ACP nº 1001841-63.2020.4.01.3907), em que se reconheceu a inexistência de sobreposição entre área desmatada e CAR, levando à extinção da ação (documento ID 1289356269).
+
+II – Saneamento
+
+Efeitos da Revelia
+
+Nos termos do art. 344 do Código de Processo Civil (CPC), a revelia implica a presunção de veracidade dos fatos alegados pelo autor, salvo quando se tratar de direitos indisponíveis Esclarece-se que os direitos indisponíveis que impediriam a aplicação da revelia são aqueles inerentes ao patrimônio jurídico do réu, o que não é o caso aqui, onde se discute o direito indisponível da coletividade ao meio ambiente ecologicamente equilibrado, conforme o art. 225 da Constituição Federal.
+
+Assim, aplica-se a presunção de veracidade dos fatos narrados pela parte autora, tendo o ré permanecido revel, conforme entendimento pacificado pelo Superior Tribunal de Justiça (STJ, REsp 1544541/PE, Rel. Min. Humberto Martins, julgado em 17/11/2015).
+
+Produção de Provas
+
+A análise do pedido de condenação em pagamento de indenização por danos materiais ao meio ambiente prescinde da produção de prova pericial, quando presentes no processo, parâmetros que podem orientar a sua aferição e o respectivo valor indenizável.
+
+Na hipótese dos autos, a perícia não é necessária para identificação do dano, visto que por meio dos documentos que acompanham a inicial é possível verificar a sua existência, localização, dimensão e o período em que ocorreu.
+
+O entendimento encontra consonância nos recentes julgados do Tribunal Regional Federal da 1ª Região (AC 1000400-93.2019.4.01.3903. Relatora: Desembargadora Federal Ana Carolina Roman, 12ª Turma. PJe: 27/03/2024) sobre o tema:
+
+“É sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescinde de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o corresponde valor indenizável.”
+
+Nesses termos, indefiro a produção de prova pericial requerida.
+
+Ademais, considerando que o processo encontra-se em condições de ser sentenciado, uma vez que, apesar de se tratar de questão de direito e de fato, não decorre da instrução dos autos a necessidade de produção de prova em audiência, passo ao julgamento antecipado da lide na forma do art. 355, do CPC.
+
+III – Fundamentação
+
+1. Preliminares
+
+1.1. Inépcia da Petição Inicial
+
+A defesa técnica apresentada por João Pereira da Silva suscita, como matéria preliminar, a alegação de inépcia da petição inicial, com fundamento no art. 330, I, do CPC. Sustenta que haveria ausência de nexo de causalidade entre o réu e a área desmatada, por suposta discrepância entre a localização do imóvel constante no Cadastro Ambiental Rural – CAR (município de Pacajá/PA) e a área de desmatamento apontada (município de São Félix do Xingu/PA).
+
+A preliminar não merece acolhimento. A petição inicial apresenta causa de pedir clara, acompanhada de farta documentação técnica, incluindo dados oficiais do sistema PRODES/INPE e informações vetoriais do CAR, que demonstram a sobreposição entre os polígonos de desmatamento e os imóveis atribuídos aos réus. A narrativa está devidamente articulada com os pedidos e atende aos requisitos dos arts. 319 e 320 do CPC.
+
+Conforme salientado pelo MPF na réplica (ID 1195604247), os dados georreferenciados foram produzidos com base em tecnologia de sensoriamento remoto e carregam presunção de confiabilidade e legitimidade, especialmente quando produzidos por órgãos oficiais da Administração Pública federal.
+
+Assim, afasto a preliminar de inépcia da petição inicial.
+
+2. Mérito
+
+As questões suscitadas nos autos dizem respeito à responsabilização civil ambiental por desmatamento ilegal ocorrido em área de vegetação nativa da Amazônia Legal, sem autorização do órgão competente, com fundamento no regime jurídico da Política Nacional do Meio Ambiente (Lei nº 6.938/81), nos princípios constitucionais ambientais (art. 225 da CF), e no sistema processual de tutela coletiva.
+
+A análise demanda a apreciação de três eixos fundamentais: (i) a existência do dano ambiental, (ii) o nexo de causalidade com o espólio réu e (iii) a extensão da responsabilidade civil, incluindo a cumulação de obrigações de fazer e de indenizar, além da validade da inversão do ônus da prova.
+
+2.1. Réu: Cícero Alves de Sousa
+
+A responsabilidade civil por danos ambientais é objetiva, nos termos do art. 14, §1º, da Lei n.º 6.938/1981 (Política Nacional do Meio Ambiente), sendo desnecessária a prova de dolo ou culpa, bastando a demonstração do nexo causal entre o ato ilícito e o dano ambiental.
+
+Nos termos da Certidão (ID 763949624), o réu não apresentou contestação, resultando em sua revelia, conforme o art. 344 do Código de Processo Civil (CPC/2015). Isso leva à presunção de veracidade dos fatos alegados pelo autor.
+
+O MPF descreveu, na Petição Inicial que “O demandado CICERO ALVES DE SOUSA é responsável pelo desmatamento de 121 hectares segundo dados do CAR.”
+
+A revelia, portanto, torna incontroversos os fatos alegados, principalmente quando amparados por provas documentais robustas, como (i) imagens de satélite e delimitação de polígonos de desmatamento o r i u n d o s d o s i s t e m a P R O D E S / I N P E , ( i i ) r e g i s t r o d o C A R n º P A - 1 5 0 7 3 0 0 - B9B5B53C88A948B3B5DD39558B37D10F, que associa o imóvel à titularidade do réu, e (iii) documentação
+
+técnica produzida pelo IBAMA e MPF, incluindo Demonstrativo de Alteração da Cobertura Vegetal e Nota Técnica nº 02001.001.000483/2016-33, que evidenciam a correspondência entre a área desmatada (121 hectares) e o imóvel a ele vinculado. Tal conjunto demonstra com segurança o nexo entre a área degradada e a responsabilidade objetiva do réu, conforme previsto no art. 14, §1º, da Lei nº 6.938/81.
+
+2.2. Réu: João Pereira da Silva
+
+O conjunto probatório dos autos demonstra, com base em fontes oficiais (PRODES/INPE, CAR, documentos técnicos do IBAMA), a ocorrência de desmatamento não autorizado na região de São Félix do Xingu/PA, em área com 464 hectares de floresta primária. Deste total, 185 hectares foram atribuídos ao réu João Pereira da Silva, conforme vinculação territorial identificada por cruzamento de dados vetoriais.
+
+A defesa sustenta que o CAR do réu localiza-se em Pacajá/PA e que não teria qualquer relação com a área desmatada. Contudo, como bem destacou o MPF, a alegação carece de respaldo técnico nos autos. A presunção relativa de veracidade dos dados do CAR (iuris tantum), aliada à consistência dos sistemas PRODES/INPE, desloca ao réu o ônus de demonstrar a inexistência de vinculação com a área danificada.
+
+Nos termos do art. 373, §1º, do CPC, e da Súmula 618 do STJ:
+
+“A inversão do ônus da prova aplica-se às ações de degradação ambiental.”
+
+Dessa forma, diante da documentação robusta apresentada pelo MPF, não tendo o réu apresentado prova técnica suficiente para afastar o nexo, subsiste a responsabilização pelo dano, nos termos da legislação ambiental.
+
+Ademais, o sistema PRODES/INPE, associado aos dados do CAR, constitui meio de prova dotado de confiabilidade técnica e reconhecimento institucional. Além disso, a jurisprudência ambiental brasileira tem aceitado, reiteradamente, a utilização de imagens de satélite e sobreposições geoespaciais como prova válida da ocorrência e extensão de dano ambiental, quando oriundas de fontes oficiais.
+
+Não se vislumbra também qualquer vício nos documentos apresentados, nem equívoco similar àquele verificado na ACP nº 1001841-63.2020.4.01.3907. O simples fato de haver erro em caso distinto, não transfere automaticamente presunção de falha ao presente feito, cujos dados são específicos, atualizados e foram ratificados pelo MPF na réplica.
+
+3. Dever de Reparação e Indenização
+
+3.1. Da Possibilidade de Cumulação de Pedidos
+
+Admito a possibilidade de cumulação da obrigação de fazer (recuperação ambiental), com indenização por danos materiais e morais coletivos, conforme reconhecido no REsp 1198727/MG (Rel. Min. Herman Benjamin).
+
+A cumulação atende ao princípio da reparação integral do dano ecológico e reflete a natureza multifacetada da degradação ambiental: exige-se a recomposição, mas também a compensação pelo desequilíbrio causado e pela ofensa à coletividade e ao patrimônio comum.
+
+3.2. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação
+
+integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. Os réus deverão promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+3.3. Indenização por Danos Materiais
+
+Foi requerida a indenização por danos materiais, pelos réus, nos seguintes valores: João Pereira da Silva no montante de R$ 1.987.270,00 e Cícero Alves de Sousa no montante de R$ 1.299.782,00.
+
+Conforme explanado acima, o dano ambiental narrado na inicial encontra-se devidamente comprovado, não havendo dúvida da supressão florestal de 306 hectares de floresta nativa em terras de domínio público da União, sem autorização da autoridade ambiental competente, assim como não subsiste controvérsia acerca da responsabilidade pelo dano.
+
+No tocante a quantificação do dano material, a Nota Técnica 02001.000483/2016- 33 DBFLO/IBAMA dispõe para cada hectare de área desmatada o valor a ser indenizado é de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais). Sendo assim, considerar tal valor (306 ha x R$ 10.742,00 = R$ 3.287.052,00) é razoável para recuperação da área degradada. Importante frisar que, a despeito de o cálculo apresentado pelo Parquet ter sido produzido unilateralmente, pois confeccionado sem intervenção dos réus, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade dos demandados.
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206-64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+3.4. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 164.352,60 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802- 3.2010.4.01.3900 - 6ª
+
+Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+IV – Dispositivo
+
+Ante o exposto, com fundamento no art. 487, I, do CPC, julgo procedente a Ação Civil Pública movida pelo Ministério Público Federal para:
+
+1. Condenar os réus ao pagamento de indenização por danos materiais, conforme descrito a seguir, a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração) (Art. 398, do Código Civil e Súmula n.º 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública):
+
+1.a. João Pereira da Silva: responsável pelo desmatamento de 185 hectares. Valor da condenação por danos materiais: R$ 1.987.270,00.
+
+1.b. Cícero Alves de Sousa: responsável pelo desmatamento de 121 hectares. Valor da condenação por danos materiais: R$ 1.299.782,00.
+
+2. Condenar os réus ao pagamento de indenização por danos morais coletivos, conforme descrito a seguir, no valor correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública):
+
+2.a João Pereira da Silva: R$ 99.363,50.
+
+2.b Cícero Alves de Sousa: R$ 64.989,10.
+
+2. Condenar os réus à recomposição da área degradada indicada na inicial (306 ha). O réu deverão apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+3. Determinar que os réus apresentem laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+4. Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+5. Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+6. Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação
+
+integral;
+
+7. Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente.
+
+Intimem.
+
+Redenção-PA, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 03/04/2025

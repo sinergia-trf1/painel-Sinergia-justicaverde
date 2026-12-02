@@ -1,0 +1,702 @@
+==================== JV-139 · Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Procedência ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-139
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Procedência
+Processo: 1000687-38.2023.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência
+Temas: Dano ambiental e responsabilidade civil
+Pontos enfrentados: Tutela de urgência na sentença; Obrigação propter rem
+Municípios citados: Torixoréu, Novo São Joaquim
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000687-38.2023.4.01.3605
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: WAGNER DELFINO MUNIZ
+
+REPRESENTANTES POLO ATIVO: ELLEN MARCELE BARBOSA GUEDES TAMBELINI - MT14344/O e JESSIKA JENNY MODESTO LIMA - MT29621/O
+
+POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação anulatória de débito fiscal, cumulada com declaração de inexistência de relação jurídico-tributária e pedido de tutela de urgência, ajuizada por WAGNER DELFINO MUNIZ em face da UNIÃO FEDERAL – FAZENDA NACIONAL.
+
+O autor narra que foi indevidamente lançado como sujeito passivo de créditos tributários de Imposto Territorial Rural – ITR, relativos aos exercícios de 2017 e 2018, referentes ao imóvel rural denominado Fazenda São Tomaz Cachoeirinha, situado no município de Torixoréu/MT.
+
+Sustenta que alienou o referido imóvel em 17/11/2011, conforme matrícula n.º 57.708, transcrita e atualizada, com averbação da transmissão da propriedade. Desde então, não exerceria mais posse ou domínio sobre o bem, não sendo, portanto, legítimo sujeito passivo da obrigação tributária. Aponta, ainda, que entregas de DITR posteriores ocorreram por equívoco, sem que isso configure reconhecimento voluntário da obrigação tributária.
+
+Requereu tutela de urgência para suspender a exigibilidade dos créditos
+
+fiscais lançados e viabilizar a expedição de Certidão Negativa de Débito (CND), essencial para continuidade de sua atividade agropecuária. A tutela foi deferida (ID 1638382862), após análise da documentação juntada e do perigo de dano irreparável ao exercício da atividade econômica.
+
+A União apresentou contestação (ID 1663929954), em que não impugnou a alienação, mas sustentou que o autor continuou figurando como declarante no CAFIR até 2021, e solicitou a suspensão do feito para manifestação da Receita Federal sobre supostos vícios nos lançamentos.
+
+O autor apresentou impugnação à contestação (ID 1670467476), ratificou sua posição jurídica, refutou a alegada intenção de parcelamento e reiterou o pedido de julgamento antecipado da lide.
+
+A União manifestou-se (ID 2083318172), juntando informações da Receita Federal, segundo as quais o autor teria entregado declarações do ITR voluntariamente e que a inexistência de averbação de reserva legal invalidaria as isenções aplicadas.
+
+Vieram os autos conclusos.
+
+II – FUNDAMENTAÇÃO
+
+Presentes os elementos probatórios e tendo em vista a documentação registral clara, a lide comporta julgamento antecipado, nos termos do art. 355, I, do CPC.
+
+Nos termos do art. 29 do Código Tributário Nacional c/c art. 1º da Lei 9393/1996, o fato gerador do ITR ocorre em 1º de janeiro de cada exercício, e seu sujeito passivo é, por expressa previsão legal (art. 121, I, do CTN), o proprietário, o titular do domínio útil ou o possuidor a qualquer título do imóvel rural.
+
+O autor comprovou documentalmente que a propriedade do imóvel foi transferida em 2011, mediante registro da escritura pública de compra e venda na matrícula do imóvel (ID 1565781855 – pág. 3), o que configura transmissão da propriedade nos termos do art. 1.245 do Código Civil. Ainda que tenha continuado figurando como declarante no sistema eletrônico (CAFIR), o vínculo jurídico com o imóvel cessou formalmente com o registro imobiliário.
+
+Assim, nota-se que o autor procedeu à venda do imóvel em período anterior ao lançamento dos créditos tributários, relativos a 2017 e 2018, constando ainda que na data da venda foi apresentada Certidão Negativa de Débitos relativos ao ITR – NIRF: 3463474-6 (ID 1565781855 – pág. 3).
+
+Registre-se que a obrigação tributária pelo pagamento do ITR configura-se uma obrigação propter rem, ou seja, a obrigação tributária acompanha o imóvel independente da alteração da titularidade deste.
+
+Nessa toada, o autor não pode ser responsabilizado pelos débitos mencionados, pois não se pode exigir deste o pagamento do ITR devido à época, considerando a anterior alienação e sucessão tributária ocorrida, na forma do art. 130 do CTN.
+
+O argumento da Receita Federal de que o autor teria “assumido espontaneamente o polo passivo” por ter continuado transmitindo declarações do ITR não altera a natureza jurídica da relação tributária, pois não há previsão legal para a atribuição de responsabilidade tributária por mera conduta administrativa desvinculada do fato gerador. A entrega da DITR, ainda que indevida, não é fato constitutivo de obrigação tributária e, portanto, não gera legitimidade ativa para o lançamento em nome do autor.
+
+Nesse sentido:
+
+TRIBUTÁRIO. EMBARGOS À EXECUÇÃO FISCAL. ITR. FATO GERADOR.
+
+PROPRIEDADE DOMÍNIO ÚTIL. ARTIGO 31 CTN. OBRIGACÃO PROPTER REM.
+
+ARTIGO 130 CTN. NÃO RESTOU COMPROVADA A VENDA DO IMÓVEL DESIGNADO.
+
+RECURSO IMPROVIDO. 1. O Imposto sobre a Propriedade Territorial Rural (ITR) tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, como definido na lei civil, localizado fora da zona urbana do Município, nos termos dos artigos 29 e 31, do CTN, e do artigo 4º da Lei nº 9.393/96. 2. A obrigação tributária pelo pagamento do ITR configura-se uma obrigação propter rem, ou seja, a obrigação tributária acompanha o imóvel independente da alteração da titularidade deste. O proprietário do imóvel na época da ocorrência do fato gerador é parte passiva legítima para responder pelo débito tributário. 3. O conjunto probatório não é suficiente para a pretensão, mantendo-se a higidez da imposição tributária tendo em vista que não se comprovou a venda do bem em destaque, pela documentação analisada. 4. Apelação improvida.
+
+(AC 0003053-55.2014.4.01.3905, JUIZ FEDERAL RODRIGO PINHEIRO DO
+
+NASCIMENTO, TRF1 - DÉCIMA-TERCEIRA TURMA, PJe 23/11/2023 PAG.)
+
+PROCESSUAL CIVIL. TRIBUTÁRIO. TUTELA PROVISÓRIA. AÇÃO
+
+ORDINÁRIA: (ITR). DÉBITOS TRIBUTÁRIOS VENCIDOS. RESPONSABILIDADE
+
+TRIBUTÁRIA DO ADQUIRENTE. SUSPENSÃO DA EXIGIBILIDADE (ART. 151, V, DO
+
+CTN). NECESSIDADE DE DILAÇÃO PROBATÓRIA. INCOMPATÍVEL COM JUÍZO DE
+
+COGNIÇÃO SUMÁRIA. AGRAVO DE INSTRUMENTO NÃO PROVIDO. 1. Agravo de instrumento, interposto pela parte executada contra decisão que indeferiu pedido de antecipação dos efeitos da tutela nos autos da ação ordinária n.º 100229- 62.2021.4.01.3605, consistente na suspensão da exigibilidade do crédito tributário relativo às competências 2013 e 2014 do ITR (relacionado ao imóvel NIRF 4.250.581-0). 1.1 - O agravante alega que não era proprietário do imóvel localizado no município de Novo São Joaquim, nesse período, e, que não consta o seu nome nas CDA's. 2. Nos termos do artigo 300, caput, para a concessão da tutela de urgência é necessário que a parte requerente apresente elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo, sendo vedada tal providência quando houver perigo de irreversibilidade do provimento antecipado (art. 300, § 3º, do CPC). 3. A obrigação tributária, quanto ao IPTU e ao ITR, acompanha o imóvel em todas as suas mutações subjetivas, ainda que se refira a fatos imponíveis anteriores à alteração da titularidade do imóvel, exegese que encontra reforço na hipótese de responsabilidade tributária por sucessão prevista nos artigos 130 e 131, I, do CTN, verbis: "Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos
+
+a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, subrogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação. Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sobre o respectivo preço". Art. 131. São pessoalmente responsáveis: I - o adquirente ou remitente, pelos tributos relativos aos bens adquiridos ou remidos; (Vide Decreto Lei nº 28, de 1966) (...)" RESP - 1073846, 1ª Seção, DJE 18.12.2009) 4. A obrigação tributária pelo pagamento do ITR configura-se uma obrigação propter rem, ou seja, a obrigação tributária acompanha o imóvel independente da alteração da titularidade deste. 5. A obrigação tributária, quanto ao IPTU e ao ITR, acompanha o imóvel em todas as suas mutações subjetivas, ainda que se refira a fatos imponíveis anteriores à alteração da titularidade do imóvel, exegese que encontra reforço na hipótese de responsabilidade tributária por sucessão prevista nos artigos 130 e 131, I, do CTN. 6. O conjunto probatório sumário não é suficiente para a pretensão, mantendo-se a higidez da imposição tributária, o que, no desdobrar da instrução/dialética, poderá resultar em sentença de outro viés. 7. Agravo de instrumento não provido.
+
+(AG 1044648-48.2021.4.01.0000, JUIZ FEDERAL ITAGIBA CATTA PRETA NETO
+
+(CONV.), TRF1 - SÉTIMA TURMA, PJe 19/08/2022 PAG.)
+
+As questões relativas à ausência de averbação da reserva legal (ARL) na matrícula, levantadas pela Receita Federal, não afetam o mérito da presente demanda, pois não foram objeto do lançamento impugnado sob a perspectiva de responsabilidade por isenção, mas sim quanto à legitimidade do sujeito passivo. Ademais, não se discute aqui a legalidade do valor lançado, mas a legitimidade do contribuinte indicado como responsável tributário.
+
+Verificada, pois, a ausência de relação jurídica tributária entre as partes desde 2012, e a nulidade dos lançamentos de ITR em face do autor relativos aos exercícios de 2017 e 2018, impõe-se a procedência da demanda.
+
+III – DISPOSITIVO
+
+Ante o exposto, confirmo a tutela antecipada e JULGO PROCEDENTE o pedido, com resolução do mérito (art. 487, I, CPC), para:
+
+1) Declarar a inexistência de relação jurídico-tributária entre o autor e a União Federal (Fazenda Nacional) quanto ao imóvel rural denominado Fazenda São Tomaz Cachoeirinha, localizado em Torixoréu/MT, desde o exercício de 2012;
+
+2) Anular os lançamentos de ITR referentes aos exercícios de 2017 e 2018, constantes dos processos administrativos 10183.738945/2021-93 e 10183.738946/2021- 38;
+
+3) Determinar à União a emissão da Certidão Negativa de Débitos (CND), ou Certidão Positiva com Efeitos de Negativa (CPDEN), em nome do autor, enquanto inexistentes outros débitos regulares em seu nome.
+
+Condeno a União ao pagamento das custas processuais e dos honorários
+
+advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, atualizado, nos termos do art. 85, §3º, I, do CPC.
+
+Interposto eventual recurso, caberá à Secretaria intimar a parte contrária para contrarrazões, e, na sequência, remeter os autos ao Tribunal Federal da 1ª Região.
+
+Após o transcurso do prazo recursal, arquivem-se.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 08/04/2025
+
+==================== JV-323 · Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Procedência ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-323
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Procedência
+Processo: 1006715-86.2023.4.01.4101
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO (Ji-Paraná/RO)
+Tipo: Sentença tipo A · Data: 12/04/2025
+Resultado: Procedência
+Temas: Dano ambiental e responsabilidade civil
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ji-Paraná-RO
+
+2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1006715-86.2023.4.01.4101
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+AUTOR: SOSAL COMERCIO DE PRODUTOS AGROPECUARIOS LTDA - EPP
+
+Advogados do(a) AUTOR: OSVALDO NAZARENO SILVA BARBOSA - RO6944, WILSON DE PAULO RIBEIRO - RO13544
+
+REU: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+Trata-se de ação anulatória de débito fiscal ajuizada por Sosal Comércio de Produtos Agropecuários Ltda – EPP contra o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com o objetivo de declarar a inexistência de obrigação de recolher a TCFA, sob alegação de que a empresa não exerce atividade potencialmente poluidora (ID 1928693666).
+
+A parte autora sustenta que houve equívoco na sua classificação junto ao Cadastro Técnico Federal, sendo autuada com base em atividade que jamais exerceu, qual seja, torrefação de café e produção de alimentos. Requereu a nulidade do débito e do auto de infração, apresentando documentos e alegando que o fato gerador da TCFA não se configura em seu caso.
+
+A justiça gratuita foi indeferida por decisão judicial, com fundamento na ausência de
+
+comprovação da hipossuficiência por se tratar de pessoa jurídica, sendo determinada a intimação para pagamento das custas sob pena de cancelamento da distribuição (ID 2071622187).
+
+O IBAMA apresentou contestação defendendo a legalidade da cobrança, com base na previsão legal (Lei 6.938/81), na jurisprudência do STF e na inscrição da autora em atividade listada no Anexo VIII da norma. Alegou que o fato gerador é periódico e independe de fiscalização in loco (ID 2126574697).
+
+Na réplica, a autora reafirma que nunca desenvolveu atividade poluidora, que a cobrança é baseada em erro cadastral e que não houve prova concreta de exercício de atividade sujeita à TCFA. Invocou precedentes do STJ que exigem prova do efetivo exercício da atividade e reiterou pedido de anulação do débito e produção de prova testemunhal (ID 2129735104).
+
+II – Saneamento
+
+Produção de Provas
+
+Nos termos do art. 355, I e II, do CPC, o julgamento antecipado do mérito é cabível, pois não há necessidade de produção de outras provas além das já constantes nos autos, que são suficientes para formar o convencimento do juízo.
+
+III - Fundamentação
+
+A questão posta em juízo está apta a julgamento, razão pela qual o promovo nesta oportunidade processual, com base no art. 355, I, do Código de Processo Civil, destacando que não há necessidade de produção de outras provas além das que constam dos autos, como se pode observar das manifestações das partes.
+
+Pretende a parte requerente anular procedimento administrativo instaurado em seu desfavor pelo IBAMA, referentemente à exigibilidade da Taxa de Controle e Fiscalização Ambiental – TCFA, relativa ao período de 2021 a 2023, inserta na hipótese de incidência de prática de atividade prevista no item 16 do Anexo VIII da Lei nº 6.938/81, com a redação da Lei nº 10.165/00, referente à “fabricação de alimentos e bebidas”.
+
+O cerne da controvérsia reside em saber se a atividade efetivamente exercida pela parte autora enquadra-se entre aquelas consideradas potencialmente poluidoras ou utilizadoras de recursos naturais e, portanto, sujeitas ao recolhimento da TCFA.
+
+Nos termos do art. 17-B da Lei nº 6.938/81, o fato gerador da TCFA é "o exercício regular do poder de polícia conferido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA para controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais". Como estabelecido pelo art. 17-C, o sujeito passivo da exação é a pessoa física ou jurídica que exerça as atividades listadas no Anexo VIII da referida norma.
+
+A constitucionalidade desse tributo já foi reconhecida pelo STF, como se extrai da ementa abaixo:
+
+Agravo regimental em recurso extraordinário. Direito tributário e ambiental. Taxa de Controle e Fiscalização Ambiental (TCFA). IBAMA. Proteção do meio ambiente. Competência
+
+comum a todos os entes da federação. Acórdão em sintonia com a jurisprudência. Precedentes. 1. O Supremo Tribunal Federal já assentou a constitucionalidade da Taxa de Controle e Fiscalização Ambiental (TCFA) ante a competência comum das unidades federadas quanto à proteção do meio ambiente. Não destoa dessa orientação a compreensão do Tribunal de Origem de que, tendo o IBAMA, à luz da LC n º 140/11, competência supletiva para fiscalizar atividade que, embora licenciada por órgão estadual, gere risco de dano ambiental, é válida a cobrança da taxa em questão. 2. Agravo regimental ao qual se nega provimento, com imposição de multa de 1% (um por cento) do valor atualizado da causa (art. 1.021, § 4º, do CPC). 3. É inaplicável a majoração dos honorários prevista no art. 85, § 11, do novo Código de Processo Civil, uma vez que não houve o arbitramento de honorários sucumbenciais pela Corte de Origem.(RE 1.397.536, rel. DIAS TOFFOLI, p. 28.11.2022)
+
+Todavia, a presunção de legalidade não exime o Poder Público da correta verificação do enquadramento fático da atividade exercida, sob pena de tornar exigível tributo sem fato gerador.
+
+No caso dos autos, os documentos apresentados pela parte autora – especialmente o contrato social e as alterações posteriores (IDs citados na inicial), além da documentação administrativa juntada – evidenciam que a empresa atua no comércio varejista de produtos agropecuários industrializados, como ferramentas, rações, sementes, medicamentos veterinários e produtos afins, sem que haja qualquer atividade de produção ou industrialização de alimentos ou bebidas. Tais atividades não estão compreendidas no Anexo VIII da Lei nº 6.938/81, o que afasta a configuração do fato gerador da TCFA.
+
+Nesse ponto, merece destaque o seguinte precedente do TRF da 4ª Região, plenamente aplicável ao caso:
+
+TRIBUTÁRIO. TCFA. FATO GERADOR. EXERCÍCIO DE ATIVIDADE
+
+POTENCIALMENTE POLUIDORA OU UTILIZADORA DE RECURSOS NATURAIS . NÃO
+
+OCORRÊNCIA. INEXIGIBILIDADE DO TRIBUTO. 1. A mera inscrição da empresa no Cadastro Técnico Federal do IBAMA não autoriza a cobrança da TCFA, sendo necessária a efetiva ocorrência do fato gerador do tributo, conforme o art . 17-B da Lei nº 6.938/81, isto é, o exercício de uma das atividades potencialmente poluidoras ou utilizadoras de recursos naturais previstas na legislação. 2. Hipótese em que, dentre as atividades descritas no contrato social vigente na época dos fatos geradores, nenhuma corresponde direta ou indiretamente à atividade elencada na notificação de lançamento. (TRF-4 - AC: 50024289420194047002 PR, Relator.: LUCIANE AMARAL CORRÊA MÜNCH, Data de Julgamento: 14/06/2023, PRIMEIRA TURMA)
+
+Logo, não havendo nos autos prova de que a parte autora exerceu, no período em análise, qualquer das atividades descritas no Anexo VIII, impõe-se reconhecer a inexistência de fato gerador da TCFA.
+
+IV - Dispositivo
+
+Diante do exposto, JULGO PROCEDENTE o pedido formulado por Sosal Comércio de Produtos Agropecuários Ltda – EPP para:
+
+a) declarar a nulidade do crédito tributário referente à Taxa de Controle e Fiscalização
+
+Ambiental – TCFA, representado pela CDA nº 132419;
+
+b) anular o ato administrativo que enquadrou a parte autora como praticante de atividade sujeita à TCFA, por indevido enquadramento fático da atividade exercida;
+
+c) determinar ao IBAMA que se abstenha de praticar quaisquer atos tendentes à inscrição da autora em cadastros restritivos de crédito, bem como à imposição de penalidades decorrentes da cobrança ora anulada.
+
+Sem condenação em custas, conforme o disposto na legislação vigente.
+
+CONDENO o IBAMA ao pagamento de honorários advocatícios, nos termos do art. 85, § 4º, III, do CPC, fixados em 10% sobre o valor atualizado da causa.
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal. Eventual apelação terá efeito suspensivo (art. 1.012 do CPC).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Ji-Paraná-RO, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 12/04/2025
+
+==================== JV-387 · Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Outro resultado ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-387
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Outro resultado
+Processo: 1014164-98.2023.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Outro resultado
+Temas: Dano ambiental e responsabilidade civil
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1014164-98.2023.4.01.4100
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: BINGOOL MOTOS E NAUTICA LTDA
+
+REPRESENTANTES POLO ATIVO: BRENO DIAS DE PAULA - RO399-B
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS -
+
+IBAMA
+
+SENTENÇA
+
+RELATÓRIO
+
+Trata-se de demanda proposta por BINGOOL MOTOS E NÁUTICA LTDA em desfavor do INSTITUTO BRASILEITO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA -, objetivando, em sede de tutela cautelar antecedente, de forma liminar, que o débito fiscal da Taxa de Controle e Fiscalização Ambiental (TCFA) não impeça a emissão de Certidão Negativa ou Positiva com Efeito Negativo em seu nome até o início da Execução Fiscal pela autarquia.
+
+Custas recolhidas conforme id 1761673053.
+
+O pedido de tutela cautelar em caráter antecedente foi indeferido e determinado o aditamento da inicial (id 1781959560).
+
+A parte autora aditou a inicial (id 1822678655) em que alega a inexigibilidade da TCFA em face da violação do princípio da referibilidade, ilegalidade face à Lei 6.938/81 (arts. 17-B e D) e violação à isonomia e proporcionalidade (CF/88, art. 5º, caput e LIV). Com isso, requer a anulação do lançamento fiscal da taxa de controle e fiscalização ambiental (TCFA).
+
+O IBAMA apresentou contestação em que alega preliminarmente a existência de litispendência em relação à ação coletiva n. 1005825-58.2019.4.01.3400 ou a suspensão do feito. No mérito, requer a improcedência do pedido (id 2059139669).
+
+A parte autora apresentou réplica (id 2091468694).
+
+Foi determinada a intimação do IBAMA para apresentar cópia da inicial da ação que aponta existir litispendência (id 2135629048), o que foi atendido pelo réu (id 2138675058).
+
+Intimada, a parte autora destacou que não se vincula à atividade de comercialização de óleo ou outras substâncias sujeitas à fiscalização do IBAMA e requereu a produção de prova pericial contábil (id 2141130638).
+
+A decisão de id 2158141143 indeferiu o pedido de produção de provas e determinou o julgamento antecipado da lide.
+
+A parte autora apresentou pedido de reconsideração no id 2162515611.
+
+Vieram os autos conclusos para julgamento.
+
+FUNDAMENTAÇÃO
+
+1. PRODUÇÃO DE PROVA
+
+O pedido de reconsideração não merece ser acolhido, conforme já decidido, pois a realização de prova pericial é irrelevante para a solução da controvérsia. Os elementos trazidos nos autos pelas partes perfazem substrato que permite a elaboração de um juízo de valor motivado sobre o cabimento ou não do pleito deduzido pela autora.
+
+2. LITISPENDÊNCIA E PEDIDO DE SUSPENSÃO
+
+Cabe pontuar que a existência de coletiva não induz litispendência em relação à ação individual. O direito processual brasileiro admite a coexistência de ação coletiva e ação individual que postulem o reconhecimento de um mesmo direito (nesse sentido TRF da 4ª Região em AG 5006637-87.2024.4.04.0000, rel. MARCELO DE NARDI, j. 2.4.2024). Ao propor a ação individual o postulante renuncia tacitamente aos efeitos da ação coletiva.
+
+Destarte, como a existência de ação coletiva não impõe restrição à propositura de ação individual e, como não há requerimento da parte autora para que a ação seja suspensa (art. 104 do CDC), tampouco determinação de instância superior, não há falar em suspensão do processo.
+
+Logo, rejeito as preliminares.
+
+3. MÉRITO
+
+A TCFA - Taxa de Controle e Fiscalização Ambiental é cobrada em decorrência do poder de polícia do IBAMA. Tem por fato gerador o serviço efetivamente prestado, consistente no controle e fiscalização das atividades potencialmente poluidoras e fiscalizadoras de recursos naturais. A constitucionalidade desse tributo já foi reconhecida pelo STF, como se extrai da ementa abaixo:
+
+Agravo regimental em recurso extraordinário. Direito tributário e ambiental. Taxa de Controle e Fiscalização Ambiental (TCFA). IBAMA. Proteção do meio ambiente. Competência comum a todos os entes da federação. Acórdão em sintonia com a jurisprudência. Precedentes. 1. O Supremo Tribunal Federal já assentou a constitucionalidade da Taxa de Controle e Fiscalização Ambiental (TCFA) ante a competência comum das unidades federadas quanto à proteção do meio ambiente. Não destoa dessa orientação a compreensão do Tribunal de Origem de que, tendo o IBAMA, à luz da LC n º 140/11, competência supletiva para fiscalizar atividade que, embora licenciada por órgão estadual, gere risco de dano ambiental, é válida a cobrança da taxa em questão. 2. Agravo regimental ao qual se nega provimento, com imposição de multa de 1% (um por cento) do valor atualizado da causa (art. 1.021, § 4º, do CPC). 3. É inaplicável a majoração dos honorários prevista no art. 85, § 11, do novo Código de Processo Civil, uma vez que não houve o arbitramento de honorários sucumbenciais pela Corte de Origem.(RE 1.397.536, rel. DIAS TOFFOLI, p. 28.11.2022)
+
+Instituída pela Lei n. 6.938/81, ela recai sobre qualquer pessoa, física ou jurídica, que exerça atividade constante do Anexo VIII da referida lei. Assim, o sujeito que desenvolve quaisquer das atividades arroladas no referido anexo se qualifica como contribuinte do tributo (art. 17—C da Lei 6.938/81, com redação dada pela Lei 10.165/2000):
+
+Art. 17-B. Fica instituída a Taxa de Controle e Fiscalização Ambiental – TCFA, cujo fato gerador é o exercício regular do poder de polícia conferido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA para controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais.
+
+Art. 17-C. É sujeito passivo da TCFA todo aquele que exerça as atividades constantes do Anexo VIII desta Lei.
+
+Por sua vez, o Anexo VIII, estabelece as atividades potencialmente poluidoras e utilizadoras de recursos ambientais, sendo válido transcrever, dada a correlação com o caso sob exame, o disposto no código 18:
+
+Não obstante a autora seja Concessionária Oficial Yamaha, sendo a sua atividade principal a compra e venda de veículos e motocicletas da marca Yamaha, ela exerce como atividade acessória a prestação de serviços de manutenção, entre as quais, inclui-se a troca de óleo lubrificante. Lê-se, a propósito, em seu contrato social (id 1760602638):
+
+Clausula Quarta: A sociedade terá os seguintes objetivos sociais: Comércio a varejo de motocicletas e motonetas; Comércio a varejo de peças e acessórios para motocicletas e motonetas; representantes comerciais e agentes do comércio de peças e acessórios para motocicletas e motonetas; manutenção e reparos de motocicletas e motonetas; comércio a varejo de automóveis, camioneta e utilitários novos; comércio a varejo de automóveis, camionetas e utilitários usados; representantes comerciais e agentes do comércio de veículos automotores; serviços de manutenção e reparação de automóveis; comércio a varejo de pegas € acessórios novos para veículos automotores; comércio a varejo de pneumáticos e câmaras de ar; representantes comerciais e
+
+agentes do comércio de pegas e acessórios novos e usados para veículos automotores; comércio a varejo de peças e acessórios usados para veículos automotores; administração de consórcio.
+
+Logo, as atividades desenvolvidas pela autora estão inseridas no código 18 do anexo VIII, da citada Lei. A cobrança da taxa independe ser a atividade da empresa principal ou secundária.
+
+Para o exercício da atividade relacionada à “troca de óleo lubrificante”, é presumível que a concessionária deverá adquirir o produto, mantê-lo em depósito e, posteriormente, após o uso, armazenar o óleo usado/contaminado (OLUC), resíduo considerado altamente tóxico, até o seu destino final. Desse modo, apesar de acessória, esta atividade está incluída nas hipóteses de incidência da TCFA devido ao seu potencial poluidor. Nesse sentido estão os julgados abaixo:
+
+TRIBUTÁRIO. TCFA. CONSTITUCIONALIDADE. FATO GERADOR. EXERCÍCIO DE
+
+ATIVIDADE POTENCIALMENTE POLUIDORA OU UTILIZADORA DE RECURSOS
+
+NATURAIS. CONCESSIONÁRIA. TROCA DE ÓLEO LUBRIFICANTE. INSCRIÇÃO
+
+NO CADASTRO TÉCNICO FEDERAL. CABIMENTO. EXIGIBILIDADE DA TAXA.
+
+1. Conforme o entendimento consolidado do Supremo Tribunal Federal, é constitucional a Taxa de Controle e Fiscalização Ambiental - TCFA instituída pelo art.
+
+17-B da Lei nº 6.938/81, na redação conferida pela Lei 10.165/2000 2. A imposição de 18
+
+Transporte,
+
+T e r m i n a i s ,
+
+Depósitos e
+
+Comércio
+
+- transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos;
+
+terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos.
+
+Alto
+
+registro no Cadastro Técnico Federal e pagamento da TCFA pelas concessionárias de veículos automotores que, em suas dependências, possuam em depósito e realizem a comercialização e substituição de óleos lubrificantes decorre da própria Lei nº 6.938/81, pois configurada a atividade descrita no código 18 do Anexo VIII, ainda que não se trate de sua atividade principal. (TRF da 4ª Região nos autos 5007876-36.2019.4.04.7200, rel. ALEXANDRE ROSSATO, j. em 18.10.2021 – negritou-se)
+
+Trata-se de pedido de efeito suspensivo interposto em face de sentença que julgou parcialmente procedente o pedido formulado na inicial, para declarar a inexistência de relação jurídica que obrigue as pessoas jurídicas revendedoras de veículos vinculadas às autoras a recolher a TCFA em favor do réu, bem como para determinar ao réu que se abstenha de exigi-la das beneficiárias dessa ação. Sustenta o IBAMA que se trata de taxa cobrada em decorrência do poder de polícia e que a TCFA tem por fato gerador o serviço efetivamente prestado, consistente no controle e fiscalização das atividades potencialmente poluidoras e fiscalizadoras de recursos naturais (art. 17-B), e tem como sujeito passivo quem exerce as atividades constantes de seu Anexo VIII (art. 17-C). Argumenta que no 'Anexo VIII' da lei nº 10.165/2000 estão explicitadas todas as empresas que exploram atividades consideradas potencialmente poluidores e que o armazenamento dos produtos como óleos lubrificantes sujeitam as requeridas aos recolhimento da TCFA. É o relatório. Decido. Inicialmente, não há dúvidas de que a troca de óleo é atividade que não foi afastada daquelas realizadas pelas recorrentes.
+
+Na condição de concessionárias de veículos, a troca de óleo é inerente ao serviço de oficina e assistência veicular que presta as requeridas. Demais, o Supremo Tribunal Federal, ao analisar violação ao art. 150, I, da Constituição (princípio da reserva legal tributária), consignou "ser constitucional a Taxa de Controle e Fiscalização Ambiental"
+
+(AI 860067 AgR/MG, Rel. Min. Rosa Weber, Primeira Turma, DJe 5/3/2015). A requerente alega que as requeridas estão inseridas no anexo VIII, da Lei 10.165/2000, verbis: 18 Transporte, Terminais, Depósitos e Comércio - transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos; terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos. Com efeito, conforme se verifica da legislação de regência, a atividade desenvolvida pelas concessionárias de veículos na troca de óleo lubrificantes está inserida nas hipóteses legais de incidência da Taxa de Controle e Fiscalização Ambiental. Ante o exposto, defiro o pedido de efeito suspensivo à apelação. Intimem-se vis sistema. Após, remetam-se os autos ao arquivo. (TRF da 1ª Região em PEDCONESUS 1017661-09.2020.4.01.0000, rel. AMILCAR MACHADO, pub. 5.10.2020)
+
+DISPOSITIVO
+
+Ante exposto, resolvo o mérito do processo, nos termos do art. 487, I, CPC, para julgar IMPROCEDENTE o pedido inicial.
+
+Condeno a parte autora no pagamento de custas processuais e honorários de advogado, estes que fixo em 10% (dez por cento) sobre o valor da causa, nos termos do art. 85, § 2º, do CPC.
+
+Sentença não sujeita à remessa necessária.
+
+Sentença registrada em meio eletrônico. Havendo interposição de recurso, intime-se a parte contrária para a apresentação de contrarrazões. Sobrevindo sua oferta ou decorrido o prazo para tanto, remeter os autos ao juízo ad quem.
+
+Oportunamente, arquivem-se os autos.
+
+PORTO VELHO, 8 de abril de 2025.
+
+PRISCILA GOULART GARRASTAZU XAVIER
+
+Juíza Federal
+
+Assinado eletronicamente por: PRISCILA GOULART GARRASTAZU XAVIER - 08/04/2025
+
+==================== JV-409 · Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Improcedência ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-409
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Improcedência
+Processo: 1019773-46.2023.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Dano ambiental e responsabilidade civil
+Municípios citados: São Paulo
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1019773-46.2023.4.01.3200
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MOTOBEL MOTORES DE BELEM LTDA
+
+REPRESENTANTES POLO ATIVO: BRUNO FERREIRA DE ALMEIDA - PA015950, LEONIDAS GONCALVES DE ALCANTARA - PA4854 e ANDRE PENNA SOUZA - PA21092 POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação declaratória de inexistência de débito com pedido de tutela de urgência proposta por Motobel Motores de Belém Ltda. em face do IBAMA, visando afastar a cobrança da TCFA no valor de R$ 168.595,23, referente a períodos entre 2015 e 2020. A autora alega que exerce apenas atividade de comércio de máquinas e equipamentos, sem realizar atividade potencialmente poluidora, e que o mero cadastro no CTF não configura fato gerador da obrigação tributária.
+
+O pedido liminar foi indeferido. O IBAMA apresentou contestação afirmando que a própria autora declarou, no CTF, exercer atividade enquadrada como poluidora, sujeita à incidência da taxa, conforme o Código 18 do Anexo VIII da Lei nº 6.938/81, além de invocar normas técnicas e jurisprudência favorável à cobrança.
+
+A autora requereu produção de prova testemunhal e juntada posterior de
+
+documentos. O juízo deferiu a produção da prova oral, porém a autora não apresentou o rol de testemunhas, resultando no cancelamento da audiência e abertura de prazo para alegações finais.
+
+Nas alegações finais, a autora reiterou que não realizava troca de óleo, que estava inativa desde dezembro de 2020 e que, mesmo se reconhecida a incidência da TCFA, esta deveria ser reduzida em razão do baixo potencial poluidor e da receita específica da atividade. O IBAMA ratificou integralmente os termos da contestação e requereu a improcedência dos pedidos.
+
+O processo seguiu para julgamento após a fase de instrução, sem produção de prova testemunhal.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+A Taxa de Controle e Fiscalização Ambiental – TCFA foi instituída pela Lei nº 6.938/1981, com as alterações introduzidas pela Lei nº 10.165/2000, cuja constitucionalidade restou reconhecida pelo Supremo Tribunal Federal, por ocasião do julgamento do Recurso Extraordinário nº 416.601/DF.
+
+Na hipótese dos autos, a controvérsia restringe-se a verificar se a parte autora ostenta, ou não, a condição de sujeito passivo da referida exação, à luz dos fundamentos por ela articulados.
+
+A TCFA, trata-se de taxa instituída em razão do exercício do poder de polícia ambiental, exercido pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. A matéria, foi enfrentada reiteradas vezes pelo Supremo Tribunal Federal reconhecendo a constitucionalidade da TCFA, como também afirmou a competência do IBAMA para sua exigência, uma vez que o fato gerador do tributo reside no exercício do poder de polícia ambiental conferido à entidade (e.g.: RE 401.071- AgR/SC, Rel. Min. Carlos Britto, 1ª Turma, DJ 23.6.2006; RE 452.408-AgR/MG, Rel. Min. Eros Grau, 2ª Turma, DJe 29.6.2007; RE 603.513-AgR/MG, Rel. Min. Dias Toffoli, 1ª Turma, DJe 12.9.2012).
+
+Ademais, é pacífico no Supremo Tribunal Federal o entendimento de que a exigência da TCFA prescinde da efetiva fiscalização in loco no estabelecimento do contribuinte. Mostra-se suficiente, para a validade da cobrança, a existência e manutenção do aparato estatal apto ao exercício do poder de polícia ambiental, conforme jurisprudência consolidada da Corte Suprema:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. AGRAVO INTERNO NA RECLAMAÇÃO.
+
+TAXA DE FISCALIZAÇÃO DE ANÚNCIO – TFA. EFETIVO EXERCÍCIO DO PODER
+
+DE POLÍCIA. NECESSIDADE DE COMPROVAÇÃO. TEMA 217 DA REPERCUSSÃO
+
+GERAL. INDEVIDA APLICAÇÃO DA TESE AO CASO CONCRETO. RECLAMAÇÃO
+
+JULGADA PROCEDENTE. RECURSO DE AGRAVO A QUE SE NEGA
+
+PROVIMENTO. 1. No caso sob exame, o juízo reclamado inverteu a lógica assentada no Tema 217, ao considerar a comprovação de fiscalização como condição sine qua non para o pleno exercício do poder de polícia. 2. Não se pode desconsiderar, quanto a específica situação do Município de São Paulo, o inerente aparato administrativo
+
+que atua em favor do pleno exercício do poder de polícia, conforme reconhecido por esta CORTE na ocasião do julgamento do RE 222.252-AgR, segundo o qual “a cobrança da taxa de localização e funcionamento, pelo Município de São Paulo, prescinde da efetiva comprovação da atividade fiscalizadora, diante da notoriedade do exercício do poder de polícia pelo aparato administrativo dessa municipalidade. Precedentes. - Agravo regimental a que se nega provimento” (RE 222.252-AgR, Rel. Min. ELLEN GRACIE, Primeira Turma, DJ 18/5/2001). 3. Recurso de agravo a que se nega provimento. (STF, Rcl 30326 AgR, Primeira Turma, Relator Ministro Alexandre de Moraes, julgado em 10/02/2015, publicadoem 06/03/2015).
+
+A sujeição passiva à Taxa de Controle e Fiscalização Ambiental – TCFA decorre do exercício, pelo contribuinte, das atividades econômicas previstas na legislação instituidora do tributo. Nos termos do art. 17-C da Lei nº 6.938/1981, considera-se sujeito passivo da exação todo aquele que desenvolve quaisquer das atividades listadas no Anexo VIII do referido diploma legal.
+
+Merece destaque o rol de atividades enquadradas sob o código 08 da classificação normativa, correspondente à categoria "Transporte, Terminais, Depósitos e Comércio", cujas descrições são as seguintes:
+
+transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos; terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos
+
+No caso em exame, verifica-se, a partir do ato constitutivo da parte autora, que um de seus objetivos sociais é a) a atividade comercial em geral do ramo de atacado e varejo, inclusive importação, exportação e representações relacionadas com veículos, motores, máquinas, equipamentos, peças e utensílios em geral, (CNAE 45.30-7-03 e 46.69-9-99); b) a prestação de serviços de manutenção, revisão, conserto, pintura e quaisquer outros relacionados com as mercadorias mencionadas na letra “a” desta cláusula, (CNAE 45.20-0-07). (ID 1610338873).
+
+Contudo, para fins de definição da base de cálculo da TCFA, não possui relevância jurídica a distinção entre atividade principal e atividade secundária realizada pelo contribuinte. O critério legalmente previsto leva em consideração, precipuamente, o potencial poluidor da atividade exercida e a receita bruta auferida pela pessoa jurídica, conforme estabelece a legislação de regência.
+
+Dessa forma, é possível concluir que a atividade desempenhada pela autora – concessionária de veículos – relacionada à comercialização e troca de óleos lubrificantes, que envolve tanto a manipulação quanto a venda desses produtos, enquadra-se nas hipóteses legais de incidência da Taxa de Controle e Fiscalização Ambiental.
+
+Sobre o tema, convém mencionar a orientação do Tribunal Regional Federal da 1ª Região:
+
+PROCESSUAL CIVIL E TRIBUTÁRIO. TAXA DE CONTROLE DE FISCALIZAÇÃO
+
+AMBIENTAL. LITISCONSÓRCIO FACULTATIVO APÓS A DISTRIBUIÇÃO DOS
+
+AUTOS. IMPOSSIBILIDADE . ASSOCIADAS DA AUTORA. ATUAÇÃO NA
+
+MANIPULAÇÃO E COMÉRCIO DE DERIVADOS DE COMBUSTÍVEIS. LEGALIDADE
+
+DA COBRANÇA. PEDIDO IMPROCEDENTE . 1. A recente jurisprudência vem se orientando no sentido de que nosso ordenamento jurídico veda a constituição de litisconsórcio facultativo após o ajuizamento da demanda, ante a violação do Juízo natural ( CF 5º, XXXVII e LIII), devendo a formação do litisconsórcio ativo facultativo acontecer necessariamente no momento da distribuição do feito, pois, do contrário, permitiria ao litigante escolher o órgão julgador que seria responsável pelo processamento e julgamento da sua demanda. Nesse sentido: STJ, REsp 796.064/RJ, Rel . Ministro LUIZ FUX, PRIMEIRA SEÇÃO, julgado em 22/10/2008, DJe 10/11/2008 e AGRAVO DE INSTRUMENTO AI 5001986-15.2019.4.03 .0000. RELATOR:
+
+Desembargador Federal INES VIRGINIA PRADO SOARES, TRF3 - 7ª Turma, eDJF3 Judicial - DATA: 01/07/2020. 2. O Supremo Tribunal Federal, ao analisar violação ao art . 150, I, da Constituição (princípio da reserva legal tributária), consignou "ser constitucional a Taxa de Controle e Fiscalização Ambiental" ( AI 860067 AgR/MG, Rel. Min. Rosa Weber, Primeira Turma, DJe 5/3/2015). 3 . O comércio e a troca de óleo em automóveis são atividades que não foram afastadas daquelas realizadas pelas recorrentes. Na condição de concessionárias de veículos, a troca de óleo é inerente ao serviço de oficina e assistência veicular que prestam as associadas das autoras. 4. Conforme se verifica da legislação de regência, a atividade desenvolvida pelas concessionárias de veículos na troca de óleo lubrificantes (manipulação e venda) está inserida nas hipóteses legais de incidência da Taxa de Controle e Fiscalização Ambiental, conforme vem decidindo a jurisprudência . Nesse sentido: AC - Apelação Civel - 0800141- 97.2013.4.05 .8101, Desembargador Federal Marcelo Navarro, TRF5 - Terceira Turma. 5. Apelação da autora a que se nega provimento. 6 . Apelação do IBAMA provida, para julgar improcedente o pedido. (TRF-1 - AC: 10058255820194013400, Relator.: DESEMBARGADOR FEDERAL JOSÉ AMILCAR MACHADO, Data de Julgamento: 09/02/2021, SÉTIMA TURMA, Data de Publicação: PJe 17/02/2021 PAG PJe 17/02/2021 PAG)
+
+PROCESSUAL CIVIL E TRIBUTÁRIO. EMBARGOS DE DECLARAÇÃO. TAXA DE
+
+CONTROLE DE FISCALIZAÇÃO AMBIENTAL. SUJEITO PASSIVO. EMPRESA
+
+POTENCIALMENTE POLUIDORA. LEI 10.165/2000. INCIDÊNCIA SOBRE A
+
+RECEITA BRUTA. ENTENDIMENTO DO SUPERIOR TRIBUNAL DE JUSTIÇA.
+
+HONORÁRIOS ADVOCATÍCIOS. MAJORAÇÃO DO PERCENTUAL. ART. 85, §11,
+
+DO CPC. REQUISITOS NÃO PREENCHIDOS. 1. A legislação que rege a matéria dispõe: - Lei nº 10165/2000 (que alterou a Lei nº 6.938/81): "Art. 17-C. É sujeito passivo da TCFA todo aquele que exerça as atividades constantes do Anexo VIII desta Lei." O seu Anexo VIII, ao discriminar as "Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais", estatui no Código 18 o "comércio de combustíveis, derivados de petróleo. - IN IBAMA nº 96/2006: "Art. 11. Ficam dispensados de inscrição no Cadastro Técnico Federal: IV - o comércio varejista que tenha como mercadorias óleos lubrificantes, palmito, industrializado, carvão vegetal e xaxim, tais como, açougues, mercearias, frutarias, supermercados e demais estabelecimentos similares." O Anexo III da aludida IN traz como sujeito passivo ao pagamento do TCFA o "comércio varejista de gás liquefeito de petróleo (GLP)". 2. Não há que se falar em omissão quanto ao potencial poluidor da embargante e quanto à constitucionalidade da cobrança, tendo-se em vista que esses pontos foram devidamente analisados no acórdão embargado. 3. Quanto à potencialidade poluidora da embargante, destaco trecho da apelação do IBAMA, que define com precisão esse ponto: Nos termos da Resolução CONAMA nº 362, de 23 de junho de 2005: - o OLUC é resíduo perigoso tóxico, por classificação da ABNT NBR-10004:2004 (Resíduos Sólidos Classificação); - a combustão de OLUC gera gases residuais nocivos ao meio ambiente e à saúde pública, restando ser inadequada qualquer destinação final desses óleos por meio de incineração; e - o descarte de OLUC no solo ou cursos d’água gera graves danos ambientais. Periculosidade do óleo lubrificante usado ou
+
+contaminado (OLUC). À semelhança de outros produtos industriais, ao término do ciclo produção-consumo de lubrificantes, tem-se a geração de resíduos conhecidos por Óleos Lubrificantes Usados ou Contaminados (OLUC). Esses resíduos formados encerram alto grau de toxidade à saúde humana e ao meio ambiente. O OLUC é considerado um resíduo perigoso pela classificação da Norma ABNT NBR- 10.004:2004, por apresentar ácidos orgânicos, Hidrocarbonetos Aromáticos Polinucleares (HPAs) e dioxinas, além de metais pesados como cádmio, níquel, chumbo, mercúrio, cromo e cobre, todos potencialmente carcinogênicos. 4. Nestes termos, não há que se falar em baixo potencial poluidor, como pretendem as embargantes. 5. Devendo ser ressaltado que não se trata de atividade esporádica, como afirmado nos embargos, uma vez que é notório que a troca de óleos lubrificantes é atividade rotineira com alta rotatividade de veículos nas concessionárias. 6. Quanto ao parâmetro a ser considerado para a incidência da TCFA, o entendimento firmado no Superior Tribunal de Justiça é no sentido de que é a receita bruta da empresa. Nesse sentido: EDcl no REsp 1795772/PE, Rel. Ministro MAURO CAMPBELL MARQUES, SEGUNDA TURMA, julgado em 04/05/2021, DJe 10/05/2021. 7. No que se refere à legalidade da cobrança pelo IBAMA, o art. 17-C da referida Lei 10.165/2000 prevê que é sujeito passivo da TCFA todo aquele que exerça as atividades constantes do Anexo VIII desta Lei. 8. O acórdão embargado abordou expressamente o ponto constante do anexo VIII, não havendo que se falar em omissão, contradição ou obscuridade. 9. Demais, considerando que todo empreendimento com atividade potencialmente poluidora, como é o caso das associadas da embargante, enseja o pagamento da TCFA e deve ser cadastrado no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais (CTF/APP), administrado pelo IBAMA. 10. Não há que se falar em aumento dos honorários advocatícios, tendo-se em vista que os requisitos para a majoração estão art. 85, § 11, do CPC/2015 e não foram preenchidos, considerando que o aumento dos honorários previstos na legislação processual pressupõe a condenação da parte em primeiro grau de jurisdição, o que não é o caso dos autos, uma vez que a autora, embora apelante, foi vencedora em primeira instância, portanto, credora de honorários advocatícios, não se aplicando a norma que determina a elevação dos honorários advocatícios. 11. Embargos declaratórios do IBAMA aos quais se nega provimento. 12. Embargos declaratórios acolhidos, apenas para sanar a omissão apontada, mantido o resultado do julgamento. (TRF1, EDAC 1005825-58.2019.4.01.3400, Rel. Desembargador Federal José Amilcar Machado, Sétima Turma, julgado em 14/09/2021, publicação: PJe 17/09/2021) (grifei)
+
+Como se observa, não subsiste controvérsia quanto à sujeição passiva do revendedor de veículos e motocicletas em relação à Taxa de Controle e Fiscalização Ambiental, em razão da responsabilidade compartilhada pelo ciclo de vida do produto, notadamente no que tange ao óleo lubrificante usado ou contaminado (OLUC).
+
+Trata-se de resíduo classificado como perigoso para o meio ambiente, cuja destinação final não se submete à coleta ordinária pelo Poder Público, competindo ao gerador assegurar sua adequada destinação ambiental. Essa obrigação impõe ao contribuinte a elaboração e execução de plano de gerenciamento de resíduos, com sujeição aos sistemas de controle ambiental e à fiscalização exercida por meio do poder de polícia estatal.
+
+III – DISPOSITIVO
+
+Ante o exposto, resolvo o mérito, na forma do art. 487, inciso I, do Código de Processo Civil, e JULGO IMPROCEDENTES os pedidos.
+
+CONDENO a parte autora ao pagamento dos honorários advocatícios, que fixo em 10% sobre o valor da causa, a ser atualizado, nos termos do art. 85, §§ 2º e 3º, do Código de Processo Civil, bem como ao pagamento das custas processuais.
+
+Caso interposto recurso de apelação, oportunize-se o contraditório. Após, remetam-se os autos ao egrégio Tribunal Regional Federal da 1ª Região.
+
+Transitada em julgado, intimem-se as partes para requererem o que entenderem de direito. Nada sendo requerido, arquivem-se os autos, após as anotações de praxe.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025
+
+==================== JV-454 · Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Improcedência ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-454
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Improcedência
+Processo: 1085917-90.2023.4.01.3300
+Juízo: 16ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Dano ambiental e responsabilidade civil
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+16ª Vara Federal Cível da SJBA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1085917-90.2023.4.01.3300
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: AUTO VIACAO CAMURUJIPE LTDA
+
+REPRESENTANTES POLO ATIVO: GILBERTO BERALDO - MG100218
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação declaratória cumulada com repetição de indébito, com pedido de tutela antecipada, ajuizada por AUTO VIAÇÃO CAMURUJIPE LTDA. em face do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS – IBAMA, com o objetivo de declarar a inexistência de relação jurídico-tributária relativa à Taxa de Controle e Fiscalização Ambiental – TCFA, reconhecendo-se a nulidade dos lançamentos efetuados e determinando a restituição dos valores pagos nos cinco anos anteriores ao ajuizamento da demanda.
+
+A parte autora alega, em síntese, que exerce atividade de transporte coletivo urbano, sem exploração econômica de atividades classificadas como poluidoras ou utilizadoras de recursos naturais. Sustenta que o armazenamento de combustível e a manutenção de sua frota própria não constituem atividade-fim e não geram, por si, qualquer impacto ambiental relevante.
+
+Aduz ser indevida sua inscrição no Cadastro Técnico Federal – CTF e, por consequência, a exigência da TCFA, instituída pela Lei nº 6.938/81. Invoca a inconstitucionalidade da cobrança com base na ausência de fato gerador, na violação ao art. 145, II, e ao art. 167, IV, da Constituição Federal, e na incompatibilidade com o art. 77 do Código Tributário Nacional. Sustenta ainda a inadequação da base de cálculo e o erro de enquadramento como empresa de grande porte.
+
+Requereu tutela antecipada para suspender a exigibilidade da TCFA, bem como os parcelamentos em curso e eventuais restrições administrativas decorrentes de sua inscrição no CTF. O pedido liminar foi indeferido, sob o fundamento de ausência de demonstração do periculum in mora.
+
+Na contestação, o IBAMA defende a legalidade da TCFA e da exigência de inscrição no CTF, argumentando que a autora mantém tanques de combustível e realiza troca de óleo, atividades enquadráveis como potencialmente poluidoras. Fundamenta seu posicionamento no item 18 do Anexo VIII da Lei nº 6.938/81 e no item 18-5 da Instrução Normativa IBAMA nº 31/2009.
+
+Em réplica, a parte autora reafirma a inexistência de fato gerador, destacando jurisprudência do Tribunal Regional Federal da 4ª Região no sentido da não incidência da TCFA sobre empresas de transporte coletivo que abastecem frota própria.
+
+A autora postulou a realização de prova pericial, a qual foi indeferida pelo juízo sob o fundamento de que a demanda possui natureza eminentemente documental.
+
+Posteriormente, o IBAMA juntou novos documentos aos autos, tendo sido determinada a intimação da parte autora para manifestação, porém, quedou-se inerte.
+
+Vieram os autos conclusos para sentença.
+
+II – FUNDAMENTAÇÃO
+
+Trata-se de ação declaratória cumulada com repetição de indébito ajuizada por Auto Viação Camurujipe Ltda., em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com o objetivo de afastar a exigência da Taxa de Controle e Fiscalização Ambiental – TCFA, declarando a inexistência de relação jurídico-tributária com o ente federal, com o consequente reconhecimento da nulidade dos lançamentos realizados e restituição dos valores recolhidos.
+
+A autora alega, em síntese, que atua no setor de transporte coletivo e que não exerce atividade poluidora nem utiliza recursos naturais de forma significativa, razão pela qual entende indevida sua inscrição no Cadastro Técnico Federal – CTF e, por consequência, a cobrança da TCFA.
+
+1. Do enquadramento da atividade e da obrigatoriedade de inscrição no Cadastro Técnico Federal
+
+A TCFA encontra respaldo na Lei nº 6.938/81, que institui a Política Nacional do Meio Ambiente, e destina-se a custear o exercício do poder de polícia ambiental do IBAMA sobre atividades potencialmente poluidoras ou utilizadoras de recursos naturais.
+
+Nos termos do art. 9º, inciso XII, da referida Lei, o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras constitui instrumento de controle ambiental obrigatório para pessoas físicas e jurídicas que se dediquem a tais atividades. Essa obrigação é reiterada pelo art. 17, inciso II, da mesma lei, e regulamentada pela Instrução Normativa IBAMA nº 31/2009.
+
+O TRF da 1ª Região, em precedente vinculante para esta instância, já firmou entendimento de que a inscrição no CTF é obrigatória mesmo para empresas que utilizem tanques próprios de combustível para abastecimento de frota, em razão da potencialidade poluidora da atividade. Transcreve-se a ementa:
+
+"ADMINISTRATIVO. APELAÇÃO EM MANDADO DE SEGURANÇA. INSCRIÇÃO NO
+
+CADASTRO TÉCNICO FEDERAL DE ATIVIDADES POTENCIALMENTE POLUIDORAS.
+
+ART. 9º, XII, DA LEI 6.938/81. INSTRUÇÃO NORMATIVA DO IBAMA 31/2009.
+
+SENTENÇA MANTIDA. APELAÇÃO DESPROVIDA.
+
+O cadastro técnico federal de atividades potencialmente poluidoras constitui-se em um dos instrumentos da política nacional do meio ambiente, instituído para o registro obrigatório de pessoas físicas ou jurídicas que se dedicam a atividades potencialmente poluidoras e/ou à extração, produção, transporte e comercialização de produtos potencialmente perigosos ao meio ambiente, assim como de produtos e subprodutos da fauna e flora (art. 9, XII c/c art. 17, II, da Lei 6.938/81).
+
+A definição das atividades potencialmente poluidoras é atividade de cunho técnico, sendo por essa razão desnecessária a sua subordinação ao princípio da reserva legal. São válidos, assim, os atos regulamentares que explicitam as atividades com potencial de agressão ao meio ambiente.
+
+A discussão relativa à necessidade de registro no cadastro técnico federal de atividades potencialmente poluidoras não se confunde com a obrigatoriedade de pagamento da Taxa de Controle e de Fiscalização Ambiental.
+
+O anexo VIII da Lei 6.938/81 e o anexo II da IN IBAMA n. 31/2009 contempla como categoria de atividade potencialmente poluidora ou utilizadora de recursos naturais o 'Transporte, Terminais, Depósitos e Comércio' e descrição 'depósitos de produtos químicos e produtos perigosos', nela se enquadrando a manutenção de tanque de combustível utilizado para o abastecimento de frota própria. Apelação desprovida."
+
+(TRF-1 – AMS: 00159848520124013800, Rel. Des. Fed. Daniele Maranhão Costa, 5ª Turma, j. 09/10/2019, publ. 22/10/2019)
+
+Aplicando-se esse entendimento ao caso concreto, observa-se que a manutenção de tanques de óleo diesel para abastecimento da frota própria configura, tecnicamente, atividade potencialmente poluidora, sendo legítima a inscrição da empresa no CTF, bem como a cobrança da TCFA correspondente.
+
+2. Da validade da exigência da TCFA e da sistemática de apuração do
+
+porte empresarial
+
+A controvérsia instaurada nos presentes autos gira, também, em torno da legalidade da nova interpretação adotada pelo IBAMA por meio da Portaria nº 260/2023, que alterou a sistemática de apuração do porte da pessoa jurídica para fins de cálculo da Taxa de Controle e Fiscalização Ambiental – TCFA.
+
+A Lei nº 6.938/1981, com a redação conferida pela Lei nº 10.165/2000, dispõe expressamente em seu art. 17-D que a TCFA é devida “por estabelecimento”, sendo seus valores definidos no Anexo IX da lei. Em seu §1º, o mesmo artigo estabelece os critérios de classificação do porte empresarial com base na receita bruta anual da pessoa jurídica, nos seguintes termos:
+
+“§1º Para os fins desta Lei, consideram-se:
+
+I – microempresa e empresa de pequeno porte, as pessoas jurídicas que se enquadrem, respectivamente, nas descrições dos incisos I e II do caput do art. 2º da Lei nº 9.841, de 5 de outubro de 1999;
+
+II – empresa de médio porte, a pessoa jurídica que tiver receita bruta anual superior a R$ 1.200.000,00 e igual ou inferior a R$ 12.000.000,00;
+
+III – empresa de grande porte, a pessoa jurídica que tiver receita bruta anual superior a R$ 12.000.000,00.”
+
+A Portaria IBAMA nº 260/2023, ao regulamentar o procedimento de retificação do porte empresarial, passou a prever, a partir do exercício de 2024, que o porte de cada estabelecimento será definido com base na receita bruta total da pessoa jurídica, somando-se os valores da matriz e de todas as filiais, conforme previsão expressa do art. 13, II, “b”, da norma:
+
+“Art. 13 (...)
+
+II - quando se tratar de pessoa jurídica composta por matriz e filiais, a identificação do porte de cada estabelecimento se dará da seguinte forma:
+
+b) a partir do exercício de 2024, será utilizada a renda bruta anual da pessoa jurídica como um todo, ou seja, o somatório da renda bruta anual de todos os seus estabelecimentos (matriz e filiais).”
+
+A parte autora sustenta que tal interpretação ofenderia o art. 17-D da Lei nº 6.938/81, porquanto o dispositivo afirma que a TCFA é devida por estabelecimento, de modo que, segundo a tese sustentada, o porte de cada unidade (matriz ou filial) deveria ser definido com base em seu faturamento individualizado, e não pelo somatório da receita bruta global da empresa.
+
+Todavia, essa interpretação não se sustenta diante do que já foi reiteradamente decidido pelo Superior Tribunal de Justiça. A Corte já se manifestou sobre essa exata controvérsia e firmou o entendimento de que, embora a TCFA seja devida por estabelecimento, a definição do porte da empresa para fins de cálculo do tributo deve considerar a receita bruta total da pessoa jurídica, e não de forma individualizada por unidade.
+
+A esse respeito, vale transcrever trecho da ementa do REsp 1.795.772/PE, rel. Min. Mauro Campbell Marques:
+
+“Consoante o art. 17-D da Lei 6.938/1981, a TCFA é devida por estabelecimento, e os seus
+
+valores são os fixados no Anexo IX desta Lei, o qual, por sua vez, adota como critérios para definição do aspecto quantitativo o grau de poluição (pequeno, médio e alto) e o porte da pessoa jurídica (micro, pequena, média e grande empresa); e o §1º do referido art. 17-D traz, para efeitos dessa lei, os conceitos de microempresa e de empresas de pequeno, médio e grande porte, sem dar margem a dúvidas de que o parâmetro considerado é o da receita bruta da pessoa jurídica.”
+
+(REsp 1.795.772/PE, Rel. Min. Mauro Campbell Marques, 2ª Turma, j. 06/10/2020, DJe 28/10/2020)
+
+Da mesma forma, já havia decidido o STJ no REsp 1.661.547/PE, relatado pelo Min. Herman Benjamin:
+
+“O § 1° do referido art. 17-D traz, para efeitos dessa lei, os conceitos de microempresa e de empresas de pequeno, médio e grande porte, sem dar margem a dúvidas de que o parâmetro considerado é o da receita bruta da pessoa jurídica.”
+
+(REsp 1.661.547/PE, Rel. Min. Herman Benjamin, 2ª Turma, j. 06/06/2017, DJe 19/06/2017)
+
+Esses precedentes deixam claro que não há violação ao princípio da legalidade ou criação de novo critério pela Portaria nº 260/2023, mas tão somente uma consolidação normativa administrativa de entendimento já pacificado pelas Cortes Superiores. O critério utilizado na portaria encontra respaldo direto no texto legal , e sua aplicação, a partir do exercício de 2024, assegura inclusive segurança jurídica e previsibilidade para os contribuintes.
+
+Por fim, quanto aos princípios da capacidade contributiva e da isonomia, também não se verifica ofensa. A sistemática adotada visa justamente refletir, com maior fidedignidade, o porte real da pessoa jurídica, especialmente em estruturas empresariais descentralizadas, evitando que empresas de grande faturamento se beneficiem de classificações artificiais de pequeno ou médio porte em estabelecimentos com faturamento individual reduzido.
+
+Portanto, a Portaria nº 260/2023 está em conformidade com o art. 17-D da Lei nº 6.938/81 e com a jurisprudência consolidada do STJ, sendo legítima a sua aplicação ao caso concreto, inclusive para apuração da TCFA a partir do exercício de 2024.
+
+3. Da ausência de vício no lançamento e da impossibilidade de repetição do indébito
+
+Ausente qualquer vício formal ou material nos lançamentos realizados pelo IBAMA, e legítima a exigência do tributo, não há fundamento jurídico para restituição dos valores recolhidos. A cobrança da TCFA foi feita em conformidade com a legislação de regência, e os atos administrativos gozam de presunção de legitimidade.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 487, I, do Código de Processo Civil, julgo improcedente o pedido inicial, reconhecendo a legalidade da exigência da Taxa de Controle e Fiscalização Ambiental – TCFA e da inscrição da parte autora no Cadastro Técnico Federal – CTF, nos termos da fundamentação supra.
+
+Condeno a parte autora ao pagamento das custas processuais e dos
+
+honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor atualizado da causa, com fundamento no art. 85, §§ 2º e 3º, do CPC.
+
+Sentença não sujeita a reexame necessário.
+
+Havendo recurso, intime-se a parte recorrida para, no prazo legal, ofertar contrarrazões, remetendo-se, em seguida, os autos ao Eg. TRF1, a quem cabe o juízo de admissibilidade recursal.
+
+Sentença registrada automaticamente. Publique-se. Intimem-se.
+
+Após o trânsito em julgado, arquivem-se os autos.
+
+Brasília/DF, datado digitalmente.
+
+(assinado eletronicamente)
+
+LAÍS DURVAL LEITE
+
+Juíza Federal
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

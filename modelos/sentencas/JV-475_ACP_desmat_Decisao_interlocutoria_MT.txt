@@ -1,0 +1,94 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-475
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1000127-72.2018.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Decisão · Data: 04/04/2025
+Resultado: Decisão interlocutória
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Nexo causal
+Municípios citados: Santa Cruz do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000127-72.2018.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ELISEU CAETANO DE SOUZA e outros REPRESENTANTES POLO PASSIVO: JOAO PAULO BRZEZINSKI DA CUNHA - GO17208 e KARLA BARTIRA RODRIGUES - GO50502
+
+DECISÃO
+
+Trata-se de Ação Civil Pública Ambiental, proposta pelo Ministério Público Federal (MPF), em face dos réus Eliseu Caetano de Souza e Agrocom Comércio, Indústria, Importação e Exportação Agrícola e Pecuária Ltda., com a finalidade de responsabilizá-los pela degradação ambiental decorrente do desmatamento ilegal na região amazônica, especificamente em uma área de 151,89 hectares localizada no Município de Santa Cruz do Xingu, Estado do Mato Grosso, conforme identificado pelo sistema de monitoramento PRODES/INPE no ano de 2016 (ID 15865544).
+
+Os requeridos são apontados como responsáveis diretos pelo desmatamento de parcelas específicas da área total desmatada, conforme registros no Cadastro Ambiental Rural (CAR): Agrocom Comércio é atribuída a responsabilidade sobre 151,34 hectares e Eliseu Caetano de Souza sobre 0,55 hectares. O MPF destaca ainda a necessidade de inversão do ônus da prova, uma vez que a perícia técnica ambiental e as imagens de satélite apresentadas pelo PRODES comprovam o desmatamento com precisão.
+
+O réu Eliseu Caetano de Souza apresentou contestação (ID 112357870) arguindo, preliminarmente, a ausência de interesse processual, sob o fundamento de que o MPF não utilizou os meios extrajudiciais disponíveis antes de propor a ação judicial e de que não foram individualizadas as condutas atribuídas aos réus. Sustenta também a ilegitimidade passiva, afirmando que a área atribuída a si equivale a apenas 0,55 ha dos 151,89 ha indicados e que os responsáveis pelos atos seriam terceiros, inclusive a empresa corré AGROCOM. Aduz, ainda, a ausência de nexo causal entre sua conduta e o suposto dano ambiental e questiona a validade da presunção de dano apenas com base em laudos técnicos geoespaciais, sem outros elementos probatórios. No mérito, defende a inexistência de responsabilidade civil objetiva, ausência de comprovação do dano ambiental e nexo causal, além da improcedência do pedido de danos morais coletivos, por inexistência de repercussão social ou comoção pública. PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+Na manifestação de ID. 309922371 consta informação de que as quotas da empresa Agrocom Comércio, Indústria, Importação e Exportação Agrícola e Pecuária Ltda. (AGROCOM), até então de titularidade da Massa Falida do Banco BVA, foram alienadas em pregão público virtual (autorizada no processo de falência 0003260-57.2015.8.26.0100). Em razão da alienação das quotas, a Massa Falida do Banco BVA S/A não compõe mais o quadro societário da AGROCOM. Assim, houve o requerimento de que qualquer demanda ou citação direcionada à referida empresa deve ser dirigida ao novo sócio e representante legal, Sr. Pedro Ferreira Ramos.
+
+Em ID. 355514985, o MPF requereu a citação da ré AGROCOM em nome do novo sócio e representante legal, Pedro Ferreira Ramos.
+
+Em manifestação de ID. 1436777310, foi juntada a informação de que o Sr. Pedro Ferreira Ramos não mais fazia parte do quadro societário da instituição, conforme 7ª Alteração do Contrato Societário da empresa AGROCOM (ID. 1436777314). Ressalta-se que segundo alteração, houve a substituição pelo sócio Sr. Hildio Alves dos Santos, sendo juntada, inclusive, sua qualificação. Após, no ID. 1711624953, o MPF apresentou manifestação requerendo a citação do réu Agrocom Comércio, Indústria, Importação e Exportação Agrícola e Pecuária Ltda., na pessoa de seu representante legal, o Sr. Hildio Alves dos Santos.
+
+A empresa AGROCOM COMÉRCIO, INDÚSTRIA E EXPORTAÇÃO AGRÍCOLA E PECUÁRIA LTDA apresentou contestação (ID 2136553532), igualmente alegando, em preliminar, a ausência de interesse processual do MPF em razão da não observância dos procedimentos previstos na Resolução nº 87/2010 do Ministério Público da União. Sustenta que a apuração dos fatos não seguiu os parâmetros mínimos de diligência, especialmente quanto à oitiva dos supostos envolvidos, e que o ajuizamento da ação ocorreu antes da correta apuração da autoria do dano. Alega também sua ilegitimidade para compor o polo passivo, sob o fundamento de que não detém a posse do imóvel desde julho de 2012, estando o local ocupado por terceiros que promoveram a degradação ambiental. Apresenta como prova o ajuizamento de ação de reintegração de posse tramitada na Comarca de Vila Rica/MT, e menciona a existência de arrematação judicial da empresa em processo de falência, também demonstrando a perda da posse e propriedade do imóvel.
+
+A empresa impugna os valores atribuídos à causa, argumentando que o laudo técnico do IBAMA utilizado pelo MPF é precário, elaborado por um único servidor, e não corresponde aos danos efetivos. Propõe, por consequência, a fixação do valor simbólico de R$ 1.000,00 ou, alternativamente, R$ 37.835,00 conforme parâmetros fornecidos pela própria ferramenta do programa "Amazônia Protege".
+
+No mérito, a AGROCOM sustenta a ausência de conduta, nexo causal e responsabilidade pelos fatos, baseando-se na jurisprudência do STJ que afastam a responsabilidade objetiva em casos de esbulho possessório. Requer o reconhecimento da responsabilidade subjetiva no caso concreto e aponta ausência de configuração do dano moral coletivo, argumentando que os fatos não ultrapassaram o limite do interesse individual, tampouco geraram comoção social ou dano coletivo relevante.
+
+Em petição de ID. 2145111638, o MPF contesta as preliminares suscitadas, sustentando que a ilegitimidade passiva não merece acolhimento, pois as condições da ação devem ser analisadas com base nas alegações iniciais, conforme a teoria da asserção, sendo a
+
+discussão sobre a posse ou propriedade uma questão de mérito.
+
+É o relatório. Decido.
+
+A utilização de imagens de satélite e os documentos produzidos pelo IBAMA e pelo Ministério Público Federal são provas suficientes para demonstrar o desmatamento da área.
+
+O TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar. Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1ª Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO DE
+
+MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CARREGADEIRA. CERCEAMENTO DE DEFESA INEXISTENTE.
+
+INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO COMPROVADO POR
+
+DOCUMENTO. JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA
+
+AO PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA UTILIZAÇÃO DO
+
+BEM NO ILÍCITO AMBIENTAL. INOCORRÊNCIA. IDENTIDADE PARCIAL DOS
+
+INTEGRANTES DO QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM
+
+APREENDIDO E DA EMPRESA AUTUADA. APELAÇÃO DESPROVIDA.
+
+HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão nº GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO nº 02, de 29 de janeiro de 2020, art. 15, parágrafo único, IIII). 4. O exercício do direito de propriedade não é absoluto, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese
+
+em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084.396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449- 66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE
+
+CARVALHO FERREIRA, TRF1 - SEXTA TURMA, PJe 23/06/2024 PAG.)
+
+Assim, declaro encerrada a fase instrutória e determino a conclusão destes autos para julgamento.
+
+Intimem-se.
+
+Brasília/DF, data e hora registradas no sistema.
+
+GUILHERME NASCIMENTO PERETTO
+
+Juiz Federal Substituto em Auxílio
+
+Assinado eletronicamente por: GUILHERME NASCIMENTO PERETTO - 04/04/2025

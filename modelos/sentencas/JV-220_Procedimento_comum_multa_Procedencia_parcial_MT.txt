@@ -1,0 +1,138 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-220
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1002028-42.2022.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Prescrição; Embargo da área; Nulidade do auto de infração
+Municípios citados: Feliz Natal
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1002028-42.2022.4.01.3603
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+AUTOR: MATEUS ARAUJO DOS SANTOS
+
+Advogado do(a) AUTOR: MARCOS DE MOURA HORTA - MT9811/B
+
+REU: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS
+
+RENOVAVEIS - IBAMA
+
+Advogado do(a) REU: BRUNO BENFICA MARINHO - GO9809
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I – RELATÓRIO
+
+Trata-se de Ação Anulatória com pedido de tutela provisória de urgência proposta por MATEUS ARAÚJO DOS SANTOS em face do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS – IBAMA, objetivando a declaração de nulidade do Auto de Infração nº 9074824-E e do Termo de Embargo nº 4933-E, lavrados em decorrência de suposto desmatamento ilegal de 120 hectares de Floresta Amazônica na Fazenda Pequizeiro, localizada no Município de Feliz Natal – MT (ID 1061470751).
+
+Em sua petição inicial, o autor sustenta, em síntese, que: (i) ocorreu a prescrição da pretensão punitiva administrativa, inclusive sob a modalidade intercorrente, devido à paralisação
+
+injustificada do processo administrativo; (ii) exerce atividade de agricultura familiar de subsistência, sendo indevido o embargo da área, com fundamento na exceção prevista no art. 16 do Decreto nº 6.514/2008; e (iii) não houve notificação válida, o que implicou violação aos princípios do devido processo legal e da ampla defesa.
+
+Em contestação com reconvenção (ID 1224743290), o IBAMA arguiu: (i) a regularidade dos atos administrativos impugnados, a inexistência de prescrição e a presunção de legitimidade que reveste os atos da Administração; (ii) que a atividade desenvolvida pelo autor não se enquadra no conceito de subsistência, conforme parâmetros estabelecidos na Instrução Normativa Conjunta nº 02/2020. Na reconvenção, a autarquia requereu a condenação do autor à reparação integral da área degradada, à apresentação de Plano de Recuperação de Área Degradada (PRAD), bem como à indenização por danos interinos, residuais e morais coletivos.
+
+O pedido de tutela provisória formulado pelo autor foi indeferido, assim como o subsequente pedido de reconsideração (IDs 1120103269 e 1764099551). Em seguida, determinou-se a intimação para apresentação de impugnação à contestação e especificação de provas (ID 1767672575).
+
+Posteriormente, foi julgado extinta a reconvenção (ID 2124152047), decisão contra a qual o IBAMA interpôs Agravo de Instrumento (ID 420302376), que permanece pendente de julgamento definitivo.
+
+É o relatório. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+1. Da Prescrição Intercorrente Administrativa
+
+A questão central da controvérsia refere-se à ocorrência ou não da prescrição intercorrente no âmbito do processo administrativo sancionador que culminou com a lavratura do Auto de Infração e do Termo de Embargo ora impugnados.
+
+O instituto da prescrição intercorrente administrativa encontra fundamento no art. 1º, §1º, da Lei nº 9.873/1999, que dispõe:
+
+"Art. 1º Prescreve em cinco anos a ação punitiva da Administração Pública Federal,
+
+direta e indireta, no exercício do poder de polícia, objetivando apurar infração à legislação em vigor, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.
+
+§ 1º Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso."
+
+No mesmo sentido, o art. 21, § 2º, do Decreto nº 6.514/2008, que regulamenta as infrações e sanções administrativas ao meio ambiente, estabelece:
+
+"Art. 21. Prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado.
+
+§ 2º Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação."
+
+No caso em exame, após minuciosa análise do processo administrativo n.º 02054.000423/2014-33 (ID 1061470764), verifica-se que o Auto de Infração e o Termo de Embargo foram lavrados em 17/11/2014, porém a primeira notificação válida do autuado somente ocorreu em 10/04/2019 - interregno superior a quatro anos.
+
+Durante esse extenso período, constata-se a ausência de atos administrativos com efetivo conteúdo decisório ou instrutório substancial. Não há nos autos produção de provas, julgamentos parciais, realização de vistorias técnicas ou despachos que impliquem verdadeira apuração do fato ou impulsionamento material do feito. Os poucos atos praticados limitaram-se a meros encaminhamentos internos ou certificações de andamento processual.
+
+A jurisprudência consolidada do Tribunal Regional Federal da 1ª Região, aplicável ao caso concreto, firmou entendimento no sentido de que somente os atos administrativos que
+
+efetivamente impulsionem o procedimento em seu aspecto material - tais como análises técnicas, decisões de mérito, citações ou manifestações com conteúdo instrutório relevante - são aptos a interromper o fluxo prescricional. Despachos de mero expediente, encaminhamentos burocráticos ou certificações de tramitação não possuem essa eficácia interruptiva (TRF-1, AC 1001040- 92.2020.4.01.3602, Rel. Des. Fed. Alexandre Laranjeira, j. 10/04/2024, 12ª Turma).
+
+Portanto, configurada a paralisação do procedimento administrativo por mais de três anos, sem qualquer causa suspensiva ou interruptiva válida, impõe-se o reconhecimento da prescrição intercorrente, nos termos da legislação aplicável à espécie, com a consequente declaração de nulidade do Auto de Infração nº 9074824-E.
+
+2. Da Alegação de Agricultura Familiar de Subsistência
+
+O autor sustenta que exerce atividade de agricultura familiar de subsistência, circunstância que, segundo alega, tornaria indevido o embargo da área, com fundamento na exceção prevista no art. 16 do Decreto nº 6.514/2008, que assim dispõe:
+
+"Art. 16. No caso de áreas irregularmente desmatadas ou queimadas, o agente autuante embargará quaisquer obras ou atividades nelas localizadas ou desenvolvidas, excetuando as atividades de subsistência."
+
+A exceção legal contempla, de fato, a proteção às atividades de subsistência praticadas por agricultores familiares em situação de vulnerabilidade social. Entretanto, tal condição excepcional deve ser cabalmente demonstrada pelo interessado, mediante prova robusta, atendendo aos critérios específicos definidos pela Instrução Normativa Conjunta nº 02/2020, especialmente em seus arts. 6º, VII e 31, § 3º.
+
+Compulsando detidamente os autos, constata-se que o autor não logrou êxito em apresentar elementos probatórios suficientes a evidenciar que se encontra em situação de vulnerabilidade socioeconômica ou que sua atividade se caracterize como de subsistência nos moldes normativamente exigidos. Não foram carreados aos autos documentos comprobatórios acerca da renda familiar, do perfil socioeconômico, da dependência exclusiva da atividade para subsistência ou da estrutura fundiária compatível com o regime familiar rural.
+
+A área objeto do embargo - 120 hectares - por si só, já constitui elemento indicativo de que não se trata de atividade de mera subsistência, mas, potencialmente, de exploração com finalidade econômica.
+
+Dessa forma, ausente prova cabal acerca dos requisitos legais e normativos exigidos, não se pode acolher a tese defensiva de dispensa do embargo com fundamento em agricultura familiar de subsistência.
+
+3. Da Imprescritibilidade do Termo de Embargo
+
+No que concerne ao Termo de Embargo nº 4933-E, impende reconhecer sua natureza jurídica distinta em relação ao Auto de Infração. O embargo ambiental possui caráter cautelar, autônomo, preventivo e reparatório, dissociando-se da sanção administrativa propriamente dita. Sua finalidade precípua é impedir a continuidade do dano ambiental e garantir as condições necessárias à regeneração do ecossistema afetado, encontrando fundamento nos arts. 72, inciso VII, da Lei nº 9.605/1998 e 108 do Decreto nº 6.514/2008.
+
+A doutrina especializada, a jurisprudência pátria e os enunciados administrativos têm reconhecido, de forma uníssona, a imprescritibilidade do termo de embargo, mesmo na hipótese de prescrição da pretensão punitiva. Nesse sentido, merecem destaque os seguintes enunciados aprovados na I Jornada de Justiça Climática e Transformação Ecológica, promovida pelo Tribunal Regional Federal da 1ª Região (2024):
+
+"Enunciado n.º 18: Os embargos e as outras medidas cautelares previstas no art. 72 da Lei n. 9.605/1998 possuem natureza autônoma, preventiva e protetiva e, portanto, podem persistir mesmo se cancelado o auto de infração ou prescrita a pretensão punitiva administrativa."
+
+De modo similar o Conselho da Justiça Federal (2024) na sua I Jornada Jurídica de Prevenção e Gerenciamento de Crises Ambientais também pontuou:
+
+"Enunciado n.º 30: O termo de embargo ambiental é imprescritível, em razão de sua natureza precaucional e reparatória, vinculada à cessação da atividade lesiva e à mitigação dos impactos ao meio ambiente."
+
+Ademais, convém ressaltar que a Constituição Federal, em seu art. 225, §3º,
+
+estabelece a tríplice responsabilidade em matéria ambiental (civil, administrativa e penal), sendo que a responsabilidade civil por dano ambiental é objetiva e imprescritível, conforme pacífica jurisprudência do Superior Tribunal de Justiça.
+
+Dessa forma, mesmo reconhecida a prescrição da pretensão punitiva administrativa, impõe-se a manutenção do Termo de Embargo nº 4933-E, diante de sua natureza jurídica autônoma e finalidade precípua de tutela do meio ambiente, bem constitucional de uso comum do povo e essencial à sadia qualidade de vida, a ser defendido e preservado para as presentes e futuras gerações.
+
+III – DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE o pedido formulado por MATEUS ARAÚJO DOS SANTOS, com fundamento no art. 487, I, do Código de Processo Civil, para:
+
+Reconhecer a prescrição intercorrente administrativa, com fundamento no art. 1º, § 1º, da Lei nº 9.873/1999 e art. 21, § 2º, do Decreto nº 6.514/2008, e declarar a nulidade do Auto de Infração nº 9074824-E;
+
+Rejeitar o pedido de anulação do Termo de Embargo nº 4933-E, em razão de sua natureza jurídica autônoma, precaucional e imprescritível;
+
+Rejeitar o pedido de reconhecimento de atividade de agricultura familiar de subsistência, por ausência de provas que evidenciem os critérios legais e normativos exigidos.
+
+Condeno a parte ré ao pagamento de honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor atualizado da causa, considerando o êxito parcial do autor, nos termos do art. 85, §§ 2º e 14, do Código de Processo Civil.
+
+Sem condenação em custas, por litigar a parte ré sob o regime da Fazenda Pública.
+
+Publique-se. Registre-se. Intimem-se.
+
+Sinop-MT, datado e assinado eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

@@ -1,0 +1,258 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-231
+Ação penal · Unidades de conservação · Condenação parcial
+Processo: 1002307-60.2020.4.01.4100
+Juízo: 7ª Vara Federal Criminal da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Condenação parcial
+Temas: Unidades de conservação; Desmatamento, flora e madeira; Prescrição e extinção da punibilidade
+Pontos enfrentados: Dosimetria da pena; Art. 38 a 50-A da Lei 9.605 (flora); Terra pública e Terra Legal; Suspensão condicional e acordo (ANPP, transação); Prescrição; Imagens de satélite (PRODES/DETER)
+Municípios citados: Guajará-Mirim
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+7ª Vara Federal Criminal da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002307-60.2020.4.01.4100
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:FRANCISCO FERREIRA MEIRELES e outros REPRESENTANTES POLO PASSIVO: SHEIDSON DA SILVA ARDAIA - RO5929
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação penal ajuizada pelo Ministério Público Federal em face de Francisco Ferreira Meireles (falecido), Valdenilza da Silva Cangaty de Lima, Gledson Marcelo Savariz e Valdson da Silva Cangaty de Lima, imputando-lhes a prática, em tese, dos crimes previstos no art. 50-A da Lei nº 9.605/1998 (desmatamento ilegal em terras públicas) e no art. 20 da Lei nº 4.947/1966 (invasão de terras da União).
+
+Segundo a denúncia, os acusados teriam promovido o desmatamento de áreas significativas situadas na Gleba Dois de Maio, localizada no Distrito de Surpresa, município de Guajará-Mirim/RO, entre os anos de 2012 e 2018. As áreas seriam abrangidas, em parte, pelo Parque Nacional Serra da Cutia, unidade de conservação federal. Francisco Ferreira Meireles teria desmatado cerca de 47,66 hectares no Lote 02 (Sítio Boa União), enquanto os demais acusados seriam responsáveis pelo desmatamento de 284,41 hectares nos Lotes 04 e 06.
+
+A materialidade e indícios de autoria foram apontados com base nos laudos periciais nº 0191/2019 e 0198/2019 da Polícia Federal, termos de declaração dos acusados, bem como no relatório policial constante do ID 596383887.
+
+A denúncia foi recebida por decisão de ID 1360193790, que reconheceu a presença de justa causa para a instauração da ação penal.
+
+Gledson Marcelo Savariz apresentou resposta à acusação em 30 de junho de 2023 (ID 1690167992), arguindo, preliminarmente, a inépcia da inicial por ausência de
+
+individualização da conduta e imprecisão temporal, além de sustentar a prescrição da pretensão punitiva. Defendeu o direito à celebração de acordo de não persecução penal (ANPP), bem como erro de tipo, dada sua crença na licitude da posse com base em documentação emitida pelo INCRA. Requereu, ao final, a absolvição sumária ou, subsidiariamente, o reconhecimento da forma culposa.
+
+Também em 30 de junho de 2023, Valdenilza da Silva Cangaty de Lima apresentou resposta à acusação (ID 1690328449), sustentando que os lotes foram vendidos em 2014 e que os atos imputados ocorreram após a alienação. Requereu o reconhecimento da inépcia da denúncia, a extinção da punibilidade pela prescrição, e reiterou o pleito de realização de ANPP. A defesa também invocou excludente de ilicitude por estado de necessidade e erro de tipo. Ao final, pugnou pela absolvição sumária ou pelo reconhecimento da forma culposa.
+
+Valdson da Silva Cangaty de Lima, por sua vez, apresentou resposta à acusação em 3 de julho de 2023 (ID 1693666494), alegando ter mantido posse do imóvel apenas no ano de 2014, com revenda ainda naquele ano. Argumentou que os desmatamentos imputados ocorreram antes ou depois de sua posse e que não há provas de sua responsabilidade. Requereu o reconhecimento da inépcia da denúncia, da prescrição, da ausência de dolo e da excludente de ilicitude, com consequente absolvição sumária.
+
+O juízo proferiu decisão interlocutória (ID 2125454141) reconhecendo a extinção da punibilidade de Francisco Ferreira Meireles em virtude de seu falecimento em 13 de junho de 2022, com fundamento no art. 107, I, do Código Penal. Quanto aos demais réus, rejeitou as preliminares arguidas nas respostas à acusação e indeferiu os pedidos de ANPP, considerando justificada a recusa do Ministério Público. Diante da necessidade de dilação probatória, afastou, por ora, a absolvição sumária.
+
+Na audiência realizada na data designada (ID 2142660799), foram ouvidas as testemunhas Ísis Guilherme (Delegada da PF), Gleidston Pamplona (Perito Criminal Federal) e Francisco Sales (representante do INCRA). Em seguida, procedeu-se ao interrogatório dos réus Valdenilza, Gledson e Valdson.
+
+A defesa promoveu a juntada de documentos (ID 2143621510), destacando títulos fundiários emitidos pelo INCRA em 1989 e 1997, certidões de inteiro teor da Gleba Dois de Maio e trechos do Plano de Manejo do Parque Nacional Serra da Cutia, que indicam que o Distrito de Surpresa – local dos fatos – seria área não incluída nos limites da unidade de conservação.
+
+O Ministério Público Federal apresentou alegações finais (ID 2144363509), reiterando a acusação quanto a Valdenilza e Gledson, requerendo suas condenações pelos crimes imputados. Em relação a Valdson, requereu a absolvição por insuficiência de provas. Ainda, postulou a fixação de indenização mínima no valor de R$ 1.476.000,00, correspondente ao custo estimado de reflorestamento das áreas degradadas.
+
+A defesa técnica dos réus apresentou memoriais (ID 2146577173), reiterando as teses de inépcia da denúncia, prescrição, erro de tipo, boa-fé na ocupação e estado de necessidade. Argumentou que os imóveis não se inserem dentro da área do parque
+
+nacional e que os documentos oficiais atestam a legalidade da posse. Por fim, requereu a absolvição sumária dos réus ou, subsidiariamente, a aplicação da forma culposa aos fatos narrados.
+
+Concluídas as diligências e apresentadas as manifestações finais, os autos foram conclusos para sentença.
+
+É o relatório.
+
+II.Fundamentação
+
+Pressupostos de Admissibilidade
+
+A presente ação penal preenche os requisitos formais e legais exigidos para o seu regular processamento. A denúncia ofertada pelo Ministério Público Federal foi recebida mediante decisão judicial devidamente fundamentada, encontrando-se presente a exposição clara dos fatos considerados delituosos, com a devida qualificação dos acusados e a narração circunstanciada das condutas imputadas, nos termos do artigo 41 do Código de Processo Penal.
+
+Os réus foram regularmente citados e apresentaram suas respectivas respostas à acusação por intermédio de defensor constituído, observando-se o contraditório e a ampla defesa, conforme preconiza o artigo 396-A do CPP.
+
+Além disso, não se verifica qualquer vício capaz de macular o desenvolvimento válido e regular do processo até esta fase de julgamento, sendo a jurisdição competente, partes devidamente representadas e o objeto da ação claramente definido.
+
+Por conseguinte, estão presentes os pressupostos processuais e as condições da ação penal, não havendo óbices ao prosseguimento da instrução e ao julgamento de mérito.
+
+Materialidade
+
+A materialidade delitiva encontra-se cabalmente comprovada nos autos, especialmente no que tange ao crime previsto no artigo 50-A da Lei nº 9.605/1998, que tipifica a conduta de desmatar, explorar economicamente ou degradar, de qualquer forma, floresta nativa ou plantada, situada em terras de domínio público.
+
+Constam dos autos os Laudos Periciais nº 0191/2019 e 0198/2019, elaborados pela Polícia Federal em Rondônia, que atestam a supressão vegetal em áreas localizadas na Gleba Dois de Maio, Distrito de Surpresa, Guajará-Mirim/RO, abrangendo os Lotes 02, 04 e 06. Tais documentos técnicos foram confeccionados com base em imagens de satélite, georreferenciamento e vistorias in loco, identificando claramente as áreas degradadas e a magnitude do dano ambiental.
+
+De acordo com os laudos, a área total desmatada ultrapassa 330 hectares, sendo o impacto mais relevante verificado nos Lotes 04 e 06, objeto das condutas atribuídas aos réus Gledson Marcelo Savariz, Valdenilza da Silva Cangaty de Lima e Valdson da Silva Cangaty de Lima.
+
+O Laudo nº 0191/2019-SETEC/SR/PF/RO, em especial, identifica o uso do solo para atividades agropecuárias, com evidência de derrubada de cobertura vegetal nativa da Amazônia Legal, sem qualquer autorização dos órgãos competentes. Os dados técnicos foram corroborados pelo Ofício nº 19/2015-PNSC/DIREP/ICMBio, que confirma a ausência de licenciamento ambiental e reforça a ilegalidade das intervenções realizadas nas áreas.
+
+A materialidade também é corroborada pelo depoimento do Perito Criminal Federal Gleidston Pains Pamplona, prestado em audiência de instrução, que descreveu com precisão a metodologia utilizada e os resultados obtidos na perícia ambiental. Ressaltou que os indícios da degradação ambiental foram robustamente detectados mediante sobreposição de imagens de diferentes períodos, confirmando a progressiva supressão vegetal.
+
+Ainda, a testemunha Francisco Sales Pinto, servidor do INCRA, confirmou que, embora existam registros fundiários em nome de terceiros, nenhuma das áreas possui regularização fundiária definitiva nem autorização para desmate.
+
+Por fim, a materialidade do delito ambiental é ratificada pelos interrogatórios judiciais, notadamente pelo réu Gledson Marcelo Savariz, que confirmou a prática de desmatamento e utilização da área para criação de gado, ainda que tenha alegado boa-fé e orientações técnicas de terceiros.
+
+Dessa forma, não há dúvidas quanto à efetiva ocorrência do fato típico e ilícito, estando demonstrada, de forma inequívoca, a existência do crime de desmatamento ilegal em terras públicas.
+
+Análise Individualizada das Condutas (autoria)
+
+Ré: Valdenilza da Silva Cangaty de Lima
+
+A imputação dirigida à acusada Valdenilza da Silva Cangaty de Lima se refere ao desmatamento de 36,13 hectares de vegetação nativa, supostamente realizado no ano de 2012, nos Lotes 04 e 06 da Gleba Dois de Maio, inserida na região do Distrito de Surpresa, em Guajará-Mirim/RO.
+
+No entanto, após a instrução processual, não restaram comprovados, de forma inequívoca, os elementos necessários à formação de um juízo condenatório quanto à sua participação dolosa no fato delituoso.
+
+Durante seu interrogatório judicial, Valdenilza afirmou que adquiriu a área em 2011, de seu tio, José Cangaty de Lima, e que vendeu os lotes a seu irmão no ano de 2014. Declarou ainda que, durante o período em que esteve na posse, não autorizou ou
+
+realizou qualquer supressão de vegetação, tendo inclusive se ausentado por longos períodos do local. Alegou desconhecimento da titularidade da União sobre os imóveis, sustentando tratar-se de ocupação de natureza fundiária regular.
+
+As testemunhas ouvidas não lograram indicar, com precisão, a atuação efetiva da ré no desmatamento apontado nos laudos. O próprio perito ouvido em juízo limitou-se a apontar a ocorrência de degradação ambiental por meio de imagens satélites, sem vinculação objetiva com atos praticados diretamente por Valdenilza. A delegada federal ouvida em juízo declarou que os moradores locais, de forma geral, apresentavam postura de posse pacífica, com senso de legitimidade sobre as áreas ocupadas.
+
+A prova coligida, portanto, não permite concluir, com segurança, que Valdenilza tenha praticado ou concorrido conscientemente para o desmatamento descrito na denúncia. Na dúvida, impõe-se o reconhecimento da insuficiência probatória, nos termos do art. 386, inciso VII, do Código de Processo Penal.
+
+Réu: Gledson Marcelo Savariz
+
+No que tange ao acusado Gledson Marcelo Savariz, a materialidade delitiva encontra-se devidamente comprovada nos autos, e os elementos de autoria são consistentes e suficientes para ensejar juízo condenatório quanto ao crime previsto no artigo 50-A da Lei nº 9.605/1998.
+
+Durante a instrução criminal, o réu confessou espontaneamente ter praticado o desmatamento nos Lotes 04 e 06 da Gleba Dois de Maio, alegando, contudo, que acreditava estar agindo licitamente em razão da documentação fundiária que possuía e da orientação técnica recebida. Declarou ter iniciado a ocupação da área em 2014, utilizando-a para a criação de gado, e afirmou que parte da vegetação já se encontrava degradada no momento de sua posse.
+
+A versão apresentada por Gledson, embora denote certa boa-fé subjetiva quanto à regularidade da posse, não se sustenta frente ao conjunto probatório colhido nos autos. Os laudos periciais ambientais e as imagens de satélite demonstram que a supressão vegetal avançou de forma contínua e progressiva entre os anos de 2014 e 2018, período em que o réu permaneceu na área. O Laudo nº 0191/2019- SETEC/SR/PF/RO quantificou o desmatamento em 284,41 hectares, com indícios claros de uso econômico do solo.
+
+O próprio depoimento do réu confirma que ele se manteve na posse ativa da área por vários anos, realizando atividades produtivas, cercamento e manejo do solo. Ainda que o réu alegue possuir títulos fundiários emitidos pelo INCRA, tais documentos por si só não conferem autorização para suprimir vegetação nativa, especialmente em se tratando de área inserida — ou limítrofe — a Unidade de Conservação Federal, circunstância que impõe a exigência de licenciamento ambiental específico, o qual não foi apresentado.
+
+A jurisprudência é firme ao reconhecer que a ocupação de terras públicas com supressão de vegetação sem autorização constitui fato típico ambiental, ainda
+
+que existam pendências ou pretensões de regularização fundiária. A ausência de dolo não restou caracterizada de forma objetiva; ao contrário, as provas demonstram que Gledson agiu com plena consciência da conduta, inclusive após autuações administrativas e orientações dos órgãos ambientais.
+
+Quanto à imputação do crime previsto no art. 20 da Lei nº 4.947/66 (invasão de terras da União), conforme já exposto anteriormente, impõe-se sua absorção pelo crime ambiental mais gravoso, nos termos do princípio da consunção, considerando que a ocupação se deu sem violência ou clandestinidade, por meio de relação fundiária pacífica e registrada, afastando o tipo penal da invasão.
+
+Diante desse contexto, reconhece-se a prática do crime de desmatamento ilegal em terras públicas (art. 50-A da Lei nº 9.605/98), por conduta dolosa, sendo cabível a condenação do réu Gledson Marcelo Savariz pela infração penal descrita, com exclusão do crime de invasão de terras, por consunção.
+
+Réu: Valdson da Silva Cangaty de Lima
+
+Em relação ao acusado Valdson da Silva Cangaty de Lima, a imputação ministerial consiste em suposta participação no desmatamento de 284,41 hectares de vegetação nativa nos Lotes 04 e 06 da Gleba Dois de Maio, área localizada no Distrito de Surpresa, Guajará-Mirim/RO, entre os anos de 2012 e 2018.
+
+Entretanto, após a devida instrução processual, não se evidenciou, de forma segura e inequívoca, a prática de qualquer conduta delituosa por parte do réu.
+
+Valdson afirmou, em seu interrogatório, que adquiriu um dos lotes em 2014 de sua irmã Valdenilza, mas que permaneceu na área por curto período, tendo a alienado ainda naquele ano ao seu cunhado Gledson Marcelo Savariz, o qual assumiu integralmente a posse e a exploração da terra. Alegou que a breve ocupação decorreu de questões de saúde e que jamais realizou qualquer desmatamento ou atividade de impacto ambiental.
+
+Os documentos apresentados pela defesa, especialmente a cadeia dominial informal e a certidão de inteiro teor da gleba, corroboram a narrativa de que Valdson atuou apenas como possuidor intermediário da área, sem permanência ou exploração significativa que pudesse caracterizar a prática delitiva. Ademais, não há nos autos qualquer prova técnica, testemunhal ou documental que relacione diretamente o réu à supressão vegetal apurada nos laudos periciais.
+
+Importante destacar que as imagens de satélite utilizadas na perícia referem-se a períodos posteriores à saída de Valdson da área, não havendo qualquer evidência de que a degradação ambiental tenha ocorrido durante o lapso temporal de sua posse ou por sua determinação. A delegada de polícia federal ouvida em juízo tampouco indicou qualquer elemento que vincule o réu à prática delitiva.
+
+Dessa forma, ausente prova concreta de autoria ou participação dolosa do acusado nos fatos denunciados, impõe-se a aplicação do princípio do in dubio pro reo
+
+, nos termos do artigo 386, inciso VII, do Código de Processo Penal.
+
+Consequentemente, a absolvição é medida que se impõe.
+
+Responsabilidade civil ambiental (valor mínimo para reparação)
+
+Nos termos do art. 387, inciso IV, do Código de Processo Penal, o juiz poderá fixar valor mínimo para reparação dos danos causados pela infração, considerando os prejuízos sofridos pela vítima ou pela coletividade.
+
+No presente caso, a infração penal imputada ao réu GLEDSON MARCELO SAVARIZ acarretou degradação ambiental ilícita, o que implica em dano relevante ao meio ambiente e, por consequência, à coletividade como um todo.
+
+ASSIM, fixo em desfavor de Gledson Marcelo Savariz o valor mínimo de R$ 1.476.000,00 (um milhão, quatrocentos e setenta e seis mil reais), a título de indenização pelos danos ambientais causados pela supressão irregular de vegetação nativa em terras públicas, conforme apurado nos Laudos Periciais nº 0191/2019 e 0198/2019 da Polícia Federal e corroborado pelos depoimentos colhidos em juízo. O montante decorre da estimativa técnica do custo de reflorestamento da área degradada, considerando a extensão da supressão (284,41 hectares) e a complexidade ecológica do bioma afetado.
+
+Importante destacar que a responsabilidade civil ambiental possui natureza objetiva e propter rem, nos termos da jurisprudência consolidada do Superior Tribunal de Justiça, sendo irrelevante a demonstração de culpa para fins de reparação. A obrigação decorre do simples fato da degradação, independentemente da existência de dolo ou da extensão da área explorada, como reconhecido no Tema Repetitivo nº 1.204/STJ, bem como na Súmula 623/STJ, segundo a qual:
+
+"As obrigações ambientais possuem natureza propter rem, sendo o atual proprietário ou possuidor do imóvel responsável pela reparação de dano ambiental, independentemente da existência de culpa."
+
+Portanto, mostra-se devida a fixação de indenização mínima.
+
+III – DISPOSITIVO
+
+Ante o exposto, julgo parcialmente procedente a pretensão punitiva deduzida pelo Ministério Público Federal, nos termos do artigo 387 do Código de Processo Penal, para:
+
+1. Extinguir a punibilidade de FRANCISCO FERREIRA MEIRELES, com fundamento no art. 107, inciso I, do Código Penal, em razão de seu falecimento (certidão de óbito nos autos).
+
+2. Absolver VALDENILZA DA SILVA CANGATY DE LIMA e VALDSON DA SILVA CANGATY DE LIMA, com fundamento no artigo 386, inciso VII, do Código de Processo Penal, diante da insuficiência de provas quanto à autoria delitiva.
+
+3. Condenar GLEDSON MARCELO SAVARIZ como incurso no artigo 50-A da Lei nº 9.605/1998.
+
+4. FIXAR o valor mínimo para reparação do dano ambiental em 1.476.000,00 (um milhão, quatrocentos e setenta e seis mil reais) a ser pago pelo réu GLEDSON MARCELO SAVARIZ.
+
+Passo à dosimetria da pena.
+
+Dosimetria da Sanção
+
+Réu: Gledson Marcelo Savariz
+
+Etapa 1 – Pena-base
+
+Nos termos do artigo 59 do Código Penal e considerando a regra do artigo 6º da Lei nº 9.605/1998, procede-se à fixação da pena-base para o crime previsto no artigo 50-A da mesma lei.
+
+O réu Gledson Marcelo Savariz praticou desmatamento ilegal em terras públicas, conduta que, embora grave do ponto de vista ambiental, não foi acompanhada de circunstâncias judiciais desfavoráveis que autorizem a elevação da pena-base. Analisadas as circunstâncias previstas no caput do artigo 59 do Código Penal, não se identificam vetores negativos, sendo:
+
+Culpabilidade: ordinária à espécie.
+
+Antecedentes: inexistem nos autos elementos de maus antecedentes.
+
+Conduta social e personalidade: sem elementos negativos relevantes.
+
+Motivos, circunstâncias e consequências do crime: próprios do tipo penal, não excedendo a normalidade do desmatamento para fins agropecuários.
+
+Dessa forma, a pena-base é fixada no patamar mínimo adequado de 2 (dois) anos de reclusão e multa, em consonância com os princípios da individualização da pena e da proporcionalidade.
+
+Etapa 2 – Circunstância Atenuante
+
+Na segunda fase da dosimetria, reconhece-se a incidência da circunstância atenuante da confissão espontânea, prevista no artigo 65, inciso III, alínea "d", do
+
+Código Penal.
+
+O réu, ao ser interrogado judicialmente, admitiu de forma expressa a prática de desmatamento na área indicada pela acusação, confirmando a ocupação da Gleba Dois de Maio e a utilização da terra para fins agropecuários. Tal confissão, embora acompanhada de justificativas, contribuiu para a elucidação dos fatos e confirma a existência de dolo na conduta, razão pela qual deve ser valorada positivamente.
+
+Diante disso, aplicar a atenuante da confissão e mantenho a pena no mínimo legal.
+
+Etapa 3 – Causas de Aumento ou Diminuição
+
+Na terceira fase da dosimetria, não se identificam causas legais de aumento ou de diminuição da pena a serem aplicadas, nos termos do artigo 68, caput, do Código Penal.
+
+A conduta delitiva foi praticada de forma individual, sem concurso de agentes, não se tratando de crime tentado, tampouco existindo elementos que indiquem continuidade delitiva ou outra hipótese legal de modulação da pena.
+
+Assim, mantém-se a pena fixada em 2 (dois) anos de reclusão, passando-se à análise do regime inicial e das substituições penais.
+
+Considerando que a pena privativa de liberdade foi fixada em 2 (dois) anos de reclusão, que o réu é primário, não ostenta circunstâncias judiciais desfavoráveis, e o crime foi cometido sem violência ou grave ameaça à pessoa, revela-se cabível a fixação do regime inicial aberto, conforme artigo 33, §2º, alínea “c”, do Código Penal.
+
+Assim, fixo a pena do réu em 2 (dois) anos de reclusão ser cumprida em regime inicial aberto.
+
+Nos termos do artigo 44 do Código Penal, substituo a pena privativa de liberdade por duas penas restritivas de direitos, quais sejam: prestação de serviços à comunidade e prestação pecuniária de 4 (quatro) salários mínimos.
+
+Da pena de multa:
+
+Nos termos do art. 50-A da Lei 9.605/98, o crime em questão prevê, além da pena privativa de liberdade, pena de multa cumulativa. Considerando os critérios do art. 49 e 60 do Código Penal, bem como o disposto no art. 6º da Lei 9.605/98, a pena de multa será aplicada de forma proporcional à reprovabilidade da conduta e à condição econômica dos réus.
+
+Tendo em vista: I - a gravidade do fato, tendo em vista os motivos da infração e suas conseqüências para a saúde pública e para o meio ambiente; II - os antecedentes do infrator quanto ao cumprimento da legislação de interesse ambiental; III - a situação econômica do infrator, no caso de multa, fixo a pena de multa em 10 (dez) dias-multa, no valor unitário mínimo legal (1/30 do salário-mínimo vigente à época
+
+dos fatos).
+
+DISPOSIÇÕES FINAIS
+
+Transitada em julgado a presente sentença:
+
+a) Lance(m)-se o(s) nome(s) do(s) réu(s) no rol de culpados;
+
+b) REGISTRE-SE o nome do réu no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeça(m)-se guia(s) de execução definitiva, para encaminhamento do(s) condenado(s) ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) PROCEDA-SE ao cálculo dos valores das penas de multa e das custas processuais;
+
+e) Em cumprimento ao art. 72, §2º do CE, oficie-se o E. TRE da circunscrição de residência do(s) condenado(s), dando-lhe(s) ciência da sentença para que adote(m) as providências ao cumprimento do art. 15, III da CF/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) PROCEDA-SE a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) FAÇAM-SE as demais comunicações de praxe;
+
+Custas devidas pelo réu condenado (Lei n. 9.289/96, art. 6º).
+
+Intimem-se. Cumpra-se.
+
+Pedro Lucas Leite Lôbo Siebra
+
+Juiz Federal Substituto em auxílio
+
+Assinado eletronicamente por: PEDRO LUCAS LEITE LOBO SIEBRA - 03/04/2025

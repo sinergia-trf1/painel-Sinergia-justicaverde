@@ -1,0 +1,184 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-303
+Ação penal · Unidades de conservação · Condenação
+Processo: 1005245-41.2022.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo D · Data: 07/04/2025
+Resultado: Condenação
+Temas: Unidades de conservação; Desmatamento, flora e madeira; Insignificância e tipicidade; Prescrição e extinção da punibilidade
+Pontos enfrentados: Art. 38 a 50-A da Lei 9.605 (flora); Dosimetria da pena; Terra pública e Terra Legal; Embargo da área; Imagens de satélite (PRODES/DETER); Suspensão condicional e acordo (ANPP, transação)
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Autos: 1005245-41.2022.4.01.3200
+
+Classe: Ação Penal - Procedimento Ordinário (283)
+
+Autor: Ministério Público Federal (Procuradoria)
+
+Réu: Pedro Ricarte Teixeira Da Silva
+
+SENTENÇA
+
+O Ministério Público Federal ofereceu denúncia contra Pedro Ricarte Teixeira da Silva, imputando-lhe a prática do crime previsto no art. 50-A da Lei nº 9.605/98, por haver, em tese, promovido o desmatamento de 740,297 hectares de floresta nativa, localizada na Gleba Federal Curuquetê, no município de Lábrea/AM, sem autorização do órgão ambiental competente. A denúncia, subscrita pelo Procurador da República Igor da Silva Spindola, fundamenta-se em provas técnicas produzidas no âmbito do Processo Administrativo nº 02001.024869/2020-17, instaurado pelo IBAMA, incluindo Auto de Infração WAJN7PL0, Termo de Embargo LZ42TGHS, relatório de fiscalização, imagens de satélite, registros fotográficos e confissão parcial do denunciado perante o órgão ambiental, além de declaração informal de pessoa encontrada no local que o identificou como proprietário da área embargada. A competência da Justiça Federal foi afirmada com base na titularidade pública da área (sob responsabilidade do INCRA) e em sua inserção no entorno de unidade de conservação federal (Parque Nacional Mapinguari).
+
+Inicialmente, a magistrada deixou de receber a denúncia, determinando a intimação do MPF para se manifestar sobre a possibilidade de oferecimento de acordo de não persecução penal (ANPP), conforme art. 28-A do CPP, em atenção à jurisprudência dos tribunais superiores. O MPF, por meio de manifestação assinada pela Procuradora Cecilia Vieira de Melo Sa Leitão, opinou pela inviabilidade do ANPP diante da extensão da área desmatada e da existência de outro procedimento investigativo contra o mesmo denunciado (relativo ao desmatamento de 570,263 ha em localidade diversa), requerendo o prosseguimento do feito. A denúncia foi recebida por decisão proferida em 03/03/2023, ocasião em que o juízo reconheceu que a peça acusatória atendia aos requisitos do art. 41 do CPP e encontrava-se instruída com indícios mínimos de autoria e materialidade. Determinou-se a citação do réu, que foi regularmente realizada em 06/09/2023, conforme certidão lavrada por oficial de justiça.
+
+Apresentada resposta à acusação em 18/09/2023, a defesa, por meio da advogada Cristiane Stevanelli, sustentou, preliminarmente, a inépcia da denúncia por ausência de individualização da conduta, e, no mérito, a atipicidade material dos fatos,
+
+com base no princípio da insignificância, além de alegar ausência de provas quanto à autoria, afirmando que parte da área não pertencia ao acusado, que o desmatamento foi parcial, terceirizado e acidental, e que houve dolo ausente ou irrelevante.
+
+A decisão de 15/03/2024 afastou a tese de absolvição sumária, entendendo que as alegações da defesa demandariam dilação probatória, sendo então designada audiência de instrução e julgamento para 03/06/2024, via Microsoft Teams. Na audiência, realizada conforme previsto, foram ouvidos a testemunha de acusação Andrey Augusto José Souza da Silva e o próprio réu. A testemunha, servidor do IBAMA, confirmou a localização da área embargada e relatou a atuação do acusado, que teria reconhecido a propriedade e a ausência de licenciamento. O interrogatório judicial revelou confissão parcial, com o réu assumindo parte do desmatamento e alegando que os dados oficiais superestimaram a área desmatada. Encerrada a instrução, foram concedidos prazos para apresentação de alegações finais por memoriais.
+
+O MPF, em suas alegações finais, reafirmou a materialidade e a autoria com base nos elementos colhidos nos autos e refutou a tese de insignificância diante da expressiva extensão da área atingida e da localização em zona de amortecimento de unidade de conservação, requerendo a condenação do réu. A defesa, por sua vez, reiterou suas teses, estruturando a peça em três eixos: (i) preliminar de inépcia da denúncia por ausência de descrição clara dos fatos e violação ao contraditório; (ii) ausência de provas suficientes quanto à autoria, ausência de dolo e atipicidade da conduta; e (iii) ampla fundamentação doutrinária e jurisprudencial sobre a presunção de inocência, ônus da prova e aplicação do princípio do in dubio pro reo, requerendo ao final a absolvição do acusado nos termos do art. 386, III, do CPP, ou o reconhecimento da nulidade da denúncia com base no art. 395, I, do CPP.
+
+Os autos foram conclusos para sentença em 26/06/2024.
+
+É o relatório.
+
+A defesa técnica do acusado, na resposta à acusação, suscitou preliminar de inépcia da denúncia, sob os seguintes fundamentos: ausência de individualização da conduta; atipicidade material; ausência de justa causa; e ofensa ao art. 5º, inciso LV, da Constituição Federal, bem como aos artigos 41 e 156 do Código de Processo Penal. Alegou, com base literal, que "a peça acusatória não descreve satisfatoriamente o fato delituoso supostamente perpetrado", sendo, segundo a defesa, "genérica, vaga e imprecisa", e desprovida de prova mínima da materialidade delitiva.
+
+A tese defensiva, contudo, não merece acolhimento.
+
+A denúncia ofertada pelo Ministério Público Federal expôs, de forma clara e objetiva, os fatos considerados delituosos, atribuindo ao denunciado a suposta prática de desmatamento de 740,297 hectares de floresta nativa, situada em gleba pública federal (Gleba Curuquetê), sem autorização dos órgãos ambientais competentes, nos termos do art. 50-A da Lei 9.605/98. Consta da inicial acusatória o local dos fatos, a área exata impactada, o período de constatação (outubro de 2020), os elementos de prova utilizados para sua verificação (Auto de Infração n.º WAJN7PL0, Termo de Embargo n.º LZ42TGHS, relatórios técnicos, imagens de satélite e confissão administrativa), além da qualificação
+
+completa do denunciado.
+
+A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que não se exige, no momento do oferecimento da denúncia, a demonstração exauriente da culpabilidade do agente, bastando a exposição do fato típico com suas circunstâncias e indícios mínimos de autoria e materialidade, requisitos que foram devidamente cumpridos pela peça inaugural.
+
+PENAL E PROCESSUAL PENAL. HABEAS CORPUS. CRIMES DOS ARTS.
+
+288, 297, 299 e 304 DO CP E ART. 1º, I, DO DECRETO-LEI N. 201/67.
+
+TRANCAMENTO DA AÇÃO PENAL. AUSÊNCIA DE JUSTA CAUSA.
+
+PRESENÇA DE INDÍCIOS MÍNIMOS DE AUTORIA. AFASTAMENTO.
+
+NECESSIDADE DE AMPLO REEXAME DA MATÉRIA FÁTICO-
+
+PROBATÓRIA. INVIABILIDADE. INÉPCIA DA DENÚNCIA. NÃO
+
+CONFIGURAÇÃO. REQUISITOS DO ART. 41 DO CPP ATENDIDOS.
+
+ASSOCIAÇÃO CRIMINOSA. PRESCRIÇÃO. NÃO CONFIGURADA.
+
+HABEAS CORPUS NÃO CONHECIDO. I - A denúncia que contém a "exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo, a classificação do crime e, quando necessário, o rol das testemunhas" (art. 41 do CPP)é apta a iniciar a persecução criminal, como se verifica no presente caso. II - O trancamento da ação penal constitui medida excepcional, justificada apenas quando comprovadas, de plano, sem necessidade de análise aprofundada de fatos e provas, a atipicidade da conduta, a presença de causa de extinção de punibilidade ou a ausência de prova da materialidade ou de indícios mínimos de autoria, o que não ocorre na espécie. III - Segundo firme jurisprudência desta Corte Superior, a propositura da ação penal exige tão somente a presença de indícios mínimos e suficientes de autoria. A certeza será comprovada ou afastada durante a instrução probatória, prevalecendo, na fase de oferecimento da denúncia o princípio do in dubio pro societate. IV - O acolhimento da tese defensiva - ausência de indícios mínimos da prática dos delitos, negativa de autoria, por não ter agido com dolo ou por inexistência de prejuízos ao erário - demandaria, necessariamente, amplo reexame da matéria fático-probatória, procedimento a toda evidência incompatível com a via estreita do habeas corpus. V - In casu, inviável afastar as conclusões das instâncias ordinárias para afirmar se houve ou não desvio, apropriação de verbas públicas ou, ainda, ingressar no ânimo dos pacientes para atestar o verdadeiro desiderato da conduta. VI - Não transcorrido o prazo de 8 anos entre os marcos interruptivos do fato típico descrito no art. 288, CP, notadamente entre a cessação da permanência e o recebimento da denúncia, incabível a declaração de extinção da punibilidade pela prescrição retroativa, ex vi dos arts. 109, III, 111, todos do Código Penal. Habeas Corpus não conhecido. ( HC 433.299/TO, Rel. Ministro FELIX FISCHER, QUINTA TURMA, julgado em 19/04/2018, DJe 26/04/2018)
+
+Ademais, a alegação de ausência de provas recai sobre o mérito e será analisada em sede própria. A imputação é suficientemente individualizada, não se tratando de denúncia genérica, tampouco carente de justa causa. A narrativa apresentada
+
+permite o pleno exercício do contraditório e da ampla defesa, nos exatos termos do art. 41 do CPP e do art. 5º, inciso LV, da Constituição da República.
+
+Importa registrar, ainda, que a tese de inépcia encontra-se superada pela própria dinâmica processual: a denúncia foi regularmente recebida por decisão fundamentada, o réu foi citado e apresentou resposta à acusação, sem que a nulidade tenha sido reconhecida em momento anterior. Nesse contexto, impõe-se reconhecer a preclusão da alegação, por ausência de recurso próprio contra a decisão que recebeu a inicial, conforme entendimento consolidado nos tribunais superiores (v.g., STJ, RHC 86.274/AM, Rel. Min. Rogerio Schietti, DJe 02/12/2017).
+
+Dessa forma, rejeito a preliminar de inépcia da denúncia.
+
+Por fim, ressalta-se que todos os pressupostos processuais estão presentes: a jurisdição é competente, o Ministério Público Federal é parte legítima, não há impedimentos legais ao exercício do jus puniendi, e o réu foi validamente citado, com exercício pleno do contraditório e da ampla defesa.
+
+Trata-se de ação penal pública incondicionada proposta pelo Ministério Público Federal em face de Pedro Ricarte Teixeira da Silva, a quem se imputa a prática do crime previsto no art. 50-A da Lei 9.605/1998, consistente em desmatar, sem autorização, 740,297 hectares de floresta nativa situada em gleba pública federal, localizada na região da Gleba Curuquetê, município de Lábrea/AM. A acusação sustenta que a intervenção ambiental ocorreu sem a devida licença do órgão competente e com significativo impacto sobre o bioma amazônico, incidindo diretamente sobre área de domínio da União e próxima a unidade de conservação federal.
+
+A materialidade delitiva está inequivocamente comprovada nos autos, com base em documentação técnica, administrativa e, sobretudo, nas provas produzidas em audiência de instrução e julgamento, as quais corroboram a prática de desmatamento em área de floresta nativa localizada em gleba pública federal, sem a devida autorização ambiental, conduta que se amolda ao tipo penal descrito no art. 50-A da Lei 9.605/1998.
+
+A prova técnica da existência da supressão da vegetação consta do Auto de Infração n.º WAJN7PL0 e do Termo de Embargo n.º LZ42TGHS, ambos lavrados por agentes do IBAMA com base em diligência de campo e mapeamento georreferenciado. O Relatório Técnico de Fiscalização e as imagens de satélite juntadas aos autos demonstram de forma objetiva e precisa o desmatamento de uma área total de 740,297 hectares.
+
+A robustez desses elementos foi ratificada em audiência pela testemunha André, servidor do IBAMA, que participou diretamente da operação de fiscalização. Segundo relatou, a diligência ocorreu em outubro de 2020 e teve início com o sobrevoo da área identificada previamente por análise de imagens georreferenciadas, sendo constatado desmatamento em curso. A testemunha informou que havia trabalhadores no local que evadiram-se com a chegada da equipe, restando apenas uma mulher identificada como "Irlanda" ou "Ilana", a qual afirmou expressamente que a área pertencia a Pedro Ricarte Teixeira da Silva.
+
+Dois dias após a diligência, conforme o depoimento da testemunha, o próprio
+
+Pedro compareceu à base do IBAMA, onde reconheceu a área como de sua posse, admitiu não possuir autorização ambiental e, mesmo advertido sobre o embargo imposto, afirmou que continuaria a trabalhar na área, o que reforça o dolo na conduta e evidencia a consciência da ilicitude.
+
+Ainda segundo a testemunha, o desmatamento foi realizado com uso de fogo, técnica usualmente empregada para supressão de vegetação na Amazônia Legal, sem qualquer indício de que a área estivesse sendo utilizada para atividade produtiva legal — tratava-se de uma abertura recente de floresta nativa.
+
+O interrogatório judicial do réu, por sua vez, corrobora parte da narrativa acusatória. Pedro Ricarte admitiu ter adquirido a área por meio de termo de posse informal em 2016, sem saber, segundo declarou, que se tratava de terra pública. Reconheceu que desmatou cerca de 293 hectares, por meio de contratação de um terceiro, utilizando motosserra, o que demonstra envolvimento direto com o ato de degradação ambiental. Afirmou, no entanto, que a diferença entre a área reconhecida por ele e os 740 ha apontados pelo IBAMA decorreria de desmate realizado por terceiros ou por propagação de fogo oriundo de propriedade vizinha. Tal alegação, contudo, não encontra qualquer respaldo em elementos objetivos dos autos, tratando-se de mera tentativa de eximir-se da total responsabilidade.
+
+A divergência entre a área admitida pelo réu (293 ha) e a constatada pelos fiscais (740,297 ha) não compromete a existência do fato típico, tampouco elide a materialidade do delito. A aferição feita por servidores do IBAMA baseou-se em metodologia técnica fidedigna e reconhecida — imagens satelitais e análise georreferenciada — não havendo prova técnica em sentido contrário produzida pela defesa. Ao contrário, o próprio réu confirma expressamente parte substancial da conduta imputada, reforçando os indícios de materialidade.
+
+Não há, por parte da defesa, qualquer prova técnica, documental ou testemunhal que neutralize os dados apresentados pelo órgão de fiscalização ambiental. Tampouco foram colacionados documentos que atestem autorização ambiental ou eventual regularização da atividade.
+
+Dessa forma, a conjugação da prova administrativa, da prova testemunhal e da confissão parcial do acusado conduz à conclusão inequívoca de que houve a prática do desmatamento de floresta nativa em terras públicas sem autorização, restando plenamente demonstrada a materialidade do delito previsto no art. 50-A da Lei 9.605/98.
+
+A autoria delitiva também se encontra suficientemente demonstrada nos autos, com base na conjugação dos elementos informativos colhidos na fase pré-processual e, principalmente, na prova produzida sob o crivo do contraditório durante a instrução.
+
+O vínculo do réu Pedro Ricarte Teixeira da Silva com a área desmatada é confirmado por múltiplos elementos. Inicialmente, consta do relatório de fiscalização e foi confirmado em juízo pela testemunha André, servidor do IBAMA, que uma mulher encontrada no local da intervenção ambiental afirmou que a área pertencia a Pedro. Dois dias após a diligência, o próprio réu compareceu espontaneamente à base do IBAMA,
+
+ocasião em que reconheceu a área como de sua posse, admitiu não possuir autorização ambiental e afirmou que continuaria a utilizá-la, mesmo tendo ciência do embargo. Tais declarações foram prestadas de forma voluntária e foram reafirmadas, em essência, durante o interrogatório judicial.
+
+No curso da audiência de instrução, o réu confirmou que havia adquirido informalmente a área em 2016, por meio de termo de posse, e que contratou um terceiro para promover o desmate de aproximadamente 293 hectares, utilizando-se de motosserra. Negou, entretanto, ser o responsável pelo total da área apontada na denúncia, atribuindo o restante a desmatamento por terceiros não identificados ou ao alastramento de incêndio originado em propriedade vizinha. Ressaltou ainda que desconhecia a natureza pública da terra e não sabia que era exigida autorização para o uso da área.
+
+Contudo, tais alegações não encontram respaldo fático ou jurídico suficiente para afastar sua responsabilidade penal.
+
+Primeiramente, a admissão do réu quanto à posse da área e à contratação de mão de obra para promover o desmate revela a existência de domínio do fato e de atuação deliberada sobre o ambiente degradado. Não se trata de imputação genérica ou de responsabilidade objetiva, mas de uma conduta pessoal, voluntária e consciente, assumida pelo próprio acusado. A alegada ignorância sobre a necessidade de licença ambiental e a natureza pública da gleba não se sustenta, especialmente porque o réu afirmou, em juízo, que tentou regularizar a posse junto ao INCRA, o que demonstra plena ciência da informalidade e da situação dominial irregular do imóvel.
+
+Além disso, a tentativa de dissociar-se da totalidade do desmatamento carece de prova técnica em sentido contrário. O IBAMA aferiu a extensão da área degradada por meio de imagens de satélite e georreferenciamento, técnica oficial e amplamente reconhecida, sem que a defesa tenha produzido qualquer prova pericial ou documental que refutasse tal apuração. O simples argumento de que teria desmatado uma fração da área — aproximadamente 293 ha — não exonera o réu da responsabilidade, sobretudo quando admite ter dado início à exploração ambiental e possuir o animus de continuar na área mesmo após o embargo.
+
+No que tange ao uso do fogo, a versão defensiva de que o incêndio se propagou de propriedade vizinha não encontra amparo nas demais provas. A testemunha do IBAMA foi categórica ao afirmar que a queimada fazia parte da técnica de desmatamento da área, observando-se vestígios recentes da supressão da vegetação nativa e ausência de sinais de qualquer outra utilização da área. A versão do réu, por outro lado, mostrou-se contraditória, oscilando entre criação de gado, extrativismo e abandono, sem apresentar documentação ou testemunha que corroborasse qualquer dessas finalidades.
+
+Por todo o exposto, a prova judicializada aponta com clareza para a autoria delitiva do acusado, o qual deliberadamente promoveu ou autorizou o desmatamento em área de floresta pública, sem licença ambiental e com uso de técnicas agressivas de supressão, assumindo o risco pela degradação integral constatada pela fiscalização.
+
+A conduta descrita na denúncia e demonstrada pelas provas produzidas ao longo da instrução processual encontra correspondência direta no tipo penal previsto no art. 50-A da Lei n.º 9.605/1998, que criminaliza o ato de “desmatar, explorar economicamente ou degradar floresta nativa em terras de domínio público ou devolutas, sem autorização, ou em desacordo com a obtida”.
+
+No caso concreto, verifica-se de forma inequívoca a tipicidade formal da conduta, uma vez que o réu promoveu a supressão de vegetação nativa em área de domínio da União, conforme comprovado pela documentação do IBAMA, pela oitiva da testemunha André (fiscal ambiental) e pela própria confissão parcial do acusado. A exploração ocorreu sem qualquer autorização ambiental, o que constitui ofensa direta à legislação de regência.
+
+Quanto à tipicidade material, afasta-se qualquer dúvida sobre a relevância penal da conduta. A degradação ambiental se deu em área de significativa dimensão — 740,297 hectares de floresta nativa — com impacto expressivo sobre o bioma amazônico. A magnitude da lesão, aliada à localização da área em gleba pública federal e à proximidade com unidade de conservação federal, afasta qualquer possibilidade de se cogitar de irrelevância jurídica da conduta.
+
+Ainda que a defesa sustente atipicidade material, o argumento não se sustenta. A relevância penal de uma conduta está diretamente vinculada à magnitude do dano e à gravidade da lesão ao bem jurídico tutelado. No presente caso, o dano ao meio ambiente — bem de natureza difusa, de interesse coletivo e com especial proteção constitucional (art. 225 da CF/88) — revela-se expressivo, concreto e atual.
+
+O desmatamento de centenas de hectares de floresta amazônica em área pública, sem licenciamento e com o uso de técnicas de degradação intensiva (inclusive fogo, conforme atestado pelo fiscal), não pode ser considerado penalmente irrelevante. Trata-se de conduta que transborda a mera infração administrativa, alcançando a esfera penal pela intensidade e qualidade da lesão produzida.
+
+Por outro lado, não há qualquer excludente de ilicitude ou culpabilidade configurada nos autos. O réu não agiu em estado de necessidade, tampouco sob coação moral irresistível ou erro de proibição escusável. Ao contrário, sua conduta revela consciência da ilicitude, pois ele próprio declarou que já havia tentado regularizar a área junto ao INCRA e que, mesmo após o embargo oficial, pretendia continuar explorando o local, o que demonstra dolo direto e deliberado.
+
+A alegação de que o desmatamento foi parcialmente provocado por terceiros ou que houve propagação acidental de fogo oriundo de vizinho não encontra respaldo técnico ou probatório. Trata-se de mera autodefesa dissociada dos elementos objetivos constantes dos autos.
+
+Assim, restam plenamente configurados os elementos do tipo penal: conduta, resultado, nexo de causalidade, tipicidade formal e material, além da ausência de causas excludentes de ilicitude ou culpabilidade.
+
+Ante o exposto, julgo procedente a pretensão punitiva estatal e, por conseguinte, condeno Pedro Ricarte Teixeira da Silva pela pratica do crime previsto
+
+no art. 50-A da Lei 9605/1995.
+
+Passo a dosimetria da pena, considerando do Código Penal e o art. 14 da Lei 9.605/1998.
+
+Nos termos do art. 59 do Código Penal, passo à fixação da pena-base.
+
+A culpabilidade do agente não excede os limites ordinários do tipo penal. Trata-se de conduta dolosa, mas sem traços de reprovabilidade exacerbada.
+
+O réu é primário, não registrando antecedentes criminais. Não há notícias nos autos que desabonem sua conduta social ou sua personalidade, tampouco há particularidades quanto aos motivos ou às circunstâncias do crime que justifiquem variação da pena nesta fase.
+
+No que tange às consequências do crime, embora se trate de degradação ambiental de considerável extensão, tal fator será oportunamente valorado na terceira fase da dosimetria, conforme previsto no § 2º do art. 50-A da Lei 9.605/1998, que estabelece majorante específica para áreas superiores a mil hectares. Assim, nesta etapa, não se opera exasperação por este vetor, a fim de evitar indevida bis in idem.
+
+O comportamento da vítima é irrelevante à espécie.
+
+Dessa forma, não há circunstâncias judiciais desfavoráveis, motivo pelo qual fixo a pena-base no mínimo legal previsto no caput do art. 50-A da Lei n.º 9.605/1998, ou seja, 2 (dois) anos de reclusão e multa.
+
+Na segunda fase da dosimetria, reconheço a presença de duas circunstâncias atenuantes legais em favor do réu Pedro Ricarte Teixeira da Silva. A primeira delas é a confissão espontânea, prevista no art. 65, inciso III, alínea "d", do Código Penal, configurada pelo reconhecimento, tanto em sede administrativa quanto em juízo, da prática parcial do desmatamento, da posse da área e da ausência de autorização ambiental. Embora tenha tentado atenuar sua responsabilidade quanto à totalidade da área, sua manifestação voluntária contribuiu para o esclarecimento dos fatos e caracteriza colaboração relevante com a instrução do processo.
+
+A segunda atenuante decorre do disposto no parágrafo único do art. 14 da Lei 9.605/1998, segundo o qual deve ser considerada como causa de diminuição da pena a conduta do agente que comunica espontaneamente o fato à autoridade competente. No caso, o réu compareceu, de forma voluntária e sem prévia notificação, à base do IBAMA dois dias após a diligência de fiscalização, reconhecendo a área como sua, admitindo a ausência de licença ambiental e declarando que pretendia continuar utilizando o local.
+
+Não há circunstâncias agravantes incidentes no presente feito.
+
+Todavia, conforme estabelece a Súmula 231 do Superior Tribunal de Justiça — "A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal" —, a pena fixada na primeira fase, no patamar mínimo legal de 2 (dois) anos de reclusão, deverá ser mantida nesta etapa, não sendo possível a sua diminuição, ainda que reconhecidas as atenuantes acima referidas.
+
+Na terceira fase da dosimetria, não se verificam causas legais de aumento ou de diminuição de pena a serem aplicadas ao caso concreto. Inexistem, nos autos, elementos que autorizem a incidência de qualquer das hipóteses previstas na Parte Geral do Código Penal ou nas disposições específicas da Lei 9.605/1998.
+
+Dessa forma, mantém-se a pena intermediária fixada na fase anterior como pena definitiva, ressalvado o cálculo da pena de multa e a análise de eventual substituição ou suspensão, a ser feita em tópico próprio.
+
+Ante o exposto, condeno o réu à pena de 2 (dois) anos de reclusão e ao pagamento de 10 (dez) dias-multa, fixando o valor unitário do dia-multa em 1/30 (um trigésimo) do salário mínimo vigente à época dos fatos, nos termos do art. 49, §1º, do Código Penal.
+
+Considerando que o réu é primário, possui bons antecedentes, colaborou com a instrução criminal e não há circunstâncias que desabonem sua conduta social, substituo a pena privativa de liberdade por duas penas restritivas de direitos, nos termos do art. 44, §2º, do Código Penal, a serem especificadas pelo Juízo da Execução Penal.
+
+Condeno o réu, ainda, ao pagamento das custas processuais, conforme dispõe o art. 804 do Código de Processo Penal.
+
+Transitada em julgado, lance-se o nome do condenado no rol dos culpados. Oficie-se ao Juízo da Execução Penal para as providências cabíveis e procedam-se às comunicações de praxe, inclusive ao cartório eleitoral competente, para fins de suspensão dos direitos políticos do réu, nos termos do art. 15, inciso III, da Constituição Federal.
+
+Publique-se; Registre-se; Intime-se.
+
+Brasília, 07/04/2025.
+
+ATHOS ALEXANDRE CAMARA ATTIÊ - Juiz Federal Substituto
+
+Assinado eletronicamente por: ATHOS ALEXANDRE CAMARA ATTIE - 07/04/2025

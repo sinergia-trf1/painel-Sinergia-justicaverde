@@ -1,0 +1,85 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-318
+Procedimento comum (anulatória e outras) · APP e reserva legal · Procedência
+Processo: 1006251-33.2024.4.01.3000
+Juízo: 2ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência
+Temas: APP e reserva legal; Auto de infração, multa e embargo
+Pontos enfrentados: Embargo da área; Cadastro Ambiental Rural (CAR); Tutela de urgência na sentença
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+2ª Vara Federal Cível e Criminal da SJAC
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1006251-33.2024.4.01.3000
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: ISMAEL MAGALHAES DA SILVA
+
+REPRESENTANTES POLO ATIVO: NEIVA NARA RODRIGUES DA COSTA - AC3478
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de ação anulatória ajuizada por Ismael Magalhães da Silva em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com o objetivo de anular o Auto de Infração nº FHMBBL2A e o Termo de Embargo nº BN9GADQD, alegando que houve indevida inclusão de parte de sua propriedade rural na área embargada.
+
+Sustenta o autor que o auto de infração foi lavrado em desfavor de seu irmão e confrontante, Isael Magalhães da Silva, mas que o embargo se estendeu indevidamente à sua área rural em extensão de 1,3249 hectares. Na petição inicial, a parte autora pleiteou, além da anulação dos atos administrativos, tutela de urgência para suspensão imediata do embargo, a fim de permitir acesso a crédito rural do Programa PRONAF junto ao Banco do Brasil, e formulou pedido de gratuidade de justiça com base em declaração de hipossuficiência.
+
+Foi deferido o pedido de gratuidade de justiça e determinada a intimação do IBAMA para manifestação quanto à alegada sobreposição da área embargada. O IBAMA apresentou manifestação acompanhada de informação técnica, reconhecendo que a área embargada efetivamente incide parcialmente sobre a propriedade de Ismael, mas condicionou eventual correção à apresentação, pelos irmãos, de mapas georreferenciados e à regularização dos registros no Cadastro Ambiental Rural (CAR).
+
+O Juízo, ao analisar o pedido de tutela de urgência, entendeu presentes os requisitos do art. 300 do CPC, especialmente a probabilidade do direito e o perigo de dano, diante da documentação apresentada que indicava prejuízo concreto à atividade rural do autor e reconhecimento, pelo próprio IBAMA, de que a área embargada abrange a propriedade de Ismael.
+
+Dessa forma, foi deferido parcialmente o pedido de tutela de urgência, para suspender os efeitos do Termo de Embargo nº BN9GADQD, exclusivamente na parte que incide sobre a área do autor, conforme identificado nos autos, e cujo cumprimento se operou em 29/09/2024 (id. 2150430134).
+
+Em contestação, o Ibama aduziu: apesar de o embargo abranger parte da área da parte autora, por o imóvel não está registrado no CAR, o embargo deve ser mantido; embora a área em questão derive de lote oriundo de doação do INCRA, isso não exime o proprietário das obrigações legais relativas à proteção ambiental; argumenta que toda supressão de vegetação em imóvel rural localizado na Amazônia Legal exige prévia autorização do órgão competente, conforme determina o artigo 26 da Lei nº 12.651/2012 (Código Florestal), e mesmo sendo agricultor familiar, o autor não está dispensado de cumprir a exigência legal de regularidade ambiental para o uso alternativo do solo; para que qualquer retificação no embargo possa ser operada, é imprescindível que o autor apresente, conjuntamente com seu confrontante, mapa georreferenciado das respectivas áreas, com o devido memorial descritivo, o que não foi feito até o momento.
+
+É o relatório.
+
+FUNDAMENTAÇÃO
+
+A razão assiste à parte autora.
+
+Conforme consta nos autos o Ibama lavrou auto de infração na data de 18/07/2023 em desfavor de Isael Magalhães da Silva, por ter havido a destruição de 23,7 hectares de floresta nativa em área de reserva legal, sem autorização do órgão ambiental competente (id. 2136095185).
+
+Ocorre que, e conforme confirmado pelo Ibama, a sanção administrativa abrangeu área de propriedade da parte autora em 1,3249 hectares, e sem que o seu proprietário, Ismael Magalhães da Silva, tivesse concorrido para a realização da infração constatada.
+
+Assim, uma vez que Ismael não teve parte na infração ambiental, não faz sentido que as sanções cominadas ao infrator o atinjam.
+
+Cumpre registar que não se olvida ser dever do proprietário de imóvel rural, conforme art. 29 da Lei n° 12.651/2012, promover a regularização de sua propriedade no Cadastro Ambiental Rural – CAR, independentemente do tamanho da propriedade ou quando se trate de atividade desenvolvida por assentados.
+
+Entrementes, e conforme já exarada na decisão antecipatória de tutela, o embargo somente é legítimo quando atende a finalidade prevista na norma, não podendo ser utilizado como forma de compelir os administrados a sanar pendências
+
+administrativas.
+
+Decerto, todo ato administrativo tem em si uma ínsita finalidade, e o embargo de área não tem por escopo compelir o saneamento de registros cadastrais, razão pela qual, a despeito do defeito na regularização da área do autor, não deve ele suportar a sanção que lhe fora, ainda que indiretamente imposta, notadamente quando não deu causa à infração.
+
+DISPOSITIVO
+
+Diante do exposto, mantendo os efeitos da tutela, julgo procedente o pedido para determinar a suspensão do TERMO DE EMBARGO nº BN9GADQD, na parte que incide sobre o imóvel de Ismael Magalhães da Silva, e, assim, resolvo o mérito, nos termos do art. 487, I, do CPC.
+
+Sem custas.
+
+Honorários em 10% sobre o valor da causa, na forma do art. 85, § 3º, I, e § 4º, III, do CPC.
+
+Intimem-se.
+
+Brasília, data da assinatura.
+
+Pablo Raoni Vasconcelos da Silva Matos
+
+Juiz Federal Substituto em auxílio a 2ª Vara/AC
+
+Assinado eletronicamente por: PABLO RAONI VASCONCELOS DA SILVA MATOS - 07/04/2025

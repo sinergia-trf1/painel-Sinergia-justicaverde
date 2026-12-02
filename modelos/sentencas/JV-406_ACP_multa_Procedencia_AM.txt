@@ -1,0 +1,244 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-406
+Ação civil pública · Auto de infração, multa e embargo · Procedência
+Processo: 1017072-15.2023.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Recuperação da área e PRAD; Revelia; Valor por hectare (Nota Técnica IBAMA); Responsabilidade objetiva e risco integral; Imagens de satélite (PRODES/DETER); Obrigação propter rem; Embargo da área
+Municípios citados: Humaitá
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1017072-15.2023.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:SIMONE MOREIRA DOS SANTOS NIZA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+O Ministério Público Federal ajuizou ação civil pública em face de Simone Moreira dos Santos Niza. Sustenta o autor que a ré promoveu o desmatamento ilegal de 58,1546 hectares de floresta nativa amazônica, sem a devida autorização do órgão ambiental competente.
+
+O dano ambiental, conforme relatado, compreende a destruição de centenas de árvores por hectare, a morte de fauna nativa de deslocamento lento (como preguiças, tatus e jabutis), a poluição de igarapés e a emissão de gases de efeito estufa. O IBAMA lavrou o Auto de Infração nº 8V6ZXP8L e expediu o Termo de Embargo nº 8ZYVU88E em 16/11/2021, impedindo qualquer atividade na área, exceto ações de preservação e combate a incêndios. As coordenadas geográficas da área embargada são 7° 3' 59,9" S e 63° 4' 52,1" W, e a propriedade consta vinculada ao CAR nº AM130174- E9D8C9BF2D574C96B441756367C1E881, em nome da requerida.
+
+Diante da gravidade dos fatos, o MPF requereu, em sede de tutela de urgência, a imediata proibição de uso da área desmatada e a remoção de obstáculos que impeçam sua regeneração. No mérito, postulou a condenação da ré à apresentação e execução de Plano de Recuperação de Área Degradada (PRAD), à reparação integral dos danos ambientais (inclusive intermediários e residuais), bem como à indenização no valor de R$ 624.696,71. Requereu, ainda, a suspensão de incentivos fiscais e de acesso a crédito público.
+
+A inicial foi instruída com relatório técnico do IBAMA contendo imagens de satélite, fotografias aéreas, georreferenciamento da área e informações sobre
+
+a biodiversidade local. O documento aponta que a área desmatada não apresenta condições de regeneração natural imediata e sofreu degradação irreversível, com impacto direto sobre fauna e flora. O relatório menciona, ainda, a estimativa de perda de pelo menos 300 árvores de grande porte por hectare e destaca a prática do desmatamento com uso de motosserras e fogo.
+
+A decisão liminar (Id. 1658913466), proferida em 03/07/2023, deferiu parcialmente os pedidos formulados. Determinou-se: a proibição de exploração da área pela ré; a suspensão de acesso a benefícios públicos e a linhas de crédito, com expedição de ofícios ao Banco Central e aos órgãos competentes; e autorizou os órgãos ambientais a apreenderem e destruírem quaisquer bens que dificultem a regeneração da floresta.
+
+A ré Simone Moreira dos Santos Niza foi citada por Oficial de Justiça (Id. 1796380187), mas não apresentou defesa no prazo legal (Id. 2032548148). Por essa razão, foi declarada revel por decisão judicial (Id. 2134106482). Em sequência, o juízo inverteu o ônus da prova, com fundamento na revelia e na responsabilidade objetiva em matéria ambiental.
+
+O Ministério Público Federal apresentou alegações finais (Id. 2136351400), reiterando os fundamentos expostos na inicial e sustentando que a responsabilidade da ré decorre do vínculo com o imóvel afetado, conforme inscrição no CAR. A revelia, segundo o autor, implica presunção de veracidade dos fatos narrados, nos termos da jurisprudência consolidada. Afirmou, também, que não haveria outras provas a serem produzidas além das já constantes nos autos. Requereu, ao final, a procedência integral da ação, com a condenação da ré à reparação dos danos ambientais, no montante indicado, e à execução do PRAD.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+A ré é revel, razão pela qual se presumem verdadeiras as alegações de fato formuladas pelo autor (art. 344 do CPC).
+
+Nesse sentido:
+
+CONSTITUCIONAL, ADMINISTRATIVO E PROCESSUAL
+
+CIVIL. AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL.
+
+AMAZÔNIA. REVELIA. OBRIGAÇÃO DE INDENIZAR.
+
+CRÉDITOS FICTÍCIOS INSERIDOS ELETRONICAMENTE NO
+
+SISTEMA DOF/SISFLORA PARA LEGALIZAR COMÉRCIO
+
+ILEGAL DE MADEIRA. RESPONSABILIDADE OBJETIVA.
+
+INVERSÃO DO ÔNUS DA PROVA. CABIMENTO. IN DUBIO
+
+PRO NATURA. DANOS MATERIAIS CONCRETOS. PREÇOS
+
+M É D I O S . D A N O S M O R A I S C O L E T I V O S N Ã O
+
+C O N F I G U R A D O S . S E N T E N Ç A P A R C I A L M E N T E
+
+REFORMADA. 1. Revelia que importa em confissão dos fatos alegados na petição inicial, além de se tratar de obrigação de indenizar por danos causados ao meio ambiente, que é objetiva, solidária e impõe a inversão do ônus da prova, interpretação autorizada pelos princípios da precaução e do poluidor-pagador. Precedentes deste TRF e do STJ. 2. Créditos fictícios inseridos no sistema eletrônico DOF/SISFLORA, adquiridos de forma fraudulenta para dar aparência de legitimidade ao desmatamento e ao comércio ilegal de madeira, apurados em Processo Administrativo instaurado pelo IBAMA, sem que a requerida tenha apresentado defesa, apesar de devidamente citada . 3. Aplicação da inteligência do in dubio pro natura. Precedentes do STJ. 4 . Alteração do parâmetro utilizado pelo magistrado para quantificação do dano material, que não se restringe à madeira extraída, mas que resulta em prejuízo de todo o bioma. Razoabilidade do preço médio da madeira em tora apontado para a região como parâmetro de cálculo do prejuízo ao meio ambiente, resultando em majoração do valor fixado a título de danos materiais. 5. Dano moral coletivo não configurado, diante da ausência de abalo emocional expressivo a recomendar a condenação .
+
+Precedentes do Superior Tribunal de Justiça. 6. Apelações do Ministério Público Federal e do IBAMA parcialmente providas. Sentença que julgou parcialmente procedentes os pedidos (por ter negado o pedido de condenação em danos morais coletivos e acolhido a condenação em danos materiais e em obrigação de fazer relativa ao reflorestamento da área) reformada, apenas para majorar o valor fixado a título de danos materiais .
+
+(TRF-1 - AC: 0011779-43.2008.4.01 .3900, Relator.:
+
+DESEMBARGADORA FEDERAL DANIELE MARANHÃO
+
+COSTA, Data de Julgamento: 28/02/2018, QUINTA TURMA, Data de Publicação: e-DJF1 12/03/2018 PAG e-DJF1 12/03/2018 PAG)
+
+Não há questões processuais pendentes. Além disso, estão presentes os pressupostos processuais e as condições da ação, de modo que passo ao julgamento antecipado do mérito, na forma do art. 355 do CPC.
+
+a) Responsabilidade Objetiva pelo Dano Ambiental
+
+O art. 225, § 3º, da Constituição Federal, em conjunto com o art. 14, § 1º, da Lei n.º 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+É inaplicável, ainda, o princípio da insignificância, porquanto não se questiona a ocorrência de impacto ambiental do desmatamento ilegal ocorrido no bioma amazônico.
+
+A presente demanda versa sobre a reparação civil de danos ambientais decorrentes do desmatamento de 58,146 hectares de floresta nativa no bioma
+
+amazônico sem autorização do órgão ambiental competente. O referido desmatamento ocorreu na área rural do município de Humaitá/AM, sendo certo que a área degradada foi objeto de embargo (Termo de Embargo nº 8ZYVU88E). A área afetada está localizada mais precisamente na Gleba Piraíbas, de domínio da União, conforme confirmação do INCRA e da SPU. A vegetação suprimida corresponde a ecossistema típico do bioma amazônico, em estágio de regeneração, segundo constatado por sobrevoo técnico e imagens de satélite analisadas pelo IBAMA.
+
+Consta nos autos do Processo Administrativo nº 02001.026006/2021-65 (IBAMA), bem como no relatório de fiscalização encaminhado pelo referido órgão ambiental, a existência de registros fotográficos e elementos probatórios que comprovam a ocorrência de supressão irregular de vegetação nativa. As imagens aéreas capturadas evidenciam a alteração da cobertura vegetal da área em questão, sendo acompanhadas de demonstrativo técnico que aponta o desmatamento da vegetação nativa.
+
+A área objeto da infração ambiental está localizada na Gleba Piraíbas, cujo domínio é da União, conforme indicado no Ofício nº 22309/2022/SR(15)AM- F2/SR(15)AM-F/SR(15)AM/INCRA, expedido pelo Instituto Nacional de Colonização e Reforma Agrária (Incra). Tal informação confere à União a titularidade dominial da referida gleba, o que implica em reforço à competência federal para a fiscalização e repressão da infração ambiental detectada, à luz do artigo 225, §1º, da Constituição Federal, e do artigo 17, inciso I, da Lei nº 6.938/1981.
+
+A responsabilidade pela prática do desmatamento foi imputada à Sra. Simone Moreira dos Santos Niza, conforme consignado no Auto de Infração nº 8V6ZXP8L, lavrado pela autoridade ambiental competente. A vinculação da conduta à infratora ocorreu em razão da sobreposição entre a área desmatada e a área por ela declarada no Cadastro Ambiental Rural (CAR) de nº AM130174-E9D8C9BF2D574C96B441756367C1E881. A inscrição no CAR constitui instrumento de regularização ambiental previsto na Lei nº 12.651/2012, servindo como base de dados para o controle, monitoramento e planejamento ambiental, bem como para a responsabilização por danos ambientais decorrentes da posse ou uso da terra.
+
+O relatório de fiscalização elaborado pelo IBAMA, que acompanha a peça inicial, descreve que, no dia 12 de novembro de 2021, uma equipe de fiscalização ambiental, em cumprimento à Ordem de Fiscalização DF594436, realizou sobrevoo na região de Humaitá (AM), identificada como “alvo 118”, com base em imagens de satélite que indicavam desmatamentos ocorridos entre os anos de 2000 e 2021. O local de interesse foi georreferenciado nos seguintes termos: Carta Imagem PM95061-041121-1949 – Centro: 7°3'59,9"S; 63°4'52,1"W; Datum SIRGAS 2000; UTM zone 20S.
+
+Durante a vistoria aérea, foi constatado que a área referida apresentava sinais inequívocos de desmatamento e encontrava-se em estágio de regeneração da vegetação, indicando a ocorrência de supressão de cobertura vegetal anterior à data da fiscalização. Ademais, não foram observadas construções ou residências na área sobrevoada, o que impossibilitou a identificação de ocupação humana direta no local. A confirmação da autoria da infração somente foi possível mediante a análise da sobreposição da área degradada com os dados constantes do Cadastro Ambiental Rural, sendo tal correlação
+
+técnica suficiente para o reconhecimento da autoria da infração ambiental.
+
+b) Natureza propter rem e solidária das Obrigações Ambientais
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, mesmo que o réu alegasse não ser o causador direto dos danos, a responsabilidade por sua reparação seria mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+A responsabilidade pelo desmatamento em questão foi atribuída à Simone Moreira dos Santos Niza, conforme registrado no Auto de Infração nº 8V6ZXP8L, lavrado pela autoridade ambiental competente. Tal imputação decorre do fato de que a área objeto da supressão vegetal encontra-se sobreposta àquela vinculada ao Cadastro Ambiental Rural (CAR) de número AM130174-E9D8C9BF2D574C96B441756367C1E881.
+
+Nesse contexto, a caracterização da responsabilidade ambiental fundamenta-se na vinculação direta entre a área desmatada e o imóvel rural previamente declarado no sistema do CAR, instrumento este instituído pela Lei nº 12.651/2012 como um dos mecanismos de controle, monitoramento e combate ao desmatamento. A sobreposição da área desmatada com os limites georreferenciados do imóvel rural cadastrado permite a aferição da autoria do ilícito ambiental por parte do declarante ou titular do cadastro.
+
+Assim, diante da constatação de que o desmatamento ocorreu dentro dos limites do imóvel rural cuja inscrição no CAR está vinculada à autuada, legitimou-se a atribuição da responsabilidade à Simone Moreira dos Santos Niza, em conformidade com os princípios da prevenção e do poluidor-pagador que regem o Direito Ambiental.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+c) Da prova
+
+Os danos narrados na inicial estão cabalmente comprovados (Id. 1577851879). A utilização de imagens de satélite e os documentos produzidos pelo IBAMA e pelo Ministério Público Federal são provas
+
+suficientes para demonstrar o desmatamento da área.
+
+O TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerida apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1ª Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA
+
+E DESDOBRO DE MADEIRA. AUSÊNCIA DE LICENÇA
+
+AMBIENTAL. APREENSÃO DE PÁ CARREGADEIRA.
+
+C E R C E A M E N T O D E D E F E S A I N E X I S T E N T E . INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO
+
+COMPROVADO POR DOCUMENTO. JULGAMENTO
+
+ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA AO
+
+PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA
+
+UTILIZAÇÃO DO BEM NO ILÍCITO AMBIENTAL.
+
+INOCORRÊNCIA. IDENTIDADE PARCIAL DOS INTEGRANTES
+
+DO QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM
+
+APREENDIDO E DA EMPRESA AUTUADA. APELAÇÃO
+
+DESPROVIDA. HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão nº GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO nº 02, de 29 de janeiro de 2020, art. 15, parágrafo único, IIII). 4. O exercício do direito de propriedade não é absoluto, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão
+
+pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084.396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 1 2 0 . 0 0 0 , 0 0 ) ( A C 1 0 0 0 4 4 9 - 6 6 . 2 0 2 1 . 4 . 0 1 . 3 9 0 3 , DESEMBARGADORA FEDERAL KATIA BALBINO DE
+
+CARVALHO FERREIRA, TRF1 - SEXTA TURMA, PJe
+
+23/06/2024 PAG.)
+
+Diante da comprovação da degradação ambiental, resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+Há que se ressaltar, ainda, que os atos lavrados pelo IBAMA, que integra a administração pública indireta federal, gozam de presunção de legalidade e de veracidade, senão vejamos:
+
+ADMINISTRATIVO E AMBIENTAL. COMPETÊNCIA.
+
+LEGALIDADE. TÉCNICO AMBIENTAL. AUTO DE INFRAÇÃO.
+
+IBAMA. TÉCNICO AMBIENTAL. COMPETÊNCIA PARA
+
+REALIZAR AS ATIVIDADES DE FISCALIZAÇÃO. ATOS DA
+
+ADMINISTRAÇÃO. PRESUNÇÃO DE VERACIDADE E
+
+LEGITIMIDADE. MANTIDA. INSUFICIÊNCIA PROBATÓRIA. 1.
+
+O regimento interno é expresso em dispor que (I) compete à Terceira Seção o julgamento de ações que versem acerca de ato administrativo - na hipótese dos autos, o que se busca é justamente a sua anulação (art. 8, § 3º, inciso I) e que (II) os feitos que versarem sobre multas será da competência da seção que tratar da matéria de fundo. 2. A Lei nº 9.605/1998 confere a todos os funcionários dos órgãos ambientais integrantes do
+
+SISNAMA, o poder para lavrar autos de infração e instaurar processos administrativos, desde que designados para as atividades de fiscalização, o que para a hipótese, ocorreu com a Portaria nº 1.273/1998. 3. Este entendimento encontra-se em consonância com o teor da Lei nº 11.516/2007, que acrescentou o parágrafo único ao artigo 6º, da Lei nº 10.410/2002, referendando a atribuição do exercício das atividades de fiscalização aos titulares dos cargos de técnico ambiental 4. O art. 225, § 3º, da Constituição Federal, a Lei nº 9.605/98 e o Decreto Lei nº 3.179/99, dispõe sobre a possibilidade dos infratores ser responsabilizado tanto penalmente como administrativamente pelas condutas e atividades consideradas lesivas ao meio ambiente; sendo essas normas legitimas e legais para responsabilizar o autor administrativamente por sua conduta. 5. O auto de infração apresenta perfeita adequação entre a conduta prevista normativamente como infração ambiental administrativa e o fato narrado pelo oficial do IBAMA, estando, portanto a lavratura do auto de infração revestida de legalidade. 6. No exercício de suas funções o IBAMA goza de presunção de legitimidade e de veracidade na realização dos seus atos administrativos, que só é afastada diante de prova robusta e inequívoca de ilegalidade, ônus atribuído ao administrado. 7. Insuficiência probatória. Não há indícios materiais dos fatos narrados pelo autor. O documento apresentado, isoladamente, não se mostra apta a provar as alegações e descaracterizar a referida presunção. 8. Recurso de apelação de que se conhece e a que se nega provimento (TRF- 1 - AC: 00013189120084014100, Relator: DESEMBARGADOR FEDERAL KASSIO NUNES MARQUES, Data de Julgamento:
+
+23/01/2017, SEXTA TURMA, Data de Publicação: 02/02/2017).
+
+d) Indenização por Danos Materiais
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado da Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou
+
+tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária parcialmente provida (REO 0000875-85.2018.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL
+
+KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe
+
+09/08/2024).
+
+Entretanto, o custo da reparação, como dano material, difere do dano material interino. Isso porque não se deve afastar a indenização por danos materiais tão somente em razão da futura recuperação da área degradada pelo réu, pois devem ser ressarcidos os danos existentes entre ação humana e a efetiva recuperação, bem como os efeitos deletérios decorridos do desmatamento perpetrado.
+
+Logo, não há bis in idem neste caso, considerando que as condenações possuem finalidades e naturezas diferentes (STJ. 1ª Turma. AgInt no REsp 1538727/SC, Rel. Min. Regina Helena Costa, julgado em 07/08/2018).Nesse sentido:
+
+(...) "Essa degradação transitória, remanescente ou reflexa do meio ambiente inclui: a) o prejuízo ecológico que medeia, temporalmente, o instante da ação ou omissão danosa e o pleno restabelecimento ou recomposição da biota, vale dizer, o hiato passadiço de deterioração, total ou parcial, na fruição do bem de uso comum do povo (= dano interino ou intermediário), algo frequente na hipótese, p. ex., em que o comando judicial, restritivamente, se satisfaz com a exclusiva regeneração natural e a perder de vista da flora ilegalmente suprimida (...)." (REsp 1.198.727, Min. Herman Benjamin, Segunda Turma, DJe 09.5.2013). 5. Portanto, tendo em vista que, in casu, trata-se de danos ambientais para os quais as partes requeridas não fizeram prova de pronta recuperação ou reparação, tem-se como cabível, na espécie, a cumulação dos deveres de recompor o meio ambiente e de indenizar. 6. Conforme consta na inicial, a Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA foi criada em um trabalho multidisciplinar de inúmeros órgãos, com a conclusão de arbitramento do valor indenizável de R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais) para cada hectare na Amazônia, ao levar em consideração a proteção dos fatores relacionados ao meio ambiente contra a extração de madeira e o desmatamento a corte raso. 7. A sentença deve ser reformada, para que as partes apeladas sejam condenadas ao pagamento de dano materiais, a serem apurados em liquidação de sentença, cabendo consideração dos parâmetros da Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA, caso ausentes outros
+
+parâmetros à disposição do juízo de primeiro grau que possam ser mais especificamente aplicáveis ao caso concreto... (AC 1001032-22.2019.4.01.3903, DESEMBARGADOR FEDERAL
+
+FLAVIO JAIME DE MORAES JARDIM, TRF1 - SEXTA TURMA,
+
+PJe 15/05/2024).
+
+No caso, baseado na NOT. TEC. 02001.000483/2016-33 DBFLO/IBAMA, além do pleito de reparação, o MPF requereu indenização por dano material no valor de R$ 624.696,71 (seiscentos e vinte e quatro mil, seiscentos e noventa e seis reais e setenta e um centavos).
+
+III - DISPOSITIVO
+
+Esse o quadro, resolvo o mérito do processo na forma do inciso I do art. 487 do CPC, confirmando a antecipação dos efeitos da tutela anteriormente deferida, e JULGO PROCEDENTES OS PEDIDOS feitos na presente ação civil pública para condenar Simone Moreira dos Santos Niza a:
+
+a) Apresentar projeto de recuperação ambiental da área desmatada (PRAD) de 58,1546 hectares ao IBAMA, no prazo de 60 dias. Caso a parte ré não providencie a reparação in natura da vegetação desmatada, fica desde logo determinada a conversão da obrigação de fazer em obrigação de pagar, no montante de R$ 882.215,16 (oitocentos e oitenta e dois mil, duzentos e quinze reais e dezesseis centavos), valor necessário para custear a reparação do dano ambiental causado, de acordo com a nota técnica do IBAMA. Esse valor será atualizado conforme o Manual de Cálculos da Justiça Federal.
+
+b) Pagar indenização por danos materiais no valor de R$ 624.696,71 (seiscentos e vinte e quatro mil, seiscentos e noventa e seis reais e setenta e um centavos), a ser revertido ao Fundo de Direitos Difusos.
+
+Suspenda-se ou mantenha-se a suspensão do Cadastro Ambiental Rural (CAR) da área até a entrega do PRAD.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, § 3º, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Publique-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+NÍCOLAS GABRY DA SILVEIRA
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: NICOLAS GABRY DA SILVEIRA - 03/04/2025

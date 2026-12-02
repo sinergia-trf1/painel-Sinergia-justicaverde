@@ -1,0 +1,134 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-554
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1008298-98.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 08/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Inversão do ônus da prova; Terra pública e Terra Legal; Nexo causal; Ilegitimidade passiva; Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR)
+Municípios citados: Manicoré
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1008298-98.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:RUTILENA SABOIA LEMOS e outros
+
+REPRESENTANTES POLO PASSIVO: DENIS AUGUSTO MONTEIRO LOPES - RO2433, SAMUEL MEIRELES DE MEIRELES - RO10641 e MAIELE ROGO MASCARO NOBRE - RO5122
+
+DECISÃO
+
+Ministério Público Federal ajuizou Ação Civil Pública Ambiental em face de EDUARDO OTA, GUILHERME MUXFELDT, JOÃO BOSCO NALI, JOSÉ ANILTON
+
+ALMEIDA BAIÃO, RUTILENA SABOIA LEMOS e da empresa L DIAS COMÉRCIO DE MADEIRAS E ARTEFATOS - ME. Atuou como litisconsorte ativo o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA.
+
+O autor alega, em resumo, o seguinte: (a) desmatamento ilegal por corte raso de floresta primária na região amazônica, no Município de Manicoré/AM, identificado pelo Projeto PRODES (nº 3906) entre agosto/2017 e julho/2018, sem autorização prévia do órgão ambiental competente; (b) supressão de vegetação nativa em área total de 432,29 hectares, afetando fauna e flora, inclusive espécies ameaçadas de extinção; (c) ocorrência de dano ambiental material e moral difuso; (d) o laudo técnico apresentado (ID 232947534) identificou a sobreposição do desmatamento com registros no CAR, SIGEF, Terra Legal e embargos do IBAMA, vinculando as áreas individualmente aos réus.
+
+Com base nesses fatos, requereu: (a) citação dos réus e inversão do ônus da prova ab initio; (b) dispensa da audiência de conciliação; (c) condenação dos réus em obrigação de pagar quantia certa a título de indenização por danos materiais e morais coletivos, de forma individualizada conforme área atribuída; (d) condenação em obrigação de fazer, consistente na apresentação e execução de Plano de Recuperação da Área Degradada (PRAD) proporcional à extensão do dano causado por cada um; (e) reversão dos valores aos órgãos de fiscalização federal (IBAMA e ICMBio); e (f) autorização para apreensão e destruição de bens que impeçam a regeneração da área.
+
+Foi proferida decisão interlocutória (ID 264409366) determinando: (a)
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+postergação da análise sobre a inversão do ônus da prova para a fase de saneamento; (b) deferimento do pedido de dispensa da audiência de conciliação (art. 334 do CPC); (c) citação dos réus para apresentarem contestação no prazo legal.
+
+Os réus EDUARDO OTA e GUILHERME MUXFELDT foram excluídos do polo passivo após comprovação de seus falecimentos anteriores à propositura da ação (IDs 497528939 e 654316449). Foi proferida decisão (ID 1456565354) extinguindo o feito sem resolução de mérito em relação a ambos, nos termos do art. 485, VI do CPC.
+
+L DIAS COMÉRCIO DE MADEIRAS E ARTEFATOS - ME apresentou contestação (ID 784770050), alegando: (a) preliminares de inépcia da inicial, ilegitimidade passiva e pedido de gratuidade de justiça; (b) ausência de documentos comprobatórios do dano ambiental e de vínculo com a empresa; (c) inexistência de nexo causal e de responsabilidade pela área; (d) ausência de auto de infração e de demonstração do dano moral coletivo; (e) impugnação ao pedido de inversão do ônus da prova, argumentando hipossuficiência frente ao MPF/IBAMA.
+
+A ré RUTILENA SABOIA LEMOS foi citada (ID 1147051276), mas não apresentou contestação no prazo legal, tendo sido decretada sua revelia por decisão (ID 2147177334), nos termos do art. 344 do CPC.
+
+O réu JOÃO BOSCO NALI apresentou procuração (ID 1498379362), mas não apresentou contestação, sendo também declarada sua revelia na mesma decisão (ID 2147177334).
+
+O réu JOSÉ ANILTON ALMEIDA BAIÃO foi citado por edital (ID 1884771691), não apresentou defesa no prazo legal, e teve curador especial nomeado (Defensoria Pública da União) por decisão (ID 2147177334), nos termos do art. 72, II do CPC.
+
+A DPU apresentou contestação (ID 2153523146), arguindo: (a) preliminares de inépcia da inicial e rejeição da inversão do ônus da prova; (b) ausência de conduta ilícita e de nexo causal; (c) imprecisão dos dados técnicos e ausência de processo administrativo prévio; (d) impossibilidade de cumulação de indenização com obrigação de fazer (bis in idem); (e) pedidos de improcedência da demanda e redução do valor pleiteado.
+
+O MPF apresentou réplica (ID 2167428040) à contestação do réu José Anilton Almeida Baião, defendendo: (a) validade da inicial, que detalha a área desmatada e documentos técnicos anexos; (b) cabimento da inversão do ônus da prova com base na teoria do risco integral e princípios ambientais; (c) legitimidade da cumulação dos pedidos de indenização e recuperação ambiental, argumentando que possuem natureza distinta e cumulável; (d) responsabilidade objetiva dos réus diante das evidências técnicas.
+
+O IBAMA, por meio de petição (ID 2167654725), manifestou sua adesão integral à réplica apresentada pelo MPF (ID 2167428040), confirmando sua atuação como assistente simples da parte autora, com fundamento no Acordo de Cooperação Técnica AGU/IBAMA/MPF nº 02/2020.
+
+Os autos vieram conclusos para a fase de saneamento, com todas as
+
+defesas já apresentadas ou revelias decretadas, conforme determinado nos despachos e decisões constantes dos autos.
+
+É o relatório. Passo ao saneamento do feito.
+
+Foram alegadas preliminares, as quais passo a analisar.
+
+A preliminar de ilegitimidade passiva deve ser afastada com fundamento na teoria da asserção, segundo a qual as condições da ação – como a legitimidade das partes – devem ser aferidas com base nas afirmações feitas pelo autor na petição inicial. Havendo imputação fática suficiente de que os réus estão vinculados ao dano ambiental descrito, seja por posse, domínio, exploração ou cadastro voluntário nos sistemas públicos de gestão territorial, como o CAR e o SIGEF, mostra-se presente, em juízo de delibação, a pertinência subjetiva passiva.
+
+Ademais, a alegação de ilegitimidade passiva, com base em suposta ausência de vínculo com as áreas degradadas ou ausência de posse no momento do desmatamento, confunde-se com o mérito da causa, pois está diretamente relacionada à verificação da existência de conduta e do nexo causal entre os réus e o dano ambiental.
+
+Assim, a análise da responsabilidade de cada demandado será feita oportunamente, na apreciação do mérito, não se confundindo com a verificação das condições da ação.
+
+Rejeita-se, pois, a preliminar.
+
+Não prospera a alegação de inépcia da petição inicial. O Ministério Público Federal apresentou peça inicial devidamente instruída com elementos técnicos que individualizam as áreas desmatadas, os responsáveis presumidos, os valores de indenização e os fundamentos jurídicos pertinentes. Há expressa indicação da localização geográfica das áreas impactadas, com base em laudo técnico do PRODES/INPE e documentação cartográfica, como o cruzamento de dados do CAR, SIGEF e georreferenciamento.
+
+A inicial atende aos requisitos previstos no art. 319 do Código de Processo Civil, estando suficientemente clara e apta a permitir o exercício do contraditório e da ampla defesa, sendo incabível seu indeferimento por inépcia.
+
+Inexiste vício na ausência de prévio processo administrativo para a propositura da presente demanda civil. A responsabilização civil por dano ambiental é autônoma e independe de prévia constituição administrativa de crédito ou mesmo de trânsito em julgado de eventual sanção administrativa ou penal. A jurisprudência do Superior Tribunal de Justiça é pacífica no sentido de que o dano ambiental prescinde de apuração administrativa prévia para ensejar ação civil pública.
+
+A tese, portanto, é rejeitada.
+
+A redistribuição judicial do ônus da prova consiste na possibilidade de ser
+
+excepcionada a regra de distribuição prevista no art. 373 do CPC, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume orisco do dano ambientaltem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta noprincípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça:REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhes são próprios e que não requer inversão.
+
+A petição inicial narrou que os requeridos teriam provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em imagens de satélite.
+
+A possível atividade exercida pelos requeridos (desmatamento) possui, em tese, finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental.
+
+Pelas razões acima expostas, compete aos requeridos demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e
+
+outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade.
+
+Da Gratuidade da Justiça
+
+A empresa ré L. DIAS COMÉRCIO DE MADEIRAS E ARTEFATOS – ME pleiteia os benefícios da justiça gratuita, nos termos do art. 98 do CPC. Contudo, tratando-se de pessoa jurídica, é imprescindível a comprovação da insuficiência de recursos para o custeio do processo, ônus do qual não se desincumbiu.
+
+Não foram apresentados documentos contábeis, fiscais ou bancários que atestem a alegada hipossuficiência econômica. O pedido, formulado de forma genérica, carece de respaldo probatório mínimo.
+
+Diante disso, indefiro o pedido de justiça gratuita da ré L. DIAS COMÉRCIO DE MADEIRAS E ARTEFATOS – ME.
+
+Por outro lado, defiro o pedido de gratuidade da justiça formulados em favor do réu JOSE ANILTON ALMEIDA BAIÃO, nos termos do art. 98, caput, c/c o art. 99, § 3º, do CPC. Presume-se verdadeira a alegação de insuficiência deduzida por pessoa natural, não havendo, até o momento, prova em sentido contrário.
+
+Diante do exposto:
+
+I – REJEITO as preliminares de ilegitimidade passiva; inépcia da inicial; alegada violação ao contraditório e à ampla defesa por ausência de processo administrativo;
+
+II – Quanto ao pedido de inversão do ônus da prova, reconheço que cabem aos requeridos os ônus que lhes são próprios, notadamente os de apresentarem as licenças ambientais ou demonstrarem a legalidade de suas atividades;
+
+INTIMEM-SE as partes, iniciando-se pelos requeridos, para manifestarem-se acerca da produção das provas, no prazo de 15 (quinze) dias, especificando, fundamentadamente, a sua finalidade e necessidade, com a qualificação de eventuais testemunhas arroladas, sob pena de indeferimento.
+
+Brasília, data da assinatura eletrônica.
+
+NEYMENSON ARÃ DOS SANTOS
+
+JUIZ FEDERAL SUBSTITUTO
+
+Em auxílio à 7ª Vara Federal Ambiental e Agrária da SJAM
+
+Assinado eletronicamente por: NEYMENSON ARA DOS SANTOS - 08/04/2025

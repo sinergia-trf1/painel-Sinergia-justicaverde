@@ -1,0 +1,221 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-356
+Ação civil pública · Unidades de conservação · Procedência parcial
+Processo: 1009751-15.2021.4.01.3000
+Juízo: 3ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Procedência parcial
+Temas: Unidades de conservação; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Responsabilidade objetiva e risco integral; Obrigação propter rem; Nexo causal; Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+3ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1009751-15.2021.4.01.3000
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:RAIMUNDO GOMES DE OLIVEIRA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal contra Raimundo Gomes de Oliveira, com o objetivo de responsabilizá-lo por danos ambientais decorrentes do desmatamento de floresta nativa no interior da Reserva Extrativista Chico Mendes, no Acre. O autor sustenta que o requerido ocupa irregularmente uma área de cerca de 100 hectares na unidade de conservação, onde desenvolve atividade pecuária incompatível com os objetivos da reserva. Aponta-se desmatamento de 18,6 hectares, confirmado por laudo pericial da Polícia Federal e por auto de infração lavrado pelo ICMBio. O MPF requer a condenação do réu à recuperação da área degradada, à limitação da atividade pecuária a até 63 cabeças de gado, bem como ao pagamento de indenização por dano material no valor de R$ 106.930,29.
+
+O pedido de tutela de urgência foi indeferido pelo juízo, sob o fundamento de que os documentos apresentados pelo MPF não demonstravam a probabilidade do direito de forma suficiente. Foi designada audiência de conciliação, sem acordo. O requerido apresentou contestação, por meio da Defensoria Pública da União, arguindo a inépcia da petição inicial, por suposta ausência de descrição precisa da infração, e, no mérito, sustentando ausência de autoria, afirmando que o desmatamento teria sido provocado
+
+por incêndio iniciado em propriedade vizinha. A defesa ressaltou o perfil socioeconômico do requerido, apontando tratar-se de agricultor de subsistência com baixa escolaridade e renda.
+
+O Ministério Público apresentou réplica, refutando a preliminar e defendendo a suficiência da narrativa da inicial e a existência de provas robustas da autoria do dano, como o auto de infração, o laudo pericial e os registros fotográficos e georreferenciados da área. O MPF não se opôs à utilização de prova emprestada da ação penal conexa, e requereu o depoimento pessoal do requerido.
+
+Em decisão de saneamento, o juízo rejeitou a preliminar de inépcia da inicial, deferiu a juntada da prova emprestada proveniente da ação penal e determinou a realização de audiência de instrução, na qual foi colhido o depoimento do requerido.
+
+Nas alegações finais, o Ministério Público Federal reiterou que a instrução confirmou a responsabilidade do requerido pelos danos ambientais, inclusive por confissão própria, sustentando que as atividades desenvolvidas são incompatíveis com os fins da unidade de conservação. Requereu a condenação nos termos da petição inicial.
+
+Por sua vez, a defesa reafirmou que não houve comprovação do nexo de causalidade entre a conduta do réu e o dano ambiental, sustentou que o incêndio foi acidental e causado por terceiro, e destacou que o requerido exerce atividades permitidas pelo plano de uso da Resex. Alegou ainda ser indevida a cumulação de obrigação de fazer com indenização pecuniária, e que o valor pretendido é desproporcional, devendo ser afastado ou, subsidiariamente, reduzido, em atenção à hipossuficiência do requerido.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+1. Preliminares
+
+Inépcia da petição inicial
+
+A preliminar de inépcia da petição inicial, suscitada pela defesa, já foi expressamente afastada por este Juízo em sede de decisão de saneamento e organização do processo, ocasião em que se reconheceu que a petição inicial apresenta narrativa clara dos fatos e dos fundamentos jurídicos do pedido, além de estar devidamente instruída com documentos que possibilitam o exercício pleno do contraditório e da ampla defesa.
+
+Assim, tendo sido superada em momento processual oportuno e não havendo elementos novos que justifiquem sua rediscussão, a arguição mostra-se inócua nesta fase, razão pela qual não será objeto de nova análise.
+
+2. MÉRITO
+
+a) Responsabilidade Objetiva pelo Dano Ambiental
+
+O art. 225, § 3º da Constituição Federal, em conjunto com o art. 14, § 1º da
+
+Lei n. 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+A fiscalização foi realizada por agentes do Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio, ocasião em que, constataram in loco, o desmatamento de 18,6 hectares de floresta nativa no interior da Reserva Extrativista Chico Mendes. Verificou-se a destruição da vegetação nativa e o uso da área para atividade pecuária, incompatível com os objetivos da unidade de conservação. A atuação culminou na lavratura de auto de infração ambiental (AI 020646-B) pelo ICMBio e na elaboração de laudo de perícia criminal federal, que confirmaram os danos e sua extensão.
+
+O Ministério Público Federal sustenta que o requerido impediu a regeneração natural da área degradada ao manter a atividade pecuária sem autorização do órgão ambiental competente, em zona da Reserva Extrativista Chico Mendes, unidade de conservação federal de significativa relevância ecológica. Os danos ambientais decorrentes do desmatamento incluem a supressão de vegetação nativa, comprometimento da capacidade de regeneração natural do ecossistema, e prejuízos à biodiversidade local, conforme evidenciado em laudo de perícia criminal federal e documentos técnicos produzidos pelo ICMBio.
+
+b) Natureza propter rem e solidária das Obrigações Ambientais
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, mesmo que o réu alegasse não ser o causador direto dos danos, a responsabilidade por sua reparação seria mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+c) Prova testemunhal e Perícia Judicial
+
+No que tange à alegação de que não há comprovação inequívoca dos danos ambientais, rejeito esse argumento. A utilização de imagens de satélite e os documentos produzidos pelo IBAMA e pelo Ministério Público Federal são provas suficientes para demonstrar o desmatamento da área.
+
+O TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar. Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1ª Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO DE
+
+MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CARREGADEIRA. CERCEAMENTO DE DEFESA INEXISTENTE. INDEFERIMENTO
+
+DE PROVA TESTEMUNHAL. FATO COMPROVADO POR DOCUMENTO.
+
+JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA AO PRINCÍPIO DA
+
+NÃO SURPRESA. DESCONHECIMENTO DA UTILIZAÇÃO DO BEM NO ILÍCITO
+
+AMBIENTAL. INOCORRÊNCIA. IDENTIDADE PARCIAL DOS INTEGRANTES DO
+
+QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM APREENDIDO E DA
+
+EMPRESA AUTUADA. APELAÇÃO DESPROVIDA. HONORÁRIOS RECURSAIS. 1.
+
+Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão nº GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO nº 02, de 29 de janeiro de 2020, art. 15, parágrafo único, IIII). 4. O exercício do direito de propriedade não é absoluto, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084.396/RO). 7. Constatação, pela prova documental
+
+produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449- 66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE
+
+CARVALHO FERREIRA, TRF1 - SEXTA TURMA, PJe 23/06/2024 PAG.)
+
+Diante da comprovação da degradação ambiental, resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+Na contestação, Raimundo Gomes de Oliveira alega que ocupa a área situada no interior da Reserva Extrativista Chico Mendes há muitos anos, de forma tradicional e familiar, herdada de seu pai, e que desenvolve atividade de agricultura de subsistência, com criação de gado em quantidade compatível com os limites estabelecidos para a unidade de conservação. Sustenta, ainda, que o desmatamento teria sido provocado por incêndio acidental iniciado em propriedade vizinha, atribuído a um terceiro, identificado como Everaldo, o que teria sido confirmado por testemunhas ouvidas na ação penal conexa.
+
+A alegação de que o dano teria decorrido de incêndio iniciado por terceiro não encontra respaldo suficiente nos elementos constantes dos autos, sendo desprovida de comprovação técnica ou pericial idônea. Ao contrário, o conjunto probatório é robusto e suficiente para demonstrar a materialidade do dano e o nexo de causalidade com a conduta do requerido, mesmo que parcialmente confessada.
+
+As testemunhas inquiridas não foram capazes de ilidir as provas técnicas constantes dos autos. Com efeito, os autos foram instruídos com: - Auto de Infração n.º 020646-B, lavrado pelo ICMBio, atestando a ocorrência de desmatamento ilegal na área; - Laudo de Perícia Criminal Federal n.º 927/2018, que identificou o desmatamento de 18,6 hectares de floresta nativa; - Inquérito Policial n.º 0019/2017, que deu origem à ação penal conexa; - Imagens de satélite e registros fotográficos georreferenciados da área degradada; - Depoimento pessoal do requerido, que admitiu a supressão de vegetação em parte da área, com a finalidade de pecuária.
+
+O réu não apresentou documentos comprovando tal alegação (como relatório técnico), sendo que os atos administrativos só poderão ter a sua presunção de legitimidade e veracidade afastados caso haja nos autos prova inequívoca de que foram praticados em desconformidade com a lei ou que os fatos alegados não são verdadeiros.
+
+Nesse sentido:
+
+ADMINISTRATIVO E AMBIENTAL. COMPETÊNCIA. LEGALIDADE. TÉCNICO
+
+AMBIENTAL. AUTO DE INFRAÇÃO. IBAMA. TÉCNICO AMBIENTAL.
+
+COMPETÊNCIA PARA REALIZAR AS ATIVIDADES DE FISCALIZAÇÃO. ATOS DA
+
+ADMINISTRAÇÃO. P RESUNÇÃO DE VERACIDADE E LEGITIMIDADE. MANTIDA.
+
+INSUFICIÊNCIA PROBATÓRIA. 1. O regimento interno é expresso em dispor que (I) compete à Terceira Seção o julgamento de ações que versem acerca de ato administrativo - na hipótese dos autos, o que se busca é justamente a sua anulação (art. 8, § 3º, inciso I) e que (II) os feitos que versarem sobre multas será da competência da seção que tratar da matéria de fundo. 2. A Lei nº 9.605/1998 confere a todos os funcionários dos órgãos ambientais integrantes do SISNAMA, o poder para lavrar autos de infração e instaurar processos administrativos, desde que designados para as atividades de fiscalização, o que para a hipótese, ocorreu com a Portaria nº 1.273/1998. 3. Este entendimento encontra-se em consonância com o teor da Lei nº 11.516/2007, que acrescentou o parágrafo único ao artigo 6º, da Lei nº 10.410/2002, referendando a atribuição do exercício das atividades de fiscalização aos titulares dos cargos de técnico ambiental 4. O art. 225, § 3º, da Constituição Federal, a Lei nº 9.605/98 e o Decreto Lei nº 3.179/99, dispõe sobre a possibilidade dos infratores ser responsabilizado tanto penalmente como administrativamente pelas condutas e atividades consideradas lesivas ao meio ambiente; sendo essas normas legitimas e legais para responsabilizar o autor administrativamente por sua conduta. 5. O auto de infração apresenta perfeita adequação entre a conduta prevista normativamente como infração ambiental administrativa e o fato narrado pelo oficial do IBAMA, estando, portanto a lavratura do auto de infração revestida de legalidade. 6. No exercício de suas funções o IBAMA goza de presunção de legitimidade e de veracidade na realização dos seus atos administrativos, que só é afastada diante de prova robusta e inequívoca de ilegalidade, ônus atribuído ao administrado. 7. Insuficiência probatória. Não há indícios materiais dos fatos narrados pelo autor. O documento apresentado, isoladamente, não se mostra apta a provar as alegações e descaracterizar a referida presunção. 8. Recurso de apelação de que se conhece e a que se nega provimento (TRF-1 - AC:
+
+00013189120084014100, Relator: DESEMBARGADOR FEDERAL KASSIO NUNES MARQUES, Data de Julgamento: 23/01/2017, SEXTA TURMA, Data de Publicação: 02/02/2017).
+
+d) Reparação e Indenização por Danos Materiais
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado de sua Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou
+
+descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária parcialmente provida (REO 0000875- 85.2018.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES
+
+WEIBEL KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+Entretanto, o custo da reparação, como dano material, difere do dano material interino. Isso porque não se deve afastar a indenização por danos materiais tão somente em razão da futura recuperação da área degradada pelo réu, pois devem ser ressarcidos os danos existentes entre ação humana e a efetiva recuperação; bem como os efeitos deletérios decorridos do desmatamento perpetrado.
+
+Logo, não há bis in idem neste caso, considerando que as condenações possuem finalidades e naturezas diferentes (STJ. 1ª Turma. AgInt no REsp 1538727/SC, Rel. Min. Regina Helena Costa, julgado em 07/08/2018). Nesse sentido:
+
+(...) "Essa degradação transitória, remanescente ou reflexa do meio ambiente inclui: a) o prejuízo ecológico que medeia, temporalmente, o instante da ação ou omissão danosa e o pleno restabelecimento ou recomposição da biota, vale dizer, o hiato passadiço de deterioração, total ou parcial, na fruição do bem de uso comum do povo (= dano interino ou intermediário), algo frequente na hipótese, p. ex., em que o comando judicial, restritivamente, se satisfaz com a exclusiva regeneração natural e a perder de vista da flora ilegalmente suprimida (...)." (REsp 1.198.727, Min. Herman Benjamin, Segunda Turma, DJe 09.5.2013). 5. Portanto, tendo em vista que, in casu, trata-se de danos ambientais para os quais as partes requeridas não fizeram prova de pronta recuperação ou reparação, tem-se como cabível, na espécie, a cumulação dos deveres de recompor o meio ambiente e de indenizar. 6. Conforme consta na inicial, a Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA foi criada em um trabalho multidisciplinar de inúmeros órgãos, com a conclusão de arbitramento do valor indenizável de R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais) para cada hectare na Amazônia, ao levar em consideração a proteção dos fatores relacionados ao meio ambiente contra a extração de madeira e o desmatamento a corte raso. 7. A sentença deve ser reformada, para que as partes apeladas sejam condenadas ao pagamento de dano materiais, a serem apurados em liquidação de sentença, cabendo consideração dos parâmetros da Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA, caso ausentes outros parâmetros à disposição do juízo de primeiro grau que possam ser mais especificamente aplicáveis ao caso concreto... (AC 1001032-22.2019.4.01.3903, DESEMBARGADOR FEDERAL FLAVIO JAIME DE MORAES JARDIM, TRF1 -
+
+SEXTA TURMA, PJe 15/05/2024).
+
+No caso, além do pleito de reparação, o MPF requereu indenização por dano material no valor de R$ 106.930,29 (cento e seis mil novecentos e trinta reais e vinte e nove centavos).
+
+e) Tutela de urgência - Retirada de gado da propriedade
+
+No que tange à obrigação de não fazer, especificamente quanto à limitação da atividade pecuária à quantidade máxima de 63 (sessenta e três) cabeças de gado, entendo que não merece acolhimento o pleito formulado. Isso porque não há nos autos comprovação suficiente da alegada incompatibilidade entre a atividade atualmente desenvolvida pelo requerido e o plano de uso da Reserva Extrativista Chico Mendes.
+
+Ressalte-se que o número de animais informado nos autos, oscilando entre 60 (sessenta) e 100 (cem) cabeças de gado, por si só, não revela ilicitude ou ofensa aos parâmetros normativos que regem o uso sustentável da unidade de conservação. Não foi apresentado elemento técnico ou ato administrativo concreto que demonstre, de forma inequívoca, que tal quantitativo ultrapasse os limites estabelecidos pelo órgão gestor da Resex ou que cause prejuízos ambientais incompatíveis com os objetivos da reserva.
+
+Dessa forma, ausente prova de que o rebanho mantido pelo requerido exceda os parâmetros legal e administrativamente fixados, e inexistindo demonstração de dano ambiental decorrente dessa atividade, impõe-se a rejeição desse ponto específico do pedido inicial.
+
+f) Suspensão de financiamento, incentivos e benefícios fiscais
+
+Em relação a esse pedido, revejo meu posicionamento para negar a pretensão a partir de melhor interpretação da legislação. Isso porque, segundo o disposto no inciso V, art. 8º, da Lei nº. 6.938/1981, é da competência do CONAMA determinar, mediante representação do IBAMA, a perda ou restrição de benefícios fiscais concedidos pelo Poder Público, em caráter geral ou condicional, e a perda ou suspensão de participação em linhas de financiamento em estabelecimentos oficiais de crédito. Nesse sentido:
+
+AÇÃO CIVIL PÚBLICA AMBIENTAL – DANOS COMPROVADOS EM ÁREA
+
+DE RESERVA LEGAL – OBRIGAÇÃO DE FAZER E NÃO FAZER IMPOSTAS
+
+EM SENTENÇA – IMPEDIMENTO RELATIVO AO NÃO RECEBIMENTO DE
+
+BENEFÍCIOS E INCENTIVOS FISCAIS – IMPOSSIBILIDADE – MULTA
+
+DIÁRIA JÁ FIXADA EM LIMINAR E MANTIDA EM SENTENÇA –
+
+MAJORAÇÃO – IMPERTINÊNCIA – RECURSO NÃO PROVIDO. I- Não podem as restrições ao recebimento de benefícios e incentivos fiscais e à participação em linhas de financiamento e licitações ser determinados pelo Juízo, pois constitui atribuição da autoridade administrativa ou financeira que concedeu os benefícios, nos termos do art. 14, § 3º, da nº 6.938/81, além de representar óbice ao próprio cumprimento da sentença. Ademais, prevê o art. 78-A do novo Código Florestal que, após cinco anos da data de sua publicação, as instituições financeiras só concederão crédito agrícola, em qualquer das suas modalidades, para proprietários de imóveis rurais que estejam inscritos no CAR e que comprovem a sua regularidade nos termos da sobredita Lei; II- Tendo sido concedida liminar, com aplicação de multa diária de R$1.000,00 em caso de descumprimento das medidas impostas, liminar esta que foi mantida em sentença, não há que se falar, pois, em nova aplicação de astreintes. Além disso, inexistindo motivos, neste momento processual, para majoração da multa diária imposta, de rigor a rejeição do
+
+G
+
+G
+
+G
+
+pedido (TJ-SP 00000361120138260059 SP 0000036-11.2013.8.26.0059, Relator: Paulo Ayrosa, Data de Julgamento: 26/04/2018, 2ª Câmara Reservada ao Meio Ambiente, Data de Publicação: 02/05/2018).
+
+3) DISPOSITIVO
+
+Ante o exposto, com fulcro no inciso I do art. 487 do CPC, julgo parcialmente procedentes os pedidos feitos nesta presente Ação Civil Pública para condenar o Raimundo Gomes de Oliveira a
+
+Apresentar projeto de recuperação ambiental da área desmatada (PRAD) de 18,6 hectares ao IBAMA, no prazo de 60 dias, sob pena de multa diária de R$ 5.000,00;
+
+Pagar danos materiais no valor de R$ 106.930,29 (cento e seis mil, novecentos e trinta reais e vinte e nove centavos), com incidência de juros e correção monetária na forma do Manual de Cálculos da Justiça Federal, a ser fixada na fase de liquidação de sentença;
+
+A pagar multa diária por descumprimento da obrigação de “não desmatar” no valor de R$ 50.000,00 (cinquenta mil reais).
+
+Suspenda-se ou Mantenha-se a suspensão do Cadastro Ambiental Rural (CAR) da área até a entrega do PRAD.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

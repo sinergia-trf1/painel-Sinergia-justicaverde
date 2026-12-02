@@ -1,0 +1,122 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-167
+Procedimento comum (anulatória e outras) · APP e reserva legal · Procedência
+Processo: 1000978-04.2024.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Procedência
+Temas: APP e reserva legal; Desmatamento, flora e madeira
+Pontos enfrentados: Cadastro Ambiental Rural (CAR)
+Municípios citados: Araguaiana
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000978-04.2024.4.01.3605
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: JOSE CARLOS PALO JANEIRO
+
+REPRESENTANTES POLO ATIVO: JEAN SERVINO DURAZZO - PR85289 e RODOLFO GOUVEA POMIN - PR81830 POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I – RELATÓRIO
+
+José Carlos Palo Janeiro ajuizou ação anulatória de lançamento tributário em face da União Federal (Fazenda Nacional), objetivando a declaração de nulidade do lançamento de Imposto sobre a Propriedade Territorial Rural – ITR referente ao exercício de 2018, incidente sobre a Fazenda Cabeceira, matrícula nº 57.718, localizada no município de Araguaiana/MT.
+
+Alegou que a área rural em questão, com extensão de 9.728,92 hectares, era composta, à época do fato gerador, exclusivamente por áreas de vegetação nativa, reserva legal e áreas de preservação permanente (APP), todas preservadas e inexploradas economicamente. Sustentou que a cobrança tributária se deu sob a justificativa de ausência do Ato Declaratório Ambiental – ADA, exigência que reputa indevida e superada juridicamente. Destacou que apresentou o Cadastro Ambiental Rural – CAR de 2018, acompanhado de laudos técnicos, mapas e averbações, capazes de demonstrar o preenchimento dos requisitos legais para a exclusão daquelas áreas da base de cálculo do imposto, nos termos do art. 10, §1º, da Lei nº 9.393/96.
+
+Requereu, em tutela provisória, a suspensão da exigibilidade do crédito tributário, o que foi indeferido (ID 2129432692). A parte autora opôs embargos de declaração (ID 2131766695), rejeitados por ausência de vício (ID 2147085172).
+
+A União apresentou contestação (ID 2138796888), defendendo a legalidade do lançamento e a necessidade de apresentação do ADA, alegando ainda que os documentos apresentados pelo autor seriam insuficientes para comprovar a natureza protegida das áreas.
+
+O autor apresentou réplica (ID 2168922517), impugnando todos os argumentos da Fazenda Nacional e reiterando a suficiência da documentação juntada aos autos. Alegou, ainda, a aplicabilidade da Lei nº 14.932/2024, que admite expressamente a utilização do CAR como meio hábil para fins de apuração da área tributável do ITR.
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+A controvérsia nos autos restringe-se à validade do lançamento do ITR de 2018 sobre áreas que o autor sustenta serem legalmente isentas por se tratarem de vegetação nativa, reserva legal e áreas de preservação permanente. A pretensão encontra amparo direto no art. 10, §1º, inciso II, da Lei nº 9.393/96, que exclui expressamente tais áreas da base de cálculo do imposto:
+
+“Art. 10. A apuração e o pagamento do ITR serão efetuados pelo contribuinte, independentemente de prévio procedimento da administração tributária, nos prazos e condições estabelecidos pela Secretaria da Receita Federal, sujeitando-se a homologação posterior.
+
+§ 1º Para os efeitos de apuração do ITR, considerar-se-á:
+
+(...)
+
+II – área tributável, a área total do imóvel, menos as áreas:
+
+(...)
+
+e) cobertas por florestas nativas, primárias ou secundárias em estágio médio ou avançado de regeneração.”
+
+Embora a União sustente que a comprovação da isenção dependeria da apresentação do Ato Declaratório Ambiental – ADA, essa exigência não encontra respaldo na legislação vigente nem na jurisprudência consolidada do Superior Tribunal de Justiça. Conforme assentado no REsp 1481281/PR, o STJ firmou entendimento de que a apresentação do ADA não é requisito indispensável para reconhecimento da isenção do ITR, sobretudo quando o contribuinte apresenta documentos técnicos idôneos que atestam a existência e localização das áreas protegidas. A jurisprudência pátria é firme ao reconhecer a prescindibilidade do ADA quando outros meios probatórios são suficientes. Nesse sentido:
+
+TRIBUTÁRIO E PROCESSUAL CIVIL. AÇÃO DE CONHECIMENTO.
+
+IMPOSTO SOBRE PROPRIEDADE TERRITORIAL RURAL. ÁREA DE
+
+FLORESTA NATIVA NÃO TRIBUTÁVEL . DESNECESSIDADE DE ATO
+
+DECLARATÓRIO AMBIENTAL. NULIDADE DO LANÇAMENTO POR ERRO
+
+NA DECLARAÇÃO CONSTITUTIVA DO CRÉDITO. 1. Conforme apurado pela prova pericial, o imóvel do autor possui uma área coberta de floresta nativa (cerrado) de 97,85% . 2. De acordo com a Solução de Consulta 18/2015 do Cosit da Receita Federal do Brasil, Excluem-se das áreas tributáveis pelo ITR as áreas cobertas por florestas nativas, primárias ou secundárias, em estágio médio ou avançado de regeneracão, localizadas em qualquer bioma brasileiro, e no somente no Biorna Mata Atlântica". 3. Diante disso, área de coberta de floresta nativa indicada no laudo pericial está excluída da área tributável do imposto territorial rural, nos termos da Lei nº 9 .393/1996: Art. 10... § 1º Para os efeitos de apuração do ITR, considerar-se-á: II - área tributável, a área total do imóvel, menos as áreas: e) cobertas por florestas nativas, primárias ou secundárias em estágio médio ou avançado de regeneração". 4. Conforme a mencionada lei, não é exigido ato declaratório ambiental para a hipótese de exclusão de área coberta de floresta nativa. Como indicado na petição inicial, a pretensão do autor é anular o lançamento por erro na declaração correspondente à área coberta por floresta nativa . Honorários 5. Acolhido o pedido com resolução do mérito ( CPC, art. 487/I), a ré/vencida deve pagar honorários (art. 85, § 2º) . Somente se aplica o princípio da causalidade no caso de extinção do processo sem resolução do mérito (art. 85, § 10). 6. Apelação da União/ré desprovida .
+
+(TRF-1 - AC: 00011819420164013303, Relator.: DESEMBARGADOR FEDERAL NOVÉLY VILANOVA, Data de Julgamento: 13/03/2023, 8ª Turma, Data de Publicação: PJe 20/03/2023 PAG PJe 20/03/2023 PAG)
+
+A tese da parte autora se fortalece com a entrada em vigor da Lei nº 14.932/2024, que alterou o §5º do art. 29 da Lei nº 12.651/2012, autorizando expressamente o uso do Cadastro Ambiental Rural (CAR) como elemento probatório válido para apuração da área tributável prevista no art. 10 da Lei do ITR. Essa previsão legal, ainda que superveniente, confirma a orientação jurisprudencial preexistente e confere maior segurança jurídica à tese sustentada pelo autor:
+
+Art. 29. É criado o Cadastro Ambiental Rural - CAR, no âmbito do Sistema Nacional de Informação sobre Meio Ambiente - SINIMA, registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento.
+
+(...)
+
+§ 5º É o produtor rural autorizado a apresentar o CAR de que trata o caput deste artigo, para fins de apuração da área tributável prevista no inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996 , que dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR). (Incluído pela Lei nº 14.932, de 2024)
+
+No caso concreto, o autor apresentou o CAR de 2018 (ID 2128697539) com as informações georreferenciadas exigidas pela legislação ambiental, além de laudos técnicos assinados por engenheiro florestal contendo planta, memorial descritivo, pontos de amarração e delimitação das áreas de reserva legal, APP e cobertura vegetal nativa, constantes da inicial (IDs 2128699661, 2128711064, 2128712805, 2128715535 e 2128716340).
+
+Também foram trazidas aos autos averbações da reserva legal datadas de 2010 e 2014, anteriores ao fato gerador (IDs 2128697060, 2128700232, 2128711218, 2128712978, 2128715615 e 2128716411), o que satisfaz plenamente os requisitos do art. 18 da Lei nº 12.651/12. A documentação permite concluir, com segurança, que a área não era economicamente explorada e encontrava-se resguardada por cobertura nativa em estágio avançado de regeneração.
+
+Nesse cenário, o lançamento tributário carece de fundamento jurídico, já que desconsidera provas robustas da exclusão legal das áreas da base de cálculo do imposto. A presunção de legitimidade do ato administrativo cede, nesse caso, diante do conjunto probatório apresentado.
+
+Some-se a isso o fato de que o valor do lançamento (R$ 1,48 milhão) incide sobre área de uso ambientalmente protegido, o que pode configurar violação ao princípio do não confisco previsto no art. 150, IV, da Constituição Federal. A tributação sobre áreas que, por força de lei, devem permanecer preservadas não apenas contraria a legislação fiscal, como também cria estímulo contrário à proteção ambiental.
+
+Portanto, comprovado que o imóvel rural não possuía, no exercício de 2018, áreas economicamente exploráveis, impõe-se reconhecer a inexigibilidade do ITR sobre as parcelas apontadas.
+
+III – DISPOSITIVO
+
+Diante do exposto, com fundamento no art. 487, inciso I, do Código de Processo Civil, JULGO PROCEDENTE O PEDIDO formulado por José Carlos Palo Janeiro para:
+
+1) Anular integralmente o lançamento fiscal do Imposto sobre a Propriedade Territorial Rural – ITR, referente ao exercício de 2018, incidente sobre a Fazenda Cabeceira, matrícula nº 57.718, localizada no Município de Araguaiana/MT, na parte correspondente às áreas de reserva legal, preservação permanente e vegetação nativa;
+
+2) Declarar inexigível o crédito tributário correspondente, vedada a inscrição em dívida ativa e a adoção de medidas constritivas sobre o patrimônio do autor com base no referido lançamento.
+
+Condeno a União ao pagamento das custas processuais e dos honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, atualizado, nos termos do art. 85, §3º, I, do CPC.
+
+Interposto eventual recurso, caberá à Secretaria intimar a parte contrária para
+
+contrarrazões, e, na sequência, remeter os autos ao Tribunal Federal da 1ª Região.
+
+Com o trânsito em julgado, oficie-se à Receita Federal para que promova a baixa do lançamento impugnado.
+
+Após, arquivem-se.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 22/04/2025

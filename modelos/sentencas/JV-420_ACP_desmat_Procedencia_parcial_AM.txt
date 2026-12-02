@@ -1,0 +1,362 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-420
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1025641-39.2022.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Inversão do ônus da prova; Dano moral coletivo; Recuperação da área e PRAD; Nexo causal; Imagens de satélite (PRODES/DETER); Ilegitimidade passiva; Embargo da área; Dano interino ou intercorrente
+Municípios citados: Canutama
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1025641-39.2022.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:HENRIQUE BARATA LEITE
+
+REPRESENTANTES POLO PASSIVO: AGNALDO ARAUJO NEPOMUCENO - RO1605
+
+SENTENÇA
+
+Vistos, etc.
+
+Cuida-se de ação civil pública promovida pelo MINISTÉRIO PÚBLICO FEDERAL e dirigida em face de HENRIQUE BARATA LEITE (id 1382032265), buscando provimento jurisdicional de caráter condenatório para impor ao requerido (a) a obrigação de reparar os danos ambientais causados; (b) a obrigação de indenizar os danos materiais causados ao meio ambiente no valor mínimo de R$ 999.089,14 (novecentos e oitenta e nove mil e oitenta e nove reais e quatorze centavos). Pugna, também, (c) pela autorização para imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes em área desmatada (id 1382032265).
+
+Relata a inicial (id 1382032265), em síntese, que, no dia 14 ABR 2022, o IBAMA lavrou o Auto de Infração CSXPH0B0 e o Termo de Embargo RMTWRA6J em face do requerido, por danificação, a corte raso, de 92,263 hectares de vegetação nativa na Floresta Amazônica. O desmatamento ocorreu na Fazenda Nova Jerusalém, c a d a s t r a d a
+
+e m
+
+n o m e
+
+d o
+
+r e q u e r i d o
+
+n o
+
+C A R - A M - 1 3 0 0 9 0 4 -
+
+F27015C47E5845189174B5C790F98F63. Defende, assim, a necessidade de reparação dos danos, com a inversão do ônus da prova.
+
+Determinada a realização de audiência de conciliação (id 1493165369).
+
+Citado para comparecer na solenidade, o requerido apresentou, de antemão, contestação, defendendo, em linha preliminar (a) a inépcia da petição inicial; (b) a incompetência da Justiça Federal; (c) a impossibilidade de se aplicar a inversão do ônus da prova; (d) a ilegitimidade passiva do réu. No mérito, advogou a improcedência dos pedidos (id 1770723554).
+
+Baldados os esforços para uma solução consensual (id 1771513590), houve réplica do Ministério Público Federal (id 1781823554). Em decisão saneadora, as preliminares foram repudiadas e esclarecida a distribuição dos ônus probatórios (id 2123022189). Intimadas sobre o interesse na produção de provas, as partes nada requereram, razão pela qual foi declarada encerrada a instrução (id 2153920398). MPF (id 2154447993) e réu (id 2157352418) apresentaram alegações finais.
+
+É o breve relatório. Vieram-me para sentença.
+
+Decido.
+
+Inicialmente, pontuo que as questões preliminares foram repudiadas pela decisão de id 2123022189, de forma que me reporto, in totum, às ilações vertidas naquele provimento, a bem de evitar tautologia:
+
+Decido.
+
+1. Acerca da preliminar de incompetência da Justiça Federal, em que pesem as alegações da parte requerida, observa-se que não lhe assiste razão.
+
+A competência da Justiça Federal está fixada em rol taxativo no art. 109 da CF/88, dentre as quais estão as causas nas quais a União, suas autarquias e empresas públicas forem parte na condição de interessadas (inciso I).
+
+Observa-se que o dano ambiental ocorreu em área da União, sob administração do INCRA. Logo, tratando-se de área federal, a competência é desta Justiça Federal, razão pela qual rejeito a preliminar arguida.
+
+2. Rejeito a preliminar de inépcia da inicial, porquanto a inicial atende aos requisitos do art. 319 do Código de Processo Civil, com a adequada descrição dos fatos e dos fundamentos do pedido, possibilitando à parte requerida exercitar o direito de defesa e do contraditório. Ademais, a análise e valoração da prova dos fatos que compõe a causa de pedir, sobretudo dano ambiental e sua autoria, é questão de mérito a ser enfrentada quando da prolação da sentença, após dilação probatória sob o crivo do contraditório.
+
+3. Não prospera a preliminar de ilegitimidade passiva, porquanto, a discussão acerca da efetiva responsabilidade civil pela atividade de desmatamento sem autorização do órgão competente é matéria que se confunde com o mérito, que será analisado por ocasião da prolação da sentença. Por tais considerações, rejeito a preliminar arguida.
+
+(...)
+
+Acresço, apenas, que, relativamente ao pedido de produção de prova técnica (id 2157352418), tal faculdade processual já havia sido extinta. Isso porque houve abertura de prazo para que as partes externassem seu interesse na dilação probatória (id 2123022189), tendo ocorrido a ciência sem aproveitamento pela defesa (id 2123464728). Logo, evidente a ocorrência do fenômeno da preclusão.
+
+1. Da responsabilidade civil em matéria ambiental
+
+Diz o art. 225, §3º, da CF:
+
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à
+
+coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações (...)
+
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+Já o art. 14, §1º, da L6.938/81, preconiza:
+
+Art 14 - Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental sujeitará os transgressores:
+
+(...)
+
+§ 1º - Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade. O Ministério Público da União e dos Estados terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente.
+
+E, igualmente, o art. 927, do CC:
+
+Art. 927. (...) Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+
+A par desses dispositivos, entende-se que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral. Não são admitidas excludentes de responsabilidade, tais como o caso fortuito, a força maior, fato de terceiro ou culpa exclusiva da vítima (STJ. 2ª Seção. REsp 1354536-SE, Rel. Min. Luis Felipe Salomão, julgado em 26/3/2014. Recurso repetitivo. Info 538). Tal é a orientação do TRF1:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. AMBIENTAL. AÇÃO DE REPARAÇÃO CIVIL
+
+DECORRENTE DE DANOS PROVOCADOS AO MEIO AMBIENTE. GRATUIDADE DE
+
+JUSTIÇA . DEFERIMENTO COM EFEITOS EX NUNC. INDEPENDÊNCIA ENTRE AS
+
+INSTÂNCIAS PENAL, CIVIL E ADMINISTRATIVA. RESPONSABILIDADE CIVIL OBJETIVA. ART . 225, § 4º, DA CONSTITUIÇÃO FEDERAL. OBRIGAÇÃO PROPTER REM.
+
+INDENIZAÇÃO POR DANOS MATERIAIS E MORAIS. CABIMENTO . SENTENÇA PENAL
+
+ABSOLUTÓRIA POR INSUFICIÊNCIA DE PROVAS. AUSÊNCIA DE REPERCUSSÃO NA
+
+ESFERA CÍVEL. (...) 4. O STJ, em julgamento submetido ao rito do recurso repetitivo Tema Repetitivo 707 -, firmou entendimento no sentido de que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar. (REsp n . 1.986.814/PR, relatora Ministra NANCY ANDRIGHI, Terceira Turma, julgado em 4/10/2022, DJe de 18/10/2022 (...) (TRF-1 - APELAÇÃO CIVEL: 10066374320194014001, Relator.: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, Data de Julgamento:
+
+27/03/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 27/03/2024 PAG PJe 27/03/2024 PAG)
+
+Basta, para a configuração da responsabilidade, portanto, a existência de uma conduta (comissiva ou omissiva), um dano e um liame de causalidade entre o
+
+prejuízo ambiental e o ato perpetrado.
+
+Relativamente à possibilidade de cumulação de pedidos, a compreensão do STJ é na linha de que, quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (STJ, Súmula 629). Da mesma sorte, as obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor (STJ, Súmula 623).
+
+Especificamente quanto aos danos impingidos ao meio ambiente, eles podem ser sistematizados, à luz da orientação do Superior Tribunal de Justiça, da seguinte forma:
+
+A respeito dessas espécies de danos ambientais, a doutrina pondera:
+
+(...) a reparação integral do dano ao meio ambiente deve compreender não apenas o prejuízo causado ao bem ou recurso ambiental atingido, como também, na lição de Helita Barreira Custódio, toda a extensão dos danos produzidos em consequência do fato danoso, o que inclui os efeitos ecológicos e ambientais da agressão inicial a um bem ambiental corpóreo que estiverem no mesmo encadeamento causal, como, por exemplo, a destruição de espécimes, habitats, e ecossistemas inter-relacionados com o meio afetado; os denominados danos interinos, vale dizer, as perdas de qualidade ambiental havidas no interregno entre a ocorrência do prejuízo e a efetiva recomposição do meio degradado; os danos futuros que se apresentarem como certos, os danos irreversíveis à qualidade ambiental e os danos morais coletivos resultantes da agressão a determinado bem ambiental.” (MIRRA, Álvaro Luiz Valery. Ação Civil Pública e a Reparação do Dano Ambiental. 2ª ed., São Paulo: Editora Juarez de Oliveira, 2004, fl. 314).
+
+“E se a restauração integral do meio ambiente lesado, com a consequente reconstituição completa do equilíbrio ecológico, depender de lapso de tempo prolongado, necessário que se compense tal perda: é o chamado lucro cessante ambiental, também conhecido como dano interino ou intercorrente.” (FREITAS, Cristina Godoy de Araújo. Valoração do dano ambiental: algumas premissas. In: Revista do Ministério Público do Estado de Minas D
+
+a
+
+n
+
+o
+
+propriamente dito
+
+D
+
+a
+
+n
+
+o
+
+remanescente
+
+D
+
+a
+
+n
+
+o
+
+interino
+
+Corrigido,
+
+em caráter preferencial,
+
+pela restauração da
+
+situação anterior à
+
+conduta.
+
+É um dano
+
+definitivo, prolongado
+
+no tempo após os
+
+e s f o r ç o s
+
+d a
+
+recuperação ao estado
+
+anterior.
+
+É um dano,
+
+temporário, provisório,
+
+que ocorre entre a
+
+causação da lesão em
+
+s i e a r e p a r a ç ã o
+
+integral, havendo ou
+
+n ã o
+
+d a n o
+
+remanescente.
+
+T e m p o r
+
+objetivo promover o
+
+retorno do status quo.
+
+O
+
+d a n o
+
+residual compensa a
+
+n a t u r e z a
+
+p e l a
+
+impossibilidade de
+
+retorná-la ao estado
+
+anterior à lesão.
+
+O
+
+d a n o
+
+intercorrente compensa
+
+a n a t u r e z a p e l o s
+
+prejuízos causados
+
+entre o ato degradante
+
+e sua reparação.
+
+Gerais. Edição Especial Meio Ambiente: A Valoração de Serviços e Danos Ambientais, 2011, p. 11).
+
+No mesmo sentido, a compreensão do STJ:
+
+(...). A restauração in natura nem sempre é suficiente para reverter ou recompor integralmente, no terreno da responsabilidade civil, o dano ambiental causado, daí não exaurir o universo dos deveres associados aos princípios do poluidor-pagador e da reparação in integrum. 4. A reparação ambiental deve ser feita da forma mais completa possível, de modo que a condenação a recuperar a área lesionada não exclui o dever de indenizar, sobretudo pelo dano que permanece entre a sua ocorrência e o pleno restabelecimento do meio ambiente afetado (= dano interino ou intermediário), bem como pelo dano moral coletivo e pelo dano residual (= degradação ambiental que subsiste, não obstante todos os esforços de restauração). 5. A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos ilegalmente auferidos. (...) STJ. 2ª Turma. REsp 1.180.078/MG, Rel. Min. Herman Benjamin, julgado em 2/12/2010.
+
+Relativamente ao chamado dano moral coletivo, nas palavras do Ministro Mauro Campbell, é a lesão na esfera moral de uma comunidade, isto é, a violação de direito transindividual de ordem coletiva, valores de uma sociedade atingidos do ponto de vista jurídico, de forma a envolver não apenas a dor psíquica, mas qualquer abalo negativo à moral da coletividade, pois o dano é, na verdade, apenas a consequência da lesão à esfera extrapatrimonial de uma pessoa.
+
+Nos dizeres do Ministro Ricardo Villas Boas Cuêva, o dano moral coletivo é o resultado de uma lesão à esfera extrapatrimonial (moral) de determinada comunidade. Ocorre quando o agente pratica uma conduta que agride, de modo totalmente injusto e intolerável, o ordenamento jurídico e os valores éticos fundamentais da sociedade em si considerada, provocando uma repulsa e indignação na consciência coletiva.
+
+O dano moral coletivo reverencia, portanto, uma espécie autônoma e específica de bem jurídico extrapatrimonial, não correlata com aquela amparada pelos danos morais individuais. Sua configuração em caso de violação aos direitos ambientais é acolhida pela dicção do TRF1:
+
+CIVIL, CONSTITUCIONAL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL.
+
+AMAZÔNIA LEGAL . FRAUDES NO SISTEMA DOF/IBAMA. OPERAÇÃO OURO VERDE II.
+
+INDENIZAÇÃO POR DANOS MATERIAIS. AJUSTE DO QUANTUM INDENIZATÓRIO .
+
+MÉDIA DO VALOR DE MERCADO DA MADEIRA. INDENIZAÇÃO POR DANOS MORAIS
+
+COLETIVOS. POSSIBILIDADE. MEIO AMBIENTE . BEM DIFUSO. PREJUÍZO CAUSADO À COLETIVIDADE. SENTENÇA REFORMADA. (...). 4. Considerando-se a natureza de bem difuso do meio ambiente, é pacífico o entendimento do Superior Tribunal de Justiça quanto à possibilidade de condenação por danos morais coletivos sempre que constatada prática ilícita que viole valores e interesses fundamentais de uma coletividade ( REsp 1820000/SE, Rel . Ministro HERMAN BENJAMIN, Segunda Turma, julgado em 17/09/2019, DJe 11/10/2019), bastando a prática de ato ilícito, que cause prejuízo à coletividade, passível de gerar a obrigação de indenizar. 5. (...) (TRF-1 - AC: 00121812720084013900, Relator.: DESEMBARGADOR FEDERAL JAMIL ROSA DE JESUS OLIVEIRA, Data de Julgamento: 06/03/2023, 6ª Turma, Data de Publicação: PJe 08/03/2023 PAG PJe 08/03/2023 PAG)
+
+Enfeixadas essas premissas, passo à análise do caso.
+
+2. Do caso concreto
+
+Relativamente ao mérito, vislumbro que a pretensão do Ministério Público é calcada nos seguintes elementos de informação reunidos aos autos da Notícia de Fato – NF n. 1.13.000.002055/2022-64 (id 1382032268):
+
+a) no Auto de Infração CSXPH0B0, lavrado pelo IBAMA (id 1382032268, pv. 06), em que se indica a possível infração, atribuída ao autuado HENRIQUE BARATA LEITE de danificar a corte raso 92,263 ha, sendo 15,721 ha do ID 2022NNH00000091 e 76,542 ha do 1D 2022NNH00000095, de vegetação nativa de Floresta Amazônica, objeto de especial preservação, sem licença da autoridade ambiental competente, conforme mapa de análise temporal de imagem anexo, tendo como centro de referência a coordenadas 08 28' 44,6'5, 64' 4' 18,2W;
+
+b) no Termo de Embargo CSXPH0B0, também lavrado pelo IBAMA (id 1382032268, pv. 07), em que se resume a infração nos seguintes contornos: fica embargado todas e qualquer atividade agrossilvopastoris que possam impedir regeneração natural da vegetação nativa, exceto aquelas de prevenção de incêndios florestais, na área de 92,263 ha sendo 15,721 ha do ID 2022NNH00000091 e 76,542 ha do ID 202NNH00000095, conforme mapa de analise temporal de imagem, cri anexo, tendo centróide de referência as coordenadas tendo como referência as coordenadas 08 28' 44,6"5, 64 4' 18,2W.
+
+c) No Relatório de Fiscalização ((id 1382032268, pv. 09/13), o qual resume a infração nos seguintes aspectos (grifei):
+
+Em ação fiscalizatória da OPERAÇÃO CGDA P5 RO, no período de 11 a 29 de Abril de 2022, tendo como Base Operativa em Porto Velho, RO, conforme Ordem de Fiscalização DF594530, a fiscalização do IBAMA, com apoio da Força Nacional, CIOPIAER e CENSIPAM-MS, no âmbito da OPERAÇÃO GUARDIÕES DO BIOMA(GB), deslocou-se via aérea por meio do helicóptero, para zona rural do Município de Canutama/AM, a fim de verificar as atuais condições de áreas objeto de indicativos de alteração da cobertura florestal natural. Neste contexto, no dia 12 de Abril de 2022, a equipe atendeu a Rota Aérea 02 Alvos 45 e 59, alcançado as coordenadas de referência 08°28'44,6"S e 64° 4' 18,2"W, a fim de verificar o Indicativo Desmatamento (ID) nos Polígonos nº 2022NNH00000091 tendo 15,721 ha e 2022NNH00000095, tendo a área de 76,542 ha, totalizando a área de 92,263 ha. O imóvel rural alvo da ação, mediante informação repassada pela Inteligência do Operação Guardiões do Bioma, consta como proprietário o Sr. HENRIQUE BARATA LEITE (CPF 843.866.142-49), localizado na Rodovia BR 319, linha do km 33, imóvel denominado Fazenda Nova Jerusalém, Canutama, AM. Foi confirmando em campo a supressão da vegetação nativa semi-mecanizada (utilização de motosserra), em área objeto de especial preservação, sem autorização da autoridade ambiental competente, a área encontrava-se quebrada e danificada, e sem aproveitamento de material florestal. Não foi observado sede no imóvel. Conforme Registro Fotográfico anexo. Estando caracterizado a infração ambiental, foi lavrado ao Auto de Infração nº CSXPHOB0, por danificar a corte raso 92,263ha de florestas nativa de Floresta Amazônica, objeto de especial preservação, sem licença da autoridade ambiental competente, em conformidade com Decreto 6.514/2008, no Art. 50: Art. 50. Destruir ou danificar florestas ou qualquer tipo de vegetação nativa ou de espécies nativas plantadas, objeto de especial preservação, sem autorização ou licença da autoridade ambiental competente. §2° Para os fins dispostos no art. 49 e no caput deste artigo, são consideradas de especial preservação as florestas e
+
+demais formas de vegetação nativa que tenham regime jurídico próprio e especial de conservação ou preservação definido pela legislação. Com finalidade de possibilitar a regeneração natural do meio ambiente e viabilizar a recuperação da área degradada ilegalmente, foi lavrado o Termo de Embargo nº RMTWRA6J, em que ficam embargadas todas e quaisquer atividades na área delimitada pelo polígono de 92,263ha exceto a prevenção de combate a incêndio florestal. Diante de uma área em fração aproximada de 93ha submetida a destruição e/ou supressão de vegetação, não há como afastar o elemento volitivo de responsabilidade característica do autuado na conduta infracional aqui apurada, principalmente pela confirmação da ação. A dimensão da área foi obtida por meio de sensoriamento remoto/geoprocessamento e confirmação em campo, por meio de comparação das imagens de satélite, de situação anterior e posterior ao dano ambiental, mediante análise de alerta DETER, conforme Mapa do Demonstrativo de Alteração de Cobertura Florestal incluído Tabela de Vértice do polígono identificado, em anexo. Produzido pelo agente geoespacial do CENSIPAM-MS, o STen. Roberto Carlos DOEGE do EB
+
+Ainda no curso da tramitação, o dominus litis agregou o Ofício n. 128/2023- GABINETE/IPAAM (id 1456239885), por intermédio do qual foi remetido o Parecer Técnico n. Nº 956/2022–GCAP,que comprovam, a um só tempo, que não havia autorização de supressão vegetal nas áreas de coordenadas 8°28'0"S 64°4'18"W, no município de Canutama/AM ou em nome de Henrique Barata Leite, bem como a circunstância de que o requerido constava nos cadastros correspondentes ao CAR-AM- 1300904- F270.15C4.7E58.4518.9174.B5C7.90F9.8F63, referente ao imóvel Fazenda Nova Jerusalém, e ao CAR-AM-1300904-DD93.A285.DA2E.4086.A1D2. 9AED.D3B1.AD, referente ao Sítio Siqueira - GLEBA C1.
+
+Já o requerido tenta contrapor toda essa prova documental constituída, sob o fundamento de que a área teria sido invadida por terceiros, o que implicaria em quebra do liame de causalidade.
+
+Contudo, entendo que os argumentos não convencem.
+
+Veja-se que, conforme o Auto de Infração CSXPH0B0 (id 1382032268, pv.
+
+06), os danos ambientais ocorreram até 14 ABR 2022. As supostas invasões ocorreram, a rigor, todas posteriormente a este marco.
+
+Nesse sentido, friso que a decisão liminar proferida na Reintegração de Posse 0600379-83.2023.8.04.3400 (id 1770723556) refere que a invasão ocorreu após ABR 2023 (quase um ano após a lavratura do auto de infração). No mesmo sentido, o Boletim de Ocorrência n. 78805/2022 (id 1770723557) menciona que o esbulho possessório se desenvolveu em 14 MAI 2022 (um mês após a autuação). Já as comunicações ao Governo do Estado do Amazonas (id 1770723558) e ao IBAMA (id 1770723559) possuem datas não coincidentes com os supostos danos ambientais.
+
+Em tal ordem de ideias, não foi demonstrado qualquer quebra de nexo de causalidade, tampouco uma licitude nas atividades do réu, o qual, a rigor, competiria o ônus de demonstrar a veracidade de suas alegações, consoante já foi previamente alertado na decisão de id 2123022189:
+
+4. A redistribuição judicial do ônus da prova consiste na possibilidade de ser excepcionada a regra de distribuição prevista no art. 373 do CPC, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça:REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade. Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhe são próprios e que não requer inversão.
+
+A petição inicial narrou que o requerido teria provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em imagens de satélite. A possível atividade exercida pelo requerido (desmatamento) possui, em tese, finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deverá arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental.
+
+Pelas razões acima expostas, compete ao requerido demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade.
+
+Diante do exposto:
+
+I – REJEITO as preliminares de incompetência da Justiça Federal, inépcia da inicial e ilegitimidade passiva;
+
+II – Quanto ao pedido de inversão do ônus da prova, reconheço que cabe ao requerido os ônus que lhes são próprios, notadamente os de apresentar as licenças ambientais ou demonstrar a legalidade de suas atividades.
+
+Presente, assim, a demonstração do dano, corporificado nos autos de infração acostados à inicial, a existência de uma conduta do autor (não elidida por qualquer elemento de prova que infirmasse a sua autoria sobre os fatos), além de um
+
+nexo de causalidade (não abalado por qualquer circunstância probatória), imperativo o reconhecimento da procedência da demanda, a fim de proclamar o dever de restaurar o meio ambiente.
+
+3. Do dano material e da reparação in natura
+
+Relativamente à quantificação dos danos materiais, o Ministério Público Federal posicionou-os em R$ 999.089,14 (novecentos e oitenta e nove mil e oitenta e nove reais e quatorze centavos), ancorando-se na Nota Técnica n. 02001.000483/2016- 33 DBFLO/IBAMA.
+
+Reputo que a metodologia adotada pelo Ministério Público é adequada e não foi controvertida a contento pelo requerido. A defesa aponta o cálculo do dano como irracional, desproporcional, carente de razoabilidade. Porém, não houve uma objeção específica e detalhada quanto à metodologia utilizada.
+
+De efeito, a Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA foi criada em um trabalho multidisciplinar, com a conclusão de arbitramento do valor indenizável de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais) para cada hectare na Amazônia, ao levar em consideração a proteção dos fatores relacionados ao meio ambiente contra a extração de madeira e o desmatamento a corte raso. Segundo a orientação do TRF1, ela pode ser acolhida quando não houver dados mais precisos a respeito do dano causado
+
+Nesses parâmetros valorativos, inclino-me em acatar o valor da indenização proposta pelo MPF.
+
+Diante da identificação dos danos ambientais, acolho o pedido do Ministério Público na imposição de obrigação de fazer, consistente na determinação de recuperação da área degradada.
+
+A possibilidade de cumulação com a obrigação de pagar já foi certificada na fundamentação deste ato.
+
+Indefiro, contudo, o pedido de autorização para imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes em área desmatada, na medida em que não houve demonstração de sua necessidade, além da circunstância de que tal providência está afeta ao próprio exercício de autotutela das entidades administrativas ambientais.
+
+Dispositivo
+
+ANTE O EXPOSTO, na forma da fundamentação, julgo parcialmente procedentes os pedidos formulados na inicial (CPC, art. 487, I), para o efeito de:
+
+(1) condenar o réu, ao pagamento de em R$ 999.089,14 (novecentos e oitenta e nove mil e oitenta e nove reais e quatorze centavos),à guisa de reparação de danos, valor que deverá ser devidamente corrigido, desde a data do evento último evento danoso (14 ABR 2022) (CC, art. 398; STJ, Súmula 54), conforme os critérios de indexação monetária e juros estabelecido pelo Manual de Cálculos da Justiça Federal,
+
+cujo valor deverá ser revertido em favor do fundo de que cuida o art. 13, da L7347/85;
+
+(2) condenar o réu à obrigação de fazer, consistente na recuperação in natura do dano ambiental, mediante a elaboração de projeto de recuperação da área degradada (PRAD), a ser apresentado ao órgão ambiental em até 30 (trinta) dias, observadas as adequações técnicas eventualmente exigidas para a recuperação integral do meio ambiente no local do dano, com a implementação integral do PRAD a ser aprovado pelo IBAMA, iniciando a execução em até 60 (sessenta) dias após a respectiva aprovação e comprovando periodicamente nos autos as medidas adotadas para esta finalidade até o término do cronograma estipulado, sob pena de multa de R$ 1.000,00 (mil reais) diários por dia de descumprimento involuntário;
+
+Determino, ainda, a expedição de ofício ao Cartório de Registro de Imóveis competente para que se faça a averbação da sentença na matrícula respectiva, por aplicação do artigo 167, I, alínea 21, da L6.015/73, com vistas a salvaguardar o interesse público e a boa-fé objetiva.
+
+Em razão da simetria, descabe a condenação em honorários advocatícios e custas da parte requerida em ação civil pública, quando inexistente má-fé, de igual sorte como ocorre com a parte autora, por força da aplicação do art. 18 da L7.347/1985. (STJ, AgInt nos EREsp n. 1.544.693/CE, Rel. Ministra Laurita Vaz, Corte Especial, julgado em 13/8/2019, DJe 22/8/2019; AgInt no AREsp n. 506.723/RJ, Rel. Ministro Og Fernandes, Segunda Turma, julgado em 9/5/2019, DJe 16/5/2019 e AgInt nos EDcl no AgInt nos EDcl no AREsp n. 317.587/SP, Rel. Ministro Sérgio Kukina, Primeira Turma, julgado em 26/3/2019, DJe 1º/4/2019.
+
+Diante da rejeição do pedido de obrigação de não fazer, submeto esta decisão à remessa oficial, aplicando-se o teor do art. 19 da L4.4717/65.
+
+Publicação e registro automático. Intimem-se.
+
+Brasília/DF, 3 de abril de 2025.
+
+PABLO KIPPER AGUILAR
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: PABLO KIPPER AGUILAR - 03/04/2025

@@ -1,0 +1,131 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-546
+Decisão · Ação civil pública · Dano ambiental e responsabilidade civil
+Processo: 1007335-52.2018.4.01.3300
+Juízo: 1ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Decisão · Data: 19/04/2025
+Resultado: Decisão de saneamento
+Temas: Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Municípios citados: Salvador
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Estado do Pará
+
+8ª Vara Federal de Juizado Especial Cível da SJPA
+
+PROCESSO: 1007335-52.2018.4.01.3300
+
+ASSUNTO:[Dano Ambiental, Dano Ambiental]
+
+AUTOR: MINISTERIO PUBLICO FEDERAL
+
+REU: ISMAEL CESAR CAVALCANTI NETO, PATRIMONIAL ILHA DO SOSSEGO S.A.
+
+DECISÃO
+
+Vistos.
+
+Trata-se de Ação Civil Pública Ambiental ajuizada pelo Ministério Público Federal em face de Ismael César Cavalcanti Neto e Patrimonial Ilha do Sossego S.A. , visando à demolição de construções irregulares e à reparação de danos ambientais decorrentes da ocupação da Ilhota Itapipuca, situada na Ilha dos Frades/BA.
+
+Segundo narrado na inicial (ID 8377608), as edificações existentes — incluindo píer, piscina, muros e rampas — foram implantadas em área de preservação permanente (APP), sem licenciamento ambiental válido, afetando ecossistemas de restinga e manguezal, além de restringirem o acesso à praia. O MPF requer a demolição das estruturas, a elaboração e execução de projeto de recuperação ambiental (PRAD), bem como a indenização por dano moral coletivo no valor de R$ 500 mil.
+
+A ré Patrimonial Ilha do Sossego S.A. apresentou contestação (ID 767953481), arguindo preliminares de incompetência da Justiça Federal e ilegitimidade
+
+ativa do MPF, além de sustentar que as construções estão regularizadas junto à SPU, Capitania dos Portos e Prefeitura de Salvador, tendo sido implantadas há mais de 20 anos, sem impacto ambiental atual.
+
+O réu Ismael César Cavalcanti Neto também apresentou contestação (ID 770069970), reiterando as preliminares e acrescentando que os autos de infração ambiental foram anulados, que não houve dano ambiental efetivo, e que a demolição das estruturas causaria maior impacto ambiental do que sua manutenção.
+
+Em réplica (ID 820005060), o MPF rechaçou as preliminares, reafirmou sua legitimidade e a competência da Justiça Federal, e reiterou que as intervenções ocorreram em terreno de marinha, área costeira insular e APP, com responsabilidade solidária dos réus pelos danos ambientais.
+
+Na fase de especificação de provas:
+
+a) O MPF reiterou o pedido de prova pericial técnica ambiental (ID 879013050), visando delimitar as áreas afetadas, a extensão dos danos e a viabilidade de remoção das construções;
+
+b) Os réus, em suas manifestações (IDs 913388685 e 913495156), requereram prova testemunhal e impugnaram o pedido para que suportem os custos da perícia, requerendo que o encargo recaia sobre a Fazenda Pública, com base no art. 18 da Lei 7.347/85.
+
+c) Por fim, foi proferido despacho (ID 1074067776) indeferindo a produção da prova testemunhal, por entender que os fatos que se pretendia demonstrar são melhor apurados por meio de perícia técnica ambiental, a qual permanece pendente de deliberação quanto à sua admissibilidade e custeio.
+
+I – DAS PRELIMINARES
+
+1. Incompetência da Justiça Federal
+
+A preliminar deve ser rejeitada. Consta nos autos que as construções impugnadas se situam em área costeira insular e terreno de marinha, bens de domínio da União (art. 20, VII, da CF). Além disso, há documentos relativos à intervenção da SPU, da Capitania dos Portos e da Marinha do Brasil, que caracterizam o interesse jurídico direto da União.
+
+Nos termos do art. 109, I, da Constituição Federal, compete à Justiça Federal julgar as causas em que a União, suas autarquias ou empresas públicas figurarem como interessadas. Trata-se, portanto, de hipótese de competência federal em razão da pessoa e da matéria.
+
+2. Ilegitimidade ativa do MPF
+
+A preliminar igualmente não merece acolhida. O Ministério Público Federal é parte legítima para a propositura de ações civis públicas ambientais sempre que presente o interesse da União ou de seus bens, o que ocorre no presente caso. Ademais, a defesa
+
+do meio ambiente é atribuição constitucional do Ministério Público (art. 129, III, da CF), sendo este um direito transindividual indisponível e imprescritível.
+
+II – DAS QUESTÕES CONTROVERTIDAS
+
+Nos termos do art. 357, II, do CPC, fixam-se como questões de fato e de direito relevantes para a solução da lide:
+
+1. Se as estruturas existentes na Ilhota Itapipuca foram construídas em área de preservação permanente (APP), como manguezal, restinga, faixa de marinha ou entorno de corpo hídrico;
+
+2. Se houve supressão de vegetação nativa e quais os impactos ambientais gerados;
+
+3. Se houve regularização das intervenções junto aos órgãos competentes (INEMA, SPU, Marinha, Município de Salvador);
+
+4. A possibilidade técnica de recuperação ambiental da área e demolição das estruturas com menor impacto;
+
+5. Existência de dano ambiental efetivo, responsabilidade civil dos réus e eventual indenização cabível por dano moral coletivo.
+
+III – DAS PROVAS A PRODUZIR
+
+1. Prova testemunhal
+
+Indeferida, conforme já decidido no despacho ID 1074067776, por se tratar de prova inadequada para os fins pretendidos, diante da maior aptidão da prova pericial para esclarecer os fatos.
+
+2. Prova pericial
+
+Admito a produção da prova pericial técnica ambiental, conforme requerido pelo MPF (ID 879013050), com as seguintes finalidades:
+
+a) Delimitar a localização das construções em relação às APPs, restinga, manguezal e faixa de marinha;
+
+b) Verificar a existência de dano ambiental e sua extensão;
+
+c) Avaliar a viabilidade técnica de remoção das estruturas e alternativas para a recuperação da área degradada.
+
+As partes poderão, no prazo de 15 (quinze) dias, apresentar quesitos complementares e indicar assistentes técnicos, nos termos do art. 465, § 1º, do CPC.
+
+IV – DO ÔNUS DOS CUSTOS PERICIAIS
+
+Nos termos do art. 18 da Lei nº 7.347/85 e conforme precedentes do STJ
+
+(REsp 846.529/MS, AgRg no REsp 1.420.152/SC), os custos da perícia ambiental requerida pelo MPF deverão ser suportados pela Fazenda Pública, ressalvando-se eventual responsabilização ao final do processo.
+
+Intime-se a União para, querendo, manifestar-se sobre a estimativa de honorários periciais, após a nomeação do perito.
+
+V – CONCLUSÃO
+
+Diante do exposto:
+
+1. Rejeito as preliminares de incompetência da Justiça Federal e de ilegitimidade ativa do MPF;
+
+2. Delimito as questões controvertidas, conforme descrito no item II;
+
+3. Admito a produção de prova pericial técnica ambiental, indeferindo a prova testemunhal;
+
+4. Determino às partes que apresentem quesitos e indiquem assistentes técnicos em 15 dias;
+
+5. Após, proceda-se à nomeação de perito ambiental habilitado, com ofício ao CREA/BA e à UFBA, caso necessário;
+
+6. Intime-se a União para ciência e manifestação sobre o custeio da perícia.
+
+Publique-se. Intimem-se. Cumpra-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 19/04/2025

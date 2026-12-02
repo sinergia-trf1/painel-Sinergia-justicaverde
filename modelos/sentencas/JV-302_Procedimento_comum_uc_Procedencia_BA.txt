@@ -1,0 +1,105 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-302
+Procedimento comum (anulatória e outras) · Unidades de conservação · Procedência
+Processo: 1005232-64.2021.4.01.3301
+Juízo: Vara Federal Cível e Criminal da SSJ de Ilhéus-BA (Ilhéus/BA)
+Tipo: Sentença tipo A · Data: 29/04/2025
+Resultado: Procedência
+Temas: Unidades de conservação; APP e reserva legal; Auto de infração, multa e embargo
+Municípios citados: Cairu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ilhéus-BA
+
+Vara Federal Cível e Criminal da SSJ de Ilhéus-BA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1005232-64.2021.4.01.3301
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: PERVILLE ENGENHARIA E EMPREENDIMENTOS LTDA.
+
+REPRESENTANTES POLO ATIVO: MARCOS JUNIOR JAROSZUK - SC14834, GISELIS DARCI KREMER - SC20499 e MOYSES BORGES FURTADO NETO - SC15428 POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação anulatória ajuizada por PERVILLE ENGENHARIA E EMPREENDIMENTOS LTDA. em face da União – Fazenda Nacional (ID 869843074) visando desconstituir a notificação de lançamento nº 05105/00014/2007, vinculado ao processo administrativo nº 13558.720083/2007-87, reconhecendo-se a nulidade do lançamento em questão, que atualizado até setembro de 2021, totaliza R$ 502.813,35 (quinhentos e dois mil, oitocentos e treze reais e trinta e cinco centavos).
+
+A autora alega ser proprietária da Fazenda Pontal, com área total de 1.372 hectares, localizada no município de Cairu/BA, inscrita no NIRF nº 1.553.484-7, a qual encontra-se integralmente inserida na Área de Proteção Ambiental (APA) das Ilhas Tinharé e Boipeba, instituída pelo Decreto Estadual nº 1.240/92. Sustenta que, por se tratar de área de interesse ecológico, a propriedade seria isenta da incidência do Imposto sobre a Propriedade Territorial Rural (ITR), nos termos do art. 10, §1º, II, “b”, da Lei nº 9.393/96. Afirma que foi lavrada a Notificação de Lançamento nº 05105/00014/2007, vinculada ao processo administrativo nº
+
+13558.720083/2007-87, em razão de suposta omissão de comprovação da isenção e ausência de laudo sobre o valor da terra nua (VTN), com lançamento de crédito tributário no valor de R$ 228.590,06, atualizado para R$ 691.790,13. Parcialmente compensado de ofício com créditos tributários de IPI, o débito foi quitado integralmente mediante novos procedimentos compensatórios em 2021, com valores atualizados que somaram R$ 506.021,50. Pleiteia, portanto, a anulação do lançamento, a declaração de isenção do imóvel rural do pagamento do ITR, bem como a restituição dos valores indevidamente compensados.
+
+A União, apresentou contestação (ID 1416268266), sustentando a regularidade do lançamento fiscal, afirmando que a propriedade em questão não foi objeto de ato específico, emitido por órgão ambiental competente, que reconhecesse formalmente a área como de interesse ecológico, tal como exige o art. 10, §1º, II, “b” da Lei nº 9.393/96. Alega, ainda, que não foi apresentado laudo técnico adequado para comprovação do VTN, razão pela qual procedeu-se ao arbitramento do valor com base nos parâmetros do SIPT. Quanto à compensação de ofício, defende a legalidade do procedimento, realizado com concordância tácita ou expressa da autora, nos termos da legislação vigente.
+
+A parte autora, em réplica (ID 1466432857), impugna integralmente os argumentos da União. Defende que o Decreto Estadual nº 1.240/92, ao instituir a APA das Ilhas Tinharé e Boipeba, constitui ato normativo válido e eficaz para fins de reconhecimento da área como de interesse ecológico, sendo desnecessário ato específico para cada imóvel. Argumenta, ainda, que o ADA nº 4200025576-4 foi regularmente protocolado junto ao IBAMA, que é o órgão competente, e que a zona da propriedade está sujeita a severas restrições de uso conforme Plano de Manejo da APA aprovado pelo CEPRAM (Resolução nº 1.692/1998). Rebate o argumento de concordância tácita na compensação de ofício, apontando que houve manifestação expressa de discordância, que só não foi considerada por erro administrativo da Receita Federal. Por fim, sustenta que o VTN é irrelevante para o caso, pois a área, sendo isenta, não estaria sujeita à tributação.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+Nos termos do art. 10, §1º, II, “b”, da Lei nº 9.393/1996, excluem-se da base de cálculo do ITR as áreas de interesse ecológico, assim entendidas as de preservação permanente, reserva legal e outras legalmente protegidas, desde que assim reconhecidas por ato do órgão ambiental competente.
+
+A autora demonstrou que o imóvel denominado Fazenda Pontal, com área de 1.372 hectares, está localizado integralmente na Área de Proteção Ambiental das Ilhas de Tinharé e Boipeba, criada pelo Decreto Estadual nº 1.240/92. O referido decreto é um ato normativo válido, editado com fundamento nas competências estaduais previstas na Lei Complementar nº 140/2011 e na Lei nº 9.985/2000, que instituiu o Sistema Nacional de Unidades de Conservação da Natureza (SNUC).
+
+O Decreto Estadual nº 1.240/92 prevê, em seus considerandos e dispositivos, a proteção especial do bioma local e a limitação severa ao uso e exploração econômica do solo, sendo cabível o enquadramento da APA como área de interesse ecológico para fins de isenção tributária, sem necessidade de ato individualizado para cada imóvel. A exigência de portaria ou
+
+laudo técnico específico, como defendido pela União, não encontra amparo literal na lei e contraria a finalidade protetiva da norma isentiva. Nesse sentido:
+
+DIREITO TRIBUTÁRIO. EMBARGOS À EXECUÇÃO FISCAL.
+
+TEMPESTIVIDADE DA APELAÇÃO. ITR . ÁREA DE PRESERVAÇÃO
+
+PERMANENTE. MATA ATLÂNTICA. PARQUES ESTADUAIS INTERVALES E
+
+ALTO DA RIBEIRA. UNIDADES DE CONSERVAÇÃO DE PROTEÇÃO
+
+INTEGRAL . DECISÕES JUDICIAIS E ADMINISTRATIVAS. ISENÇÃO
+
+RECONHECIDA. 1. É tempestiva a apelação, considerando o termo inicial fixado a partir da intimação eletrônica, o prazo em dobro e as causas de suspensão da contagem, na forma da legislação processual . 2. O ITR, imposto que tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza localizado fora da zona urbana do Município, é espécie sujeita a lançamento por homologação na forma do artigo 150 do CTN e 10 da Lei 9.393/1996, cabendo ao sujeito passivo, independentemente de prévio procedimento da administração fiscal, apurar e declarar a base tributável, incluindo valor da terra e informando áreas legalmente excluídas, efetuando recolhimento prévio do devido e competindo ao Fisco, ao final, a verificação da regularidade do procedimento levado a efeito pelo contribuinte. 3 . O Superior Tribunal de Justiça reconhece isenção do ITR sobre a área de preservação permanente, dispensando inclusive o ato declaratório ambiental – ADA. 4. O artigo 10, § 1º, II, da Lei 9.393/1996, determina a exclusão na área tributável da área de preservação permanente e de reserva legal, previstas na Lei 12 .651/2012. Assim, conforme disposição legal, suprime-se da base de cálculo do imposto as áreas de preservação permanente e de reserva legal, conforme definidas pelo Código Florestal, pois estas afetam o pleno exercício dos direitos inerentes à propriedade, na medida em que o proprietário é impedido de explorar economicamente e gerar renda a partir dos espaços legalmente protegidos do imóvel, o que lhe subtrai capacidade contributiva em relação ao imposto. 5. A respeito da proteção ambiental de áreas de preservação permanente, o atual Código Florestal – Lei 12 .651/2012 enumera tais espaços no artigo 4º, porém, ser impedir a criação de novos por meio de ato normativo do Poder Executivo. A atual redação é similar a constante dos artigos 2º e 3º do revogado Código Florestal – Lei 4.771/1965, vigente à época do fato gerador discutido na ação, sendo expresso acerca da isenção no artigo 39. De igual modo, é o previsto no artigo 104 da Lei 8 .171/1991, que dispõe sobre política agrícola nacional. 6. Ademais, nos termos da lei que instituiu o Sistema Nacional de Unidades de Conservação da Natureza – Lei 9.985/2000, a área transformada em Parque Nacional, Estadual ou Municipal é de posse e domínio públicos, podendo sofrer desapropriação as áreas particulares existentes na localidade, o que comprova a impossibilidade da exploração efetiva do imóvel inserido no esquema especial de proteção ambiental . A proteção do bioma Mata Atlântica tem fundamento expresso no artigo 225, § 4º, da CF/1988. 7. Comprovou-se que o imóvel é localizado dentro de área de preservação permanente dos Parques Estaduais do Alto Ribeira e Intervales, que, por sua vez, se inserem na Área de Proteção Ambiental da Serra do Mar, Mata Atlântica brasileira. Conforme Informação Técnica da Fundação Florestal do Estado de São Paulo, acompanhado de memorial descritivo de georreferenciamento, as glebas não contíguas que formam a Fazenda Oliveira encontram-se, a primeira inserida no Parque Estadual Intervales, e a segunda no Parque Estadual e Turístico do Alto Ribeira . 8. De outro lado, juntou-se aos autos o Decreto Estadual 25.340/1986, instituidor do Parque Estadual e
+
+Turístico do Alto Ribeira, no qual se localiza parte do imóvel. Por sua vez, o Parque Estadual Intervales foi criado pelo Decreto Estadual 40 .135/1995, que dispõe que “o Parque que ora se cria, com cerca de 46.000,00 hectares, compõe um espaço contínuo que se estabelecerá com o Parque Estadual Carlos Botelho, com a Estação Ecológica de Xitu e com o Parque Estadual Turístico do Alto Ribeira, tornando-se um dos maiores conjuntos de matas preservadas contínuas do Brasil”. Ainda, o embargante juntou aos autos o CAR – Cadastro Ambiental Rural, em que descrita a composição espacial do imóvel, comprovando-se a existência de área de preservação permanente. Por fim, anexou o Ato Declaratório Ambiental – ADA, exercício de 2012, em que declarada que a totalidade do imóvel corresponde à área de preservação permanente . 9. Relevante mencionar que a isenção de ITR em relação ao imóvel foi reiteradamente reconhecida na via administrativa e judicial, como ocorreu, por exemplo, na execução fiscal 0013782- 77.2003.403 .6102, em que acolhido requerimento administrativo de isenção formulado pelo contribuinte. 10. Inexistindo, pois, comprovação de alterações substanciais, seja nas leis de regência, seja na condição fática do imóvel, quanto as delimitações e composições ambientais, as mesmas razões devem prevalecer para isentar o ITR do exercício de 1998, o que acarreta a nulidade da CDA 80 8 03 002784- 70 e da execução fiscal 0001350-89.2014 .403.6102. 11. Fixada verba honorária pelo trabalho adicional em grau recursal, em observância ao comando e critérios do artigo 85, §§ 2º a 6º e 11, do Código de Processo Civil . 12. Apelação desprovida (TRF-3 - ApCiv: 50045774020204036102 SP, Relator.: Desembargador Federal LUIS CARLOS HIROKI MUTA, Data de Julgamento: 19/08/2021, 3ª Turma, Data de Publicação: Intimação via sistema DATA: 23/08/2021).
+
+Aplicando-se os fundamentos ao caso em análise, nota-se que a Fazenda Pontal está inserida em área que, por disposição legal estadual, encontra-se sujeita a restrições ambientais compatíveis com a isenção prevista. A autora demonstrou, ainda, que o ADA nº 4200025576-4 foi protocolado perante o IBAMA e que o Plano de Manejo da APA, aprovado pela Resolução CEPRAM nº 1.692/1998, impõe restrições severas à utilização econômica da área.
+
+Trata-se, portanto, de imóvel efetivamente enquadrado como de interesse ecológico, com restrições ao uso econômico e incapacidade contributiva correlata ao tributo exigido, o que justifica o reconhecimento da isenção do ITR, nos termos da legislação aplicável e da jurisprudência supratranscrita.
+
+Logo, o lançamento do crédito tributário vinculado à Notificação nº 05105/00014/2007 não observou o reconhecimento da área protegida e considerou indevidamente o arbitramento do VTN, o qual seria irrelevante diante da isenção integral da propriedade. Por consequência, o lançamento mostra-se nulo, tanto pela violação ao art. 10 da Lei nº 9.393/96, quanto pela falta de fundamento válido para a cobrança de tributo sobre área imune.
+
+Por fim, a compensação de ofício promovida pela Receita Federal, com créditos de IPI da parte autora, somando R$ 506.021,50, carece de respaldo legal, tendo em vista que o crédito tributário utilizado como base era inexistente. Sendo o lançamento nulo e a isenção reconhecida, os valores compensados indevidamente devem ser restituídos à autora, nos termos dos arts. 165 e 168 do Código Tributário Nacional, observada a forma legal da restituição.
+
+III – DISPOSITIVO
+
+Ante o exposto, julgo PROCEDENTE o pedido, nos termos do art. 487, I, do Código de Processo Civil, para:
+
+a) Declarar a nulidade da Notificação de Lançamento nº 05105/00014/2007 , vinculada ao processo administrativo nº 13558.720083/2007-87, reconhecendo a isenção do imóvel Fazenda Pontal do pagamento de ITR, nos termos do art. 10, §1º, II, “b”, da Lei nº 9.393/96, em razão de sua localização integral em área de proteção ambiental regularmente instituída;
+
+b) Reconhecer o direito da parte autora à restituição dos valores indevidamente compensados, nos termos do art. 165, I, do Código Tributário Nacional, relativamente às compensações de ofício realizadas no âmbito dos processos administrativos mencionados na petição inicial, com incidência de juros e correção monetária na forma de Manual de Cálculos da Justiça Federal.
+
+Condeno a parte ré ao pagamento das custas processuais e honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da condenação, nos termos do art. 85, §§2º e 3º, do Código de Processo Civil.
+
+Custas incabíveis (artigo 4°, I da Lei n.9.289/1996)
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada eletronicamente.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 29/04/2025

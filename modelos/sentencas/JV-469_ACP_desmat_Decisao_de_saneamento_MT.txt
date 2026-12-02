@@ -1,0 +1,105 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-469
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1000086-74.2019.4.01.3604
+Juízo: Vara Federal Cível e Criminal da SSJ de Diamantino-MT (Diamantino/MT)
+Tipo: Decisão · Data: 07/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Ilegitimidade passiva; Art. 55 da Lei 9.605 (lavra); Obrigação propter rem; Nexo causal
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000086-74.2019.4.01.3604
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:ADELINO FERMIANO DOS SANTOS e outros REPRESENTANTES POLO PASSIVO: SERGIO DRESSLER BUSS - MT5431/A, DIRCEU FIDELIS DE SOUZA
+
+JUNIOR - MT8564/O e GUILHERME KUHN PUPULIN - MT31366/O
+
+DECISÃO EM MUTIRÃO
+
+(PORTARIA COGER 15/2025)
+
+Trata-se de ação civil pública por dano ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de Adelino Fermiano dos Santos, Madeireira Medianeira Ltda. e Madeireira Menino Cláudio Ltda.
+
+A ação tem origem no Projeto "Amazônia Protege", baseando-se em dados do sistema PRODES/INPE (2017) que identificaram desmatamento ilegal de 272,83 hectares em Nova Maringá/MT. Os autores pleiteiam a condenação solidária dos réus à obrigação de fazer (recuperação ambiental), indenização por danos materiais e morais difusos, e proibição de novas supressões.
+
+Em decisão (ID 54305588), deferiu-se o pedido de inversão do ônus da prova, dispensou-se a audiência de conciliação e determinou-se a citação dos réus.
+
+As empresas rés (Madeireira Medianeira Ltda. e Madeireira Menino Cláudio Ltda.) apresentaram contestação conjunta (ID 471937384) suscitando preliminar de ilegitimidade passiva, sob o argumento de que haviam alienado as propriedades para Dalmo Zeviani em 21/10/2015, antes do desmatamento. Requereram sua exclusão do polo passivo e inclusão de Dalmo como responsável. No mérito, alegaram ausência de nexo causal e impugnaram a cumulação e os valores dos pedidos.
+
+O IBAMA, em réplica (ID 539484859), refutou a tese de ilegitimidade passiva, reafirmando a responsabilidade objetiva e propter rem das rés pela degradação ambiental, e requereu o julgamento antecipado com procedência total dos pedidos.
+
+Posteriormente, as rés suscitaram preliminar de conexão (ID 612488889) com a ACP nº 1001527- 56.2020.4.01.3604, ajuizada pelo IBAMA perante esta mesma Vara Federal, alegando que ambas versam sobre a mesma área desmatada.
+
+O réu Adelino Fermiano dos Santos, em contestação (ID 1835244670), também arguiu conexão e alegou PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Diamantino-MT
+
+Vara Federal Cível e Criminal da SSJ de Diamantino-MT
+
+ausência de nexo causal, afirmando que o desmate em sua área foi praticado sem seu conhecimento por Dalmo Zeviani. Juntou documentos, boletim de ocorrência e laudo técnico.
+
+O Ministério Público Federal (ID 2053207195) e o IBAMA (ID 2056186680) acolheram expressamente a preliminar de conexão, requerendo a reunião dos feitos para julgamento conjunto.
+
+É o relatório. Decido.
+
+1. Preliminar de Conexão entre Ações
+
+Todas as rés apontam identidade parcial de partes, causa de pedir comum e sobreposição territorial entre as ações, o que justificaria a reunião dos feitos para julgamento conjunto, nos termos do art. 55 do CPC.
+
+A parte autora, em réplica, anuiu expressamente ao pedido de conexão, assim como o IBAMA, que ratificou a manifestação do Ministério Público Federal.
+
+Segundo o art. 55 do Código de Processo Civil:
+
+Art. 55. Reputam-se conexas 2 (duas) ou mais ações quando lhes for comum o pedido ou a causa de pedir.
+
+§ 1º Os processos de ações conexas serão reunidos para decisão conjunta, salvo se um deles já houver sido sentenciado.
+
+§ 3º Serão reunidos para julgamento conjunto os processos que possam gerar risco de prolação de decisões conflitantes ou contraditórias caso decididos separadamente, mesmo sem conexão entre eles.
+
+No caso em análise, verifica-se que a presente ação (1000086-74.2019.4.01.3604) e a ACP nº 1001527- 56.2020.4.01.3604 versam sobre desmatamento ocorrido na mesma região de Nova Maringá/MT, havendo coincidência parcial na delimitação geográfica das áreas desmatadas, conforme confirmado por todas as partes.
+
+Ademais, há identidade parcial de partes (IBAMA e as rés Madeireira Medianeira Ltda. e Madeireira Menino Cláudio Ltda. figuram em ambos os processos) e semelhança na causa de pedir (desmatamento ilegal identificado pelo sistema PRODES/INPE em coordenadas geográficas próximas ou coincidentes).
+
+A reunião dos processos atende ao princípio da economia processual e evita decisões conflitantes sobre eventos ambientais interligados. Portanto, reconheço a conexão entre os processos e determino sua reunião para julgamento conjunto, nos termos do art. 55, §1º do CPC.
+
+2. Preliminar de Ilegitimidade Passiva das Madeireiras
+
+As rés Madeireira Medianeira Ltda. e Madeireira Menino Cláudio Ltda. suscitaram preliminar de ilegitimidade passiva, alegando que não eram mais proprietárias ou possuidoras das áreas desmatadas quando ocorreu o ilícito, tendo vendido os imóveis para Dalmo Zeviani em 21/10/2015, dois anos antes do desmatamento (2017).
+
+Ocorre que a responsabilidade por dano ambiental é objetiva, solidária e propter rem, recaindo sobre aquele que mantém vínculo jurídico com a área degradada, ainda que não tenha sido o autor direto do ilícito. Nesse sentido, o Superior Tribunal de Justiça firmou entendimento de que "a obrigação de reparação dos danos ambientais é propter rem, impondo-se ao proprietário ou possuidor o dever de reparar os danos, ainda que não tenha sido ele o causador direto do dano" (Tema 1.024).
+
+Ademais, a análise desta preliminar demanda o enfrentamento de questões de fato que se confundem com o mérito da ação, especialmente no que tange à natureza propter rem da responsabilidade ambiental, ao nexo
+
+causal e à efetiva transferência da posse/propriedade antes da ocorrência do dano.
+
+Deste modo, rejeito a preliminar de ilegitimidade passiva, por entender que a apreciação definitiva depende de instrução probatória, sem prejuízo de posterior reanálise em sentença.
+
+3. Preliminar de Ausência de Nexo Causal (Adelino Fermiano dos Santos)
+
+O réu alega que o desmatamento atribuído à sua propriedade foi praticado por terceiro (Dalmo Zeviani), que teria invadido a área. Junta, para tanto, boletim de ocorrência, laudo técnico com evidência de regeneração natural, declaração com firma reconhecida e decisão administrativa do IBAMA em que se responsabiliza o referido terceiro.
+
+A alegação, todavia, demanda dilação probatória, sendo inviável seu acolhimento nesta fase, razão pela qual será objeto de apreciação após a instrução processual.
+
+Ante o exposto:
+
+Rejeito a preliminar de ilegitimidade passiva arguida pelas rés Madeireira Medianeira Ltda. e Madeireira Menino Cláudio Ltda.;
+
+Acolho a preliminar de conexão, determinando a reunião da presente ação com o processo nº 1001527-56.2020.4.01.3604, nos termos do art. 55, §1º, do CPC;
+
+Afasto, por ora, a preliminar de ausência de nexo causal arguida por Adelino Fermiano dos Santos, por demandar instrução probatória;
+
+Intimem-se as partes para, no prazo comum de 15 (quinze) dias, especificarem as provas que pretendem produzir, justificando-as de forma clara, a pertinência e a finalidade, sob pena de preclusão.
+
+Após, voltem conclusos para saneamento do processo ou julgamento conforme o estado do processo, nos termos dos arts. 354 a 357 do CPC.
+
+Intimem-se. Cumpra-se.
+
+Local, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 07/04/2025

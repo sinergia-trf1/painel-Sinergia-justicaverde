@@ -1,0 +1,147 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-063
+Ação civil pública · Povos indígenas e comunidades tradicionais · Procedência
+Processo: 0031811-09.2016.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência
+Temas: Povos indígenas e comunidades tradicionais; Prova, perícia e imagens de satélite; Licenciamento; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Ilegitimidade passiva
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 0031811-09.2016.4.01.3700
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ESTADO DO MARANHÃO e outros
+
+REPRESENTANTES POLO PASSIVO: ALEXANDRE OHEB SION - RJ108153, BERNARDO BARBOSA PIMENTEL
+
+PESSOA - MG112729, NAYRA LIMA MARTINS - MA18437, ARIANA RIBEIRO SOUSA - MA10540, CRISTIANO
+
+DUAILIBE COSTA - MA14611 e SOFIA BAHIA FRANCA - MG154035
+
+SENTENÇA
+
+I – RELATÓRIO
+
+O Ministério Público Federal ajuizou ação civil pública em face de Encruzo Novo Transmissora de Energia LTDA e do Estado do Maranhão. Alega que a implantação da linha de transmissão 230kV Miranda – Encruzo Novo, com cerca de 240 km de extensão, causou impactos ambientais e sociais significativos, especialmente sobre comunidades tradicionais e quilombolas situadas nos municípios de Viana, Pedro do Rosário e região. A área afetada abrange babaçuais, campos alagados, igarapés e territórios de uso extrativista e simbólico.
+
+Sustenta que não foi realizada consulta prévia, livre e informada junto às comunidades potencialmente atingidas, em afronta à Convenção 169 da OIT. Afirma ainda que os estudos ambientais produzidos no licenciamento não contemplaram integralmente os impactos sociais e culturais sobre essas populações, e que as medidas compensatórias foram mal executadas ou inexistentes. Aponta, também, omissão do órgão licenciador (SEMA/MA) ao não exigir estudos sobre o componente quilombola.
+
+Com base nesses fatos, o MPF requereu, liminarmente, a suspensão dos efeitos do licenciamento até o cumprimento de obrigações específicas, como a elaboração de estudos complementares com participação das comunidades, a condução de consulta adequada, e a implementação de ações reparatórias sob supervisão da SEMA e da Fundação Cultural Palmares. O valor atribuído à causa foi de R$ 100.000,00.
+
+A empresa Encruzo Novo Transmissora de Energia LTDA apresentou contestação alegando, preliminarmente, sua ilegitimidade passiva, sob o argumento de que não pode ser responsabilizada por eventuais falhas do órgão ambiental estadual. No mérito, sustenta que o licenciamento foi realizado regularmente, com base nos processos administrativos n.º
+
+78/2011, 4988/2011 e 947/2011, e que foram cumpridos todos os condicionantes exigidos. Defende que houve consulta às comunidades por meio de associações representativas (CCN e ACONERUQ), e que foram executadas medidas mitigadoras e compensatórias em diversas localidades, como poços, açudes e ações de capacitação. Alega que não há prova de dano ambiental relevante, nem nexo causal entre suas ações e os alegados prejuízos. Requereu a improcedência da ação e protestou pela produção de prova técnica (págs. 84/100 do ID 610784347; págs. 01/32 do ID 610784354).
+
+O Estado do Maranhão também apresentou contestação, sustentando preliminarmente a inépcia da petição inicial e sua ilegitimidade passiva. Defende a regularidade dos atos administrativos praticados pela SEMA/MA, que teriam seguido os parâmetros legais e os dados disponíveis à época. Alega que a responsabilidade pela identificação das comunidades e a elaboração dos estudos compete à empresa empreendedora, e que a Fundação Cultural Palmares participou do processo, emitindo os pareceres necessários. No mérito, requer a improcedência da ação e também protesta pela produção de provas (págs. 129/138 do ID 61076396).
+
+Foi realizada perícia ambiental judicial em junho de 2024, com vistorias nos municípios de Viana e Pedro do Rosário. A perita concluiu que houve impactos diretos, permanentes e irreversíveis em comunidades como Ipiranga, Santa Rosa, São Manoel II, Cacoal e Santa Maria. Relatou desmatamento de babaçuais e áreas extrativistas, alteração da paisagem, intervenções em nascentes e igarapés, e efeitos do “efeito corona” (ruído nas torres) que causam medo e exclusão do uso do território. Constatou que várias comunidades situadas em área de influência direta não foram incluídas nos estudos, como Poção Grande e Ferreira, contrariando princípios do licenciamento e normas de proteção a povos tradicionais. Apontou que muitas medidas compensatórias previstas foram executadas de forma parcial, ineficaz ou abandonadas, recomendando sua reavaliação e ampliação (ID 2131806283).
+
+A empresa apresentou impugnação ao laudo pericial, sustentando ausência de comprovação de alguns impactos, como perda de fauna, e criticando a metodologia da perita. Em resposta, a perita reafirmou suas conclusões, detalhando os fundamentos técnicos utilizados, incluindo dados georreferenciados, entrevistas in loco e medições com instrumentos adequados. Reconheceu que os ruídos estão abaixo dos limites legais, mas reiterou seu impacto simbólico e cultural. Confirmou que o desmatamento de cerca de 8,8 km² comprometeu diretamente o modo de vida tradicional das comunidades atingidas, e que houve prejuízos não compensados, especialmente pela omissão na inclusão de comunidades autodefinidas como quilombolas (ID 2151416426).
+
+É o relatório.
+
+Decido.
+
+II – FUNDAMENTAÇÃO
+
+As controvérsias jurídicas trazidas à apreciação do juízo, no presente caso, envolvem a implantação da Linha de Transmissão 230kV Miranda – Encruzo Novo, com extensão de aproximadamente 240 km, atravessando diversos municípios maranhenses e impactando diretamente comunidades tradicionais, inclusive quilombolas. A ação proposta pelo Ministério Público Federal imputa responsabilidade civil objetiva à empresa executora e ao Estado do Maranhão, alegando, entre outros pontos, a violação ao dever de consulta prévia, livre e informada, omissão nos estudos de impacto sobre comunidades tradicionais e insuficiência das medidas compensatórias.
+
+1. Do cabimento da ação e preliminares
+
+A ação civil pública ambiental está expressamente prevista no art. 129, III, da Constituição Federal, cabendo ao Ministério Público propor ações para a defesa do meio ambiente e do patrimônio cultural, direitos de titularidade difusa. A legitimidade do MPF encontra também respaldo no art. 5º, caput, da Lei nº 7.347/1985, e nos arts. 6º, VII, “a” e “b”, da Lei Complementar nº 75/1993.
+
+No presente caso, está demonstrado o interesse transindividual envolvido, com impacto direto sobre comunidades quilombolas e tradicionais que, por definição constitucional e convencional, compõem coletividades de proteção especial, inclusive pela sua relação intrínseca com o território, o meio ambiente e os modos de vida.
+
+A alegação de ilegitimidade passiva do Estado do Maranhão e da empresa requerida não merece prosperar. Ambos os entes possuem vínculo jurídico e material com a cadeia causal do dano alegado. O Estado, na condição de agente licenciador e fiscalizador (SEMA/MA), e a empresa, como titular do empreendimento e autora dos estudos ambientais impugnados. A jurisprudência consolidada do STJ reconhece, inclusive, a responsabilidade solidária entre empreendedores e o Poder Público omisso.
+
+Quanto às demais questões preliminares, assevero que foram devidamente analisadas na decisão saneadora proferida em 16 de agosto de 2019 (págs. 02/15 do ID 610821881).
+
+2. Mérito
+
+No tocante ao mérito, importa destacar que o cerne da controvérsia reside na efetividade do processo de licenciamento ambiental da Linha de Transmissão 230kV Miranda – Encruzo Novo, especificamente no que se refere à observância dos direitos das comunidades quilombolas e tradicionais afetadas. O exame detalhado dos autos demonstra que o empreendimento atravessou territórios culturalmente sensíveis, com forte ligação entre o ambiente natural e os modos de vida locais, especialmente no trecho correspondente aos municípios de Viana e Pedro do Rosário/MA, onde se concentrou a instrução pericial.
+
+O direito à consulta prévia, livre e informada das comunidades tradicionais não é um requisito meramente formal, mas constitui elemento essencial do regime constitucional e internacional de proteção aos povos e comunidades com organização cultural própria.
+
+A Convenção nº 169 da OIT, ratificada pelo Brasil e dotada de status supralegal conforme reiterada jurisprudência do Supremo Tribunal Federal, obriga o Estado e os empreendedores a consultar os grupos potencialmente afetados sempre que projetos administrativos ou legislativos forem suscetíveis de incidir sobre seu território tradicional.
+
+O Decreto nº 6.040/2007, que institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais, reforça esse comando normativo, ao estabelecer que tais grupos têm direito à participação nos processos decisórios que os afetem, em conformidade com seus usos, costumes e formas de organização.
+
+No presente caso, o Laudo Pericial Oficial, elaborado pela perita nomeada pelo Juízo, comprova que a consulta prévia às comunidades foi fragmentária, insuficiente e inadequada sob os parâmetros legais e técnicos aplicáveis. Embora tenham ocorrido reuniões com representantes de algumas comunidades formalmente organizadas e com vínculo institucional com entidades como a ACONERUQ e o CCN, tal processo foi conduzido com recorte geográfico estreito e visão normativa limitada, que desconsiderou a realidade territorial efetiva das comunidades impactadas.
+
+A consultoria contratada pela empresa utilizou como critério de elegibilidade para a realização de consulta a certificação formal expedida pela Fundação Cultural Palmares, associada a um raio geográfico fixo de 2,5 km das estruturas da linha.
+
+No entanto, o que ficou evidenciado no curso da instrução técnica foi que diversas comunidades autodefinidas como quilombolas – como Poção Grande, Santa Maria, Contenda e Ferreira – estavam localizadas em faixa de impacto direto ou indireto do empreendimento, com distâncias variando entre 150 metros e pouco mais de 3 km, e mantinham práticas culturais, religiosas, extrativistas e agrícolas profundamente enraizadas no território afetado.
+
+A ausência de consulta prévia a essas comunidades, conforme constatado pela perícia judicial, comprometeu a
+
+legitimidade do licenciamento ambiental como instrumento democrático e de inclusão. Tal vício atinge não apenas a validade formal do processo autorizativo, mas, sobretudo, desrespeita o substrato constitucional da dignidade coletiva dos grupos protegidos, conforme os artigos 215 e 216 da Constituição Federal.
+
+A autodefinição, enquanto critério legítimo para o reconhecimento da identidade étnica e cultural das comunidades quilombolas, está expressamente prevista no artigo 2º do Decreto nº 4.887/2003, e sua desconsideração operou verdadeira invisibilização social dos sujeitos impactados. A conclusão imposta pela prova técnica é inequívoca: o processo de licenciamento ambiental falhou ao não reconhecer, consultar e incluir comunidades efetivamente atingidas, em violação direta aos comandos normativos mencionados.
+
+Já no que tange aos impactos ambientais e socioculturais efetivamente ocorridos em decorrência da implantação da linha de transmissão, a análise da prova pericial produzida é igualmente reveladora. A perita oficial descreveu, com base em vistorias de campo, medições técnicas, entrevistas diretas e análise cartográfica, que o empreendimento implicou a supressão significativa de vegetação nativa e áreas tradicionalmente utilizadas para extrativismo e agricultura familiar, inclusive em espaços consagrados para o plantio coletivo e a coleta do coco babaçu, elemento central da cultura e da economia de subsistência das comunidades afetadas.
+
+O desmatamento ocorreu nas faixas de servidão da linha, de 40 metros de largura, sendo 20 metros para cada lado, abrangendo babaçuais, matas ciliares e áreas úmidas com elevada sensibilidade ecológica. Embora o impacto físico direto já configure por si só degradação ambiental relevante, a prova técnica destacou que os efeitos se estenderam ao plano simbólico, social e econômico das comunidades. Terras utilizadas para o roçado tradicional foram abandonadas, relações de trabalho coletivo, como as roças de parceria, foram descontinuadas, e atividades culturais relacionadas ao uso do território foram afetadas.
+
+Além disso, a perita judicial verificou a ocorrência do fenômeno conhecido como “efeito corona”, caracterizado por ruídos audíveis nas torres de transmissão durante episódios de alta umidade ou precipitação. Embora os níveis registrados estejam abaixo do limite legal (atingindo cerca de 50 dB em tempo seco), ficou tecnicamente documentado que o incômodo gerado pelos ruídos ultrapassa a esfera da medição física, atingindo o plano do medo social e da aversão ao espaço modificado. Comunidades inteiras relataram receio de atravessar as áreas sob as torres em dias chuvosos, abandonaram práticas cotidianas naquela faixa e passaram a interpretar o local como inseguro, tanto no plano físico quanto simbólico. O impacto gerado é, portanto, de natureza híbrida: físico, cultural, psicológico e ambiental, com efeito direto sobre a qualidade de vida e o uso do território.
+
+Tais impactos foram classificados pela perícia como predominantemente negativos, diretos, duradouros e, em muitos casos, irreversíveis. A supressão dos babaçuais, a extinção de áreas de roçado e a exclusão dos modos de vida comunitários não foram mitigadas de forma satisfatória.
+
+A tentativa de compensação, ainda que parcialmente implementada – com a instalação de estruturas como casa de farinha, fábrica de babaçu ou poços artesianos – revelou-se insuficiente, descontinuada e sem aderência real às demandas das comunidades. Em diversas localidades visitadas pela perita, constatou-se o abandono de equipamentos, a não conclusão de obras e a falta de suporte técnico para sua operação. Os efeitos práticos dessas falhas foram o agravamento da vulnerabilidade das comunidades atingidas, que, além de não terem sido ouvidas, foram ainda submetidas a impactos substanciais em seus espaços vitais sem o devido reparo ou compensação adequada.
+
+A responsabilidade por esses efeitos não é apenas da empresa executora, mas também do ente estatal licenciador. A omissão da SEMA/MA em exigir estudos abrangentes, culturalmente adequados e inclusivos, configura falha grave no cumprimento do seu dever-poder de fiscalização e licenciamento ambiental. Ao admitir estudos parciais e excludentes como suficientes para autorizar empreendimento de alto impacto, o Estado do Maranhão incorreu em responsabilidade civil por omissão, solidária à responsabilidade da empresa, nos moldes do art. 14, §1º, da Lei nº 6.938/1981 e conforme orientação consolidada do Superior Tribunal de Justiça, que reconhece a solidariedade do ente público em hipóteses de omissão no
+
+exercício do dever de controle e vigilância ambiental.
+
+Consoante cristalizado no verbete 652 da Súmula do Superior Tribunal de Justiça, “A responsabilidade civil da Administração Pública por danos ao meio ambiente, decorrente de sua omissão no dever de fiscalização, é de caráter solidário, mas de execução subsidiária”.
+
+A análise técnica e jurídica, portanto, conduz de forma segura ao reconhecimento da ocorrência de danos ambientais e socioculturais efetivos, decorrentes da atuação conjunta da empresa ré e da omissão do órgão ambiental estadual. A ausência de consulta às comunidades autodefinidas como quilombolas, o desrespeito aos parâmetros legais e convencionais aplicáveis, e a insuficiência das ações mitigadoras e compensatórias, convergem para configurar violação ao ordenamento jurídico e aos direitos fundamentais das populações tradicionais.
+
+III – DISPOSITIVO
+
+Ante o exposto, JULGO PROCEDENTES os pedidos, nos termos do art. 487, I, do CPC, para condenar solidariamente a empresa Encruzo Novo Transmissora de Energia S.A. e o Estado do Maranhão, em obrigações de fazer consistentes em:
+
+a) Elaborar, no prazo de 120 (cento e vinte) dias, estudo complementar do Componente Quilombola, com inclusão das comunidades tradicionais autodefinidas e efetivamente impactadas (inclusive Poção Grande, Santa Maria, Ferreira e Contenda), conforme critérios fixados no laudo pericial oficial;
+
+b) Submeter o estudo complementar à participação e manifestação das comunidades, garantindo consulta livre, prévia, informada e culturalmente adequada, sob supervisão da Fundação Cultural Palmares e do Ministério Público Federal;
+
+c) Implementar, no prazo de 180 (cento e oitenta) dias após a conclusão da consulta, plano de medidas compensatórias e de reparação efetiva, com a participação das comunidades atingidas e acompanhamento técnico especializado;
+
+d) Apresentar cronograma físico-financeiro das ações, com mecanismos de controle social e auditoria externa, a ser aprovado por este juízo, com manifestação do MPF;
+
+e) Regularizar, com apoio técnico do ITERMA e da Fundação Cultural Palmares, os procedimentos de certificação e reconhecimento territorial das comunidades afetadas que assim desejarem;
+
+f) Determinar que eventual renovação de licenças ambientais, ou manutenção de validade das licenças já emitidas, esteja condicionada ao cumprimento integral das medidas determinadas nesta sentença, conforme supervisão da SEMA/MA, da FCP e deste Juízo;
+
+Condeno os réus, de forma rateada, ao pagamento de custas processuais e honorários periciais.
+
+Deixo de condená-los em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (REsp n.
+
+2.009.894/PR, relator Ministro Francisco Falcão, Segunda Turma, julgado em 25/4/2023, DJe de 27/4/2023).
+
+Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Brasília – DF, data da assinatura digital.
+
+GABRIEL VINÍCIUS SOUSA DA SILVA
+
+Juiz Federal Substituto em Auxílio
+
+Assinado eletronicamente por: GABRIEL VINICIUS SOUSA DA SILVA - 02/04/2025

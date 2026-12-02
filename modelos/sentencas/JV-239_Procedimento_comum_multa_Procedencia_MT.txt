@@ -1,0 +1,144 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-239
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência
+Processo: 1002493-45.2022.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 23/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo
+Pontos enfrentados: Ilegitimidade passiva
+Municípios citados: Barra do Garças
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002493-45.2022.4.01.3605
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MARIA INEZ BUCHER
+
+REPRESENTANTES POLO ATIVO: ROZILENE MARIA BUCHER - PR95340
+
+POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação de procedimento comum com pedido de tutela provisória de urgência, ajuizada por MARIA INEZ BUCHER em face da UNIÃO – FAZENDA NACIONAL, objetivando a declaração de nulidade de auto de infração referente ao lançamento suplementar de ITR do exercício de 2018 (PAF nº 10183.740437/2022-56), no valor de R$ 613.686,89, bem como a exclusão de seu nome de cadastros restritivos e a reabertura do procedimento administrativo.
+
+A autora alegou que não foi devidamente intimada do lançamento fiscal, tendo tomado ciência apenas por meio de notificação relativa ao CADIN. Argumentou que a intimação por edital foi realizada com base em endereço incorreto, divergente do informado na DITR e no ADA de 2018. Apontou que as áreas de preservação permanente e florestas nativas foram corretamente declaradas e respaldadas em ADA tempestivamente protocolado, não havendo justificativa legal para a desconsideração das exclusões da base de cálculo.
+
+A União contestou, alegando que o lançamento foi realizado pelo Município de Barra do Garças/MT e que a notificação por edital foi precedida de tentativas postais
+
+frustradas, além de sustentar a ausência de ADA e de provas documentais das áreas isentas. Requereu a improcedência dos pedidos e a inclusão do Município no polo passivo.
+
+A autora apresentou réplica e, posteriormente, juntou aos autos o ADA referente ao exercício de 2018, bem como parecer fiscal do município validando os ADA dos exercícios de 2019 e 2020.
+
+A tutela provisória foi indeferida (ID 1705152994). Sobreveio despacho do Município (ID 1783881069), mantendo o lançamento. Em petição posterior (ID 1831846164), a autora reafirmou suas alegações e requereu a produção de prova documental e pericial, caso necessária.
+
+É o relatório. Decido.
+
+II - FUNDAMENTAÇÃO
+
+II.1 - Da produção de provas
+
+Afasto a necessidade de produção de novas provas. O conjunto documental é suficiente para o julgamento da demanda.
+
+II.2 – Preliminar: ilegitimidade passiva
+
+A União, em contestação, sustentou a preliminar de ilegitimidade passiva, sob o fundamento de que o lançamento do crédito tributário do ITR do exercício de 2018 foi realizado pelo Município de Barra do Garças/MT, no exercício de competências delegadas por convênio celebrado nos termos da Lei nº 11.250/2005. Requereu, portanto, a inclusão do ente municipal no polo passivo da demanda.
+
+Todavia, tal alegação não merece prosperar.
+
+Nos termos do art. 153, inciso VI, da Constituição Federal, o Imposto sobre a Propriedade Territorial Rural (ITR) é de competência da União, que pode delegar as atividades de fiscalização, lançamento e cobrança mediante convênio com os Municípios ou o Distrito Federal, conforme previsão do art. 10 do Decreto nº 6.433/2008.
+
+Contudo, o mesmo Decreto é explícito ao estabelecer, no art. 16, que:
+
+“Os processos relativos ao ITR serão ajuizados em face da União, que será representada em juízo pela Procuradoria-Geral da Fazenda Nacional.”
+
+Assim, ainda que o Município tenha atuado na constituição do crédito tributário mediante convênio, a legitimidade para figurar no polo passivo da presente ação anulatória é exclusivamente da União, sendo indevida a inclusão do Município, inclusive por ausência de competência para desfazer o lançamento ou praticar atos vinculados ao contencioso tributário judicial.
+
+Essa orientação é firmada na jurisprudência do TRF1:
+
+"TRIBUTÁRIO. IMPOSTO TERRITORIAL RURAL - ITR. ANULAÇÃO DE
+
+CRÉDITO TRIBUTÁRIO CUJO LANÇAMENTO DECORREU DE ERRO NO
+
+PREENCHIMENTO DA DECLARAÇÃO PELO CONTRIBUINTE. POSSIBILIDADE. [...]
+
+ILEGITIMIDADE PASSIVA DO MUNICÍPIO. SENTENÇA DE PARCIAL DEFERIMENTO.
+
+RECURSO DA RÉ IMPROVIDO."
+
+(TRF1 - Primeira Turma Recursal, Processo 0503638-85.2015.4.05.8502, Rel. Juiz Gilton Batista Brito, julgado em 29/03/2017).
+
+Logo, ao contrário do que sustenta a União, a parte legítima para responder à presente demanda é a própria União Federal, que detém a titularidade da competência tributária e é responsável pelo lançamento e cobrança do tributo, ainda que por meio de delegação operacional a entes municipais.
+
+Rejeito, portanto, a preliminar de ilegitimidade passiva da União.
+
+II.3 – Da nulidade da intimação
+
+Restou demonstrado nos autos que a intimação por via postal foi enviada a endereço diverso daquele constante na DITR e no ADA de 2018 (Rua Bragança, nº 316), conforme ID 1437096747 – pág. 8 e ID 1831846165, sendo direcionada equivocadamente à Rua Marcelino Dias, nº 1271, de acordo com o ID 1437096748. A notificação por edital, portanto, não foi precedida de tentativa válida no domicílio fiscal correto, ferindo o art. 23 do Decreto nº 70.235/72. Nesse sentido:
+
+PROCESSUAL CIVIL E TRIBUTÁRIO. MANDADO DE SEGURANÇA.
+
+PROCESSO ADMINISTRATIVO FISCAL. AUSÊNCIA DE REGULAR INTIMAÇÃO .
+
+INTIMAÇÃO POR EDITAL. ENDEREÇO CONHECIDO. INOBSERVÂNCIA DO
+
+CONTRADITÓRIO E DA AMPLA DEFESA. 1 . Aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a eles inerentes (art. 5º, LV, da CF/1988). 2. A intimação do contribuinte no processo administrativo fiscal poderá ocorrer pessoalmente ou por via postal ou telegráfica, em seu domicílio tributário fornecido para fins cadastrais na Secretaria da Receita Federal, sendo que a intimação por edital é meio excepcional quando frustradas as intimações pessoal ou por carta (art . 23 do Decreto nº 70.235/1972). 3. Na hipótese, verifica-se que a apelante não comprovou que a notificação do devedor foi devidamente enviada para o endereço cadastrado na Secretaria da Receita Federal, vez que não consta nenhum AR (aviso de recebimento) protocolado pelos Correios nos autos do processo administrativo juntado aos autos, ônus que lhe competia . 4. Dessa forma, resta evidente que a apelante não comprovou o exaurimento dos meios disponíveis para a regular intimação do devedor no âmbito do processo administrativo. 5. A falta de intimação no endereço fornecido impediu a contribuinte de regularmente efetuar a sua defesa, o que configura violação ao contraditório e à ampla defesa . 6. A nulidade da CDA decorrente da falta de notificação do devedor para se defender no procedimento fiscal é matéria de ordem pública que pode ser conhecida de officio pelo juiz, desde que haja a juntada do respectivo processo administrativo aos autos da execução, caso dos autos. 7. A ausência da notificação válida no processo administrativo torna o lançamento nulo por ofensa aos princípios da ampla defesa e do devido processo legal, impondo-se a anulação da certidão de dívida ativa e a extinção da execução fiscal . 8. Apelação
+
+não provida.
+
+(TRF-1 - APELAÇÃO CIVEL: 10249423520194013400, Relator.:
+
+DESEMBARGADOR FEDERAL HERCULES FAJOSES, Data de Julgamento: 08/04/2024, SÉTIMA TURMA, Data de Publicação: PJe 08/04/2024 PAG PJe 08/04/2024 PAG)
+
+Reconheço, pois, a nulidade da intimação por edital e, por consequência, do lançamento fiscal.
+
+II.4 – Do ADA e da isenção das áreas de preservação
+
+A autora apresentou o Ato Declaratório Ambiental (ADA) nº 11841512781163, devidamente protocolado no IBAMA dentro do prazo legal (ID 1831846165), demonstrando o cumprimento das exigências formais para a exclusão de áreas de preservação permanente e florestas nativas da base de cálculo do ITR do exercício de 2018.
+
+Observa-se, ainda, que nos exercícios subsequentes, 2019 e 2020, a Administração reconheceu a validade dos ADA apresentados, afastando as respectivas áreas da tributação (ID 1831846168). Esse fato evidencia uma inconsistência no tratamento fiscal dado ao exercício de 2018, sem que haja justificativa plausível para a desconsideração das informações constantes da DITR daquele ano.
+
+Desse modo, a procedência dos pedidos é medida que se impõe.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 487, I, do CPC, JULGO PROCEDENTE a presente ação, para:
+
+1) Declarar a nulidade da intimação por edital referente ao auto de infração lavrado no Processo Administrativo Fiscal n.º 10183.740437/2022-56;
+
+2) Declarar a nulidade da Notificação de Lançamento n.º 9035/00072/2022, referente ao ITR do exercício de 2018;
+
+3) Determinar a reabertura do processo administrativo fiscal, assegurando à parte autora o pleno exercício do contraditório e da ampla defesa;
+
+4) Determinar à Receita Federal e órgãos correlatos que se abstenham de incluir ou mantenham suspensa a inscrição do débito na DAU, bem como em cadastros como o CADIN, até a finalização do novo procedimento administrativo.
+
+Condeno a União ao pagamento das custas processuais e dos honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, atualizado, nos termos do art. 85, §3º, I, do CPC.
+
+Interposto eventual recurso, caberá à Secretaria intimar a parte contrária para contrarrazões, e, na sequência, remeter os autos ao Tribunal Federal da 1ª Região.
+
+Após o transcurso do prazo recursal, arquivem-se.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 23/04/2025

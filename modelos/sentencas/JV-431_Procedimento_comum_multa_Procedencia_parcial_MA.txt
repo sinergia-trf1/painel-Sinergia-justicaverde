@@ -1,0 +1,214 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-431
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1037968-97.2024.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Obrigação de fazer e recuperação da área; Desmatamento, flora e madeira
+Pontos enfrentados: Prescrição; Recuperação da área e PRAD; Embargo da área
+Municípios citados: São Raimundo das Mangabeiras
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1037968-97.2024.4.01.3700
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: AGRO PECUARIA E INDUSTRIAL SERRA GRANDE LTDA.
+
+REPRESENTANTES POLO ATIVO: SALVIO DINO DE CASTRO E COSTA JUNIOR - MA5227
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Agro Serra Industrial Ltda. (anteriormente Agropecuária e Industrial Serra Grande Ltda.) ajuizou ação ordinária com pedido de tutela de urgência em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. O autor alega, em resumo, o seguinte:
+
+(a) que o Auto de Infração Ambiental nº 487547 (série D) e o Termo de Embargo nº 466690 (série C), lavrados em 17/07/2012, seriam nulos por estarem fulminados pela prescrição intercorrente no processo administrativo ambiental n.º 02051.000097/2012-22;
+
+(b) que os fatos referem-se a impedimento de regeneração natural de 56,0459 ha de vegetação nativa do bioma cerrado, em Área de Preservação Permanente (APP), localizada na Fazenda São José, no Município de São Raimundo das Mangabeiras/MA;
+
+(c) que há sobreposição parcial da área embargada com área objeto de recuperação ambiental pactuada com a SEMA/MA desde 2009, por meio de PRAD e, mais recentemente, formalizada em Termo de Compromisso Ambiental (TCA nº 002/2024);
+
+(d) que o intervalo de mais de três anos entre atos instrutórios relevantes no processo administrativo caracterizaria a inércia da Administração, ensejando a decadência do poder sancionador do IBAMA.
+
+Com base nesses fatos, requereu:
+
+(a) em sede de tutela de urgência, a suspensão imediata dos efeitos do Auto de Infração e do Termo de Embargo;
+
+(b) a declaração de prescrição intercorrente no processo administrativo n.º 02051.000097/2012-22; (c) a nulidade do Auto de Infração nº 487547 e do Termo de Embargo nº 466690;
+
+(d) o reconhecimento do direito ao desembargo da área, com base no TCA e na Instrução Normativa IBAMA nº 8/2024;
+
+(e) a suspensão das restrições em cadastros ambientais e acesso a crédito;
+
+(f) a condenação do IBAMA ao pagamento de custas e honorários advocatícios.
+
+Foi proferida decisão liminar em 17/07/2024 (ID 2137140453), determinando:
+
+(a) a suspensão imediata dos efeitos do Auto de Infração nº 487547/D;
+
+(b) a suspensão do Termo de Embargo nº 466690/C;
+
+(c) a intimação das partes e a citação do réu para contestar, facultando às partes indicação de provas e documentos nos termos do art. 337 do CPC.
+
+O IBAMA apresentou contestação em 06/08/2024 (ID 2141506112), argumentando:
+
+(a) inexistência de prescrição intercorrente, pois teria havido diversos atos instrutórios no processo administrativo entre 2012 e 2024, incluindo relatórios de fiscalização, pareceres técnicos e despachos; (b) regularidade do auto de infração e legalidade do embargo ambiental, inclusive com fundamento no art. 101 do Decreto nº 6.514/2008;
+
+(c) que o TCA nº 002/2024 não suspende automaticamente as sanções aplicadas, uma vez que o desembargo depende de requerimento formal ao IBAMA e comprovação técnica pela SEMA;
+
+(d) que a área objeto da infração não se enquadra como área rural consolidada, sendo inaplicável o regime protetivo do novo Código Florestal;
+
+(e) que mesmo havendo prescrição da multa, a obrigação de recuperar área degradada é imprescritível.
+
+A parte autora apresentou réplica em 26/08/2024 (ID 2145133670), refutando os argumentos da contestação e destacando:
+
+(a) a existência de lapso de 3 anos e 56 dias entre o último ato instrutório válido (vistoria de 14/01/2016) e o parecer técnico subsequente (11/03/2019), período esse em que não houve impulso instrutório apto a interromper a prescrição;
+
+(b) que a Instrução Normativa IBAMA nº 8/2024, combinada com o TCA firmado com a SEMA/MA, ampara o pedido de desembargo e reconhece a regularidade ambiental da área;
+
+(c) que os atos de embargo e restrições administrativas derivam de auto de infração já atingido pela prescrição intercorrente, razão pela qual devem ser tidos por nulos.
+
+A parte autora juntou aos autos documentos que atestam a regularidade ambiental da área e a execução de medidas de recuperação, consistindo em:
+
+(a) Cadastro Ambiental Rural (CAR), atualizado em 16/03/2022, com área total de 72.912,3797 ha, dos quais 9.959,9250 ha são de APP e 17.702,1457 ha configuram área rural consolidada;
+
+(b) Licença de Operação nº 1179003/2021, válida até 29/09/2025, para atividade de fabricação de etanol e açúcar, com condicionantes de monitoramento e controle ambiental;
+
+(c) Termo de Compromisso Ambiental nº 002/2024, firmado com a SEMA/MA em 27/02/2024, com prazo de execução de 10 anos, abrangendo inclusive a área embargada no processo administrativo federal; (d) documentos de regularidade junto ao CTF/APP e CIPERFO, com previsão de certificação pela SEMA da efetiva recuperação das áreas degradadas.
+
+Os autos vieram conclusos para sentença em 07/04/2025.
+
+É o relatório. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+As questões postas para apreciação judicial envolvem a análise, em primeiro plano, da alegação de prescrição intercorrente da pretensão punitiva administrativa, com base na Lei nº 9.873/1999, e, em segundo plano, a discussão acerca da subsistência ou não do embargo ambiental imposto pelo IBAMA, mesmo após o reconhecimento da prescrição da sanção pecuniária. A análise demanda exame técnico-jurídico
+
+G
+
+G
+
+rigoroso sobre a natureza e os limites do poder sancionador e do poder cautelar da Administração Pública Ambiental.
+
+1. Da prescrição intercorrente no processo administrativo ambiental
+
+A autora sustenta que o processo administrativo federal nº 02051.000097/2012-22, instaurado pelo IBAMA, permaneceu paralisado por mais de três anos sem a prática de ato instrutório válido, o que configuraria a prescrição intercorrente, nos termos do art. 1º, §1º, da Lei nº 9.873/1999, que dispõe:
+
+“Prescreve em 5 (cinco) anos a ação punitiva da Administração Pública Federal, direta e indireta, no exercício do poder de polícia, objetivando apurar infrações à legislação em vigor, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.” “§ 1º A prescrição ocorre quando, no curso do processo administrativo, o mesmo permanecer paralisado por mais de 3 (três) anos, pendente de julgamento ou despacho, por motivo atribuível à Administração Pública.”
+
+No caso dos autos, constata-se que:
+
+Em 14/01/2016, foi realizado Laudo de Vistoria Técnica In Loco, configurando o último ato instrutório relevante (fls. 1/7 do Id 2126567405);
+
+Somente em 11/03/2019, foi produzido novo ato técnico substancial, qual seja, o Parecer Técnico nº 1/2019-NUIN-MA/DITEC-MA/SUPES-MA (fls. 31/35 do Id 2126567866), com lapso superior a três anos.
+
+Entre esses marcos, o IBAMA invoca, como causa interruptiva, um despacho datado de 28/06/2017, que consistiu em solicitação de análise técnica conclusiva (fl. 5 do Id 2126567470). Ocorre que tal manifestação interna — sem caráter instrutório, decisório ou de comunicação ao autuado — não tem o condão de interromper o curso da prescrição intercorrente, conforme a orientação firmada no âmbito do Tribunal Regional Federal da 1ª Região:
+
+“6. Conforme pacificado na jurisprudência, não é qualquer despacho que interrompe a prescrição intercorrente, mas sim os atos e decisões de apuração de infração, de instrução do processo e os atos de comunicação ao infrator. Isto é, despachos de mero encaminhamento ou de certificação do estado do processo administrativo não obstam o curso do prazo prescricional.” (TRF1, AC nº 1003909-72.2023.4.01.4200, Rel. Des. Federal Eduardo Filipe Alves Martins, Quinta Turma, j. 23.03.2025).
+
+Dessa forma, transcorrido o prazo superior a três anos sem atos válidos da Administração, restou consumada a prescrição intercorrente da pretensão punitiva estatal, com fulcro no §1º do art. 1º da Lei nº 9.873/1999. Trata-se de instituto voltado a conferir efetividade ao princípio da segurança jurídica e da eficiência administrativa, coibindo a perpetuação indefinida de processos administrativos sancionadores.
+
+2. Da natureza jurídica do embargo ambiental e sua imprescritibilidade
+
+A questão seguinte reside em verificar se a prescrição da sanção administrativa implica a insubsistência automática da medida de embargo ambiental imposta com fundamento no art. 101 do Decreto nº 6.514/2008.
+
+O embargo, diferentemente da multa ou das penalidades de suspensão, possui natureza jurídica
+
+precaucional, sendo medida administrativa com finalidade distinta: impedir a continuidade do dano ambiental e viabilizar a regeneração e recomposição da área degradada, conforme define o art. 108 do Decreto nº 6.514/2008:
+
+Art. 108. O embargo de obra ou atividade e suas respectivas áreas tem por objetivo impedir a continuidade do dano ambiental, propiciar a regeneração do meio ambiente e dar viabilidade à recuperação da área degradada, devendo restringir-se exclusivamente ao local onde verificou-se a prática do ilícito.”
+
+Trata-se, portanto, de providência administrativa não sancionatória, mas voltada à cessação dos efeitos danosos da conduta infracional, alinhada aos princípios constitucionais da prevenção e da precaução ambiental.
+
+É nesse contexto que se insere a orientação consolidada no âmbito da Justiça Federal:
+
+Enunciado nº 30 da I Jornada de Justiça Climática e Transformação Ecológica:
+
+“O termo de embargo ambiental é imprescritível, em razão de sua natureza precaucional e reparatória, vinculada à cessação da atividade lesiva e à mitigação dos impactos ao meio ambiente.” (Aprovado por maioria)
+
+Essa posição foi reafirmada em decisão recente da Corte:
+
+“O embargo imposto pelos órgãos ambientais tem natureza essencialmente preventiva. O objetivo é que o particular não continue o desmatamento na área já desmatada e que não pratique novos danos ambientais na área preservada do seu imóvel.
+
+(...)
+
+Sendo assim, o embargo não se encerra com a simples prescrição intercorrente administrativa, pois sua natureza não é punitiva.”
+
+(TRF1, Decisão Monocrática, EDCiv nº 0005933-19.2015.4.01.3603, Rel. Des.
+
+Federal Flávio Jardim, j. 19.06.2024):
+
+Em consonância com esse raciocínio, a Instrução Normativa IBAMA nº 14/2024, em seu art. 71, §3º, estabelece expressamente:
+
+“Art. 71, §3º – Após homologação da conclusão do PRAD, o processo será encaminhado à área competente para análise da revogação da medida de embargo, salvo motivo outro para sua permanência.”
+
+Tal interpretação está, ainda, em consonância com a jurisprudência do Supremo Tribunal Federal no Tema 999 da Repercussão Geral (RE 654.833), que firmou o caráter imprescritível da reparação civil por danos ao meio ambiente, e com a hermenêutica protetiva do meio ambiente consagrada no princípio in
+
+dubio pro natura.
+
+Assim, não basta a mera proposição do PRAD ou a assinatura de Termo de Compromisso Ambiental, sendo necessária a conclusão efetiva e sua homologação pelo órgão competente.
+
+Portanto, a manutenção do embargo enquanto não comprovada a efetiva recuperação da área degradada encontra respaldo legal, doutrinário e jurisprudencial robusto.
+
+3. Da insuficiência do termo de compromisso como causa automática de desembargo
+
+O Termo de Compromisso Ambiental nº 002/2024, firmado entre a autora e a SEMA/MA, prevê, em sua Cláusula Segunda, obrigações de recuperação ambiental abrangendo expressamente a área embargada no processo federal:
+
+Cláusula 2.2: “A COMPROMITENTE compromete-se à recuperação total das condições naturais da área do PRAD sob referência, incluindo todas as poligonais discriminadas no processo administrativo federal nº 02051.000097/2012-22, que são objeto de embargo perante o IBAMA [...]”.
+
+Contudo, a mesma cláusula estabelece que o efetivo desembargo dependerá de requerimento da parte à autoridade ambiental federal, nos seguintes termos:
+
+Cláusula 2.4: “O presente compromisso, no que se refere à área descrita no processo administrativo federal nº 02051.000097/2012-22, fica condicionado ao efetivo desembargo por parte do IBAMA a ser postulado pela COMPROMITENTE.”
+
+Além disso, a própria norma interna do IBAMA, a IN nº 14/2024, impõe como requisito para análise do levantamento do embargo a homologação da conclusão do PRAD, nos termos do art. 71, §3º:
+
+“Art. 71, §3º – Após homologação da conclusão do PRAD, o processo será encaminhado à área competente para análise da revogação da medida de embargo, salvo motivo outro para sua permanência.”
+
+No presente caso, inexiste qualquer comprovação nos autos de que o PRAD pactuado com a SEMA/MA tenha sido executado, concluído e homologado. A simples celebração do termo de compromisso não autoriza, por si, o desembargo, sob pena de fragilizar o caráter cautelar e reparatório da medida.
+
+III – DISPOSITIVO
+
+Ante o exposto, e com fundamento no art. 487, inciso I, do Código de Processo Civil, julgo parcialmente procedentes os pedidos formulados por Agro Serra Industrial Ltda. na presente ação ordinária, para:
+
+1.
+
+2.
+
+3.
+
+4.
+
+Declarar a ocorrência da prescrição intercorrente da pretensão punitiva administrativa, nos termos do art. 1º, §1º, da Lei nº 9.873/1999, no bojo do processo administrativo federal nº 02051.000097/2012- 22, extinguindo a o Auto de Infração Ambiental nº 487547-D;
+
+Rejeitar o pedido de levantamento do Termo de Embargo nº 466690-C, mantida sua eficácia como medida administrativa de natureza cautelar e precaucional, com fundamento na imprescritibilidade da reparação ambiental;
+
+Determinar a expedição de ofício à Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão – SEMA/MA, informando que a presente decisão mantém o embargo federal sobre a área objeto do Termo de Compromisso Ambiental nº 002/2024, até que haja comprovação de execução e homologação do PRAD pactuado;
+
+Determinar ao IBAMA que promova o acompanhamento da execução do PRAD, diretamente ou mediante articulação com a SEMA/MA, a fim de que, uma vez comprovada a recuperação ambiental integral da área e homologado o plano de recuperação, delibere motivadamente sobre o eventual levantamento do embargo.
+
+Em razão da sucumbência recíproca, condeno ambas as partes ao pagamento proporcional das custas processuais, na forma do art. 86, caput, do CPC. Os honorários advocatícios de sucumbência serão fixados em 10% sobre o valor atualizado da causa, a serem divididos na proporção de 50% para cada parte.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, na data da assinatura eletrônica.
+
+LUCIANE BENEDITA DUARTE PIVETTA
+
+Juíza Federal Substituta em auxílio à 8ª Vara SJMA
+
+Assinado eletronicamente por: LUCIANE BENEDITA DUARTE PIVETTA - 07/04/2025

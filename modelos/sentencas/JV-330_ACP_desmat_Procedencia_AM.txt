@@ -1,0 +1,308 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-330
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1007578-29.2023.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Tutela de urgência na sentença; Obrigação propter rem; Inversão do ônus da prova
+Municípios citados: Apuí
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1007578-29.2023.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ANDRE FELICIANO MATTES
+
+REPRESENTANTES POLO PASSIVO: DIEGO ROSSATO BOTTON - AM495-A e DILMA LIRA PORTO BOTTON - PA13493
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL em face de ANDRÉ FELICIANO MATTES, em que o autor alega, em resumo, o seguinte:
+
+(a) desmatamento ilegal de 230,501 hectares de floresta nativa no município de Apuí/AM, dos quais 94,927 hectares situam-se em área de Reserva Legal;
+
+(b) a área afetada está localizada na Gleba Federal Rio Juma, lotes 47, 48 e 49, setor F, no Projeto de Assentamento Rio Juma, sob coordenadas 6º 57' 51" S e 59º 46' 05" W
+
+(c) o dano ambiental foi constatado por imagens de satélite, fiscalização de campo realizada pelo IBAMA em 20/06/2020 e laudo pericial da Polícia Federal;
+
+(d) o desmatamento ocorreu entre janeiro e agosto de 2020, sem qualquer
+
+licença ambiental válida, conforme informado pelo IPAAM.
+
+Com base nesses fatos, requereu:
+
+(a) em sede de tutela de urgência, a imediata suspensão de atividades econômicas no imóvel, com retirada do rebanho bovino e suspensão do CAR; (b) obrigação de fazer consistente na elaboração e execução de PRAD – Plano de Recuperação de Áreas Degradadas;
+
+(c) indenização por danos materiais, lucros ilícitos e danos residuais ambientais;
+
+(d) valor total requerido de R$ 2.039.411,66, sendo R$ 1.019.705,83 a título de custos de restauração e o mesmo valor por danos ambientais indiretos.
+
+Foi proferida decisão liminar em 18/05/2023, determinando:
+
+(a) retirada do rebanho bovino do imóvel;
+
+(b) proibição de emissão de GTAs e notas fiscais vinculadas ao gado na área;
+
+(c) suspensão de financiamentos públicos e benefícios fiscais vinculados ao imóvel e ao requerido;
+
+(d) suspensão do CAR até a comprovação da retirada do gado;
+
+(e) obrigação de elaborar PRAD no prazo de 90 dias;
+
+(f) deferimento parcial do pedido, com citação do réu determinada para apresentação de defesa.
+
+O IBAMA lavrou o Auto de Infração n. X9B2B7AR em 24/06/2020 (multa de R$ 1.135.000,00) e emitiu o Termo de Embargo n. CQYKAD3. Consta nos autos relatório de fiscalização com imagens da área desmatada. O IPAAM atestou a ausência de licença válida, enquanto o INCRA confirmou a localização da área dentro do PA Rio Juma.
+
+O requerido André Feliciano Mattes foi citado por carta precatória em 14/06/2023 e apresentou contestação em 17/07/2023, arguindo:
+
+(a) preliminar de ilegitimidade passiva, alegando nunca ter exercido posse ou realizado qualquer atividade no imóvel; sustenta que sua vinculação ao CAR ocorreu por mutirão do Terra Legal e que jamais visitou ou utilizou a área;
+
+(b) no mérito, afirma ausência de dolo, conduta ou nexo causal com o desmatamento;
+
+(c) requer a extinção do processo sem julgamento de mérito (art. 485, VI, CPC) ou, subsidiariamente, a improcedência total da ação (d) impugna o auto de infração, alegando vícios formais e ausência de proporcionalidade;
+
+(e) alega que não é cabível cumulação de obrigação de fazer com indenização, salvo na impossibilidade de recuperação ambiental (f) pleiteia reconsideração da tutela de urgência deferida;
+
+O Ministério Público Federal apresentou réplica (ID 1981454822) em 08/01/2024, refutando os argumentos da defesa:
+
+(a) sustenta que a simples vinculação do requerido ao imóvel via CAR gera responsabilidade propter rem, nos termos da jurisprudência do STJ;
+
+(b) defende a legitimidade da multa administrativa mesmo sem advertência prévia, dada a gravidade do dano;
+
+(c) argumenta que há dano interino e residual, o que justifica a cumulação dos pedidos de recuperação ambiental e indenização;
+
+(d) ressalta que o requerido não produziu prova pericial nem apresentou contraproposta ao valor da indenização.
+
+Foi proferida decisão de saneamento (ID 2131000989) em 25/06/2024, na qual:
+
+(a) rejeitou a preliminar de ilegitimidade passiva, por se confundir com o mérito;
+
+(b) deferiu a inversão do ônus da prova, nos termos do art. 6º, VIII, do CDC c/c art. 21 da Lei 7.347/85, com base nos princípios da precaução e responsabilidade objetiva;
+
+(c) saneou o feito, determinando às partes a especificação das provas no prazo de 15 dias, iniciando-se pelo réu.
+
+O Ministério Público Federal apresentou alegações finais em 07/12/2024 (ID 2162537365), reiterando:
+
+(a) que a responsabilidade civil ambiental é objetiva e independe de dolo ou culpa;
+
+(b) que o vínculo formal com o imóvel, ainda que não haja posse fática, gera dever de reparação;
+
+(c) requer a condenação do réu nos termos da petição inicial.
+
+O réu apresentou suas alegações finais em 10/02/2025 (ID 1719694495), reiterando:
+
+(a) ausência de conduta ou benefício relacionado ao dano ambiental;
+
+(b) inexistência de nexo causal e impropriedade da inversão do ônus da prova;
+
+(c) impossibilidade de cumulação de indenização e recuperação ambiental; (d) impugnação ao valor da indenização, considerado estimado e unilateral; (e) requer a total improcedência da ação, com condenação do autor em custas e honorários.
+
+Os autos vieram conclusos para sentença após apresentação das alegações finais pelas partes, tendo sido encerrada a fase instrutória.
+
+É o relatório. DECIDO
+
+II – FUNDAMENTAÇÃO
+
+As questões jurídicas debatidas nestes autos exigem a análise conjunta de normas
+
+constitucionais, infraconstitucionais e princípios estruturantes do Direito Ambiental brasileiro.
+
+A presente Ação Civil Pública objetiva a responsabilização civil de André Feliciano Mattes por desmatamento ilegal de floresta nativa na Gleba Federal Rio Juma, localizada em Apuí/AM, abrangendo área total de 230,501 hectares, dos quais 94,927 hectares estão situados em Reserva Legal.
+
+Assim, o reconhecimento da procedência do pedido passa, necessariamente, pela avaliação da configuração do dano ambiental, da responsabilidade jurídica do réu e da adequação das medidas de reparação postuladas.
+
+2. MÉRITO
+
+2.1. AD INITIO – DA NATUREZA ESTRUTURAL DESTE PROCESSO.
+
+Trata-se de ação civil pública de natureza estrutural, voltada à correção de irregularidades ambientais de caráter sistêmico, o que impõe uma análise diferenciada dos elementos processuais envolvidos. As demandas estruturais exigem do magistrado uma postura ativa e adaptativa, que flexibiliza o princípio da adstrição ou congruência, sem se limitar ao que foi formalmente solicitado pelas partes. Conforme os arts. 322, § 2º, e 489, § 3º, do CPC, o pedido e a decisão judicial devem ser interpretados à luz de todos os elementos do processo, em conformidade com o princípio da boa-fé processual, especialmente em litígios que demandam uma solução mais abrangente e sistêmica. Nesse contexto, conforme destacado por Bochenek:
+
+"Nesse sentido, a interpretação do pedido inicial, da contestação e das decisões judiciais precisa considerar o contexto e a boa-fé (arts. 322, § 2º, e 489, § 3º, ambos do CPC), ou seja, a decisão judicial interpretada (e aplicada) a partir da conjugação de todos os seus elementos e em conformidade com o princípio da boa-fé. A peculiaridade está na não limitação do debate aos contornos da causa de pedir e na não vinculação ao exato pedido formulado pelas partes, isto é, na construção de um postulado mais genérico e abrangente. Logo, o disposto está em consonância com a complexidade das demandas estruturais e ocorre a flexibilidade da congruência objetiva e não se restringe aos postulados da interpretação inicial e da contestação, mas a todos os pontos que interferem, ainda que potencialmente, no litígio estrutural, ou seja, há uma constante adaptabilidade do objeto do litígio, como refere Marcella Ferraro (2015, p. 144, 153), ocorre uma certa plasticidade da demanda. Portanto, é necessária uma flexibilização procedimental a fim de tutelar o direito das partes e efetivar as políticas públicas que estão em desconformidade, por meio de um procedimento gerido e supervisionado na esfera judicial. Na medida em que os fatos são esclarecidos, os problemas e as soluções podem ser relidos e redescobertos ao longo do processo. O pedido e a decisão podem ser progressivamente adequados às alterações da realidade. Relativiza-se a estabilização da demanda (art. 329 do CPC) do processo estrutural. Nesta linha, o atual art. 493 do CPC estabelece que se, depois da propositura da ação, algum fato constitutivo, modificativo ou extintivo do direito influir no julgamento do mérito, caberá ao juiz tomá-lo em consideração, de ofício ou a requerimento da parte, no momento de proferir a decisão. Em síntese performativa, para cada processo e conflito existe um tipo de procedimento adaptável para as suas peculiaridades e particularidades." (BOCHENEK, Antônio César, Demandas estruturais: flexibilidade e gestão, in
+
+ReJuB - Rev. Jud. Bras., Brasília, Ano 1, n. 1, p. 155-178, jul./dez. 2021, p. 163-164)
+
+Esse caráter dinâmico das demandas estruturais permite a flexibilização da congruência objetiva, abrangendo fatores que podem interferir na solução do litígio além do que foi inicialmente exposto pelas partes. O art. 493 do CPC reforça essa postura, ao determinar que o juiz considere fatos novos que venham a influenciar o julgamento do mérito após a propositura da ação.
+
+Assim, a estabilização da demanda (art. 329 do CPC) é relativizada, permitindo ajustes progressivos no pedido e na decisão, conforme a realidade do caso se desenvolve. Essa plasticidade é essencial em litígios ambientais, garantindo a efetividade da tutela dos direitos difusos e a proteção do meio ambiente, mediante uma atuação jurisdicional flexível e adaptável.
+
+2.2. Do regime jurídico da responsabilidade civil ambiental – objetiva e propter rem
+
+A Constituição Federal de 1988 consagrou, no art. 225, o direito de todos ao meio ambiente ecologicamente equilibrado, impondo ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo. Para viabilizar esse direito fundamental de natureza difusa, a Carta impõe um regime jurídico de responsabilização rigoroso e multifacetado, conforme previsto no § 3º do referido artigo:
+
+“As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas , independentemente da obrigação de reparar os danos causados.”
+
+A responsabilidade civil ambiental é objetiva, fundada na teoria do risco integral, conforme jurisprudência pacificada do Superior Tribunal de Justiça, não admitindo excludentes como caso fortuito, força maior ou culpa exclusiva de terceiros. O art. 14, § 1º da Lei nº 6.938/81 consolida essa diretriz:
+
+“O poluidor é obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente [...]”.
+
+De igual forma, a responsabilidade é propter rem, ou seja, é vinculada à titularidade formal da coisa que gerou o dano, bastando a comprovação do vínculo jurídico com a área degradada para que se configure o dever de reparação.
+
+A jurisprudência do STJ tem afirmado de maneira reiterada que a inscrição voluntária no Cadastro Ambiental Rural (CAR) acarreta presunção de responsabilidade ambiental, ainda que não comprovada a posse direta ou o exercício efetivo de atividades econômicas na área (STJ, REsp 1.056.540/GO, Rel. Min. Eliana Calmon; AgInt no REsp 1770219/MG, Rel. Min. Herman Benjamin).
+
+No caso dos autos, o réu encontra-se vinculado ao imóvel por meio do CAR AM- 1300144-CF33.18B8.269E.4D3E.ADC4.F133.540F.2FC1, referente ao “Sítio Água Doce”, registro que foi declarado voluntariamente ao Poder Público no contexto do Programa Terra Legal. A alteração da titularidade ocorreu em 09/03/2020, período anterior ao desmatamento registrado entre janeiro e agosto de 2020, conforme atestado no relatório da Polícia Federal.
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+A despeito de suas alegações, o réu não produziu prova pericial ou documental idônea que demonstrasse o rompimento do nexo entre sua titularidade formal e o dano ambiental. A mera negativa genérica de posse e responsabilidade não é suficiente para afastar o dever legal de proteção e reparação que decorre do vínculo jurídico com o bem ambiental.
+
+2.3. Do dano ambiental – configuração e elementos técnicos
+
+O desmatamento ilegal encontra-se amplamente comprovado nos autos, com base em relatórios técnicos e documentos administrativos oficiais:
+
+Informação da Polícia Federal, com descrição detalhada da área degradada;
+
+Auto de Infração n. X9B2B7AR e Termo de Embargo CQYKAD3, lavrados pelo IBAMA;
+
+Relatório de fiscalização com imagens de satélite, demonstrando a supressão de cobertura vegetal nativa;
+
+Relatório do IPAAM, atestando ausência de licença ou autorização ambiental;
+
+Informação do INCRA, confirmando a localização em gleba federal e inserção no Projeto de Assentamento Rio Juma.
+
+O dano ambiental, enquanto categoria jurídica, prescinde da identificação de prejuízo econômico direto ou de vítima determinada. Basta a demonstração da lesão à integridade dos ecossistemas, com repercussões sobre o equilíbrio ambiental, a biodiversidade, o ciclo hidrológico e o sequestro de carbono, como se dá no caso da supressão de vegetação nativa em área de floresta amazônica.
+
+2.4. Da inversão do ônus da prova – cabimento nas ações ambientais
+
+A inversão do ônus da prova, deferida na decisão de saneamento (ID 2131000989), encontra fundamento no art. 6º, VIII do CDC, aplicado por analogia às ações civis públicas ambientais, conforme autorização expressa do art. 21 da Lei nº 7.347/85.
+
+Trata-se de mecanismo essencial para garantir a efetividade do princípio da precaução, um dos pilares do Direito Ambiental, que orienta o julgador a adotar medidas protetivas mesmo diante de incertezas científicas quanto à extensão ou à reversibilidade dos danos.
+
+Assim, cabia ao réu demonstrar:
+
+Ausência de vínculo jurídico com o imóvel;
+
+Que não praticou, autorizou ou se beneficiou do dano;
+
+Que adotou todas as cautelas para prevenir o desmatamento.
+
+Nenhum desses ônus foi cumprido.
+
+2.5. Da cumulação de obrigação de fazer com indenização – admissibilidade
+
+G
+
+jurídica
+
+A cumulação dos pedidos de reparação in natura (elaboração e execução de PRAD) e de indenização pecuniária por danos ambientais indiretos é plenamente admissível, conforme a legislação ambiental e a jurisprudência dominante.
+
+Nos termos do art. 4º, VII, da Lei nº 6.938/81, a reparação ambiental deve ser integral e pode envolver, cumulativamente, “a recomposição do meio ambiente e o pagamento de indenização pelos danos causados”.
+
+A jurisprudência do STJ sedimentou a admissibilidade dessa cumulação na Súmula 629, com o seguinte teor:
+
+“É possível a cumulação das indenizações por dano ambiental e por dano moral coletivo.”
+
+Mais amplamente, a Corte tem admitido a cumulação de indenização com obrigação de fazer quando houver dano interino, permanente ou residual, conforme no REsp 1180078/MG e REsp 1198727/MG.
+
+2.6. Dos danos materiais ambientais intermediários e residuais – caracterização
+
+No presente caso, o Ministério Público Federal demonstrou, de forma técnica, que o desmatamento em área de floresta primária amazônica gerou impactos ambientais duradouros e irreversíveis, mesmo que futuramente a vegetação venha a ser recomposta.
+
+Os danos materiais ambientais intermediários e residuais correspondem àqueles que persistem mesmo após a execução de ações reparatórias, abrangendo a perda de biodiversidade, a fragmentação habitats, a interrupção de ciclos ecológicos, a emissão de gases de efeito estufa, os desequilíbrios hidrológicos locais e a degradação de serviços de ambientais prestados pelo ecossistema original.
+
+Tais danos são insuscetíveis de recomposição plena, o que enseja a indenização pecuniária autônoma, a fim de garantir a reparação integral do meio ambiente, não apenas em seu aspecto físico, mas também em sua função ecológica, climática e social.
+
+Logo, não há bis in idem neste caso, considerando que as condenações possuem finalidades e naturezas diferentes: Nesse sentido: (...) " 5. A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos ilegalmente auferidos. (...)STJ. 2ª Turma. REsp 1.180.078/MG, Rel. Min. Herman Benjamin, julgado em 2/12/2010.
+
+A quantificação do valor indenizatório, no montante de R$ 2.039.411,66, foi realizada com base em cálculos técnicos do IBAMA, em consonância com metodologia reconhecida, incluindo:
+
+R$ 1.019.705,83: custos estimados de recuperação da área degradada;
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+R$ 1.019.705,83: valor referente a danos ambientais indiretos e residuais, sociais e climáticos.
+
+O réu, mesmo tendo oportunidade processual, não apresentou prova pericial contrária, tampouco ofereceu metodologia alternativa ou impugnação técnica capaz de afastar a legitimidade do valor fixado.
+
+III - DISPOSITIVO
+
+Ante o exposto, JULGO PROCEDENTE O PEDIDO, nos termos requeridos pelo Ministério Público Federal, para:
+
+1. Confirmar a tutela de urgência anteriormente deferida (ID da decisão: 1548124896), mantendo integralmente seus efeitos, inclusive:
+
+a retirada do rebanho bovino do imóvel,
+
+a proibição da emissão de GTAs e notas fiscais vinculadas ao gado na área,
+
+a suspensão de financiamentos públicos e benefícios fiscais relativos ao imóvel,
+
+a suspensão do CAR do imóvel até a comprovação da retirada total do gado por órgão ambiental competente (IPAAM, IDAM ou ADAF),
+
+a obrigação de elaborar e apresentar PRAD no prazo de 90 dias.
+
+2. Reconhecer a responsabilidade civil objetiva e propter rem do réu André Feliciano Mattes, nos termos da fundamentação, pela degradação ambiental ocorrida entre j a n e i r o e a g o s t o d e 2 0 2 0 n o i m ó v e l v i n c u l a d o a o C A R A M - 1 3 0 0 1 4 4 - CF33.18B8.269E.4D3E.ADC4.F133.540F.2FC1, denominado “Sítio Água Doce”, localizado na Gleba Federal Rio Juma, no município de Apuí/AM.
+
+3. Condenar o réu à obrigação de fazer consistente na completa recuperação ambiental da área degradada, mediante:
+
+elaboração e execução do Plano de Recuperação de Áreas Degradadas – PRAD, no prazo e condições fixadas na tutela de urgência,
+
+acompanhamento técnico por órgão ambiental competente, até a estabilização ecológica da área.
+
+4. Condenar o réu ao pagamento de indenização por danos materiais ambientais intermediários e residuais, no valor de R$ 1.019.705,83 (um milhão, dezenove mil, setecentos e cinco reais e oitenta e três centavos), a ser revertido em favor de fundo ambiental federal ou projeto de recuperação aprovado pelo juízo, conforme art. 13 da Lei nº 7.347/85.
+
+5. Condenar o réu ao pagamento de indenização correspondente aos custos de recuperação ambiental, no valor de R$ 1.019.705,83 (um milhão, dezenove mil, setecentos e cinco reais e oitenta e três centavos), conforme estimativa técnica constante dos autos, totalizando R$ 2.039.411,66.
+
+Os valores de indenização deverão ser atualizados monetariamente desde a data do fato (agosto/2020), pelo IPCA-E, e acrescidos de juros moratórios de 1% ao mês, a contar da citação.
+
+Sem condenação em honorários e custas (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada eletronicamente.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 22/04/2025

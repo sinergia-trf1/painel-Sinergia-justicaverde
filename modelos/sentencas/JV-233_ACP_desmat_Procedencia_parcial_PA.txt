@@ -1,0 +1,120 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-233
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1002333-18.2021.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Dano moral coletivo
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Recuperação da área e PRAD; Valor por hectare (Nota Técnica IBAMA); Dano moral coletivo
+Municípios citados: Novo Progresso
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002333-18.2021.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+POLO PASSIVO:DOUGLAS SANTOS ALVES
+
+REPRESENTANTES POLO PASSIVO: JULIANA SALAME DE LIMA TORRES - PA23582
+
+SENTENÇA
+
+I – Relatório
+
+Trata-se de ação civil pública ajuizada pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de Douglas Santos Alves, visando à reparação de dano ambiental decorrente de supressão ilegal de vegetação nativa no município de Novo Progresso/PA, em área integrante da Amazônia Legal.
+
+A demanda resulta de atuação da Força-Tarefa em Defesa da Amazônia, instituída pela Portaria AGU nº 469/2019, com base no processo administrativo nº 02027.018805/2019-55, que aponta o requerido como responsável pela destruição de 142 hectares de vegetação nativa em área de especial preservação, sem autorização do órgão ambiental competente, e do que resultou a lavratura de auto de infração em 21/10/2019, cuja multa foi fixada no valor de R$ 710.000,00.
+
+Em decisão liminar (id. 1279022776), foi determinado ao réu que se abstenha de realizar novos desmatamentos, abertura de pastagens e/ou qualquer ato que agrida o meio ambiente nas áreas objeto do presente processo, sob pena de pagamento de multa diária pelo descumprimento no valor de R$ 10.000,00 (dez mil reais).
+
+Em contestação, Douglas Santos Alves alegou: incerteza quanto à autoria, pois somente consta o registro de seu nome do CAR; não houve precisão quanto ao momento em que o dano ocorreu;; valor de indenização pretendido em quantum exarcebado (id. 1650047536).
+
+O Ibama ofertou réplica (id. 2118167679).
+
+FUNDAMENTAÇÃO
+
+Em se tratando de reparação por dano ambiental, a responsabilidade é objetiva, ou seja, independe da existência de dolo ou culpa por parte do agente causador. Basta que exista uma ação ou omissão que resulte em dano ao meio ambiente, provando-se apenas o nexo de causalidade entre a conduta e o resultado. É o que preconizam os arts. 4°, VII, e 14, § 1°, da Lei n. 6.938/1981, em consonância com o art. 225, §3º, da Constituição.
+
+No que concerne a desmatamento irregular, a jurisprudência do Superior Tribunal de Justiça firmou-se no sentido de que o causador do dano responde objetivamente e que a responsabilidade recai, de igual modo, sobre o proprietário ou possuidor atual e/ou anteriores, por se configurar uma obrigação solidária e propter rem (Súmula 623).
+
+Esse regime de responsabilização do proprietário ou possuidor do bem degradado foi positivado pela Lei n. 12.651/2012, conforme se observa em seus artigos 2°, § 2°, 7°, § 2°, e 66, § 1°. O regramento exposto tem como objetivo assegurar a efetiva proteção do bem jurídico tutelado.
+
+Assim, o reconhecimento da responsabilidade civil por desmatamento irregular depende da demonstração de dois requisitos: que (i) ocorreu o dano ambiental e (ii) o réu é proprietário/possuidor da área degradada, foi proprietário/possuidor ao tempo da degradação ou praticou os atos de degradação.
+
+A presente demanda tem por objeto a responsabilização civil do requerido em razão de desmatamento ilícito de 142 ha de vegetação nativa, objeto de especial preservação, sem autorização do órgão ambiental competente, na coordenada 6 58'33.1" S 66°552022,4''' W, no Município de Novo Progresso/PA, em auto de infração lavrado em 21/10/2019 (id. 810906581).
+
+O processo administrativo nº 02027.018805/2019-55 aponta o requerido como responsável pela destruição de 142 hectares de vegetação nativa em área de especial preservação, sem autorização do órgão ambiental competente, e sua identificação como responsável pela reparação decorreu de seu nome está registrado no CAR vinculado à propriedade.
+
+Segundo Douglas Santos Alves, não ficou comprovada sua responsabilização, pois não se demonstrou ter ele concorrido para o dano, o qual sequer teve seu momento de consumação definido.
+
+Entrementes, da própria defesa do réu se denota a tese de que não lhe caberia a responsabilização por não ter sido comprovado ser ele o causador do dano, mas conforme a jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade, de modo que a incerteza quanto à autoria do fato ilícito não afeta a responsabilização do proprietário.
+
+A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, e, no caso, a informação de que o CAR da propriedade está em seu nome, sobre ele repousa a responsabilização.
+
+Note-se que o registro no CAR tem natureza declaratória, e, assim, serve de prova do vínculo do réu com a área desmatada.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+Reparação e Indenização por Danos Materiais e Morais
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado de sua Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010- 60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária parcialmente provida (REO 0000875- 85.2018.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL
+
+KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+Entretanto, o custo da reparação, como dano material, difere do dano material interino. Isso porque não se deve afastar a indenização por danos materiais tão somente
+
+em razão da futura recuperação da área degradada pelo réu, pois devem ser ressarcidos os danos existentes entre ação humana e a efetiva recuperação; bem como os efeitos deletérios decorridos do desmatamento perpetrado.
+
+Logo, não há bis in idem neste caso, considerando que as condenações possuem finalidades e naturezas diferentes (STJ. 1ª Turma. AgInt no REsp 1538727/SC, Rel. Min. Regina Helena Costa, julgado em 07/08/2018). Nesse sentido:
+
+(...) "Essa degradação transitória, remanescente ou reflexa do meio ambiente inclui: a) o prejuízo ecológico que medeia, temporalmente, o instante da ação ou omissão danosa e o pleno restabelecimento ou recomposição da biota, vale dizer, o hiato passadiço de deterioração, total ou parcial, na fruição do bem de uso comum do povo (= dano interino ou intermediário), algo frequente na hipótese, p. ex., em que o comando judicial, restritivamente, se satisfaz com a exclusiva regeneração natural e a perder de vista da flora ilegalmente suprimida (...)." (REsp 1.198.727, Min. Herman Benjamin, Segunda Turma, DJe 09.5.2013). 5. Portanto, tendo em vista que, in casu, trata-se de danos ambientais para os quais as partes requeridas não fizeram prova de pronta recuperação ou reparação, tem-se como cabível, na espécie, a cumulação dos deveres de recompor o meio ambiente e de indenizar. 6. Conforme consta na inicial, a Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA foi criada em um trabalho multidisciplinar de inúmeros órgãos, com a conclusão de arbitramento do valor indenizável de R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais) para cada hectare na Amazônia, ao levar em consideração a proteção dos fatores relacionados ao meio ambiente contra a extração de madeira e o desmatamento a corte raso. 7. A sentença deve ser reformada, para que as partes apeladas sejam condenadas ao pagamento de dano materiais, a serem apurados em liquidação de sentença, cabendo consideração dos parâmetros da Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA, caso ausentes outros parâmetros à disposição do juízo de primeiro grau que possam ser mais especificamente aplicáveis ao caso concreto... (AC 1001032-22.2019.4.01.3903, DESEMBARGADOR FEDERAL FLAVIO JAIME DE MORAES JARDIM, TRF1 - SEXTA
+
+TURMA, PJe 15/05/2024).
+
+No caso, além do pleito de reparação, conforme Nota Técnica 40/2019/COREC/CGBIO/DBFLO, o Ibama requereu indenização por dano material no valor de R$ 2.154.164,14 (dois milhões cento e cinquenta e quatro mil cento e sessenta e quatro reais e catorze centavos).
+
+Por fim, conforme o entendimento firmado pelo STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais. O valor da indenização será fixado em liquidação de sentença, com base em 5% do valor dos danos materiais, conforme parâmetros jurisprudenciais.
+
+DISPOSITIVO
+
+Ante o exposto, com fulcro no inciso I do art. 487 do CPC, julgo parcialmente procedentes os pedidos feitos nesta presente Ação Civil Pública para condenar Douglas Santos Alves a:
+
+a)recompor a área degradada mediante sua não utilização, para que seja propiciada a regeneração natural, bem como apresentação de PRAD perante a autoridade administrativa competente, no prazo de 60 dias, sob pena de multa diária de R$ 5.000,00;
+
+b) pagar danos materiais no valor de R$ 2.154.164,14 (dois milhões cento e cinquenta e quatro mil cento e sessenta e quatro reais e catorze centavos)., acrescido de 5% a título de dano moral coletivo, com incidência de juros e correção monetária na forma do Manual de Cálculos da Justiça Federal, a ser fixada na fase de liquidação de sentença.
+
+Suspenda-se ou mantenha-se a suspensão do Cadastro Ambiental Rural (CAR) da área até a entrega do PRAD.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Publique-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+Pablo Raoni Vasconcelos da Silva Matos
+
+Juiz Federal Substituto em auxílio
+
+Assinado eletronicamente por: PABLO RAONI VASCONCELOS DA SILVA MATOS - 07/04/2025

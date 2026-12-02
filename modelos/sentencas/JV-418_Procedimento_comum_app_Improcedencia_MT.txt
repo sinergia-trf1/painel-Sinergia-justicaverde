@@ -1,0 +1,136 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-418
+Procedimento comum (anulatória e outras) · APP e reserva legal · Improcedência
+Processo: 1023606-36.2023.4.01.3600
+Juízo: 1ª Vara Federal Cível e Agrária da SJMT (Cuiabá/MT)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Improcedência
+Temas: APP e reserva legal; Auto de infração, multa e embargo; Licenciamento; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Embargo da área
+Municípios citados: Poconé
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Mato Grosso
+
+1ª Vara Federal Cível e Agrária da SJMT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1023606-36.2023.4.01.3600
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: BENEDITO NEDIO NUNES RONDON
+
+REPRESENTANTES POLO ATIVO: FRANKLIN DA SILVA BOTOF - MT11347/O
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS
+
+RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de ação ajuizada por Benedito Nédio Nunes Rondon em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com tramitação perante a 1ª Vara Federal Cível e Agrária da Seção Judiciária do Estado de Mato Grosso.
+
+A controvérsia gira em torno da legalidade do Termo de Embargo nº 0HYVC89R, lavrado em razão do Auto de Infração nº Y9UY3HYJ, que interditou parte do imóvel rural de propriedade do autor, localizado na Fazenda Capão Bonito I, no município de Poconé/MT, dentro do bioma Pantanal.
+
+A parte autora sustenta que exerce atividade de pecuária extensiva em área consolidada, com respaldo normativo, sobretudo no Decreto Estadual nº 379/2020, na Lei nº 12.651/2012 (Código Florestal) e na Lei Estadual nº 8.830/2008 (Lei do Pantanal). Alega que a área de 124,216 hectares, inserida em um total de 415,94 ha, estaria consolidada e, portanto, não demandaria licenciamento ambiental adicional, pleiteando a suspensão do embargo imposto. Para comprovar a regularidade da atividade, apresentou o CAR nº MT112347/2019, em situação ativa, uma APF expedida pela SEMA/MT, além de laudo técnico subscrito por engenheira florestal, com embasamento cartográfico e normativo que sustenta a inexigibilidade de nova autorização.
+
+Justiça Verde - Projeto de Priorização da Jurisdição Ambiental
+
+Em decisão id. 2120096677, o juízo indeferiu a tutela antecipada, por entender que o risco ambiental permanece e que não há comprovação técnica suficiente que justifique o levantamento da medida sem a manifestação do órgão ambiental competente. Também foram indeferidos pedidos de conciliação e determinada a citação do réu, com prazo para apresentação de defesa e provas.
+
+Em síntese dos argumentos, o IBAMA defende que a atividade realizada configura infração ambiental, por ser desenvolvida em área natural sem licença válida, com impacto ambiental direto. Relatório de fiscalização anexo aponta compactação do solo, uso irregular de herbicida tóxico (GALOP-M) e prejuízo à regeneração natural, além de destacar que a área está inserida em região considerada como prioridade para conservação ambiental, conforme classificação do MMA/2007.
+
+O embargo foi fundamentado no art. 15 do Decreto nº 6.514/2008, que autoriza medidas cautelares diante de dano ambiental. Outrossim, em sede administrativa, foi proferido o Despacho Decisório nº 46/2023, que indeferiu o pedido de levantamento do embargo.
+
+Em sede de apresentação de provas, o IBAMA protocolou petição intercorrente com novos documentos, entre eles uma pesquisa atualizada no SICAR, apontando pendências no CAR, e menção a reincidência ambiental.
+
+No curso processual, consta certidão de id. 2170010393, indicando que o autor não apresentou impugnação nem especificou provas.
+
+Entre os principais pontos de controvérsia estão: (i) a necessidade ou não de licenciamento ambiental para a atividade de pecuária extensiva na Bacia do Alto Paraguai; (ii) a regularidade do CAR apresentado pelo autor, que, embora ativo no SIMCAR, apresentaria pendências segundo o SICAR consultado pelo IBAMA; (iii) a caracterização da área como consolidada, sem prejuízo da possibilidade de danos ambientais diretos; (iv) a legalidade e proporcionalidade do embargo ambiental, e (v) a alegação de exposição lesiva do nome do autor em razão de divulgação ambiental, contraposta à previsão da Lei nº 10.650/2003 sobre transparência pública.
+
+É o relatório. Decido
+
+II – Fundamentação
+
+A presente demanda tem por objeto a análise da legalidade do Termo de Embargo nº 0HYVC89R, lavrado com fundamento no Auto de Infração nº Y9UY3HYJ, ambos expedidos pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em razão do exercício de atividade de pecuária extensiva na Fazenda Capão Bonito I, localizada no município de Poconé/MT, inserida na Bacia do Alto Paraguai (BAP). O autor sustenta a regularidade da atividade, sob a alegação de que ela ocorre em área rural consolidada, isenta de licenciamento ambiental nos termos da legislação federal e estadual, pleiteando a suspensão do embargo administrativo.
+
+A atividade de pecuária extensiva é, de fato, admitida como uso agropecuário regular em diversas normativas, inclusive na Lei nº 12.651/2012 (Código Florestal), na Lei Estadual nº 8.830/2008 (Lei do Pantanal) e no Decreto Estadual nº 379/2020. Entretanto, tais normas não autorizam a conclusão automática de dispensa de licenciamento com base exclusiva na existência de uso consolidado anterior.
+
+O conceito de “área rural consolidada”, conforme o artigo 3º, inciso IV, do Código Florestal,
+
+refere-se a áreas com ocupação anterior a 22 de julho de 2008, com infraestruturas ou atividades agropecuárias. Contudo, esse enquadramento não afasta o dever de proteção ambiental, nem imuniza o imóvel rural de fiscalização, controle ou licenciamento, notadamente quando há evidências de impacto ambiental atual.
+
+No caso concreto, o IBAMA, no exercício de seu poder de polícia ambiental, realizou fiscalização in loco e constatou danos ambientais diretos decorrentes da atividade: uso de herbicidas tóxicos GALOP-M (produto químico considerado extremamente tóxico e muito perigoso ao meio ambiente) sem controle, compactação do solo e prejuízo à regeneração da vegetação nativa. Tais achados demonstram que a atividade desenvolvida, embora em área consolidada, está sendo executada de forma ambientalmente inadequada, e, portanto, sujeita a controle por meio de licenciamento e medidas restritivas.
+
+É consolidado o entendimento de que o status de área consolidada não revoga a incidência das normas de controle ambiental quando há risco, dano ou alteração do uso originalmente consolidado. O IBAMA, enquanto integrante do SISNAMA, detém competência legal para fiscalizar, autuar e embargar atividades que se mostrem lesivas ou que descumpram exigências legais ambientais, nos termos do artigo 17 da Lei Complementar nº 140/2011 e do artigo 225 da Constituição Federal.
+
+Portanto, não há ilegalidade na atuação fiscalizatória do IBAMA, mesmo em se tratando de área reconhecidamente consolidada. O uso consolidado impõe-se como ponto de partida para análise, mas não como salvo-conduto contra o exercício do poder de polícia ambiental, sobretudo quando há constatação técnica de impacto ambiental direto, como no presente caso.
+
+Do Cadastro Ambiental Rural (CAR) e sua inidoneidade como prova de regularidade
+
+O autor apresentou recibo do CAR nº MT112347/2019, com status ativo no SIMCAR estadual, buscando com isso demonstrar a regularidade da área e da atividade pecuária ali desenvolvida. Sustenta que a mera inscrição no CAR confirmaria o cumprimento das exigências legais, afastando a necessidade de licenciamento.
+
+Entretanto, o argumento não merece acolhimento. O Cadastro Ambiental Rural é um instrumento autodeclaratório, instituído pelo artigo 29 da Lei nº 12.651/2012, com finalidade de controle, monitoramento e planejamento ambiental. Sua inscrição é obrigatória, mas não configura prova de regularidade ambiental efetiva, tampouco afasta a obrigação de licenciamento ou fiscalização ambiental.
+
+A validação do CAR depende de posterior análise técnica por parte do órgão competente, podendo ser objeto de exigências adicionais, retificações ou indeferimento. Por essa razão, o CAR não tem natureza jurídica de licença ou de certificado de conformidade ambiental. Trata-se de um cadastro inicial, que integra o processo de regularização, mas não equivale à regularização em si.
+
+No caso, o IBAMA juntou pesquisa no sistema federal (SICAR), na qual se identificam pendências no cadastro apresentado, o que corrobora a tese da autarquia de que não há demonstração inequívoca de regularidade. Assim, a existência formal do CAR, isoladamente, não é apta a afastar a legalidade do embargo, nem a infirmar os dados técnicos levantados pela fiscalização federal.
+
+Do Exercício do Poder de Polícia Ambiental pelo IBAMA
+
+O embargo da atividade foi imposto com base no artigo 15 do Decreto nº 6.514/2008, que confere à autoridade ambiental a prerrogativa de adotar medidas cautelares imediatas diante da constatação de degradação ambiental. A lavratura do Termo de Embargo nº 0HYVC89R ocorreu após fiscalização in loco,
+
+tendo sido posteriormente ratificada por despacho administrativo, com base em evidências técnicas concretas (ID 1970673662).
+
+Nos termos do artigo 225 da Constituição Federal, a proteção ao meio ambiente é dever de todos, e cabe ao Poder Público, em todas as esferas, exercer o poder de polícia administrativa para prevenir, fiscalizar e reprimir condutas lesivas ao meio ambiente. O IBAMA, na qualidade de autarquia federal vinculada ao SISNAMA, tem competência legal expressa para fiscalizar propriedades rurais, ainda que inseridas em áreas consolidadas, quando houver risco ou dano ambiental.
+
+Assim, a alegação de que o embargo seria desnecessário ou desproporcional não resiste à análise técnica e jurídica.
+
+Diante dos danos apontados, a imposição da medida cautelar se mostra não apenas legítima, mas obrigatória diante do dever de prevenção que rege o Direito Ambiental, consagrando o princípio da precaução, com o desenvolvimento de ações que objetivem a cessação dos efeitos do dano.
+
+Da Publicidade dos Atos Administrativos Ambientais e o Princípio da Transparência
+
+O autor alega que a divulgação de seus dados pessoais nos sistemas públicos de controle ambiental configura violação à sua imagem. Contudo, esse argumento carece de respaldo legal.
+
+Nos termos da Lei nº 10.650/2003, que trata do acesso público às informações ambientais, é assegurado o acesso irrestrito à informação ambiental constante em órgãos do SISNAMA, como o IBAMA. O artigo 2º da referida lei estabelece expressamente que:
+
+“Art. 2º É assegurado a qualquer pessoa, física ou jurídica, o acesso às informações relativas ao meio ambiente, nos órgãos e entidades integrantes do SISNAMA.”
+
+Além disso, a divulgação dos atos de autuação e embargo possui fundamento no princípio da publicidade (art. 37 da CF/88) e da transparência ambiental, que visam assegurar o controle social, a fiscalização da atividade estatal e o cumprimento do dever de proteção ambiental.
+
+A inserção de dados do autuado em plataformas como o SICAR ou em listas de embargos ambientais não possui natureza punitiva, sendo mero reflexo da prática de atos administrativos válidos, cuja divulgação é exigência legal. A alegação de dano à imagem, por si só, não configura ilícito, tampouco vulneração a direito de personalidade, especialmente diante da ausência de abuso, desvio de finalidade ou inverdades nos registros públicos mantidos pela autarquia.
+
+Nos termos da jurisprudência do STJ:
+
+“O direito de acesso à informação no Direito Ambiental brasileiro compreende: i) o dever de publicação, na internet, dos documentos ambientais detidos pela Administração não sujeitos a sigilo (transparência ativa); ii) o direito de qualquer pessoa e entidade de requerer acesso a informações ambientais específicas não publicadas (transparência passiva); e iii) direito a requerer a produção de informação ambiental não disponível para a Administração (transparência reativa); Presume-se a obrigação do Estado em favor da transparência ambiental, sendo ônus da Administração justificar seu descumprimento, sempre sujeita a controle judicial, nos seguintes termos: i) na transparência ativa, demonstrando razões administrativas adequadas para a opção de não publicar; ii) na transparência passiva, de enquadramento da informação nas razões; O regime registral brasileiro admite a averbação de informações facultativas sobre o imóvel, de interesse público, inclusive as ambientais; O Ministério Público pode requisitar diretamente ao oficial de registro competente a averbação
+
+de informações alusivas a suas funções institucionais". (REsp 1857098 / MS RECURSO ESPECIAL 2020/0006402-8. Data de julgamento 11/05/2022. S1 - PRIMEIRA SEÇÃO).”
+
+Nesse contexto, nota-se que a transparência dos atos administrativos ambientais não é apenas legítima – é obrigatória e essencial para garantir a efetividade da proteção ambiental em regime democrático.
+
+III - Dispositivo
+
+Diante do exposto, com fundamento no artigo 487, inciso I, do Código de Processo Civil, JULGO IMPROCEDENTE o pedido formulado por Benedito Nédio Nunes Rondon na presente ação de obrigação de fazer com pedido de tutela antecipada, proposta em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, mantendo-se eficaz o Termo de Embargo nº 0HYVC89R, lavrado no Auto de Infração nº Y9UY3HYJ.
+
+A medida administrativa adotada encontra-se amparada na legislação vigente, consubstancia exercício legítimo do poder de polícia ambiental, e foi devidamente motivada com base em fiscalização técnica e constatação de impactos ambientais diretos, não sendo afastada por prova idônea da parte autora.
+
+Condeno o autor ao pagamento das custas processuais e dos honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, nos termos do artigo 85, §2º, do Código de Processo Civil, observada eventual gratuidade de justiça, se concedida.
+
+Intimem-se.
+
+Brasília, data e assinatura no rodapé.
+
+HIRAM ARMENIO XAVIER PEREIRA
+
+Juiz Federal
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 03/04/2025

@@ -1,0 +1,190 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-164
+Ação civil pública · Desmatamento, flora e madeira · Improcedência
+Processo: 1000964-47.2019.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Improcedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Responsabilidade objetiva e risco integral; Nexo causal; Inversão do ônus da prova; Obrigação propter rem; Citação por edital
+Municípios citados: Boca do Acre
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000964-47.2019.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros
+
+POLO PASSIVO:MARIA ANTONIA PROGENIO MARTINS e outros
+
+SENTENÇA
+
+RELATÓRIO
+
+Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA e o Ministério Público Federal ajuizaram ação civil pública ambiental em face de Maria Antonia Progenio Martins e Raimunda Nonata Valente de Oliveira. Os autores alegam, em resumo, o seguinte: (a) As rés são responsáveis por desmatamento ilegal de floresta primária na Amazônia Legal, sem autorização do órgão ambiental competente; (b) A área afetada é situada no município de Boca do Acre/AM, dentro da Amazônia brasileira, sendo considerada floresta primária e próxima de terra indígena; (c) O desmatamento acarretou significativos danos ambientais, com perda de biodiversidade, comprometimento de ecossistemas essenciais, risco ao equilíbrio climático, dano ao solo e recursos hídricos, afetando fauna e flora, inclusive espécies ameaçadas; (d) O impacto detectado ocorreu entre agosto de 2016 e julho de 2017, abrangendo 94,8 hectares, sendo 89,32 ha atribuídos à Maria Antonia e 5,48 ha a Raimunda Nonata, conforme imagens do Projeto PRODES/INPE.
+
+Foi proferida decisão interlocutória (ID 47522978) determinando: (a) Citação das rés para contestação no prazo legal; (b) Dispensa da audiência de conciliação; (c) Postergada a análise do pedido de inversão do ônus da prova para o saneamento.
+
+O MPF apresentou manifestação (ID 80994614) requerendo: (a) Expedição de carta precatória para citação de Maria Antonia Progenio Martins; (b) Citação por edital de Raimunda Nonata Valente de Oliveira, por ausência de localização.
+
+O IBAMA manifestou-se nos autos (ID 105986428), requerendo prazo para
+
+envio de documentação complementar, diante da limitação técnica e de pessoal.
+
+As rés foram citadas por edital após diversas tentativas frustradas de citação pessoal: (a) Maria Antonia Progenio Martins: edital de citação publicado em 02/02/2023 (ID 1476324891); (b) Raimunda Nonata Valente de Oliveira: edital de citação publicado em 24/03/2021 (ID 487725352).
+
+Foi certificada a ausência de apresentação de contestação pelas rés (ID 1767323550).
+
+O MPF (ID 1768950066) e o IBAMA (ID 1774785086) requereram a nomeação de curador especial.
+
+Foi proferida decisão interlocutória (ID 2006656670): (a) Decretada a revelia das rés; (b) Nomeada a Defensoria Pública da União como curadora especial.
+
+A DPU apresentou contestação por negativa geral (IDs 2121234353 e 2121234381), sustentando: (a) Preliminar de nulidade das citações por edital; (b) Inexistência de prova do dano ambiental e ausência de nexo causal; (c) Indevida inversão do ônus da prova; (d) Desproporcionalidade e bis in idem na indenização por danos materiais; (e) Inexistência de dano moral coletivo; (f) Pedido de improcedência da demanda.
+
+O IBAMA apresentou réplica à contestação (ID 2132127575), impugnando:
+
+(a) A nulidade da citação; (b) A ausência de provas, sustentando que a responsabilidade ambiental é objetiva; (c) A cumulação de danos materiais, morais e obrigação de fazer; (d) A validade da nota técnica como critério indenizatório.
+
+O MPF apresentou réplica (ID 2132436071), reiterando: (a) A suficiência documental da inicial (PRODES nº 75965); (b) A responsabilidade objetiva e propter rem; (c) A ocorrência de dano moral coletivo in re ipsa; (d) A necessidade de inversão do ônus da prova.
+
+Foi proferida decisão de saneamento (ID 2138918179) que: (a) Rejeitou a preliminar de nulidade da citação por edital; (b) Deferiu a inversão do ônus da prova, incumbindo às rés demonstrar a licitude da atividade ou inexistência de dano.
+
+Intimadas, as partes declararam não haver mais provas a produzir: (a) DPU: petição ID 2139362368; (b) IBAMA: petição ID 2139480201; (c) MPF: parecer ID 2139596779.
+
+Por decisão (ID 2147285854), foi encerrada a fase instrutória e determinada a apresentação de razões finais.
+
+As alegações finais foram apresentadas: (a) IBAMA (ID 2152126799): reiterou integralmente os pedidos iniciais; (b) MPF (ID 2152357400): reforçou a prova do dano ambiental e a necessidade de condenação das rés; (c) DPU (ID 2167579331): reiterou os termos da contestação, insistindo na improcedência da ação ou, subsidiariamente, na modulação da indenização conforme as condições das rés.
+
+Os autos foram conclusos para sentença em 22/01/2025, após a juntada da última manifestação (ID 2167579331).
+
+É o relatório. Passo a Decidir.
+
+DA RESPONSABILIDADE PELOS DANOS AMBIENTAIS E O DEVER DE
+
+REPARAÇÃO
+
+A presente ação civil pública concentra-se na responsabilização civil por dano ambiental decorrente de desmatamento ilegal de floresta amazônica no município de Boca do Acre/AM, sem qualquer licenciamento ou autorização expedida por autoridade ambiental competente.
+
+O caso insere-se no escopo do Projeto Amazônia Protege, voltado à tutela judicial de polígonos de desmatamento detectados por sensoriamento remoto (PRODES/INPE), com extensão superior a 60 hectares, e que foram cruzados com dados fundiários públicos com o objetivo de identificar os responsáveis pelo ilícito ambiental.
+
+Sabe-se que a reparação por dano ambiental dá-se pela responsabilidade objetiva, ou seja, independe da existência de dolo ou culpa por parte do agente causador. Basta que exista uma ação ou omissão que resulte em dano ao meio ambiente, provando-se apenas o nexo de causalidade entre a conduta e o resultado.
+
+É o que preconizam os arts. 4°, VII, e 14, § 1°, da Lei n. 6.938/1981, em consonância com o art. 225, §3º, da Constituição, que considerou imprescindível a obrigação de reparação dos danos causados ao meio ambiente.
+
+Na doutrina do Professor Paulo Affonso Leme Machado, a responsabilidade objetiva ambiental significa que quem danificar o ambiente tem o dever jurídico de repará-lo. Presente, pois, o binômio dano/reparação, não se pergunta a razão da degradação para que haja o dever de indenizar e/ou reparar (in Direito Ambiental Brasileiro, 15ª edição, Editora Malheiros, São Paulo, 2007, pág. 735).
+
+Atente-se que, no presente caso, a ocorrência do dano ambiental foi demonstrada por meio do documento intitulado “demonstrativo de alteração na cobertura vegetal”, elaborado pelo IBAMA, o qual atesta a existência de desmatamento não autorizado, no município de Boca do Acre/AM, de 94,8 hectares, sendo 89,32 ha atribuídos à Maria Antonia e 5,48 ha a Raimunda Nonata.
+
+Registre-se que a utilização de imagens de satélite como subsídio para identificação de áreas ilicitamente desmatadas constitui meio de prova idôneo, à disposição de ambas as partes. Nesse sentido:
+
+[C]considerando as especificidades da região amazônica, onde as distâncias são óbice muitas vezes intransponível, o sensoriamento remoto utilizado na fiscalização, e mesmo na constatação de ocorrências de danos ambientais e a
+
+extensão ou grau de impacto, são ferramentas de fácil acesso, uma vez que tais serviços são disponibilizados tanto por instituições públicas e privadas como INPE, SIPAM, MAPBIOMAS etc.
+
+A jurisprudência dos nossos tribunais tem aceitado largamente a possibilidade do uso de imagens obtidas por sensoriamento remoto como meio de prova apto em processo judicial, tanto cíveis quanto criminais, em razão de sua confiabilidade e grau de precisão, inclusive, corroborando a possibilidade da validade da prova quando apresentada por quaisquer das partes, sujeita ao contraditório, sem a necessidade de elaboração de perícia judicial.
+
+(MENESES, C. R. S. Dano Ambiental: Constatação através de sistemas de imagens de satélite e validade destas como prova de ação judicial. Revista da Escola da Magistratura do Estado de Rondônia, Porto Velho/RO - Brasil, n. 29, 2
+
+0
+
+2
+
+1
+
+.
+
+D
+
+i
+
+s
+
+p
+
+o
+
+n
+
+í
+
+v
+
+e
+
+l
+
+e
+
+m
+
+:
+
+https://periodicos.emeron.edu.br/index.php/emeron/article/view/1).
+
+Ainda, ressalte-se que o TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recentes decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar (AC 1000400-93.2019.4.01.3903; Relatora: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, 12ª Turma. PJe: 27/03/2024).
+
+No presente caso, a ação civil pública teve por base levantamentos de fiscalização realizados no âmbito do Projeto Amazônia Protege, por meio da utilização de tecnologia de georreferenciamento e mapeamento por imagens de satélite, com capacidade para delimitar áreas e comprovar se houve supressão de vegetação nativa.
+
+Com a demonstração do efetivo desmatamento de floresta nativa, a questão controvertida centra-se na responsabilização civil dos demandados pelos danos ambientais causados pela supressão ilegal de cobertura vegetal em área de floresta amazônica, sem qualquer autorização válida, entre o ano de 2016 e 2017.
+
+Nesse contexto, esclarece-se que o regime jurídico aplicável é o da responsabilidade objetiva ambiental por risco integral, previsto expressamente no art. 14, §1º, da Lei nº 6.938/81. Esse comando legal é reflexo da lógica de proteção integral ao meio ambiente prevista na Constituição Federal, art. 225, a qual estabelece como direito fundamental de todos “um meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida”.
+
+Soma-se a isso o fato de a responsabilização por danos ambientais, em razão do seu caráter difuso, preventivo e irreversível, não depender da demonstração de dolo ou culpa, sobretudo pela aplicação do princípio do poluidor pagador que reflete na existência dos conceitos de poluidor direto e indireto por danos ambientais.
+
+Ainda, é pacífica a orientação segundo a qual as obrigações ambientais possuem natureza propter rem, podendo ser exigidas do proprietário, possuidor ou detentor da área, independentemente de ter sido o autor material do ilícito.
+
+Esse entendimento é consolidado pela Súmula 623 do STJ: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+Pois bem.
+
+Da análise dos autos conclui-se que a parte autora não logrou êxito em demonstrar, de forma minimamente satisfatória, a ocorrência de conduta ilícita ambiental imputável às rés Maria Antonia Progenio Martins e Raimunda Nonata Valente de Oliveira.
+
+A despeito da gravidade do dano ambiental descrito na presente demanda, o conjunto probatório produzido pela parte autora não permite concluir pela existência de nexo causal entre condutas omissivas ou comissão das requeridas em relação à supressão de vegetação nativa indicada nos documentos de id 34360463.
+
+Isso porque, conforme consta dos autos, o Ministério Público Federal e o IBAMA basearam sua pretensão principalmente nos dados do sistema PRODES/INPE, que apontam a ocorrência de desmatamento de 94,8 hectares de floresta primária no município de Boca do Acre/AM, dos quais 89,32 ha teriam sido atribuídos à Maria Antonia Progenio Martins e 5,48 ha a Raimunda Nonata Valente de Oliveira.
+
+Entretanto, tais dados, embora comprovem a supressão de vegetação, não vêm acompanhados de prova idônea que relacione as demandadas à área efetivamente degradada.
+
+Observe-se que o documento acostado sob o Id 34360460, citado como prova do desmatamento, não faz qualquer menção aos nomes das rés, tampouco apresenta coordenadas geográficas georreferenciadas vinculadas a registros fundiários, posse ou outros documentos que permitam estabelecer a relação jurídica ou fática entre as demandadas e a área desmatada.
+
+Diante desse contexto probatório, não há como se afirmar a existência de nexo de causalidade entre condutas omissivas ou comissivas das rés e a conduta do desmatamento ilegal comprovado nos autos. Elemento esse que é essencial mesmo sob a égide da responsabilidade objetiva no Direito Ambiental.
+
+Ressalta-se que, apesar de oportunizada a produção de outras provas em juízo, o Ministério Público Federal optou pelo julgamento antecipado da lide, limitando-se à documentação acostada com a inicial e às manifestações posteriores, sem requerer diligências complementares capazes de suprir a deficiência probatória relativa à autoria do dano.
+
+Assim, embora o dano ambiental em si possa ser considerado existente em razão das imagens geoespaciais e dos dados do PRODES, não é possível, com base nesse único elemento, imputar a responsabilidade pelo evento danoso às requeridas, sob pena de violação ao devido processo legal, à ampla defesa e à presunção de inocência que também incidem nas ações civis públicas, ainda que em contexto de responsabilidade objetiva.
+
+Dese modo, diante da completa ausência de elementos probatórios que
+
+evidenciem a prática, por parte dos réus, das condutas ilícitas descritas na petição inicial — condutas estas que, conforme alegado, teriam culminado em supressão irregular de vegetação nativa —, bem como da inexistência de qualquer demonstração concreta e documental do nexo de causalidade entre eventual ação ou omissão imputável aos demandados e o dano ambiental apontado, revela-se inviável a imputação de responsabilidade civil a estes.
+
+Por fim, reitero que, em contexto de responsabilização por dano ambiental, sobretudo na modalidade objetiva, exige-se, ao menos, a demonstração da vinculação dos demandados à área degradada, o que, no presente caso, não foi comprovado. Por essas razões, entendo que inexiste substrato fático-jurídico suficiente que ampare a pretensão deduzida na presente ação civil pública face aos demandados.
+
+DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTES os pedidos, extinguindo o processo com o exame do mérito, nos termos do art. 487, I, do Código de Processo Civil.
+
+Deixo de condenar os sucumbentes (MPF e IBAMA) em custas processuais e honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ Resp 201202166746/RESP 201101142055).
+
+Com o trânsito em julgado, arquive-se.
+
+Sentença registrada eletronicamente.
+
+Sentença sujeita a reexame necessário (art. 19 da 4.171/65).
+
+Intimem-se. Cumpra-se.
+
+Manaus/AM, data e assinatura pelo sistema.
+
+Assinado eletronicamente por: DIANDRA PIETRAROIA BONFANTE - 07/04/2025

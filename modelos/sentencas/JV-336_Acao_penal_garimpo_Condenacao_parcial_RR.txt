@@ -1,0 +1,727 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-336
+Ação penal · Garimpo e mineração · Condenação parcial
+Processo: 1008039-42.2022.4.01.4200
+Juízo: 4ª Vara Federal Criminal da SJRR (Boa Vista/RR)
+Tipo: Sentença tipo D · Data: 23/04/2025
+Resultado: Condenação parcial
+Temas: Garimpo e mineração; Responsabilidade penal da pessoa jurídica; Povos indígenas e comunidades tradicionais
+Pontos enfrentados: Crime de usurpação (Lei 8.176/91); Receptação; Dosimetria da pena
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Roraima
+
+4ª Vara Federal Criminal da SJRR
+
+SENTENÇA TIPO "D" (Resolução CJF 535/2006)
+
+PROCESSO: 1008039-42.2022.4.01.4200
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:LUIS CLAUDIO LINS FABBRIANI e outros REPRESENTANTES POLO PASSIVO: MAURICIO SILVA PEREIRA - AP979
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+1) RELATÓRIO
+
+Trata-se de ação penal movida pelo Ministério Público Federal em desfavor de LUIS CLAUDIO LINS FABBRIANI, devidamente qualificado nos autos, pela prática, em tese, dos crimes previstos no artigo 2º, caput e §1º, da Lei nº 8.176/1991, c/c art. 29 do Código Penal, e no art. 180, §1º, do Código Penal.
+
+O feito foi inicialmente ajuizado em face de LUIS CLAUDIO LINS FABBRIANI e ELIETE BRUNNER, sendo a denúncia recebida em relação ao primeiro, em 31/03/2023, e rejeitada em relação à segunda denunciada (ID 1465780346).
+
+Citado pessoalmente (ID 1614673403, p. 44), o acusado apresentou resposta à acusação ao ID 1637331377.
+
+Ausentes as hipóteses de absolvição sumária, este Juízo determinou a realização de audiência de instrução e julgamento (ID 1759262060).
+
+Em audiência realizada em 27/09/2023, foram ouvidas as testemunhas Ricardo Mendes de Mesquita e Duarte e Ana Cristina dos Santos Coutinho, bem como interrogado o acusado. Na ocasião, o Ministério Público Federal dispensou a oitiva das testemunhas Maria de Nazaré de Castro Barros, Joel Emanoel Mota Malheiros e Drielly Maria de Castro Barros, contudo, requereu a juntada dos depoimentos de Maria de Nazaré de Castro Barros e Joel
+
+Emanoel Mota Malheiros prestados nos autos da ação penal nº 0000216-15.2014.4.01.4200, a título de prova emprestada, o que restou deferido pelo Juízo (ID 1835279648).
+
+Ao ID 1828997187, consta certidão consignando a juntada da prova emprestada deferida na audiência.
+
+Em sede de alegações finais, o Ministério Público Federal pugnou pela condenação do acusado pela prática dos crimes previstos no art. 2º, caput c/c §1º, da Lei nº 8.176/91, e no art. 180, § 1º c/c § 6º, do Código Penal (ID 2083111662).
+
+A defesa apresentou alegações finais ao ID 2142060359, pugnando pela absolvição do acusado com fundamento no art. 386, III, IV, V, VI e VII, do Código de Processo Penal.
+
+Autos conclusos em 16/11/2024.
+
+É o relatório. Decido.
+
+2) FUNDAMENTAÇÃO
+
+À míngua de questões preliminares, passo ao exame do mérito da presente ação penal.
+
+2.1) DO CRIME DE USURPAÇÃO DE BENS DA UNIÃO (art. 2º, caput, e §1º da Lei nº 8.176/1991)
+
+O art. 2º, caput, da Lei nº 8.176/1991, incrimina a conduta de produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo.
+
+O §1º, por sua vez, estatui que incorre na mesma pena aquele que, sem autorização legal, adquirir, transportar, industrializar, tiver consigo, consumir ou comercializar produtos ou matéria-prima, obtidos na forma prevista no caput deste artigo.
+
+Trata-se, cada figura, de tipo misto alternativo, ou seja, a prática de uma ou mais de uma conduta, no mesmo contexto, configura um único crime.
+
+A tipicidade objetiva do delito sugere tratar-se de crime comum (pode ser praticado por qualquer pessoa); material, quanto à figura do caput (cuidando-se de usurpação, que lida com patrimônio, torna-se necessário evidenciar qualquer dano à União) ou formal, quanto à figura do § 1º (embora delito patrimonial, há condutas reflexas ou indiretas, vale dizer, que podem - ou não - afetar o patrimônio da União, por exemplo, transportar); de forma livre (pode ser cometido por qualquer meio); comissivo (os verbos indicam ações); instantâneo (a consumação ocorre em momento definido), mas permanente (a consumação se arrasta no tempo) nas formas transportar e ter consigo, da figura do § 1º; unissubjetivo (pode ser cometido por uma só pessoa); plurissubsistente (cometido por mais de um ato); e admite tentativa (NUCCI, Guilherme de Souza. Leis penais e processuais penais comentadas. Vol. 1 - 14.ed. - Rio de Janeiro: Forense,
+
+2021. p. 96-97).
+
+A tipicidade subjetiva, lado outro, à falta de indicação explícita na literalidade do dispositivo (art. 18, parágrafo único, CP), reclama o dolo genérico em produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo, ou adquirir, transportar, industrializar, tiver consigo, consumir ou comercializar produtos ou matéria-prima, sem autorização legal, obtidos na forma prevista no caput do referido artigo.
+
+O crime em comento se apresenta como inequívoca norma penal em branco, "pois o conteúdo do ato, que é um dos elementos integrantes do tipo, será definido por norma administrativa" (DINO NETO, Nicolao; BELLO FILHO, Ney; DINO, Flávio. Crimes ambientais. 3.ed. Belo Horizonte: Del Rey, 2011. p. 340 - grifei).
+
+2.2) DO CRIME DE RECEPTAÇÃO QUALIFICADA (art. 180, §1º, CP)
+
+Já o art. 180, §1º, do Código Penal, estabelecendo a forma qualificada do delito previsto no caput do dispositivo, incrimina a conduta de "adquirir, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime".
+
+Trata-se de crime qualificado próprio (aquele que demanda sujeito ativo qualificado ou especial); material (delito que exige resultado naturalístico, consistente na diminuição do patrimônio da vítima); de forma livre (podendo ser cometido por qualquer meio eleito pelo agente); comissivo (as condutas implicam ações) e, excepcionalmente, comissivo por omissão (omissivo impróprio, ou seja, é a aplicação do art. 13, § 2º, do Código Penal); instantâneo (cujo resultado se dá de maneira instantânea, não se prolongando no tempo) e permanente nas modalidades "ter em depósito", "expor à venda" e "ocultar" ( a consumação pode prolongar-se no tempo); de dano (consuma-se apenas com a efetiva lesão a um bem jurídico tutelado); unissubjetivo (que pode ser praticado por um só agente); plurissubsistente (em regra, vários atos integram a conduta; admite tentativa (NUCCI, Guilherme de Souza. Código Penal Comentado - 21.ed. - Rio de Janeiro: Forense, 2021. p. 940).
+
+Quanto ao elemento subjetivo, exige-se o dolo, nas modalidades direta ou eventual.
+
+2.3) DO MÉRITO - DA PROVA DA REGULARIDADE DO OURO ATIVO
+
+FINANCEIRO
+
+Narra a denúncia que o acusado LUIS CLAUDIO LINS FABBRIANI, na condição de presidente e gestor da pessoa jurídica DILLON S. A. DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS, adquiriu matéria-prima pertencente à União (ouro), obtido sem autorização legal, bem como contribuiu para a sua exploração ilegal, por meio do financiamento das atividades de garimpo ilegal, através da joalheria conhecida como "NAZA JOIAS", incorrendo, assim, nas penas do art. 2º, caput e § 1º, da Lei nº 8.176/91. Além disso, a aquisição do ouro, que sabia ser produto de crime, teria ocorrido em proveito da empresa DILLON
+
+S/A DTVM, no exercício de atividade comercial, incidindo, assim no tipo penal do art. 180, § 1º, do Código Penal.
+
+Inicialmente, cumpre destacar que a primeira compra de ouro é atividade regulamentada, atualmente, por meio da Resolução CMN nº 5.008/2022 e da Lei nº 12.844/2013.
+
+A Resolução CMN nº 5.008/2022, que dispõe sobre a constituição, a organização e o funcionamento das sociedades corretoras de títulos e valores mobiliários e das sociedades distribuidoras de títulos e valores mobiliários, estabelece o seguinte:
+
+Art. 2º As sociedades corretoras de títulos e valores mobiliários e as sociedades distribuidoras de títulos e valores mobiliários têm por objeto social:
+
+(...)
+
+XVI - praticar operações de compra e venda de metais preciosos, no mercado físico, por conta própria e de terceiros, nos termos da regulamentação editada pelo Banco Central do Brasil;
+
+A Resolução acima mencionada revogou a Resolução nº 1.120/86/BACEN, vigente à época dos fatos, a qual definia o objeto social das sociedades distribuidoras de títulos e valores mobiliários, dentre os quais a prática de "operações de compra e venda de metais preciosos no mercado físico, por conta própria e de terceiros, nos termos da regulamentação baixada pelo Banco Central" (art. 2º, XII).
+
+A Lei nº 12.844/2013, por sua vez, ao permitir a compra, venda e transporte de ouro produzido em áreas de garimpo autorizadas pelo Poder Público federal, estabeleceu o seguinte:
+
+Art. 39. A prova da regularidade da primeira aquisição de ouro produzido sob qualquer regime de aproveitamento será feita com base em:
+
+I - nota fiscal emitida por cooperativa ou, no caso de pessoa física, recibo de venda e declaração de origem do ouro emitido pelo vendedor identificando a área de lavra , o Estado ou Distrito Federal e o Município de origem do ouro, o número do processo administrativo no órgão gestor de recursos minerais e o número do título autorizativo de extração; e
+
+II - nota fiscal de aquisição emitida pela instituição autorizada pelo Banco Central do Brasil a realizar a compra do ouro.
+
+§ 1º Para os efeitos deste artigo, a instituição legalmente autorizada a realizar a compra de ouro deverá cadastrar os dados de identificação do vendedor, tais como nome, número de inscrição no Cadastro de Pessoa Física do Ministério da Fazenda - CPF ou Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ, e o número de registro no órgão de registro do comércio da sede do vendedor.
+
+§ 2º O cadastro, a declaração de origem do ouro e a cópia da Carteira de Identidade - RG do vendedor deverão ser arquivados na sede da instituição legalmente
+
+autorizada a realizar a compra do ouro, para fiscalização do órgão gestor de recursos minerais e da Secretaria da Receita Federal do Brasil, pelo período de 10 (dez) anos, contados da compra e venda do ouro.
+
+(...)
+
+Art. 40. A prova da regularidade da posse e do transporte de ouro para qualquer destino, após a primeira aquisição, será feita mediante a apresentação da respectiva nota fiscal, conforme o disposto no § 1º no art. 3º da Lei nº 7.766, de 11 de maio de 1989.
+
+(...)
+
+§ 2º Para fins do disposto no art. 39 desta Lei, até a entrada em vigor da Portaria do órgão gestor de recursos minerais, serão consideradas regulares as aquisições de ouro, já efetuadas por instituição legalmente autorizada a realizar a compra do ouro, anteriores à publicação desta Lei, documentadas ou não por meio dos recibos em modelos disponíveis no comércio em geral, desde que haja a adequada identificação dos respectivos vendedores.
+
+(...)
+
+Art. 41. O garimpeiro, em qualquer modalidade de trabalho prevista no art. 4º da Lei nº 11.685, de 2 de junho de 2008 , os seus parceiros, os membros da cadeia produtiva e os respectivos mandatários com poderes especiais têm direito à comercialização do ouro diretamente com instituição legalmente autorizada a realizar a compra.
+
+O art. 39 da Lei nº 12.844/2013 foi regulamentado pela Portaria DNPM nº 361/2014, a qual, em síntese, reproduziu os comandos constantes do referido dispositivo legal.
+
+Não obstante os fatos descritos na denúncia tenham ocorrido entre 2011 e 2012, ou seja, anteriormente à edição da Lei nº 12.844/2013, vale ressaltar que a Lei nº 7.766/1989, que dispõe sobre o ouro ativo financeiro e o seu tratamento tributário, já estabelecia, em seu art. 3º, que "a destinação das operações a que se referem os arts. 1º e 2º desta Lei serão comprovadas mediante notas fiscais ou documentos que identifiquem tais operações", bem como, em seu art. 7º, que "a pessoa jurídica adquirente fará constar, da nota fiscal de aquisição, o Estado, o Distrito Federal, ou o Território e o Município de origem do ouro".
+
+A Lei nº 11.685/2008 (Estatuto do Garimpeiro) também já previa regra sobre o tema:
+
+Art. 9º Fica assegurado ao garimpeiro, em qualquer das modalidades de trabalho, o direito de comercialização da sua produção diretamente com o consumidor final, desde que se comprove a titularidade da área de origem do minério extraído.
+
+Além disso, a Lei nº 9.613/1998 já possuía dispositivos plenamente aplicáveis à cadeia de comércio do ouro procedente de garimpo, independentemente da aplicabilidade, por exemplo, da Lei nº 12.844/2013, a saber:
+
+Art. 9º. Sujeitam-se às obrigações referidas nos arts. 10 e 11 as pessoas jurídicas que tenham, em caráter permanente ou eventual, como atividade principal ou acessória, cumulativamente ou não: (redação anterior à dada pela Lei nº 12.683/2012)
+
+(...)
+
+II - a compra e venda de moeda estrangeira ou ouro como ativo financeiro ou instrumento cambial;
+
+Art. 10. As pessoas referidas no art. 9º:
+
+I - identificarão seus clientes e manterão cadastro atualizado, nos termos de instruções emanadas das autoridades competentes;
+
+II - manterão registro de toda transação em moeda nacional ou estrangeira, títulos e valores mobiliários, títulos de crédito, metais ou qualquer ativo passível de ser convertido em dinheiro, que ultrapassar limite fixado pela autoridade competente e nos termos de instruções por esta expedidas; (redação anterior à dada pela Lei nº 14.478/2022)
+
+III - deverão atender, no prazo fixado pelo órgão judicial competente, as requisições formuladas pelo Conselho criado pelo art. 14, que se processarão em segredo de justiça; (redação anterior à dada pela Lei nº 12.683/2012)
+
+(...)
+
+§ 1º Na hipótese de o cliente constituir-se em pessoa jurídica, a identificação referida no inciso I deste artigo deverá abranger as pessoas físicas autorizadas a representá-la, bem como seus proprietários.
+
+§ 2º Os cadastros e registros referidos nos incisos I e II deste artigo deverão ser conservados durante o período mínimo de cinco anos a partir do encerramento da conta ou da conclusão da transação, prazo este que poderá ser ampliado pela autoridade competente.
+
+§ 3º O registro referido no inciso II deste artigo será efetuado também quando a pessoa física ou jurídica, seus entes ligados, houver realizado, em um mesmo mês-calendário, operações com uma mesma pessoa, conglomerado ou grupo que, em seu conjunto, ultrapassem o limite fixado pela autoridade competente.
+
+Art. 10A. O Banco Central manterá registro centralizado formando o cadastro geral de correntistas e clientes de instituições financeiras, bem como de seus procuradores.
+
+Art. 11. As pessoas referidas no art. 9º:
+
+I - dispensarão especial atenção às operações que, nos termos de instruções emanadas das autoridades competentes, possam constituir-se em sérios indícios dos crimes previstos nesta Lei, ou com eles relacionar-se;
+
+II - deverão comunicar, abstendo-se de dar aos clientes ciência de tal ato, no prazo de vinte e quatro horas, às autoridades competentes: (redação anterior à dada pela Lei nº 12.683/2012)
+
+a) todas as transações constantes do inciso II do art. 10 que ultrapassarem limite fixado, para esse fim, pela mesma autoridade e na forma e condições por ela estabelecidas, devendo ser juntada a identificação a que se refere o inciso I do mesmo artigo; (redação anterior à dada pela Lei nº 12.683/2012)
+
+b) a proposta ou a realização de transação prevista no inciso I deste artigo. (redação anterior à dada pela Lei nº 12.683/2012)
+
+(...)
+
+§ 1º As autoridades competentes, nas instruções referidas no inciso I deste artigo, elaborarão relação de operações que, por suas características, no que se refere às partes envolvidas, valores, forma de realização, instrumentos utilizados, ou pela falta de fundamento econômico ou legal, possam configurar a hipótese nele prevista.
+
+§ 2º As comunicações de boa-fé, feitas na forma prevista neste artigo, não acarretarão responsabilidade civil ou administrativa.
+
+§ 3º As pessoas para as quais não exista órgão próprio fiscalizador ou regulador farão as comunicações mencionadas neste artigo ao Conselho de Controle das Atividades Financeiras - COAF e na forma por ele estabelecida. (redação anterior à dada pela Lei nº 12.683/2012)
+
+Por fim, quanto às regras para o funcionamento e a fiscalização dos Postos de Compra de Ouro (PCO), encontrava-se vigente à época dos fatos a Resolução nº 2.099/1994, editada pelo Banco Central do Brasil, que estabelecia o seguinte:
+
+Art. 6º Posto de Compra de Ouro (PCO) é a dependência de banco múltiplo com carteira comercial e/ou de investimento, banco comercial, banco de investimento, sociedade corretora de títulos e valores mobiliários e sociedade distribuidora de títulos e valores mobiliários, com as seguintes características:
+
+I - destina-se, exclusivamente, à aquisição de ouro físico em regiões produtoras, vedada a realização de qualquer outro tipo de operação;
+
+II - subordina-se à sede ou a uma agência, a cuja contabilidade seu movimento diário deve ser incorporado na mesma data em que ocorrer;
+
+III - pode ter horário de atendimento ao público diferente do horário de funcionamento da sede ou agência a que estiver subordinado.
+
+Parágrafo único. A instituição deverá, de acordo com os prazos e condições estabelecidos pelo Banco Central do Brasil:
+
+I - comunicar a instalação, o encerramento ou a mudança de localização do PCO àquela Autarquia, à Secretaria de Fazenda Estadual e à respectiva Prefeitura Municipal;
+
+II - informar mensalmente ao Banco Central do Brasil o volume de ouro adquirido
+
+diariamente.
+
+Como se vê, mesmo antes da edição da Lei nº 12.844/2013, a legislação pátria já previa uma série de obrigações às entidades autorizadas à compra de ouro no mercado físico, as quais possuem, inclusive, o dever legal de dispensar especial atenção às transações que possam indicar o cometimento de crime de lavagem de capitais.
+
+2.4) DO CASO CONCRETO
+
+No presente caso, entendo que restam devidamente demonstradas a autoria e a materialidade do crime previsto no art. 2º, § 1º, da Lei nº 8.176/1991, na modalidade "adquirir", em relação ao acusado LUIS CLAUDIO LINS FABBRIANI, o qual, na condição de presidente da pessoa jurídica DILLON S. A. DTVM, adquiriu, em proveito desta, ouro proveniente de garimpo ilegal neste Estado de Roraima, por meio de prepostos contratados para esse fim.
+
+Para tanto, contou com o auxílio de Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros, os quais, por meio da joalheria conhecida como "NAZA JOIAS", localizada nesta cidade de Boa Vista/RR, mantinham contato direto com os vendedores do ouro, realizando as negociações e os respectivos pagamentos.
+
+A materialidade está demonstrada pelo (i) conteúdo obtido por meio da interceptação telefônica autorizada judicialmente (ID 1400060763, p. 77-95 e 105-133),o qual evidencia as operações de compra de ouro ilegal pelos prepostos do acusado; pelos (ii) autos de apreensão (1400060778, p. 465 e 589), que consignaram a apreensão de talão de cheques da DILLON S. A. DTVM e barras de ouro em poder de Maria de Nazaré de Castro Barros; bem como pelos (iii) depoimentos judiciais de Maria de Nazaré de Castro Barros (ID 2041483176) e Joel Emanuel Mota Malheiros (ID 2041483187), os quais admitiram que compraram ouro sem comprovação de origem em proveito da DILLON S. A. DTVM, gerida pelo acusado.
+
+A autoria, da mesma forma, também se encontra evidenciada pelos (i) depoimentos judiciais de Maria de Nazaré de Castro Barros (ID 2041483176) e Joel Emanuel Mota Malheiros (ID 2041483187), que declararam que praticaram a conduta em nome da DILLON S. A. DTVM, comandada pelo acusado; e pelo teor dos depoimentos judiciais (ii) da testemunha Ana Cristina dos Santos Coutinho (ID 1871772682 e ID 1871772683) e (ii) do próprio acusado LUIS CLAUDIO LINS FABBRIANI (ID 1871772683, ID 1871772685, ID 1871772689 e ID 1871772691), os quais declararam que Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros adquiriam regularmente ouro em Roraima para a DILLON S. A. DTVM.
+
+A investigação policial demonstrou que o acusado enviou talonários de cheques em branco da DILLON S. A. DTVM, assinados pelos respectivos dirigentes, a Maria de Nazaré de Castro Barros, para que esta sacasse pessoalmente, em espécie, os valores necessários ao adimplemento das negociações de ouro, os quais eram repassados pelos prepostos diretamente aos garimpeiros vendedores, em espécie ou por meio de depósitos bancários.
+
+A testemunha Ricardo Mendes de Mesquita e Duarte, Delegado de Polícia Federal responsável pelas investigações, declarou em seu depoimento judicial que Maria de Nazaré de
+
+Castro Barros, com o auxílio de Joel Emanuel Mota Malheiros, comprava grande quantidade de ouro de garimpeiros que atuavam no garimpo ilegal em terras indígenas, bem como "emprestava" dinheiro a eles para despesas com combustíveis, alimentação e maquinário, por meio da joalheria "NAZA JOIAS", não obstante esta pessoa jurídica não possuir condições financeiras para manter os negócios. Acrescentou que as investigações demonstraram que a DILLON S. A. DTVM "era a NAZA JOIAS" após a apreensão de talões de cheques em branco assinados pelos dirigentes da DILLON S. A. DTVM em poder de Maria de Nazaré de Castro Barros, em 2012, quando da deflagração da "Operação Xawara" (ID 1871772678 e ID 1871772682).
+
+Em seu depoimento judicial prestado no bojo da ação penal nº 0000216- 15.2014.4.01.4200, trazido a estes autos a título de prova emprestada, Maria de Nazaré de Castro Barros declarou que exercia a atividade de Posto de Compra de Ouro (PCO) da DILLON S. A. DTVM, bem como que emitia a respectiva nota fiscal (em nome da adquirente) para todas as aquisições, mas que nunca exigiu, tampouco a DILLON S. A. DTVM, quaisquer documentos relativos à origem do ouro que adquiria, portanto, não sabia se o metal era proveniente de garimpo ilegal. Afirmou, ainda, que no mercado de ouro, ninguém questiona a origem do minério (ID 2041483176).
+
+Joel Emanuel Mota Malheiros, em depoimento judicial também prestado no bojo dos autos nº 0000216-15.2014.4.01.4200, declarou que trabalhava com Maria de Nazaré de Castro Barros, sob ordens desta, na aquisição de ouro para a DILLON S. A. DTVM. Acrescentou que não exigia quaisquer documentos comprobatórios da licitude do ouro, não obstante ter conhecimento da existência de garimpo ilegal em terras indígenas em Roraima. Afirmou, ainda, que os recursos financeiros utilizados nas negociações provinham diretamente da conta bancária da DILLON S. A. DTVM, que eram sacados pessoalmente, mediante cheques, por Maria de Nazaré de Castro Barros (ID 2041483187).
+
+A testemunha Ana Cristina dos Santos Coutinho, ex-empregada da DILLON S. A. DTVM, afirmou em seu depoimento judicial que era responsável por manter rigoroso controle da legalidade do ouro adquirido por seus Postos de Compra de Ouro (PCO), que deveriam apresentar previamente todos os documentos exigidos pela legislação, em cada compra realizada, inclusive a respectiva Permissão de Lavra Garimpeira (PLG), os quais ficavam arquivados na DILLON S. A. DTVM. Contudo, alegou, todos os documentos relativos às aquisições de ouro realizadas por Maria de Nazaré de Castro Barros haviam sido retirados dos arquivos pelo acusado LUIS CLAUDIO LINS FABBRIANI, após o prazo de guarda exigido por lei, em razão da grande quantidade de documentos (ID 1871772682 e ID 1871772683).
+
+Outrossim, o acusado LUIS CLAUDIO LINS FABBRIANI declarou, em seu interrogatório judicial, que empregados da DILLON S. A. DTVM realizavam o controle da legalidade do ouro adquirido pelo PCO mediante a verificação dos documentos exigidos pela legislação, bem como que os recursos financeiros somente eram enviados à conta bancária, no exato valor da transação correspondente, após a aprovação da negociação pelo setor responsável. Alegou que Maria de Nazaré de Castro Barros já não mais prestava serviços à DILLON S. A. DTVM quando da deflagração da "Operação Xawara", bem como que não vislumbrou justificativa plausível para manter arquivados os respectivos documentos relativos às aquisições de ouro por ela realizadas, que corresponderiam a valores "insignificantes". Acrescentou que entendia que o ouro adquirido por Maria de Nazaré de Castro Barros era lícito, uma vez que a DILLON S. A. DTVM era fiscalizada pelo Banco Central e pelo Departamento Nacional de Produção Mineral (DNPM), além de possuir auditorias interna e externa, que
+
+verificava a regularidade das transações (ID 1871772683, ID 1871772685, ID 1871772689 e ID 1871772691).
+
+Não obstante as alegações do acusado e da testemunha arrolada pela defesa, a detida análise dos autos demonstra satisfatoriamente a ilicitude do ouro adquirido pelo acusado em proveito da DILLON S. A. DTVM, por meio dos prepostos Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros.
+
+De início, registre-se que restou incontroverso nos autos que Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros exerciam atividade de Posto de Compra de Ouro (PCO) da DILLON S. A. DTVM em Roraima, pessoa jurídica comandada pelo acusado LUIS CLAUDIO LINS FABBRIANI e verdadeira compradora do ouro adquirido por seus prepostos.
+
+Embora o acusado tenha alegado que Maria de Nazaré de Castro Barros já não prestava serviços à DILLON S. A. DTVM desde 2011, os autos demonstraram que a equipe policial apreendeu na residência dela um talão de cheques da DILLON S. A. DTVM, em branco e assinados pelo dirigente responsável (ID 1400042764, p. 1-2),em 13/07/2012, quando da deflagração da "Operação "Xawara", o que demonstra, inequivocamente, que a preposta ainda encontrava-se em pleno exercício da atividade de PCO da referida pessoa jurídica naquela data.
+
+Ademais, vale registrar o teor dos áudios de índices 1333669 e 1507237, obtidos por meio de interceptação telefônica autorizada judicialmente, em 14/03/2012 e 22/05/2012, respectivamente, os quais demonstram que Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros atuavam em nome terceiro, a este subordinados, aparentemente sediado no Estado do Rio de Janeiro/RJ, justamente o local em que está sediada a pessoa jurídica DILLON S. A. DTVM (ID 1400060763, p. 91 e 133):
+
+"Índice: Áudio: 1333669.WAV
+
+Operação: XAUARA
+
+Nome do Alvo: NAZARE
+
+Fone do Alvo: 9591229702
+
+Data: 14/03/12
+
+Horário: 10:29:33
+
+Observações: @@@ NAZARE X HOMEM NÃO IDENTIFICADO Transcrição:
+
+(...)
+
+NAZARÉ - (...) Eu tô enrolada aqui bicho porque não arrombaram aqui o meu escritório? HNI - Arrombaram?
+
+NAZARÉ - Arrombaram sábado pra domingo e arrombaram de ontem hoje.
+
+HNI - De novo, duas vezes?
+
+NAZARÉ - Duas vezes em três dias, mas não levaram porque tudo fica na seguradora né, aí, mas é chateação né, teve porta quebrada, um monte de coisa aqui, aí a gente se chateia. HNI- Ah é?
+
+NAZARÉ - Aí eu tô ajeitando aqui, colocando segurança né, que agora depois de arrombar é que eu vou cuidar da segurança da empresa.
+
+HNI - É mesmo né?
+
+NAZARÉ - Eu tô muito chateada, muito chateada, tamo sempre avisando sabe pro patrão, patrão vamo colocar (ininteligível), vamo colcar segurança, vamo colocar alarme, o cara nada pô.
+
+HNI - Mas levaram alguma coisa?
+
+NAZARÉ - Não, levaram uma televisão que eu deixei aqui, uma televisãozinha minha que tinha aqui, só, mas não fica nada, porque eu não deixo nada, eu deixo tudo na Transvig, aí não tem como levarem nada, graças a Deus NÉ? (...)
+
+Índice: Ouvir 1507237
+
+Operação: XAUARA
+
+Nome do Alvo: JOEL MOTA
+
+Fone do Alvo: 9591285866
+
+Localização do Alvo:
+
+Fone de Contato:
+
+Localização do Contato:
+
+Data: 22/05/2012
+
+Horário: 11:55: 12
+
+Observações: @ @ @ JOEL MOTA X NENEM
+
+Transcrição : JOEL - Alô!
+
+NENEM - Ei Joel.
+
+JOEL - Pois não.
+
+NENEM - É o Joel?
+
+JOEL - Positivo.
+
+NENEM - E aí Joel é o Nenem!
+
+JOEL - Fale meu amigo como é que tá?
+
+I NENEM - Tá bom.
+
+JOEL - Que que eu posso ajudar meu amigo?
+
+NENEM - E aí tu fez lá o negócio ontem lá?
+
+JOEL - Foi feito, foi feito o depósito.
+
+NENEM - Ah tá bom, então tá bom.
+
+JOEL - Tá, eu acho que vai cair hoje só, porque eu fiz pelo Rio tá?
+
+NENEM - Pelo Rio, Rio o quê, Rio de Janeiro?
+
+JOEL - Positivo.
+
+i, NENEM - Ah e é, ainda tem esse negócio pelo Rio de Janeiro ainda?
+
+JOEL - Ah agora nós tamo fazendo assim pra poder não dar problema lá para o nosso amigo lá.
+
+NENEM - Ah tá bom, vai fazer os três né?
+
+JOEL- Oi?
+
+NENEM - Vai fazer os três, os três né?
+
+JOEL - Os três, Positivo, os três.
+
+NENEM - Ah tá bom.
+
+JOEL - Só tá os dezesseis.
+
+NENEM - Tá bom, tá bom, tá bom.
+
+JOEL - Menos treze cento e treze, vai ficar dois oitocentos e trinta se eu não me engano de débito.
+
+NENEM • Dois oitocentos e trinta, dois oitocentos e trinta né?
+
+JOEL - Isso, positivo.
+
+NENEM - Tá bom, tá bom, tá bom, tá bom, falô, falô."
+
+Além disso, o Laudo Técnico nº 1079/2021-SPPEA/MPF, ao analisar os dados
+
+obtidos por meio do afastamento do sigilo bancário da conta corrente 60900-5, agência 522, Banco Bradesco, de titularidade da DILLON S. A. DTVM e destinada exclusivamente ao envio de recursos financeiros ao PCO de Boa Vista/RR, demonstrou que, no período de 05/01/2005 a 14/10/2011, a referida conta recebeu créditos bancários efetivos no montante de R$ 24.977.385,00 (vinte e quatro milhões, novecentos e setenta e sete mil e trezentos e oitenta e cinco reais), dentre os quais R$ 15.592.956,40 (quinze milhões, quinhentos e noventa e dois mil, novecentos e cinquenta e seis reais e quarenta centavos) foram sacados pessoalmente por Maria de Nazaré de Castro Barros, e R$ 593.139,02 (quinhentos e noventa e três mil, cento e trinta e nove reais e dois centavos) foram sacados pessoalmente por Joel Emanoel Mota Malheiros (ID 1400060750, p. 173-181).
+
+O mencionado laudo consignou, inclusive, que Maria de Nazaré de Castro Barros chegou a sacar, em espécie, o montante de R$ 610.000,00 (seiscentos e dez mil reais) da conta corrente da DILLON S. A. DTVM, apenas no período de 26/09/2011 a 06/10/2011.
+
+A vultosa movimentação de dinheiro, como visto acima, afasta a declaração prestada pelo acusado, em seu interrogatório judicial, de que as aquisições de ouro em Roraima, realizadas por Maria de Nazaré de Castro Barros em proveito da DILLON S. A. DTVM, tinham valores irrisórios.
+
+Como amplamente mencionado alhures, as Distribuidoras de Títulos e Valores Mobiliários (DTVM), quando do exercício da atividade de compra de ouro, à época dos fatos já possuíam o dever de cadastrar os dados de identificação do vendedor, bem como de emitir notas fiscais contendo a origem do ouro adquirido e manter registro das transações realizadas, além do dever de especial atenção quanto à verificação da licitude das operações, para fins de fiscalização pelo órgão gestor de recursos minerais e pela Receita Federal do Brasil, obrigação estendida aos respectivos PCOs, considerando sua condição de longa manus da DTVM compradora.
+
+Apesar disso, e ao contrário do que alegado pelo acusado, a própria Maria de Nazaré de Castro Barros declarou, em sede judicial, que a DILLON S. A. DTVM não exigia qualquer documento que comprovasse a licitude do ouro adquirido, em manifesta violação às obrigações impostas pela legislação pertinente.
+
+Registre-se que, por ocasião da deflagração da "Operação Xawara", não foram encontrados com Maria de Nazaré de Castro Barros quaisquer documentos relativos ao cadastro dos vendedores de ouro, tampouco as respectivas notas fiscais de aquisição.
+
+Registre-se que a ressalva contida no art. 40, § 2º, da Lei nº 12.844/2013, transcrita alhures, sequer pode ser invocada neste caso. Embora Maria de Nazaré de Castro Barros tenha declarado que mantinha cadastro de identificação dos vendedores de ouro, nada foi encontrado pela equipe policial quando da deflagração da "Operação Xawara", tampouco foram juntadas aos autos quaisquer provas nesse sentido.
+
+Mostra-se inverossímil a alegação do acusado de que promoveu o descarte de todos os documentos que comprovavam a licitude das transações realizadas por Maria de Nazaré de Castro Barros, em razão do mero decurso do prazo de guarda exigido pela legislação, mormente quando o acusado tinha ciência inequívoca, desde a deflagração da "Operação Xawara", em 13/07/2012, da existência de investigação policial acerca da possível prática de
+
+crimes pelas pessoas físicas que atuavam em seu nome na compra de ouro em Roraima. Aliás, o problema da grande quantidade de documentos físicos, citado pelo acusado como motivo para o descarte, poderia ser facilmente resolvido mediante simples digitalização, de modo que não subsiste a alegação de cerceamento de defesa em razão de fato a que o próprio acusado deu causa.
+
+A postura do acusado LUIS CLAUDIO LINS FABBRIANI, consistente na omissão deliberada em aferir a licitude do ouro adquirido pelo seu PCO, é justificada pela inexistência de permissões de lavra garimpeira no Estado de Roraima, o que, obviamente, inviabilizava por completo a emissão de notas fiscais válidas de aquisição de ouro pela DILLON S. A. DTVM. Além disso, a precariedade da fiscalização por parte do DNPM, órgão gestor dos recursos minerais da União à época dos fatos, abria flanco para a "lavagem" do ouro de origem ilegal e o seu ingresso no mercado financeiro.
+
+Ora, na condição de dirigente de sociedade distribuidora de títulos e valores mobiliários há quase trinta anos, como afirmou em seu interrogatório judicial, o acusado tinha, ou deveria ter, ciência inequívoca da inexistência de garimpos lícitos em Roraima (além da pública e notória existência de inúmeros garimpos ilegais em terras indígenas), local onde, voluntariamente, instalou Posto de Compra de Ouro, bem como movimentou expressivos valores em espécie.
+
+A declaração do acusado de que "acreditava" que o ouro adquirido pelos seus prepostos em Roraima era lícito porque a DILLON S. A. DTVM era fiscalizada pelo Banco Central e pelo DNPM beira a ingenuidade, o que não condiz com a experiência no mercado que o acusado alega possuir.
+
+Com efeito, a remessa de recursos financeiros a Maria de Nazaré de Castro Barros exclusivamente por meio de saques em espécie pessoalmente realizados pela preposta, diretamente da conta da DILLON S. A. DTVM, para pagamento em espécie aos vendedores, revela manifesta tentativa do acusado de ocultar o verdadeiro comprador do ouro sabidamente ilícito adquirido em Roraima.
+
+Por outro lado, entendo que não restar demonstrada a autoria do delito previsto no art. 2º, caput, da Lei nº 8.176/1991, em relação ao acusado. Os elementos constantes dos autos não lograram comprovar, de forma cabal, que LUIS CLAUDIO LINS FABBRIANI tinha ciência de que seus prepostos utilizavam os recursos da DILLON S. A. DTVM para fomentar a atividade de garimpo ilegal, "emprestando" dinheiro aos garimpeiros para o pagamento de despesas como combustível e alimentação, considerando a aparente liberdade com que Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros geriam os recursos disponibilizados.
+
+Além disso, depreende-se do conteúdo obtido por meio da interceptação telefônica autorizada judicialmente que os "empréstimos" e "adiantamentos" eram decididos exclusivamente pelos referidos prepostos, não havendo qualquer indício de que o acusado tenha participado ou autorizado tais movimentações (ID 1400060763, p. 51-53, 55-57, 59, 111). Veja-se:
+
+"Índice: 1291857.wav
+
+Operação: XAUARA
+
+Nome do Alvo: VALDIR (JAPONES)
+
+Fone do Alvo: 9591122571
+
+Fone de Contato: 9581126250
+
+Data: 16/02/2012
+
+Horário: 16:07:37Observações: VALDIR X HNI
+
+Transcrição:
+
+VALDIR: Hein o, o dinheiro da Nazaré o, filho do Serra, o irmão do Serra tinha pego, ele tava com ele aqui, entendeu. Ai eu, ai eu peguei o dinheiro, ai o Negão queria, tinha que passar oito mil pro Negão, fiz foi passar o dinheiro pro Negão. O Negão da gasolina.
+
+HNI: Então ficou sete pra Nazaré né?
+
+VALDIR: Ficou sete então. Né?
+
+HNI: Tá bom. Não foi cancelado o teu dinheiro, eu tinha dado saída pra ela, mas tá bom então. VALDIR: Não então já não, é coisa, porque ai o Negão precisava de um dinheiro, eu peguei, falei Negão eu vou passar logo essa porra aqui, em vez de tu ir lá.
+
+HNI: Tá bom então. Falou tchau.
+
+Índice: 1251263.WAV
+
+Operação: XAUARA
+
+Nome do Alvo: DAO
+
+Fone do Alvo: 9591322512
+
+Fone de Contato: 9591268110
+
+Data: 08/02/2012
+
+Horário: 16:55:21
+
+Observações: @@@DAOX MINEIRO X BOY
+
+Transcrição:
+
+DAO: Pera aí só um pouquinho ...fala MINEIRO.
+
+MINEIRO: Se tá aonde?
+
+DAO: Na NAZARÉ.
+
+MINEIRO: Oi?
+
+DAO: NAZARÉ.
+
+MINEIRO: O BOY tá aí?
+
+DAO: Tá.
+
+MINEIRO: Pede pra ele passar um presente pra ti aí!
+
+DAO: Que?
+
+MINEIRO: Passa um presente pra mim. Passa pro BOV aí.
+
+BOV: Oi MINEIRO!
+
+MINEIRO: Passa pro DÃO o 300 aí.
+
+BOY: Não o DIDI disse que vai mandar ... vai mandar liberar esse dinheiro só quando for o frete dele agora, que esse dinheiro que ele mandou é só para pagar a NAZARÉ. Acabei de falar com ele. (...)
+
+Índice: 1382276
+
+Operação: XAUARA
+
+Nome do Alvo: JOEL MOTA
+
+Data: 3/27/2012
+
+Horário: 16:48:55
+
+Observações: @ @ @ JOEL MOTA X DAO
+
+Áudio: 1382276.WAV
+
+Transcrição :
+
+JOEL - Fale meu amigo!
+
+DÃO - Tá aí no escritório?
+
+JOEL - Não eu tô levando meu filho pro médico agora pra doutora, nesse minuto. DÃO - Tem ninguém lá não?
+
+JOEL - Dona Naza ia pro cartório, (ininteligível) o que era?
+
+DÃO - Me dê uns 1300 aí pra mim comprar um negócio dum óleo aí amanhã quando for, voltar pagar.
+
+JOEL - Porra, tu tem como pegar ...mas quando tu me paga isso, çê pega aqui do meu mesmo eu tenho aqui em casa.
+
+DÃO - Tem?
+
+JOEL - É!
+
+DÃO - Amanha quando for o frete amanha e voltar.
+
+JOEL - Beleza.
+
+DÃO - E agora?
+
+JOEL - Tu tá onde?
+
+DÃO - O neguinho tá chegando aí na casa Paraíba Ó, eu tô aqui no Maranhão, na chácara do Maranhão, longe, entregar pro Neguinho.
+
+JOEL - Tá bem, Driele, quantos minutos ainda? Daqui a cinco minutos eu saio daqui de casa. DÃO - Eu vô dizer pra ele te aguaradar lá na Paraíba, que ele tá pegando um negócio lá na Kombi.
+
+JOEL - Tá beleza então.
+
+DÃO - Valeu, tchau.
+
+JOEL - Valeu, tchau, tchau.
+
+Índice: 1259848.WAV
+
+Operação: XAUARA
+
+Nome do Alvo: DAO
+
+Fone do Alvo: 9591322512
+
+Fone de Contato: 9591464606
+
+Data: 10/02/2012
+
+Horário: 12:59:12
+
+Observações: @@@DAO X BOY
+
+Transcrição:
+
+DAO: BOY?
+
+BOY: Oi?
+
+DAO: DÃO.
+
+BOY: Oi DÃO.
+
+DAO: O DIDI falou alguma coisa do frete que foi hoje pra me passar?
+
+BOY: Ham?
+
+DAO: DIDI te falou alguma coisa de R$2.500,00 pra passar pra mim?
+
+BOY: Rapaz...amigo nem dinheiro lá na NAZARÉ não tem! Eu liguei pro DA... pro JOEL hoje de manhã ele tem que me passar R$1.300,00 pra eu terminar de comprar as coisas do DIDI... DAO: Eu to aqui na frente dele, ele tá com uma carga de dinheiro, um bolo, um armário cheinho!
+
+BOY: É mermo é?
+
+DAO: É!
+
+BOY: Me espera que eu to chegando, to bem aqui do lado.
+
+DAO: Você tá aonde?
+
+BOY: To bem aqui do lado.
+
+DAO: Então vem aqui.
+
+BOY: Bom."
+
+Quanto à imputação do crime de receptação qualificada (art. 180, § 1º, CP), verifica-se que, segundo as declarações prestadas em sede judicial por Maria de Nazaré de Castro Barros e Joel Emanuel Mota Malheiros, o acusado LUIS CLAUDIO LINS FABBRIANI era o verdadeiro comprador do ouro ilegal adquirido por seus prepostos em proveito da DILLON S. A. DTVM. Ou seja, embora o acusado tenha remetido recursos financeiros aos prepostos por meio da referida pessoa jurídica, sua real intenção era a aquisição do metal, independentemente da forma que se daria a entrega.
+
+Tal conduta, a meu ver, se amolda ao tipo penal do art. 2º, § 1º, da Lei nº 8.176/1991, na modalidade "adquirir", que, segundo a jurisprudência, prevalece sobre o crime de receptação qualificada previsto no Código Penal, em razão do princípio da especialidade. Nesse sentido:
+
+PENAL E PROCESSUAL PENAL. COMERCIALIZAÇÃO ILEGAL DE DIAMANTES.
+
+RECEPTAÇÃO QUALIFICADA. DESCLASSIFICAÇÃO PARA O CRIME DE USURPAÇÃO.
+
+PROVIMENTO DA APELAÇÃO DO MPF. (...) 3. A conduta realizada, portanto, amolda-se à hipótese de receptação de bem resultante de exploração “de matéria prima pertencente à União, sem autorização legal”, conforme a Lei 8.176/1991, art. 2º, § 1º. Ademais, lei específica que trata de matéria semelhante à prevista no Código Penal deve ser observada em razão do princípio da especialidade. Desclassificação da conduta do acusado de receptação qualificada para usurpação. Precedentes. (...) 6. Provimento da apelação. (ACR 0002391- 32.2007.4.01.4101, DESEMBARGADOR FEDERAL OLINDO MENEZES, TRF1 - QUARTA
+
+TURMA, PJe 13/04/2023 PAG.)
+
+PENAL. PROCESSO PENAL. TOPÁZIO. BEM DA UNIÃO. DENÚNCIA.
+
+RECEPTAÇÃO. SENTENÇA. DESCLASSIFICAÇÃO. EMENDATIO LIBELLI. USURPAÇÃO DO
+
+PATRIMÔNIO DA UNIÃO. PRINCÍPIO DA INSIGNIFICÂNCIA. OFENSIVIDADE DA CONDUTA. NÃO APLICAÇÃO. GARIMPO ILEGAL. ORIGEM DAS PEDRAS. CIRCUNSTÂNCIA DO CRIME
+
+DESFAVORÁVEL. PENAS DE MULTA E PECUNIÁRIA. EXCLUSÃO. IMPOSSIBILIDADE. 1. Se a denúncia descreve conduta que em tese se amolda à receptação qualificada e a sentença dá nova classificação ao crime, com fundamento nos fatos narrados na acusatória, decidindo a partir dos elementos de provas obtidas na instrução que referendaram a desclassificação, correta a emendatio libelli procedida em primeiro grau de jurisdição, do art. 180, §§ 1º e 2º cs/c o § 6, do Código Penal, para o art. 2º, § 1º, da Lei 8.176/91. (...) 5. Apelações do Ministério Público Federal e do réu parcialmente providas. (ACR 0000686- 62.2008.4.01.4101, JUIZ FEDERAL MARLLON SOUSA, TRF1 - TERCEIRA TURMA, e-DJF1 21/02/2020 PAG.)
+
+PENAL E PROCESSUAL PENAL. ASSOCIAÇÃO CRIMINOSA. ART. 288,
+
+PARÁGRAFO ÚNICO, DO CP. EXTRAÇÃO DE RECURSO MINERAL SEM AUTORIZAÇÃO.
+
+CRIME CONTRA O MEIO AMBIENTE. ART. 55 DA LEI 9.605/1998. CRIME CONTRA O
+
+PATRIMÔNIO DA UNIÃO. ART. 2º DA LEI 8.176/1991. RECEPTAÇÃO QUALIFICADA. ART. 180, §6º, DO CP. DESCLASSIFICAÇÃO PARA O DELITO DE USURPAÇÃO DE BEM DA UNIÃO. PRINCÍPIO DA ESPECIALIDADE. DANO EM ÁREA DE PRESERVAÇÃO
+
+PERMANENTE. ART. 38 DA LEI Nº 9.605/98. LAVAGEM DE DINHEIRO. ART. 1º DA LEI Nº 9.613/98. PORTE ILEGAL DE ARMAS. ART. 10, CAPUT, DA LEI Nº 9.437/97. PRESCRIÇÃO RECONHECIDA PARA OS CRIMES COM PENAS INFERIORES OU IGUAIS A DOIS ANOS.
+
+MATERIALIDADE E AUTORIA COMPROVADAS. DOSIMETRIA PARCIALMENTE ALTERADA.
+
+MANUTENÇÃO DA PENA DE PERDIMENTO EM FAVOR DA UNIÃO DAS PEDRAS
+
+APREENDIDAS. (...) 2. Desclassificação do delito de receptação qualificada para o delito de usurpação de bem da União, na modalidade comercializar, em face da incidência do princípio da especialidade e nos termos do que dispõe o art. 2º, §1º, da Lei nº 8.176/91. (...) 7. Apelação do MPF a que se nega provimento. 8. Apelações dos réus parcialmente providas. (ACR 0004165-76.2002.4.01.4100, DESEMBARGADOR FEDERAL NEY BELLO, TRF1 -
+
+TERCEIRA TURMA, e-DJF1 20/02/2015 PAG 1146.)
+
+PENAL E PROCESSUAL PENAL. CRIME DE USURPAÇÃO DE BEM DA UNIÃO.
+
+DENÚNCIA PELO CRIME DE RECEPTAÇÃO QUALIFICADA. EMENDATIO LIBELLI.
+
+PRINCÍPIO DA ESPECIALIDADE. POSSE E TRANSPORTE DE EXPRESSIVA QUANTIDADE
+
+DE DIAMANTES. INEXISTÊNCIA DE PROVA, QUANTO À COMERCIALIZAÇÃO DA
+
+MERCADORIA. EXTRAÇÃO DE RECURSO MINERAL SEM AUTORIZAÇÃO. CONFLITO
+
+APARENTE DE NORMAS. CRIME CONTRA A ORDEM ECONÔMICA E CRIME AMBIENTAL.
+
+BENS JURÍDICOS DISTINTOS. CORRUPÇÃO ATIVA. CONTRABANDO. AUTORIA E
+
+MATERIALIDADE DELITIVAS COMPROVADAS. DOSIMETRIA AJUSTADA. PENA DE MULTA.
+
+PROPORCIONALIDADE À PRIVATIVA DE LIBERDADE. PERDA DA FUNÇÃO PÚBLICA. (...) 3. A simples posse do produto (ter consigo), na medida em que desprovida de comprovação de sua origem lícita (com extração ou produção devidamente autorizada pelo Poder Público), mostra-se bastante à configuração do delito de usurpação, conforme disposto no art. 2º, § 1º, da Lei 8.176/91, sendo irrelevante, para efeito de consumação do delito, o fim específico de comercialização do produto, não exigido no tipo penal. 4. Inocorrência do delito de receptação qualificada, que deve ceder espaço, em face do princípio da especialidade, ao delito de usurpação do patrimônio da União, nas modalidades "ter consigo" e "transportar", nos termos do art. 2º, § 1º, da Lei 8.176/91. (...) 10. Apelação do Ministério Público Federal desprovida. Apelação do réu parcialmente provida. (ACR 0003063-48.2004.4.01.4100, DESEMBARGADOR FEDERAL OLINDO MENEZES, TRF1 - QUARTA TURMA, e-DJF1 22/09/2014 PAG 209.)
+
+Destarte, impõe-se a absolvição do acusado quanto a este delito, porquanto tem-se, no caso, um aparente conflito de normas penais, resolvível pela observância do princípio da especialidade, aplicável entre os tipos penais do art. 180, §1º, CP, e do art. 2º, § 1º, da Lei nº 8.176/1991.
+
+O crime previsto no art. 2º, § 1º, da Lei nº 8.176/1991 trata de coisa alheia específica (produto ou matéria-prima pertencente à União), e tem como objeto jurídico o patrimônio da União. Assim sendo, a imputação concomitante dos dois delitos em comento ao acusado é incorrer em bis in idem e penalizá-lo duplamente pela prática do mesmo fato.
+
+Assim sendo, presentes os pressupostos objetivos e subjetivos do crime previsto no art. 2º, § 1º, da Lei nº 8.176/1991, e não havendo a incidência de qualquer causa excludente de ilicitude ou de culpabilidade, a procedência parcial da presente demanda é medida que se impõe.
+
+3) DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a presente ação penal para:
+
+3.1) ABSOLVER o acusado LUIS CLAUDIO LINS FABBRIANI das imputações dos crimes do art. 2º, caput, da Lei nº 8.176/1991 e do art. 180, § 1º, do Código Penal;
+
+3.2) CONDENAR o acusado LUIS CLAUDIO LINS FABBRIANI pela prática do crime previsto no art. 2º, § 1º, da Lei nº 8.176/1991.
+
+4) DOSIMETRIA
+
+Passo à dosimetria da pena, na forma dos arts. 68 (pena privativa de liberdade - critério trifásico) e 49 do Código Penal (pena de multa - critério bifásico).
+
+4.1) PENA PRIVATIVA DE LIBERDADE (art. 59, I e II, CP)
+
+PRIMEIRA FASE
+
+A culpabilidade, segundo entendimento doutrinário predominante, nada tem a ver com o terceiro substrato do conceito analítico de crime, mas representa, isso sim, o maior ou menor grau de reprovabilidade da conduta do agente (NUCCI, Guilherme de Souza. Individualização da pena. 4.ed. São Paulo: RT, 2011. p. 154).
+
+Segundo a jurisprudência do Superior Tribunal de Justiça, "culpabilidade como elemento da fixação da pena-base compreende o grau da censura, subjetivamente considerado, da conduta do réu que praticou um fato típico, ilícito e que é culpável" (AgRg no AREsp 1363426/PR, 5ª Turma, Rel. Min. Felix Fischer, julgado em 15/12/2020).
+
+Noutras palavras, a culpabilidade como medida de pena nada mais é do que o maior ou o menor grau de reprovabilidade da conduta, justificada por meio de elementos concretos que, de fato, demonstrem merecer a conduta do recorrente maior reprovação (HC 452.738/PI, 5ª Turma, Rel. Min. Ribeiro Dantas, julgado em 04/08/2020; AgRg no HC 612.171/SP, 6ª Turma, Rel. Min. Antonio Saldanha Palheiro, julgado em 20/10/2020).
+
+Aplicando essas premissas ao caso dos autos, entendo que a culpabilidade deve ser sopesada de forma negativa. A formação acadêmica do acusado, bem como a alegada experiência no mercado financeiro justificam a maior reprovabilidade da sua conduta, mormente diante do especial dever de cuidado imposto aos gestores de pessoas jurídicas legalmente autorizadas à compra e venda de ouro (instrumento de política cambial ou ativo financeiro), os quais devem pautar sua conduta em respeito ao ordenamento jurídico e à higidez do mercado financeiro.
+
+Quanto aos maus antecedentes, não constam dos autos registros de condenações criminais transitadas em julgado em desfavor do acusado, sendo certo que, a teor da compreensão sumulada do Superior Tribunal de Justiça, "[É] vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base" (SÚMULA 444/STJ).
+
+No tocante à conduta social do acusado, considerada como o seu comportamento
+
+no âmbito, familiar, profissional ou social, não se apurou qualquer aspecto digno de nota, e, não havendo elementos concretos que permitam avaliá-la, deve ser tida como favorável (TRF/1ª Região, ACR 0002162-68.2007.4.01.3100/AP, 3ª Turma, Rel. Juiz Fed. Conv. Marcelo Rebello Pinheiro, e-DJF1 de 16/12/2016).
+
+Da mesma forma, quanto à personalidade, carecem os autos de informações acerca da personalidade do agente, razão pela qual deixo de valorá-la.
+
+Os motivos da ação delituosa, assim considerados aqueles que extravasam a reprovabilidade imanente nas penas já cominadas, não se destacam negativamente.
+
+Quanto às circunstâncias do delito, "são os elementos acidentais não participantes da estrutura do tipo, embora envolvendo o delito" (NUCCI, Guilherme de Souza. Código penal comentado. 21.ed. Rio de Janeiro: Forense, 2021. p. 400), isto é, "os fatores de tempo, lugar, modo de execução, excluindo-se aqueles previstos como circunstâncias legais" (PRADO, Luiz Régis. Comentários ao código penal. 11.ed. São Paulo: RT, 2017. p. 254).
+
+No presente caso, tais fatores também devem ser valorados negativamente, tendo em vista que o acusado utilizou pessoa jurídica legalmente autorizada para compra de ouro para a prática do crime, aproveitando-se da permissão legal para dar aparência de licitude a grandes quantidades de ouro sabidamente oriundo de garimpo ilegal em terras indígenas, injetando expressivo volume de recursos financeiros no mercado clandestino do metal em Roraima.
+
+As consequências do crime, assim entendidas como "o mal causado pelo crime, que transcende ao resultado típico" (NUCCI, Guilherme de Souza. Código penal comentado. 21.ed. Rio de Janeiro: Forense, 2021. p. 401), também devem ser valoradas negativamente, considerando o expressivo volume de recursos financeiros injetados no mercado clandestino de ouro ilícito em Roraima, fomentando, ainda que indiretamente, o garimpo ilegal em terras indígenas, locais em que se verifica grave crise humanitária de saúde, a desamparar o povo vulnerável daquelas localidades. De fato, a lavra de recursos minerais em terras indígenas, para além de esbarrar em vedação constitucional (art. 176, §1º, da CF/88), degrada sobremaneira os recursos naturais e maltrata a população indígena, que já se encontra altamente fragilizada pela ausência de tutela do Estado.
+
+Por fim, em se tratando de crime vago, cuja subjetividade passiva é indeterminada, afigura-se irrelevante a análise do comportamento da vítima, de modo que esta circunstância judicial se afigura neutra.
+
+Considerando, assim, a existência de três circunstâncias judiciais negativas, FIXO a pena-base em 1 (um) ano e 6 (seis) meses de detenção.
+
+SEGUNDA FASE
+
+Á falta de causas agravantes, FIXO pena intermediária em 1 (um) ano e 6 (seis) meses de detenção.
+
+TERCEIRA FASE
+
+Á míngua de causa especial de aumento ou de diminuição de pena, CONVERTO a pena intermediária em pena definitiva, no patamar de 1 (um) ano e 6 (seis) meses de detenção.
+
+4.2) PENA DE MULTA
+
+Na primeira fase, considerando a proporcionalidade com a pena definitiva, bem assim as moduladoras do artigo 59 do Código Penal, FIXO-A a pena de multa em 15 (quinze) dias-multa.
+
+Na segunda fase, tendo em vista as informações acerca da profissão exercida pelo sentenciado, FIXO o valor do dia-multa em 5 (cinco) salários-mínimos, considerado o vigente em 2012.
+
+Esse montante deve ser atualizado monetariamente quando da sua execução (art. 49, § 2º, do Código Penal).
+
+4.3) REGIME INICIAL DE CUMPRIMENTO DA PENA PRIVATIVA DE LIBERDADE
+
+(art. 59, III, CP)
+
+Considerada a fixação de 1 (um) ano e 6 (seis) meses de de pena privativa de liberdade, em observância ao art. 33, § 2º, "c", do Código Penal, IXO, desde o início, o regime aberto.
+
+4.4) SUBSTITUIÇÃO DA PENA PRIVATIVA DE LIBERDADE POR PENA
+
+RESTRITIVA DE DIREITO (art. 59, IV, CP)
+
+Preenchidos os requisitos objetivos e subjetivos (art. 44, I, II e III, CP), não ultrapassado o patamar de quatro anos, o art. 44, § 2º, do Código Penal, AUTORIZO a substituição da pena privativa de liberdade por duas penas restritiva de direito, a saber:
+
+(a) PRESTAÇÃO PECUNIÁRIA no valor equivalente a 50 (cinquenta) salários-mínimos, no valor vigente na data desta sentença (art. 45, § 1º, CP), a ser depositado na conta-corrente da Caixa Econômica Federal vinculada a este Juízo;
+
+(b) PRESTAÇÃO DE SERVIÇOS À COMUNIDADE; a qual deverá ser cumprida à razão de 1 (uma) hora de tarefa por dia de condenação (art. 46, § 3º, CP), pelo total da pena aplicada, devendo a entidade beneficiária ser estabelecida oportunamente em sede executiva.
+
+O réu deverá ser advertido de que o descumprimento injustificado das penas restritivas de direito ora impostas ensejará a conversão desta em pena privativa de liberdade (art. 44, § 4º, CP).
+
+4.5) SUSPENSÃO CONDICIONAL DA PENA (art. 77, CP)
+
+Considerando a conversão da pena privativa de liberdade em restritiva de direitos, inaplicável a suspensão condicional da pena (art. 77, III, CP).
+
+5) PROVIDÊNCIAS FINAIS
+
+Em atenção a precedentes do Superior Tribunal de Justiça (AgRg nos EDcl no AREsp 1296627/PR, 5ª Turma, Rel. Min. Joel Ilan Paciornik, julgado em 13/12/2018; REsp
+
+1707850/ES, 6ª Turma, Rel. Min. Nefi Cordeiro, julgado em 13/03/2018) e do Egrégio Tribunal Regional Federal desta 1ª Região (ACR 0017973-34.2009.4.01.3800, 3ª Turma, Rel. Des. Fed. Monica Sifuentes, e-DJF1 de 13/12/2019; ACR 0012374-77.2015.4.01.4100, 4ª Turma, Rel. Des. Fed. Néviton Guedes, e-DJF1 de 21/02/2020), DEIXO de fixar o valor mínimo para reparação dos danos causados pelas infrações (art. 387, IV, CPP), tendo em vista a ausência de pedido do Ministério Público Federal nesse sentido, a ausência de elementos para adequada apreciação e ainda ausência de contraditório.
+
+Ausentes os requisitos para a decretação de prisão preventiva, tendo o acusado respondido solto aos termos da presente ação penal, DEFIRO ao réu o direito de apelar em liberdade (art. 387, § 1º, CPP).
+
+Condeno o réu ao pagamento das custas processuais, em conformidade ao disposto no art. 804 do Código de Processo Penal.
+
+Havendo interposição tempestiva de recurso, intime-se a parte contrária para apresentação das contrarrazões. Após, proceda-se à remessa dos autos ao E. Tribunal Regional Federal da 1ª região, com as homenagens de estilo.
+
+Mantida esta decisão, após o trânsito em julgado, determino a realização das seguintes providências:
+
+5.1) Adicione a Secretaria a condição de culpado nas informações criminais do condenado, lançando o nome do sentenciado no rol de culpados;
+
+5.2) Inclua-se o nome do condenado no Cadastro Nacional de Condenados por ato de Improbidade Administrativa e por ato que implique Inelegibilidade - CNCIAI (art. 1º, I, “e”, LC 64/1990 c/c art. 1º, II, “a”, PROVIMENTO CNJ 29/2013);
+
+5.3) INFORME-SE esta condenação através da ferramenta eletrônica "SISCONTA ELEITORAL”, destinada aos registros de ocorrências de inelegibilidade ocasionadas por decisões proferidas no âmbito da Justiça Federal da 1ª Região (CIRCULAR PRESI 10340868);
+
+5.4) COMUNIQUE-SE o conteúdo desta sentença condenatória ao egrégio Tribunal Regional Eleitoral de Roraima, pelo sistema eletrônico disponibilizado para tanto, para os fins do disposto no art. 15, III, da Constituição Federal;
+
+5.5) Registre-se no SINIC/SR/DPF;
+
+5.6) Cumpridas todas as diligências suprarreferidas, retornem os autos conclusos para deliberação sobre a inclusão do feito no Sistema Eletrônico de Execução unificado (SEEU), permitindo-se posterior designação de audiência para início de cumprimento da pena.
+
+5.6) INTIMEM-SE, sucessivamente, o Ministério Público Federal, a defesa técnica e o acusado, pessoalmente.
+
+Sentença publicada e registrada eletronicamente, em atenção ao art. 387, VI, do CPP.
+
+CUMPRA-SE.
+
+Boa Vista/RR, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 23/04/2025

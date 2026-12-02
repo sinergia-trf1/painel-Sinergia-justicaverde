@@ -1,0 +1,104 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-550
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1007887-55.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 19/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Revelia; Obrigação propter rem; Ilegitimidade passiva
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Estado do Pará
+
+8ª Vara Federal de Juizado Especial Cível da SJPA
+
+PROCESSO: 1007887-55.2020.4.01.3200
+
+ASSUNTO:[Dano Ambiental]
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: KATIA KYLENE CANDIDO, SILVIO LEITE LUIZ, ELICRE RIBEIRO DA SILVA CANDIDO, MANOEL JUCA DE QUEIROZ, QUEREN MASCARENHAS ROCHA
+
+DECISÃO
+
+Trata-se de Ação Civil Pública Ambiental ajuizada pelo Ministério Público Federal e pelo IBAMA (ID 230030373) no âmbito do Projeto Amazônia Protege, visando à responsabilização civil de réus pela supressão irregular de 902,82 hectares de vegetação nativa no município de Lábrea/AM, identificada por imagens de satélite do sistema PRODES/INPE (ID 230030374) entre agosto de 2017 e julho de 2018.
+
+A ação baseia-se na responsabilidade objetiva e propter rem, com pedido de recuperação da área degradada proporcionalmente à extensão vinculada a cada réu, conforme sobreposição georreferenciada com bases públicas (CAR, SIGEF, SNCI e Terra Legal). Foram apontados como réus: Elicre Ribeiro da Silva Cândido, Katia Kylene Candido, Manoel Jucá de Queiroz, Queren Mascarenhas Rocha e Silvio Leite Luiz.
+
+Foi proferida decisão inicial (ID 234939468) que indeferiu o pedido de inversão liminar do ônus da prova e dispensou a audiência de conciliação. Determinou-se
+
+a citação dos réus.
+
+Elicre Ribeiro da Silva apresentou contestação (ID 922347672), sustentando sua ilegitimidade passiva por não ter relação com a área à época do desmatamento, alegando transferência da posse em 2015. Juntou manifestação (ID 1248072797) com parecer técnico do IBAMA (ID 1248072800) que reconhece a ausência de responsabilidade administrativa. Posteriormente, apresentou petição (ID 1547687384) com novo parecer técnico com ART (ID 1547687391), reforçando sua desvinculação do imóvel desde 2015.
+
+Queren Mascarenhas Rocha apresentou contestação (ID 1384752780), sustentando que abandonou a área em 2015 e que não houve desmatamento durante sua posse. Requereu prova pericial e improcedência da ação.
+
+O MPF apresentou réplica à contestação de Elicre e Queren (ID 1569880854), defendendo que as alegações dessas rés se confundem com o mérito, pois ambas apontam como responsável Silvio Leite Luiz, o qual ainda não havia apresentado defesa à época.
+
+Manoel Jucá de Queiroz apresentou contestação (ID 2153505044), alegando ilegitimidade passiva e inexistência de vínculo com a área apontada. O MPF apresentou réplica (ID 2162673399), sustentando a responsabilidade objetiva e propter rem, e reiterando pedido de inversão do ônus da prova.
+
+Quanto a Silvio Leite Luiz, foi certificado seu decurso de prazo para apresentação de contestação (certidão ID 2092183675 e 2159254638), razão pela qual foi decretada sua revelia nesta decisão.
+
+Por fim, quanto a Katia Kylene Cândido, o MPF e o IBAMA manifestaram-se pela exclusão da ré do polo passivo, tendo em vista que os mesmos fatos lhe atribuídos já são objeto de análise na ACP nº 1014559-11.2022.4.01.3200. A exclusão foi acolhida por decisão anterior (ID 2128406068).
+
+É o relatório. Decido.
+
+I – PRELIMINARES
+
+A ré Katia Kylene Cândido deve ser excluída do polo passivo da presente Ação Civil Pública, conforme expressamente requerido pelo Ministério Público Federal e pelo IBAMA (ID 2128406068), diante da constatação de que os mesmos fatos e pedidos relacionados à sua pessoa já são objeto de análise na ACP nº 1014559- 11.2022.4.01.3200, proposta posteriormente, e que contempla de forma mais abrangente a sua eventual responsabilidade ambiental.
+
+A manutenção da ré nesta ação implicaria duplicidade de demandas e risco de decisões conflitantes, afrontando os princípios da segurança jurídica, da eficiência processual e da unicidade do julgamento ambiental, notadamente diante da identidade fática e do pedido veiculado em ambas as ações coletivas.
+
+Dessa forma, com fundamento no art. 485, VI, do Código de Processo Civil, reconheço a ausência superveniente de interesse processual útil em relação à ré Katia Kylene Cândido, e julgo extinto o feito sem resolução de mérito quanto à sua pessoa.
+
+Quanto às rés ELICRE RIBEIRO DA SILVA e QUEREN MASCARENHAS ROCHA, ambas alegaram ilegitimidade passiva, sob o argumento de que não mais detinham a posse ou vínculo com a área desmatada à época dos fatos, imputando a responsabilidade exclusivamente ao corréu SILVIO LEITE LUIZ. Verifico que tais alegações se confundem com o mérito da causa, sobretudo diante da natureza da responsabilidade ambiental (objetiva e propter rem). Assim, a análise será feita oportunamente, após regularização processual e produção de provas.
+
+O réu SILVIO LEITE LUIZ foi devidamente citado e informou que possui advogado (certidão ID 2092183675), mas não apresentou contestação no prazo legal. Certificou-se o decurso de prazo (ID 2159254638), razão pela qual decreto sua revelia com fundamento no art. 344 do CPC.
+
+II – INVERSÃO DO ÔNUS DA PROVA
+
+Com fundamento no art. 373, §1º, do CPC, inverto o ônus da prova, considerando os princípios da precaução, in dubio pro natura e poluidor-pagador, bem como os arts. 6º, VIII, do CDC e 21 da Lei 7.347/85. Caberá aos réus remanescentes comprovar que não deram causa ao dano ambiental ou que não possuem responsabilidade sobre a área.
+
+III – DELIMITAÇÃO DAS QUESTÕES DE FATO E DE DIREITO
+
+1. Existência de supressão irregular de vegetação nativa no imóvel localizado em Lábrea/AM entre agosto/2017 e julho/2018;
+
+2. Sobreposição ou não da área desmatada com as parcelas atribuídas aos réus remanescentes;
+
+3. Existência ou não de autorização ambiental válida para a supressão da vegetação;
+
+4. Responsabilidade civil dos réus pelas áreas atribuídas;
+
+5. Forma de reparação do dano ambiental (recuperação in natura ou indenização substitutiva).
+
+IV – DILIGÊNCIAS E PROVIDÊNCIAS
+
+Determino:
+
+1. A exclusão de KATIA KYLENE CÂNDIDO do polo passivo da ação, com baixa e arquivamento em relação a ela (art. 485, VI, do CPC);
+
+2. O reconhecimento da revelia de SILVIO LEITE LUIZ (art. 344 do CPC);
+
+3. Intimem-se os réus ELICRE RIBEIRO DA SILVA, QUEREN MASCARENHAS ROCHA e MANOEL JUCÁ DE QUEIROZ para, no prazo de 15 dias, especificarem as provas que pretendem produzir;
+
+4. Após, abra-se vista ao Ministério Público Federal para manifestação.
+
+Transcorrido os prazos, tornem-me conclusos.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 19/04/2025

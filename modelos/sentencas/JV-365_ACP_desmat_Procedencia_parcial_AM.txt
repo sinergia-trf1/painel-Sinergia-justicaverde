@@ -1,0 +1,164 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-365
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1011054-12.2022.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Obrigação propter rem; Inversão do ônus da prova; Cadastro Ambiental Rural (CAR); Responsabilidade objetiva e risco integral; Nexo causal; Valor por hectare (Nota Técnica IBAMA); Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER)
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1011054-12.2022.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:GILMAR JACINTO DE SOUSA
+
+REPRESENTANTES POLO PASSIVO: ALYSSON PEREIRA DE LIMA - SP233080 e FRANCISCO BATISTA DE LIMA NETO - AM596
+
+SENTENÇA
+
+RELATÓRIO.
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal em face de Gilmar Jacinto de Souza, visando à reparação por danos ambientais decorrentes de desmatamento ilegal, além do pagamento de indenização por danos materiais e aplicação da inversão do ônus da prova.
+
+Alega a parte autora que o requerido é responsável pelo desmatamento de 55,8890 hectares de floresta nativa, ocorrido em área situada no PA Monte, sem autorização do órgão ambiental competente. Para sustentar sua pretensão, o MPF apresentou documentos emitidos pelo IBAMA, consistentes no Auto de Infração nº 9191411-E, no Termo de Embargo nº 799689-E e no Relatório de Fiscalização Ambiental, que confirmam a prática do desmatamento mediante corte raso de vegetação nativa no bioma amazônico.
+
+Em sua petição inicial, o Ministério Público Federal fundamentou o pedido de responsabilização civil do requerido com base na teoria da responsabilidade objetiva, vinculada à coisa (obrigação propter rem), e no princípio do poluidor-pagador, consagrados no artigo 225, §3º, da Constituição Federal e na Lei nº 6.938/81 (Política Nacional do Meio Ambiente). Ressaltou que a responsabilidade civil ambiental é solidária e independe da comprovação de dolo ou culpa. Requereu, ainda, a inversão do ônus da prova, com base no artigo 6º, VIII, do Código de Defesa do Consumidor, combinado com o artigo 21 da Lei nº 7.347/85 (Lei da Ação Civil Pública), e atribuiu à causa o valor de R$ 600.359,63 (seiscentos mil, trezentos e cinquenta e nove reais e sessenta e três centavos), com base em cálculo técnico constante da Nota Técnica nº 02001.000483/2016-33 DBFLO/IBAMA.
+
+Proferida decisão inicial, o Juízo determinou a citação do requerido para apresentar
+
+contestação, nos termos do artigo 335, III, do Código de Processo Civil, registrando que o MPF havia dispensado a realização de audiência de conciliação.
+
+Regularmente citado, o requerido apresentou contestação, na qual alegou, em preliminar, sua ilegitimidade passiva, sob o fundamento de que não praticou o desmatamento apontado na inicial, não sendo titular de direito real que justificasse sua responsabilização. No mérito, negou qualquer vínculo com os danos ambientais narrados, impugnou o valor pleiteado pelo MPF, sustentou a ausência de nexo causal, inexistência de enriquecimento decorrente da prática ilícita e requereu a não aplicação da inversão do ônus da prova, afirmando não possuir condições econômicas de suportar a indenização postulada.
+
+O Ministério Público Federal apresentou réplica, na qual requereu a rejeição da preliminar de ilegitimidade passiva, argumentando que a responsabilidade civil ambiental, fundada na teoria da asserção, deve ser aferida em abstrato, a partir dos elementos da petição inicial. Sustentou que o requerido possui vínculo jurídico com o imóvel em que se verificou o desmatamento, já que declarou-se possuidor perante o SICAR (Cadastro Ambiental Rural), fato que enseja a responsabilização objetiva propter rem. Aduziu que os cálculos indenizatórios tomados como base foram elaborados por especialistas do IBAMA, segundo critérios técnicos e bibliográficos reconhecidos, afastando qualquer alegação de desproporcionalidade. Defendeu a aplicação da inversão do ônus da prova, com respaldo na legislação ambiental, no Código de Defesa do Consumidor e na jurisprudência do Superior Tribunal de Justiça.
+
+Em seguida, foi proferida decisão judicial que rejeitou a preliminar de ilegitimidade passiva, consignando que a discussão acerca da responsabilidade civil pelo desmatamento integra o mérito da causa. Na mesma decisão, o Juízo acolheu o pedido de inversão do ônus da prova, determinando que o requerido demonstrasse a regularidade de sua atividade ou a ausência de nexo causal e dano, com fundamento no princípio da precaução e nos artigos 6º, VIII, do CDC, e 21 da Lei nº 7.347/85. Na mesma oportunidade, as partes foram intimadas a manifestar-se sobre a produção de provas.
+
+O Ministério Público Federal, em manifestação subsequente, informou não possuir provas adicionais a serem produzidas. O requerido, embora intimado, não se manifestou no prazo legal sobre a produção de provas.
+
+Proferido novo despacho, o Juízo, diante da ausência de requerimento de produção de provas pelas partes, reconheceu o encerramento da fase instrutória e determinou a intimação das partes para apresentação de razões finais.
+
+O Ministério Público Federal apresentou suas razões finais, reiterando integralmente os termos expostos na petição inicial e na réplica, requerendo a procedência do pedido de condenação do requerido à recuperação da área degradada e ao pagamento de indenização pelos danos materiais causados pelo desmatamento ilegal.
+
+É o relatório.
+
+FUNDAMENTAÇÃO.
+
+Não há questões processuais pendentes. Além disso, estão presentes os pressupostos processuais e as condições da ação, de modo que passo ao julgamento do mérito.
+
+Responsabilidade objetiva pelo dano ambiental.
+
+O art. 225, § 3º, da Constituição Federal, em conjunto com o art. 14, § 1º, da Lei n.º 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+É inaplicável, ainda, o princípio da insignificância, porquanto não se questiona a ocorrência de impacto ambiental do desmatamento ilegal ocorrido no bioma amazônico.
+
+A presente demanda visa à reparação civil de danos ambientais decorrentes do desmatamento de 55,8890 hectares no local identificado como linha 13, KM 41, Projeto de Assentamento Monte, Município de Lábrea/AM, sob as coordenadas geográficas S 08°41'50,3" e W 66°49'39,7".
+
+A vinculação da propriedade ao Sr. Gilmar Jacinto de Souza é constatada principalmente através do cadastro no CAR, das informações fornecidas pelo INCRA (Ofício nº 11380/2018/SR(15) AM-G/SR(15)AM/INCRA (2408288)), e da sua própria declaração de residência e posse, apesar da ressalva sobre a irregularidade da situação ocupacional.
+
+Natureza propter rem e solidária das obrigações ambientais.
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade.
+
+Nesse sentido, mesmo que o réu alegue não ser o causador direto dos danos, a responsabilidade por sua reparação deve ser mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+Da Prova.
+
+Os danos narrados na inicial estão cabalmente comprovados. A utilização de imagens de satélite, aliada à sobreposição com o Cadastro Ambiental Rural (CAR) do réu e aos documentos técnicos produzidos pelo IBAMA e pelo Ministério Público Federal, constitui prova robusta e suficiente para demonstrar o desmatamento da área de 55,8890 hectares atribuída ao requerido.
+
+Mais detalhadamente, o IBAMA realizou a fiscalização em 05 de abril de 2019, no local identificado como linha 13, KM 41, Projeto de Assentamento Monte, Município de Lábrea/AM, sob as coordenadas geográficas S 08°41'50,3" e W 66°49'39,7". A operação foi realizada por determinação superior, conforme Despacho nº 3210095/2018-NUFIS-AM/DITEC- AM/SUPES-AM.
+
+Durante a fiscalização, foi constatada a destruição de 55,8890 hectares de floresta nativa sem autorização da autoridade ambiental competente, resultando na lavratura do Auto de Infração nº 9191411-E e do Termo de Embargo nº 799689-E.
+
+Outrossim, o TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar. Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Como se não bastasse, o CNJ editou a Recomendação CNJ n. 143/2023 que prevê a adoção do Protocolo para Julgamento das Ações Ambientais. O Protocolo para Julgamento de Ações Ambientais poderá ser adotado no âmbito de todos os órgãos do Poder Judiciário brasileiro com competência para o processo e julgamento da matéria ambiental.
+
+Art. 11 da Resolução CNJ n. 433/2021. Os magistrados poderão considerar as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório das ações judiciais ambientais.
+
+O teor do art. 11 da Resolução 433/21 reforçou a autorização às magistradas e aos magistrados quando à possibilidade de se considerarem as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório de ações judiciais ambientais.
+
+Outrossim, o TRF 1 e o STJ foram enfáticos em suas decisões em atribuir maior precisão e confiabilidade às provas obtidas por meio do uso de bancos de dados públicos e de imagens de satélite para identificar desmatamentos ilegais, bem como chancelar a validade da dispensa de vistoria no local do dano nesses casos.
+
+O protocolo reforça que a atuação dos órgãos de meio ambiente, sejam da administração federal, dos estados ou municípios, goza de presunção de veracidade e legitimidade do ato administrativo, prevista no art. 405 do CPC, exigindo-se a prova da falsidade (CPC, art. 427). Nessa atuação, incluem-se as imagens utilizadas pelas autoridades administrativas para subsidiar a lavratura de autos de infração, laudos e posteriores procedimentos correlatas. Consequentemente, o protocolo considera que todo e qualquer pedido de realização de perícia em complemento aos elementos que embasam a propositura da
+
+ação ambiental (cível ou criminal) deverá demonstrar concretamente a necessidade da medida. A parte que requerer o complemento de prova pericial sobre área, cuja materialidade está identificada pelo uso de imagens, deverá indicar a imprescindibilidade da providência ao deslinde do caso, vedando-se a limitação de formulas genérica.
+
+Por imperativo da presunção da legitimidade, não se pode simplesmente ignorar a prova produzida por agentes públicos ou qualquer medição oficial feita por órgão do Estado ou conveniado a este, sem que se apresentem elementos jurídicos ou técnicos que minimamente justifiquem a realização da prova pericial e/ou se argumente indicando quais prejuízos concretos teriam com a não realização desta prova.
+
+Pelo exposto acima, entendo comprovado o dano ambiental e o nexo de causalidade.
+
+Reparação e indenização por danos materiais.
+
+O MPF requereu a procedência da presente ação, para que o requerido seja condenado a ressarcir os danos materiais ao meio ambiente, incluindo os danos intermediários e residuais provocados à Floresta Amazônica, no valor mínimo de R$ 600.359,63 (seiscentos mil, trezentos e cinquenta e nove reais e sessenta e três centavos), que poderá vir a ser majorado no curso da instrução processual ou em fase de liquidação de sentença, a ser revertido ao FDDD.
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado da Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária parcialmente provida (REO 0000875-
+
+85.2018.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES
+
+WEIBEL KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+No caso, baseado na NOT. TEC. 02001.000483/2016-33 DBFLO/IBAMA, além do pleito de reparação, o MPF requereu indenização por dano material no valor de R$ 600.359,63.
+
+A jurisprudência do STJ é firme no sentido de que “o cumprimento da obrigação de reparar integralmente o dano ambiental (in natura ou pecuniariamente) não afasta a obrigação de indenizar os danos ambientais interinos. Este Tribunal distingue ao menos três espécies de danos ambientais, considerados no tempo: (i) o dano em si, reparável preferencialmente pela restauração do ambiente ao estado anterior; (ii) o dano remanescente (residual, perene, definitivo e permanente), que se protrai no tempo mesmo após os esforços de recuperação in natura, em regra indenizável; e (iii) o dano interino (intercorrente, intermediário, temporário e provisório), que ocorre entre a ocorrência da lesão em si e a reparação integral, haja ou não dano remanescente”.
+
+No caso dos autos, o MPF requereu a reparação do dano in natura e pecuniariamente. Contudo, não é possível condenar o réu a restaurar o meio ambiente, bem como reparar pecuniariamente o mesmo dano (R$ 600.359,63), pois, havendo a restauração in natura, o réu só deverá ser responsabilidade por eventuais danos remanescentes e/ou interinos.
+
+Desse modo, sob pena de bis in idem, deve ser afastada, a condenação por dano material, sem prejuízo de, em caso de descumprimento, eventual conversão da obrigação de reparar em perdas e danos, inclusive na fase de cumprimento de sentença.
+
+Contudo, entendo que, deve o réu ser condenado a reparação do dano ambiental de forma integral, sob pena de ser obrigado a realizar o pagamento de R$ 600.359,63, correspondente ao valor de R$ 10.742,00 por hectare desmatado, consoante Nota Técnicac nº 02001.000483/2016-33 – DBFLO/IBAMA, que apresenta metodologia objetiva e fundamentada para a valoração do dano ambiental, considerando os custos reais de restauração, fiscalização, repressão e o prejuízo à coletividade. Trata-se de parâmetro técnico adotado uniformemente em ações similares, inclusive reconhecido pelo Poder
+
+Judiciário em diversos precedentes (AC 1000211-06.2019.4.01.4101, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN, TRF1 -
+
+DÉCIMA-SEGUNDA TURMA, PJe 28/02/2025), o que confere segurança jurídica e isonomia no tratamento de casos análogos. Ademais, o requerido não apresentou elementos técnicos ou laudo alternativo que demonstrem excesso no valor estimado, limitando-se a alegações genéricas.
+
+Assim, não há qualquer violação aos princípios da razoabilidade e da proporcionalidade, devendo o montante indicado a título de dano material, que servirá de base para o cálculo do dano moral, ser integralmente mantido.
+
+DISPOSITIVO.
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTES OS PEDIDOS feitos na presente ação civil pública, para, na forma do inciso I do art. 487 do CPC, condenar o réu GILMAR JACINTO DE SOUZA a:
+
+Cumprir a obrigação de proceder ao reflorestamento da área desmatada de 55,8890 hectares identificado como linha 13, KM 41, Projeto de Assentamento Monte, Município de Lábrea/AM, sob as coordenadas geográficas S 08°41'50,3" e W 66°49'39,7", mediante apresentação, em até 60 dias, de Projeto de Recuperação de Área Degradada (PRAD) perante o IBAMA; e,
+
+Caso descumprida a obrigação de fazer anterior, no prazo de 60 dias, condeno a parte autora ao pagamento do dano material em pecúnia, no valor de R$ R$ 600.359,63.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, § 3º, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Publique-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+PEDRO HENRIQUE CAVALCANTI BRINDEIRO
+
+JUIZ FEDERAL SUBSTITUTO AUXILIAR
+
+MANAUS, 2 de abril de 2025.
+
+Assinado eletronicamente por: PEDRO HENRIQUE CAVALCANTI BRINDEIRO - 02/04/2025

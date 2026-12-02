@@ -1,0 +1,132 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-139
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Procedência
+Processo: 1000687-38.2023.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência
+Temas: Dano ambiental e responsabilidade civil
+Pontos enfrentados: Tutela de urgência na sentença; Obrigação propter rem
+Municípios citados: Torixoréu, Novo São Joaquim
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000687-38.2023.4.01.3605
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: WAGNER DELFINO MUNIZ
+
+REPRESENTANTES POLO ATIVO: ELLEN MARCELE BARBOSA GUEDES TAMBELINI - MT14344/O e JESSIKA JENNY MODESTO LIMA - MT29621/O
+
+POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação anulatória de débito fiscal, cumulada com declaração de inexistência de relação jurídico-tributária e pedido de tutela de urgência, ajuizada por WAGNER DELFINO MUNIZ em face da UNIÃO FEDERAL – FAZENDA NACIONAL.
+
+O autor narra que foi indevidamente lançado como sujeito passivo de créditos tributários de Imposto Territorial Rural – ITR, relativos aos exercícios de 2017 e 2018, referentes ao imóvel rural denominado Fazenda São Tomaz Cachoeirinha, situado no município de Torixoréu/MT.
+
+Sustenta que alienou o referido imóvel em 17/11/2011, conforme matrícula n.º 57.708, transcrita e atualizada, com averbação da transmissão da propriedade. Desde então, não exerceria mais posse ou domínio sobre o bem, não sendo, portanto, legítimo sujeito passivo da obrigação tributária. Aponta, ainda, que entregas de DITR posteriores ocorreram por equívoco, sem que isso configure reconhecimento voluntário da obrigação tributária.
+
+Requereu tutela de urgência para suspender a exigibilidade dos créditos
+
+fiscais lançados e viabilizar a expedição de Certidão Negativa de Débito (CND), essencial para continuidade de sua atividade agropecuária. A tutela foi deferida (ID 1638382862), após análise da documentação juntada e do perigo de dano irreparável ao exercício da atividade econômica.
+
+A União apresentou contestação (ID 1663929954), em que não impugnou a alienação, mas sustentou que o autor continuou figurando como declarante no CAFIR até 2021, e solicitou a suspensão do feito para manifestação da Receita Federal sobre supostos vícios nos lançamentos.
+
+O autor apresentou impugnação à contestação (ID 1670467476), ratificou sua posição jurídica, refutou a alegada intenção de parcelamento e reiterou o pedido de julgamento antecipado da lide.
+
+A União manifestou-se (ID 2083318172), juntando informações da Receita Federal, segundo as quais o autor teria entregado declarações do ITR voluntariamente e que a inexistência de averbação de reserva legal invalidaria as isenções aplicadas.
+
+Vieram os autos conclusos.
+
+II – FUNDAMENTAÇÃO
+
+Presentes os elementos probatórios e tendo em vista a documentação registral clara, a lide comporta julgamento antecipado, nos termos do art. 355, I, do CPC.
+
+Nos termos do art. 29 do Código Tributário Nacional c/c art. 1º da Lei 9393/1996, o fato gerador do ITR ocorre em 1º de janeiro de cada exercício, e seu sujeito passivo é, por expressa previsão legal (art. 121, I, do CTN), o proprietário, o titular do domínio útil ou o possuidor a qualquer título do imóvel rural.
+
+O autor comprovou documentalmente que a propriedade do imóvel foi transferida em 2011, mediante registro da escritura pública de compra e venda na matrícula do imóvel (ID 1565781855 – pág. 3), o que configura transmissão da propriedade nos termos do art. 1.245 do Código Civil. Ainda que tenha continuado figurando como declarante no sistema eletrônico (CAFIR), o vínculo jurídico com o imóvel cessou formalmente com o registro imobiliário.
+
+Assim, nota-se que o autor procedeu à venda do imóvel em período anterior ao lançamento dos créditos tributários, relativos a 2017 e 2018, constando ainda que na data da venda foi apresentada Certidão Negativa de Débitos relativos ao ITR – NIRF: 3463474-6 (ID 1565781855 – pág. 3).
+
+Registre-se que a obrigação tributária pelo pagamento do ITR configura-se uma obrigação propter rem, ou seja, a obrigação tributária acompanha o imóvel independente da alteração da titularidade deste.
+
+Nessa toada, o autor não pode ser responsabilizado pelos débitos mencionados, pois não se pode exigir deste o pagamento do ITR devido à época, considerando a anterior alienação e sucessão tributária ocorrida, na forma do art. 130 do CTN.
+
+O argumento da Receita Federal de que o autor teria “assumido espontaneamente o polo passivo” por ter continuado transmitindo declarações do ITR não altera a natureza jurídica da relação tributária, pois não há previsão legal para a atribuição de responsabilidade tributária por mera conduta administrativa desvinculada do fato gerador. A entrega da DITR, ainda que indevida, não é fato constitutivo de obrigação tributária e, portanto, não gera legitimidade ativa para o lançamento em nome do autor.
+
+Nesse sentido:
+
+TRIBUTÁRIO. EMBARGOS À EXECUÇÃO FISCAL. ITR. FATO GERADOR.
+
+PROPRIEDADE DOMÍNIO ÚTIL. ARTIGO 31 CTN. OBRIGACÃO PROPTER REM.
+
+ARTIGO 130 CTN. NÃO RESTOU COMPROVADA A VENDA DO IMÓVEL DESIGNADO.
+
+RECURSO IMPROVIDO. 1. O Imposto sobre a Propriedade Territorial Rural (ITR) tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, como definido na lei civil, localizado fora da zona urbana do Município, nos termos dos artigos 29 e 31, do CTN, e do artigo 4º da Lei nº 9.393/96. 2. A obrigação tributária pelo pagamento do ITR configura-se uma obrigação propter rem, ou seja, a obrigação tributária acompanha o imóvel independente da alteração da titularidade deste. O proprietário do imóvel na época da ocorrência do fato gerador é parte passiva legítima para responder pelo débito tributário. 3. O conjunto probatório não é suficiente para a pretensão, mantendo-se a higidez da imposição tributária tendo em vista que não se comprovou a venda do bem em destaque, pela documentação analisada. 4. Apelação improvida.
+
+(AC 0003053-55.2014.4.01.3905, JUIZ FEDERAL RODRIGO PINHEIRO DO
+
+NASCIMENTO, TRF1 - DÉCIMA-TERCEIRA TURMA, PJe 23/11/2023 PAG.)
+
+PROCESSUAL CIVIL. TRIBUTÁRIO. TUTELA PROVISÓRIA. AÇÃO
+
+ORDINÁRIA: (ITR). DÉBITOS TRIBUTÁRIOS VENCIDOS. RESPONSABILIDADE
+
+TRIBUTÁRIA DO ADQUIRENTE. SUSPENSÃO DA EXIGIBILIDADE (ART. 151, V, DO
+
+CTN). NECESSIDADE DE DILAÇÃO PROBATÓRIA. INCOMPATÍVEL COM JUÍZO DE
+
+COGNIÇÃO SUMÁRIA. AGRAVO DE INSTRUMENTO NÃO PROVIDO. 1. Agravo de instrumento, interposto pela parte executada contra decisão que indeferiu pedido de antecipação dos efeitos da tutela nos autos da ação ordinária n.º 100229- 62.2021.4.01.3605, consistente na suspensão da exigibilidade do crédito tributário relativo às competências 2013 e 2014 do ITR (relacionado ao imóvel NIRF 4.250.581-0). 1.1 - O agravante alega que não era proprietário do imóvel localizado no município de Novo São Joaquim, nesse período, e, que não consta o seu nome nas CDA's. 2. Nos termos do artigo 300, caput, para a concessão da tutela de urgência é necessário que a parte requerente apresente elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo, sendo vedada tal providência quando houver perigo de irreversibilidade do provimento antecipado (art. 300, § 3º, do CPC). 3. A obrigação tributária, quanto ao IPTU e ao ITR, acompanha o imóvel em todas as suas mutações subjetivas, ainda que se refira a fatos imponíveis anteriores à alteração da titularidade do imóvel, exegese que encontra reforço na hipótese de responsabilidade tributária por sucessão prevista nos artigos 130 e 131, I, do CTN, verbis: "Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos
+
+a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, subrogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação. Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sobre o respectivo preço". Art. 131. São pessoalmente responsáveis: I - o adquirente ou remitente, pelos tributos relativos aos bens adquiridos ou remidos; (Vide Decreto Lei nº 28, de 1966) (...)" RESP - 1073846, 1ª Seção, DJE 18.12.2009) 4. A obrigação tributária pelo pagamento do ITR configura-se uma obrigação propter rem, ou seja, a obrigação tributária acompanha o imóvel independente da alteração da titularidade deste. 5. A obrigação tributária, quanto ao IPTU e ao ITR, acompanha o imóvel em todas as suas mutações subjetivas, ainda que se refira a fatos imponíveis anteriores à alteração da titularidade do imóvel, exegese que encontra reforço na hipótese de responsabilidade tributária por sucessão prevista nos artigos 130 e 131, I, do CTN. 6. O conjunto probatório sumário não é suficiente para a pretensão, mantendo-se a higidez da imposição tributária, o que, no desdobrar da instrução/dialética, poderá resultar em sentença de outro viés. 7. Agravo de instrumento não provido.
+
+(AG 1044648-48.2021.4.01.0000, JUIZ FEDERAL ITAGIBA CATTA PRETA NETO
+
+(CONV.), TRF1 - SÉTIMA TURMA, PJe 19/08/2022 PAG.)
+
+As questões relativas à ausência de averbação da reserva legal (ARL) na matrícula, levantadas pela Receita Federal, não afetam o mérito da presente demanda, pois não foram objeto do lançamento impugnado sob a perspectiva de responsabilidade por isenção, mas sim quanto à legitimidade do sujeito passivo. Ademais, não se discute aqui a legalidade do valor lançado, mas a legitimidade do contribuinte indicado como responsável tributário.
+
+Verificada, pois, a ausência de relação jurídica tributária entre as partes desde 2012, e a nulidade dos lançamentos de ITR em face do autor relativos aos exercícios de 2017 e 2018, impõe-se a procedência da demanda.
+
+III – DISPOSITIVO
+
+Ante o exposto, confirmo a tutela antecipada e JULGO PROCEDENTE o pedido, com resolução do mérito (art. 487, I, CPC), para:
+
+1) Declarar a inexistência de relação jurídico-tributária entre o autor e a União Federal (Fazenda Nacional) quanto ao imóvel rural denominado Fazenda São Tomaz Cachoeirinha, localizado em Torixoréu/MT, desde o exercício de 2012;
+
+2) Anular os lançamentos de ITR referentes aos exercícios de 2017 e 2018, constantes dos processos administrativos 10183.738945/2021-93 e 10183.738946/2021- 38;
+
+3) Determinar à União a emissão da Certidão Negativa de Débitos (CND), ou Certidão Positiva com Efeitos de Negativa (CPDEN), em nome do autor, enquanto inexistentes outros débitos regulares em seu nome.
+
+Condeno a União ao pagamento das custas processuais e dos honorários
+
+advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, atualizado, nos termos do art. 85, §3º, I, do CPC.
+
+Interposto eventual recurso, caberá à Secretaria intimar a parte contrária para contrarrazões, e, na sequência, remeter os autos ao Tribunal Federal da 1ª Região.
+
+Após o transcurso do prazo recursal, arquivem-se.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 08/04/2025

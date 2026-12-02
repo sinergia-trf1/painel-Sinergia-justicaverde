@@ -1,0 +1,100 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-560
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1008784-83.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 29/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Inversão do ônus da prova
+Municípios citados: Apuí
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1008784-83.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:JOSE APARECIDO GONCALVES e outros REPRESENTANTES POLO PASSIVO: MARCOS CRISTIANO CARINHANHA CASTRO -
+
+DF33953 e JOAO MENDONCA DE AMORIM FILHO - PE02633
+
+DECISÃO
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal e IBAMA, na qual pretende o reconhecimento da responsabilidade civil e condenação dos réus na recuperação de dano ambiental, bem como condenação em indenização por danos materiais e morais difusos, em razão do desmatamento ilícito realizado em área localizada no Município de Apuí, segundo dados do Projeto “Amazônia Protege”.
+
+Contestação da MANASA (ID 421084900) alegando: a) a incompetência da Justiça Federal; b) a ilegitimidade de parte; c) o chamamento ao processo da União e do INCRA; d) violação ao princípio do contraditório e da ampla defesa; e) impossibilidade de inversão do ônus da prova.
+
+Citação de JOSE APARECIDO GONCALVES realizada conforme certidão juntada na Carta Precatória (ID 2109371185). Decorrido prazo para apresentação de defesa conforme certidão de id. 2133785573.
+
+Os autores pediram o julgamento antecipado da lide (ID 2134005936 e ID 2134179364).
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+É o relatório.
+
+Conforme entendimento do Supremo Tribunal Federal, "a simples circunstância de se tratar de ação civil pública proposta pelo Ministério Público Federal é suficiente para fixar a competência da Justiça Federal" (STF: ARE nº 859 .405 AgR Relator Ministro Teori Zavascki DJe de 10.08.2016). Ademais, a orientação do Superior Tribunal de Justiça é no sentido de que, "por se tratar de órgão da União, o ajuizamento da ação pelo Ministério Público Federal é suficiente para determinar a competência da Justiça Federal (art. 109, I, da Constituição), o que não afasta a necessidade de verificação, pelo juiz, da legitimidade ad causam" (REsp nº 1.060.759 Relator Ministro Herman Benjamin DJe de 31 .08.2009).
+
+E ao analisar a problemática relacionada à legitimidade de atuação do IBAMA, o STJ consignou que, em se tratando de proteção ambiental, inexiste competência exclusiva de um ente da federação para promover medidas de salvaguarda, impondo-se um amplo aparato de fiscalização, independentemente do local onde a ameaça ou o dano estejam ocorrendo, do que decorre que a atividade fiscalizatória de condutas nocivas ao meio ambiente confere ao IBAMA interesse jurídico suficiente para exercer seu poder-dever de polícia administrativa (AREsp n . 1.423.613/RJ, relator Ministro Francisco Falcão, Segunda Turma, julgado em 12/9/2023, DJe de 15/9/2023).
+
+Quanto às preliminares de inépcia, falta de interesse (justa causa) e de ilegitimidade passiva levantadas pelos réus, tratam-se de questões que se confundem com o mérito da presente ação, assim como discussões sobre a configuração de dano moral coletivo e valores, critérios de apuração e cumulações de danos materiais.
+
+E tratando-se de responsabilidade solidária, a necessidade de inclusão da União ou do INCRA no polo passivo não se justifica, conforme fundamentos presentes no seguinte julgado:
+
+DIREITO AMBIENTAL E PROCESSUAL CIVIL. AGRAVO DE INSTRUMENTO.
+
+AÇÃO CIVIL PÚBLICA. INVERSÃO DO ÔNUS DA PROVA. PRINCÍPIO DA
+
+PRECAUÇÃO. RESPONSABILIDADE OBJETIVA E SOLIDÁRIA. INCLUSÃO
+
+DE TERCEIROS NO POLO PASSIVO. LITISCONSÓRCIO FACULTATIVO.
+
+RECURSO NÃO PROVIDO. I. CASO EM EXAME 1. Agravo de instrumento interposto por MANASA Madeireira Nacional S/A contra decisão do Juízo da 7ª Vara da Seção Judiciária do Amazonas, que, nos autos da Ação Civil Pública nº 1002037-54.2019.4.01.3200, deferiu a inversão do ônus da prova, atribuindo à parte requerida a obrigação de demonstrar a inexistência de danos ambientais. 2. A agravante sustenta a necessidade de processo administrativo prévio para apuração da infração ambiental, a inaplicabilidade da inversão do ônus da prova e a necessidade de inclusão do INCRA e da União no polo passivo, alegando sua relação com a área desmatada. II. QUESTÃO EM DISCUSSÃO 1. A controvérsia envolve: (i) a possibilidade de inversão do ônus da prova em demandas ambientais com base no princípio da precaução e na Súmula 618 do STJ; e (ii) a obrigatoriedade ou não da inclusão de terceiros no polo passivo da ação civil pública ambiental. III. RAZÕES DE DECIDIR 1. O princípio da precaução e a jurisprudência consolidada do STJ autorizam a inversão do ônus da prova em ações ambientais, atribuindo ao potencial poluidor a obrigação de demonstrar que sua atividade não causou dano ambiental. 2. A responsabilidade civil por dano ambiental é objetiva e solidária, podendo o autor da ação civil pública demandar qualquer um dos poluidores,
+
+isolada ou conjuntamente, sem necessidade de formação de litisconsórcio passivo necessário. 3. A existência de processo administrativo ou inquérito civil não é condição de procedibilidade para a ação civil pública, prevalecendo a independência das instâncias administrativa, cível e criminal. 4. Inexiste ilegalidade ou abuso de poder na decisão recorrida, devendo ser mantida a inversão do ônus da prova em favor da coletividade. IV. DISPOSITIVO E TESE 1. Agravo de instrumento desprovido. Tese de julgamento: "1. A inversão do ônus da prova nas ações ambientais decorre do princípio da precaução e visa garantir a efetividade da tutela ambiental, nos termos da Súmula 618 do STJ. 2. A responsabilidade por dano ambiental é objetiva e solidária, sendo facultativa a inclusão de terceiros no polo passivo da ação civil pública. 3. A existência de processo administrativo não é condição para a propositura da ação civil pública ambiental, em razão da independência das instâncias."
+
+Legislação relevante citada: CF/1988, art. 225, § 3º; CPC, art. 373; Lei nº 7.347/1985, art. 21; Lei nº 8.078/1990, art. 6º, VIII. Jurisprudência relevante citada: STJ, Súmula 618; STJ, REsp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, DJe 14/12/2009; STJ, REsp 1.237.893/SP, Rel. Min. Eliana Calmon, Segunda Turma, DJe 01/10/2013; STJ, AREsp 1.517.408/RJ, Rel.
+
+Min. Francisco Falcão, Segunda Turma, DJe 11/12/2019; STJ, REsp 1.504.742/MG, Rel. Min. Herman Benjamin, Segunda Turma, DJe 26/11/2019.
+
+(AG 1022045-15.2020.4.01.0000, DESEMBARGADORA FEDERAL ROSANA
+
+NOYA ALVES WEIBEL KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA,
+
+PJe 09/04/2025).
+
+A análise da inversão do ônus da prova ficou postergada para a fase de saneamento (conforme decisão de ID 268423436). No aspecto, pode o magistrado, em razão das peculiaridades do caso concreto, estabelecer o ônus probatório de modo diverso da regra prevista no art. 373 do mesmo diploma, conforme previsão legal dos §§ 1º e 2º, do mesmo dispositivo da lei processual. A jurisprudência remansprescriosa do STJ é no sentido de que, nas ações relativas à degradação ambiental, é cabível a inversão do ônus da prova, impondo-se ao empreendedor a comprovação quanto a um meio ambiente hígido, consoante Súmula n. 618. Assim, uma vez presentes elementos objetivos de ocorrência de infração ambiental, cabe ao eventual responsável pelo dano comprovar a sua inexistência" (TRF-1 - AGRAVO DE INSTRUMENTO: 10095936520234010000, Relator.: DESEMBARGADORA FEDERAL ANA CAROLINA ALVES ARAUJO ROMAN, PJe 22/01/2024 PAG PJe 22/01/2024).
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos. Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontrase pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova,
+
+transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade. Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhe é próprio que não requer inversão.
+
+A petição inicial narrou que os requeridos teriam provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em Demonstrativo de Alteração na Cobertura Florestal. A possível atividade exercida pelos requeridos (desmatamento) possui em tese finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades se desenvolveram com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental. Pelas razões acima expostas, compete aos requeridos demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade.
+
+Pelo exposto, afasto as preliminares arguidas nas contestações.
+
+Quanto ao pedido de inversão do ônus da prova, reconheço que cabe aos réus, por ônus próprios apresentar licenças ambientais ou demonstrar a legalidade de suas atividades.
+
+Considerando que os autores já peticionaram pelo julgamento antecipado da lide, Assim, INTIME-SE a ré MANASA para, querendo, pedir produção das provas, no prazo de 15 (quinze) dias, especificando, fundamentadamente, a sua finalidade e necessidade, com a qualificação de eventuais testemunhas arroladas, sob pena de indeferimento.
+
+Havendo pedido de provas, conclusos para decisão. Do contrário, para sentença.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 29/04/2025

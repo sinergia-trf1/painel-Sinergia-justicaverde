@@ -1,0 +1,183 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-033
+Ação civil pública · Auto de infração, multa e embargo · Procedência
+Processo: 0002482-73.2017.4.01.3907
+Juízo: Vara Federal Cível e Criminal da SSJ de Tucuruí-PA (Tucuruí/PA)
+Tipo: Sentença tipo A · Data: 13/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Nexo causal; Ilegitimidade passiva; Embargo da área; Dano moral coletivo; Valor por hectare (Nota Técnica IBAMA); Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Tucuruí-PA
+
+Vara Federal Cível e Criminal da SSJ de Tucuruí-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 0002482-73.2017.4.01.3907
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: ADNILSON BARBOSA VELOSO, ANTONIO NAPOLI VELHO
+
+TERCEIRO INTERESSADO: DEFENSORIA PUBLICA DA UNIAO
+
+Advogado do(a) REU: CESAR TADRA - PA14768-B
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I – Relatório
+
+Trata-se de Ação Civil Pública proposta pelo Ministério Público Federal contra Adnilson Barbosa Veloso e Antônio Napoli Velho, visando à responsabilização por desmatamento ilegal e impedimento da regeneração natural de 55,73 hectares de floresta primária na Gleba Federal Manduacari, em Pacajá/PA (ID 391401851).
+
+A inicial foi instruída com o Auto de Infração nº 9102417-E, lavrado em 03/02/2017, bem como o Termo de Embargo nº 713555-E, e relatório técnico do IBAMA. O MPF pleiteia indenização de R$ 693.894,23, recomposição da área e indenização por dano moral coletivo.
+
+Antônio Napoli Velho apresentou contestação, alegando ilegitimidade passiva e afirmando ter renunciado à área em 2015 por meio de acordo com o INCRA e Ouvidoria Agrária Nacional, sustentando que o desmatamento se deu em área já cedida. Declarou que desde 2001 não exerce posse no local e possui apenas
+
+158 hectares restantes sob sua responsabilidade (ID 391401851 – Vol. 103-113).
+
+Na audiência de conciliação de 28/11/2017, o réu Antonio reiterou tais argumentos oralmente. O MPF manifestou interesse em analisar os documentos e solicitou vista dos autos. Foi determinada a expedição de carta precatória para citação do réu Adnilson, ausente à audiência (ID 391401851 – Vol. 180).
+
+Em réplica, o MPF sustentou que a exclusão de Antônio seria prematura, considerando as provas técnicas disponíveis (ID 391401851 – Vol. 232-234).
+
+II – Fundamentação
+
+1. Preliminares
+
+1.1. Ilegitimidade Passiva
+
+A análise dos autos revela que há elementos documentais consistentes que corroboram a alegação de ilegitimidade passiva do réu Antônio Napoli Velho. O requerido apresentou documentação comprovando que:
+
+A área em que se deu o desmatamento foi formalmente renunciada em dezembro de 2015, em acordo firmado perante a Ouvidoria Agrária Nacional, com a participação do programa Terra Legal e outras entidades federais (ID 391401851 – Volume 180).
+
+Referido acordo estabeleceu a cessão de aproximadamente 400 alqueires de terra para fins de regularização fundiária junto ao INCRA, sendo expressamente formalizado com a intervenção de agentes públicos.
+
+Na audiência de conciliação realizada em 28/11/2017, o réu reiterou que a área objeto do suposto desmatamento encontra-se dentro da área renunciada no acordo com o Estado, e não integra a propriedade remanescente que ainda reivindica regularização fundiária, correspondente a cerca de 158 hectares (ID 391401851 – Volume 180).
+
+Os mapas de desmatamento do PRODES e as coordenadas constantes do Auto de Infração nº 9102417-E, quando confrontadas com o CAR e o memorial descritivo da área sob posse de Antônio, indicam que os polígonos do dano encontram-se fora da área que este atualmente detém.
+
+Tais documentos não foram infirmados pelo MPF. Pelo contrário, em réplica (ID 391401851 – Volume 232-234), o Ministério Público reconheceu "indícios de ilegitimidade", ponderando apenas que a exclusão do réu seria "prematura". Contudo, diante da documentação robusta e da ausência de prova em sentido contrário, não subsiste razão para mantê-lo no polo passivo.
+
+Conforme orientação doutrinária e jurisprudencial consolidada, a legitimidade passiva ad causam exige a presença de uma relação de pertinência subjetiva entre o demandado e o fato gerador da pretensão. No presente caso, os elementos dos autos apontam para a ausência de vínculo fático-jurídico direto entre Antônio Napoli Velho e o dano ambiental descrito, impondo-se o reconhecimento da sua
+
+ilegitimidade passiva, nos termos do art. 485, VI, do CPC.
+
+2. Mérito
+
+As questões suscitadas nos autos dizem respeito à responsabilização civil ambiental por desmatamento ilegal ocorrido em área de vegetação nativa da Amazônia Legal, sem autorização do órgão competente, com fundamento no regime jurídico da Política Nacional do Meio Ambiente (Lei nº 6.938/81), nos princípios constitucionais ambientais (art. 225 da CF), e no sistema processual de tutela coletiva.
+
+A análise demanda a apreciação de três eixos fundamentais: (i) a existência do dano ambiental, (ii) o nexo de causalidade com o espólio réu e (iii) a extensão da responsabilidade civil, incluindo a cumulação de obrigações de fazer e de indenizar, além da validade da inversão do ônus da prova.
+
+2.1. Réu: Adnilson Barbosa Veloso
+
+2.1.1.Da existência do dano ambiental e sua prova
+
+A petição inicial está instruída com elementos probatórios robustos, produzidos no exercício regular do poder de polícia ambiental por agentes do IBAMA, que gozam de presunção relativa de veracidade. Destacam-se:
+
+O Auto de Infração nº 9102417-E, lavrado em 03/02/2017 (ID 391401851, fl. 28), no qual se descreve a supressão de vegetação nativa e o impedimento da regeneração natural em área de floresta primária.
+
+O correspondente Termo de Embargo nº 713555-E, que impôs a paralisação imediata das atividades na área afetada (ID 391401851, fl. 29).
+
+O Relatório de Fiscalização nº 003/2017-JCM (ID 391401851, fls. 31/36), que traz descrição minuciosa da ocorrência, registro fotográfico, localização georreferenciada da área e a conclusão dos técnicos sobre a extensão e a gravidade do dano ambiental.
+
+As imagens de satélite e dados do sistema PRODES, que apontam o desmatamento progressivo da área entre julho de 2014 e outubro de 2017 (ID 391401851, fl. 52).
+
+A partir da conjugação desses elementos, é possível identificar com clareza a ocorrência do dano ambiental, caracterizado pela:
+
+Supressão de 55,73 hectares de floresta primária, com perda de biodiversidade e prejuízo ao equilíbrio ecológico local;
+
+Impedimento da regeneração natural, o que configura um segundo evento danoso, de caráter autônomo e cumulativo;
+
+Situação inserida na Amazônia Legal, o que atrai o regime jurídico de proteção especial previsto nos arts. 17, §1º, e 31 da Lei nº 12.651/12 (Código Florestal).
+
+2.1.2. Do nexo de causalidade e da responsabilidade do réu
+
+Nos termos do art. 14, §1º, da Lei nº 6.938/81, a responsabilidade civil por dano ambiental é objetiva, fundada na teoria do risco integral. Basta, portanto, a demonstração do dano e do nexo causal entre a conduta e o resultado lesivo ao meio ambiente, sendo irrelevante a presença de dolo ou culpa.
+
+O vínculo entre a conduta de Adnilson Barbosa Veloso e o dano encontra-se claramente delineado no Auto de Infração e no Relatório de Fiscalização. Em momento anterior, a própria defesa administrativa apresentada junto ao IBAMA pelo requerido reconheceu o vínculo com a área embargada, sem mencionar qualquer transferência de responsabilidade a terceiros.
+
+Ademais, os documentos trazem coordenadas geográficas precisas, apondo a identificação da área no interior da Gleba Manduacari. Não houve, por parte da defesa, qualquer elemento técnico que infirmasse esses dados, nem tampouco requerimento de produção de prova pericial.
+
+A negativa geral apresentada pela Defensoria Pública da União (ID 2154740455), embora formalmente admissível nos termos do art. 341, parágrafo único, do CPC, não elide o ônus probatório do autor quando este já demonstrou adequadamente os elementos essenciais da responsabilidade civil ambiental.
+
+Neste contexto, é plenamente aplicável o entendimento firmado pelo STJ no sentido de que:
+
+“A jurisprudência do STJ está firmada no sentido de que a necessidade de reparação integral da lesão causada ao meio ambiente permite a cumulação de obrigações de fazer e indenizar” (REsp 1180078/MG – Rel. Min. Herman Benjamin)
+
+A demonstração do dano está comprovada documentalmente e o nexo de causalidade é corroborado por múltiplas fontes convergentes (documentos administrativos, imagens satelitais, reconhecimento da autuação no processo administrativo), restando plenamente configurada a responsabilidade de Adnilson Barbosa Veloso.
+
+4. Dever de Reparação e Indenização
+
+4.1. Da Possibilidade de Cumulação de Pedidos
+
+Admito a possibilidade de cumulação da obrigação de fazer (recuperação ambiental), com indenização por danos materiais e morais coletivos, conforme reconhecido no REsp 1198727/MG (Rel. Min. Herman Benjamin).
+
+A cumulação atende ao princípio da reparação integral do dano ecológico e reflete a natureza multifacetada da degradação ambiental: exige-se a recomposição, mas também a compensação pelo desequilíbrio causado e pela ofensa à coletividade e ao patrimônio comum.
+
+4.2. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação
+
+integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+4.3. Indenização por Danos Materiais
+
+Foi requerida a indenização por danos materiais no montante de R$ 693.894,23.
+
+Conforme amplamente demonstrado nos autos, o dano ambiental narrado na inicial encontra-se devidamente comprovado, com base no Auto de Infração, Termo de Embargo, Relatório Técnico do IBAMA e imagens georreferenciadas. Também restaram evidenciados, a partir do conjunto probatório, os elementos necessários à caracterização da responsabilidade civil ambiental pelos danos apontados.
+
+No que se refere à quantificação do dano material, adota-se como parâmetro o estabelecido na Nota Técnica nº 02001.000483/2016-33 DBFLO/IBAMA, que prevê o valor de R$ 10.742,00 (dez mil, setecentos e quarenta e dois reais) por hectare de floresta suprimida.
+
+Dessa forma, considerando a área de 55,73 hectares de vegetação nativa desmatada, conforme delimitado na inicial, o valor atualizado da indenização correspondente ao dano material deve ser fixado em R$ 598.554,66 (55,73 ha x R$ 10.742,00).
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL (198): 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe 25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206-64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+4.4. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 29.927,73 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802-23.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+III – Dispositivo
+
+Ante o exposto, julgo extinto o processo sem resolução do mérito em relação ao réu Antônio Napoli Velho, nos termos do art. 485, VI, do Código de Processo Civil e julgo procedente a Ação Civil Pública em relação ao réu Adnilson Barbosa Veloso para:
+
+Condenar o réu ao pagamento de indenização por danos materiais no valor de R$ 598.554,66, a ser atualizado (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública);
+
+Condenar o réu ao pagamento de indenização por danos morais no valor de R$ 29.927,73, correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+Condenar o réu à recomposição da área degradada indicada na inicial (66,79 ha). O réu deverá apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+Determinar que o réu apresente laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Tucuruí-PA, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 13/04/2025

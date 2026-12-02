@@ -1,0 +1,176 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-348
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1008952-85.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Dano moral coletivo
+Pontos enfrentados: Dano moral coletivo; Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR); Projeto Amazônia Protege; Obrigação propter rem; Nexo causal; Inversão do ônus da prova; Responsabilidade objetiva e risco integral
+Municípios citados: Apuí
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Processo: 1008952-85.2020.4.01.3200
+
+Classe: Ação Civil Pública (65)
+
+Requerente: Ministério Público Federal (Procuradoria) E Outros Requerido: Agenor Mates
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Ministério Público Federal e Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA ajuizaram Ação Civil Pública ambiental em face de AGENOR MATES, alegando que este é responsável pelo desmatamento ilegal de 111,23 hectares de floresta primária amazônica, sendo 75 hectares atribuídos diretamente ao requerido. A área afetada localiza-se no município de Apuí, estado do Amazonas, em terras federais pertencentes à gleba JUMA, inseridas no Projeto de Assentamento Rio Juma (PA Rio Juma).
+
+A petição inicial relata que o desmatamento foi identificado por imagens de satélite do sistema PRODES/INPE, no âmbito do Projeto Amazônia Protege, mediante cruzamento com as bases públicas do CAR, SIGEF, SNCI e TERRA LEGAL, não tendo sido apresentada qualquer licença ambiental válida para a supressão da vegetação.
+
+Com base nesses elementos, os autores requereram a responsabilização civil objetiva do réu, a reparação integral da área degradada mediante obrigação de fazer, o pagamento de indenização por danos materiais, a condenação ao pagamento de danos morais coletivos e a inversão do ônus da prova, com base no art. 373, §1º do CPC e no art. 14, §1º da Lei nº 6.938/81, à luz do princípio da precaução.
+
+Foi proferida decisão interlocutória (ID 268418995) na qual o Juízo deferiu o pedido de dispensa de audiência de conciliação, diante da atuação extrajudicial já estruturada no âmbito do Projeto Amazônia Protege, indeferiu o pedido de inversão liminar do ônus da prova, por entender tratar-se de matéria a ser examinada oportunamente, e determinou a citação do réu.
+
+O IBAMA, por meio de petição intercorrente (ID 425765394), informou a renúncia à posição de autor, afirmando ausência de interesse institucional na lide, com
+
+fundamento na Portaria Conjunta PFE-IBAMA e IBAMA nº 1/2018 e no Acordo de Cooperação Técnica firmado com a AGU e o MPF, requerendo sua exclusão do polo ativo.
+
+AGENOR MATES apresentou contestação (ID 452748394), suscitando preliminar de ilegitimidade passiva, com o argumento de que não há prova direta de sua responsabilidade pelo desmatamento, sendo a imputação baseada exclusivamente em cruzamento de dados do CAR. No mérito, negou o nexo causal entre sua conduta e o dano ambiental, contestou a acumulação de obrigação de fazer com indenização, impugnou o valor da indenização como exorbitante e genérico, negou a existência de dano moral coletivo e se opôs à inversão do ônus da prova, por entender que tal medida não se aplica fora do âmbito das relações de consumo e que a responsabilidade objetiva não exime o autor de comprovar suas alegações.
+
+O Ministério Público Federal apresentou réplica (ID 566110362), na qual rechaçou a preliminar de ilegitimidade passiva com base na teoria da asserção e no caráter propter rem da responsabilidade ambiental. Reiterou o pedido de inversão do ônus da prova, com fundamento nos arts. 6º, VIII, do CDC e 21 da Lei nº 7.347/85, e na jurisprudência do STJ, que admite a aplicação da técnica da distribuição dinâmica da prova em ações ambientais.
+
+Diante da exclusão do IBAMA do polo ativo, o Juízo proferiu despacho (ID 1007273275), determinando a intimação do MPF para demonstrar a competência da Justiça Federal à luz do art. 109, I, da CF/88. Em resposta (ID 1096048772), o MPF alegou que a área desmatada está inserida na gleba federal JUMA, no âmbito do PA Rio Juma, o que caracteriza interesse direto da União e atrai a competência da Justiça Federal. Mencionou, ainda, autuação ambiental lavrada pelo IBAMA no mesmo local (Auto de Infração nº 9137835-E) e vinculada a procedimento investigatório criminal instaurado no MPF.
+
+Na decisão interlocutória de ID 1548220886, o Juízo rejeitou a preliminar de ilegitimidade passiva, com base na narrativa da petição inicial, e deferiu a inversão do ônus da prova, determinando que o réu comprove que não contribuiu para o dano ou que sua conduta era legal. Concedeu, ainda, o benefício da justiça gratuita ao réu e fixou prazo para as partes apresentarem documentos adicionais e se manifestarem sobre a produção de provas.
+
+O MPF atendeu à determinação judicial por meio de petição (ID 1662583953), reiterando que a área objeto da demanda está localizada em imóvel sob domínio da União, o que reafirma a competência da Justiça Federal. O IBAMA, em sua manifestação (ID 1663922471), declarou não possuir outras provas a produzir, sustentando que os documentos constantes dos autos já são suficientes para comprovar o dano e a responsabilidade do réu. O requerido, por sua vez, informou (ID 1880854665) que também não pretende produzir novas provas e requereu o julgamento antecipado da lide, com fundamento no art. 355 do CPC.
+
+Nas alegações finais (ID 2129254000), o Ministério Público Federal reiterou os pedidos formulados na petição inicial, destacando a suficiência das provas técnicas produzidas, a validade do sensoriamento remoto como meio de prova e a natureza
+
+objetiva da responsabilidade ambiental. Defendeu, ainda, a possibilidade de cumulação de obrigação de fazer com indenização pecuniária e a autonomia do dano moral coletivo, com base em precedentes do STJ. Requereu a procedência integral da ação, com a condenação do réu à reparação ambiental, indenização material e danos morais coletivos.
+
+O réu apresentou suas alegações finais (ID 2149265665), reafirmando a inexistência de prova do nexo causal entre sua conduta e o desmatamento, a inaplicabilidade da cumulação de pedidos, a desproporcionalidade da indenização pleiteada, a ausência de elementos caracterizadores do dano moral coletivo e a inaplicabilidade da inversão do ônus da prova ao caso concreto. Ao final, pugnou pela improcedência da ação e pela condenação do autor ao pagamento das custas e honorários advocatícios.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+Não há questões processuais pendentes. Além disso, estão presentes os pressupostos processuais e as condições da ação, de modo que passo ao julgamento do mérito.
+
+a) Responsabilidade Objetiva pelo Dano Ambiental
+
+O art. 225, § 3º, da Constituição Federal, em conjunto com o art. 14, § 1º, da Lei n.º 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+É inaplicável, ainda, o princípio da insignificância, porquanto não se questiona a ocorrência de impacto ambiental do desmatamento ilegal ocorrido no bioma amazônico.
+
+A presente demanda visa à reparação civil de danos ambientais decorrentes do desmatamento de 111,23 hectares na Gleba Federal Juma, localizada no município de Apuí/AM, sendo 75 hectares atribuídos ao réu AGENOR MATES, conforme identificação no Cadastro Ambiental Rural (CAR). O desmatamento foi detectado por imagens de satélite do Projeto Amazônia Protege (PRODES/2018), sem apresentação de licença ambiental válida.
+
+b) Natureza propter rem e solidária das Obrigações Ambientais
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, mesmo que o réu alegue não ser o causador direto dos danos, a responsabilidade por sua reparação deve ser mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+O CAR indica que AGENOR MATES é o proprietário da área degradada (Id. 235434890, pág. 03). Esse ponto, inclusive, é incontroverso, pois nem mesmo o réu o refuta.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+c) Da Prova
+
+Os danos narrados na inicial estão cabalmente comprovados (Ids.
+
+1662583954 e 235434890 e 1096048773). A utilização de imagens de satélite do PRODES, aliada à sobreposição com o Cadastro Ambiental Rural (CAR) do réu e aos documentos técnicos produzidos pelo IBAMA e pelo Ministério Público Federal, constitui prova robusta e suficiente para demonstrar o desmatamento da área de 75 hectares atribuída ao requerido.
+
+O TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+A utilização de provas de georreferenciamento no presente feito é plenamente justificável, conforme demonstrado pelo Ministério Público Federal, que embasou sua atuação nos dados técnicos do Projeto Amazônia Protege. As imagens de satélite do PRODES/INPE, sobrepostas ao Cadastro Ambiental Rural (CAR), permitiram a identificação precisa da área desmatada e sua vinculação ao requerido. Além disso, o
+
+MPF destacou que essa metodologia é reconhecida por sua alta precisão e segurança técnica, sendo inclusive respaldada pela Resolução CNJ nº 433/2021, que admite o sensoriamento remoto como meio legítimo de prova em ações ambientais.
+
+A tese de ausência de nexo causal sustentada pelo réu não merece prosperar. Conforme demonstrado nos autos, o desmatamento de 111,23 hectares, sendo 75 hectares sobrepostos ao CAR de titularidade do requerido, foi identificado por meio de tecnologia de georreferenciamento do Projeto Amazônia Protege, com base em imagens do PRODES/INPE.
+
+Como já demonstrado, a jurisprudência consolidada do Superior Tribunal de Justiça reconhece que, em matéria ambiental, a responsabilidade é objetiva e propter rem, de modo que a vinculação entre o dano e o imóvel é suficiente para ensejar a responsabilização, independentemente da comprovação da autoria direta da conduta lesiva.
+
+Assim, estando o réu vinculado à área degradada, presume-se o nexo de causalidade necessário para sua responsabilização, competindo-lhe demonstrar a regularidade ambiental ou a ausência de vínculo fático com o dano, ônus do qual não se desincumbiu.
+
+Diante da comprovação da degradação ambiental, resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+d) Reparação e Indenização por Danos Materiais e Morais
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado da Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou
+
+tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária parcialmente provida (REO 0000875-85.2018.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN,
+
+TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+No caso, baseado na NOT. TEC. 02001.000483/2016-33 DBFLO/IBAMA, além do pleito de reparação, o MPF requereu indenização por dano material no valor de R$ 805.650,00. Não se trata de dano interino, e sim dano para recuperação da área, o qual somente deve ser adimplido pela parte ré em caso de impossibilidade de recuperação in natura.
+
+Desse modo, sob pena de bis in idem, deve ser afastada, a condenação por dano material, sem prejuízo de, em caso de descumprimento, eventual conversão da obrigação de reparar em perdas e danos, inclusive na fase de cumprimento de sentença.
+
+Por fim, conforme o entendimento firmado pelo STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+De fato, a jurisprudência pátria reconhece que o dano moral coletivo ambiental decorre da ofensa a valores fundamentais da coletividade, como o equilíbrio ecológico e o direito ao meio ambiente ecologicamente equilibrado, sendo desnecessária a demonstração de sofrimento individual ou de abalo psíquico mensurável.
+
+No presente caso, o desmatamento ilegal de 75 hectares de floresta amazônica, em área de proteção federal, afeta diretamente o patrimônio ambiental difuso e compromete o bem-estar das presentes e futuras gerações, configurando lesão relevante à esfera extrapatrimonial da coletividade. A gravidade do ilícito, sua extensão e o contexto de recorrência de desmatamentos na região são suficientes para justificar a reparação moral coletiva, conforme precedentes do STJ e entendimento doutrinário consolidado.
+
+Desse modo, a alegação do réu de ausência de elementos caracterizadores do dano moral coletivo não se sustenta.
+
+O valor da indenização será fixado com base em 5% do valor dos danos materiais, conforme parâmetros jurisprudenciais. Veja-se:
+
+AMBIENTAL. APELAÇÃO. AÇÃO CIVIL PÚBLICA. PROJETO AMAZÔNIA
+
+PROTEGE. DESMATAMENTO OCORRIDO NA FLORESTA AMAZÔNICA. DANOS
+
+MORAIS COLETIVOS. POSSIBILIDADE. REPARAÇÃO INTEGRAL. SÚMULA 629
+
+DO STJ. DESNECESSIDADE DE COMPROVAÇÃO DE DOR OU DOS EFEITOS DA
+
+DEGRADAÇÃO AMBIENTAL. ARTIGO 18 DA LEI 7.347/1985. HONORÁRIOS
+
+ADVOCATÍCIOS. NÃO CABIMENTO. RECURSO PROVIDO. 1. A questão em análise é quanto ao cabimento de indenização por danos morais coletivos nos casos de desmatamento na Floresta Amazônica. 2. No sistema jurídico brasileiro é consagrado o princípio da reparação integral do dano ambiental. Isso significa que os responsáveis devem arcar com todas as consequências decorrentes de suas ações prejudiciais ao meio ambiente. Nesse sentido, o Superior Tribunal de Justiça firmou o seguinte entendimento na Súmula 629: "Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar". 3. A reparação por dano moral coletivo decorrente de danos ambientais é um instituto que deve ser empregado como resposta a qualquer violação do direito a um meio ambiente equilibrado e, para que seja estabelecido, não é necessário que seja: a) demonstrada a extensão econômica da degradação causada e b)
+
+apresentadas evidências de sofrimento ou prejuízo, principalmente quando se trata de desmatamento no bioma amazônico. Precedentes do STJ e deste Tribunal. 4. No caso em análise, a parte apelada foi condenada pelo desmatamento de 84,52 hectares em área de floresta amazônica. 5. "Na fixação do quantum indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais." (AC 0025802- 23.2010.4.01.3900, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, TRF 1 - SEXTA TURMA, PJe 10/04/2023). In casu, danos morais coletivos fixados em R$ 45.395,69 (quarenta e cinco mil, trezentos e noventa e cinco reais e sessenta e nove centavos). 6. O STJ afirmou que "em favor da simetria, a previsão do art. 18 da Lei 7.347/1985 deve ser interpretada também em favor do requerido em ação civil pública. Assim, a impossibilidade de condenação do Ministério Público ou da União em honorários advocatícios - salvo comprovada má-fé - impede serem beneficiados quando vencedores na ação civil pública" (STJ, AgInt no AREsp 996.192/SP, Rel. Ministro Benedito Gonçalves, Primeira Turma, DJe 30/8/2017). No mesmo sentido: AgInt no REsp 1.531.504/CE, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 21/9/2016; AgInt no REsp 1.127.319/SC, Rel. Ministro Sérgio Kukina, Primeira Turma, DJe 18/8/2017; AgInt no REsp 1.435.350/RJ, Rel. Ministro Humberto Martins, Segunda Turma, DJe 31/8/2016; REsp 1.374.541/RJ, Rel. Ministro Gurgel de Faria, Primeira Turma, DJe 16/8/2017. Sendo assim, como no presente caso não houve má-fé da parte apelada, não deve existir a condenação em honorários advocatícios em favor do IBAMA.
+
+(AC 1007577-65.2020.4.01.4100, JUIZ FEDERAL WILTON SOBRINHO DA SILVA, TRF1 - DÉCIMA-PRIMEIRA TURMA, PJe 17/03/2025 PAG.)
+
+A tese de desproporcionalidade do montante fixado a título de indenização por dano material não merece acolhimento. O valor pleiteado na inicial, de R$ 10.742,00 por hectare desmatado, foi estabelecido com base na Nota Técnica nº 02001.000483/2016-33 – DBFLO/IBAMA, que apresenta metodologia objetiva e fundamentada para a valoração do dano ambiental, considerando os custos reais de restauração, fiscalização, repressão e o prejuízo à coletividade. Trata-se de parâmetro técnico adotado uniformemente em ações similares, inclusive reconhecido pelo Poder Judiciário em diversos precedentes (AC 1000211-06.2019.4.01.4101, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN, TRF1 -
+
+DÉCIMA-SEGUNDA TURMA, PJe 28/02/2025), o que confere segurança jurídica e isonomia no tratamento de casos análogos. Ademais, o requerido não apresentou
+
+elementos técnicos ou laudo alternativo que demonstrem excesso no valor estimado, limitando-se a alegações genéricas.
+
+Assim, não há qualquer violação aos princípios da razoabilidade e da proporcionalidade, devendo o montante indicado a título de dano material, que servirá de base para o cálculo do dano moral, ser integralmente mantido.
+
+III - DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTES OS PEDIDOS feitos na presente ação civil pública, para, na forma do inciso I do art. 487 do CPC, condenar o réu AGENOR MATES a:
+
+a) cumprir a obrigação de proceder ao reflorestamento da área desmatada de 75 hectares indicada no Laudo referente ao PRODES-15581, mediante apresentação, em até 60 dias, de Projeto de Recuperação de Área Degradada (PRAD) perante o IBAMA, sob pena de multa diária de R$ 5.000,00; e
+
+b) pagar indenização por danos morais coletivos, no valor de R$ 40.282,50, correspondente a 5% do montante de dano material, com incidência de juros e correção monetária na forma do Manual de Cálculos da Justiça Federal.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, § 3º, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Publique-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+NEYMENSON ARÃ DOS SANTOS
+
+JUIZ FEDERAL SUBSTITUTO
+
+Em auxílio à 7ª Vara Federal Ambiental e Agrária da SJAM
+
+Assinado eletronicamente por: NEYMENSON ARA DOS SANTOS - 03/04/2025

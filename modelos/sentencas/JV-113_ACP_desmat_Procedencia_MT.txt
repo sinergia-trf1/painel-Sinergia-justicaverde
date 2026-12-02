@@ -1,0 +1,166 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-113
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000351-76.2019.4.01.3604
+Juízo: Vara Federal Cível e Criminal da SSJ de Diamantino-MT (Diamantino/MT)
+Tipo: Sentença tipo A · Data: 14/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Nexo causal
+Municípios citados: Tapurah
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Diamantino-MT
+
+Vara Federal Cível e Criminal da SSJ de Diamantino-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1000351-76.2019.4.01.3604
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: LUCIANO AUGUSTO MONTEIRO DE SOUZA, ANTONIO BENEDITO DE SANTANA, INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA
+
+Advogado do(a) REU: NEUDI GALLI - MT6562/B
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+Trata-se de ação civil pública proposta pelo Ministério Público Federal em face de Antônio Benedito de Santana, Luciano Augusto Monteiro de Souza e do INCRA, com o objetivo de reparação por dano ambiental decorrente do desmatamento de 130,6 hectares de floresta amazônica, sem autorização, no Projeto de Assentamento Tapurah/Itanhangá, Município de Tapurah/MT (ID 122265355).
+
+Foi requerido o reconhecimento da responsabilidade civil dos réus, com pedido de recomposição ambiental ou indenização de R$ 1.402.905,20. A tutela de evidência foi parcialmente apreciada na decisão de ID 134245365, com deferimento da inversão do ônus da prova e indeferimento da tutela liminar.
+
+O INCRA apresentou contestação (ID 246143931) alegando ausência de responsabilidade e destacando que os ocupantes estavam irregulares. Os réus apresentaram contestação conjunta (ID 1842351149), negando a prática de desmatamento e requerendo perícia.
+
+II - Fundamentação
+
+1. Preliminares
+
+A única preliminar apresentada foi pelo INCRA, a quem foi arguida a ausência de interesse processual por já ter firmado termo de compromisso com o Ministério Público Federal no Estado de Mato Grosso (ID 246143931). No entanto, conforme corretamente decidido na fase de saneamento (ID 2152105808), tal alegação não se refere a pressuposto processual objetivo ou condição da ação, mas diz respeito ao mérito da demanda, uma vez que pressupõe exame da conduta da autarquia e da relação fática com o dano ambiental descrito na exordial. Assim, deixo para apreciá-la conjuntamente com a análise de mérito.
+
+Superada a análise preliminar, passo ao exame das questões de fundo.
+
+2. Mérito
+
+As questões suscitadas nos autos dizem respeito à responsabilização civil ambiental por desmatamento ilegal ocorrido em área de vegetação nativa da Amazônia Legal, sem autorização do órgão competente, com fundamento no regime jurídico da Política Nacional do Meio Ambiente (Lei nº 6.938/81), nos princípios constitucionais ambientais (art. 225 da CF), e no sistema processual de tutela coletiva.
+
+A análise demanda a apreciação de três eixos fundamentais: (i) a existência do dano ambiental, (ii) o nexo de causalidade com o espólio réu e (iii) a extensão da responsabilidade civil, incluindo a cumulação de obrigações de fazer e de indenizar, além da validade da inversão do ônus da prova.
+
+2.1. Da existência do dano ambiental e sua prova
+
+A constatação do dano ambiental, na presente ação, decorre de elementos técnicos e administrativos consistentes e convergentes, que permitem reconhecer a supressão de vegetação nativa em área de floresta amazônica, sem a devida autorização legal.
+
+Conforme já mencionado, o Auto de Infração nº 681433-D, lavrado pelo IBAMA em 22/05/2013 (ID 122265355), descreve de forma objetiva a existência de desmatamento de 130,6 hectares de floresta nativa nos lotes 1030 e 1031, inseridos no Projeto de Assentamento Tapurah/Itanhangá, no Município de Tapurah/MT. A autuação ocorreu no contexto de fiscalização ordinária do órgão ambiental federal e foi corroborada por outros elementos técnicos.
+
+O Laudo de Perícia Criminal Federal nº 2424/2017 – INC/DITEC/PF, elaborado por peritos da Polícia Federal, confirma a ocorrência da supressão vegetal sem autorização, estabelecendo de forma precisa a extensão do dano e seu período de ocorrência, compreendido entre 09/02/2012 e 17/06/2016. O documento emprega análise por sensoriamento remoto, comparando imagens de satélite e identificando alteração drástica na cobertura florestal.
+
+Os documentos públicos mencionados possuem presunção de veracidade e legitimidade, nos termos do art. 405 do CPC/2015 e da jurisprudência consolidada dos tribunais superiores. A defesa não apresentou contraprova técnica capaz de infirmar a robustez dos elementos constantes nos autos.
+
+Ademais, os danos descritos referem-se à supressão de floresta amazônica, bioma expressamente protegido pelo art. 225, §4º, da Constituição Federal. A retirada de cobertura vegetal em tais áreas, sem autorização ambiental válida, configura infração ambiental por si só, bastando a demonstração do corte ou supressão para se configurar o ilícito. A jurisprudência do STJ é pacífica no sentido de que, em tais hipóteses, o dano é presumido, independentemente da demonstração de consequências ecológicas específicas.
+
+Portanto, restou comprovada de forma inequívoca a existência do dano ambiental, tanto pela documentação administrativa e pericial quanto pela ausência de qualquer licença ambiental apta a autorizar a atividade constatada.
+
+2.2. Do nexo de causalidade e da responsabilidade dos réus
+
+A configuração da responsabilidade civil ambiental requer, além do dano, a presença do nexo de causalidade entre a conduta do agente e o prejuízo causado ao meio ambiente. No caso concreto, tal nexo se estabelece a partir do exercício da posse fática da área degradada por Antônio Benedito de Santana e Luciano Augusto Monteiro de Souza, durante período que coincide com o início da degradação ambiental verificada nos autos.
+
+Conforme reconhecido pelos próprios réus em sua contestação (ID 1842351149), ambos exerceram a posse sobre os lotes entre fevereiro de 2012 e março de 2013. O Laudo de Perícia Criminal Federal (ID 122265355) aponta que o desmatamento se iniciou em fevereiro de 2012, ou seja, exatamente durante o período de permanência dos requeridos na área.
+
+Ainda que aleguem não terem promovido o corte da vegetação, é inegável que assumiram o risco pela integridade ambiental do imóvel ocupado irregularmente. O exercício da posse de imóvel público rural sem titulação válida não exime de responsabilidade, sobretudo quando há tolerância com a degradação ou omissão no dever de guarda do patrimônio ambiental.
+
+Nos termos do art. 14, §1º, da Lei nº 6.938/81, a responsabilidade ambiental é objetiva, baseada na teoria do risco integral. Basta a existência do dano e o vínculo material ou jurídico do agente com a atividade lesiva para atrair o dever de reparação. Não se exige demonstração de dolo ou culpa, tampouco se admite a escusa baseada em responsabilidade de terceiros, sobretudo quando os ocupantes não adotam qualquer providência para prevenir o dano, interrompê-lo ou comunicá-lo aos órgãos competentes.
+
+A obrigação de reparar o dano ambiental possui natureza propter rem, vinculando-se ao bem jurídico — no caso, o imóvel rural — e não exclusivamente à conduta subjetiva do agente. A Súmula 623 do STJ pacificou esse entendimento:
+
+“As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+A responsabilização do proprietário da área — ainda que não tenha sido o autor direto da degradação — decorre da sua posição de titular de um bem que tem implicações socioambientais. O domínio de imóvel em área de preservação ou de floresta amazônica, como no presente caso, impõe um ônus ambiental, fundado no princípio da função socioambiental da propriedade rural.
+
+Acresce que os réus não produziram contraprova eficaz, nem requereram medidas técnicas em
+
+tempo hábil que pudessem afastar o vínculo com os fatos. O pedido genérico de prova pericial, desacompanhado de quesitos específicos ou fundamentos técnicos, não afasta a presunção gerada pelos documentos públicos.
+
+Dessa forma, diante da prova do dano, da posse dos imóveis no período inicial da degradação e da ausência de conduta preventiva ou mitigatória, impõe-se o reconhecimento da responsabilidade civil ambiental dos réus, nos termos da legislação vigente e dos princípios constitucionais da precaução e da prevenção.
+
+2.3. Da Responsabilidade do INCRA
+
+O INCRA sustenta ausência de responsabilidade por não ter praticado o ato lesivo e por haver promovido medidas administrativas de retomada da posse. Ainda menciona termo de compromisso com o MPF em outras ações e ausência de nexo causal direto (ID 246143931).
+
+Todavia, o dano ocorreu em área de reforma agrária sob sua administração, conforme comprovado no espelho do SIPRA e no Relatório do próprio INCRA (ID 246143937). Houve falha na fiscalização, ausência de medidas preventivas eficazes e permanência da ocupação irregular por anos, mesmo após o embargo do IBAMA.
+
+Nos termos do art. 37, §6º, da CF, a omissão administrativa relevante – especialmente quanto ao dever de cuidado ambiental e de gestão fundiária – atrai a responsabilidade objetiva da autarquia , nos termos da doutrina majoritária e da jurisprudência pacífica do STJ e do TRF1. Ainda que o termo de compromisso possa ter efeitos em outras demandas, não tem o condão de afastar a jurisdição do Poder Judiciário para reconhecer a responsabilidade e determinar obrigações específicas no caso concreto.
+
+3. Dever de Reparação e Indenização
+
+Nos termos do art. 14, §1º, da Lei nº 6.938/81, a reparação do dano ambiental deve, preferencialmente, ocorrer por recomposição in natura. Somente na impossibilidade técnica ou prática dessa medida é que se admite a conversão da obrigação em indenização pecuniária.
+
+No caso em tela, o MPF formula pedido principal de recomposição total da área de 130,6 ha, e pedido subsidiário de indenização no valor de R$ 1.402.905,20. Tal valor foi calculado com base em parâmetros técnicos de recomposição florestal, segundo metodologia regularmente utilizada pelo IBAMA, como informado no procedimento administrativo (ID 122265355).
+
+Não há prova nos autos de que a recomposição seja inviável. Assim, deve ser acolhido o pedido principal.
+
+4. Das Obrigações do INCRA
+
+Nos termos do Decreto nº 9.311/2018 e da Lei nº 8.629/93, compete ao INCRA a adoção de medidas de regularização ambiental nos projetos de assentamento. São legalmente exigíveis:
+
+Cadastro Ambiental Rural (CAR);
+
+Adesão ao Programa de Regularização Ambiental (PRA);
+
+Vistoria e assistência técnica aos ocupantes;
+
+Medidas para retomada de lotes ocupados irregularmente.
+
+Tais obrigações não decorrem apenas da responsabilidade pelo dano, mas do dever legal de gestão pública ambiental adequada. Assim, acolhe-se o pedido de imposição de obrigações de fazer ao INCRA, nos exatos termos da inicial.
+
+III – Dispositivo
+
+Ante o exposto, com fundamento no art. 487, I, do CPC, julgo procedente a Ação Civil Pública movida pelo Ministério Público Federal para:
+
+1. Condenar solidariamente os réus Antônio Benedito de Santana e Luciano Augusto Monteiro de Souza:
+
+1.1. A promoverem a recomposição integral da área degradada correspondente a 130,6 hectares de floresta nativa no Projeto de Assentamento Tapurah/Itanhangá, Município de Tapurah/MT (Lotes 1030 e 1031), em conformidade com plano técnico de recuperação a ser aprovado pelo órgão ambiental competente, no prazo de 90 (noventa) dias, sob pena de multa diária de R$ 10.000,00 (dez mil reais);
+
+1.2. Subsidiariamente, na hipótese de inviabilidade técnica da recomposição ou inércia injustificada, ao pagamento de indenização no valor de R$ 1.402.905,20, com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública).
+
+2. Determinar aos réus particulares:
+
+2.1. A cessação imediata de qualquer forma de exploração econômica, ocupação ou uso da área degradada, nos termos do Termo de Embargo nº 617296-C, enquanto não houver a completa regularização ambiental;
+
+2.2. A abstenção de requerer ou utilizar linhas de crédito agrícola, incentivos fiscais ou benefícios vinculados à propriedade ou exploração da área embargada, até a integral regularização ambiental.
+
+3. Determinar ao Instituto Nacional de Colonização e Reforma Agrária – INCRA:
+
+3.1. Que proceda, no prazo de 60 (sessenta) dias, à vistoria in loco, levantamento de ocupantes, georreferenciamento e cadastro ambiental rural (CAR) dos lotes 1030 e 1031 do Projeto de Assentamento Tapurah/Itanhangá, adotando as medidas necessárias para a adesão ao Programa de Regularização Ambiental (PRA) e, se for o caso, para a retomada administrativa da área;
+
+3.2. Que apresente relatório técnico detalhado dessas providências, a ser juntado aos autos em até 30 (trinta) dias após o prazo acima, sob pena de multa diária de R$ 500,00 (quinhentos reais), limitada a R$ 50.000,00 (cinquenta mil reais), sem prejuízo de responsabilização funcional.
+
+4. Determinar a averbação da condenação de recomposição da área destruída na
+
+matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+5. Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+6. Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Diamantino-MT, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 14/04/2025

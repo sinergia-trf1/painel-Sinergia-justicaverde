@@ -1,0 +1,204 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-410
+Procedimento comum (anulatória e outras) · APP e reserva legal · Improcedência
+Processo: 1019943-16.2022.4.01.3600
+Juízo: 1ª Vara Federal Cível e Agrária da SJMT (Cuiabá/MT)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Improcedência
+Temas: APP e reserva legal; Auto de infração, multa e embargo; Prescrição na esfera cível; Licenciamento
+Pontos enfrentados: Embargo da área; Cadastro Ambiental Rural (CAR); Prescrição; Tutela de urgência na sentença
+Municípios citados: Comodoro
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Mato Grosso
+
+1ª Vara Federal Cível e Agrária da SJMT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1019943-16.2022.4.01.3600
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MARIO CALDAS e outros
+
+REPRESENTANTES POLO ATIVO: MATEUS CASSIO LOPES DE LIMA - MT19495/O
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS
+
+RENOVAVEIS - IBAMA
+
+Justiça Verde - Projeto de Priorização da Jurisdição Ambiental
+
+SENTENÇA
+
+Trata-se de ação anulatória de auto de infração ambiental, ajuizada por Mario Caldas e Lucia Boiko em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, na qual se requer a declaração de nulidade do Auto de Infração n. 14/E e do Termo de Embargo n. 709733/E, lavrados em 11/11/2015, no município de Comodoro/MT, por suposta destruição de 34,18 hectares de floresta nativa sem licença ambiental, com aplicação de multa no valor de R$ 175.000,00.
+
+A parte autora alega, em síntese, que a área embargada já foi objeto de sanção e posterior desembargo pela SEMA/MT (Secretaria Estadual de Meio Ambiente de Mato Grosso), por meio de decisão proferida em 01/12/2021, encontrando-se em situação de regularidade ambiental, amparada por CAR n. 69963/2017 e APF n. 16934/2020. Sustenta a ocorrência de bis in idem, diante da dupla penalização pelos mesmos fatos, e argumenta que a competência do IBAMA seria subsidiária, nos termos da Lei Complementar n. 140/2011, por tratar-se de área de competência estadual.
+
+Requereu tutela de urgência para suspensão imediata das sanções administrativas, o que foi indeferido pelo juízo por meio da decisão id 1880692683, sob o fundamento de que não restaram comprovados os requisitos do art. 300 do CPC, especialmente no que tange à probabilidade do direito, considerando a
+
+ausência de decisão administrativa final sobre o processo autuador e a alegada persistência de irregularidade ambiental não sanada.
+
+Na contestação (id 1891872647), o IBAMA sustentou a legalidade da autuação com base na competência fiscalizatória comum dos entes federativos, prevista no art. 23 da CF/88 e regulamentada pela LC 140/2011, afirmando que a existência de licenciamento ambiental estadual não exclui o poder de polícia ambiental da autarquia federal. Ressaltou que a multa imposta segue critérios objetivos previstos no art. 50 do Decreto n. 6.514/2008, com valor fixado em R$ 5.000,00 por hectare, sem margem para aplicação de atenuantes, por se tratar de multa fechada. Requereu a improcedência do pedido. Defendeu a necessidade de manutenção do termo de embargo, uma vez que a propriedade da parte autora não atende aos requisitos de regularidade ambiental previstos do Decreto n. 6.514/2008 , art. 15-B.
+
+A parte autora apresentou réplica à contestação (id 1941301653), reiterando os argumentos da inicial e enfatizando a prevalência das decisões da SEMA/MT sobre as do IBAMA, quando demonstrada a incompatibilidade, conforme jurisprudência da Quinta Turma do TRF1. Alegou que o embargo mantido pela autarquia federal, em contrariedade à liberação pelo órgão estadual competente, configura violação à dignidade da pessoa humana, ao direito de propriedade e ao princípio da confiança legítima.
+
+Em sequência, os autores apresentaram manifestação adicional (id 2143267050) na qual alegam a ocorrência de prescrição da pretensão punitiva da Administração Pública, com base no art. 21 do Decreto n. 6.514/2008, argumentando que entre a lavratura do auto (02/04/2019) e a data da manifestação (16/08/2024), transcorreram mais de 5 anos sem decisão final no processo administrativo. Anexaram documentos comprobatórios da ausência de decisão definitiva e citaram jurisprudência do TRF1 e TRF4 reconhecendo a prescrição quinquenal em hipóteses semelhantes.
+
+É o relatório.
+
+Da fundamentação e decisão.
+
+Da Prescrição da Pretensão Punitiva
+
+Inicialmente afasto a tese de prescrição da pretensão punitiva administrativa, suscitada pela parte autora em sua última manifestação nos autos.
+
+Destaco, nesse sentido, que muito embora o art. 21 do Decreto n. 6.514/2008 tenha fixado em cinco anos o prazo para apuração da prática de infrações contra o meio ambiente (na verdade reproduzindo em parte o art. 1º da Lei n. 9.873/99), referido prazo se encontra sujeito a diversos marcos interruptivos nos moldes do art. 22 do mesmo decreto (a exemplo do art. 2º da Lei n. 9.873/99) os quais, no caso presente, afastam a tese de prescrição. Confira-se, in verbis, as disposições do Decreto n. 6.514/2008:
+
+Art. 21. Prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado.
+
+§ 1o Considera-se iniciada a ação de apuração de infração ambiental pela administração com a lavratura do auto de infração.
+
+§ 2o Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade
+
+funcional decorrente da paralisação.
+
+Art. 22. Interrompe-se a prescrição:
+
+I - pelo recebimento do auto de infração ou pela cientificação do infrator por qualquer outro meio, inclusive por edital;
+
+II - por qualquer ato inequívoco da administração que importe apuração do fato; e
+
+III - pela decisão condenatória recorrível.
+
+Parágrafo único. Considera-se ato inequívoco da administração, para o efeito do que dispõe o inciso II, aqueles que impliquem instrução do processo.
+
+No caso dos autos, o IBAMA estimou a ocorrência da infração (desmate ilegal de 34,18 ha) em data posterior a 04/12/2010, consoante imagens de satélite que instruem o processo administrativo (id 1300998748, fls. 12). A autuação, datada de 11/11/2015 ocorreu, portanto, antes de escoados os cinco anos previstos no caput do art. 21 do Decreto n. 6.514/2008, iniciando-se aí a ação de apuração da infração (§1º do art. 21).
+
+Na sequência, houve a cientificação do infrator acerca da autuação, por meio de edital publicado no DOU de 07 de abril de 2016 (id 1300998748, fls. 32), ocasião em que a prescrição restou interrompida nos termos do inciso I do art. 22 do decreto já mencionado).
+
+Ato contínuo, observa-se que o auto de infração foi homologado pela autoridade julgadora em primeira instância na data de 26/03/2018 (id 1300998748, fls. 62), configurando-se novo marco interruptivo, desta feita nos moldes do inciso III do art. 22 do Decreto n. 6.514/2008.
+
+Por fim, na data de 07/05/2019, o IBAMA realizou vistoria in loco no local da infração ambiental, consoante Relatório de Vistoria nº 2/2019-NUFIS-MT/DITEC-MT/SUPES-MT, juntado ao id 1300998748, ato que ensejou nova interrupção da prescrição, por se tratar de ato voltado à apuração do fato, conforme dispões o inciso III do art. 22 do decreto já acima citado.
+
+Nesse passo, observa-se que, em tese, teria o IBAMA até a data de 07/05/2024 para julgar o recurso interposto pela parte autora em sede de processo administrativo (veja-se que a peça id 1300998748, fls. 74, foi recebida como recurso, consoante despacho proferido no id 1300998748, fls. 87). Todavia não se tem notícia nos autos do atual estado do Processo Administrativo n. 02001.007080/2015-34, referente à autuação objeto do feito.
+
+Por conseguinte, em face da omissão da parte autora em colacionar ao processo a íntegra dos autos administrativos, não há como acolher a tese de prescrição, haja vista a ausência de comprovação documental da alegação. Por fim, registro que a peça id 2143267082, juntada pela parte autora para demonstrar a ocorrência da prescrição, afigura-se inservível para esta finalidade, uma vez que se refere a processo administrativo diverso, o qual tramita com o número 02013.002287/2019-15.
+
+Da Legalidade do Auto de Infração e do Termo de Embargo
+
+No tocante ao mérito dos pedidos formulados, verifica-se que a tese da parte autora assenta-se, principalmente, sobre a existência de bis in idem no tocante à aplicação de sanções sobre a área mencionada na inicial. Nesse sentido, argumentou que a mesma área já teria sido objeto de fiscalização por parte da
+
+Secretaria de Estado do Meio Ambiente do Mato Grosso, a qual houve por bem determinar o levantamento do termo de embargo ali imposto, por entender que já demonstrada a regularização ambiental necessária.
+
+Tais fundamentos, todavia, não merecem acolhida.
+
+Inicialmente cumpre frisar que a existência de prévia fiscalização estadual não afasta, por si só, a possibilidade de atuação do IBAMA, como órgão fiscalizador.
+
+Nesse sentido, irrepreensíveis os fundamentos lançados pelo magistrado que apreciou o pedido de tutela de urgência (id 1880692683), os quais ora reproduzo em parte:
+
+Registre-se, inicialmente, que, por força da norma inserta no art. 23, VI, parágrafo único da Constituição Federal, à União, Estados, Distrito Federal e Municípios fora atribuída competência comum para proteção ao meio ambiente e combate a poluição em qualquer de suas formas, cabendo à lei complementar a fixação de normas para a cooperação entre a União e os Estados, o Distrito Federal e os Municípios, tendo em vista o equilíbrio do desenvolvimento e do bem-estar em âmbito nacional. Assim, como se denota, a proteção ambiental trata-se de matéria da alçada de ambos os entes federativos, os quais receberam da Carta Magna a missão de unir e somar esforços para a materialização de meio ambiente sadio e equilibrado, consoante norma extraída do art. 225 da Constituição Federal.
+
+Destarte, regulamentando a norma constitucional acima descrita, a Lei Complementar n. 140/2011, fixou normas para a cooperação entre a União, Estados, Distrito Federal e Municípios nas ações administrativas decorrentes do exercício da competência comum delineada pelo art. 23 da Constituição Federal, estabelecendo que, embora a competência para “(...) lavrar auto de infração ambiental e instaurar processo administrativo para a apuração de infrações à legislação ambiental cometidas pelo empreendimento ou atividade licenciada ou autorizada” seja atribuída ao “(...) ao órgão responsável pelo licenciamento ou autorização, conforme o caso, de um empreendimento ou atividade (...)”, não atribuição “(...) não impede o exercício pelos entes federativos da atribuição comum de fiscalização da conformidade de empreendimentos e atividades efetiva ou potencialmente poluidores ou utilizadores de recursos naturais com a legislação ambiental em vigor, prevalecendo o auto de infração ambiental lavrado por órgão que detenha a atribuição de licenciamento ou autorização (...)”, consoante regra expressa no art. 17, § 3º de referida lei complementar.
+
+Por sua vez, a Lei n. 7.735/89, em seu art. 2º, atribuiu ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA a competência para exercer o poder de polícia ambiental e executar ações da Política Nacional do Meio Ambiente no que diz respeito ao controle da qualidade ambiental. Do mesmo modo, por força do art. 6º, IV da Lei n. 6.938/81 ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA foi conferida a qualidade de órgão executor do Sistema Nacional do Meio Ambiente (SISNAMA), competindo à autarquia executar e fazer executar, como ente federal, a políticas e as diretrizes fixadas para o meio ambiente.
+
+Outrossim, o art. 70, § 1º da Lei n. 9.605/98, disciplinou que “são autoridades competentes para lavrar auto de infração ambiental e instaurar processo administrativo os funcionários de órgãos ambientais integrantes do Sistema Nacional de Meio Ambiente - SISNAMA, designados para as atividades de fiscalização, bem como os agentes das Capitanias dos Portos, do Ministério da Marinha”. Logo, resta evidente que, em consonância com o art. 23, VI da Constituição Federal e
+
+a Legislação Federal acima transcrita, de forma comum e concorrente, todos os integrantes do SISNAMA possuem o dever de fiscalização quanto ao descumprimento das normas ambientais, impedindo degradações ambientais indevidas e lhes fornecendo instrumentos adequados para a prevenção e repressão de eventuais infrações contra a ordem ambiental.
+
+Não há que se falar, portanto, em incompetência do IBAMA para fiscalizar a área objeto do feito.
+
+Por outro lado, cumpre ressaltar que a alegação da parte autora, no sentido de que a área objeto da autuação do IBAMA coincidiria exatamente com a área objeto de fiscalização do órgão estadual, carece de comprovação. O que consta dos autos, inclusive mencionado na peça vestibular, é a proximidade de coordenadas geográficas lançadas no termo de embargo do órgão estadual com as coordenadas lançadas no termo de embargo lavrado pelo IBAMA, "podendo haver sobreposição com a área embargada pelo Ibama" , conforme no Relatório de Vistoria nº 2/2019-NUFIS-MT/DITEC-MT/SUPES-MT (id 1300998748).
+
+Observe-se que a SEMAS, conforme informado pelo IBAMA no relatório supra mencionado, embargou área total de 255,735 ha, conforme Termo de Embargo SEMA nº 121395, ao passo que o embargo do IBAMA incidiu apenas sobre 34,18 ha, isto é, aproximadamente 14% da área interditada pela secretaria estadual. Todavia, a questão, muito mais do que apenas análise documental, demandaria a realização de perícia técnica apta a atestar que as coordenadas geográficas seriam de fato coincidentes, providência não requerida nos autos pelo interessado.
+
+A ausência de comprovação da tese, portanto, enseja a sua rejeição.
+
+Por outro lado, ainda que este juízo considerasse a superposição de áreas, de forma parcial ou integral, o fato da secretaria de meio ambiente haver determinado o levantamento do Termo de Embargo SEMA nº 121395, lavrado na data de 05/09/2014, não ensejaria de pronto a adoção de idêntica providência por parte do IBAMA.
+
+Sobre o tema, reza o art. 15-B do Decreto n. 6514/2008 que "A cessação das penalidades de suspensão e embargo dependerá de decisão da autoridade ambiental após a apresentação, por parte do autuado, de documentação que regularize a obra ou atividade."
+
+No caso da Secretaria Estadual, a autoridade ambiental houve por bem entender atendidos os requisitos do dispositivo acima por meio da apresentação, pelo demandante, do Cadastro Ambiental Rural (CAR) n.69963/2017 devidamente validado, com delimitação das áreas de APP e Reserva Legal, conjuntamente com a Autorização Provisória de Funcionamento de Atividade Rural (APF) n. 16934/2020, ressaltando que "a autuada regularizou sua situação este órgão ambiental, no que diz respeito às atividades desenvolvidas em sua propriedade", determinando, assim, o desembargo da atividade agrícola (id 1300998750).
+
+Ocorre que ambos do documentos, em que peses sejam importantes instrumentos para a regularização das atividades agropecuárias em consonância com as normas ambientais, não ensejam a presunção de que as violações à legislação ambiental já estejam devidamente saneadas, autorizando de pronto a liberação de áreas sob embargo.
+
+Observem-se as razões lançadas na decisão que indeferiu a tutela de urgência:
+
+Destaque-se, entretanto, que o Cadastro Ambiental Rural – CAR foi criado pela Lei n. 12.651, de 2012, no âmbito do sistema nacional de informação sobre meio ambiente – SINIMA,
+
+regulamentado pelo Decreto n. 7.830/2012, que, em seu art. 2º, II, o define como sendo “(...) um registro eletrônico de abrangência nacional junto ao órgão ambiental competente, no âmbito do Sistema Nacional de Informações sobre Meio Ambiente – SINIMA, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e poses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento”.
+
+Desse modo, apesar de referido cadastro apresentar-se como instrumento fundamental no planejamento do imóvel rural e na recuperação de áreas degradadas, há que se reconhecer a sua característica de simples base de dados que, além de integrar informações ambientais, visando garantir o controle e monitoramento de desmatamento, também é requisito para o PRA – Programa de Regularização ambiental – PRA. Logo, apesar de representar ferramenta importante, por si só, o Cadastro Ambiental Rural – CAR, também não tem o condão de ilidir a autuação administrativa em comento.
+
+Há que se reforçar que, apesar dos Autores terem apresentado nos autos o documento CAR (Id n. 1300998753), à luz do documento de Id n. 1300998754, observa-se que a situação do imóvel ainda se encontra com cadastro pendente “analisado, aguardando atendimento a notificação”.
+
+Assim, passando ao largo da possível aprovação de seu Cadastro Ambiental Rural – CAR, tais condições não representam obrigatoriamente medida que possa impor ao IBAMA o imediato levantamento do embargo incidente sobre o imóvel rural em comento, mormente quando, de acordo com a manifestação de Id n. 1300998751, expedida em 07/05/2019, mostra-se comprovado que, embora a área dos Autores possua ordem de embargo, “há o desenvolvimento de atividades agrícolas com o plantio de culturas anuais, no caso, área cultivada com soja, recém-colhida”. Assim, não se mostra comprovado que os Autores tenham promovido qualquer medida que demonstre o cumprimento do Programa de Regularização Ambiental – PRA.
+
+Igualmente, há que se assentar que Autores não comprovaram a referida expedição da Autorização Provisória de Funcionamento de Atividade Rural – APF.
+
+A despeito disso, a despeito da disposição contida no art. 1º do Decreto Estadual n. 262, de 16/10/2019, com a redação conferida pelo Decreto n. 1606/2022, prever que expedição do documento em comento, no âmbito da Licença Ambiental Única, para autorizar o exercício da atividade de agricultura e pecuária extensiva e semi-extensiva até 31 de dezembro de 2023, pressupõe a devida inscrição do imóvel rural no Sistema Mato-grossense de Cadastro Ambiental Rural – SIMCAR e assinatura do Termo de Compromisso Ambiental – TCA, tal condição não confere presunção absoluta à regularização da área degradada e/ou a possibilidade de alteração dos termos de embargos legitimamente lavrados pelo IBAMA.
+
+Afasta-se, assim, a tese de que a área embargada pelo IBAMA estaria apta ao desembargo por meio da apresentação tão-somente do CAR e da APF.
+
+No tocante ao requisitos exigidos pela autoridade ambiental federal para levantamento de embargo, observa-se do Despacho nº 12500772/2022-OUVID-MT/SUPES-MT (id 1300998748) que as exigências ultrapassam a apresentação da documentação supra mencionada para adentrar na análise de informações sobre o passivo de reserva legal da propriedade, da situação do projeto de regularização ambiental no SIMCAR e, ainda, na apresentação de termo de compromisso de adesão projeto retro citado.
+
+Nesse sentido, a Manifestação Técnica nº 41/2022-UT-ALTA FLORESTA-MT/SUPES-MT (id 1300998748) do IBAMA:
+
+Conforme espelho do CAR MT69963/2017, cujo espelho segue copiado abaixo, as informações declaradas e o mapa base demonstram claramente que há passivo de reserva legal no imóvel, já que o imóvel está localizado em bioma amazônico (Portaria MMA 096/2008) e a área de vegetação nativa é inferior a 50% do imóvel:
+
+(...)
+
+O levantamento do embargo está condicionada à recuperação ambiental ou regularização ambiental, que deve ser implementada pelo atual ocupante do imóvel, haja vista que a responsabilidade pela reparação do dano é solidária e adere à propriedade, como obrigação propter rem. Em consulta à base de dados do SIMCAR/MT, em 27/05/2022, observa-se que, o CAR MT69963/2017 da Fazenda Paredão/Ricão, encontra-se com análise técnica e cadastral APROVADAS.
+
+(...)
+
+Entretanto, o Parecer Técnico de Analise do CAR emi9do pela SEMA/MT (SEI xxx) informa que o percentual de Reserva Legal do imóvel não atende aos Ar9gos 12, 67 e 68 da Lei 12.651/2012; que não há alternativa locacional para a área de reserva legal deficitária e que deverá ser regularizado no âmbito do PRA. De acordo com a Lei Complementar 592, de 26 de Maio de 2017 (Mato Grosso), a regularização dos passivos ambientais da propriedade se inicia com a inscrição no Cadastro Ambiental Rural (CAR), porém, cabe ao cadastrante, apresentar propostas de regularização de passivos, por meio da assinatura de Termos de Compromisso.
+
+(...)
+
+No âmbito do IBAMA, o entendimento ins9tucional fixado para fins de desembargo de empreendimentos rurais foi aprovado pelo Despacho Presidencial nº 6309610/2019-GABIN, que determina a aferição de licenciamento ambiental e comprovação da adoção de providências para regularizar o passivo ambiental ou a área que foi degradada. A manifestação conjunta da Coordenação de Apuração de Infrações Ambientais (CIAM) e Diretoria de Proteção Ambiental (DIPRO), acolhida em Despacho Presidencial [6309610] , exige regularização plena do imóvel e o licenciamento da atividade rural desenvolvida, quando passível
+
+(...)
+
+Muito embora as informações técnicas foram aprovadas pela SEMA/MT, há passivo de reserva legal não solucionado, que dever ser objeto de termo de compromisso com o órgão ambiental, para recomposição, nos termos previstos dos Decretos 1.031/2017 e 1.491/2018. Nota-se, portanto, que a a medida cautelar deve ser man9da, nos termos do ar9go 34 da INC 001/2021, combinado com o Artigo 15-B do Decreto Federal 6.514/2008
+
+Conclui-se, assim, que enquanto não adotadas a providências previstas na legislação estadual para a regularização do passivo de reserva legal existente na propriedade, não cabe a liberação da área embargada.
+
+Por fim, deve-se ressaltar que a parte autora sequer logrou demonstrar sua intenção em dar
+
+cumprimento à legislação ambiental aplicável, uma vez que o IBAMA, por meio de vistoria in loco, constatou que o embargo vem sendo descumprido em parte, ensejando, inclusive, novas autuação.
+
+Confira-se as informações lançadas no Relatório de Vistoria nº 2/2019-NUFIS-MT/DITEC- MT/SUPES-MT (id 1300998748):
+
+Em atendimento ao despacho Despacho nº 4827356/2019-NUFIS-MT/DITEC-MT/SUPESMT, foi realizada no dia 11 de Abril de 2019, uma diligencia na propriedade rural denominada Faz. Paredão de Coordenadas: 13°37’30”S e 60°15’ 00”W, localizada no município de Comodoro - MT. Verificou-se, que em parte da área de 34,18 ha que foi embargada pelo IBAMA, há o desenvolvimento de atividades agrícolas com o plantio de culturas anuais, no caso, área cultivada com soja, recém-colhida. A equipe de fiscalização percorreu todo o perímetro da área embargada, onde foi observado que parte da área está com vegetação em regeneração, porém outra parte totalizando 14,46 ha encontra se mecanizada, ainda com restos de culturas (soja recém-colhida), como pode ser observado no relatório fotográfico. Foi informado pelo preposto da Faz. Paredão, o senhor Nivaldo Magno de Oliveira, que a fazenda encontra se com áreas arrendadas para produtores de grãos. E que não sábia exatamente onde se localizava a área embargada, e que em seu entendimento a área embargada estava em processo de regeneração. Foi apresentado ao Sr. Nivaldo o local exato da área embargada pelo Ibama, mostrando que parte da área está sendo mecanizada e utilizada no plantio de grãos.
+
+Por conseguinte, não havendo iniciativa para regularização do passivo de reserva legal, bem como, persistindo os autores no descumprimento à legislação ambiental, merecem rejeição os pedidos formulado.
+
+Dispositivo
+
+Diante do exposto:
+
+1. JULGO IMPROCEDENTES os pedidos formulados para declaração de nulidade do Auto de Infração n. 14/E e do Termo de Embargo n. 709733/E;
+
+2. CONDENO os autores ao pagamento das custas processuais e honorários advocatícios fixados em 10% (dez por cento) sobre o valor da causa, na forma do inciso III, § 4º, do art. 85 do CPC;
+
+3. A atualização monetária da condenação deverá observar o Manual de Cálculos da Justiça Federal;
+
+Registre-se. Publique-se.
+
+Brasília, data e assinaturas eletrônica.
+
+assinatura eletrônica
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 03/04/2025

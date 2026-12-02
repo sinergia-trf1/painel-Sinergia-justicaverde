@@ -1,0 +1,160 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-177
+Ação civil pública · Unidades de conservação · Procedência parcial
+Processo: 1001184-62.2022.4.01.3904
+Juízo: Vara Federal Cível e Criminal da SSJ de Castanhal-PA (Castanhal/PA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência parcial
+Temas: Unidades de conservação; Dano ambiental e responsabilidade civil; Auto de infração, multa e embargo; Fauna e pesca
+Pontos enfrentados: Responsabilidade objetiva e risco integral; Nexo causal; Obrigação propter rem; Citação por edital
+Municípios citados: Bragança, Bragança-PA, Cachoeira
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Castanhal-PA
+
+Vara Federal Cível e Criminal da SSJ de Castanhal-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001184-62.2022.4.01.3904
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:EDILSON PEREIRA DA SILVA e outros
+
+Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+SENTENÇA
+
+Trata-se de ação civil pública por dano ambiental ajuizada pelo Ministério Público Federal, em face de Edilson Pereira da Silva, visando à sua responsabilização por realizar construção de um depósito no interior da Reserva Extrativista (RESEX) MAR Caeté Taperaçú, em desacordo com os objetivos da Unidade de Conservação, fato ocorrido no Município de Bragança/PA.
+
+A inicial relata que o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio lavrou o Auto de Infração nº 018650-B, impondo multa administrativa no valor de R$ 500,00, por atividade irregular em área protegida federal. Segundo a petição, a infração foi constatada em fiscalização realizada no dia 19/07/2019, quando o réu foi encontrado no local e reconheceu a propriedade da construção. O MPF requer, além da citação do réu, a condenação para: (i) restauração da área afetada; (ii) conversão da obrigação em perdas e danos, se impossível a reparação específica; (iii) imposição de multa diária por descumprimento de ordens judiciais; (iv) pagamento de custas; (v) reversão de valores ao IBAMA e ICMBio; (vi) autorização para apreensão e
+
+destruição de bens irregulares e (vii) inclusão de novos responsáveis conforme identificado em fiscalização.
+
+Tendo restado frustradas as tentativas de localização do réu, a citação se deu por edital.
+
+A Defensoria Pública da União, nomeada curadora especial, apresentou contestação sob o ID 2139328981, em que arguiu, preliminarmente, a nulidade da citação por edital, por ausência de exaurimento dos meios de localização, conforme exigido no art. 256, §3º, do CPC. Argumentou que não houve requisição de informações a órgãos públicos nem diligências nos endereços indicados pelos próprios autos (IDs 1408980769 e 1668304493). No mérito, alegou que a construção é de pequeno porte, voltada à guarda de materiais de pesca, sem impacto ambiental significativo. Defendeu a inexistência de prova de dano ambiental e do nexo de causalidade com a conduta, sustentando que a simples lavratura de auto de infração não supre essa exigência, conforme entendimento do STJ no REsp 1140549/MG.
+
+Em réplica apresentada sob o ID 2140513993, o MPF rebateu os argumentos da defesa. Quanto à citação por edital, defendeu sua regularidade com base em consultas a bases oficiais (TSE, Receita Federal, Detran, CAR, CadÚnico), sem sucesso na localização do réu, com posterior publicação do edital conforme o art. 257, I, do CPC. No mérito, reiterou a comprovação do dano ambiental, evidenciada pelo auto de infração, documentos fotográficos, confissão do réu e demais relatórios técnicos do ICMBio.
+
+Na fase própria, foram apresentadas alegações finais pelo MPF, constantes do ID 2149400836, nas quais reafirma que os documentos anexados à inicial são suficientes para comprovar a infração ambiental. Sustenta que a permanência da construção e as alterações feitas configuram reiteração da conduta lesiva e reforçam a necessidade de responsabilização do réu.
+
+A Defensoria Pública da União, por sua vez, apresentou suas alegações finais no ID 2154394343, reiterando a preliminar de nulidade da citação por edital, pelos mesmos fundamentos da contestação. No mérito, ratificou a ausência de comprovação de dano ambiental e o fato da construção ser destinada à atividade de pesca. Ressaltou que o ICMBio não verificou a extensão do dano, não se podendo presumir que a construção na toda construção em área de RESEX tenha gerado dano ambiental reparável.
+
+É o relatório.
+
+Da fundamentação e decisão.
+
+Inicialmente rejeito a preliminar de nulidade da citação via edital.
+
+Consoante se observa dos autos, o requerido foi procurado no endereço fornecido na inicial, não tendo sido encontrado pelo Oficial de Justiça, na forma da certidão lavrada no id 1500510347 - Pág. 14. Outrossim, o Ministério Público Federal asseverou, em sua réplica id 2140513993, que as buscas efetuadas em observância ao §3º do art. 256 do CPC, restaram infrutíferas, tendo assim lançado suas razões:
+
+De fato, intentou-se a localização do requerido nos endereços à disposição deste órgão ministerial, que incluem bases de dados cadastrais tais como do Superior Tribunal Eleitoral, da Receita Federal, dos órgãos de trânsito, do Cadastro Ambiental Rural, do CadÚnico, dentre outros. O endereço identificado foi fornecido ao MM. Juízo, e o requerido, ainda assim, não foi encontrado.
+
+Nesse passo, não há dúvida de que os pressupostos necessários à citação editalícia foram devidamente supridos, razão pela qual não vinga a alegação de nulidade suscitada pela DPU.
+
+Passo à apreciação do mérito dos pedidos.
+
+O direito ao meio ambiente ecologicamente equilibrado foi elevado à categoria de direito fundamental pelo art. 225 da Constituição Federal de 1988, ostentando, como um dos instrumentos de garantia de efetividade, a disposição inserta em seu §3º, no sentido de que “As condutas e atividades lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.”
+
+Significa dizer, portanto, que a par das consequências de cunho sancionatório decorrentes de conduta lesiva, deverá o infrator arcar ainda com os ônus de reparar os agravos causados ao meio ambiente como forma de mitigar ou compensar os reflexos negativos de seu ato junto à coletividade, titular maior do direito consagrado no artigo 225 da CF/88.
+
+Trata-se, aqui, do instituto da responsabilidade civil ambiental, o qual, em decorrência da relevância do bem tutelado, recebeu por parte do legislador infraconstitucional tratamento bem mais rigoroso do que o dispensado às responsabilidades civil e administrativa, positivando-se na modalidade objetiva, a qual sequer admite a discussão acerca da existência de culpa (teoria do risco integral).
+
+Destarte, dispõe o §1º do art. 4º da Lei de Política Nacional do Meio Ambiente (Lei n. 6.938/81), que:
+
+“Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade. O Ministério Público da União e dos Estados terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente.”
+
+A jurisprudência pátria, por seu turno, já fixou, por meio do Tema 707 do STJ , a tese de que "a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato..."
+
+Observa-se, portanto, que a configuração da responsabilidade civil ambiental terá como pressupostos a existência de uma conduta, lícita ou ilícita, o nexo causal e, por fim, o dano, sendo despicienda qualquer discussão acerca da existência de culpa do
+
+agente.
+
+Assim, com fulcro em tais pressupostos, passo à análise do caso em concreto.
+
+Com efeito, imputa-se ao requerido a violação ao art. 90 do Decreto n. 6.514/2008, o qual tipifica como infração administrativa ambiental "Realizar quaisquer atividades ou adotar conduta em desacordo com os objetivos da unidade de conservação, o seu plano de manejo e regulamentos: Multa de R$ 500,00 (quinhentos reais) a R$ 10.000,00 (dez mil reais). "
+
+Nesse passo, a construção de depósito em desacordo com o plano de manejo e regulamentos no interior da RESEX MAR Caeté Taperaçú se encontra devidamente comprovada por meio dos elementos trazidos aos autos.
+
+Destaco, inicialmente, o Auto de Infração acostado ao id 942619649 - Pág. 2 e as informações lançadas no RELATÓRIO DE FISCALIZAÇÃO - PARTE I (id 942619649 - Pág. 17/18):
+
+No dia 19/07/2019, às 08:00 h, a equipe de fiscais do ICMBio Bragança iniciou operação de rotina, em conformidade com a Ordem de Fiscalização Nº 07-NGI ICMBio Bragança (SEI Nº 5423871). E denúncia anexada ao processo (Doc Nº 9062258). Onde conforme roteiro predeterminado, seguiram para a comunidade do Castelo, no Município de Bragança-PA, no interior da RESEX MAR de Caeté Taperaçú. Ao chegar na referida comunidade, Logo fora identificado a construção denunciada (foto 01). E, fazendo busca do responsável, fora identificado o Senhor Edilson Pereira da Silva, CPF Nº 244.924.772-68. Docs pessoais anexados (foto 02 e 03). Ao iniciar a arguição, este confirmou que a referida construção era sua. Assim sendo, fora lavrado o Auto de Infração Nº 018650-B, enquadrado no Artigo 90, com a seguinte descrição: “Realizar quaisquer atividade, ou adotar conduta em desacordo com os objetivos da Unidade de Conservação, o seu plano de manejo e regulamentos (Construção de depósito), no interior da RESEX MAR Caeté Taperaçú”. Com a medida cautelar descrita no próprio auto de “Fica embargado a obra no local (construção de depósito)”. Ficando a multa valorada em R$ 500,00."
+
+Referido relatório se encontra ainda instruído com imagem fotográfica que registrou a construção irregular ainda em andamento, não havendo dúvida sobre a existência do depósito.
+
+É interessante frisar que o autuado não negou a existência do fato, apenas sustentou em sua defesa administrativa que a construção não seria utilizada para venda de mercadorias ou bebidas alcóolicas, mas apenas para guardar utensílios de pesca (id 942619649 - Pág. 6).
+
+Por fim, em resposta a pedido de informações formulado pelo MPF no bojo de procedimento investigatório, o ICMBio apresentou as seguintes informações (id 942619649 - Pág. 45):
+
+Relatório N° 2/2022 - ICMBio Bragança: Em resposta ao OF 764/2021/MPF/PR-PA/6º Ofício/MOPJ, referente ao Processo Nº 1.23.000.000870/2021-61. Relatamos os fatos descritos a seguir: Que no dia 16/02/2022, uma equipe do NGI ICMBio Bragança, dirigiu-se para a Comunidade do Castelo, no Município de Bragança/PA, interior da RESEX MAR Caeté Taperaçú, afim de fazer vistoria em construção irregular descrita no Processo Sei Nº 02122.001159/2019-17. Que fez constatação de que a construção continua no local e que sofreu ainda mais benfeitorias, conforme pode-se verificar nos registros fotográficos abaixo:
+
+Na sequência, foram juntadas 03 (três) imagens fotográficas que atestam que a construção irregular foi finalizada, não tendo sido obedecido o embargo determinado no auto de infração.
+
+Destaque-se que a Reserva Extrativista Marinha Caeté-Taperaçú, integra o Sistema Nacional de Unidades de Conservação da Natureza (SNUC), se constituindo em unidade de conservação de uso sustentável (inciso IV do art. 14 da Lei n. 9.985/1998).
+
+Trata-se, portanto, de espaço territorial sujeito a regime especial de administração e com garantias adequadas de proteção, estando assim definida pelo art. 18 da Lei n. 9.985/2000:
+
+Art. 18 A Reserva Extrativista é uma área utilizada por populações extrativistas tradicionais, cuja subsistência baseia-se no extrativismo e, complementarmente, na agricultura de subsistência e na criação de animais de pequeno porte, e tem como objetivos básicos proteger os meios de vida e a cultura dessas populações, e assegurar o uso sustentável dos recursos naturais da unidade.
+
+Nesse contexto, o uso da área, a gestão da unidade, bem como a utilização dos recursos naturais ali existentes devem observar estritamente as prescrições insertas em seu plano de manejo elaborado com fundamento nos objetivos gerais da UC.
+
+No caso dos autos, restou evidenciado que o demandado empreendeu construção em desacordo com o documento de manejo da área, havendo indícios de que o local não se destinava a depósito de pescados e utensílios de pesca, mas sim à comercialização de mercadorias e bebidas. Nesse sentido, destaque-se o teor da denúncia que deu ensejo à fiscalização do ICMBio, acostada ao id 942619649 - Pág. 11, a qual se refere à construção de um bar pelo ora requerido, bem como a parte II do relatório de fiscalização (id 942619649 - Pág. 22), no qual assinalou-se que a infração foi cometida para a obtenção de vantagem pecuniária. Tais elementos afastam a alegação da DPU no sentido de que o local se destinaria à guarda de utensílios de pesca e caracterizam suficientemente o ilícito ambiental.
+
+No tocante à identificação dos danos ambientais e sua quantificação, deve-se registrar que muito embora o ICMBio haja classificado o dano como leve, haja vista não se tratar de construção de grande extensão (id 942619649 - Pág. 22), não há como ser afastado o dever jurídico de que o autuado proceda à restauração da área atingida por sua conduta, promovendo a retirada de sua construção irregular do local.
+
+A medida encontra guarida não só na impossibilidade de uso do referido espaço para fins de comercialização de mercadorias e bebidas alcoólicas, consoante já ao norte exposto, mas igualmente na necessidade de se evitar que se inicie ocupação desordenada e irregular de áreas dentro da RESEX MAR de Caeté Taperaçú, voltadas à exploração de atividade econômica em desacordo com os objetivos da unidade de conservação.
+
+Ademais, a conduta do demandado em ignorar o embargo imposto pelo ICMBio sobre a obra, demonstra por si só a necessidade da intervenção judicial para que seja restabelecida a ordem jurídica.
+
+Corrobora o entendimento ora esposado o seguinte julgado do TRF da 1ª Região:
+
+CIVIL. AMBIENTAL. RESPONSABILIDADE CIVIL. AÇÃO CIVIL PÚBLICA
+
+AJUIZADA PELO MINISTÉRIO PÚBLICO FEDERAL. DEGRADAÇÃO DE ÁREA NO
+
+MUNICÍPIO DE CACHOEIRA/BA. ÁREA DE PRESERVAÇÃO PERMANENTE.
+
+RESPONSABILIDADE OBJETIVA. TEMA 707 DO STJ. RECURSO REPETITIVO.
+
+ART. 225, § 4º, DA CONSTITUIÇÃO FEDERAL. RESERVA EXTRATIVISTA DA BAÍA DO IGUAPE (RESEX) E RESERVA PARTICULAR DO PATRIMÔNIO
+
+NATURAL - RPPN (RESERVA DA PENINHA). RECUPERAÇÃO DA ÁREA
+
+DEGRADADA E DEMOLIÇÃO DE EDIFICAÇÃO IRREGULAR. OBRIGAÇÃO
+
+PROPTER REM. SENTENÇA MANTIDA. 1. Trata-se de apelação interposta pela parte ré em face de sentença proferida na Ação Civil Pública n.0044047- 68.2012.4.01.3300, ajuizada pelo Ministério Público Federal, que julgou parcialmente procedentes os pedidos, para condenar os réus, a: a) demolir as construções em área de proteção ambiental, como quiosques, atracadouro, rampas e muros de contenção; e b) recuperar a área degradada, conforme plano de recuperação a ser apresentado em trinta dias. 2. O STJ, em julgamento submetido ao rito do recurso repetitivo Tema Repetitivo 707 -, firmou entendimento no sentido de que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar. 3. A responsabilidade objetiva pelo dano ambiental tem previsão no art. 14, § 1º, da Lei n. 6.938/1981, recepcionado pelo art. 225, §§ 2º e 3º, da Constituição Federal, impondo ao empreendedor a obrigação de prevenir os riscos à saúde e ao meio ambiente (princípio da precaução) e à recuperação integral das condições ambientais do local degradado (princípios do poluidor-pagador e da reparação in integrum). 4. "A jurisprudência do Superior Tribunal de Justiça, pacificada no verbete da Súmula 623 desta Corte, reconhece que a responsabilidade civil por danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário do bem sua reparação, independentemente de ter sido ele o causador do dano" (AgInt no REsp n. 1.869.374/PR, relator Ministro GURGEL DE FARIA, Primeira Turma, julgado em 04/10/2021, DJe de 19/10/2021). 5. No caso dos autos, os réus foram autuados devido à edificação de prédio residencial, pier, quiosques, atracadouro, praia artificial e muros de contenção na Fazenda Alamão, nas margens do Rio Paraguaçu, Município de Cachoeira/BA, dentro da Reserva Extrativista da Baía do
+
+lguape (RESEX) e no entorno da Reserva Particular do Patrimônio Natural - RPPN (Reserva da Peninha), causando sérios danos ambientais. 6. Em vistoria realizada pelo Centro de Recursos Ambientais CRA, atual INEMA, na Fazenda Alamão, foi constatada a construção de quiosques e praia artificial à margem do Lagamar do Iguape, ficando evidente a ocorrência de danos ambientais, bem como a edificação de 1 atracadouro e de 5 quiosques de madeira sobre a água em estruturas de cimento e concreto, construções estas que estão localizadas dentro da RESEX Baía do Iguape, além de outras intervenções na faixa de orla, como a construção de muros de contenção e de rampas para as embarcações, conforme Relatório de Fiscalização Ambiental - RFA n. 0509/2006-102. 7. Como comprovado nos autos, por meio de relatórios elaborados pela fiscalização, corroborados por várias fotografias do local, as construções edificadas pelos proprietários da Fazenda Alamão, às margens do Rio Paraguaçu, além de terem causado graves danos ambientais, foram realizadas sem licenciamento ambiental e sem autorização dos órgãos ambientais, constatando-se lançamento de esgoto sanitário sem tratamento sobre as águas da RPPN da Peninha, e sobre área de mangue removido, transformado em praia artificial e, ainda, construção de chalés sobre espelho d'água da RESEX da Baia do Iguape, resultando na destruição de áreas de mangue e de mananciais situadas em área de preservação permanente. 8. A JUKGOLei n. 12.651/2012, que instituiu o novo Código Florestal, incluiu os manguezais e as faixas marginais dos cursos d'água natural entre as áreas de preservação permanente (art. 4º), prevendo ainda, em seu art. 8º, que a intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental previstas nesta lei", o que não ocorreu na espécie. 9. A dificuldade de identificação dos impactos ambientais, em razão da consolidação das construções e do desconhecimento da situação original da região, ressaltada pelos fiscais e destacada na sentença, não significa ausência de elementos concretos que comprovem efetivo dano ambiental, como alegado pelos réus, mas sim que o impacto das edificações irregulares no local e o alcance da destruição por eles causada são de tal monta que há dificuldade em mensurá-los, sobretudo pela gravidade das consequências advindas para o meio ambiente local. 10. A responsabilização dos réus pelo dano ambiental restou comprovada nos autos, sendo cabível a demolição das edificações irregulares, bem como a reparação dos danos ambientais, por aderir à propriedade, em se tratando de obrigação propter rem, sendo possível a cobrança pelos danos tanto do atual proprietário quanto de antigos proprietários e também de qualquer um que detenha a posse do imóvel. 11. A p e l a ç ã o d e s p r o v i d a . ( A C 0 0 4 4 0 4 7 - 6 8 . 2 0 1 2 . 4 . 0 1 . 3 3 0 0 ; Relator(a) DESEMBARGADOR FEDERAL JAMIL ROSA DE JESUS OLIVEIRA;
+
+Origem TRF - PRIMEIRA REGIÃO; Órgão julgador SEXTA TURMA; Fonte da publicação PJe 01/02/2024)
+
+Dispositivo:
+
+Diante do exposto:
+
+1. JULGO PARCIALMENTE PROCEDENTES os pedidos formulados para condenar o requerido à obrigação de fazer, consistente na restauração da área afetada pela construção irregular, mediante a retirada da mesma do local;
+
+2. AUTORIZO ainda, ao ICMBio, que proceda à demolição da construção irregular, na hipótese de descumprimento do comando do item 1;
+
+3. Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel. Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Registre-se, Publique-se.
+
+Castanhal/PA, na data de assinatura do documento.
+
+assinatura eletrônica
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal em Auxílio
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

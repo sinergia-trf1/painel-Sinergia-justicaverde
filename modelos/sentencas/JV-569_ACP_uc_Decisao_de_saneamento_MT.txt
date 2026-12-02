@@ -1,0 +1,133 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-569
+Decisão · Ação civil pública · Unidades de conservação
+Processo: 1010024-37.2021.4.01.3600
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Decisão · Data: 07/04/2025
+Resultado: Decisão de saneamento
+Temas: Unidades de conservação; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Desmatamento, flora e madeira
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Inversão do ônus da prova; Imagens de satélite (PRODES/DETER)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+Processo 1010024-37.2021.4.01.3600
+
+Classe AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: ALVORADA - INDUSTRIA E COMERCIO DE CARNES LTDA - EPP
+
+Advogados do(a) REU: DECIO CRISTIANO PIATO - MT7172/O, DUILIO PIATO JUNIOR - MT3719/O
+
+Decisão
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal, em face de Alvorada – Indústria e Comércio de Carnes Ltda. A presente demanda tem por objeto a apuração de responsabilidade por danos ambientais decorrentes da comercialização, pela empresa ré, de carne bovina provenientes de fazendas em que foram praticados ilícitos socioambientais. Requereu a inversão do ônus da prova (Id. 548477427).
+
+Anexou o Inquérito Civil 1.20.000.000128/2021-68 (Id. 547706854), em especial o relatório das compras realizadas pelo frigorífico, e diversos laudos técnicos de análise de desmatamento.
+
+Decisão de declínio e acolhimento da competência à Subseção Judiciária de Sinop (Id.
+
+662467461).
+
+Contestação pela parte ré (Id. 1744292595), onde, preliminarmente, alega inépcia da petição inicial, ausência de interesse processual e ilegitimidade do Ministério Público Federal. No mérito, a defesa negou a prática de qualquer ilícito ambiental, afirmando que jamais adquiriu bovinos oriundos de áreas embargadas. Alegou que diversas das propriedades mencionadas estavam em processo de regularização junto à SEMA/MT e que possuíam certidões negativas de embargo. Reforçou a ausência de nexo causal entre as áreas efetivamente embargadas e os animais comercializados, bem como a inexistência de embargo total sobre os imóveis em questão. Sustentou, ainda, que não firmou Termo de Ajustamento de Conduta porque não havia irregularidades a serem corrigidas.
+
+Foram apresentados documentos como extratos do Cadastro Ambiental Rural (CAR) e certidões Subseção Judiciária de Sinop-MT
+
+emitidas pelas autoridades ambientais. Impugnou os documentos técnicos apresentados pelo autor.
+
+Réplica do MPF (Id. 1819534686).
+
+Ata de audiência realizada em 26/11/2024, frustrada em razão do desinteresse na composição (Id. 2160220440).
+
+Decido.
+
+1) Das preliminares.
+
+Da Inépcia da Inicial
+
+A alegação de inépcia da petição inicial, fundada na suposta ausência de lógica entre os fatos narrados e os pedidos formulados, não merece acolhida. A peça inaugural apresenta narrativa clara, com detalhamento dos fatos relevantes, incluindo a identificação da conduta ilícita atribuída à parte ré (aquisição de gado oriundo de áreas embargadas e desmatadas ilegalmente), os fundamentos legais que amparam a pretensão (responsabilidade civil objetiva por dano ambiental, dever de rastreabilidade, função socioambiental da propriedade), e os pedidos correspondentes (obrigações de fazer e não fazer, indenização por dano moral ambiental coletivo, inversão do ônus da prova).
+
+O “Relatório sobre as compras do Frigorífico Alvorada Indústria e Comércio de Carnes LTDA” apresentou metodologia para cruzamento de dados de diversos fornecedores à parte requerida, através das GTAS emitidas para a aquisição dos produtos, inseridos em sua cadeia dominial. O resultado dos dados obtidos revelaram que das 3.505 Guias de Trânsito Animal (GTAs) com destino ao frigorífico réu, emitidas entre 01/01/2017 e 09/11/2018, houve a identificação de 637 CPFs/CNPJs fornecedores, com 229 imóveis em sobreposição com áreas desmatadas detectadas pelo sistema PRODES entre 2008 e 2019, confirmação, mediante validação visual em ambiente SIG e imagens de satélite Landsat, de 68 imóveis com desmatamento posterior a 2008 vinculados diretamente ao frigorífico, totalizando 3.591 hectares de vegetação suprimida, além da constatação de 36 propriedades embargadas pelo IBAMA, e pelo menos duas situadas em Unidades de Conservação de proteção integral (Parques Estaduais Cristalino I e II), nas quais é proibida a atividade pecuária (Id. 547706854 - p. 18-22).
+
+Portanto o conjunto documental inicial confere suporte mínimo necessário à narrativa fática, permitindo o exercício do contraditório e da ampla defesa, inclusive com impugnação técnica já apresentada pela parte ré. Rejeito a prefacial.
+
+Ausência de interesse processual
+
+A preliminar de carência de ação por ausência de interesse processual igualmente não prospera. A parte ré sustenta que não há utilidade ou necessidade da tutela jurisdicional pretendida, pois não teria adquirido animais oriundos de áreas embargadas, o laudo técnico citado mencionaria período distinto, haveria ausência de análise quanto às Autorizações de Supressão Vegetal (AVs) e eventual embargo de imóvel rural não alcançaria a totalidade da propriedade, conforme o art. 15-A do Decreto nº 6.514/2008.
+
+Tais argumentos, no entanto, confundem análise de mérito com pressupostos processuais. O interesse processual, nos termos do art. 17 do CPC, exige necessidade, utilidade e adequação do provimento jurisdicional ao fim colimado, o que se verifica de maneira clara no caso concreto.
+
+A petição inicial descreve, com base em investigação prévia do Ministério Público Federal,
+
+condutas supostamente ilícitas praticadas pela parte ré no período de 2017 a 2018, consistentes na aquisição de gado de ao menos 67 fazendas com desmatamento posterior a 2008 confirmado, incluindo 36 imóveis com embargos ambientais ativos e duas áreas situadas em Unidades de Conservação de proteção integral (Cristalino I e II). Todas essas informações constam do relatório técnico juntado sob ID 547706854.
+
+No que se refere à análise das Autorizações de Supressão Vegetal (ASVs), o próprio relatório esclarece que a ausência de tais dados à falta de acesso às bases estaduais, o que não invalida o conjunto probatório já reunido. A existência de desmatamento detectado e validado — e a sua coincidência espacial com as propriedades fornecedoras — são suficientes, neste momento processual, para sustentar a plausibilidade do alegado ilícito ambiental.
+
+Quanto à invocação do art. 15-A do Decreto nº 6.514/2008, trata-se de norma de direito administrativo sancionador, voltada à delimitação dos efeitos do embargo administrativo, não sendo aplicável de forma automática à esfera da responsabilidade civil ambiental. O fato de o embargo atingir apenas parte do imóvel não elide o dever de diligência da empresa adquirente em averiguar a conformidade socioambiental da produção de seus fornecedores. Rejeito a preliminar.
+
+c) Ilegitimidade ativa
+
+Não há, na peça inicial, até a análise do feito até o momento, qualquer alegação de violação a direitos trabalhistas ou de submissão de trabalhadores a condições análogas à escravidão. A causa de pedir da presente ação civil pública está restrita a condutas de natureza ambiental, notadamente a aquisição, abate e comercialização de carne bovina proveniente de áreas ilegalmente desmatadas, embargadas ou localizadas em unidades de conservação ambiental, fatos estes que se vinculam diretamente à tutela dos direitos difusos ao meio ambiente ecologicamente equilibrado, prevista no art. 225 da Constituição Federal. Rejeito a preliminar.
+
+2) Do saneamento
+
+No tocante à fase de instrução processual, a controvérsia posta nos autos diz respeito à alegação de que a parte ré estaria adquirindo gado oriundo de propriedades rurais que praticam desmatamento, ainda que este se configure como legal. O relatório técnico apresentado nos autos aponta possíveis irregularidades, com base na análise cruzada de dados extraídos das Guias de Trânsito Animal (GTAs), dos registros constantes no Cadastro Ambiental Rural (CAR) e das imagens georreferenciadas provenientes do sistema PRODES. Tais elementos são suficientes para inferir que a cadeia produtiva, até o efetivo fornecimento de matéria-prima ao frigorífico, envolve gado oriundo de áreas desmatadas irregularmente ou desprovidas de autorização pelos órgãos ambientais competentes.
+
+As imagens obtidas por sensoriamento remoto, captadas por satélites, que evidenciam áreas de desmatamento e degradação ambiental, constituem meio probatório hábil e tecnicamente idôneo para a identificação e a delimitação da ocorrência de ilícitos ambientais, bem como para a apuração da responsabilidade civil dos agentes poluidores. Tais imagens, quando acompanhadas de laudos técnicos ou pareceres emitidos por órgãos ambientais competentes, possuem força probatória suficiente para embasar medidas administrativas e judiciais de responsabilização.
+
+Nesse sentido, a jurisprudência do Tribunal Regional Federal da 1ª Região é pacífica ao reconhecer a validade e a eficácia jurídica das imagens de satélite como elemento de prova em ações que visam à reparação de danos ambientais ou à imposição de obrigações de fazer e não fazer. Colhe-se, a propósito, o seguinte precedente:
+
+PROCESSO CIVIL. DANO AMBIENTAL. PROJETO AMAZÔNIA PROTEGE. DOCUMENTO
+
+INDISPENSÁVEL À PROPOSITURA DA AÇÃO . IMAGEM DE SATÉLITE INDICANDO
+
+DESMATAMENTO IRREGULAR. APELAÇÃO E REMESSA NECESSÁRIA PROVIDAS. 1.
+
+Reexame necessário e apelação interposta em razão do indeferimento de petição inicial sob o fundamento de ausência de documento indispensável à propositura da ação . 2. Hipótese em que o MPF e IBAMA propuseram ação civil pública originária do Projeto Amazônia Protege, cuja inicial foi instruída com documento nominado demonstrativo de alteração de cobertura vegetal. 3. Documento extraído da base de dados do Centro Nacional e Monitoramento e Informações Ambientais (imagens obtidas via satélite) é hábil para comprovar, a princípio, a materialidade de dano ambiental (supressão vegetal) . Precedentes. 4. Sobre o tema, o STJ decidiu "em época de grandes avanços tecnológicos, configuraria despropósito ou formalismo supérfluo negar validade plena a imagens de satélite e mapas elaborados a partir delas. Ou, em casos de desmatamento apontados por essas ferramentas altamente confiáveis, exigir a realização de prova testemunhal ou pericial para corroborar a degradação ambiental" (STJ - 2ª Turma - REsp 1778729/PA, Relator Ministro Herman Benjamin, julgado em 10/09/2019) . 5. Apelação e remessa necessária providas, para anular a sentença e determinar o retorno dos autos ao juiz a quo para regular tramitação. (TRF-1 - AC: 10024628620174013900, Relator.: DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO FERREIRA, Data de Julgamento: 05/10/2023, 6ª Turma, Data de Publicação: PJe 05/10/2023 PAG PJe 05/10/2023 PAG)
+
+Diante da análise da efetiva vinculação entre os animais abatidos ou adquiridos pela empresa e os imóveis rurais com passivo ambiental, bem como na aferição do grau de diligência, cabe à ré o controle da rastreabilidade ambiental dos produtos adquiridos.
+
+Considerando os elementos constantes dos autos, delimitam-se como controvérsias centrais a serem enfrentadas nesta Ação Civil Pública: a alegada aquisição, pela requerida, de bovinos provenientes de imóveis rurais embargados em razão de infrações ambientais, durante o período de 01/01/2017 a 09/11/2018 e a extensão territorial dos referidos embargos, discutindo-se se seriam integrais, atingindo toda a propriedade, ou parciais, alcançando apenas as áreas diretamente afetadas pelas infrações ambientais, conforme disposto no art. 15-A do Decreto nº 6.514/2008.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe
+
+27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhe é próprio e que não requer inversão.
+
+A possível atividade exercida pelo requerido possui, em tese, finalidade lucrativa, bem como está sujeita à fiscalização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades se desenvolveram com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não terem contribuído para o dano ambiental.
+
+Inverto o ônus da prova à requerida, para demonstrar que os imóveis de origem dos animais não estavam sujeitos a embargos ambientais no período das transações comerciais, ou, alternativamente, que os embargos não incidiam sobre a área efetivamente utilizada para a criação dos animais adquiridos. Ainda, deve comprovar que, mesmo nos casos em que havia embargo, tal medida administrativa não impedia, por sua delimitação legal ou territorial, o exercício regular da atividade pecuária na parte da propriedade de onde procediam os animais. Por fim, caberá à requerida demonstrar que os documentos e registros oficiais apresentados — tais como o Cadastro Ambiental Rural (CAR), a Autorização de Supressão Vegetal (ASV), as Guias de Trânsito Animal (GTA) e as certidões emitidas pelos órgãos competentes, como SEMA e IBAMA — são suficientes para atestar a regularidade ambiental à época das aquisições realizadas.
+
+Tendo em vista que aproximadamente 20% dos animais transportados e 15% das Guias de Trânsito Animal (GTAs) emitidas apresentaram indícios de irregularidade, e considerando a necessidade de se evitar imposição de ônus excessivamente gravoso à parte requerida (CPC, art. 373, §2º), atribui-se a esta, de forma proporcional e razoável, o ônus de comprovar a regularidade ambiental de 15% das GTAs emitidas pelas propriedades rurais fornecedoras. A apuração deverá incidir sobre amostra representativa dos documentos vinculados às operações comerciais realizadas no período de 01/01/2017 a 09/11/2018, de modo a contribuir para o esclarecimento do ponto controvertido fixado nos autos, especialmente no que tange à existência ou não de embargos incidentes sobre as áreas efetivamente utilizadas para criação dos animais adquiridos.
+
+Considerando-se que a prova adequada à demonstração do direito alegado é a prova DOCUMENTAL, não se pode, em regra, substituí-la pela testemunhal, por efeito do artigo 442, do Código de Processo Civil, razão pela qual, fica indeferida a prova testemunhal.
+
+Diante do exposto rechaço as preliminares de mérito levantadas pela Alvorada – Indústria e Comércio de Carnes Ltda e declaro saneado o feito, nos termos do art. 357 do CPC.
+
+Incumbe às partes pedir esclarecimentos ou solicitar ajustes no prazo comum de 5 (cinco) dias, findo o qual esta decisão se tornará estável.
+
+Ao final, concede-se à parte requerida o prazo de 30 (trinta) dias para a apresentação da prova documental destinada a comprovar a regularidade das aquisições, nos termos delineados
+
+Intimem-se. Cumpra-se.
+
+assinado eletronicamente
+
+THIAGO MILHOMEM DE SOUZA BATISTA
+
+Juiz Federal Substituto
+
+em auxilio
+
+Assinado eletronicamente por: THIAGO MILHOMEM DE SOUZA BATISTA - 07/04/2025

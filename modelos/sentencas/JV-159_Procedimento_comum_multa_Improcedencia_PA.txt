@@ -1,0 +1,123 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-159
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1000934-46.2024.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Tutela de urgência na sentença; Nulidade do auto de infração; Embargo da área
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000934-46.2024.4.01.3908
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: HENRIQUE SOAVE WAIANDT
+
+REPRESENTANTES POLO ATIVO: JOAO PEDRO DA SILVA MACHADO - MT27731/O
+
+POLO PASSIVO:INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE
+
+RELATÓRIO
+
+Trata-se de ação de anulação de ato administrativo com pedido de tutela de urgência proposta por Henrique Soave Waiandt contra Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio.
+
+O autor narra que foi lavrado contra si auto de infração ambiental (nº 9YSWW1ER), por desmatamento de 77,92 hectares de mata nativa no bioma Amazônia, dentro da REBIO Nascentes da Serra do Cachimbo, em 28/07/2020, com a aplicação de medidas administrativas complementares, como termo de embargo (nº 1UZZ18VF), termo de apreensão (nº F1NI6CPO) e termo de demolição (nº 1IA0UZOU); bem como a imposição de multa administrativa no valor de R$ 936.000,00.
+
+Sustenta a nulidade do auto de infração, haja vista a ausência de notificação válida, uma vez que foram realizadas tentativas frustradas em endereço único e, na sequência, adotada notificaçao por edital sem a devida busca em outras bases de dados. Alega a inobservância dos arts. 122 do Decreto 6.514/08, 18 a 21 da Instrução Normativa Conjunta MMA/IBAMA/ICMBio n.º 1/2021 e da Lei nº 9.784/99. Por conseguinte, sustenta a nulidade do processo administrativo, por violação aos princípios do contraditório e da ampla defesa.
+
+Alega ainda a ocorrência de prescrição intercorrente no processo administrativo ambiental, pois paralisado por mais de 3 anos, sem atos que importassem apuração do fato ou instrução processual.
+
+A análise do pedido de tutela provisória foi postergada para depois da
+
+resposta da parte contrária (id 2127851318).
+
+O ICMBio apresentou contestação (id 2134371253) argumentando: (a)
+
+existência de autoria, materialidade e nexo causal devidamente comprovados no processo administrativo nº 02127.001608/2020-11, com base em laudo técnico e declarações colhidas em campo durante a Operação de Fiscalização “Nascentes Livres”; (b) regularidade do auto de infração ambiental nº 9YSWW1ER, do termo de embargo nº 1UZZ18VF, do termo de apreensão nº F1NI6CPO e do termo de demolição nº 1IA0UZOU, bem como da multa no valor de R$ 936.000,00; (c) a infração consistiu no desmatamento ilegal dentro de unidade de conservação federal – REBIO Nascentes da Serra do Cachimbo – com identificação de vínculo do autor com a área por meio de documentos e testemunhos; (d) fundamentação da legalidade dos atos administrativos com base nos arts. 3º, 49 e 93 do Decreto 6.514/2008 e art. 70 da Lei 9.605/1998; (e) presunção de legalidade e veracidade dos atos administrativos, cabendo ao autor o ônus da prova em sentido contrário; (f) legalidade da apreensão dos bens, instrumentos e veículos utilizados na infração ambiental, com base no art. 25 da Lei 9.605/1998 e art. 101 do Decreto 6.514/2008; (g) impossibilidade jurídica de o Poder Judiciário criar exigências legais inexistentes para impedir a apreensão de bens vinculados à infração ambiental; (h) ausência de prescrição punitiva e prescrição intercorrente, nos termos da Lei 9.873/1999 e Decreto 6.514/2008, uma vez que houve atos interruptivos no curso do processo administrativo, como manifestações instrutórias e certidões de agravamento.
+
+O autor apresentou réplica (ID 2139936882).
+
+É o relatório.
+
+As questões em debate neste feito envolvem a análise da validade formal do processo administrativo ambiental n.º 02127.001608/2020-11, conduzido pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, cujo desfecho culminou na lavratura do Auto de Infração Ambiental nº 9YSWW1ER e na aplicação de diversas sanções administrativas (termos de embargo, apreensão, demolição e multa). O autor sustenta a nulidade do processo administrativo a partir da notificação por edital, bem como a ocorrência de prescrição intercorrente.
+
+Da alegada nulidade da notificação por edital
+
+O autor argumenta que houve violação aos arts. 18 a 21 da Instrução Normativa Conjunta MMA/IBAMA/ICMBio nº 1/2021, ao art. 122 do Decreto 6.514/2008 e ao art. 26 da Lei nº 9.784/1999, sob o fundamento de que a intimação por edital somente seria válida após esgotamento de outras formas de localização da parte, o que não teria ocorrido.
+
+A tese, no entanto, não encontra amparo nos elementos dos autos. O autor limita-se a afirmar genericamente que a autarquia não buscou outros meios de intimação além de tentativas frustradas em único endereço, mas não aponta elementos objetivos que demonstrem que o ICMBio dispunha de outras informações para efetivar a notificação de forma diversa.
+
+Nessa perspectiva, a jurisprudência administrativa e judicial é pacífica no sentido de que a nulidade de notificação editalícia depende da comprovação de que havia
+
+alternativa viável e negligenciada pelo ente público, o que não se extrai da narrativa autoral. Ao contrário, a autarquia descreve que foram feitas diligências no endereço conhecido e, diante do insucesso, utilizou-se da intimação por edital nos termos do art. 122 do Decreto 6.514/2008.
+
+Ademais, deve-se lembrar que o processo administrativo ambiental é regido, entre outros, pelo princípio do formalismo moderado, de modo que o rigor excessivo na invalidação de atos por questões formais só se justifica quando houver comprovação de prejuízo à ampla defesa, o que não é o caso dos autos.
+
+No caso, foi realizada tentativa sem sucesso para notificação do infrator por AR (id 2124035719 - p. 40). Posteriormente, foram realizadas buscas em sistemas de informação do Governo Federal com o objetivo de proporcionar a atualização de endereço (id 2124035719 - p. 43). No dia seguinte, diante da tentativa de intimação infrutífera em um dos endereços válidos do interessado, procedeu-se a notificação por edital (id . 2124035719 - p. 47).
+
+Ademais, os termos do art. 2º, parágrafo único, inciso VIII, da Lei nº 9.784/1999, a declaração de nulidade de ato administrativo exige a demonstração de prejuízo concreto ao administrado. No presente caso, o autor não provou ter sofrido cerceamento de defesa ou qualquer impacto processual relevante em virtude da citação por edital.
+
+Em pesquisa de endereços em 03/10/2022, obteve-se os seguintes endereços: Rua Cambui, 48, Guaranta do Norte/MT. CEP: 78.520-000. Data da última atualização: 14/09/2018; Rua Primavera, s/nº, casa. Bairro Jd Maranata, Guaranta do Norte/MT (id . 2124035719 - Pág. 65). Enviadas correspondências a estes endereços, houve a devolução (id 2124035719 - Pág. 83). Também foi certificada a impossibilidade de notificação pessoal (id 2124035719 - Pág. 85). Por conseguinte, procedeu-se a intimação por edital (id 2124035719 - Pág. 87).
+
+Da alegada Prescrição Intercorrente
+
+O autor alega que deve ser reconhecida a prescrição da pretensão punitiva da Administração, uma vez que teria ocorrido a prescrição intercorrente no processo administrativo que culminou na multa que lhe foi imposta, de modo a tornar sem efeito, por consequência, todos os atos administrativos constantes no processo, em especial o auto de infração que lhe impôs o pagamento de multa.
+
+Argumenta a autora que na situação de nulidade do edital, por ausência de tentativas prévias válidas, haveria nulidade dos atos subsequentes, inclusive os que poderiam interromper a prescrição.
+
+No entanto, como se demonstrou, a notificação por edital foi válida.
+
+Considerando tal contexto, cumpre informar que as normas aplicáveis aos procedimentos administrativos encontram-se disciplinadas na Lei n. 9.873/99, a qual prevê a incidência de prescrição nos procedimentos administrativos paralisados por mais de três anos, pendentes de julgamento ou despacho. Confira-se:
+
+Art. 1°, § 1° Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso. (Lei n. 9.873/99)
+
+As causas interruptivas em procedimentos administrativos encontram-se expressas no art. 2°, II da Lei n. 9.873/99, conforme segue:
+
+Art. 2° Interrompe-se a prescrição da ação punitiva:
+
+I – pela notificação ou citação do indiciado ou acusado, inclusive por meio de edital;
+
+II - por qualquer ato inequívoco, que importe apuração do fato;
+
+III - pela decisão condenatória recorrível.
+
+IV – por qualquer ato inequívoco que importe em manifestação expressa de tentativa de solução conciliatória no âmbito interno da administração pública federal.
+
+De antemão, insta salientar que os atos proferidos no curso do processo administrativo podem ter ou não o condão de interromper a prescrição, a depender de seu teor e do seu efeito, relativamente à apuração da infração.
+
+No caso em análise, conforme alegado pelo ICMBio, foram proferidos despachos administrativos e praticados diversos atos instrutórios no curso do processo administrativo nº 02127.001608/2020-11, os quais teriam interrompido o prazo prescricional. Consta que, em 28/07/2020, foi lavrado o Auto de Infração n.º 3SMOMYED, em razão da obstrução à regeneração natural de 259,34 hectares de floresta nativa no interior da REBIO Nascentes da Serra do Cachimbo, causada pela permanência de rebanho bovino em regime de pastoreio, sendo aplicada multa no valor de R$ 1.300.000,00. Posteriormente, foi expedido edital de intimação em 06/02/2021 (ID 2124035719 – pág. 45), seguido de outros atos administrativos. Por fim, em 26/08/2023, foi proferido novo despacho (ID 2124035719 – pág. 90), no qual se confirmou a regularidade das medidas administrativas cautelares adotadas, a saber: Auto de Infração (7526716), Termo de Embargo (7526736), Termo de Apreensão (7526796) e Termo de Demolição (7526814). Assim, à luz dos elementos constantes dos autos, não se verifica a ocorrência de lapso temporal superior a três anos entre os atos processuais, a configurar a prescrição intercorrente.
+
+Assim, ausente prova de paralisação total do feito por mais de três anos sem manifestação, não há como reconhecer a configuração de prescrição intercorrente.
+
+Ante o exposto, JULGO IMPROCEDENTE O PEDIDO, extinguindo o processo com o exame do mérito, nos termos do art. 487, I, do Código de Processo Civil.
+
+Indefiro o pedido de tutela provisória, haja vista que pressupõe a plausibilidade do direito invocado, o que não restou reconhecido na sentença, sendo
+
+incompatível com a conclusão pela ausência de verossimilhança e de probabilidade do direito do autor.
+
+Custas na forma da lei. Fixo os honorários advocatícios segundo a sistemática prevista no art. 85 do CPC. Por conseguinte, considerando o princípio da causalidade, condeno o autor ao pagamento de honorários sucumbenciais no importe de 10% sobre o valor atualizado da causa, em conformidade com o art. 85, § 2º, do CPC.
+
+Preclusas as vias impugnatórias, certifique-se o trânsito em julgado. Nada sendo requerido, arquivem-se os autos.
+
+Publique-se. Intimem-se. Registro digital.
+
+Brasília-DF.
+
+Fagner Gonzaga de Souza
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: FAGNER GONZAGA DE SOUZA - 03/04/2025

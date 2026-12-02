@@ -1,0 +1,173 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-408
+Ação penal · Desmatamento, flora e madeira · Condenação
+Processo: 1017191-78.2020.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença · Data: não identificada
+Resultado: Condenação
+Temas: Desmatamento, flora e madeira
+Pontos enfrentados: Receptação; Art. 38 a 50-A da Lei 9.605 (flora); Dosimetria da pena; Embargo da área
+Texto integral como publicado no PJe. Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+RELATÓRIO
+
+O Ministério Público Federal ofereceu denúncia em face de Valmir Luiz Klein Filho pela prática, em tese, dos crimes previstos no art. 46 da Lei nº 9.605/98 (Lei de Crimes Ambientais) e art. 180, §1º, do Código Penal (receptação qualificada). O órgão ministerial alega, em resumo, o seguinte: (a) O acusado, na condição de administrador da empresa Madeireira São Domingos, situada no Distrito Santo Antônio do Matupi/AM, teria adquirido, recebido e armazenado 146m³ de madeira em toras sem autorização das autoridades ambientais competentes; (b) A materialidade e a autoria restaram evidenciadas por meio do Auto de Infração nº 9222461-E, do Termo de Embargo nº 794357-E, do Termo de Apreensão nº 794358-E, e de laudos periciais elaborados pela Polícia Federal (Laudos nº 1176/2018 e nº 292/2019); (c) A competência da Justiça Federal está fundamentada na constatação de que a madeira foi extraída de área federal, sobreposta à Gleba “Inferninho”, certificada pelo SPU – Secretaria de Patrimônio da União. Com base nesses fatos, requereu: (a) O recebimento da denúncia (ID 1111089866); (b) A citação do denunciado para apresentação de resposta à acusação; (c) A condenação do réu nas penas previstas nos tipos penais imputados; (d) A fixação de valor mínimo para reparação dos danos ambientais no montante estimado de R$ 5.659.668,90, com fundamento no art. 20 da Lei nº 9.605/98; (e) Manifestou-se contrariamente ao oferecimento de Acordo de Não Persecução Penal, diante do valor elevado do dano ambiental e da vedação legal prevista no art. 28-A, §2º, II, do CPP. O acusado Valmir Luiz Klein Filho foi preso em flagrante no local do fato, ocorrido em 06/11/2018, no pátio da empresa Madeireira São Domingos. Foi lavrado o Auto de Infração nº 9222461-E pela posse irregular da madeira e queima de resíduos, e expedido o Termo de Embargo.
+
+A denúncia foi recebida em 01/08/2022, e o réu foi citado em 10/10/2022.
+
+O acusado apresentou resposta à acusação (ID 1404891266) em 22/11/2022, por intermédio do advogado Denis Augusto Monteiro Lopes – OAB/RO 2433, sustentando: (a) A inexistência de justa causa para o prosseguimento da ação penal, por tratar-se de conduta meramente administrativa; (b) A inépcia da denúncia por ausência de elementos mínimos quanto à materialidade e à autoria; (c) A ausência de dolo e de comprovação da origem ilícita da madeira; (d) A aplicação do princípio da especialidade para afastar o tipo penal da receptação qualificada, com eventual desclassificação para receptação culposa (art. 180, §3º, CP), ou ainda a incidência do art. 47 do Decreto 6.514/08, que trata de infrações administrativas ambientais. Foi realizada audiência de instrução e julgamento em 03/04/2024, na qual foram ouvidas as testemunhas arroladas pelo MPF: (a) Herbert Dittmar, agente da Polícia Federal; (b) Thiago Serrou da Silva Bersi, agente da Polícia Federal; (c) Diana Vilas Boas e Silva, perita da Polícia Federal. O réu, devidamente advertido, optou por permanecer em silêncio durante o interrogatório. O Ministério Público Federal apresentou alegações finais por memoriais (ID 2128658035) em 22/05/2024, reiterando o pedido de condenação do réu pelos crimes dos arts. 46 da Lei nº 9.605/98 e 180, §1º, do CP, com os seguintes fundamentos: (a) Confirmação da materialidade delitiva mediante perícias e documentos técnicos que atestam a origem irregular da madeira armazenada, a ausência de licenças válidas no sistema DOF e a exploração de área federal; (b) Existência de sinais de beneficiamento de madeira, queima de resíduos e marcas de veículos no local; (c) Relevância da atuação dolosa do réu, evidenciada pela tentativa de ocultação dos resíduos e pela continuidade das atividades comerciais com produto de origem criminosa; (d) Requereu ainda a fixação da pena em observância às circunstâncias judiciais agravantes da Lei 9.605/98, art. 15, II, alíneas “a” e “o”. A defesa apresentou alegações finais (ID 2143657944) em 19/08/2024, reiterando os argumentos já expostos na resposta à acusação e requerendo: (a) A absolvição com base no art. 386, II do CPP, por ausência de provas da autoria delitiva; (b) Subsidiariamente, a desclassificação da conduta para o crime de receptação culposa (art. 180, §3º, CP); (c) Em caso de condenação, pleiteou a aplicação da pena no mínimo legal, o reconhecimento de atenuantes, a fixação de regime inicial aberto, a substituição da pena privativa de liberdade por restritiva de direitos e a concessão de sursis, com eventual perdão ou redução da pena de multa. É o relatório. Passo a decidir.
+
+FUNDAMENTAÇÃO
+
+Pressupostos de Admissibilidade
+
+A denúncia oferecida pelo Ministério Público Federal atende aos requisitos do artigo 41 do Código de Processo Penal, descrevendo com clareza os fatos imputados ao acusado, suas circunstâncias e os elementos de autoria e materialidade, além da devida qualificação do réu e a tipificação penal adequada.
+
+O processo foi regularmente instruído, com ampla produção probatória em contraditório judicial, inclusive com a oitiva de testemunhas e apresentação das alegações finais por ambas as partes. O réu foi devidamente citado e interrogado, tendo apresentado resposta à acusação por meio de advogado constituído, oportunidade em que suscitou teses absolutórias e subsidiárias, que serão analisadas oportunamente. Inexistem nulidades processuais a serem reconhecidas de ofício ou que tenham sido arguidas oportunamente pela defesa. O feito seguiu seu trâmite regular, respeitando os princípios do devido processo legal, da ampla defesa e do contraditório.
+
+Presentes, portanto, todos os pressupostos processuais e condições da ação penal, nada obsta o julgamento do mérito.
+
+Preliminares
+
+A defesa técnica suscitou, em resposta à acusação, preliminar de ausência de justa causa para a ação penal, com fundamento no artigo 395, III, do Código de Processo Penal, alegando que os fatos narrados na denúncia se restringiriam à esfera administrativa e não revelariam tipicidade penal, além de não haver prova suficiente do dolo ou da autoria. A tese não merece acolhida.
+
+A denúncia descreveu, com precisão e embasamento probatório, fatos que, em tese, configuram os delitos previstos no artigo 46 da Lei 9.605/98 e no artigo 180, §1º, do Código Penal. A conduta atribuída ao acusado — manter em depósito, no pátio da empresa de sua titularidade e administração, volume expressivo de madeira em toras e serrada, sem qualquer documentação de origem e em local sem saldo ou autorização ambiental vigente — está amparada em elementos probatórios consistentes, tais como o Auto de Infração nº 9222461-E, o Termo de Apreensão, o Termo de Embargo e, sobretudo, os laudos periciais elaborados pela Polícia Federal, os quais demonstram não só a materialidade delitiva, mas também indicativos suficientes de autoria. As alegações de ausência de dolo e de que a conduta seria meramente administrativa confundem-se com o mérito e serão examinadas em momento oportuno. A inépcia da denúncia ou ausência de justa causa para a ação penal não se configuram, visto que a exordial acusatória atende plenamente aos requisitos legais e está acompanhada de lastro probatório mínimo. Rejeito, ainda, a alegação de que os fatos deveriam ser enquadrados exclusivamente como infração administrativa ambiental (art. 47 do Decreto 6.514/2008), tendo em vista que o artigo 46 da Lei 9.605/98 configura, inequivocamente, ilícito penal, cuja subsunção se revela, ao menos em juízo de cognição sumária, compatível com os fatos narrados e as provas coligidas. Portanto, rejeitam-se as preliminares arguidas, devendo o feito prosseguir com a análise do mérito.
+
+Materialidade
+
+A materialidade delitiva resta plenamente demonstrada nos autos por meio de um conjunto robusto de provas técnicas e administrativas que atestam a ocorrência dos crimes imputados.
+
+Consta dos autos o Auto de Infração nº 9222461-E, lavrado pelo IBAMA, que relata a existência de 146,68 m³ de madeira em toras e 4,66 m³ de madeira serrada armazenadas no pátio da empresa Madeireira São Domingos, sem qualquer documentação de origem válida, situação essa confirmada in loco pela fiscalização conjunta da Polícia Federal e dos analistas ambientais federais. Além disso, foram lavrados o Termo de Embargo nº 794357-E e o Termo de Apreensão nº 794358-E, que dão conta da interdição das atividades e da apreensão do material lenhoso, de equipamentos e maquinário utilizados no beneficiamento da madeira. A materialidade também é confirmada pelo Laudo de Perícia Criminal Federal nº 292/2019 – SETEC/SR/PF/AM, o qual descreve com precisão a natureza e quantidade da madeira localizada no pátio da empresa, bem como a ausência de licença válida ou qualquer autorização registrada no Sistema DOF (Documento de Origem Florestal), cujo saldo da empresa, no período analisado, encontrava-se zerado. O documento técnico também registra a presença de infraestrutura operacional apta ao beneficiamento e à comercialização de produtos florestais, caracterizando o exercício de atividade comercial no setor madeireiro sem os requisitos legais mínimos. O laudo fotográfico que acompanha o referido documento revela, ainda, sinais evidentes de movimentação recente de madeira, marcas de arrasto, serragem fresca, fumaça de queima irregular e estocagem organizada no pátio, indicando operação industrial ativa.
+
+Outrossim, o Laudo Pericial nº 1176/2018 – SETEC/SR/PF/AM aponta, com base em imagens de satélite e georreferenciamento, que a área de onde se presume ter sido extraída a madeira apreendida — Gleba Federal “Inferninho” — é de titularidade da União, não havendo registro de autorização para manejo ou exploração florestal concedido ao réu ou à sua empresa. Trata-se, pois, de bem público protegido, cuja exploração depende de prévia licença específica, não existente no caso em análise. Dessa forma, os documentos constantes dos autos, somados à prova pericial oficial e aos termos administrativos de apreensão e embargo, constituem prova inequívoca da materialidade dos crimes ambientais (art. 46 da Lei 9.605/98) e do crime de receptação qualificada (art. 180, §1º e §6º do CP), diante da origem ilícita da madeira e de sua posse indevida para fins comerciais. Autoria
+
+A autoria dos fatos imputados encontra-se amplamente demonstrada no conjunto probatório colhido ao longo da instrução criminal, sobretudo pelos depoimentos das testemunhas presenciais da fiscalização e pelas declarações prestadas pelo próprio réu na fase inquisitorial.
+
+O acusado Valmir Luiz Klein Filho foi flagrado durante fiscalização realizada no pátio da empresa Madeireira São Domingos, localizada no Distrito Santo Antônio do Matupi/AM, onde se encontrava armazenado o material lenhoso irregular. Os agentes do IBAMA e da Polícia Federal identificaram o réu como sócio administrador da empresa e responsável direto pela condução das atividades empresariais, inclusive constando como fiel depositário da madeira apreendida. Essa condição foi confirmada por todos os agentes federais ouvidos em juízo: Herbert Dittmar, Thiago Serrou da Silva Bersi e Diana Vilas Boas e Silva. Além disso, o réu confessou parcialmente os fatos no interrogatório extrajudicial, ocasião em que reconheceu: 1) ser sócio da empresa junto com sua mãe; 2) que administrava diretamente a madeireira; 3) que a empresa operava sem o devido licenciamento no período da fiscalização; 4) que a retirada de madeira havia ocorrido na semana anterior, sem a devida autorização, devido a atrasos na liberação do pátio virtual e a compromissos financeiros a cumprir. Essas declarações, aliadas ao seu vínculo com a empresa e à atuação direta na gestão, revelam o domínio do fato e o conhecimento das condições operacionais da madeireira, circunstâncias que lhe imputam a responsabilidade penal direta pelas condutas praticadas.
+
+Importa ressaltar que o acusado é engenheiro florestal, com experiência declarada no setor madeireiro desde 2011, o que reforça sua plena ciência das exigências legais quanto à regularidade documental da madeira e à necessidade de movimentação formal no sistema DOF. A condição técnica e profissional do réu afasta qualquer alegação de desconhecimento quanto à ilegalidade das condutas, reforçando o elemento subjetivo doloso. Por fim, o réu exerceu seu direito ao silêncio em juízo, o que, embora legítimo, não obsta a valoração das demais provas constantes dos autos. Os elementos colhidos — administrativos, periciais e testemunhais — formam um quadro seguro de imputação penal, apto a reconhecer a autoria do réu quanto aos delitos denunciados. Crime ambiental – Art. 46 da Lei 9.605/98
+
+O artigo 46, caput e parágrafo único, da Lei nº 9.605/1998 tipifica como crime a conduta de receber, adquirir, transportar, guardar ou ter em depósito, para fins comerciais ou industriais, madeira ou outros produtos de origem vegetal, sem licença válida outorgada por autoridade competente.
+
+No presente caso, restou demonstrado que o réu, na condição de administrador da Madeireira São Domingos, mantinha em depósito 146,55 m³ de madeira em toras e 34,67 m³ de madeira serrada, sem qualquer documentação comprobatória da origem ou autorização válida para o armazenamento e comercialização do material.
+
+O Auto de Infração nº 9222461-E, o Termo de Embargo nº 794357-E, o Termo de Apreensão nº 794358-E, bem como o Laudo de Perícia Criminal Federal nº 292/2019 – SETEC/SR/PF/AM, evidenciam, de forma convergente, que a madeira era armazenada em desacordo com as normas ambientais, sem cobertura documental exigida pelo Sistema DOF, o qual registrava saldo zerado no pátio da empresa no período da fiscalização (01/10/2018 a 15/11/2018). Além disso, o laudo pericial descreve estrutura plenamente operacional para fins de exploração e beneficiamento de madeira, incluindo máquinas, trator, estufa, fornos e setores de laminação e serraria ativos, o que comprova o exercício da atividade comercial. Foram ainda identificados sinais recentes de movimentação e queima de resíduos, indicando tentativa de ocultação da infração. A confissão parcial do réu na fase policial, admitindo a extração de madeira sem autorização por “necessidade de cumprir compromissos financeiros”, comprova o elemento subjetivo do tipo — o dolo — e revela o conhecimento e intenção de manter em depósito produto florestal ilegal.
+
+A tese defensiva de que se trataria de mera infração administrativa ambiental não encontra respaldo nos autos. O volume de madeira, a estrutura industrial de beneficiamento, a reincidência operacional mesmo diante do bloqueio no sistema DOF, e o dolo evidenciado pelo réu afastam a aplicação isolada de sanções administrativas e confirmam a tipicidade penal da conduta. Assim, restam comprovadas a materialidade, a autoria e o dolo na prática do crime previsto no artigo 46 da Lei nº 9.605/1998, impondo-se o reconhecimento da responsabilidade penal do acusado.
+
+Receptação qualificada – Art. 180, §1º e §6º do Código Penal O artigo 180, §1º, do Código Penal tipifica como crime a conduta de adquirir, receber, transportar, conduzir, ocultar ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que se saiba ser produto de crime. O §6º do mesmo artigo prevê, como causa de aumento, a duplicação da pena nos casos em que os bens sejam oriundos do patrimônio da União, como ocorre no presente caso. A materialidade do crime de receptação qualificada encontra-se evidenciada pelo conteúdo do Laudo Pericial nº 1176/2018 – SETEC/SR/PF/AM, que constatou que a madeira apreendida na empresa São Domingos foi extraída de área pública federal denominada Gleba “Inferninho”, com destinação específica prevista em lei federal (Lei nº 12.678/2012), sendo, portanto, bem integrante do patrimônio da União. Esse laudo demonstrou que o acusado não detinha qualquer título regular de domínio ou autorização para manejo da área explorada. Ao contrário, havia apenas pedido de regularização fundiária, protocolado em data posterior à extração da madeira. O documento técnico também indicou exploração seletiva e supressão vegetal pregressa, inclusive com imagens satelitais que revelaram o uso prolongado e sistemático da área por diferentes agentes, anterior à fiscalização, o que afasta a tese de que a madeira teria sido extraída na semana anterior, conforme alegado pelo réu. Verificou-se, ainda, que a empresa estava bloqueada no sistema SISDOF, impossibilitada de operar comercialmente produtos florestais e com saldo de movimentação zerado. Apesar disso, encontrava-se em plena atividade, com beneficiamento recente da madeira, o que corrobora a tese de que o réu adquiriu ou recebeu madeira de origem sabidamente ilícita, extraída de bem público federal. No plano subjetivo, o dolo resta comprovado por diversos elementos: (i) a confissão do réu ao declarar que extraiu madeira sem autorização por pressão financeira; (ii) a sua qualificação técnica como engenheiro florestal, conhecedor das regras do setor; (iii) as contradições entre sua versão e os documentos oficiais sobre a titularidade da área; e (iv) a escala e complexidade da operação madeireira, incompatível com extração de pequena monta e recente. A jurisprudência consolidada admite a configuração do crime de receptação mesmo quando o autor do crime antecedente (no caso, a extração ilegal) não tenha sido identificado, conforme estabelece o próprio §4º do art. 180 do Código Penal, bastando a comprovação da origem criminosa da coisa.
+
+Assim, diante da origem ilícita da madeira (patrimônio público), da ausência de regularidade fundiária, da operação clandestina em atividade comercial e da ciência inequívoca do réu quanto à ilegalidade da conduta, impõe-se o reconhecimento da receptação qualificada (art. 180, §1º), com a aplicação da causa de aumento prevista no §6º, em razão de se tratar de bem integrante do patrimônio da União. Concurso material entre os crimes
+
+O concurso material de crimes está disciplinado no artigo 69 do Código Penal e se verifica quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicando-se, em regra, cumulativamente as penas privativas de liberdade.
+
+No caso dos autos, restou demonstrado que o réu praticou duas condutas penalmente relevantes e distintas, com desígnios autônomos: (i) manteve em depósito, para fins comerciais, madeira sem licença válida, caracterizando o delito ambiental previsto no artigo 46 da Lei nº 9.605/98; e (ii) recebeu e ocultou, no contexto de atividade empresarial, madeira de origem sabidamente ilícita, extraída de área federal, configurando o crime de receptação qualificada, nos termos do artigo 180, §1º e §6º, do Código Penal. Os tipos penais tutelam bens jurídicos diversos: o crime ambiental visa à proteção da flora e do meio ambiente ecologicamente equilibrado; o crime de receptação protege o patrimônio, neste caso, público, dada a origem da madeira em área federal (Gleba Inferninho).
+
+Além disso, os contextos probatórios revelam autonomia fática entre as condutas: a infração ambiental foi caracterizada pela posse e depósito irregular de madeira, enquanto a receptação está associada ao recebimento e beneficiamento de material com origem ilícita comprovada, com ciência inequívoca do agente sobre sua ilicitude. Assim, configurado o concurso material, impõe-se a aplicação cumulativa das penas correspondentes, conforme determina o artigo 69 do Código Penal.
+
+Pedido de reparação do dano ambiental
+
+Nos termos do artigo 20 da Lei nº 9.605/1998, o juiz, ao proferir sentença condenatória, fixará o valor mínimo para reparação dos danos causados pela infração, considerando os prejuízos sofridos pela vítima ou pela coletividade, e sem prejuízo da liquidação por arbitramento ou posterior ação própria.
+
+No caso concreto, o Ministério Público Federal formulou pedido expresso para a fixação de valor mínimo de indenização pelos danos ambientais decorrentes da conduta do réu, conforme previsão legal acima referida, com base em prova pericial constante dos autos.
+
+O Laudo de Perícia Criminal Federal nº 292/2019 – SETEC/SR/PF/AM, elaborado por peritos oficiais da Polícia Federal, apresentou estimativa do valor econômico correspondente ao volume de madeira apreendida. A metodologia adotada considerou os preços médios praticados no mercado regional para produtos madeireiros, calculados com base no volume de 146 m³ de madeira em toras e 34 m³ de madeira serrada, pertencentes a espécies nativas como angelim vermelho, roxinho, maçaranduba, cupiúba, peroba/pequiá-marfim e coparba-jacaré. De acordo com o laudo, o valor total correspondente ao material apreendido foi estimado em R$ 30.579,17, montante esse que abrange o valor de mercado das toras e da madeira beneficiada, devidamente segregado por tipo de produto (viga, vigota, sarrafo, prancha etc.), com base em critérios técnicos e objetivos.
+
+Trata-se, pois, de prova idônea, oficial e imparcial, produzida por órgão pericial da Polícia Federal, cujos parâmetros e conclusões foram ratificados em juízo, sem impugnação técnica específica pela defesa.
+
+Dessa forma, diante da comprovação do dano ambiental efetivo e da demonstração do nexo causal entre a conduta ilícita e o prejuízo verificado, impõe-se a condenação do réu ao pagamento de indenização mínima no valor de R$ 30.579,17, conforme requerido pelo Ministério Público, nos termos do artigo 20 da Lei nº 9.605/98 c/c artigo 387, IV, do Código de Processo Penal.
+
+DISPOSITIVO
+
+Ante o exposto JULGO PROCEDENTES os pedidos formulados na denúncia para fins de CONDENO o réu Valmir Luiz Klein Filho pela prática dos delitos previstos no artigo 46 da Lei nº 9.605/98 e no art. 180, §1º, do Código Penal, em concurso material (art. 69 do CP), na forma da fundamentação acima.
+
+Individualização da pena
+
+Crime ambiental (Art. 46 da Lei 9.605/98)
+
+1ª Fase – Pena-base (art. 59 do CP e art. 6º da Lei 9.605/98)
+
+A culpabilidade do réu revela-se ordinária. Não há registros de antecedentes criminais. A conduta social e a personalidade não se mostram desfavoráveis. Os motivos do crime estão vinculados ao exercício da atividade econômica, sendo comuns à espécie. As circunstâncias e consequências, embora graves, já são contempladas pelo tipo penal. Inexistem elementos relativos à vítima a considerar. Dessa forma, fixa-se a pena-base no mínimo legal, qual seja: 06 (seis) meses de detenção e 10 (dez) dias-multa.
+
+2ª Fase – Atenuantes e Agravantes (arts. 61 a 67 do CP e art. 15 da Lei 9.605/98)
+
+Atenuante da confissão espontânea (art. 65, III, “d”, CP): o réu, em sede policial, reconheceu ter extraído madeira de área sem licença, por dificuldades financeiras.
+
+Agravante ambiental específica (art. 15, II, “d”, da Lei 9.605/98): os fatos ocorreram em área de domínio público federal (Gleba Inferninho), configurando dano à propriedade alheia, não prevista no tipo penal.
+
+Reconhecendo-se a compensação entre as duas circunstâncias, mantém-se a pena intermediária no patamar mínimo legal.
+
+3ª Fase – Causas de aumento/diminuição: Inexistem causas legais a incidir.
+
+Pena definitiva pelo art. 46 da Lei 9.605/98: 06 (seis) meses de detenção e 10 (dez) dias-multa.
+
+Individualização da pena - Receptação qualificada (Art. 180, §1º e §6º do CP)
+
+1ª Fase – Pena-base (art. 59 do CP)
+
+A culpabilidade do réu é ordinária, mas as consequências da infração se revelam mais gravosas do que o normal para o tipo penal, pois a conduta contribuiu diretamente para a degradação de área ambiental de domínio público federal (Gleba “Inferninho”), impactando políticas públicas de proteção ambiental.
+
+Ausência de antecedentes criminais. A conduta social, personalidade e os motivos são neutros. As circunstâncias do crime são próprias da modalidade praticada, com a atuação comercial regularizada formalmente, mas em desacordo com a legislação ambiental. Não há elementos a valorar quanto à vítima.
+
+Diante da presença de duas circunstâncias judiciais desfavoráveis (culpabilidade e consequências), impõe-se a exasperação da pena-base em 1/8 do intervalo entre o mínimo (2 anos) e o máximo (8 anos) previstos na forma qualificada.
+
+Assim, fixa-se a pena-base em: 02 (dois) anos e 09 (nove) meses de reclusão e 50 (cinquenta) dias-multa.
+
+2ª Fase – Atenuantes e Agravantes (arts. 61 a 67 do CP)
+
+Atenuante da confissão espontânea (art. 65, III, “d”, CP): aplicável pelas declarações prestadas na fase policial, nas quais o réu reconheceu a extração da madeira sem licença por razões econômicas, demonstrando conhecimento do caráter ilícito da conduta.
+
+Reconhecida a atenuante com valoração superior à agravante genérica inexistente, reduz-se a pena intermediária para: 02 (dois) anos e 04 (quatro) meses de reclusão e 45 (quarenta e cinco) dias-multa.
+
+3ª Fase – Causa de aumento (art. 180, §6º, CP)
+
+Aplicável a causa de aumento em razão da natureza do bem receptado, que pertence ao patrimônio da União (Gleba “Inferninho”). A madeira foi extraída de área pública federal com destinação legal específica, fato confirmado em laudo pericial e ofício do INCRA.
+
+Contudo, como essa qualificadora já foi considerada no tipo penal imputado (receptação qualificada com pena em dobro), a aplicação direta do §6º já se deu na fixação da pena-base, não sendo necessário novo aumento na terceira fase.
+
+Pena definitiva pelo art. 180, §1º e §6º do CP: 02 (dois) anos e 04 (quatro) meses de reclusão e 45 (quarenta e cinco) dias-multa.
+
+Concurso material (art. 69 do Código Penal):
+
+Os crimes previstos no artigo 46 da Lei nº 9.605/98 (pena de detenção) e no artigo 180, §1º e §6º do Código Penal (pena de reclusão) foram praticados com desígnios autônomos e em contextos distintos, conforme fundamentado anteriormente. Aplica-se, portanto, o concurso material de penas, com soma das sanções privativas de liberdade.
+
+Contudo, considerando que as penas cominadas são de natureza diversa (detenção e reclusão), deixo de unificá-las aritmeticamente neste momento, nos termos do parágrafo único do art. 69 do Código Penal, permanecendo registradas individualmente.
+
+Totalidade das penas aplicadas:
+
+02 (dois) anos e 04 (quatro) meses de reclusão – art. 180, §1º e §6º do CP;
+
+06 (seis) meses de detenção – art. 46 da Lei 9.605/98;
+
+65 (sessenta e cinco) dias-multa, fixados à razão de 1/30 do salário-mínimo vigente à época do fato, nos termos do art. 49, §1º do CP.
+
+Regime inicial de cumprimento (art. 33 do CP): Considerando que a pena não ultrapassa 04 (quatro) anos, que o réu é primário, e não se trata de crime cometido com violência ou grave ameaça, fixo o regime inicial aberto para o cumprimento da pena privativa de liberdade.
+
+Substituição da pena privativa de liberdade (art. 44 do CP):
+
+Estão presentes os requisitos objetivos e subjetivos previstos nos incisos I a III do artigo 44 do Código Penal: 1) As penas somadas não ultrapassam 04 anos; 2) Os crimes não foram cometidos com violência ou grave ameaça; 3) O réu não é reincidente; 4) As circunstâncias judiciais permitem prognóstico favorável de cumprimento em meio alternativo. Dessa forma, substituo as penas privativas de liberdade impostas por duas penas restritivas de direitos, a saber:
+
+- Prestação pecuniária, no valor de 40 (quarenta) salários-mínimos, a ser revertida em favor de entidade pública ou privada com finalidade ambiental, a ser definida pelo juízo da execução, conforme art. 9º da Lei 9.605/98.
+
+- Prestação de serviços à comunidade, a ser cumprida pelo réu à razão de 1 (uma) hora de tarefa por dia de condenação, preferencialmente junto a entidades de proteção ambiental, jardins públicos ou instituições congêneres.
+
+Reparação do dano ambiental (art. 20 da Lei 9.605/98 c/c art. 387, IV do CPP):
+
+Condeno o réu ao pagamento de R$ 30.579,17 (trinta mil, quinhentos e setenta e nove reais e dezessete centavos), a título de indenização mínima pelos danos ambientais causados, conforme laudo técnico oficial da Polícia Federal.
+
+Custas processuais:
+
+Condeno o réu ao pagamento das custas (art. 804 do CPP), ressalvada eventual isenção na fase de execução penal.
+
+Direito de recorrer em liberdade:
+
+Por não estarem presentes os requisitos do art. 312 do CPP, concedo ao réu o direito de recorrer em liberdade, mantidas as condições da liberdade provisória já em vigor, inclusive a fiança anteriormente fixada, que deverá ser revertida ao pagamento da prestação pecuniária e da multa (art. 336 do CPP).
+
+Bens apreendidos:
+
+Oficie-se à Polícia Federal para restituição dos bens não relacionados diretamente ao crime ambiental ou objeto de perdimento, conforme Auto de Apreensão respectivo.
+
+Providências finais:
+
+Com o trânsito em julgado: a) Lance-se a condenação no sistema SEEU; b) Oficie-se ao TRE para fins do art. 15, III, da Constituição Federal; c) Remetam-se os autos à contadoria para cálculo da multa e custas; d) Intime-se o réu para pagamento no prazo de 10 dias, sob pena de inscrição e cobrança nos termos do art. 51 do Código Penal; e) Oficie-se ao IBAMA para ciência da condenação. Publique-se. Registre-se. Intimem-se.

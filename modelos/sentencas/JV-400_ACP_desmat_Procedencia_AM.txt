@@ -1,0 +1,228 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-400
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1016356-56.2021.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Obrigação propter rem
+Municípios citados: Lábrea
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1016356-56.2021.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:Elder Kaiser
+
+REPRESENTANTES POLO PASSIVO: DIELSON RODRIGUES ALMEIDA - R010628 SENTENÇA
+
+Ministério Público Federal ajuizou ação civil pública com pedido de tutela de urgência em face de Elder Kaiser. O autor alega, em resumo, o seguinte: (a) Realização de desmatamento não autorizado de 142,403 hectares de floresta nativa na Fazenda Kaiser III, localizada na Gleba Federal João Bento, zona rural de Lábrea/AM (latitude 09015'00" S / longitude 65039'02" W), em área de domínio público;
+
+(b) A área afetada é composta por vegetação amazônica, incluindo espécimes de castanheira (Bertholletia excelsa), considerada ameaçada de extinção; (c) A supressão da vegetação ocorreu mediante corte raso, sem qualquer autorização válida de licenciamento ambiental;
+
+(d) O dano foi constatado por imagens de satélite e fiscalização in loco realizada pelo IBAMA em 16/09/2020. Os autos de infração lavrados indicam a presença de máquinas, motosserras apreendidas e atuação de trabalhador contratado ("Zezão") para a derrubada da vegetação.
+
+Com base nesses fatos, requereu:
+
+(a) Em sede de tutela de urgência, a suspensão da emissão de GTAs (guias de trânsito animal) pela ADAF, de notas fiscais de movimentação de gado e de concessão de financiamentos públicos vinculados à Fazenda Kaiser III; (b) A obrigação de fazer, consistente na recuperação ambiental da área desmatada por meio de apresentação e execução de PRAD (Plano de Recuperação de Área Degradada), no prazo de 90 dias;
+
+(c) Subsidiariamente, a condenação ao pagamento de indenização no valor de R$ 1.529.693,02, equivalente ao custo estimado da recuperação ambiental;
+
+(d) Cumulativamente, a condenação ao pagamento de R$ 764.846,51 a título de danos ambientais intermediários e residuais;
+
+(e) Inversão do ônus da prova;
+
+(f) Citação do réu para audiência de conciliação e posterior prosseguimento; (g) Dispensa de custas processuais, com fundamento no art. 18 da Lei no 7-347/85; Foi proferida decisão liminar determinando:
+
+(a) A imediata suspensão da emissão de GTAs pela ADAF relacionadas à Fazenda Kaiser 111;
+
+(b) A suspensão da emissão de notas fiscais de comercialização de gado pela SEFAZ/AM;
+
+(c) A suspensão de financiamentos públicos vinculados à propriedade rural mencionada.
+
+O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA apresentou relatório de fiscalização técnica, acompanhado de imagens de satélite, termos de apreensão de equipamentos e declaração de trabalhador ("Zezão"), confirmando a prática do desmatamento e sua vinculação à área registrada em nome do réu. A fiscalização constatou também o corte de castanheiras, espécie protegida pela legislação ambiental.
+
+O réu foi intimado e participou da audiência de conciliação, ocorrida por videoconferência em 14/10/2021. Na oportunidade, manifestou interesse em apresentar PRAD, mas não houve acordo entre as partes.
+
+O requerido foi intimado para apresentar contestação, contudo, permaneceu inerte no prazo legal.
+
+Posteriormente, o requerido apresentou protocolo de PRAD perante o IPAAM, em tentativa de acordo extrajudicial.
+
+O Ministério Público Federal requereu manifestação técnica do IPAAM acerca da viabilidade e do conteúdo do PRAD apresentado.O Instituto de Proteção Ambiental do Amazonas —
+
+IPAAM apresentou manifestação informando que o PRAD se encontrava ainda pendente de análise técnica, em razão de irregularidades fundiárias e necessidade de unificação do CAR. Indicou, contudo, que a execução das medidas de recuperação poderia ser iniciada independentemente da finalização do procedimento administrativo. Foi proferida nova decisão interlocutória em 05/08/2024, determinando o prosseguimento do feito diante da inviabilidade de conciliação e ausência de manifestação tempestiva do réu. As partes foram intimadas para especificar as provas a serem produzidas.
+
+O autor apresentou alegações finais em reafirmando a responsabilidade objetiva do réu pelo desmatamento ocorrido na Gleba João Bento, com base no princípio do poluidor-pagador e no art. 225, S30, da Constituição Federal. Argumentou que o réu é o responsável pela área degradada, conforme cadastro no CAR, sendo irrelevante a comprovação de autoria direta do ato lesivo. O réu apresentou alegações finais em, negando responsabilidade direta
+
+ou indireta pelo desmate. Alegou que apenas figurava como interessado em regularização fundiária e que a responsabilidade ambiental objetiva exige, ainda assim, nexo de causalidade com a conduta. Informou ter protocolado PRAD, mas não obteve resposta técnica do IPAAM. Requereu a improcedência da ação ou a suspensão do julgamento até a análise do PRAD, reiterando interesse em acordo. É o relatório.
+
+FUNDAMENTAÇÃO
+
+As questões em debate neste feito envolvem, substancialmente, a configuração de desmatamento não autorizado em área de domínio público na Amazônia Legal, a atribuição da responsabilidade civil ambiental pelo dano causado, a suficiência do PRAD apresentado pelo réu e a possibilidade de cumulação entre obrigações de fazer (reparação) e indenização pecuniária (danos intermediários e residuais).
+
+1. RESPONSABILIDADE CIVIL AMBIENTAL
+
+OBJETIVO E PROPTER REM
+
+FUNDAMENTO
+
+A responsabilidade civil ambiental, nos termos do art. 225, 930, da Constituição Federal e do art. 14, 910, da Lei no 6.938/81, é objetiva e se funda no risco integral. Dispensa-se a comprovação de dolo ou culpa, sendo suficiente a demonstração do nexo entre a conduta (comissiva ou omissiva) e o dano ambiental.
+
+A natureza propter rem da obrigação decorre do vínculo do réu com o bem ambiental degradado, o que se materializa por meio de cadastros públicos (CAR e embargos do IBAMA) que associam os nome do réus às áreas desmatadas. Essa vinculação gera presunção relativa de responsabilidade, a qual não foi elidida pela prova produzida.
+
+A titularidade do Cadastro Ambiental Rural (CAR) — AM-1302405- por Elder Kaiser, corrobora sua
+
+DoD980F299D343B9BFF93FIDF052B4C3
+
+condição de possuidor e, assim, responsável pela preservação e integridade da área. Os elementos probatórios constantes dos autos evidenciam de forma clara o desmatamento ilícito de 142,403 hectares de floresta amazônica na Fazenda Kaiser III, localizada na Gleba Federal João Bento, no Município de Lábrea/AM. O dano ambiental está amplamente demonstrado por:
+
+Relatório de fiscalização do IBAMA, com imagens de satélite e vistoria in loco realizada em 16/09/2020;
+
+Auto de Infração e Termo de Embargo (AQEFYR98 e E30HHWJT), vinculados à propriedade registrada no CAR em nome do réu;
+
+Termo de declaração do trabalhador José Ferreira Araújo ("Zezão"), que afirma ter sido contratado para a supressão da vegetação;
+
+Apreensão de motosserras e maquinário no local;
+
+Confirmação da ocorrência de corte raso e de espécimes protegidas, como a castanheira (Bertholletia excelsa), listada como ameaçada de extinção. Diante do conjunto probatório, o vínculo do réu com a área e a materialidade do dano são incontroversos. Ainda que o réu alegue não ter praticado pessoalmente o desmatamento, sua responsabilidade decorre da posição jurídica de possuidor e gestor da propriedade rural, segundo o princípio da responsabilidade ambiental propter rem.
+
+2. INEFICÁCIA DA APRESENTAÇÃO DE PRAD PENDENTE DE
+
+ANÁLISE
+
+Embora o réu tenha protocolado PRAD (Processo IPAAM no 01.01.030201.001360/2021-19), a própria manifestação do IPAAM reconhece que a proposta não foi objeto de análise técnica conclusiva até o momento. Ainda assim, o órgão ressaltou que a execução das atividades de recomposição ambiental pode ser iniciada a qualquer tempo, independentemente da aprovação final do plano.
+
+Não há, portanto, qualquer obstáculo técnico ou jurídico à imposição da obrigação de fazer ambiental neste momento. A simples apresentação de plano administrativo ainda não avaliado não afasta a configuração da ilicitude nem exime o réu do dever de reparar.
+
+3. DA PROVA.
+
+A utilização de imagens de satélite, aliada à sobreposição com o Cadastro Ambiental Rural (CAR) do réu e aos documentos técnicos produzidos pelo IBAMA constituem prova robusta e suficiente para demonstrar o
+
+desmatamento da área.
+
+Outrossim, o TRF da 1a Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.
+
+Como se não bastasse, o CNJ editou a Recomendação CNJ n.
+
+143/2023 que prevê a adoção do Protocolo para Julgamento das Ações Ambientais. O Protocolo para Julgamento de Ações Ambientais poderá ser adotado no âmbito de todos os órgãos do Poder Judiciário brasileiro com competência para o processo e julgamento da matéria ambiental.
+
+Art. 11 da Resolução CNJ n. 433/2021. Os magistrados poderão considerar as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório das ações judiciais ambientais.
+
+O teor do art. 11 da Resolução 433/21 reforçou a autorização às magistradas e aos magistrados quanto à possibilidade de se considerarem as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório de ações judiciais ambientais.
+
+Outrossim, o TRF 1 e o STJ foram enfáticos em suas decisões em atribuir maior precisão e confiabilidade às provas obtidas por meio do uso de bancos de dados públicos e de imagens de satélite para identificar desmatamentos ilegais, bem como chancelar a validade da dispensa de vistoria no local do dano nesses casos.
+
+O protocolo reforça que a atuação dos órgãos de meio ambiente, sejam da administração federal, dos estados ou municípios, goza de presunção de veracidade e legitimidade do ato administrativo, prevista no art. 405 do CPC, exigindo-se a prova da falsidade (CPC, art. 427). Nessa atuação, incluem-se as imagens utilizadas pelas autoridades administrativas para subsidiar a lavratura de autos de infração, laudos e posteriores procedimentos correlatas.
+
+Consequentemente, o protocolo considera que todo e qualquer pedido de realização de perícia em complemento aos elementos que embasam a propositura da ação ambiental (cível ou criminal) deverá demonstrar concretamente a necessidade da medida. A parte que requerer o complemento de prova pericial sobre área, cuja materialidade está identificada pelo uso de imagens, deverá indicar a imprescindibilidade da providência ao deslinde do caso, vedando-se a limitação de formulas genérica.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em
+
+causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1a Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO
+
+DE MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CARREGADEIRA. CERCEAMENTO DE DEFESA INEXISTENTE.
+
+INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO COMPROVADO POR
+
+DOCUMENTO. JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA
+
+AO PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA UTILIZAÇÃO DO
+
+BEM NO ILÍCITO AMBIENTAL. INOCORRÊNCIA. IDENTIDADE PARCIAL DOS
+
+INTEGRANTES DO QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM
+
+APREENDIDO E DA EMPRESA AUTUADA. APELAÇÃO DESPROVIDA.
+
+HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão no GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO no 02, de 29 de janeiro de 2020, art. 15, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084-396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449-66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO FERREIRA,
+
+TRFI - SEXTA TURMA, PJe 23/06/2024).
+
+Por imperativo da presunção da legitimidade, não se pode simplesmente ignorar a prova produzida por agentes públicos ou qualquer medição oficial feita por órgão do Estado ou conveniado a este, sem que se apresentem elementos jurídicos ou técnicos que minimamente justifiquem a realização da prova pericial e/ou se argumente indicando quais prejuízos concretos teriam com a não realização desta prova.
+
+Pelo exposto acima, entendo comprovado o dano ambiental e o nexo de causalidade.
+
+4. DANO MATERIAL AMBIENTAL
+
+O Ministério Público Federal adota metodologia consolidada com base na Nota Técnica do IBAMA n.0 02001.000483/2016-33, que fixa o custo estimado para a recuperação de áreas de floresta amazônica em R$ 10.742,00 por hectare. A partir disso:
+
+Área degradada: 142,403 hectares
+
+Custo de recuperação in natura: R$ 1.529.693,02 O critério é razoável, técnico e proporcional, sendo reiteradamente aceito em demandas ambientais perante a Justiça Federal.
+
+5. DA IMPOSSIBILIDADE DE CONDENAÇÃO POR DANOS
+
+AMBIENTAIS INTERMEDIÁRIOS E RESIDUAIS NO CASO CONCRETO
+
+Embora o Ministério Público Federal tenha requerido a condenação ao pagamento de indenização adicional por danos ambientais intermediários e residuais, no valor de R$ 764.846,51, tal pretensão não encontra amparo suficiente no conjunto fático-probatório dos autos, razão pela qual será afastada. Com efeito, a jurisprudência do STJ admite, em tese, a cumulação entre a obrigação de fazer (reparação ambiental in natura) e indenização pecuniária complementar, especialmente nos casos de perda definitiva de serviços ecossistêmicos ou de recomposição técnica limitada.
+
+Contudo, tais hipóteses exigem demonstração concreta da impossibilidade ou da insuficiência da recuperação integral da área, o que não se verifica no caso presente. A metodologia proposta pelo PRAD, ainda que pendente de análise formal pelo IPAAM, prevê a recomposição total da área por meio de
+
+regeneração natural assistida e plantio complementar. O próprio órgão ambiental estadual, em manifestação expressa , informou que a execução do plano é viável tecnicamente e pode ser iniciada desde já.
+
+Não houve, nos autos, laudo técnico conclusivo que atestasse a existência de dano ambiental residual irreversível ou de perda permanente da funcionalidade ecológica da área afetada. Tampouco foi demonstrado que a execução adequada do PRAD seja incapaz de restituir o equilíbrio ambiental da região impactada.
+
+Dessa forma, não se configura o pressuposto fático-jurídico necessário para a imposição de indenização autônoma por danos ambientais complementares, de modo que o pedido deve ser rejeitado parcialmente nesse ponto, com base na ausência de comprovação robusta de dano residual.
+
+DISPOSITIVO
+
+Ante o exposto, julgo procedente o pedido, com fundamento no art. 487, I, do Código de Processo Civil, para o réu Elder Kaiser às seguintes obrigações: :
+
+1. Obrigação de Fazer (Reparação Ambiental)
+
+a) Apresentar e executar, no prazo máximo de 90 (noventa) dias, Plano de Recuperação de Área Degradada (PRAD) compatível com a extensão e gravidade do dano ambiental causado na Fazenda Kaiser III, Gleba Federal João Bento, município de Lábrea/AM, nos termos da legislação ambiental vigente; b) O PRAD deverá prever, no mínimo, o isolamento físico da área degradada e ações efetivas de regeneração natural assistida e plantio em áreas sem regeneração espontânea.
+
+2. Indenização por Dano Material
+
+a) Condeno o réu ao pagamento de R$ 1.529.693,02 (um milhão, quinhentos e vinte e nove mil, seiscentos e noventa e três reais e dois centavos), correspondente ao custo de recuperação da área degradada (142,403 ha x R$ 10.742,00/ha). Juros e correção monetária conforme Manual de Cálculos da Justiça Federal.
+
+b) Rejeitar o pedido de indenização por danos ambientais intermediários e residuais, por ausência de prova técnica conclusiva quanto à irreversibilidade ou à insuficiência da recomposição in natura.
+
+3. Destino dos Recursos
+
+Determino que os valores pagos a título de indenização deverão ser revertidos ao IBAMA e ao ICMBio, em conformidade com o art. 13 da Lei no 7-347/85, preferencialmente aplicados em projetos de recomposição ambiental no Estado do Amazonas.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7-347/1985, aplicável por simetria - Aglnt no RESP 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, 30, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1a Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado:
+
+Incluam-se os nomes dos réus no Cadastro de Devedores Ambientais (CDA);
+
+Proceda-se à comunicação ao IBAMA e ao MPF para fins de execução ambiental;
+
+Certifiquem-se os prazos para elaboração do plano de recuperação ambiental (PRA) e adotem-se as medidas executivas cabíveis, conforme item 2. Marcelo Fidalgo Neves
+
+Juiz Federal Substituto
+
+MANAUS, 3 de abril de 2025.
+
+ID do documento: 2180388704
+
+IMPRIMIR
+
+2504031812331960000C
+
+GERAR PDF

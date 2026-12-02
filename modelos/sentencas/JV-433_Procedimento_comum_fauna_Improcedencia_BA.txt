@@ -1,0 +1,248 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-433
+Procedimento comum (anulatória e outras) · Fauna e pesca · Improcedência
+Processo: 1039320-68.2020.4.01.3300
+Juízo: 1ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Improcedência
+Temas: Fauna e pesca; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Nexo causal; Responsabilidade objetiva e risco integral; Ilegitimidade passiva
+Municípios citados: Jandaíra
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+1ª Vara Federal Cível da SJBA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1039320-68.2020.4.01.3300
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: RAIMUNDA MARIA DO AMPARO SANTOS DA SILVA e outros REPRESENTANTES POLO ATIVO: RAPHAEL LEAL ROLDAO LIMA - BA37850 e OTAVIO LEAL PIRES - BA23921 POLO PASSIVO:UNIÃO FEDERAL e outros
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação de indenização por danos materiais, morais e existenciais, cumulada com pedido de prestação alimentar emergencial e tutela de urgência, proposta por Raimunda Maria do Amparo Santos da Silva, Raimundo Cosme Nonato, Raimundo Silva Pereira Filho, Rebeca Santos Alves e Regiane Daniel dos Santos, qualificados nos autos como pescadores e marisqueiros artesanais residentes na comunidade tradicional de Mangue Seco, localizada no município de Jandaíra, Estado da Bahia, em face da União Federal e do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. (ID 324045386)
+
+Alegam os autores que sofreram prejuízos materiais, psicológicos, existenciais e econômicos em decorrência do derramamento de óleo ocorrido no segundo semestre de 2019, que atingiu o litoral nordestino, com impactos diretos sobre o ecossistema costeiro e sobre a atividade pesqueira tradicional, por eles exercida. Sustentam que o episódio afetou drasticamente a subsistência das famílias ribeirinhas, uma vez que houve suspensão da coleta de mariscos e da comercialização do pescado, com reflexos na renda e na segurança alimentar, além de consequências na saúde física e emocional dos atingidos.
+
+Argumentam que a resposta do Estado brasileiro foi tardia e ineficiente, havendo omissão quanto à adoção das medidas previstas no Plano Nacional de Contingência para Incidentes com Derramamento de Óleo em Água, instituído pelo Decreto nº 8.127/2013. Apontam que a Medida Provisória nº 908/2019, que previu o pagamento de auxílio emergencial no valor de dois salários mínimos a pescadores artesanais residentes em áreas afetadas, estabeleceu critérios excludentes e inconstitucionais, especialmente no tocante à exigência de registro ativo no
+
+Registro Geral da Atividade Pesqueira (RGP), o qual estaria inativo ou com deficiências estruturais, conforme relatórios da Controladoria-Geral da União e do Tribunal de Contas da União. Informam que, apesar de cumprirem todos os requisitos materiais para o recebimento do benefício, foram indevidamente excluídos da política assistencial emergencial instituída pelo Governo Federal.
+
+Com base nesses fundamentos, requerem a condenação das rés ao pagamento do auxílio emergencial previsto na MP nº 908/2019, no valor de R$ 1.996,00 para cada autor, com correção monetária e juros de mora desde a data em que o valor deveria ter sido pago. Postulam também a condenação em danos morais no valor de vinte e cinco salários mínimos por autor, danos existenciais no valor de vinte salários mínimos por autor, além de indenização por danos materiais a ser apurada em liquidação de sentença. Requerem, ainda, o pagamento de prestação alimentar mensal correspondente a um salário mínimo para cada autor, enquanto perdurarem os efeitos socioambientais do desastre, a fixação de multa diária no valor de R$ 50.000,00 em caso de descumprimento da obrigação de fazer relacionada à concessão do auxílio, bem como o deferimento da gratuidade da justiça, a condenação ao pagamento de custas e honorários, e a produção de prova documental, testemunhal e pericial, inclusive socioeconômica e ambiental.
+
+O pedido de tutela provisória foi indeferido (ID 333416382), sob o fundamento de que os autores não demonstraram a probabilidade do direito, tampouco a existência de perigo de dano irreparável ou de difícil reparação. A decisão destacou que o pagamento do benefício antes da devida instrução probatória implicaria risco à reversibilidade da medida, caso a pretensão fosse julgada improcedente, e que a matéria demandava aprofundado exame de provas a serem produzidas em instrução.
+
+Regularmente citadas, as rés apresentaram suas contestações.
+
+A União Federal (ID 346846869) arguiu sua ilegitimidade passiva, sustentando que a competência pela execução de políticas ambientais pertence ao IBAMA e ao ICMBio, autarquias federais com autonomia funcional e administrativa, não havendo subordinação direta à Administração Central da União. Alegou que o Estado brasileiro adotou todas as medidas cabíveis por meio do acionamento do Plano Nacional de Contingência, com envolvimento da Marinha, do Exército, da Petrobras, do IBAMA, do ICMBio e de outros órgãos, e que não houve omissão configuradora de responsabilidade civil. Afirmou que os autores não preencheram os requisitos objetivos estabelecidos pela Medida Provisória nº 908/2019, e que qualquer ampliação judicial desses critérios violaria o princípio da separação dos poderes. Ressaltou que a Medida Provisória perdeu eficácia em 7 de maio de 2020, sendo juridicamente inviável sua aplicação retroativa sem respaldo em norma vigente. Por fim, argumentou não haver prova do alegado dano individual, tampouco do nexo causal com atuação da União, e impugnou a aplicação da Súmula 618 do Superior Tribunal de Justiça, que trata da inversão do ônus da prova nas ações de degradação ambiental.
+
+O IBAMA (ID 348326361), por sua vez, também contestou, sustentando não ter relação direta com a origem do dano ambiental, cuja autoria permanece indeterminada, e argumentando que desempenhou seu papel técnico e coordenador no âmbito das competências ambientais atribuídas. Mencionou a produção de relatórios, monitoramentos, orientações técnicas e articulações institucionais com diversos entes, e negou ter agido com omissão. Requereu o reconhecimento da inexistência de responsabilidade civil e a improcedência de todos os pedidos formulados pelos autores.
+
+Em réplica (ID 444374928), os autores impugnaram todas as alegações das rés. Inicialmente, defenderam a tempestividade da manifestação em razão da suspensão dos prazos processuais em virtude de ataque cibernético aos sistemas do TRF1 no período entre 26 de novembro e 9 de dezembro de 2020. No mérito, sustentaram que a responsabilidade por danos ambientais é
+
+objetiva, solidária e ilimitada entre os entes federativos, conforme entendimento do STJ no julgamento do Recurso Especial nº 1.071.741/SP, de relatoria do Ministro Herman Benjamin. Alegaram que os danos individuais sofridos são desdobramentos do dano ambiental coletivo, o chamado “dano ricochete”, doutrinariamente reconhecido por autores como Edis Milaré e José Rubens Morato Leite. Reafirmaram que, mesmo sem identificação do agente poluidor, o agravamento do desastre decorreu da inação estatal, o que caracteriza omissão relevante e enseja a responsabilidade objetiva por parte da Administração Pública, à luz do artigo 14, §1º, da Lei nº 6.938/81.
+
+Defenderam a aplicação da Súmula 618 do STJ, afirmando que sua redação não restringe a hipótese de inversão do ônus da prova apenas a ações coletivas, e que diversos precedentes reconhecem sua aplicabilidade em demandas individuais de cunho ambiental. Invocaram o julgamento do Tema 439 do STJ (REsp nº 1.114.398/PR), no qual se reconheceu o direito de pescadores artesanais a reparação por danos morais causados por poluição hídrica. Por fim, rechaçaram o argumento de perda da eficácia da MP 908/2019, alegando que o artigo 62, §11, da Constituição Federal assegura a validade das relações jurídicas constituídas durante sua vigência, citando inclusive decisão favorável do TRF1 no Agravo de Instrumento nº 1030407- 06.2020.4.01.0000, que deferiu parcialmente o pagamento do auxílio a pescadores afetados pelo mesmo desastre.
+
+Foi procedida a intimação das partes para, no prazo de dez dias, especificarem e justificarem as provas que pretendem produzir. (ID 542763432)
+
+O IBAMA manifestou desinteresse na produção de provas. (ID 553575379)
+
+A União realizou juntada de documentos (ID 555575394)
+
+Os Autores por sua vez requereram produção de prova testemunhal (ID 585796381)
+
+Na petição intercorrente (ID 886211048), os autores se manifestam sobre documentos juntados pelo IBAMA, alegando que os relatórios apresentados referem-se à Refinaria Abreu e Lima, sem relação com as manchas de óleo nas praias. Destacam que não houve mobilização aérea ou medidas eficazes no período mais crítico do desastre, havendo um hiato de ações entre 14/09 e 14/10/2019. Alegam ainda omissão do IBAMA ao não solicitar coleta de amostras à Marinha, contrariando seu dever legal conforme a Lei nº 7.735/1989. Reforçam que os réus não demonstraram atuação tempestiva e eficaz, o que agravou os danos socioambientais suportados pelos autores. Sustentam a responsabilidade objetiva e solidária dos entes públicos com base em jurisprudência do STJ (REsp 1.071.741/SP) e doutrina de Edis Milaré, que reconhece o dever de indenizar do Estado por omissão ambiental.
+
+No despacho de ID 1108691750 oi indeferida a prova testemunhal.
+
+É o relatório.
+
+DECIDO.
+
+II - FUNDAMENTAÇÃO
+
+II – Fundamentação
+
+1. Preliminares de ilegitimidade passiva
+
+As rés suscitaram, em suas contestações, preliminares de ilegitimidade passiva, sustentando que a responsabilidade pelos fatos narrados não lhes poderia ser imputada diretamente.
+
+A União Federal, por meio do ID 346846869, alegou não deter competência executiva direta sobre as ações ambientais relativas ao desastre descrito, atribuindo tal responsabilidade ao IBAMA e ao ICMBio, ambos dotados de autonomia funcional e administrativa. O IBAMA, por sua vez, também alegou ilegitimidade, sob o fundamento de que sua atuação se deu nos limites de suas competências técnicas, e que não teria qualquer relação direta com a origem do dano.
+
+Tais alegações não prosperam.
+
+Inicialmente, registre-se que, diferentemente do quanto alegado pelo União, embora a narrativa da exordial abranja os danos ambientais causados em decorrência do derramamento de óleo cujas manchas começaram a ser notadas em setembro de 2019, o fato é que os pedidos se dirigem ao ressarcimento dos danos individuais que teriam sido sofridos pelos demandantes, bem como ao pagamento do auxílio emergencial previsto na MP 908/2019 realizado por este ente federativo, o que atrai a sua legitimidade para compor o pólo passivo da demanda.
+
+Além disso, a atuação do IBAMA no caso dos autos está documentalmente demonstrada, inclusive por meio da juntada de relatórios técnicos e registros de articulação institucional, o que reforça sua pertinência subjetiva na lide.
+
+Por sua vez, também a União Federal, mesmo que não execute diretamente as ações operacionais, permanece responsável pelas diretrizes e políticas públicas federais, inclusive no que tange à ativação do Plano Nacional de Contingência para Incidentes com Derramamento de Óleo (Decreto nº 8.127/2013).
+
+Dessa forma, afasto as preliminares de ilegitimidade passiva tanto da União quanto do IBAMA, mantendo ambas no polo passivo da presente ação.
+
+2. Mérito
+
+Os autores alegam que são pescadores/marisqueiros e, em razão das manchas de óleo que começaram a aparecer nas primeiras praias do nordeste no inicio de setembro de 2019, sofreram vários prejuízos, pois sobrevivem da pesca e a venda do pescado foi afetada, mesmo que a totalidade de peixes não tenha sofrido ação direta do óleo.
+
+Afirmam, assim, que devem ser indenizados pelos réus, que têm responsabilidade objetiva, pois contribuíram para a expansão desordenada e o agravamento do desastre ambiental, em razão de terem sido omissos. Sustentam, ainda, que devem receber o auxílio-emergencial no valor previsto na MP 908/2019 e prorrogado por ato do Congresso Nacional nº 09/2020.
+
+Tenho que não lhes assiste razão.
+
+2.1. Do pedido de indenização em razão dos danos materiais e extrapatrimoniais (morais e existenciais).
+
+No final do mês de agosto de 2019, houve um derramamento de óleo em águas marítimas do território brasileiro sem que se soubesse a origem e a causa, tendo chegado às praias e mangues da costa nordestina e posteriormente ao sudeste. Tratou-se de um verdadeiro desastre ambiental.
+
+Os autores entendem que devem ser indenizados em razão da responsabilidade dos réus por dano ao meio ambiente decorrente de suas omissões.
+
+Entendo, no entanto, que não houve omissão.
+
+Ao contrário, pelo que constam dos autos e dos sites dos órgãos oficias, os réus foram diligentes desde que aparecerem as primeiras manchas de óleo. Vejamos.
+
+Conforme documentos juntados aos autos, o IBAMA, ao tomar conhecimento de um vazamento anterior ao derramamento de óleo em águas marítimas, realizou uma imediata vistoria tendo acionado avião especializado para monitoramento da área marítima próxima à Refinaria Abreu e Lima e iniciado o monitoramento do litoral nordestino com aeronave asa fixa especializada na detecção de derramamentos de óleo. Além disso, entre os dias 02 a 08 de setembro de 2019, à medida que ia sendo comunicada pelos Estados de Pernambuco, Rio Grande do Norte, Paraíba, Ceará e Alagoas, a presença de manchas de óleo nas praias, o IBAMA adotou imediatamente providências, seja solicitando análise de imagens de satélite ao Centro Nacional de Monitoramento e Informações Ambientais – CENIMA, seja solicitando à Marinha a coleta de amostras e entrando em contato com a Capitania dos Portos e Secretarias de Meio Ambiente para obtenção de informações sobre o ocorrido.
+
+Também, em 10/09/2019 o IBAMA solicitou apoio da Petrobrás; em 11/09/2019 requisitou serviços da Petrobrás para limpeza de áreas afetadas; e em 12/09/2019 passou a atuar na estrutura do Sistema de Comando de Incidentes –ICS, que permite a elaboração de relatórios e mapas padronizados que mostram a evolução do evento e as ações planejadas/executadas. E, conforme afirma e comprova o IBAMA, com “objetivo de nortear as ações das prefeituras municipais quanto ao recolhimento do óleo, (...) gerou uma orientação técnica que foi distribuída para prefeituras em vários estados e também encaminhada ao Ministério Público Federal, em 19 de setembro de 2019” (modelo da cartilha no documento juntado aos autos )
+
+Ressalte-se, ainda, que, desde a identificação das primeiras manchas de óleo, conforme consta do site do Ministério da Defesa, Marinha do Brasil, “o Grupo de Acompanhamento e Avaliação (GAA), composto pela MB, IBAMA e ANP, juntamente com instituições governamentais (federais, estaduais e municipais), demais Forças Armadas, comunidade científica, universidades, além da valorosa participação de voluntários, uniram esforços para mitigar os efeitos do óleo, com êxito.”
+
+Sobre esta questão, consta, ainda, do site do Ministério da Defesa, Marinha do Brasil:
+
+... a Marinha do Brasil iniciou uma investigação complexa, contando com a participação de diversas instituições, técnicas,, científicas e especializadas, brasileiras e estrangeiras, exigindo conhecimento em várias áreas de estudo: oceanografia, meteorologia, química do petróleo e seus derivados, modelagem matemática, estatística e criminalística. A MB tem trabalhado de forma cooperativa com o inquérito criminal instaurado pela Polícia Federal e realizado reuniões com representantes da CPI do Óleo, de modo a mantê-los a par da complexidade do trabalho e da evolução sobre a apuração desse inédito incidente.
+
+Sob coordenação do GAA, entre setembro de 2019 e fevereiro de 2020, foram recolhidos mais de 5.000 toneladas de óleo e resíduos oleosos, entre os estados do Maranhão e Rio de Janeiro, devidamente destinados, observando protocolos ambientais. No mesmo período, a MB realizou a Operação “Amazônia Azul – Mar Limpo é Vida”, em três fases, com emprego maciço de meios e pessoal, em coordenação com os entes supramencionados.
+
+(...)
+
+Adicionalmente, a MB está atuando junto a organismos internacionais para aperfeiçoar dispositivos e normas jurídicas, notadamente a Carta das Nações Unidas sobre o Direito do Mar (CNUDM) e a Convenção Internacional para a Prevenção da Poluição por Navios (MARPOL). No âmbito nacional, alterações nas Normas da Autoridade Marítima (NORMAM) foram efetuadas,
+
+como as de "Embarcações Empregadas na Navegação em Mar Aberto" e do "Tráfego e da Permanência das Embarcações nas Águas sob Jurisdição Nacional", tornando obrigatório que não somente os navios nacionais, mas também os estrangeiros, em trânsito, operação e permanência na Amazônia Azul e na Área de Busca e Salvamento Marítimo (Área SAR) brasileira, operem continuamente os seus equipamentos de identificação automática.
+
+Ressalta-se também que a chamada pública do CNPqMCTI para apoio financeiro a projetos que contribuam para a geração de conhecimentos sobre o derramamento de óleo teve a contribuição direta da Coordenação Científica criada no âmbito do GAA, demonstrando que as ações estabelecidas na esfera governamental estão em curso.
+
+Foi também publicada no site do Ministério do Meio Ambiente, em 16 de outubro de 2019, a seguinte nota:
+
+O governo federal está tomando todas as medidas para a identificação, o recolhimento e a destinação correta do óleo que atinge o litoral do nordeste brasileiro, além das investigações para descobrir a origem do vazamento.
+
+As ações do Plano Nacional de Contingência (PNC) e do Grupo de Acompanhamento e Avaliação (GAA) estão em pleno funcionamento. A operação mobiliza vários órgãos do governo federal, como IBAMA, ICMBio, Polícia Federal, ANP, Petrobras, Exército Brasileiro, Força Aérea Brasileira, Universidades Federais e mais todos os recursos disponibilizados pelos estados e municípios, além do terceiro setor.
+
+Mais de 1000 homens, helicópteros, aviões e barcos estão sendo empregados nas operações de retirada de óleo venezuelano das praias do Nordeste, desde o início de setembro.
+
+“Estamos fazendo o monitoramento por meio de satélites brasileiros e estrangeiros e aeronaves com radar. Helicópteros do Ibama e Marinha fazem a verificação visual. Todas as formas de monitoramento estão sendo adotadas”, afirmou o Ministro Ricardo Salles quando realizou nesta quarta-feira (22) nova vistoria em áreas do litoral nordestino atingidas pela mancha de óleo. Ele sobrevoou a costa dos estados da Bahia, Sergipe e Alagoas. É a segunda inspeção feita em menos de dez dias. No dia 7, ele já tinha ido a Sergipe.
+
+Verifica-se, portanto, que parte ré mobilizou, coordenou e adotou políticas públicas para a preservação e conservação dos recursos marítimos e mitigou os riscos ambientais. E, deve ser levado em consideração que dificulta as ações dos réus o fato de o problema do derramamento do óleo ser de origem desconhecida, não se sabendo o que ocasionou nem de onde veio, embora, de acordo com análises laboratoriais realizadas pelo IBAMA ter ficado comprovado que o óleo não foi produzido no Brasil.
+
+Mas, independentemente da grande dificuldade, o trabalho dos réus foi e continua intenso. Conforme se observa no site do IBAMA, esta autarquia “vem estabelecendo uma série de ações juntamente com a Marinha, a Polícia Federal (PF), a Agência Nacional do Petróleo e Biocombustíveis (ANP), a Petrobras, órgãos ambientais estaduais e municipais com o objetivo de
+
+determinar os procedimentos para mitigação dos danos, orientar as equipes em campo e a população, e auxiliar nas investigações quanto à origem do vazamento do petróleo.”
+
+Consta, ainda, no site do IBAMA, in verbis:
+
+Mas como o poluidor não é conhecido, o Ibama requisitou à Petrobras, empresa que opera diversos empreendimentos de petróleo e gás offshore, o emprego de recursos técnicos e logísticos disponíveis para o enfrentamento da emergência.
+
+Desde o início do aparecimento das manchas no litoral, técnicos do Instituto monitoram as áreas atingidas pelo óleo e produzem relatórios regulares sobre as condições verificadas em campo. É o Ibama que dá direcionamento das ações de resposta à fauna, orienta sobre a destinação de resíduos e sobre a limpeza das praias, definindo prazos das ações de limpeza e quais os ambientes devem ser priorizados.
+
+Registre-se que os autores apontam medidas que deveriam ser adotadas, como barreiras de contenção em diversos níveis, a Biorremediação e a execução de plano de área degradada. Entretanto, o só fato de os réus não terem adotadas as medidas indicadas pelos autores não significa que houve omissão. Cabem aos órgãos responsáveis definir quais os métodos adequados. A Justiça Federal de Sergipe, inclusive, negou o pedido de a instalação de barreiras, tendo a Juíza entendido que não seria efetiva e poderia potencializar danos. O IBAMA, por sua vez, explicou, naquela oportunidade, que “nos casos em que o óleo derramado é de origem conhecida e sua dispersão é prevista, a instalação de barreiras em águas calmas é tecnicamente recomendável para proteger pontos sensíveis, como manguezais. Contudo, se os manguezais já estiverem oleados, a medida poderá provocar o efeito inverso e impedir a depuração natural do ambiente".
+
+É de se frisar também que, por meio do Decreto 8127/13, foi instituído o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional que, de acordo com seu art.1º, “fixa responsabilidades, estabelece estrutura organizacional e define diretrizes, procedimentos e ações, com o objetivo de permitir a atuação coordenada de órgãos da administração pública e entidades públicas e privadas para ampliar a capacidade de resposta em incidentes de poluição por óleo que possam afetar as águas sob jurisdição nacional, e minimizar danos ambientais e evitar prejuízos para a saúde pública.”
+
+Este decreto está em vigor. Dispõe o art.4º do Decreto que integram a estrutura organizacional do PNC: Autoridade Nacional; Comitê-Executivo; Grupo de Acompanhamento e Avaliação; e Comitê de Suporte. Assim, o fato de a União, através do Decreto Federal n. 9.759/2019, ter desativado 02(dois) comitês e 01 grupo que integravam o Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Água (PNC), não significa que o Plano Nacional de Contingência (PNC) para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional não foi posto em prática.
+
+O acionamento imediato do PNC não significa que o problema seria saneado, resolvido. Observe-se que não há um manual do PNC, o que dificulta se executar o plano de forma eficaz, imediatamente. Ademais, exigir que a União acionasse o PNC no aparecimento da primeira mancha de óleo seria de um rigor excessivo, desproporcional. Ninguém poderia, naquela ocasião, imaginar a sua dimensão do dano. É fácil fazer essa cobrança depois que se sabe que aquela primeira mancha, na verdade, seria o início de um desastre ambiental. Ressalte-se que acionar o PNC gera custos e, como afirma o IBAMA, na sua contestação, para “se ter uma idéia da dimensão dos recursos mobilizados, apenas as medidas coordenadas diretamente pelo PNC envolveram 1,5 mil militares, 15 navios, dois helicópteros, um avião da Força Aérea, 21 equipes de inspeção naval, além de cinco centros de comando, que até outubro de 2019 já tinha realizado mais de 1.062 inspeções. Esses trabalhos foram feitos em conjunto entre a Marinha, IBAMA,
+
+ICMBio e Capitania dos Portos.”
+
+Também não se pode relacionar o dano ocorrido com o fato de o departamento responsável pela definição de estratégias para emergências ambientais no Ministério do Meio Ambiente ter permanecido sem qualquer chefia por seis meses, pois, como visto acima, os réus tomaram providências desde o primeiro momento em que se teve notícia do surgimento das manchas de óleo.
+
+Assim, mesmo que os autores afirmem que tais medidas não foram suficientes à total contenção do derramamento de óleo bruto na faixa litorânea do país — o que, em grande parte se deve à complexidade da situação, uma vez que tal óleo, cujo derramamento se deu em águas oceânicas internacionais, não se encontra apenas na superfície, o que dificulta sobremaneira sua remoção —, não se pode afirmar que os réus foram omissos, que deixaram de agir, que não adotaram as providências necessárias.
+
+É certo que a responsabilidade civil por danos ambientais independe de culpa é, portanto, objetiva, estando em vigor a lei 6938/81, que trata do sistema da responsabilidade objetiva em matéria ambiental. E, a Administração Pública tem o dever de conservar o meio ambiente e se o terceiro vier a sofrer qualquer dano decorrente de omissão do agente público nessa vigilância, tem, por conseguinte, o dever se reparar esse dano. Mas, mesmo não se exigindo, no caso em questão, a comprovação da culpa faz-se mister a demonstração da omissão e do nexo causal entre alguma omissão das rés (União e IBAMA) e o evento danoso.
+
+Faz-se mister ainda ressaltar que ainda que tivesse ocorrido omissão, o que efetivamente não ocorreu, para gerar o direito à indenização deveria restar configurado o nexo de causalidade e somente existiria nexo de causalidade se a omissão dos agentes públicos fosse determinante para a ocorrência do dano, o que não foi o caso pois sequer houve, repita-se, omissão. As condutas do IBAMA e da União, à evidência, não foram a causa necessária, direta e imediata dos danos, consubstanciados nos prejuízos decorrentes da redução da atividade pesqueira.
+
+Frise-se, ainda, que a jurisprudência predominante no STJ é no sentido de que, “em matéria de proteção ambiental, há responsabilidade civil do Estado quando a omissão de cumprimento adequado do seu dever de fiscalizar for determinante para a concretização ou o agravamento do dano causado pelo seu causador direto” (REsp 1.581.124/SP, Rel. Min. Humberto Martins, Segunda Turma, julgado em 7/4/2016, DJe 15/4/2016). A Tese 8 do STJ é inclusive bastante clara: Em matéria de proteção ambiental, há responsabilidade civil do Estado quando a omissão de cumprimento adequado do seu dever de fiscalizar for determinante para a concretização ou o agravamento do dano causado.
+
+Ademais, oficialmente a atividade pesqueira não foi suspensa por ato da Secretaria de Aquicultura e Pesca, tendo o Ministério da Agricultura, Pecuária e Abastecimento – MAPA, por meio da Secretaria de Defesa Agropecuária – SDA com o apoio da SAP, coordenado análises de contaminantes para os pescados das áreas atingidas pelo derramamento de óleo, e os resultados de tais análises não indicaram restrições ao consumo do pescado no litoral brasileiro.
+
+Registre-se que já em novembro do ano de 2019, ou seja, logo após o aparecimento das manchas de óleo, foi divulgada uma análise pelo Laboratório Federal de Defesa Agropecuária em Santa Catarina na qual se constatou que não havia risco do consumo de pescado das regiões atingidas pelo óleo. A propósito, é de se observar a nota oficial da Secretaria de Defesa Agropecuária, in verbis:
+
+Em atenção à contaminação das praias do litoral nordestino por manchas de óleo, o Ministério da
+
+Agricultura, Pecuária e Abastecimento (Mapa) informa que foram disponibilizados resultados de análise de Hidrocarbonetos Policíclicos Aromáticos (HPA) – principais indicadores de contaminação por derivados de petróleo - para mais 48 amostras de pescado. A segunda amostragem, coletada no período de 06 a 08 de novembro, foi encaminhada para a unidade avançada do Laboratório Federal de Defesa Agropecuária em Santa Catarina (SLAV-SC/LFDA- RS).
+
+Até o momento, somando-se com a primeira rodada de análises realizadas pelo Laboratório de Estudos Marinhos e Ambientais (LabMAM) da PUC-RJ, foram obtidos 68 resultados de pescado, referentes à amostragem de peixes (Albacora Azul, Albacora Laje, Ariacó, Badejo Sirigado, Budião, Cioba, Dourado, Garoupa, Guaiúba, Pargo Ferreiro, Piraúna, Saramonete e Vermelho), camarões de captura (Rosa e Sete Barbas), camarões de cultivo (Cinza) e lagostas (Verde e Vermelha) coletadas em estabelecimentos sob Inspeção Federal e capturados nos estados da Bahia, Ceará, Pernambuco, Paraíba e Rio Grande do Norte.
+
+Das 68 amostras analisadas, 66 apresentaram resultados abaixo dos níveis de preocupação à saúde definidos pela Agência Nacional de Vigilância Sanitária (Anvisa). Duas amostras de peixes apresentaram valores acima desses níveis.
+
+Uma é referente ao peixe Albacora Branca (Thunnus alalunga), predador migratório de alto mar, e a outra ao Budião (Sparisoma sp.), que se alimenta em recifes de corais. Os valores de HPAs encontrados foram 9,51 e 7,95 microgramas de Benzo(a)pireno - Equivalente (BaPE)/kg, respectivamente. O valor de referência definido pela Anvisa, como nível de preocupação, é acima de 6 microgramas de Benzo(a)pireno - Equivalente (BaPE)/kg para peixes.
+
+Considera-se, até o momento, que esses resultados não alteram a avaliação do risco do consumo de pescado das regiões oleadas. Essas são as primeiras análises encontradas acima dos níveis de preocupação e não há uma série histórica para se estabelecer um comparativo de contaminação de pescados antes e depois do derramamento de óleo. Entretanto, o Mapa irá direcionar nova estratégia de monitoramento do pescado por espécie ou habitat e região afetada. (fonte: site do Ministério da Agricultura, Pecuária e Abastecimento)
+
+E, uma outra análise, com amostras foram coletadas nos estados da Bahia, do Ceará, de Pernambuco e do Rio Grande do Norte, nos dias 29 e 30 de outubro, também realizada pelo Laboratório de Estudos Marinhos e Ambientais da PUC/RJ, por solicitação do Ministério da Agricultura, Pecuária e Abastecimento (Mapa), concluiu que os resultados revelam níveis baixos dos HPAs detectados em peixes e lagostas, não representando riscos para o consumo humano.
+
+Assim, inobstante os lamentáveis danos materiais — decorrentes da redução de consumo dos pescados em razão da desconfiança dos clientes — e ambientais, forçoso concluir que não há nexo de causalidade entre a conduta dos entes estatais e os prejuízos individuais suportados, não havendo, pois, que se falar em direito à percepção de indenização perante os requeridos.
+
+2.2 Do auxílio emergencial
+
+Pleiteiam, ainda, os autores a concessão de 04 (quatro) meses de auxílio emergencial. Insurgem-se contra a Medida Provisória nº908/2019, que já perdeu a vigência, pois entendem que esta restringiu o benefício emergencial àqueles que estavam com cadastro ativo no RGP e tinham domicílio em município constante de relação indicada pelo IBAMA até a data da publicação da referida medida provisória, o que fere o princípio da isonomia. Afirmam que todos os pescadores “estão igualmente tolhidos de exercerem suas profissões e auferirem os resultados que elas deveriam estar lhe trazendo”.
+
+Mais uma vez tenho que não lhes assiste razão.
+
+Com efeito. A Medida Provisória 908/2019 instituiu o “Auxilio Emergencial Pecuniário para os pescadores profissionais artesanais inscritos e ativos no Registro Geral da Atividade Pesqueira, domiciliados nos Municípios afetados pelas manchas de óleo”.
+
+Primeiro, entendo que é condição para o recebimento do auxílio emergencial a condição de ser pescador ou marisqueiro.
+
+E, como bem disseram os autores, “o registro de pescador profissional e a respectiva licença e carteira profissional são concedidos nos termos da Lei Federal n. 11.959/2009, da Instrução Normativa n. 06/2012 e do Decreto n. 8.425/2015, àqueles que apresentarem pedido perante as Representações do Ministério da Agricultura nos Estados”. Por sua vez, o art. 5º da Lei n. 11.959/2009 ainda exige a inscrição (matrícula) de todos os pescadores junto à repartição competente e estabelece que:
+
+Art. 24. Toda pessoa, física ou jurídica, que exerça atividade pesqueira bem como a embarcação de pesca devem ser previamente inscritas no Registro Geral da Atividade Pesqueira –RGP, bem como no Cadastro Técnico Federal –CFT na forma da legislação específica.
+
+É necessário também que, uma vez obtida a Licença de Pescador Profissional por determinado prazo, que o pescador proceda ao ato de renovação e manutenção, devendo, de acordo com Instrução Normativa MPA no 06, de 29 de junho de 2012, Capítulo IV, apresentar Relatório de Exercício da Atividade Pesqueira na Categoria de Pescador Profissional Artesanal que poderá ser preenchido diretamente no sítio eletrônico da Secretaria de Aquicultura e Pesca.
+
+Assim, é imprescindível, para pleitear o auxílio emergencial, que os autores comprovem que são pescadores profissionais artesanais inscritos e ativos no Registro Geral da Atividade Pesqueira ou, pelo menos, tenham solicitado Registro Inicial para Licença de Pescador Profissional Artesanal ou protocolado de entrega de Relatório de Exercício da Atividade Pesqueira–REAP, pois entendo que a pessoa não pode ser prejudicada pela inércia da administração em apreciar seu requerimento de registro para licença de pescador ou para renovação ou manutenção de licença.
+
+Também tenho que não é razoável limitar estas solicitações/requerimentos ao ano de 2014 como consta da Portaria 24/2019, uma vez não há lógica. A condição de pescador deve ser apenas condicionada a apresentação desses documentos, independentemente de serem anteriores ou posteriores ao ano de 2014, desde que seja do dia 28.11.2019 (antes da publicação da MP nº 908) ou anterior, e desde que não tenha sido decidido pela Administração até 28.11.2019, para que não fique caracterizado que somente solicitou a licença com a finalidade de obtenção do auxílio emergencial.
+
+No caso dos autos, a parte autora não informou se solicitou a renovação da licença nem juntou a renovação ou o comprovante de requerimento, uma vez que a sua carteira de pescadora profissional artesanal está com data de validade vencida.
+
+Por outro lado, ultrapassada esta condição, entendo que não é possível estender para todos os pescadores e marisqueiros o auxílio emergencial independentemente de ser ou não domiciliado no Município afetado pelas manchas de óleo, ou seja, independentemente do fato de estar em contato direto ou não com o petróleo bruto, em razão tão somente de os pescadores estarem sofrendo com a brusca queda nas vendas de peixes e mariscos.
+
+Tenho como razoável o estabelecido na Medida Provisória nº 908/2019 no sentido de que deve ser considerado para a concessão do benefício o fato de o pescador ser domiciliado em Município afetado pelas manchas de óleo, uma vez que a intensidade de contaminação variou em cada localidade e a inviabilidade da produção pesqueira não ocorreu em todos os municípios. Logo, parece desproporcional estender o benefício a todos os pescadores pelo só fato de seres pescadores no Estado da Bahia.
+
+Ao se editar a aludida Medida Provisória foram considerados os estudos técnicos da invasão das manchas no mar e nos estuários diretamente ligados ao mar e se concluiu que deviam receber o benefício os pescadores profissionais artesanais cujos locais de trabalho foram diretamente afetados pelas manchas de óleo.
+
+Conforme ressaltado na contestação da União (ID 346846869), os autores não comprovaram documentalmente nos autos que possuíam registro ativo no RGP à época dos fatos, tampouco que haviam preenchido os requisitos formais exigidos pelo ato normativo.
+
+A alegação de que o RGP estaria inoperante ou com falhas estruturais não é suficiente para afastar exigência legal prevista em norma de caráter geral. A tentativa de ampliação judicial dos critérios estabelecidos na Medida Provisória esbarraria no princípio da separação dos poderes, não competindo ao Judiciário reformular as condições de elegibilidade do benefício criado por norma infralegal de vigência temporária.
+
+Importa destacar, ainda, que a MP nº 908/2019 perdeu eficácia em 07 de maio de 2020, nos termos do art. 62, §3º, da Constituição Federal. Embora os autores invoquem o art. 62, §11, CF/88, para sustentar a manutenção dos efeitos durante a vigência da norma, é certo que a relação jurídica alegada não se consolidou enquanto vigente, já que o pagamento não foi efetuado nem há prova de deferimento administrativo.
+
+Desse modo, inexiste direito subjetivo adquirido ao recebimento do valor pleiteado, e não é possível deferir o pagamento retroativo com base em norma que deixou de produzir efeitos jurídicos.
+
+III- Dispositivo
+
+Diante do exposto, julgo improcedente o pedido, com o que extingo o processo com resolução do mérito, nos termos do art. 487, I do CPC.
+
+Condeno a parte autora no pagamento das custas processuais e de honorários advocatícios que fixo em 10% sobre o valor atualizado da causa, ficando o pagamento sobrestado por ser a mesma beneficiária da justiça gratuita.
+
+Transitando em julgado a sentença, arquivem-se os autos com baixa na Distribuição.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasilia-DF, (data da assinatura eletrônica).
+
+(assinado digitalmente)
+
+PAULO CESAR MOY ANAISSE
+
+Juiz Federal Titular.
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 08/04/2025

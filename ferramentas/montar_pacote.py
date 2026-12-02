@@ -5,7 +5,7 @@ RAIZ=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE,ZIP=sys.argv[1],sys.argv[2]
 HOJE=datetime.date.today().strftime('%d/%m/%Y')
 VJ=json.load(open(os.path.join(RAIZ,'versao.json'),encoding='utf-8'));VER=VJ['versao'];VDATA=VJ['data']
-T='/tmp/pacote_jv'; shutil.rmtree(T,ignore_errors=True)
+T=os.environ.get('PACOTE_TMP','/tmp/pacote_jv'); shutil.rmtree(T,ignore_errors=True)
 R=os.path.join(T,'JusticaVerde_IA'); os.makedirs(R)
 src=os.path.join(RAIZ,'ferramentas','pacote')
 for f in ['CLAUDE.md','AGENTS.md']: shutil.copy(os.path.join(src,f),R)
@@ -38,7 +38,8 @@ for x in E:
     out.append(f"- **{x['n']}** · {x['t']}{(' ('+data(x)+')') if x.get('dt') else ''}. {x['d']} Link: {x['u']}")
 open(os.path.join(R,'sistema','biblioteca','ESTATISTICAS.md'),'w',encoding='utf-8').write('\n'.join(out)+'\n')
 shutil.copytree(os.path.join(src,'modelos'),os.path.join(R,'sistema','sentencas_de_referencia'))
-open(os.path.join(R,'sistema','sentencas_de_referencia','LEIA-ME.txt'),'w',encoding='utf-8').write('Sentenças de referência do Projeto Justiça Verde.\n\nSentenças de primeiro grau da Justiça Federal da 1ª Região, publicadas pelos próprios órgãos, em texto integral, com os dados de pessoas físicas substituídos por colchetes. Um arquivo por sentença, com o tipo e o tema no nome. A IA consulta esta pasta depois dos modelos do próprio juiz (meu_trabalho/meus_modelos) e também procura nela quando pesquisa.\n\nAs sentenças de referência chegam com as atualizações do pacote, baixadas no site, que substituem esta pasta inteira.\n\nNÃO coloque aqui os seus modelos: eles seriam apagados na próxima atualização. Os seus modelos vão em meu_trabalho/meus_modelos.\n')
+for f in sorted(os.listdir(os.path.join(src,'sentencas_projeto'))): shutil.copy(os.path.join(src,'sentencas_projeto',f),os.path.join(R,'sistema','sentencas_de_referencia',f))
+open(os.path.join(R,'sistema','sentencas_de_referencia','LEIA-ME.txt'),'w',encoding='utf-8').write('Sentenças de referência do Projeto Justiça Verde.\n\nSentenças, decisões e despachos de primeiro grau do Justiça Verde e do Curso de Formação em Sentenças Ambientais, em texto integral, como publicados no PJe, agrupados em arquivos por classe e tema (sentencas_civel_desmat_01.txt, sentencas_penal_garimpo_01.txt, decisoes_01.txt e assim por diante). O INDICE.txt lista cada peça com classe, tema, resultado, juízo, local, pontos enfrentados e o arquivo onde ela está. Dentro de cada arquivo, a peça começa com uma linha de sinais de igual e o seu código JV. Há também um modelo de referência anonimizado (ACP_desmatamento_terra_publica_Apui_AM.txt).\n\nTema, resultado e pontos foram atribuídos por vocabulário: confira na leitura. A IA consulta esta pasta depois dos modelos do próprio juiz (meu_trabalho/meus_modelos) e também procura nela quando pesquisa.\n\nAs sentenças de referência chegam com as atualizações do pacote, baixadas no site, que substituem esta pasta inteira.\n\nNÃO coloque aqui os seus modelos: eles seriam apagados na próxima atualização. Os seus modelos vão em meu_trabalho/meus_modelos.\n')
 open(os.path.join(R,'sistema','VERSAO.txt'),'w',encoding='utf-8').write(f'Pacote Justiça Verde para IA · versão {VER} ({VDATA})\nProjeto Sinergia · TRF1\nhttps://sinergia-trf1.github.io/painel-Sinergia-justicaverde/\n')
 json.dump({'versao':VER,'data':VDATA},open(os.path.join(R,'sistema','versao.json'),'w',encoding='utf-8'),ensure_ascii=False)
 for p,n,t in [('entrada','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as peças de cada processo, numa pasta com o número do processo.\nEx.: entrada/1001200-76.2023.4.01.3905/denuncia.pdf\n\nDepois, na conversa com a IA, basta dizer: "analisa o processo 1001200-76.2023.4.01.3905".\nProcesso sigiloso ou em segredo de justiça só depois de anonimizado.\n'),('saida','COMO_USAR_ESTA_PASTA.txt','Aqui a IA grava tudo o que produzir, uma pasta por processo: estudo, minuta, checklist e Word.\nA cabine (arquivo \"ABRIR - Cabine de minutas e estudos\", na raiz da pasta JusticaVerde_IA) lê esta pasta. As versões anteriores da minuta ficam em versoes/.\n'),('meus_modelos','COMO_USAR_ESTA_PASTA.txt','Coloque aqui as suas sentenças e decisões que devem servir de modelo (Word, PDF ou texto).\nDê nomes que digam o tipo e o tema, ex.: ACP_desmatamento_procedente.docx\n\nA IA consulta esta pasta antes de qualquer outro modelo e copia os trechos como estão.\nAs atualizações do pacote nunca alteram esta pasta.\n'),('memoria','COMO_USAR_ESTA_PASTA.txt','Aqui a IA anota as suas preferências de trabalho (preferencias.txt), quando você pedir.\n')]:
@@ -71,7 +72,7 @@ O QUE TEM AQUI
 - sistema/habilidades: o detalhe de cada fase.
 - sistema/base: jurisprudência do STJ e do TRF1, com citação pronta e link do inteiro teor.
 - sistema/biblioteca: leis, CONAMA, súmulas, teses, STF, estatísticas oficiais, notícias e estudos, com links.
-- sistema/sentencas_de_referencia: sentenças de referência do projeto, anonimizadas.
+- sistema/sentencas_de_referencia: sentenças e decisões do Projeto Justiça Verde, em texto integral, com índice por classe, tema, resultado e local.
 - meu_trabalho: entrada, saída, seus modelos e preferências.
 ''')
 

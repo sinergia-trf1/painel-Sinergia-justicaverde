@@ -1,0 +1,432 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-137
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000650-04.2019.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Dano moral coletivo; Indisponibilidade de bens; Recuperação da área e PRAD; Inversão do ônus da prova; Nexo causal; Obrigação propter rem; Imagens de satélite (PRODES/DETER); Terra pública e Terra Legal
+Municípios citados: Novo Aripuanã
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000650-04.2019.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:MARQUES DE OLIVEIRA MACIEL
+
+REPRESENTANTES POLO PASSIVO: DENIS AUGUSTO MONTEIRO LOPES - RO2433 e MAIELE ROGO MASCARO NOBRE - RO5122
+
+SENTENÇA
+
+1 – RELATÓRIO
+
+Trata-se de ação civil pública ajuizada em 6 de fevereiro de 2019 pelo MINISTÉRIO PÚBLICO FEDERAL, em conjunto com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de MARQUES DE OLIVEIRA MACIEL, visando à responsabilização civil por desmatamento irregular de 13,56 hectares de floresta primária, localizada no município de Novo Aripuanã/AM, integrante da Amazônia Legal. A ação integra o escopo do Projeto Amazônia Protege e fundamenta-se em dados obtidos por sensoriamento remoto (PRODES/INPE), os quais, mediante cruzamento com registros públicos (CAR, SIGEF, SNCI, Terra Legal), indicaram sobreposição entre a área desmatada e imóvel vinculado ao réu, inscrito sob o código AM-1303304-A00429AABFBA427EB7E5A9F41A20E2B9.
+
+A petição inicial atribui ao réu responsabilidade objetiva e propter rem pelo dano ambiental decorrente da supressão não autorizada de vegetação nativa, ocorrida entre agosto de 2016 e julho de 2017, sem licença do órgão ambiental competente, em violação ao art. 26 da Lei nº 12.651/2012. Foram requeridas a condenação à reparação integral do dano ambiental por meio da recuperação da área degradada, além do pagamento de indenização por danos materiais e morais coletivos, nos valores a serem apurados na fase de liquidação. Também pleitearam autorização judicial para apreensão, remoção ou destruição de bens ou materiais que impeçam ou retardem a regeneração natural da área, em atenção aos princípios da precaução e do poluidor-pagador. O valor
+
+da causa foi estimado em R$ 218.492,00, correspondente à valoração mínima do dano ambiental.
+
+Em despacho de 22 de agosto de 2019 (ID de n. 79891094), o Juízo determinou a citação do réu, dispensou a audiência de conciliação e indeferiu, naquele momento, a inversão do ônus da prova, deixando-a para análise na fase de saneamento.
+
+O réu apresentou contestação em 24 de agosto de 2022 (ID de n.
+
+1287617787), arguindo ilegitimidade passiva, inépcia da inicial e nulidade das provas técnicas. No mérito, negou vínculo com a área desmatada, impugnou a suficiência dos elementos probatórios e defendeu a ausência de nexo causal, sustentando boa-fé e a inexistência de autuações anteriores. Também se opôs ao pedido de indenização por dano moral coletivo, alegando ausência de prova de abalo social efetivo.
+
+O Ministério Público Federal apresentou réplica em 17 de março de 2023, afastando as preliminares, defendendo a validade dos documentos técnicos produzidos por metodologia científica reconhecida, e reiterando pedido de inversão do ônus da prova, com fundamento nos princípios da precaução, in dubio pro natura e poluidor-pagador. O IBAMA, por sua vez, apresentou réplica em 3 de abril de 2023, aderindo integralmente à manifestação do MPF e pleiteando o julgamento antecipado da lide.
+
+A decisão interlocutória proferida em 17 de novembro de 2023 (ID de n. 1904235671) rejeitou as preliminares arguidas pela defesa, validou os documentos técnicos apresentados e reconheceu, de forma parcial, a inversão do ônus da prova, impondo ao réu o dever de comprovar a legalidade de sua conduta. Determinou-se a especificação de provas pelas partes.
+
+Em alegações finais apresentadas em 28 de junho de 2024, o Ministério Público Federal reiterou a procedência da ação e a suficiência das provas técnicas, invocando a Resolução CNJ nº 433/2021 quanto à validade do sensoriamento remoto. O réu, em memoriais datados de 27 de setembro de 2024, reafirmou a ausência de nexo causal, impugnou a vinculação à área desmatada e sustentou a improcedência da ação por insuficiência probatória. Posteriormente, em 5 de novembro de 2024, o réu requereu a produção de prova pericial judicial para esclarecimento técnico sobre existência, autoria e extensão do alegado dano.
+
+Encerrada a fase de alegações finais, os autos foram conclusos para sentença, pendente de apreciação quanto ao pedido de prova pericial formulado pela parte ré.
+
+É o relatório.
+
+2 – FUNDAMENTAÇÃO
+
+2.1. – DAS PRELIMINARES
+
+2.1.1. Preliminar de ilegitimidade passiva
+
+A preliminar em questão já foi analisada, consoante decisão proferida (ID de n. 1904235671), em relação à preliminar de ilegitimidade passiva. A decisão adotou os seguintes fundamentos, aos quais me reporto: “a despeito da alegação do requerido, consta dos autos documentos a indicar suas relações com a área desmatada. Saber qual condição jurídica assume frente ao alegado dano ambiental é matéria que se confunde com o mérito propriamente dito. Ou seja, a existência ou não de causalidade entre sua condição jurídica na área desmatada e o dano ambiental discutido, bem como saber se concorreu ou contribuiu para a ocorrência dos danos ambientais descritos na inicial não é matéria que se pode determinar em análise de legitimidade, porquanto pressupõe valoração pormenorizada da prova, bem como análise exauriente da causa de pedir (próxima e remota) e correlatos pedidos.”
+
+Assim, rejeito a preliminar.
+
+2.1.2. – Preliminar de nulidade de provas
+
+A prefacial já restou afastada quando da decisão de ID n. 1904235671, pelos seguintes fundamentos:
+
+De igual modo, não prospera a arguição de nulidade das provas obtidas unilateralmente pelos autores. Provas produzidas por órgãos de fiscalização, dentre os quais o IBAMA que possui atribuição legal para exercício do poder de polícia ambiental, ficam submetidos a controle de legalidade por vias próprias principais ou incidentalmente, por se tratar de provas não repetíveis e submetidas a contraditório diferido.
+
+Não se vislumbra e tampouco está narrada circunstância pela qual se pudesse concluir nulidade de jure dos documentos apresentados pelo MPF. O fato de serem produzidos unilateralmente não macula a prova, por si só.
+
+Assim, cabe à parte contrária contrapor o pedido inicial, apresentar teses desconstitutivas e produzir provas que possam refutar as alegações iniciais. Aliás, elementos de prova produzidos por órgãos públicos, encarregados do poder de polícia ou mantenedores de banco de dados públicos, são dotados de presunção relativa de veracidade e legitimidade, podendo a parte desconstituir tais provas pelos meios que o Direito facultar.
+
+Nesse sentido, rejeito a tese de nulidade de provas.
+
+2.1.3. – Da inépcia da inicial
+
+Afasto a alegação de inépcia da petição inicial, porquanto os documentos apresentados pelo Ministério Público Federal, incluindo o Demonstrativo de Alteração na Cobertura Vegetal (ID de n. 29793126), são suficientes para demonstrar a plausibilidade das alegações de degradação ambiental. Esses documentos, elaborados por órgãos oficiais, fornecem elementos mínimos para o prosseguimento da ação e a análise de mérito.
+
+Ademais, a petição inicial não se encontra em nenhuma das situações previstas pelo art. 330, §1º, do Código de Processo Civil. Não há falta de pedido ou causa de pedir; o pedido não é indeterminado, posto que há pleito específico; da narração dos fatos há conclusões lógicas e os pedidos não são incompatíveis entre si.
+
+Desse modo, afasto a preliminar arguida.
+
+2.1.4. - Do ônus da prova
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontrasse pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhe é próprio que não requer inversão.
+
+A petição inicial narrou que o réu teria provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em Demonstrativo de Alteração na Cobertura Florestal.
+
+A possível atividade exercida pelo réu (desmatamento) possui em tese finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deve arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental.
+
+Pelas razões acima expostas, já em decisão de saneamento restou invertido o ônus probatório, na forma pleiteada pela parte autora, de modo que compete ao réu demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade.
+
+2.1.5. – Do pedido de produção de prova pericial
+
+A análise do pedido de condenação em pagamento de indenização por danos materiais ao meio ambiente prescinde da produção de prova pericial, quando presentes no processo, parâmetros que podem orientar a sua aferição e o eventualmente o respectivo valor indenizável.
+
+Em petição acostada aos autos em 05/11/2024 (ID de n. 2156871188) o réu requereu a produção de prova pericial. Na hipótese dos autos, a perícia não é necessária para identificação do dano, visto que por meio dos documentos que acompanham a inicial é possível verificar a sua existência, localização, dimensão e o período em que ocorreu.
+
+O entendimento encontra consonância nos recentes julgados do TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO (AC 1000400-93.2019.4.01.3903. Relatora: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, 12ª Turma. PJe: 27/03/2024) sobre o tema: “É sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescinde de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o
+
+corresponde valor indenizável.”
+
+Ademais, a pretensão encontra-se preclusa, pois a decisão de ID n.
+
+1904235671 determinou a intimação das partes para pedido de produção de provas e nada foi oportunamente requerido pela parte ré, conforme certidão de ID n. 2025872656. Nesse sentido, o pedido de produção de provas encontra-se precluso.
+
+Ademais, as provas já juntadas aos autos são suficientes para a prolatação da decisão, na forma do art. 370, parágrafo único, do Código de Processo Civil.
+
+Art. 370. Caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do mérito.
+
+Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente protelatórias.
+
+Nesse sentido, indefiro o pleito da parte ré quanto à produção de prova pericial.
+
+2.2 – DO MÉRITO
+
+Considerando que o tema proposto na presente ação encontra solução à luz dos documentos acostados nos autos, julgo antecipadamente a lide, nos termos do art. 355, I, do Código de Processo Civil.
+
+Cinge-se a controvérsia sobre a responsabilização civil por desmatamento irregular de 13,56 hectares de floresta primária, localizada no município de Novo Aripuanã/AM, integrante da Amazônia Legal. A responsabilidade civil consistiria em reparação integral do dano ambiental por meio da recuperação da área degradada, além do pagamento de indenização por danos materiais e morais coletivos.
+
+2.2.1 O meio ambiente e sua proteção. Dever de recomposição da área degradada (obrigação de fazer ou não fazer)
+
+A Constituição Federal preceitua, no art. 225, caput, que “todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.”
+
+O meio ambiente equilibrado é um bem difuso, inserido entre os chamados
+
+direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta.
+
+Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que “as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados”; e, textualmente, resguardou especial tratamento à Floresta Amazônica, senão vejamos:
+
+Art. 225. (...)
+
+§ 4º - A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+
+Note-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa.
+
+A matéria já foi pacificada pelo SUPERIOR TRIBUNAL DE JUSTIÇA, na Súmula n. 623: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recente decisão (AC 1005976-24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior:
+
+A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.
+
+No caso em análise, em relação ao dano ambiental, a parte autora apresentou auto de infração lavrado pelo IBAMA acompanhado de imagens de satélite, relatório de fiscalização e fotografias que comprovam o desmatamento da área.
+
+Tendo em vista que o ilícito ambiental foi o desmatamento de floresta nativa, constatado pelo IBAMA, conforme prova o MPF, então para configurar o dever de reparar a degradação bastaria a verificação da autoria do dano, comprovada através do relatório de fiscalização.
+
+Diante disso, conclui-se que restam comprovadas nos autos a autoria e a materialidade do ilícito ambiental cometido pela ré, qual seja o desmatamento de floresta nativa sem a devida autorização do órgão competente, devendo a requerida elaborar projeto de reflorestamento da área desmatada, conforme coordenadas geográficas indicadas no Auto de Infração.
+
+Cumpre realçar que não há nos autos elementos que demonstrem que a restauração in natura da área (art. 2º, XIV, Lei nº 9.985/00) não seja viável.
+
+O projeto de reflorestamento deve ser elaborado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença, o qual deve ser submetido à imediata aprovação do ICMBio ou do IBAMA, que deverá analisá-lo e aprová-lo no prazo de 60 (sessenta) dias, mediante concomitante comunicação ao Ministério Público Federal (MPF), em Manaus/AM.
+
+O referido projeto deve conter cronograma, com etapas definidas – não superior a 1 (um) ano - para a restauração ambiental, a fim de que o ICMBIO/IBAMA e/ou o MPF verifique(m) o efetivo cumprimento do projeto.
+
+2.2.2. Responsabilidade civil pelo dano material causado ao meio ambiente
+
+O tema central da controvérsia envolve a responsabilidade do réu pelos danos ambientais na área de 13,56 hectares de floresta nativa, no bioma amazônico.
+
+Os elementos da responsabilidade civil ambiental podem ser extraídos do art. 14, §1º da Lei da Política Nacional do Meio Ambiente (Lei nº 6.938/1981), de maneira que o responsável pelo ilícito ambiental, por meio das atividades consideradas lesivas ao meio ambiente, pessoa física ou jurídica, fica sujeito à obrigação de reparar os danos causados, independentemente da existência de culpa ou dolo.
+
+O Superior Tribunal de Justiça já teve oportunidade de assentar em sede de recurso especial repetitivo, o Tema n. 707, segundo o qual a responsabilidade por dano ambiental é objetiva e em sua modalidade mais rigorosa, ou seja, pelo risco integral, sendo, portanto, incabível a oposição de excludente de ilicitude:
+
+a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar;
+
+b) em decorrência do acidente, a empresa deve recompor os danos materiais e morais causados e
+
+c) na fixação da indenização por danos morais, recomendável que o arbitramento seja feito caso a caso e com moderação, proporcionalmente ao grau de culpa, ao nível socioeconômico do autor, e, ainda, ao porte da empresa, orientando-se o juiz pelos critérios sugeridos pela doutrina e jurisprudência, com razoabilidade, valendo-se de sua experiência e bom senso, atento à realidade da vida e às peculiaridades de cada caso, de modo que, de um lado, não haja enriquecimento sem causa de quem recebe a indenização e, de outro, haja efetiva compensação pelos danos morais experimentados por aquele que fora lesado. (STJ- SEGUNDA SEÇÃO- RECURSO ESPECIAL 1374284 / MG MINISTRO RELATOR LUIS FELIPE
+
+SALOMÃO, julgado em 27/08/2014, DJe 05/09/2014).
+
+Por outro turno, a responsabilidade civil solidária caracteriza-se pelo fato de que a sanção civil da indenização pode ser imputada, em pé de igualdade e de forma integral, a todos aqueles que, de qualquer forma, tenham contribuído para a consumação do dano ambiental, pouco importando, aqui, a maior ou a menor participação do poluidor para o ato lesivo, bem como a maior ou menor instrução do poluidor a respeito de sua atividade predatória do meio ambiente. Enfim, estando comprovada a autoria da lesão ao meio ambiente, quem quer que seja o poluidor, sempre, tem o dever legal e constitucional de arcar com a responsabilidade civil ambiental em sua inteireza.
+
+A responsabilidade ambiental, consoante previsto no art. 14, §1º, da Lei de Política Nacional de Meio Ambiente, tem a obrigação de reparar o poluidor direto e indireto, isto é, todos aqueles que de alguma forma contribuíram para a existência danosa da conduta são responsáveis pela reparação.
+
+Conforme se verifica no Demonstrativo de Alteração na Cobertura Vegetal (ID n. 29793126), a área de 13,561 de floresta nativa encontra-se sob propriedade do réu MARQUES DE OLIVEIRA MACIEL, cujo registro no SICAR é AM-1303304- A00429AABFBA427EB7E5A9F41A20E2B9. O desmatamento ocorreu sem a devida autorização do órgão ambiental competente. Portanto, é evidente o dano ambiental decorrente do desmatamento da floresta nativa e o nexo de causalidade entre a conduta da requerida e o dano perpetrado.
+
+No que tange à alegação de que não há comprovação inequívoca dos danos ambientais, rejeito esse argumento. A utilização de imagens de satélite e os documentos produzidos pelo IBAMA e pelo Ministério Público Federal, que embasaram a atuação no
+
+Projeto Amazônia Protege, são provas suficientes para demonstrar o desmatamento da área.
+
+Cumpre ainda realçar que o TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recentes decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar (AC 1000400-93.2019.4.01.3903; Relatora: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, 12ª Turma. PJe: 27/03/2024).
+
+Ante a fundamentação, comprovados todos os elementos da responsabilidade civil (conduta, dano e nexo), resta incontroversa que a imputação de responsabilidade deve recair sobre a ré, cumprindo-lhe, além do dever de recomposição da área desmatada, a obrigação de reparação do dano ambiental, através do pagamento de indenização pelos danos morais e materiais que provocou.
+
+2.2.3. Extensão/fixação da indenização
+
+São lícitos os pedidos aduzidos pelo autor de recomposição da lesão ao meio ambiente concomitante à indenização pecuniária, não sendo esta medida substitutiva, necessariamente, da obrigação de reparação in natura do dano, sob o argumento de configuração de bis in idem.
+
+A jurisprudência do Superior Tribunal de Justiça há muito reconhece a existência do dano ambiental em suas variadas dimensões, admitindo a cumulação da obrigação de fazer ou não fazer com a obrigação de pagar. O entendimento foi objeto da Súmula n. 629: “Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.”
+
+No mesmo sentido recente decisão do TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, ao assentar que “Em matéria de danos ambientais, para os quais os requeridos não fizeram prova de pronta recuperação ou reparação, tem-se como cabível a cumulação dos deveres de reparar e de indenizar.” (TRF - PRIMEIRA REGIÃO - DÉCIMA-SEGUNDA TURMA - APELAÇÃO CIVEL (AC) 0000955-35.2016.4.01.3903 - DESEMBARGADORA FEDERAL RELATORA ANA CAROLINA ALVES ARAUJO
+
+ROMAN- PJe 05/07/2024)
+
+Com efeito, é cabível a cumulação da obrigação de fazer (reparação da área desmatada) com as obrigações de dar (dano material e moral), não se configurando a dupla punição pelo mesmo fato.
+
+O §3º do art. 225 da Constituição Federal, o inciso VII do art. 4º, e o § 1º do art. 14, os últimos ambos da Lei nº 6938/81, são claros quanto à necessidade de reparação integral do dano ambiental, de modo que se afigura legal a cumulação da obrigação de recuperação in natura do meio ambiente degradado com a compensação indenizatória em espécie.
+
+A possibilidade técnica, no futuro (prestação jurisdicional prospectiva), de restauração in natura nem sempre se mostra suficiente para reverter ou recompor integralmente, no terreno da responsabilidade civil, as várias dimensões do dano ambiental causado; por isso não exaure os deveres associados aos princípios do poluidor-pagador e da reparação integral.
+
+A recusa de aplicação ou aplicação parcial dos princípios do poluidor-pagador e da reparação integral arrisca projetar, moral e socialmente, a nociva impressão de que o ilícito ambiental compensa. Daí a resposta administrativa e judicial não passar de aceitável e gerenciável "risco ou custo do negócio", acarretando o enfraquecimento do caráter dissuasório da proteção legal, verdadeiro estímulo para que outros, inspirados no exemplo de impunidade de fato, mesmo que não de direito, do infrator premiado, imitem ou repitam seu comportamento deletério.
+
+A responsabilidade civil ambiental deve ser compreendida o mais amplamente possível, de modo que a condenação a recuperar a área prejudicada não exclua o dever de indenizar - juízos retrospectivo e prospectivo.
+
+A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização, em vez de considerar lesão específica já ecologicamente restaurada ou a ser restaurada, põe o foco em parcela do dano que, embora causada pelo mesmo comportamento pretérito do agente, apresenta efeitos deletérios de cunho futuro, irreparável ou intangível.
+
+Essa degradação transitória, remanescente ou reflexa do meio ambiente inclui: a) o prejuízo ecológico que medeia, temporalmente, o instante da ação ou omissão danosa e o pleno restabelecimento ou recomposição da biota, vale dizer, o hiato passadiço de deterioração, total ou parcial, na fruição do bem de uso comum do povo (dano interino ou intermediário), algo frequente na hipótese, p. ex., em que o comando judicial, restritivamente, se satisfaz com a exclusiva regeneração natural e a perder de vista da flora ilegalmente suprimida, b) a ruína ambiental que subsista ou perdure, não obstante todos os esforços de restauração (dano residual ou permanente), e c) o dano moral coletivo. Também deve ser reembolsado ao patrimônio público e à coletividade o proveito econômico do agente com a atividade ou empreendimento degradador, a mais-valia ecológica ilícita que auferiu (p. ex., madeira ou minério retirados irregularmente da área degradada ou benefício com seu uso espúrio para fim agrossilvopastoril, turístico, comercial).
+
+Nesse sentido, a jurisprudência do Superior Tribunal de Justiça (REsp 1180078/MG, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 02/12/2010, DJe 28/02/2012):
+
+A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos ilegalmente
+
+auferidos.
+
+Assim, além da obrigação de recuperação ativa da área (elaboração de Plano de Recuperação de Áreas Degradadas - PRAD, cercamento da área, monitoramento, dentre outras medidas que compõem a pretensão de condenação em obrigação de fazer), deve o requerido interromper uso da área (obrigação de não fazer), inclusive com autorização para que as autoridades de fiscalização ambiental promovam a remoção de qualquer empecilho à regeneração natural (recuperação passiva).
+
+Quanto do pedido de indenização por danos ambientais materiais, adoto a NOTA TÉCNICA n. 2001.000483/2016-33 DBFLO/IBAMA (ID n. 32723627) que apresenta metodologia de cálculo que toma por referência o custo de recuperação da área, custo de cercamento, custo de plantio de mudas/semeadura direta, custo de manutenção e monitoramento, limitado aos valores requeridos na inicial.
+
+O estudo realizado na referida nota técnica fixou R$ 10.742,00 (dez mil setecentos e quarenta e dois reais) como parâmetro do valor indenizável para cada hectare desmatado na Amazônia.
+
+No caso em tela, o valor da indenização pleiteada resulta da multiplicação da área desmatada (13,561 hectares) por esse montante, perfazendo o total de R$ 145.661,52 (cento e quarenta e cinco, seiscentos e sessenta e um reais e cinquenta e dois centavos), valor esse limitado ao requerido na inicial pelos autores.
+
+Nas hipóteses de descumprimento de obrigação de fazer de recuperação da área degradada é possível converter esta obrigação de fazer em seu equivalente pecuniário (art. 499 do Código de Processo Civil), que deve coincidir com os cálculos apresentados na referida nota técnica.
+
+Para a adequada recomposição da área, no caso de mora, deve o requerido ser condenado a não usar a área desmatada ilegalmente, com a recuperação passiva da área (regeneração que ocorre pelas dinâmicas próprias da natureza e sem intervenção humana).
+
+2.2.4. Reparação pelos Danos Morais Coletivos
+
+De outra parte, também é efeito do dano ambiental, consubstanciado na destruição de 96 hectares de floresta, a agressão injustificada à coletividade, baseada na vontade de auferir lucro explorando terra pública, de modo a transgredir o direito fundamental à sadia qualidade de vida. Note-se que o tempo em que o processo natural de crescimento das espécies exigirá para que se atinja o nível antes existente, é proporcional à vantagem que o infrator auferiu com valor da madeira extraída das árvores maduras pelo tempo subtraído da floresta.
+
+No tocante ao dano moral difuso, no caso dos autos, o valor indenizatório
+
+deve reparar a significativa perda de nutrientes e do próprio solo como reflexos do dano ambiental, os reflexos na população local, a perda de capital natural, incremento de dióxido de carbono na atmosfera, diminuição da disponibilidade hídrica.
+
+Desse modo, o valor da indenização por danos morais coletivos deve ser fixado com base na gravidade do dano, no grau de culpa do ofensor e no porte socioeconômico do causador do dano, de modo a ser suficiente para reprovar a conduta ilícita. Nos termos da jurisprudência do STJ:
+
+1. Os danos morais coletivos são presumidos. É inviável a exigência de elementos materiais específicos e pontuais para sua configuração. 2. A configuração dessa espécie de dano depende da verificação de aspectos objetivos da causa. Trata-se de operação lógica em que os fatos conhecidos permitem ao julgador concluir pela ocorrência de fatos desconhecidos (STJ - REsp: 1940030 SP 2021/0038297-6, Data de Julgamento:
+
+16/08/2022, T2 - SEGUNDA TURMA, Data de Publicação: DJe 06/09/2022).
+
+É intolerável, pois, à sociedade, a conduta de quem age como se fosse dono absoluto dos recursos naturais, ante os efeitos nefastos à saúde e ao bem-estar humano, decorrentes do dano ambiental em exame (desmatamento), o qual, em razão de sua extensão, tem potencial capacidade de extinguir espécies da flora e da fauna.
+
+A mera exploração de bem público, mediante a destruição da floresta, sem autorização do órgão ambiental competente, é suficiente para causar abalo negativo à moral da coletividade, configurando-se dano moral coletivo.
+
+Com relação ao montante devido a título de indenização por danos morais coletivos, há recente entendimento firmado pela 11ª e 12ª Turma deste Egrégio Tribunal Regional Federal da 1ª Região, a saber:
+
+AMBIENTAL. APELAÇÃO. AÇÃO CIVIL PÚBLICA. PROJETO
+
+AMAZÔNIA PROTEGE. DESMATAMENTO OCORRIDO NA
+
+F L O R E S T A
+
+A M A Z Ô N I C A . D A N O S
+
+M O R A I S
+
+COLETIVOS. POSSIBILIDADE. REPARAÇÃO INTEGRAL.
+
+S Ú M U L A 6 2 9 D O S T J . D E S N E C E S S I D A D E D E
+
+COMPROVAÇÃO DE DOR OU DOS EFEITOS DA
+
+DEGRADAÇÃO AMBIENTAL. ARTIGO 18 DA LEI 7.347/1985.
+
+HONORÁRIOS ADVOCATÍCIOS. NÃO CABIMENTO.
+
+RECURSO PROVIDO. 1. A questão em análise é quanto ao cabimento de indenização por danos morais coletivos nos casos de desmatamento na Floresta Amazônica. 2. No sistema jurídico brasileiro é consagrado o princípio da reparação integral do dano ambiental. Isso significa que os responsáveis devem arcar com
+
+todas as consequências decorrentes de suas ações prejudiciais ao meio ambiente. Nesse sentido, o Superior Tribunal de Justiça firmou o seguinte entendimento na Súmula 629: "Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar". 3. A reparação por dano moral coletivo decorrente de danos ambientais é um instituto que deve ser empregado como resposta a qualquer violação do direito a um meio ambiente equilibrado e, para que seja estabelecido, não é necessário que seja: a) demonstrada a extensão econômica da degradação causada e b) apresentadas evidências de sofrimento ou prejuízo, principalmente quando se trata de desmatamento no bioma amazônico. Precedentes do STJ e deste Tribunal. 4. No caso em análise, a parte apelada foi condenada pelo desmatamento de 84,52 hectares em área de floresta amazônica. 5. "Na fixação do quantum indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais." (AC 0025802- 23.2010.4.01.3900, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, TRF 1 - SEXTA TURMA, PJe 10/04/2023). In casu, danos morais coletivos fixados em R$ 45.395,69 (quarenta e cinco mil, trezentos e noventa e cinco reais e sessenta e nove centavos). 6. O STJ afirmou que "em favor da simetria, a previsão do art. 18 da Lei 7.347/1985 deve ser interpretada também em favor do requerido em ação civil pública. Assim, a impossibilidade de condenação do Ministério Público ou da União em honorários advocatícios - salvo comprovada má-fé - impede serem beneficiados quando vencedores na ação civil pública"
+
+(STJ, AgInt no AREsp 996.192/SP, Rel. Ministro Benedito Gonçalves, Primeira Turma, DJe 30/8/2017). No mesmo sentido:
+
+AgInt no REsp 1.531.504/CE, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 21/9/2016; AgInt no REsp 1.127.319/SC, Rel. Ministro Sérgio Kukina, Primeira Turma, DJe 18/8/2017; AgInt no REsp 1.435.350/RJ, Rel. Ministro Humberto Martins, Segunda Turma, DJe 31/8/2016; REsp 1.374.541/RJ, Rel. Ministro Gurgel de Faria, Primeira Turma, DJe 16/8/2017.
+
+Sendo assim, como no presente caso não houve má-fé da parte apelada, não deve existir a condenação em honorários advocatícios em favor do IBAMA. 7. Apelação provida. (AC 1 0 0 7 5 7 7 - 6 5 . 2 0 2 0 . 4 . 0 1 . 4 1 0 0 , 1 1 ª T u r m a , R e l . DESEMBARGADOR FEDERAL PABLO ZUNIGA DOURADO,
+
+julgado em 17/03/2025).
+
+AMBIENTAL E PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA.
+
+DANO MATERIAL E DANO MORAL COLETIVO. FRAUDE
+
+PERPETRADA ATRAVÉS DA INSERÇÃO DE CRÉDITOS
+
+FICTÍCIOS NO SISTEMA DOF DO IBAMA. LEGALIZAÇÃO DE
+
+MADEIRA ORIUNDA DE DESMATAMENTO ILÍCITO NO
+
+ESTADO DO PARÁ. OPERAÇÃO OURO VERDE. DANO
+
+AMBIENTAL COMPROVADO. OBRIGAÇÃO DE PROCEDER
+
+AO REFLORESTAMENTO. DANO MATERIAL QUANTIFICADO
+
+COM BASE NO PREÇO MÉDIO PRATICADO PARA A VENDA
+
+DE CARVÃO. SENTENÇA REFORMADA. DANO MORAL
+
+COLETIVO CONFIGURADO. SEM CONDENAÇÃO EM VERBA
+
+HONORÁRIA. APELAÇÃO DO MINISTÉRIO PÚBLICO
+
+FEDERAL PROVIDA EM PARTE. 1. Caracterizada, na espécie, a ocorrência do dano ambiental, decorrente da inserção fraudulenta de dados no sistema de controle ambiental implantado pelo IBAMA para fins de emissão do Documento de Origem Florestal (DOF), permitindo que um grande número de empresas passe a ter créditos fictícios, legitimando, desse modo, operações de comercialização de madeira extraída de forma ilegal, impõe-se o dever de indenizar. 2. Constatou-se que os réus comercializaram 5.501,001 mdc de carvão, sem a devida autorização da autoridade competente. 3. Impossibilidade de quantificação do dano proposto pelo autor com base no valor da tora de madeira, sem considerar que a nota técnica do IBAMA constatou apenas a comercialização de carvão, sem indicação das espécies de madeira utilizadas, considerando-se que o carvão normalmente é obtido através de resíduos sólidos de madeira. 4. Dano moral coletivo devidamente configurado, tendo em vista o desmatamento ilegal na região da floresta amazônica, que causa lesão injusta a toda uma comunidade, em especial no caso dos autos, em que ficou constatada que a degradação ambiental resultou de fraude na inserção de dados falsos no sistema do IBAMA. Montante fixado em 5% (cinco por cento) do valor da condenação dos danos materiais, conforme entendimento prevalecente nesta 12ª Turma. Definida ainda a condenação em obrigação de fazer correspondente ao reflorestamento da área respectiva. 5.
+
+Sem condenação em honorários de sucumbência recursal.
+
+Mantida a condenação do réu ao pagamento das custas processuais. 6. Apelação parcialmente provida. (AC 00121804220084013900, 12ª Turma, Rel. DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN,
+
+julgado em 05/07/2024).
+
+Desta forma, considerando as particularidades do caso em comento fixo a indenização por danos morais coletivos a serem pagos pelo réu no patamar de 5% (cinco por cento) do valor da condenação dos danos materiais.
+
+2.2.5. Suspensão de Financiamentos e Incentivos Fiscais e de Acesso a Linhas de Crédito
+
+De acordo com o art. 72, § 8º, IV, da Lei 9.605/98, a perda ou suspensão da
+
+participação em linhas de financiamento em estabelecimentos oficiais de créditos, correspondem a umas das sanções restritivas de direito aplicadas a infrações ambientais.
+
+Outro dispositivo que prever a perda ou restrição de incentivos e benefícios fiscais é o art. 14, II e III, da Lei nº 6.938/81.
+
+Cabe destacar que a referida medida corresponde à sanção imposta a quem não cumprir as medidas necessárias à preservação ou não corrigir os danos ambientais causados pela degradação ambiental. Fato que pressupõe condenação do requerido.
+
+No caso, o réu foi autor do desmatamento de 13,561 hectares do bioma amazônico, logo, entendo preenchidos os requisitos legais para ser decretada a perda do direito de participação em linhas de financiamento oferecidas por estabelecimentos oficiais de crédito ao réu, relativa à área degradada objeto deste processo.
+
+2.2.6. Decretação da Indisponibilidade de Bens e Valores
+
+A imposição da indisponibilidade de bens ao infrator ambiental objetiva possibilitar a reparação do dano causado. Assim, insta salientar que em razão do princípio da precaução, quando envolve a incolumidade do meio ambiente e havendo risco de danos irreversíveis à fauna e a flora, é cogente que se proteja o direito coletivo no intuito da reparação do dano ambiental.
+
+Trata-se de medida cautelar voltada a resguardar interesse coletivo e dar efetividade à recuperação do meio ambiente degradado, decorrente de grave e reprovável conduta lesiva à cobertura florestal da Amazônia, considerada patrimônio nacional pela Constituição Federal de 1988.
+
+Com efeito, decisão da DÉCIMA-SEGUNDA TURMA DO TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO (AC 1029316-70.2023.4.01.0000, PJe 23/04/2024) acompanhou jurisprudência do STJ, para dispensar, na hipótese (gravidade dos prejuízos causados), a demonstração de eventual dilapidação patrimonial pelo agente causador do dano:
+
+A indisponibilidade de bens é medida que se impõe para ressarcimento proporcional dos danos ambientais verificados, a partir do qual se pretende a recuperação do meio ambiente.
+
+Trata-se de medida de caráter cautelar, voltada à salvaguarda dos interesses de índole ambiental. Precedentes. 6. Há crucial distinção entre o propósito de fiscalização administrativa e a busca de tutela jurisdicional adequada para, no âmbito da responsabilidade civil, viabilizar a proteção, preservação e recuperação do meio ambiente. 7. No Superior Tribunal de J u s t i ç a h á e n t e n d i m e n t o n o s e n t i d o d e q u e a indisponibilidade dos bens não se condiciona à comprovação d e d i l a p i d a ç ã o d e p a t r i m ô n i o . " A d e c r e t a ç ã o
+
+de indisponibilidade de bens não se condiciona à comprovação de dilapidação efetiva ou iminente de patrimônio, porquanto tal medida consiste em 'tutela de evidência, uma vez que o periculum in mora não é oriundo da intenção do agente dilapidar seu patrimônio e, sim, da gravidade dos fatos e do montante do prejuízo causado ao erário, o que atinge toda a coletividade'"
+
+(STJ, REsp 1.319.515/ES, Rel. Min. Napoleão Nunes Maia Filho, Rel. p/ acórdão Min. Mauro Campbell Marques, DJe 21.9.2012).
+
+Nesse contexto, deve ser decretada indisponibilidade dos bens do requerido até o limite necessário à reparação do dano, correspondente a R$ 152.945,00 (cento e cinquenta e dois mil, novecentos e quarenta e cinco reais).
+
+Finalmente, é importante ressaltar que a indisponibilidade dos bens do réu não retira dele o direito de usufruí-los, apenas proíbe a alienação/transferência desses bens.
+
+3 - DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE o pedido, resolvendo o mérito na forma do art. 487, inciso I, do Código de Processo Civil, para o fim de:
+
+1. Condenar o réu MARQUES DE OLIVEIRA MACIEL em obrigação específica de fazer, consistente na recomposição e restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área desmatada, de 13,561 hectares, indicada no Demonstrativo de Alteração na Cobertura Vegetal apresentado na inicial;
+
+1.1) referida obrigação será cumprida mediante a tomada das seguintes medidas:
+
+a) A elaboração e a apresentação de projeto de reflorestamento ao IBAMA ou ICMbio, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que o IBAMA e/ou ICMbio e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá sob pena de multa diária de R$ 500,00 (quinhentos reais), em caso de descumprimento das obrigações acima enumeradas pelo requerido;
+
+c) o IBAMA terá o prazo de 60 (sessenta) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência; e
+
+d) o requerido deve comunicar, por escrito, o Ministério Público Federal (MPF), em Manaus/AM, da submissão do projeto de recuperação da área desmatada ao IBAMA, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+1.2) Na hipótese que o réu já não mais seja proprietário ou posseiro da área desmatada, condeno-o ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição ou restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área desmatada equivalente a 13,561 hectares, em local a ser indicado pelo IBAMA ou ICMbio, devendo ser cumprido nos mesmos prazos e forma indicadas no item ii), sendo admissível a recuperação ambiental (art. 2º, XIII, Lei nº 9.985/00) alternativa dessa mesma área, caso a restauração seja impossível;
+
+2) condenar o réu MARQUES DE OLIVEIRA MACIEL ao pagamento de indenização por danos materiais pelo ilícito ambiental, degradação da floresta/extração ilegal de madeira, no valor de R$ 145.661,52 (cento e quarenta e cinco mil, seiscentos e sessenta e um reais e cinquenta e dois centavos), a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+Considero como a data do evento danoso (infração ambiental) para fins de atualização da indenização objeto da presente condenação, a data mais antiga do demonstrativo ou imagem de satélite que comprova o dano, ou seja, 01/08/2016.
+
+3) Condenar o réu MARQUES DE OLIVEIRA MACIEL ao pagamento de danos morais coletivos, no valor de R$ 7.283,00 (sete mil, duzentos e oitenta e três reais), correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+4) Condenar o réu MARQUES DE OLIVEIRA MACIEL a perda ou suspensão da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público, comunicando-se a decisão a todas as autoridades com competência nestas áreas, para tanto expeça-se ofício ao BACEN;
+
+5) decretar a indisponibilidade de bens móveis e imóveis do requerido, em montante suficiente para garantir a recuperação do dano ambiental, fixado incialmente em R$ 152.945,00 (cento e cinquenta e dois mil, novecentos e quarenta e cinco reais). Para efetivar a medida determino:
+
+a) a inclusão de indisponibilidade de bens do réu por meio do sistema Central Nacional de Indisponibilidade de Bens - CNIB, nos termos do Provimento n. 39/2014-CNJ, autorizado pelo art. 837 do CPC;
+
+b) a realização de pesquisas de bens em nome do requerido no sistema INFOJUD;
+
+c) a restrição de alienação dos bens móveis por meio do sistema RENAJUD;
+
+d) a indisponibilidade de valores depositados em conta corrente e poupança por meio do sistema SISBAJUD.
+
+Como efeito automático desta sentença, determino a averbação de tais determinações no CAR da área (coordenadas de latitude -7,7109719974 e longitude - 61,2545050065), devendo constar:
+
+1. número deste processo;
+
+2. valor dos danos ambientais devidos pela área;
+
+3. valor do dano moral coletivo devido pela área;
+
+4. que a área está sob restrição de incentivos e benefícios fiscais pelo Poder Público;
+
+5. que a área está suspensa de participação em linhas de financiamento em estabelecimentos oficiais de crédito; e
+
+6. que essas medidas perduram até a comprovação do pagamento integral, recuperação do dano ambiental e integral regulamentação ambiental da área.
+
+Uma via desta decisão valerá como ofício de requisição ao BACEN, responsável pelo cumprimento das providências determinada por este Juízo Federal no item “4”.
+
+Condeno o réu em custas proporcionais a sua sucumbência, nos termos do art. 86 do Código de Processo Civil. Isento os autores de custas, forte no art. 4º, inciso I e III, da Lei n. 9.289/96.
+
+Deixo de condenar o réu em honorários advocatícios, na forma do art. 18, Lei n. 7.347/1985 (STJ RESP 201202166746/RESP 201101142055).
+
+Sentença sujeita à remessa necessária na parte em que restaram sucumbente os autores, conforme art. 19 da Lei n. 4.717/65, aplicando-se o microssistema de ações coletivas.
+
+Interpostos recursos voluntários, intimem-se as partes para contrarrazões no prazo legal de 15 (quinze) dias, forte no art. 1.010, §1º, do CPC. Após, remetam-se os autos ao Egrégio Tribunal Regional Federal da 1ª Região, independentemente de juízo de admissibilidade, forte no art. 1.010, §3º, do CPC.
+
+Após o trânsito em julgado, arquivem-se os autos.
+
+Sentença registrada eletronicamente.
+
+Manaus/AM, 02 de abril de 2025.
+
+ALEXSANDER KAIM KAMPHORST
+
+Juiz Federal Substituto em auxílio
+
+Assinado eletronicamente por: ALEXSANDER KAIM KAMPHORST - 02/04/2025

@@ -1,0 +1,279 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-317
+Ação penal · Unidades de conservação · Condenação parcial
+Processo: 1006078-14.2021.4.01.3000
+Juízo: 2ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo D · Data: 02/04/2025
+Resultado: Condenação parcial
+Temas: Unidades de conservação; Desmatamento, flora e madeira; Insignificância e tipicidade
+Pontos enfrentados: Art. 38 a 50-A da Lei 9.605 (flora); Dosimetria da pena; Princípio da insignificância; Art. 29 a 37 da Lei 9.605 (fauna)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+2ª Vara Federal Cível e Criminal da SJAC
+
+PROCESSO: 1006078-14.2021.4.01.3000
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Polícia Federal no Estado do Acre (PROCESSOS CRIMINAIS) e outros POLO PASSIVO:MANOEL FRANCISCO DE SOUZA NUNES e outros
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de AÇÃO PENAL PÚBLICA promovida pelo MINISTÉRIO PÚBLICO FEDERAL em face de MANOEL FRANCISCO DE SOUZA NUNES e RAIMUNDO MARTINS DE SOUZA, por meio da qual objetiva provimento judicial que condene os acusados pela prática do crime ambiental tipificado no art. 40 da Lei n.º 9.605/1998, consistente na promoção de desmatamento em área de floresta nativa, localizada na Reserva Extrativista (RESEX) Chico Mendes, sem autorização da autoridade ambiental competente.
+
+Segundo narra a denúncia, entre os meses de junho de 2017 e julho de 2021, os denunciados promoveram o desmatamento de aproximadamente 156,24 hectares de floresta nativa, no Seringal Triunfo, Colocação Forte, com avanço de 15 a 20 hectares sobre o imóvel vizinho, Seringal Etelve, Colocação Centro dos Caboclos, inclusive com a derrubada de castanheiras. A área pertence à RESEX Chico Mendes, unidade de conservação federal.
+
+De acordo com os elementos reunidos no inquérito policial, MANOEL FRANCISCO DE SOUZA NUNES teria adquirido a área de RAIMUNDO MARTINS DE SOUZA e seu irmão.
+
+O desmatamento teria sido executado com auxílio de diversos trabalhadores, sendo RAIMUNDO MARTINS apontado como responsável direto pelas ações na área. Este, por sua vez, admitiu ter desmatado cerca de 41 hectares, utilizando motosserra e fogo, afirmando ser morador da área e tê-la adquirido de forma regular.
+
+Consta que o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio lavrou em desfavor de RAIMUNDO MARTINS os termos de embargo e notificações que comprovam a infração e a posterior continuidade da prática, mesmo após ciência formal das irregularidades. A venda da área ao coacusado MANOEL FRANCISCO também teria confirmada por depoimentos colhidos durante o inquérito.
+
+O Ministério Público Federal requereu o recebimento da denúncia e a citação dos denunciados para resposta à acusação, além da fixação do valor mínimo de R$ 100.000,00 a título de reparação do dano ambiental, com fundamento no art. 387, IV, do Código de Processo Penal.
+
+Foram arroladas, como testemunhas da acusação, ELBA FREITAS DA SILVA e SEVERINO ANDRADE DA SILVA.
+
+A denúncia foi recebida em 19 de maio de 2022 (ID 1056224270), ocasião em que se reconheceu a adequação típica dos fatos ao art. 40, caput, c/c art. 40-A, §1º, ambos da Lei n.º 9.605/1998.
+
+Citados, os acusados permaneceram inicialmente inertes, motivo pelo qual os autos foram encaminhados à Defensoria Pública da União, que apresentou resposta à acusação em 28 de setembro de 2022 (ID 1336529278).
+
+Na peça defensiva, a DPU impugna a pretensão punitiva estatal, reserva-se o direito de apresentar teses mais aprofundadas ao final da instrução probatória e requer a oitiva das testemunhas arroladas pelo Ministério Público, sem prejuízo de substituições.
+
+Foi realizada audiência de instrução em 17 de maio de 2023, por meio de videoconferência, com a presença dos réus, do Ministério Público Estadual e da Defensoria Pública, sendo ouvida a testemunha ELBA FREITAS DA SILVA. A testemunha SEVERINO ANDRADE DA SILVA não compareceu, e não foi requerida sua reconvocação. Também foi realizado o interrogatório do acusado RAIMUNDO MARTINS DE SOUZA, com gravação audiovisual. A audiência foi presidida por Juiz de Direito da Comarca de Brasiléia/AC, por meio de carta precatória criminal.
+
+As alegações finais do Ministério Público Federal foram apresentadas em 12 de julho de 2023. Na oportunidade, o órgão ministerial reiterou os termos da denúncia e requereu a condenação dos acusados pela prática do crime previsto no art. 40 c/c §1º do art. 40-A, da Lei n.º 9.605/98, na forma do art. 29 do Código Penal.
+
+Por fim, a Defensoria Pública da União apresentou alegações finais, na qual sustentou, em síntese, a ocorrência de estado de necessidade, a aplicação do princípio da insignificância e, subsidiariamente, o reconhecimento da atenuante da confissão espontânea, nos termos do art. 65, III, “d”, do Código Penal, bem como a substituição da pena privativa de liberdade por restritiva de direitos, em caso de eventual condenação.
+
+É o essencial a relatar. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+Verifico que estão presentes os pressupostos processuais objetivos e subjetivos, bem como as condições da ação penal de natureza pública incondicionada, não havendo nos autos qualquer causa de extinção da punibilidade até esta fase do julgamento.
+
+A denúncia apresentada pelo Ministério Público Federal foi recebida regularmente em 19 de maio de 2022 (ID 1056224270), encontrando-se lastreada em elementos mínimos de materialidade e indícios de autoria, conforme exigido pelo art. 41 do Código de Processo Penal, não se verificando inépcia ou ausência de justa causa.
+
+Os acusados foram regularmente citados, tendo a Defensoria Pública da União apresentado resposta à acusação no prazo legal, o que assegurou a ampla defesa e o contraditório. Não há registro de qualquer nulidade que comprometa a regularidade do processo, tampouco vício que tenha causado prejuízo à parte, nos termos do art. 563 do CPP.
+
+A competência desta Justiça Federal decorre do fato de que os crimes imputados aos réus teriam
+
+sido praticados no interior da Reserva Extrativista Chico Mendes, unidade de conservação federal, sob administração do ICMBio, autarquia federal, atraindo, assim, a competência da Justiça Federal, nos termos do art. 109, IV, da Constituição Federal.
+
+Por fim, a audiência de instrução foi devidamente realizada, com a colheita de prova oral e a oitiva dos réus, assegurando-se a paridade processual e o devido processo legal.
+
+Assim, não havendo vícios formais, nulidades processuais ou irregularidades que obstem o prosseguimento do feito, declaro presentes os pressupostos de admissibilidade e passo ao exame do mérito.
+
+II.1. Da materialidade
+
+A materialidade delitiva encontra-se satisfatoriamente demonstrada nos autos, por meio de prova documental e técnica reunida ao longo da persecução penal, sendo inequívoca a ocorrência do desmatamento de área de floresta nativa no interior de unidade de conservação federal, sem a devida autorização do órgão ambiental competente.
+
+Consoante consta do inquérito policial instaurado (IPL n°. 2020.0091001), o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio lavrou autos de infração, notificações e termos de embargo em desfavor de RAIMUNDO MARTINS DE SOUZA, atestando a supressão de vegetação em área estimada de 156,24 hectares de floresta nativa, localizada na Colocação Forte, Seringal Triunfo, com invasão de aproximadamente 15 a 20 hectares sobre área contígua, na Colocação Centro dos Caboclos, ambas inseridas na Reserva Extrativista Chico Mendes.
+
+A robustez das provas documentais foi corroborada por imagens de satélite, registros georreferenciados, bem como pelas declarações prestadas em sede inquisitorial e judicial, revelando a realização de atividades de desmate com uso de motosserra e fogo, incidindo sobre espécies nativas, inclusive castanheiras, cuja proteção é legalmente assegurada.
+
+O fato de a área afetada estar localizada em Reserva Extrativista – unidade de conservação de uso sustentável instituída por decreto federal e gerida por autarquia federal – reforça o enquadramento jurídico da conduta no tipo penal previsto no art. 40 da Lei n.º 9.605/1998, com a causa de aumento prevista no art. 40-A, §1º, do mesmo diploma legal, pela localização em unidade de conservação.
+
+Não há qualquer dúvida razoável quanto à efetiva ocorrência do dano ambiental de natureza penalmente relevante, restando plenamente configurada a materialidade do delito imputado, com respaldo técnico e probatório suficiente.
+
+II.2. Da autoria
+
+II.2.1. Da autoria imputada ao réu RAIMUNDO MARTINS DE SOUZA
+
+A autoria do delito imputado ao réu RAIMUNDO MARTINS DE SOUZA encontra-se devidamente comprovada pelo conjunto probatório constante dos autos.
+
+Em juízo, ao longo de audiência de instrução, o acusado confessou espontaneamente ter realizado o desmatamento de aproximadamente 41 hectares de floresta nativa, localizada na Colocação Forte, Seringal Triunfo, área integrante da Reserva Extrativista Chico Mendes, sob jurisdição federal. Afirmou que o desmate foi executado com o uso de motosserra e fogo, prática que intensifica o dano ambiental e agrava o resultado típico.
+
+A confissão prestada pelo acusado encontra respaldo em diversos outros elementos de prova, como os autos de infração e termos de embargo lavrados pelo ICMBio, os quais registram a
+
+continuidade da prática mesmo após ciência formal da ilicitude. Há prova documental de que RAIMUNDO foi notificado das infrações ambientais, tendo persistido no desmatamento, o que evidencia consciência da ilicitude e dolo direto na conduta.
+
+Friso que todos os elementos estão documentados no IPL n°. 2020.0091001.
+
+Além disso, a prova testemunhal, em especial a oitiva de ELBA FREITAS DA SILVA, servidora do ICMBio, reforça a existência de atuação contínua e deliberada por parte do acusado, bem como a magnitude do dano ambiental causado. A área degradada ultrapassou inclusive os limites da colocação, invadindo, inclusive, imóveis adjacentes.
+
+Portanto, a autoria está devidamente comprovada, inclusive pela confissão judicial, prestada de forma livre e consciente, e corroborada por prova independente, revelando comportamento doloso, reiterado e lesivo ao meio ambiente.
+
+II.2.2. Da autoria imputada ao réu MANOEL FRANCISCO DE SOUZA NUNES
+
+No que tange ao réu MANOEL FRANCISCO DE SOUZA NUNES, o conjunto probatório evidencia sua participação no delito ambiental imputado, embora não tenha sido o executor direto do desmatamento.
+
+Consta dos autos que MANOEL FRANCISCO adquiriu a Colocação Forte, no Seringal Triunfo, de RAIMUNDO MARTINS DE SOUZA e seu irmão. A transação foi confirmada em depoimentos colhidos na fase investigativa e documentalmente corroborada.
+
+A área em questão já estava parcialmente desmatada, porém, segundo informações constantes nos autos (inclusive prova técnica) e testemunhos colhidos, o desmatamento prosseguiu sob sua responsabilidade, com o auxílio de trabalhadores contratados.
+
+Ainda que não tenha sido flagrado pessoalmente executando a derrubada de vegetação, há elementos suficientes que apontam para o seu pleno conhecimento acerca da localização da propriedade dentro da RESEX Chico Mendes e da continuidade do desmatamento irregular. Sua posição de adquirente e possuidor direto do imóvel, somada à inércia em cessar a atividade ilícita após a autuação de seu antecessor, demonstra adesão consciente à conduta delituosa.
+
+No caso em exame, ao assumir a propriedade e permitir a continuidade do desmatamento, mesmo diante da evidente ilegalidade e sem qualquer autorização do órgão ambiental competente, MANOEL FRANCISCO assumiu o risco do resultado e colaborou, de forma dolosa, para a manutenção da degradação ambiental.
+
+Não se trata de mero adquirente de boa-fé, tampouco de conduta isolada no tempo. A permanência das atividades ilícitas na área após sua aquisição, o grau de extensão do dano e a ausência de qualquer medida para a cessação ou regularização da intervenção ambiental configuram elementos suficientes de autoria por adesão e participação consciente no evento criminoso.
+
+Portanto, a responsabilidade penal do réu MANOEL FRANCISCO DE SOUZA NUNES resta igualmente caracterizada, nos termos do art. 40, caput, c/c art. 40-A, §1º, da Lei 9.605/1998.
+
+II.3. Do estado de necessidade
+
+A defesa técnica dos acusados sustenta, em suas alegações finais, a configuração de estado de necessidade, previsto no art. 24 do Código Penal, como causa excludente de ilicitude a justificar o desmatamento realizado no interior da Reserva Extrativista Chico Mendes.
+
+Alega-se que os réus, agricultores e residentes há décadas na zona rural da Amazônia, teriam promovido a supressão da vegetação com o único objetivo de garantir a subsistência própria e de suas famílias, em contexto de vulnerabilidade socioeconômica. Para tanto, invoca-se inclusive o §1º do art. 50-A da Lei 9.605/1998, cuja redação prevê a exclusão de tipicidade em situações em que a conduta seja necessária à subsistência imediata pessoal ou familiar do agente.
+
+Todavia, tal tese não encontra respaldo fático ou jurídico suficiente para ensejar absolvição com fundamento em excludente de ilicitude.
+
+Inicialmente, ressalta-se que o estado de necessidade, para ser reconhecido como causa excludente da ilicitude, exige a presença de perigo atual, não provocado voluntariamente pelo agente, que não possa ser evitado por outro meio, e que envolva a colisão de bens jurídicos relevantes, nos termos do art. 24 do Código Penal. Trata-se de causa excepcional, de interpretação estrita, que exige prova concreta da inevitabilidade da conduta lesiva.
+
+No caso concreto, embora os réus efetivamente vivam em condição de vulnerabilidade social, essa circunstância, por si só, não autoriza o desmatamento de área integrante de unidade de conservação federal, protegida por legislação específica e subordinada a regime jurídico que veda expressamente a supressão de vegetação nativa sem autorização legal.
+
+O laudo do ICMBio aponta o desmatamento de mais de considerável parcela de floresta, em atividade contínua, praticada inclusive após ciência formal da ilegalidade, o que demonstra que não se tratava de medida emergencial ou episódica voltada à subsistência imediata. A bem da verdade, as ações envolviam a utilização de motosserra, fogo e contratação de terceiros, evidenciando organização, permanência e dolo na prática do ilícito ambiental.
+
+Além disso, a jurisprudência citada pela defesa refere-se, em sua maioria, a situações de pequena monta, com desmate restrito a áreas significativamente menores, em que ficou claramente demonstrada a motivação emergencial e de subsistência. No presente feito, a extensão da área degradada, a recorrência da conduta, e a ausência de qualquer tentativa de regularização ou cessação das atividades impedem a aplicação da excludente.
+
+Como bem observa a doutrina, o estado de necessidade não se presta a legitimar condutas estruturais e repetidas que violam, de forma grave, o ordenamento ambiental, sobretudo quando se trata de bem jurídico de natureza difusa e indisponível, como o equilíbrio ecológico e a proteção da floresta amazônica.
+
+Portanto, não se encontra configurada a excludente de ilicitude do estado de necessidade, sendo improcedente a tese defensiva neste ponto.
+
+II.4. Da atipicidade material (princípio da insignificância)
+
+A defesa técnica pleiteia o reconhecimento do princípio da insignificância, sob o argumento de que a conduta imputada aos acusados teria ocasionado diminuto dano ambiental, decorrente de práticas de subsistência, com mínima reprovabilidade.
+
+Contudo, tal tese não merece acolhimento.
+
+O princípio da insignificância, como causa de exclusão da tipicidade material, exige a presença cumulativa de quatro requisitos, conforme pacífica jurisprudência do Supremo Tribunal Federal: mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão ao bem jurídico tutelado. No caso de crimes ambientais, entretanto, a aplicação dessa tese é excepcionalíssima e deve ser analisada com rigor ainda maior, dada a natureza difusa e indisponível do bem jurídico tutelado: o meio ambiente ecologicamente equilibrado.
+
+No presente feito, os elementos probatórios indicam que os réus foram responsáveis pela supressão de 156,24 hectares de floresta nativa amazônica, no interior de uma unidade de conservação federal (Reserva Extrativista Chico Mendes), área de especial proteção legal. Parte da vegetação destruída era composta por castanheiras, espécie nativa de alto valor ambiental e econômico. Além disso, a conduta foi praticada com uso de instrumentos lesivos ao ecossistema, como motosserra e fogo, gerando impacto de larga escala.
+
+A jurisprudência das Cortes Superiores tem sido firme ao afirmar que não se aplica o princípio da insignificância a delitos ambientais que envolvem degradação significativa, prática reiterada, ou dano à vegetação nativa em área protegida. O Superior Tribunal de Justiça já assentou que a utilização desse princípio deve ser afastada quando se trata de bem jurídico de natureza difusa, cuja proteção interessa a toda coletividade:
+
+Ainda que se argumente que parte do desmatamento se destinava a práticas agrícolas, a extensão da área degradada, a continuidade do ilícito mesmo após autuações administrativas, e o impacto ecológico causado, afastam qualquer possibilidade de se considerar o fato como de reduzida ofensividade.
+
+Em síntese, não se trata de conduta irrelevante ou socialmente tolerável. Ao contrário, o crime cometido pelos acusados ofendeu de forma significativa o bem jurídico tutelado, sendo patente a reprovabilidade da conduta e a lesividade concreta ao meio ambiente, razão pela qual não há espaço para a aplicação do princípio da insignificância no caso em exame.
+
+II.5. Do concurso de pessoas (art. 29 do CP)
+
+Rejeito a tese de que teria havido concurso de pessoas.
+
+A tese de imputação formulada pelo Ministério Público Federal sustenta a responsabilidade penal de ambos os réus pela prática do crime previsto no art. 40 da Lei n.º 9.605/1998, requerendo expressamente a aplicação da regra do concurso de pessoas, nos termos do art. 29 do Código Penal.
+
+De fato, a jurisprudência admite que o concurso de agentes se configure mesmo quando a execução das condutas ocorrer de forma não simultânea, desde que presente um liame subjetivo de adesão ao resultado comum, ainda que tácito, e verificada a divisão de tarefas ou continuidade delitiva concatenada.
+
+No caso dos autos, contudo, a análise detida do conjunto probatório permite concluir que, embora ambos os réus tenham praticado a mesma infração penal — consistente na supressão irregular de vegetação nativa no interior de Unidade de Conservação federal — não restou demonstrada a existência de vínculo subjetivo entre suas condutas, tampouco qualquer combinação prévia ou divisão de tarefas no contexto da empreitada criminosa.
+
+O réu RAIMUNDO MARTINS DE SOUZA admitiu, em juízo, ter sido o responsável direto pelo desmatamento de cerca de 41 hectares da área, utilizando motosserra e fogo, e praticando o ilícito de forma autônoma e contínua, mesmo após a lavratura de autos de infração e ciência das sanções administrativas impostas pelo órgão ambiental competente.
+
+Já o réu MANOEL FRANCISCO DE SOUZA NUNES ingressou na posse da área posteriormente, por meio de aquisição informal da colocação rural junto ao próprio RAIMUNDO e seu irmão, conforme reconhecido nos depoimentos constantes do inquérito. Após a aquisição, a supressão de vegetação prosseguiu, agora sob sua responsabilidade, mediante contratação de terceiros, revelando nova instância executiva desvinculada da atuação anterior.
+
+A sucessão possessória entre os acusados demonstra, portanto, que cada um praticou o delito
+
+em momentos distintos e em contextos autônomos, sem que se possa afirmar, com segurança, a existência de vontade conjunta, auxílio mútuo ou prévia divisão de tarefas. Trata-se de duas condutas materialmente semelhantes, mas juridicamente independentes, que se sucederam no tempo e não se comunicam por um vínculo de coautoria típico do art. 29 do Código Penal.
+
+Ausente, portanto, a convergência subjetiva indispensável à caracterização do concurso de pessoas, rejeito a aplicação do art. 29 do Código Penal ao caso concreto, reconhecendo a responsabilidade penal de cada acusado de forma individualizada e autônoma, com base na conduta pessoal praticada por cada um.
+
+III – DISPOSITIVO
+
+Ante o exposto, julgo parcialmente procedente a pretensão punitiva estatal deduzida na denúncia e, por conseguinte, condeno os réus RAIMUNDO MARTINS DE SOUZA e MANOEL FRANCISCO DE SOUZA NUNES como incursos nas sanções do art. 40, caput, da Lei nº 9.605/1998.
+
+Passo à dosimetria.
+
+IV – DOSIMETRIA
+
+Considerando que a situação de ambos os réus é idêntica em todas as etapas da dosimetria, faço-as em conjunto. No ponto, destaco o seguinte entendimento jurisprudencial pertinente: “’A utilização da mesma fundamentação para se dosar a pena aos corréus em uma análise conjunta das circunstâncias judiciais, não viola a individualização da pena, desde que comunicáveis aos acusados” (HC 359.152/RN, Rel. Ministro JOEL ILAN PACIORNIK, Quinta Turma, julgado em 8/8/2017, DJe 18/8/2017).
+
+Passo à individualização da pena, nos termos do art. 5º, inciso XLVI, da Constituição Federal e art. 59 do Código Penal.
+
+Fase 1 – Pena-base (Art. 59, CP)
+
+A culpabilidade dos réus não ultrapassa o grau de reprovabilidade ordinariamente inerente à prática do crime imputado, não havendo nos autos qualquer elemento que demonstre especial censurabilidade das condutas sob o ponto de vista subjetivo.
+
+Ambos são primários, inexistindo registros de antecedentes criminais desabonadores.
+
+Não se colhem dos autos informações concretas a respeito da conduta social ou da personalidade dos acusados, motivo pelo qual tais vetores são considerados neutros na fixação da pena.
+
+Quanto aos motivos do crime, não há nos autos elementos que justifiquem valoração negativa, tratando-se de conduta típica que visa, conforme alegado, objetivos de subsistência, ainda que indevidamente invocados como excludentes.
+
+O comportamento da vítima, por sua natureza difusa e coletiva, é inaplicável aos delitos ambientais.
+
+As circunstâncias do crime são próprias do tipo penal e não apresentam peculiaridades que mereçam valoração autônoma.
+
+Contudo, no que se refere às consequências, estas se revelam especialmente reprováveis, tendo em vista que o desmatamento ocorreu na floresta amazônica – ecossistema de relevância ímpar
+
+no cenário ambiental nacional e global. A supressão de 156,24 hectares de floresta nativa, em unidade de conservação federal, além de atingir espécies de flora protegida (como a castanheira), repercute negativamente no equilíbrio climático, no regime de chuvas e na manutenção da biodiversidade.
+
+Tais efeitos extrapolam a dimensão local do dano, afetando toda a coletividade, inclusive regiões urbanas distantes, por comprometer serviços ecossistêmicos essenciais à vida humana e ao ambiente natural.
+
+Dessa forma, valoro negativamente as consequências do crime e, por essa razão, fixo a pena-base em 1 (um) ano e 2 (dois) meses de reclusão e multa, para cada réu, pelo delito previsto no art. 40 da Lei 9.605/1998.
+
+Fase 2 – Agravantes e Atenuantes
+
+Rejeito a aplicação da agravante prevista no art. 40-A, § 2º, da Lei 9.605/98, que prevê que a ocorrência de dano afetando espécies ameaçadas de extinção no interior das Unidades de Conservação de Proteção Integral será considerada circunstância agravante para a fixação da pena.
+
+Embora comprovada a adequação típica ao art. 40 da Lei de Crimes Ambientais, entendo que não houve a demonstração concreta e inequívoca de que o dano afetou espécies específicas e individualizadas, em extinção, a autorizar maior rigor na aplicação da pena.
+
+Ademais, reconheço também a atenuante da confissão espontânea.
+
+Ao ponderar acerca da prevalência entre a agravante e a atenuante, reduzo a pena em fração compatível, observada a razoabilidade e os critérios jurisprudenciais usuais, mais favoráveis ao réu, em com base nisso, partindo da pena-base de 1 ano e 2 meses de reclusão, fixo a pena provisória em 1 ano.
+
+IV.3. Causa de Aumento
+
+Não há causas de aumento aplicáveis.
+
+Assim, fixo a pena definitiva de 1 (um) anos de reclusão.
+
+V – DO REGIME DE CUMPRIMENTO DA PENA E DA SUBSTITUIÇÃO DA PENA PRIVATIVA
+
+DE LIBERDADE
+
+Em observância ao art. 33, §2º, “c”, do CP, fixo para início do cumprimento da pena privativa de liberdade, o regime aberto.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por uma pena restritiva de direito a seguir fixada (art. 44, §2º)
+
+Presentes os requisitos legais, substituo a pena privativa de liberdade aplicada por uma pena restritiva de direitos, nos termos do art. 44, §2º, do Código Penal, consistentes em prestação de serviços à comunidade ou a entidades públicas, nos moldes do art. 43, inciso IV, e art. 46, caput e §§ do Código Penal, à razão de 1 (uma) hora de tarefa por dia de condenação, a ser cumprida nas dependências de entidade a ser definida pelo Juízo da Execução.
+
+VI – DA PENA DE MULTA
+
+Não há previsão legal de imposição da pena cumulativa de multa.
+
+VII – DA FIXAÇÃO DO VALOR MÍNIMO DE INDENIZAÇÃO
+
+Nos termos do art. 387, inciso IV, do Código de Processo Penal, e em consonância com o pedido expresso do Ministério Público Federal, é cabível a fixação do valor mínimo para reparação dos danos ambientais causados pela infração penal.
+
+Considerando: a) a extensão da área desmatada (156,24 hectares); b) localização dentro de unidade de conservação federal (RESEX Chico Mendes), c) a relevância ecológica da floresta amazônica e das espécies afetadas; d) e a ausência de reparação voluntária do dano por parte dos réus, fixo o valor mínimo de indenização por danos ambientais em R$ 100.000,00 (cem mil reais), de forma solidária entre os réus, sem prejuízo da apuração do valor total do dano em sede cível, se assim for requerido pelas autoridades ambientais.
+
+VIII – DISPOSIÇÕES FINAIS
+
+Transitada em julgado a presente sentença:
+
+a) Lancem-se os nomes dos réus no rol de culpados;
+
+b) REGISTREM-SE os nomes dos réus no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeçam-se guias de execução definitiva, para encaminhamento dos condenados ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) PROCEDA-SE ao cálculo dos valores das custas processuais;
+
+e) Em cumprimento ao art. 72, §2º do CE, oficie-se o E. TRE da circunscrição de residência do(s) condenado(s), dando-lhe(s) ciência da sentença para que adote(m) as providências ao cumprimento do art. 15, III da CF/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) PROCEDA-SE a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) FAÇAM-SE as demais comunicações de praxe;
+
+Custas devidas pelos réus condenados (Lei n. 9.289/96, art. 6º).
+
+Intimem-se. Cumpra-se.
+
+Brasília, data da assinatura eletrônica.
+
+PAULO VITOR AVELINO SILVA BARROS
+
+Juiz Federal Substituto
+
+Em auxílio junto à SJAC
+
+Assinado eletronicamente por: PAULO VITOR AVELINO SILVA BARROS - 02/04/2025

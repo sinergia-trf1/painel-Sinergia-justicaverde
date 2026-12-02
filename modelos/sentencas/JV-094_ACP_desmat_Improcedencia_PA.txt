@@ -1,0 +1,188 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-094
+Ação civil pública · Desmatamento, flora e madeira · Improcedência
+Processo: 1000106-26.2019.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 01/04/2025
+Resultado: Improcedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Obrigação propter rem; Nexo causal; Responsabilidade objetiva e risco integral; Projeto Amazônia Protege; Imagens de satélite (PRODES/DETER)
+Municípios citados: Novo Progresso, Senador José Porfírio
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000106-26.2019.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros
+
+POLO PASSIVO:EDVALDO NUNES DE LIMA JUNIOR e outros REPRESENTANTES POLO PASSIVO: THAYNNA BARBOSA CUNHA - PA21132 e ANA PAULA VERONA - PR52778
+
+SENTENÇA
+
+I. RELATÓRIO
+
+O Ministério Público Federal (MPF), em conjunto com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), propôs ação civil pública ambiental contra Edvaldo Nunes de Lima Junior e Paulo Sérgio Madruga da Silva. A ação tem como fundamento a alegação de que os réus seriam responsáveis por desmatamento ilegal no município de Novo Progresso, no estado do Pará, atingindo uma área total de 127,60 hectares de floresta amazônica primária.
+
+De acordo com os autores, a supressão da vegetação ocorreu sem qualquer autorização ou licença ambiental válida emitida por órgão competente do SISNAMA. O desmatamento teria sido identificado por meio de cruzamento de imagens geoespaciais obtidas pelo PRODES/INPE, aliado a laudos técnicos do IBAMA e autos de embargo, sem que houvesse qualquer autorização legal. As áreas desmatadas foram atribuídas da seguinte forma: 86,09 hectares a Edvaldo Nunes de Lima Junior e 41,51 hectares a Paulo Sérgio Madruga da Silva.
+
+Com base nos fatos narrados, o MPF formulou diversos pedidos, dentre eles: a citação dos requeridos, a inversão do ônus da prova desde o início da demanda e a dispensa de audiência de conciliação. Requereu também a condenação ao pagamento de indenização por danos materiais, sendo R$ 924.778,78 atribuídos a Edvaldo e R$ 445.900,42 a Paulo Sérgio. Além disso, pleiteou a condenação por danos morais difusos nos valores respectivos de R$ 462.389,39 e R$ 222.950,21. Pediu ainda que os réus
+
+fossem obrigados a promover a recuperação das áreas degradadas, mediante apresentação de Plano de Recuperação de Área Degradada (PRAD), e que os valores indenizatórios fossem revertidos aos órgãos federais de fiscalização ambiental. Solicitou, por fim, a autorização para apreensão e destruição de bens existentes nas áreas degradadas, a inclusão de eventuais novos responsáveis identificados no curso da ação e a produção de provas documental, testemunhal, pericial e, se necessário, realização de inspeção judicial.
+
+Na decisão de id.41600044, o juízo determinou a emenda da petição inicial, exigindo a juntada de documentos técnicos indispensáveis, como laudos e pareceres, o detalhamento da área degradada com indicação de coordenadas geográficas e carta imagem, além da ratificação da inicial por Procurador Federal do IBAMA, sob pena de exclusão do órgão do polo ativo da demanda.
+
+O MPF apresentou manifestação (id.53033487) em que alega, em síntese, que todos os documentos necessários ao processamento da demanda já se encontram acostados à inicial. Na oportunidade, reiterou a validade do modelo probatório utilizado no Projeto Amazônia Protege e solicitou a ratificação da inicial pelo IBAMA, com o regular prosseguimento do feito.
+
+Na decisão de id.147988847, a petição inicial fora recebida e determinou-se a citação dos réus para que apresentassem contestação e especificassem as provas que desejavam produzir.
+
+O réu Paulo Sérgio Madruga da Silva apresentou contestação (id. 738300485 ) alegando inépcia da petição inicial por ausência de individualização da conduta e falta de comprovação do vínculo direto com a área desmatada. Sustentou sua ilegitimidade passiva, impugnou a metodologia adotada pelos autores e apontou a ausência de laudo técnico de campo. Ao final, pediu a extinção do processo sem julgamento de mérito ou, subsidiariamente, a improcedência dos pedidos, além da produção de provas.
+
+Quanto ao réu Edvaldo Nunes de Lima Junior, diante da impossibilidade de localização, sua citação ocorreu por edital. Fora nomeada como curadora especial a advogada Thaynna Barbosa Cunha.
+
+A curadora apresentou contestação (id.1363380278) sustentando que não haveria justa causa para a demanda, em razão da apuração administrativa inconclusiva e da utilização exclusiva de imagens de satélite. Argumentou também pela inexistência de provas concretas de dano ambiental e de participação de seu representado nos fatos. Questionou a cumulação de indenizações com obrigações de fazer e impugnou os valores pleiteados por suposta excessividade.
+
+Em 6 de fevereiro de 2023, o MPF apresentou réplica (id.1480432865) na qual defendeu a regularidade da petição inicial, com base em provas técnicas individualizadas e metodologia reconhecida pelo Projeto Amazônia Protege. Reafirmou a responsabilidade objetiva, solidária e propter rem dos réus, com fundamento no artigo 225, §3º da Constituição Federal e na Lei nº 6.938/81. Refutou as alegações de ausência de nexo causal e reiterou que os dados utilizados eram georreferenciados e obtidos de registros fundiários públicos. Reforçou, ainda, a possibilidade de cumulação de pedidos
+
+de indenização e recuperação ambiental, com base no princípio da reparação integral do dano, e pleiteou o julgamento antecipado do mérito, nos termos do artigo 355, inciso I, do Código de Processo Civil.
+
+Após a apresentação da réplica, os autos foram conclusos para sentença, permanecendo pendente a definição quanto à necessidade de produção de provas ou ao eventual julgamento antecipado da causa, a critério do juízo.
+
+Posteriormente, os réus requereram a produção de prova pericial, dispensando, todavia, a prova testemunhal (id.1548387394,1549033894 e 2138535508)
+
+Após, vieram os autos conclusos para sentença.
+
+É o relatório.
+
+II. FUNDAMENTAÇÃO
+
+II.1. QUESTÕES PRELIMINARES. PRODUÇÃO DE PROVAS.
+
+O réu Paulo Sérgio de Madruga da Silva arguiu a inépcia da petição inicial. Ainda que se reconheça a ausência, na exordial, de documentos que comprovem, de forma direta, o nexo entre os réus e os danos ambientais descritos na petição, tal deficiência não compromete a compreensão da causa ou o exercício do contraditório e da ampla defesa. Ademais, com fundamento no art. 488 do Código de Processo Civil, afasto a preliminar suscitada, porquanto será prolatada decisão apreciando o mérito. Rejeito, pois, a preliminar.
+
+No que se refere à alegação de ilegitimidade passiva, entendo que tal questão se confunde com o mérito da controvérsia, na medida em que a discussão sobre a efetiva participação dos demandados nos fatos narrados deve ser resolvida à luz da instrução probatória. Por essa razão, rejeito também essa preliminar, remetendo a análise para o momento oportuno, qual seja, a apreciação do mérito.
+
+Igualmente, afasto a preliminar de ausência de justa causa arguida pelo réu Edvaldo Nunes de Lima Junior, uma vez que, assim como a anterior, trata-se de matéria que se imbrica com o exame do mérito da demanda.
+
+No que se refere ao pedido de produção da prova pericial formulado pelos réus, rejeito-o. A análise do pedido de condenação em pagamento de indenização por danos materiais ao meio ambiente prescinde da produção de prova pericial, quando presentes no processo parâmetros que podem orientar a sua aferição e, eventualmente, o respectivo valor indenizável. Por meio dos documentos que acompanham a inicial é possível verificar a existência, a localização, a dimensão e o período em que ocorreu o dano. Tal entendimento encontra-se substanciado nos recentes julgados do E. TRF1:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. MEIO AMBIENTE. AÇÃO CIVIL PÚBLICA.
+
+MINISTÉRIO PÚBLICO FEDERAL – MPF. INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS RENOVÁVEIS – IBAMA. PROJETO AMAZÔNIA PROTEGE. DANO
+
+AMBIENTAL. AMAZÔNIA LEGAL. DESMATAMENTO. IMAGEM DE SATÉLITE.
+
+PROGES/2016. AUTORIA. BANCO DE DADOS PÚBLICOS. REGENERAÇÃO DA ÁREA
+
+DEGRADADA. OBRIGAÇÃOPROPTER REM. INDENIZAÇÃO POR DANOS MATERIAIS E
+
+MORAIS DIFUSOS. CABIMENTO. RESPONSABILIDADE OBJETIVA.
+
+1. Na origem, em sede de ação civil pública ajuizada pelo Ministério Público Federal e pelo IBAMA com base no Projeto "Amazônia Protege", o juízoa quoproferiu sentença condenatória impondo ao requerido obrigações de recomposição, regeneraçãoe recuperação ambiental, bem como obrigação de pagamento de indenização por danos morais coletivos, em razão do desmatamento de 85,69 hectares em área situada no município de Senador José Porfírio/PA.
+
+2.A responsabilidade em matéria de dano ambiental tem fundamento no art. 225, § 3º, da CF/88, segundo o qual “as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados”.
+
+3. Quanto à obrigação de reparação dos danos ambientais no âmbito civil, é uníssona a jurisprudência sobre o caráter objetivo da responsabilidade. Sobre o tema, aliás, diz a Súmula n. 623 do Superior Tribunal de Justiça: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor”.
+
+4. Odano ambiental identificado na propriedade da parte requerida, sob a ótica das obrigações de natureza propterrem, está suficientemente atrelado ao réu, eis que este não se desincumbiu do ônus de comprovar qualquer causa capaz de afastar o nexo causal, também demonstrado nos autos pela documentação acostada pelos autores da ação civil pública.
+
+5.O requerido, embora regularmente citado, nem sequer apresentou contestação, tampouco ingressou durante a instrução probatória a fim de requerer a produção de qualquer prova, de modo que cabível sua responsabilização decorrente da propriedade e posse incontroversas da área desmatada.
+
+6.É sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescindem de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o corresponde valor indenizável.
+
+7. A jurisprudência desta Corte já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010- 60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe 25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206-64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+8. Negado provimento à apelação da parte requerida. Parcial provimento da apelação do autor,reformando-se a sentença para fazer incluir a condenação do requerido ao pagamento de indenização por danos materiais.
+
+(TRF1, AC 1000400-93.2019.4.01.3903. Relatora: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, 12ª Turma. PJe: 27/03/2024.)
+
+Ademais, deve-se ressaltar que esse monitoramento realizado por entidades ambientais e detalhado nos autos mostra eficiência, assertividade e segurança maiores quanto à comprovação da existência e extensão do dano ambiental se comparado à
+
+realização de perícia local, o que, via de regra, é bastante dispendioso e menos assertivo, considerando o lapso temporal entre o possível desmatamento e a data do exame.
+
+Quanto à vistoria in loco, esclareço que é prova desnecessária, tendo em vista que a existência do dano ambiental apontado nos autos pode ser demonstrada por meio de imagens de satélite.
+
+Assim, indefiro as provas requeridas pelas partes e, considerando que o processo encontra-se em condições de ser sentenciado, uma vez que, apesar de se tratar de questão de direito e de fato, não decorre da instrução dos autos a necessidade de produção de prova em audiência, passo ao julgamento antecipado da lide na forma do art. 355, do CPC.
+
+II.2 MÉRITO
+
+II.2.1. DISCIPLINA LEGAL E JURISPRUDENCIAL DA TUTELA DO MEIO
+
+AMBIENTE: o meio ambiente e sua proteção.
+
+A Constituição Federal preceitua, no art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações. O meio ambiente equilibrado é um bem difuso, inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta (Amado, Frederico in Direito Ambiental. Juspodivm. BA. 2020). Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados; e, textualmente, resguardou especial tratamento à Floresta Amazônica, senão vejamos:
+
+Art. 225. (...)§ 4º - A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+
+Note-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação
+
+ambiental pode ser exigido de qualquer pessoa. A matéria já foi pacificada pelo SUPERIOR TRIBUNAL DE JUSTIÇA, na Súmula n. 623:
+
+“As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recente decisão (AC 1005976-24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior:
+
+“A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+II.2.2. PRESSUPOSTOS PARA RESPONSABILIZAÇÃO PELO DANO
+
+AMBIENTAL: responsabilidade civil pelo dano material causado ao meio ambiente.
+
+É cediço que, para responsabilização civil, torna-se indispensável a presença de três requisitos, a saber: (i) o ato ilícito (omissivo ou comissivo e culposo ou doloso), (ii) o dano experimentado pela vítima e (iii) nexo de causalidade entre o dano sofrido e a conduta ilícita. Os elementos da responsabilidade civil ambiental podem ser extraídos do art. 14, §1º da Lei da Política Nacional do Meio Ambiente (Lei nº 6.938/1981), de maneira que o responsável pelo ilícito ambiental, por meio das atividades consideradas lesivas ao meio ambiente, pessoa física ou jurídica, fica sujeito à obrigação de reparar os danos causados, independentemente da existência de culpa ou dolo. O Superior Tribunal de Justiça já teve oportunidade de assentar em sede de recurso especial repetitivo, o Tema n. 707, segundo o qual a responsabilidade por dano ambiental é objetiva e em sua modalidade mais rigorosa, ou seja, pelo risco integral, sendo, portanto, incabível a oposição de excludente de ilicitude:
+
+“a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar; b) em decorrência do acidente, a empresa deve recompor os danos materiais e morais causados e c) na fixação da indenização por danos morais, recomendável que o arbitramento seja feito caso a caso e com moderação, proporcionalmente ao grau de culpa, ao nível socioeconômico do autor, e, ainda, ao porte da empresa, orientando-se o juiz pelos critérios sugeridos pela doutrina e jurisprudência, com razoabilidade, valendo-se de sua experiência e bom senso, atento à realidade da vida e às peculiaridades de cada caso, de modo que, de um lado, não haja enriquecimento sem causa de quem recebe a indenização e, de outro, haja efetiva compensação pelos danos morais experimentados por aquele que fora lesado.” (STJ- SEGUNDA SEÇÃO- RECURSO ESPECIAL 1374284 / MG MINISTRO RELATOR LUIS FELIPE SALOMÃO, julgado em 27/08/2014, DJe 05/09/2014).
+
+Além disso, a responsabilidade civil é solidária, ou seja, a sanção civil da indenização pode ser imputada, em pé de igualdade e de forma integral, a todos aqueles que, de qualquer forma, tenham contribuído para a consumação do dano ambiental,
+
+pouco importando, aqui, a maior ou a menor participação do poluidor para o ato lesivo, bem como a maior ou menor instrução do poluidor a respeito de sua atividade predatória do meio ambiente. Enfim, estando comprovada a autoria da lesão ao meio ambiente, quem quer que seja o poluidor/proprietário/posseiro da área degradada, sempre, tem o dever legal e constitucional de arcar com a responsabilidade civil ambiental em sua inteireza. A responsabilidade ambiental, consoante previsto no art. 14, §1º, da Lei de Política Nacional de Meio Ambiente, tem a obrigação de reparar o poluidor direto e indireto, isto é, todos aqueles que de alguma forma contribuíram para a existência danosa da conduta são responsáveis pela reparação.
+
+II.2.3. ANÁLISE PROBATÓRIA SOBRE OS FATOS E A ATRIBUIÇÃO DA
+
+RESPONSABILIDADE.
+
+No caso sob exame, a prova documental acostada à peça vestibular (Id.
+
+32437129) não se mostra suficiente para sustentar a responsabilização civil ambiental dos réus. Ainda que referido documento comprove a ocorrência de degradação ambiental na área delimitada, limitando-se, portanto, à materialidade do dano, não há nele qualquer menção direta à atuação dos demandados.
+
+Ao revés, a documentação indica que o titular da área objeto do desmatamento é Antônio de Melo Franco, inscrito no CPF nº 869.864.731-68, o qual não integra o polo passivo da presente demanda, tampouco possui vínculo processual com os réus, veja-se:
+
+Ademais, observa-se que o Ministério Público Federal não demonstrou, de forma clara e objetiva, qual seria a relação jurídica ou fática entre o referido proprietário e os demandados. Embora a petição inicial afirme que o réu Edvaldo Nunes de Lima Junior seria responsável pelo desmatamento de 86,09 hectares, e que Paulo Sérgio Madruga da Silva teria promovido o desmate de 41,51 hectares, tais alegações são baseadas em supostos Termos de Embargo e autos de infração que não foram juntados aos autos, tampouco houve indicação precisa de sua localização em bases de dados públicas acessíveis.
+
+Não se pode, portanto, presumir a responsabilidade dos réus com base apenas em afirmações genéricas desacompanhadas dos respectivos elementos probatórios que as lastreiem. A ausência dos documentos citados compromete a instrução mínima da demanda, inviabilizando a formação de juízo seguro acerca da existência de conduta comissiva ou omissiva atribuível aos réus.
+
+Dessa forma, não restou demonstrado nos autos qualquer elemento que evidencie o nexo de causalidade entre a atuação dos réus e o dano ambiental apontado, tampouco se comprovou que estes tenham agido de forma a ensejar responsabilização, ainda que objetiva, nos moldes do art. 14, §1º, da Lei nº 6.938/81.
+
+Concluo, assim, pela inexistência de prova suficiente à imputação de responsabilidade civil ambiental aos demandados nesta ação.
+
+III. DISPOSITIVO
+
+Diante do exposto, JULGO IMPROCEDENTES os pedidos, nos termos do art.
+
+487, inciso I, do Código de Processo Civil.
+
+Deixo de condenar os sucumbentes (MPF e IBAMA) em custas processuais e honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ RESP 201202166746/RESP 201101142055).
+
+Fixo à título de honorários à defensora do requerido o valor de R$ 536,83 (quinhentos e trinta e seis reais e oitenta e três centavos), em observância à Resolução 2014/00305, do CJF. Determino à secretaria a adoção dos procedimentos próprios para fins de pagamento em seu favor.
+
+Com o trânsito em julgado, arquive-se.
+
+Sentença registrada eletronicamente.
+
+Sentença sujeita a reexame necessário (art. 19 da 4.171/65).
+
+Intimem-se. Cumpra-se.
+
+Assinado eletronicamente por: FRANK EUGENIO ZAKALHUK - 01/04/2025

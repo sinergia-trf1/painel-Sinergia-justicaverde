@@ -1,0 +1,140 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-055
+Ação penal · Responsabilidade penal da pessoa jurídica · Extinção da punibilidade (prescrição)
+Processo: 0022095-21.2017.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo D · Data: 07/04/2025
+Resultado: Extinção da punibilidade (prescrição)
+Temas: Responsabilidade penal da pessoa jurídica; Prescrição e extinção da punibilidade; Desmatamento, flora e madeira; Competência em crime ambiental
+Pontos enfrentados: Prescrição; Receptação
+Municípios citados: Centro do Guilherme
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 0022095-21.2017.4.01.3700
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:N ABREU DOS SANTOS - ME e outros REPRESENTANTES POLO PASSIVO: RAFAEL SANTANA BEZERRA - PI12761 e HELDER CAMARA CRUZ LUSTOSA - PI3371
+
+SENTENÇA– TIPO D
+
+1. RELATÓRIO
+
+O MINISTÉRIO PÚBLICO FEDERAL ofereceu denúncia em face de JOSÉ CAVALCANTE PAULINO E NELCI ABREU DOS SANTOS, imputando-lhes, em tese, a prática dos crimes previstos: (a) no art. 46, parágrafo único, da Lei 9.605/1998 – manter em depósito e beneficiar madeira de origem florestal sem licença válida; (b) no art. 12 da Lei 10.826/2003 – manter sob guarda arma de fogo e munição de uso permitido, em desacordo com determinação legal; (c) fazendo referência inicial também ao art. 180, §1º, do Código Penal, pela aquisição e armazenamento de madeira possivelmente proveniente de crime ambiental.
+
+Relatou o MPF que, em 09/03/2016, durante a Operação Lignum, foi realizada diligência de fiscalização na serraria da empresa ré, localizada no município de Centro do Guilherme/MA, ocasião em que foram encontrados: (a) 92,02 m³ de madeira em tora; (b) 45,988 m³ de madeira serrada; (c) Todos os produtos desacompanhados da devida documentação de origem legal; (d) Uma arma de fogo, revólver calibre .38 com cinco munições; (e) José Cavalcante Paulino foi preso em flagrante no local.
+
+Requereu-se: (a) O recebimento da denúncia; (b) A citação dos acusados; (c) A condenação nos termos legais aplicáveis aos fatos narrados.
+
+Foi proferida decisão (ID 491786355 – págs. 185/192) recebendo parcialmente a denúncia em 26/06/2017, afastando a competência da Justiça Federal quanto ao crime de posse de arma de fogo (art. 12 da Lei 10.826/03), determinando o desmembramento da ação.
+
+José Cavalcante Paulino foi citado e apresentou duas respostas à acusação, sustentando, entre outros pontos: (a) Inépcia da denúncia; (b) Atipicidade da conduta no crime de receptação; (c) Ausência de dolo; (d) Ausência de vínculo de propriedade com a madeira ou a empresa.
+
+Nelci Abreu dos Santos foi citado por edital após não ser localizado no endereço constante dos autos.
+
+O MPF manifestou-se sobre as defesas, refutando as teses de inépcia e atipicidade, e requerendo o prosseguimento da instrução.
+
+Foi realizada audiência de instrução e julgamento em 08/03/2023, na qual: (a) Foram ouvidas as testemunhas Roberto Chaves Moreira e Martin Oliveira de Góes; (b) Foi realizado o interrogatório de José Cavalcante Paulino; (c) O Juízo indeferiu pedido da defesa para inquirição de Jader Pessoa, suposto sócio de Nelci; (d) Foi determinada a suspensão do processo e do prazo prescricional quanto a Nelci Abreu dos Santos.
+
+Concluída a instrução, foram apresentadas alegações finais: (a) O Ministério Público Federal (ID 1531915851) requereu a condenação de José Cavalcante Paulino e de Nelci Abreu dos Santos, destacando a responsabilidade de ambos pela gestão da empresa e pela presença da madeira de origem ilegal na serraria. (b) A defesa de José Cavalcante Paulino (IDs 1549487389 e 2172612860) pleiteou a absolvição por insuficiência de provas, argumentando que:
+
+O réu era apenas gerente da empresa, sem poderes decisórios
+
+Não tinha ciência da origem ilegal da madeira;
+
+Não era proprietário do armamento encontrado;
+
+Não apresentou dolo na conduta.
+
+Os autos vieram conclusos para sentença após a apresentação dos memoriais finais pelas partes.
+
+É o relatório.
+
+2. FUNDAMENTAÇÃO
+
+2.1. Pressupostos de Admissibilidade
+
+O processo tramitou regularmente, sob o crivo do contraditório e da ampla defesa, não se verificando vícios ou ilegalidades que exijam correção de ofício nesta fase. Assim, encontram-se presentes os pressupostos processuais objetivos e subjetivos, não havendo nulidades a sanar.
+
+2.2. Preliminares
+
+A defesa técnica de José Cavalcante Paulino suscitou, em resposta à acusação, duas preliminares: (i) inépcia da denúncia e (ii) incompetência da Justiça Federal para o julgamento do crime de posse de arma de fogo de uso permitido.
+
+Quanto à alegação de inépcia da denúncia, não assiste razão à defesa. A exordial acusatória descreveu de forma suficiente os fatos imputados aos réus, possibilitando o exercício pleno do contraditório e da ampla defesa. Ainda que a narrativa não tenha sido minuciosa em relação a todas as condutas, especialmente no tocante à distinção entre os agentes, a imputação veio acompanhada de elementos documentais aptos a demonstrar o contexto fático essencial, inclusive com identificação temporal e espacial. Não se verifica, portanto, afronta ao disposto no art. 41 do Código de Processo Penal.
+
+No que toca à alegação de incompetência da Justiça Federal para processar o crime previsto no art. 12 da Lei n.º 10.826/2003, a tese merece acolhimento parcial, nos termos já reconhecidos por decisão anterior nos autos (ID 491786355), que determinou o desmembramento da persecução penal quanto ao referido delito. Com efeito, inexistindo vínculo probatório relevante entre a infração de posse de arma e os demais crimes de natureza ambiental imputados aos réus, incabível a reunião em unidade processual, nos termos do art. 78 do CPP. A competência, portanto, é da Justiça Estadual para o processamento da infração relativa à arma de fogo, o que já foi devidamente providenciado.
+
+Posto isso, rejeitam-se as preliminares arguidas, ressalvando-se o reconhecimento da incompetência da Justiça Federal apenas quanto ao crime de posse de arma de fogo, providência já efetivada na fase de saneamento do feito.
+
+2.3. Prejudiciais de Mérito
+
+2.3.1 – Emendatio libelli: aplicação do art. 383 do CPP
+
+A denúncia oferecida imputou aos acusados a prática dos crimes de receptação qualificada (art. 180, §1º, do Código Penal) e de manter em depósito madeira sem licença válida (art. 46, parágrafo único, da Lei 9.605/98). Entretanto, da análise dos fatos narrados e da prova documental coligida aos autos, constata-se que a conduta descrita — armazenamento de produto florestal desacompanhado de documentação — encontra tipificação específica na legislação ambiental.
+
+Assim, impõe-se a aplicação do instituto da emendatio libelli, previsto no art.
+
+383, caput, do Código de Processo Penal, segundo o qual:
+
+“O juiz, sem modificar a descrição do fato contida na denúncia ou na queixa, poderá atribuir-lhe definição jurídica diversa, ainda que, em consequência, tenha de aplicar pena mais grave.”
+
+A jurisprudência e doutrina penal são pacíficas no sentido de que a receptação, sendo tipo penal de caráter subsidiário, não incide quando houver tipo penal especial regulando especificamente a conduta. Como leciona Eugênio Pacelli de Oliveira:
+
+“A receptação qualificada não pode ser aplicada quando houver previsão normativa específica, como nos crimes ambientais ou nos delitos contra a ordem econômica. Nesses casos, a tipicidade especial absorve a tipicidade genérica.” (Curso de Processo Penal, 2022, Atlas, p. 752)
+
+Desse modo, a conduta dos acusados deve ser requalificada como infração ao art. 46, § único, da Lei 9.605/98, ficando afastada a imputação de receptação qualificada (art. 180, §1º, CP).
+
+2.3.2 – Extinção da punibilidade dos réus José Cavalcante Paulino e Nelci Abreu dos Santos
+
+Reconhecida a adequação típica exclusivamente ao art. 46, § único, da Lei de Crimes Ambientais, cuja pena máxima cominada é de 1 (um) ano de detenção, incide o prazo prescricional de 3 (três) anos, nos termos do art. 109, VI, do Código Penal.
+
+A denúncia foi recebida em 26/06/2017, e não houve causa interruptiva válida que impedisse o curso regular da prescrição em relação a José Cavalcante Paulino. Assim, o prazo prescricional transcorreu integralmente, impondo o reconhecimento da extinção da punibilidade.
+
+No tocante à Nelci Abreu dos Santos, a suspensão do processo e do curso do prazo prescricional foi determinada apenas em 08/03/2023. Até essa data, já havia transcorrido lapso superior a cinco anos desde o recebimento da denúncia, igualmente configurando a prescrição da pretensão punitiva.
+
+Portanto, com fundamento nos arts. 107, IV, e 109, VI, ambos do Código Penal, deve ser declarada extinta a punibilidade de ambos os réus pessoas físicas.
+
+2.3.3 – Extinção da punibilidade da pessoa jurídica N. Abreu dos Santos – ME
+
+Quanto à empresa N. Abreu dos Santos – ME, o Ministério Público Federal requereu a extinção da punibilidade em sede de alegações finais, em razão do transcurso do prazo prescricional para o tipo penal do art. 46, § único, da Lei 9.605/98.
+
+Contudo, o pedido ministerial encontra-se prejudicado, pois já foi objeto de decisão anterior neste processo, que reconheceu expressamente a prescrição da pretensão punitiva em relação à pessoa jurídica (Id. 1531915851). Veja-se:
+
+“Antes de adentrar no mérito das presentes alegações, observa-se que já se passaram mais de cinco anos desde a data do fato imputado à pessoa jurídica, o que impõe o reconhecimento da extinção da punibilidade pela prescrição, nos termos do art. 109 do CP.”
+
+Não subsiste, portanto, controvérsia quanto à extinção da punibilidade da empresa, restando prejudicada qualquer nova manifestação sobre o ponto.
+
+3. DISPOSITIVO
+
+Ante o exposto, acolho a prejudicial de mérito suscitada de ofício e, com fundamento no art. 107, IV, c/c art. 109, VI, ambos do Código Penal, e no art. 383, caput, do Código de Processo Penal, declaro extinta a punibilidade de JOSÉ CAVALCANTE PAULINO e NELCI ABREU DOS SANTOS, pela prescrição da pretensão punitiva estatal, relativamente ao crime previsto no art. 46, parágrafo único, da Lei nº 9.605/1998.
+
+Quanto à pessoa jurídica N ABREU DOS SANTOS – ME, resta prejudicado o pedido ministerial de extinção da punibilidade, diante da já existente decisão judicial reconhecendo a prescrição da pretensão punitiva em relação à empresa (Id. Num. 547293388 - Pág. 3).
+
+Sem custas.
+
+Publique-se. Registre-se. Intime-se.
+
+Com o trânsito em julgado, comunique-se ao Instituto de Identificação e arquivem-se os autos.
+
+São Luis, data da assinatura digital.
+
+(assinado digitalmente)
+
+FERNANDA GATTASS OLIVEIRA FIDELIS
+
+Juíza Federal Substituta
+
+Assinado eletronicamente por: FERNANDA GATTASS OLIVEIRA FIDELIS - 07/04/2025

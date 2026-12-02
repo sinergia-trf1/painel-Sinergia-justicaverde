@@ -1,0 +1,127 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-514
+Decisão · Ação civil pública · Prescrição na esfera cível
+Processo: 1001833-21.2021.4.01.3303
+Juízo: Vara Federal Cível e Criminal da SSJ de Barreiras-BA (Barreiras/BA)
+Tipo: Decisão · Data: 07/04/2025
+Resultado: Decisão de saneamento
+Temas: Prescrição na esfera cível; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Prescrição
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+DECISÃO
+
+Trata-se de AÇÃO CIVIL PÚBLICA proposta pelo IBAMA contra DILERMANDO MENDES DE FARIA, com pedidos de reparação do meio ambiente e indenizatórios, tendo por base o Processo Administrativo 02006.001913/2005-31, segundo o qual o réu teria praticado a conduta de “vender 13.094,33 estéreos de lenha e 397,50 m3 de estacas sem licença válida outorgada pela autoridade competente (com uso de 321 ATPFs para acobertar os produtos florestais de origem ilegal)”.
+
+Deferida parcialmente a liminar (id 517966371).
+
+O requerido apresentou contestação (id 826650076), suscitando, preliminarmente, a incorreção do valor da causa e nulidade do processo administrativo. No mérito, negou a prática de ilicitude. Defendeu, ainda, denunciação à lide aos terceiros que seriam responsáveis principais e diretos pelas obrigações e ações no caso.
+
+O réu noticiou a interposição de agravo de instrumento (id 826612114/826612115), requerendo a reconsideração da decisão liminar, que foi PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Vara Federal Cível e Criminal da SSJ de Barreiras-BA PROCESSO: 1001833-21.2021.4.01.3303
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS
+
+NATURAIS RENOVAVEIS - IBAMA
+
+REU: DILERMANDO MENDES DE FARIA
+
+indeferida (id 839714057).
+
+Réplica (id 915508650).
+
+O MPF opinou pela procedência do pedido (id 948780182).
+
+Determinado o traslado de cópia da petição e documentos de id’s 900594079, 1283315279 e 1283315280 do processo conexo 1008598- 08.2021.4.01.3303, na qual o IBAMA informou que houve o reconhecimento administrativo da prescrição da pretensão executória do Auto de Infração 415.699-D - Processo Administrativo 02006.001913/2005-31 -, também objetos desta ação civil pública (id 1332286785).
+
+C e r t i d ã o e d o c u m e n t o s j u n t a d o s p e l a S e c r e t a r i a ( i d 1340716793/1340755754), seguindo-se de manifestação do IBAMA (id 1348078795) e MPF (id 1354986788).
+
+A decisão de id 1465853893 ser imprescritível a pretensão de reparação/recuperação do dano ambiental, determinando o prosseguimento do presente feito. Na oportunidade, foi rejeitada a alegação de incorreção do valor da causa, bem como instada as partes para especificarem provas.
+
+O IBAMA informou não ter outras provas a produzir (id 1497823869) e o réu requereu a produção de prova pericial e oral, além de inspeção judicial (id 1521460392).
+
+O requerido noticiou a interposição de agravo de instrumento em face da decisão de id 1465853893 (id 1521460394), a qual foi mantida em juízo de retração (id 1657704449).
+
+O MPF manifesta-se pelo deferimento da prova pericial requerida pelo acionado (id 1714166482).
+
+O réu pugnou pela decadência suscitada em agravo de instrumento (id 1809855187).
+
+Decido.
+
+Inicialmente rechaço a tese de decadência suscitada por meio do id 1809855187, uma vez que ali se trata de prazo decadencial de cunho administrativo, relacionado ao direito da Administração de executar a multa administrativa ambiental ao final do processo. Observe-se que o presente feito não guarda relação com prazos administrativos, já que versa sobre indenização civil decorrente de danos ambientais, cuja disciplina não se submete aos prazos da legislação citada no julgado ali transcrito.
+
+Consoante já consignado na decisão de id 1465853893, a presente ação de responsabilidade civil ambiental é independente e dissociada de eventual responsabilidade administrativa, razão pela qual a pretensão de reparação do dano
+
+ambiental é imprescritível, não se sujeitando, igualmente, à decadência, por estar vinculada a um direito fundamental da coletividade, adstrito ao direito difuso de preservação do meio ambiente, cujos efeitos danosos se perpetuam no tempo.
+
+Não merece acolhida, portanto, a tese de decadência.
+
+Superada a fase preponderantemente postulatória, deve o julgador cumprir o que determina o art. 357 do CPC:
+
+Art. 357. Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decisão de saneamento e de organização do processo:
+
+I - resolver as questões processuais pendentes, se houver;
+
+II - delimitar as questões de fato sobre as quais recairá a atividade probatória, especificando os meios de prova admitidos;
+
+III - definir a distribuição do ônus da prova, observado o art. 373 ;
+
+IV - delimitar as questões de direito relevantes para a decisão do mérito;
+
+V - designar, se necessário, audiência de instrução e julgamento.
+
+Passo, então, a cumprir essa obrigação legal, que inclui “resolver as questões processuais pendentes”, “delimitar as questões de fato sobre as quais recairá a atividade probatória”, “definir a distribuição do ônus da prova”, “delimitar as questões de direito relevantes para a decisão de mérito” e, finalmente, designar audiência, se necessário – tudo conforme definem os incisos do art. 357 do CPC.
+
+Prosseguindo, não merece prosperar a denunciação à lide de José Tarcíscio de Souza e Gercelino de Jesus Lima, postulada pelo réu (id 826650076 - Pág. 8) com fulcro no art. 125, II, do CPC/15[1] (art. 70, III, do CPC/73).
+
+Com efeito, como já decidido pelo STJ, que "Não se admite a denunciação da lide com fundamento no art. 70, III, do CPC se o denunciante objetiva eximir-se da responsabilidade pelo evento danoso, atribuindo-o com exclusividade a terceiro” (REsp 684.238/RS).
+
+Ademais, não tendo sido demonstrada, no caso, a obrigação dos denunciados, por força da lei ou de contrato, ter de indenizar, em ação regressiva, eventual prejuízo sofrido pelo ora denunciante, no caso dele vir a ser vencido na demanda, não há que se falar no cabimento da denunciação da lide oferecida com base no art. 125, II, do Código de Ritos (Nesse sentido: TRF1, AC 0003086- 86.2006.4.01.3400/DF, e-DJF1 17/07/2014).
+
+Por sua vez, a alegação de incorreção do valor da causa já foi devidamente rejeitada na decisão de id 1465853893.
+
+As demais questões se relacionam com o mérito da ação, as quais serão
+
+tratadas em sentença.
+
+Prosseguindo. Fixo na demanda as seguintes questões de fato controvertidas: se o réu vendeu estéreos de lenha/estacas sem licença válida outorgada pela autoridade competente, com uso ATPFs para acobertar os produtos florestais de origem ilegal; se houve o uso das ATPFs em questão para “acobertar produtos florestais de origem ilegal”.
+
+Definidas as questões fáticas, registre-se que na forma da decisão de id 517966371 foi deferida a inversão do ônus da prova, mantida no decisum de id 1465853893.
+
+Quanto à produção de prova, além dos documentos juntados pelos litigantes, dada a controvérsia fática delineada acima, considerando o disposto sobre o ônus da prova e em obediência aos princípios do contraditório e da ampla defesa, tenho por deferir a prova oral requerida pelo réu.
+
+No que diz respeito à prova pericial, “espectrometria”, requerida pelo réu (id 1521460392), deixo para deliberar a respeito após a produção da prova oral, em audiência de instrução. É preciso mais informações sobre a viabilidade e utilidade de tal prova.
+
+De resto, reputo inútil a inspeção judicial, mormente considerando o tempo transcorrido desde os fatos (2005). Não há indicativos, de que a inspeção possa, a essa altura, ser produzida com utilidade e precisão técnica.
+
+Pelos fundamentos acima:
+
+i) RESOLVO as questões processuais pendentes;
+
+ii) DELIMITO as questões de fato controvertidas; e
+
+iii) DEFIRO a oitiva das testemunhas arroladas pelo réu no id 1521460392, além do depoimento pessoal do requerido.
+
+Considerando a possibilidade de a audiência ser realizada por videoconferência - via aplicativo TEAMs -, faz-se necessário que as partes apresentem e-mails e nº de celulares dos participantes, inclusive, testemunhas no mesmo prazo. Autorizo a Secretaria da Vara, por meio de ato ordinatório a designá-la, assim que este Juiz disponibilizar a pauta de audiência.
+
+Intimem-se e cumpra-se.
+
+Barreiras/BA, data e hora registradas no sistema.
+
+[Assinado eletronicamente]
+
+JUIZ FEDERAL
+
+[1] Art. 125. É admissível a denunciação da lide, promovida por qualquer das partes: ...
+
+II - àquele que estiver obrigado, por lei ou pelo contrato, a indenizar, em ação regressiva, o prejuízo de quem for vencido no processo.
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 07/04/2025

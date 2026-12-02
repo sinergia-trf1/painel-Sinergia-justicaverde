@@ -1,0 +1,200 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-436
+Procedimento comum (anulatória e outras) · APP e reserva legal · Improcedência
+Processo: 1045565-59.2020.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 28/04/2025
+Resultado: Improcedência
+Temas: APP e reserva legal; Auto de infração, multa e embargo; Desmatamento, flora e madeira; Licenciamento
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Tutela de urgência na sentença; Embargo da área
+Municípios citados: Bom Jardim
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1045565-59.2020.4.01.3700
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: RENATO GONCALVES DOS SANTOS
+
+REPRESENTANTES POLO ATIVO: JUSSARA ARAUJO DA SILVA - MA13964 e RENAN RODRIGUES SORVOS - MA9519
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+S E N T E N Ç A
+
+I - Relatório
+
+Trata-se de ação anulatória de ato administrativo com pedido de tutela de urgência ajuizada por Renato Gonçalves dos Santos em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA.
+
+A parte autora afirma ser proprietária da Fazenda Boa Sorte, situada no município de Bom Jardim/MA, registrada sob a matrícula n° 2201, adquirida em 17 de maio de 2019. Ao tentar obter certidões ambientais, constatou a existência do Auto de Infração n° 694900/D e do Termo de Embargo n° 573797, emitidos em 2012 pelo IBAMA contra o antigo proprietário, Waldey Rodrigues de Souza, em razão de suposto desmatamento de 50,55 hectares de vegetação nativa com uso de fogo sem autorização.
+
+Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+O autor alegou que não cometeu a infração ambiental, pois o desmatamento teria ocorrido de forma acidental por incêndio em 2007, antes da aquisição da propriedade. Sustentou ainda que a área é rural consolidada, conforme o disposto no art. 3º, IV, da Lei 12.651/2012 (Código Florestal), e apresentou laudo técnico que apontaria a regeneração natural da vegetação.
+
+Sustentou que o imóvel rural estaria inscrito no Cadastro Ambiental Rural (CAR), razão pela qual não poderia incidir sobre o mesmo qualquer sanção administrativa ou restrição de direitos, nos termos do 2º do art. 14 da Lei n. 12.651/2012. Ademais, o IBAMA seria órgão incompetente para lavrar qualquer autuação na área, nos termos do art. 17 da Lei Complementar n. 140/2011, havendo vício de motivação na autuação, uma vez que se trata de área consolidada e não de vegetação nativa, como lançado no auto de infração.
+
+Por fim, requereu tutela de urgência para suspensão dos efeitos do Termo de Embargo n. 573797, autorização para emissão de certidões negativas/positivas com efeito de negativa, bem como a suspensão dos efeitos do auto de infração n. 694900/D e da multa de R$ 168.670,74.
+
+Instado a se manifestar sobre o pedido de tutela de urgência, o IBAMA compareceu por meio do id 351038887, no qual suscitou ilegitimidade ativa do autor quanto aos pedidos de anulação da multa e do termo de embargo, já que não é o autuado. Defendeu a sua competência para fiscalização e autuação, bem com a validade dos atos administrativos impugnados. Argumentou que não houve comprovação da consolidação da área antes de 22/07/2008 e tampouco a regularização ambiental completa, especialmente pela ausência de homologação do CAR e adesão ao PRA – Programa de Regularização Ambiental.
+
+Após, a juntada do processo administrativo pelo IBAMA (id 502994357), o juízo indeferiu o pedido de tutela de urgência (id 520248426), sob fundamento de ausência de prova inequívoca da consolidação da área e da presunção de legitimidade do ato administrativo, considerando que a supressão verificada em 2012 não se coadunava com a tese de desmate em 2007. Na oportunidade, julgou extinto o processo quanto ao pedido de nulidade do Auto de Infração n. 6949001/D e de inexigibilidade da multa, por considerar o autor parte ilegítima para o pleito.
+
+Em sua contestação (id 645338959), o IBAMA argumenta que a simples apresentação da LUAR nº 3047162/2020 não é suficiente para levantar o embargo, pois tendo em vista que não foram preenchidos os requisitos legais exigidos pela Lei nº 12.651/2012 (Código Florestal), especialmente os contidos nos parágrafos 4º e 5º do art. 59, Asseverou que não há comprovação de que o desmatamento ocorreu antes de 22/07/2008, tampouco que houve adesão válida e eficaz ao PRA, inexistindo comprovação de regularização ambiental da propriedade. Reforça a autarquia que, de acordo com o art. 15-B do Decreto nº 6.514/2008, o levantamento do embargo depende de decisão fundamentada da autoridade ambiental, após comprovação da regularidade da obra ou atividade. Ao final, o IBAMA requer a improcedência dos pedidos iniciais, com a consequente manutenção do embargo ambiental.
+
+Réplica no id 929915672.
+
+O autor apresentou pedido de reconsideração ao indeferimento da tutela de urgência (id 1249356265) reiterando que sua atividade havia sido regularizada junto à SEMA/MA, com a concessão da LUAR n° 304762/2020, amparada por pareceres técnicos e homologação formal. Destacou que a impossibilidade de concluir a adesão ao PRA e a homologação do CAR decorre de ineficiência estatal, especialmente pela não implementação do sistema no Estado do Maranhão e instabilidade do sistema SICAR.
+
+O Juízo proferiu nova decisão interlocutória deferindo tutela de urgência incidental (id 1325486777), ensejando a interposição do agravo de instrumento id 14019440780.
+
+É o relatório.
+
+II - Fundamentação
+
+Não havendo preliminares ou questões processuais ainda não decididas, passo à apreciação do mérito do pedido remanescente de anulação do Termo de Embargo número 573797.
+
+Inicialmente afasto a alegação de que a área objeto do Auto de Infração n. 694900, e do Embargo imposto pelo IBAMA, tenha tido sua cobertura vegetal removida por meio de incêndio ocorrido em 2007, tratando-se de área consolidada. Destaco nesse sentido, o teor do Relatório de Constatação n. 001 (id 502994357, fls. 18):
+
+A equipe se deslocou até a área indicada pelo polígono DETER 201202379 com o objetivo de constatar as possíveis alterações na vegetação, indicadas/detectadas através das imagens de satélite e caso necessário, realizar os procedimentos administrativos destinados aos responsáveis, nas hipóteses de verificação e constatação de infrações ambientais.
+
+O referido polígono (o4º12'22,6''S; 46º34'00,4''W) encontra-se situado no município de Bom Jardim - MA, em uma área pertencente à Fazenda Rio dos Bois. A área refina a partir de técnicas de geoprocessamento e do caminhamento no perímetro do polígono do desmatamento é de 50,5535 hectares.
+
+Foi constatada a supressão florestal e a posterior queima. Segundo informações prestadas pelo Sr. MANOEL CAETANO SILVA (funcionário da fazenda), o proprietário e responsável pela supressão é o Sr. WALDEYR RODRIGUES DE SOUZA. O mesmo recebeu a Notificação nº 519739-B solicitando apresentação de documentação referente à propriedade e à supressão da vegetação nativa.
+
+Observa-se do relatório em questão que de fato houve supressão deliberada e ilegal da vegetação da área de 5o,5535 ha, sem relação com incêndio anteriormente ocorrido, tendo o autuado assumido a autoria da infração consoante lançado no campo 11.13, às fls. 34 do id 502994357.
+
+No tocante à tese de que a área danificada não seria de vegetação nativa, foi
+
+bem observado no id 520248422, pelo magistrado que apreciou primeiramente o pedido de tutela de urgência, que:
+
+(...) eventual desmatamento ocorrido no ano de novembro/2007 não é suficiente para descaracterizar a infração ambiental verificada em dezembro/2012, na medida em que o decurso de mais de 5 (cinco) anos entre o suposto desmatamento indicado pelo autor e a alegada infração é suficiente para que a vegetação ali existente se regenerasse, a ponto de descaracterizar sua extração como simples limpeza (como pretendido pelo autor).
+
+Não se verifica, portanto, o vício de motivação relacionado ao tipo de cobertura vegetal suprimida alegado na peça vestibular.
+
+Outrossim, tampouco socorre à parte autora a tese de ausência de competência do IBAMA para fiscalizar e adotar as providências cabíveis em sendo identificada infração ambiental. A jurisprudência pátria já se encontra consolidada quanto à interpretação conferida aos dispositivos da Lei Complementar n. 140/2011, no sentido de que todos os entes federativos são dotados de competência para as atividades de fiscalização ambiental. Nesse sentido, o seguinte julgado do STJ:
+
+PROCESSUAL CIVIL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DANO AO
+
+MEIO AMBIENTE. CONSTRUÇÃO EM ÁREA DE PRESERVAÇÃO
+
+PERMANENTE. IBAMA.
+
+C O M P E T Ê N C I A F I S C A L I Z A T Ó R I A . A T U A Ç Ã O S U P L E T I V A . RECONHECIMENTO.
+
+1. A jurisprudência do Superior Tribunal de Justiça, em matéria d e f i s c a l i z a ç ã o a m b i e n t a l , a d o t a o e n t e n d i m e n t o d e q u e "a competência de fiscalização de atividades e empreendimentos degradadores do meio ambiente é partilhada entre União, Estados e Municípios, sobretudo quando o infrator opera sem licença ou autorização ambiental. Essa orientação jurisprudencial coaduna-se com o espírito da Lei Complementar n. 140/2011, editada após a lavratura do auto impugnado, e o arcabouço constitucional de organização e funcionamento do Poder Público no terreno ambiental" (REsp 1.728.334/RJ, relator Ministro Herman Benjamin, Segunda Turma, julgado em 5/6/2018, DJe de 5/12/2018). 2. A Lei Complementar n. 140/2011, em matéria de fiscalização ambiental, estabeleceu a competência do órgão responsável pelo licenciamento ou pela autorização da atividade para a lavratura do auto de infração ambiental (art. 17), mantendo, porém, o princípio da cooperação, ao não impedir o exercício da atividade fiscalizatória comum dos demais entes federados (art. 17, §3º).
+
+3. O Supremo Tribunal Federal, no julgamento da ADI 4.757 (Relatora Min. ROSA WEBER, DJe 17/3/2023), ao examinar o tema da competência comum em matéria ambiental (Federalismo cooperativo), trouxe ao disposto no art. 17, § 3º, da LC 140/11 interpretação conforme a Constituição Federal, no sentido de que "a prevalência do auto de infração lavrado pelo órgão originalmente competente para o licenciamento ou autorização ambiental não exclui a atuação supletiva de outro ente federal, desde que comprovada
+
+omissão ou insuficiência na tutela fiscalizatória."
+
+(...) 7. Agravo interno provido para acolher em parte o apelo especial do IBAMA. (AgInt no AREsp 2318398 / SP; Relator Ministro GURGEL DE FARI A; Órgão Julgado r T 1 - PRIMEIRA T URMA; Da ta da Publicação/Fonte DJe 02/09/2024)
+
+Afastado, assim, o vício de competência alegado na exordial, afigurando-se legítima a fiscalização, atuação e embargos envidados pelo IBAMA no caso concreto.
+
+Quanto ao Termo de Embargo n° 573797, por meio do qual restou embargada área de 50,5535 ha no imóvel rural em questão, passo a tecer algumas considerações.
+
+A natureza jurídica dos embargos sobre área desmatada é eminentemente acautelatória, preventiva, da qual a Administração lança mão, no exercício de seu poder de polícia, com o objetivo de evitar o prolongamento de ação lesiva ao meio ambiente proveniente de atividade sem autorização ou em desacordo com ela.
+
+É o que diz claramente o artigo 101, § 1º, do Decreto 6.514/08, segundo o qual medidas de polícia, tais como apreensão, embargo, suspensão da atividade, “têm como objetivo prevenir a ocorrência de novas infrações, resguardar a recuperação ambiental e garantir o resultado prático do processo administrativo”. A finalidade dessas medidas administrativas é de prevenção ou recuperação do dano, portanto, razão pela qual não podem se sujeitar ao mesmo regime de aplicação da multa administrativa, a qual é, aliás, a única sanção elencada no rol do artigo 72 da Lei n.º 9.605/98 cuja finalidade é meramente punitiva/sancionadora.
+
+Diante dessa perspectiva, enquanto existente a situação que exija, por cautela, a suspensão ou embargo da atividade, este deve permanecer incólume. Admitir que o embargo possa ser levantado sem que aconteçam, na prática, os objetivos a que ele visa resguardar é tornar letra morta o artigo 101, § 1º, do Decreto 6.514/08, já citado. E a situação de cautela, quando a infração envolve desmatamento, destruição de vegetação nativa ou exercício de atividade potencialmente poluidora sem licença, se mantém enquanto não regenerada a vegetação nativa, que corresponde à reparação in natura da área degradada, ou enquanto não corrigida a irregularidade com a adoção das medidas previstas na legislação ambiental perante o órgão ambiental competente.
+
+Por conseguinte, o levantamento do embargo está necessariamente vinculado à obrigação de regularizar o dano ambiental, conforme dicção do artigo 15-B do Decreto 6.514/08, o qual dispõe que “A cessação das penalidades de suspensão e embargo dependerá de decisão da autoridade ambiental após a apresentação, por parte do autuado, de documentação que regularize a obra ou atividade”.
+
+No caso dos autos, a regularização da atividade desenvolvida no imóvel rural do autor, com o consequente levantamento do embargo, perpassa necessariamente pela regularização de eventuais passivos ambientais relativos às áreas de preservação permanente e reserva legal, bem como pela obtenção da licença ambiental competente e inscrição do imóvel do Cadastro Ambiental Rural (CAR). Essa é a disciplina prevista na Lei n. 12.651/2012 (Código Florestal), Lei n. 6.938/81, Resolução CONAMA n. 237/1997,
+
+bem como nos decretos regulamentadores federais n. 7.830/2012 e n. 8.235/2014.
+
+Observe-se que foi neste sentido a manifestação exarada pela SUPES IBAMA/MA, por meio do DESPACHO DECISÓRIO Nº 3/2022/DITEC-MA/SUPES-MA (SEI 12079225), no qual foi negada administrativamente a suspensão do embargos, com os seguintes fundamentos: "o administrado não apresentou a documentação necessária para o desembargo que seria a LUAR, CAR homologado e termo de compromisso, estabelecido com a SEMA/MA".
+
+Analisando os requisitos acima elencados, observa-se dos autos que a parte autora logrou comprovar sua inscrição no CAR na data de 21/05/2019 (id 929915684), declarando na oportunidade que o imóvel ostenta como área total 1.172,9464 hectares, dos quais 1.135,5323 ha seriam de área consolidada; 5,58 hectares área de APP e, por fim, 31,7341 hectares seriam de reserva legal. Referido CAR, todavia, não teria sido ainda homologado pela autoridade competente, conforme manifestação do IBAMA nos autos (id 351072850), constando a observação "Situação da Reserva Legal: Não analisada (id 351072850),
+
+De outra parte, a celebração de termo de compromisso com a SEMA/MA, para fins de adesão ao Programa de Regularização Ambiental (PRA), previsto pelo art. 59 da Lei n. 12.651/2012, não foi possível. Registre que tal adesão se faz necessária para que o proprietário do imóvel proceda à recuperação da área embargada e a regularização dos passivos ambientais de áreas de preservação permanente e reserva legal.
+
+Todavia, observa-se dos autos que o Estado do Maranhão, até a data de 01/06/2022, ainda não havia implementado o PRA, possibilitando a assinatura do termo de compromisso, em franca violação ao art. 59 d0 Código Florestal e ao art. 4º do Decreto n. 8.235/2014.
+
+Observe-se a resposta a questionamento formulado pela parte autora junto a SEMA/MA (id 1249356275, fls. 2/4):
+
+Destaca-se que a regularização ambiental inicia-se no ato da inscrição do imóvel no CAR, onde os proprietários ou os possuidores de imóveis rurais com passivo ambiental relativo às Áreas de Preservação Permanente, de Reserva Legal e de uso restrito manifestam sua intenção de sanar o referido passivo mediante adesão ao PRA.
+
+Ocorre que o estado ainda não instrumentalizou e formalizou o Programa de Regularização Ambiental - PRA, sendo que sua regulamentação está prevista na lei que trata sobre a Politica Florestal do Estado, a qual está em revisão para posterior publicação.
+
+Não obstante a impossibilidade de assinatura do termo de compromisso de adesão ao PRA, a parte autora logrou obter perante a SEMA/MA a Licença Única Ambiental de Regularização (LUAR), requerendo, com base na referida licença e no CAR, a suspensão do embargo.
+
+Em tese, diante da impossibilidade de assinatura do termo de compromisso ao norte citado, causada pela demora estatal em implementar o PRA, tal exigência do
+
+IBAMA poderia vir a ser considerada ilegal, uma vez que a parte autora comprovasse por outros meios buscou a efetiva regularização ambiental do imóvel, principalmente no tocante ao passivo referente à reserva legal.
+
+Destaco, sobre o tema, que a própria parte autora declarou no CAR que da área total do imóvel de 1.172,95 ha, somente 31,73 ha seria destinado reserva legal, fato que se apresenta em descompasso com a exigência do percentual de 80% de reserva legal, nos imóveis rurais situados no bioma amazônico (vide manifestação do IBAMA no id 351072850).
+
+Por ocasião do requerimento da licença ambiental formulado junto à SEMA/MA, o próprio autor expôs, às fls. 04 do id 1249376255, a existência 906,6230 hectares de passivo de reserva legal a ser compensado. Referida informação foi repetida mais uma vez no processo de licenciamento às fls. 28 do mesmo id, ocasião em que foi asseverado que: "CONFORME CAR APRESENTADO E A LEI Nº 12.651, DE 25 DE MAIO DE 2012, A AREA DE 906,6230 HECTARES DE RESERVA LEGAL SERA
+
+COMPENSADA ATRAVES DA AQUISICAO DE COTA DE RESERVA AMBIENTAL - CRA
+
+: Art. 66, III, §5º, I."
+
+Ocorre que, não obstante a intenção manifestada no requerimento de licença ambiental, não se verifica dos autos daquele processo qualquer documentação referente à aludida forma de compensação mediante CRA, a qual sequer foi mencionada no laudo técnico que fundamentou a expedição da LUAR (id 1249376255, fls. 110).
+
+Em verdade, referido laudo faz apenas lacônica referência à questão da compensação da área de reversa legal, no sentido de que estaria sendo compensada "em outro imóvel". Confira-se o trecho extraído do id 1249376255, fls. 115:
+
+3. DA ANÁLISE TÉCNICA/PARECER
+
+A Fazenda Boa Sorte possui 1.173,0583 ha de área matriculada (Certidão de Inteiro Teor, Matricula: R-2201, Livro: 2-Q, Folhas: 103). A Fazenda Boa Sorte fez cômputo das áreas de preservação permanente no cálculo do percentual de Reserva Legal do imóvel, dessa forma, conforme Art. 15 da Lei Federal 12.651 este benefício implica na conversão de novas áreas para uso alternativo do solo. Dessa forma a RL proposta atende ao percentual mínimo exigido em lei para o Cerrado localizado no Bioma Amazônia (80%). Sendo que Área de Reserva Legal uma parte está dentro do imóvel na Fazenda Boa Sorte de 31,7341 hectares outra parte está sendo compensada de 906,6230 hectares em outro imóvel de mesma titularidade correspondente ao bioma Amazônia.
+
+Referida observação, por seu turno, foi trasladada para as condicionantes da LUAR - LICENÇA ÚNICA AMBIENTAL DE REGULARIZAÇÃO Nº 3032250/2020, da seguinte forma (fls. 126/127 do id 1249376255):
+
+1. Está o empreendedor Renato Goncalves dos Santos, CPF: 343.773.523- 34, licenciada a operar o 1.135,5323 ha de Projeto Agrícola na Fazenda Boa Sorte que possui 1.173,0583 ha de área matriculada (Certidão de Inteiro Teor, Matricula: R-2201, Livro: 2-Q, Folhas: 103) e 31,7341 ha de Reserva
+
+Legal dentro do próprio imóvel e 906,6230 ha compensada em outro imóvel de mesma titularidade, localizada na Zona Rural do município de Bom Jardim/MA de acordo com dados, mapas e documentação constantes nos Autos do processo SEMA SIGLA Nº 20080024605/2020.
+
+Ocorre, que, ao compulsar a íntegra do Processo de Licenciamento n. 20080024605/2020, juntado ao id 1249376255, não se verifica a existência de qualquer documento, mapa, imagem ou relatório de vistoria, que de fato ateste a existência e a localização da referida área em que alegadamente ocorreria a compensação dos 906,6230 de hectares do passivo de reserva legal. Observe-se que a SEMA/MA, ao expedir a referida licença ambiental, não diligenciou no sentido de verificar se de fato o requerente dispunha da área compensatória em questão, limitando-se a afirmar que a reserva legal estaria sendo compensada.
+
+Nesse passo, não há como se concluir que a emissão da referida licença ambiental, por si só, supriu a exigência de regularização ambiental demandada pelo IBAMA para o levantamento do embargo objeto do feito. A questão relativa ao passivo de reserva legal do empreendimento permaneceu em aberto, não havendo comprovação nos autos de que a parte autora tenha solucionado a pendência até a presente data.
+
+Não se vislumbra, portanto, qualquer ilegalidade na recusa do IBAMA em proceder ao levantamento do embargo, diante do não atendimento às exigências legais necessárias à regularização ambiental da área.
+
+Observe-se que a circunstância de ausência de reserva legal suficiente no imóvel rural é um fato objetivo de responsabilidade do autor, afigurando-se irrelevante, para a solução da lide, a existência do CAR (ainda não homologado) e da LUAR (que sequer tratou da reserva legal) de feição meramente formal.
+
+Nesse sentido, já fixou o Superior Tribunal de Justiça:
+
+A jurisprudência do STJ está firmada, pelo menos desde 2002, no sentido de que a recuperação da Área de Preservação Permanente e da Reserva Legal, assim como outras incumbências incidentes sobre o imóvel e decorrentes da função ecológica da propriedade, constitui obrigação propter rem; portanto, parte inseparável do título imobiliário, inexistindo, no ordenamento jurídico brasileiro, direito adquirido a degradar ou poluir, ou a desmatamento realizado. Sendo assim, a obrigação de conservação é automaticamente transferida do alienante ao adquirente, independentemente deste último ter o causador direto do dano ambiental, sendo responsável pelas infrações ocorridas em seus domínios. Precedentes: REsp 1.251.697/PR, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 17.4.2012; EDcl nos EDcl no Ag 1.323.337/SP, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 1º.12.2011; EDcl no Ag 1.224.056/SP, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 6.8.2010; REsp 1.247.140/PR, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 1º.12.2011; EREsp 218.781/PR, Rel. Ministro Herman Benjamin, Primeira Seção, DJe 23.2.2012; AgRg no REsp 1.367.968/SP, Rel. Ministro Humberto Martins, Segunda Turma, DJe 12.3.2014; AgRg no AREsp 327.687/SP, Rel.
+
+Ministro Humberto Martins, Segunda Turma, DJe 26.8.2013; AgRg no REsp 1.137.478/SP, Rel. Ministro Arnaldo Esteves Lima, Primeira Turma, DJe 21.10.2011; REsp 1.240.122/PR, Rel. Ministro Herman Benjamin, Segunda Turma, DJe 11.9.2012; REsp 343.741/PR, Rel. Ministro Franciulli Netto, Segunda Turma, DJ 7.10.2002; REsp 843.036/PR, Rel. Ministro José Delgado, Primeira Turma, DJ 9.11.2006; REsp 926.750/MG, Rel. Ministro Castro Meira, Segunda Turma, DJ 4.10.2007; REsp 1.179.316/SP, Rel.
+
+Ministro Teori Albino Zavascki, Primeira Turma, DJe 29.6.2010; AgRg nos EDcl no REsp 1.203.101/SP, Rel. Ministro Hamilton Carvalhido, Primeira Turma, DJe 18.2.2011; AgRg no REsp 1.206.484/SP, Rel. Ministro Humberto Martins, Segunda Turma, DJe 29.3.2011.
+
+III - DISPOSITIVO
+
+Diante do exposto:
+
+1. REVOGO a tutela de urgência concedida por meio do id 1326486777;
+
+2. JULGO IMPROCEDENTE o pedido remanescente de anulação do Termo de Embargo n. 593797;
+
+3. CONDENO a parte autora ao pagamento das custas processuais e de honorários advocatícios fixados em 10% sobre o valor da causa, na forma do art. 85, §4º, III, do CPC, verba a ser atualizada pelo Manual de Cálculos da Justiça Federal;
+
+4. Oficie-se ao Desembargador Federal Ítalo Fioravante Sabo, relator do AG n. 1039492-45.2022.4.01.0000, noticiando-lhe a prolação da presente sentença, com cópia da mesma;
+
+Registre-se. Intime-se.
+
+São Luís, na data de assinatura do documento.
+
+assinatura eletrônica
+
+HIRAM ARMÊNIO XAVIER PEREIRA
+
+Juiz Federal em Auxílio
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 28/04/2025

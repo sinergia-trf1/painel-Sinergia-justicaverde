@@ -1,0 +1,254 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-162
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000954-76.2020.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 01/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR); Responsabilidade objetiva e risco integral; Dano moral coletivo; Inversão do ônus da prova; Tutela de urgência na sentença; Indisponibilidade de bens
+Municípios citados: Novo Progresso, Alto Paraíso
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000954-76.2020.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:AMILTON FRANCISCO DA CONCEICAO
+
+REPRESENTANTES POLO PASSIVO: CAMILA MAYARA FEITOZA DOS PASSOS -
+
+PA35749
+
+SENTENÇA
+
+I. RELATÓRIO
+
+O Ministério Público Federal ajuizou ação civil pública em face de Amilton Francisco da Conceição. Na petição inicial, o autor narra que o réu é responsável pelo desmatamento ilegal de 89,71 hectares, ocorrido entre janeiro e junho de 2018, bem como pelo impedimento da regeneração natural de outros 40,71 hectares de área desmatada em 2014. Os danos teriam ocorrido no interior da Floresta Nacional do Jamanxim, situada no Município de Novo Progresso/PA, unidade de conservação federal inserida no bioma Amazônico.
+
+Segundo o Ministério Público Federal, a degradação da área comprometeu a integridade ecológica da floresta e da unidade de conservação, afetando significativamente a vegetação nativa, os recursos naturais e a função ambiental da região. As atividades descritas foram objeto de autuação administrativa, com lavratura dos Autos de Infração nº 72W8SN73 (relativo ao desmatamento de 89,71 ha) e nº SESHAIC1 (relativo ao impedimento de regeneração de 40,71 ha), ambos emitidos por agentes do ICMBio. A inicial foi instruída ainda com relatórios técnicos de fiscalização, fotografias da área, imagens de satélite e documentação cartográfica.
+
+Com base nos fatos narrados, o MPF requereu, em sede de tutela provisória de urgência e de evidência, a indisponibilidade de bens do requerido, a suspensão de seu
+
+registro no Cadastro Ambiental Rural (CAR), a obrigação de apresentação de Plano de Recuperação de Área Degradada (PRAD) ao ICMBio e a obrigação de abster-se de realizar novos desmatamentos ou atividades antrópicas na área degradada.
+
+No id.264340354 fora proferida decisão interlocutória deferindo parcialmente a tutela de urgência, com base no art. 300 do CPC, reconhecendo-se a verossimilhança das alegações do autor e o risco de dano irreparável ou de difícil reparação ao meio ambiente.
+
+A decisão reconheceu a responsabilidade objetiva do causador do dano ambiental, nos termos do art. 225 da Constituição Federal, com base na aplicação do princípio da precaução. Foi determinada a inversão do ônus da prova, com fundamento no art. 21 da Lei nº 7.347/85, em conjunto com o Código de Defesa do Consumidor, diante da hipossuficiência técnica do autor e da natureza coletiva do bem jurídico tutelado. Por outro lado, foi indeferido o pedido de indisponibilidade de bens, por ausência de demonstração de periculum in mora específico quanto à dilapidação patrimonial pelo requerido. Ainda, determinou-se que o réu se abstivesse de realizar desmatamentos, lavra garimpeira, abertura de pastagens ou quaisquer atos que agravem o meio ambiente na área objeto da lide, fixando-se multa diária de R$ 5.000,00 em caso de descumprimento. Determinou, ainda, a suspensão do CAR sobre a área danificada, incumbindo à SEMAS o cumprimento da ordem. A inversão do ônus da prova foi expressamente fixada em desfavor do réu. Por fim, determinou-se a citação do requerido para apresentar contestação no prazo de 15 dias, nos termos dos arts. 335, III, e 231, II, ambos do CPC.
+
+O réu, citado por edital, apresentou contestação. Preliminarmente, sustentou a ilegitimidade passiva, com base no art. 337, XI, do CPC, alegando ausência de qualquer prova de sua participação nos fatos descritos. Alegou também a inépcia da petição inicial, nos termos dos arts. 330 e 485, I, do CPC, argumentando que a narrativa da inicial é genérica, sem a devida individualização da conduta, tempo e modo de execução dos supostos atos ilícitos.
+
+No mérito, alegou ausência de provas suficientes para embasar a responsabilização, ressaltando a inexistência de laudo técnico ou vínculo direto entre sua conduta e os danos apontados. Sustentou ainda que os valores requeridos a título de indenização por danos materiais (R$ 1.400.971,64) e morais coletivos (R$ 650.000,00) são excessivos, requerendo, em caso de eventual condenação, a sua redução com base nos princípios da proporcionalidade e razoabilidade. Requereu também a concessão dos benefícios da justiça gratuita, a realização de vistoria in loco, perícia técnica judicial, oitiva de testemunhas e produção de outras provas admissíveis, além do julgamento pela improcedência da ação.
+
+No id. 2136141386 o Ministério Público Federal apresentou réplica, reiterando o pedido de procedência e alegou não ter outras provas a produzir.
+
+A parte ré, no id. 2136141386, manifestou desinteresse em produzir outras provas.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+II.1 Preliminares Processuais
+
+II.1.1. Da Alegada Ilegitimidade Passiva
+
+Sustenta a defesa a ilegitimidade passiva do réu, ao argumento de que os documentos constantes dos autos não comprovariam de forma inequívoca a sua autoria ou participação nos eventos danosos, tratando-se, em sua ótica, de alegações genéricas desacompanhadas de prova direta.
+
+Nos termos da teoria da asserção, a análise das condições da ação deve ser feita com base nas afirmações lançadas na petição inicial, e não à luz da versão da parte contrária ou da prova futura. O réu foi formalmente apontado como o agente causador de dano ambiental identificado em área específica, delimitada por georreferenciamento, por meio de documentação oficial do ICMBio, o que é suficiente para lhe atribuir, em juízo preliminar, legitimidade para figurar no polo passivo da demanda.
+
+Além disso, no campo do Direito Ambiental, vige a responsabilidade civil objetiva, com fundamento legal no art. 14, §1º da Lei nº 6.938/81. A doutrina e a jurisprudência pátria adotam amplamente a teoria do risco integral, que impõe a reparação dos danos ambientais independentemente de dolo ou culpa, bastando o nexo de causalidade entre a atividade e a degradação do meio ambiente.
+
+Assim, rejeita-se a preliminar de ilegitimidade passiva.
+
+II.1.2. Da Suposta Inépcia da Petição Inicial
+
+A inépcia da petição inicial é alegada com fundamento no art. 330, §1º, do CPC, ao argumento de que a narrativa seria genérica e desprovida de individualização da conduta.
+
+A tese tampouco merece acolhida. A inicial preenche todos os requisitos legais: apresenta a causa de pedir em dois planos — o narrativo e o jurídico —, expõe de forma clara e circunstanciada os elementos fáticos que embasam a pretensão, delimita os pedidos de forma objetiva, e, acima de tudo, instrui a demanda com documentação oficial robusta.
+
+Constam dos autos, desde a propositura da ação, autos de infração ambiental emitidos pelo ICMBio, contendo descrição da conduta, localização georreferenciada, imagens de satélite, mapas, fotografias, e relatórios técnicos detalhados. Não se trata, portanto, de narrativa genérica, mas de descrição fundamentada em dados públicos e verificáveis, oriundos de fonte institucional confiável.
+
+A rigor, a alegação da defesa não trata de vício formal da petição inicial, mas de impugnação de mérito, travestida de preliminar processual. Rejeita-se.
+
+II Do Mérito
+
+II.1. Desnecessidade de Perícia Judicial e a vinculação do Réu à infração ambiental
+
+A Constituição Federal de 1988 consagrou em seu art. 225 que o meio ambiente é bem de uso comum do povo, essencial à sadia qualidade de vida, cabendo ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+O §3º do mesmo artigo estabelece a responsabilidade penal e administrativa das condutas lesivas ao meio ambiente, sem prejuízo da reparação civil. Essa reparação civil está regulamentada no art. 14, §1º da Lei nº 6.938/81, e adota a teoria do risco integral. Tal regime — mais gravoso do que o risco criado — prescinde de demonstração de culpa, bastando a existência do dano e o nexo com a atividade imputada ao réu.
+
+A presente demanda preenche ambos os requisitos. Os documentos apresentados pelo Ministério Público Federal, oriundos do ICMBio, demonstram a existência de danos ambientais relevantes em área de domínio público federal, correspondente à Floresta Nacional do Jamanxim, localizada no bioma amazônico, reconhecido nacional e internacionalmente por sua biodiversidade e relevância climática.
+
+A área impactada, compreende:
+
+89,71 hectares de desmatamento recente (entre janeiro e junho de 2018);
+
+40,71 hectares com regeneração natural impedida, relativos a desmatamento ocorrido em 2014.
+
+Essas informações constam expressamente nos autos de infração nº 72W8SN73 e SESHAIC1, lavrados por agentes públicos no exercício de função fiscalizatória.
+
+Não há registro de licenciamento ambiental, autorização de supressão de vegetação, ou plano de manejo florestal aprovado. Trata-se de intervenção em área protegida, dentro de unidade de conservação federal de uso sustentável, com finalidade pública e função ecológica expressa, o que impõe deveres especiais de cuidado e responsabilidade.
+
+No que tange à alegação defensiva de que não há comprovação inequívoca dos danos ambientais, rejeito este argumento. A utilização de imagens de satélite e os documentos produzidos pelo IBAMA e pelo Ministério Público Federal, que embasaram a atuação são provas suficientes para demonstrar o desmatamento da área. No caso dos
+
+autos (id. 235797360 - fls.13) o processo administrativo comprova a existência de desmatamento no período de 06/2017 a 06/2018.
+
+Quanto à vinculação do Réu à infração praticada, no processo administrativo (id.235797360 - fls.7/9) consta o auto de infração assinado pelo Réu, confessando autoria, portanto. Referido auto de infração também está assinado por duas testemunhas (agentes públicos) sendo os atos administrativos por eles praticados dotados de presunção de veracidade e legitimidade.
+
+Veja–se que a decisão de id.264340354 determinou a inversão do ônus da prova, em vista da responsabilidade objetiva do poluidor e do princípio poluidor-pagador. E, neste sentido, o Réu não se desvencilhou do seu ônus probatório, de sorte que tenho como comprovada a responsabilidade do demandado quanto às infrações ambientais imputadas pela parte autora.
+
+No que toca à prescindibilidade da perícia, o TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.
+
+Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Ainda, neste sentido:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. MEIO AMBIENTE. AÇÃO CIVIL PÚBLICA.
+
+MINISTÉRIO PÚBLICO FEDERAL . IBAMA. DEGRADAÇÃO AMBIENTAL. AMAZÔNIA
+
+PROTEGE. RESPONSABILIZAÇÃO . CONDENAÇÃO EM OBRIGAÇÃO DE FAZER.
+
+RESPONSABILIDADE OBJETIVA. TEORIA DO RISCO INTEGRAL. RECUPERAÇÃO DA
+
+ÁREA DESMATADA . MATERIAL PROBATÓRIO SUFICIENTE. DANO E VÍNCULO DE
+
+POSSE OU PROPRIEDADE COMPROVADOS. INVERSÃO DO ÔNUS DA PROVA.
+
+SÚMULA 618 DO STJ . LEGITIMIDADE DOS ATOS ADMINISTRATIVOS. APELAÇÃO NÃO PROVIDA. SENTENÇA MANTIDA. 1 . Recurso de apelação interposto pelo réu contra sentença na qual foram julgados parcialmente procedentes os pedidos da inicial, com a condenação à recomposição da área desmatada. 2. Ação civil pública fundamentada em levantamentos de fiscalização realizados no âmbito do Projeto Amazônia Protege, com uso de mapeamento por imagens de satélite e cruzamento de dados públicos, com inequívoca demonstração do dano ambiental e identificação da área degradada. A parte requerida foi responsabilizada pelo desmatamento perpetrado no Município de Alto Paraíso/RO, com base em análise pericial de imagens de satélite por tecnologia geoespacial geradas pelo projeto PRODES/CENIMA e dados públicos do Cadastro Ambiental Rural (CAR), SIGEF/SNCI do INCRA e TERRA LEGAL . 3. A Súmula n. 623 do Superior Tribunal de Justiça dispões: "As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor" 4. Os requisitos mínimos para a responsabilização por dano ambiental de natureza civil foram verificados, pois o desmatamento da área foi comprovado pelas imagens de satélite produzidas por autoridades competentes e de comprovada eficiência do método utilizado, bem como foi procedida à adequada identificação do responsável pela propriedade em análise neste caso . 5. Com base na teoria do risco integral, vislumbra-se a possibilidade de inversão do ônus probatório, conforme preceitua a súmula 618 do STJ: "A inversão do ônus da prova aplica-se às ações de degradação ambiental." 6. Apelação não provida . Sentença mantida.
+
+(TRF-1 - APELAÇÃO CIVEL: 10005990920194014100, Relator.: DESEMBARGADORA FEDERAL ANA CAROLINA ALVES ARAUJO ROMAN, Data de Julgamento: 18/01/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 18/01/2024 PAG PJe 18/01/2024 PAG) (Grifo acrescido)
+
+Portanto, desnecessária a determinação de perícia, nos termos do art. 370, parágrafo único do CPC, e tenho como comprovada à vinculação do réu às infrações ambientais descritas na petição inicial.
+
+II. 2. Natureza propter rem e solidária das Obrigações Ambientais
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, ainda que o réu alegue não ter causado diretamente os danos, a responsabilidade por sua reparação deve ser mantida, uma vez que, na época da autuação ele era o atual proprietário ou possuidor da área.
+
+Veja-se o que consta no id.235797360 (fls.2):
+
+No dia 05.02.2020 a equipe retornou ao local a fim de identificar o responsável pela ocupação da área, e encontrou o Senhor Amilton Francisco da Conceição acompanhado de sua família.
+
+O senhor Amilton confirmou o fato de que havia adquirido a terra do finado Senhor Noel, e que desde então estaria ocupando o local para criação de gado.
+
+De acordo com as imagens analisadas pela equipe de geoprocessamento do ICMBio de Itaituba, ocorreu no local um desmatamento de 89,71h realizado entre 01/2018 e 06/2018 (mapas anexos).
+
+Portanto, a responsabilidade recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.
+
+A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela
+
+inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+II. 3. Indenização por Danos Materiais
+
+Conforme destacado pela jurisprudência do TRF da 1ª Região, para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+No caso, o dano material corresponde ao valor de R$ 1.400.971,64 (um milhão, duzentos e noventa e seis mil, setecentos e setenta e quatro reais e vinte e quatro centavos), conforme metologia de cálculo constante da petição inicial, a qual acolho-a.
+
+II.4. Indenização por Danos Morais Coletivos
+
+Conforme o entendimento firmado pelo STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais. O valor da indenização será fixado em liquidação de sentença, com base em 5% do valor dos danos materiais, conforme parâmetros jurisprudenciais.
+
+Nesse sentido:
+
+PROCESSUAL CIVIL E CONSTITUCIONAL. AÇÃO CIVIL PÚBLICA. "PROJETO
+
+AMAZÔNIA PROTEGE". MPF E IBAMA. DEGRADAÇÃO AMBIENTAL. RECOMPOSIÇÃO
+
+DA ÁREA DEGRADADA. RESPONSABILIDADE OBJETIVA. INDENIZAÇÃO POR DANO
+
+MORAL COLETIVO. POSSIBILIDADADE. FIXAÇÃO DE PERCENTUAL SOBRE OS
+
+MONTANTES EM DANOS MATERIAIS ATRIBUÍDOS PELA PARTE AUTORA NA PEÇA
+
+INICIAL, PROPORCIONALMENTE À PARTE QUE CABE A CADA UM DOS
+
+DEMANDADOS. CRITÉRIOS DE RAZOABILIDADE E PROPORCIONALIDADE.
+
+HONORÁRIOS ADVOCATÍCIOS. ART. 18 DA LEI Nº. 7.347/1985. APLICABILIDADE EM FAVOR DO RÉU. APELAÇÃO PARCIALMENTE PROVIDA. 1. Trata-se de apelação interposta em face de sentença que, em ação civil pública, julgou parcialmente procedente o pedido para condenar os requeridos em obrigação de fazer, consistente em apresentar PRAD, em face de desmatamento não autorizado em área de floresta nativa. 2. Na espécie, a ação civil pública teve por base levantamentos de fiscalização realizados no âmbito do Projeto Amazônia Protege, por meio da utilização de tecnologia de georreferenciamento e mapeamento por imagens de satélite, com capacidade para delimitar áreas e comprovar se houve supressão de vegetação nativa. O relatório e os laudos apresentados, bem como o cruzamento de dados públicos e a sobreposição de imagens, comprovam, de forma clara, o desmatamento de floresta primária, em área da Amazônia Legal, a caracterizar ilícito ambiental e a autorizar a responsabilização dos demandados por danos morais coletivos. 3. Viabilidade da condenação por dano moral coletivo ambiental, uma vez que afeta tanto os indivíduos que habitam e/ou retiram seu sustento da Região Amazônica, como também todos os indivíduos que fazem jus a um meio ambiente ecologicamente equilibrado e sadio, não havendo qualquer necessidade de vinculação, a esse título, da comprovação do sentimento de dor, de repulsa ou de constrangimento a uma comunidade específica.
+
+Precedente do STJ. 4. Não tendo havido condenação por danos materiais, quanto ao valor correspondente ao dano moral coletivo, em face da ausência de critério legal estabelecido, e tendo em vista os critérios de razoabilidade e de proporcionalidade, levando-se em consideração a gravidade da infração ambiental, deve ser fixado em 5% dos valores atribuídos a título de danos materiais pelo MPF na peça inicial. 5. Em relação aos honorários advocatícios, deve-se aplicar, por simetria, o art. 18 da Lei 7.347/1985. Descabimento da condenação em honorários advocatícios nas ações civis públicas. 6. Apelação parcialmente provida. (AC 1000011-93.2019.4.01.4102, DESEMBARGADOR FEDERAL ALEXANDRE JORGE FONTES LARANJEIRA, TRF1 - DÉCIMA-SEGUNDA
+
+TURMA, PJe 10/07/2024 PAG.)
+
+Assim, o valor pleiteado pelo MPF a título de indenização por danos morais coletivos, não encontra respaldo na jurisprudência da Corte Regional, de modo que a compensação deve ser fixada em 5% do valor atribuído ao dano material.
+
+II.5. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, constatada durante através da atuação promovida pelo IBAMA (id. 235797360 - fls. 27/28), resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+II.6 Da Tutela Inibitória e Indisponibilidade de Bens
+
+Dada a gravidade e persistência do dano, justifica-se a concessão das seguintes tutelas definitivas:
+
+Obrigação de não fazer: abstenção de novas intervenções ou atividades econômicas na área degradada;
+
+Obrigação de fazer: apresentação de plano de recuperação ambiental (PRAD), com cronograma de execução, sob acompanhamento do ICMBio;
+
+Indisponibilidade de bens até o limite do valor da causa R$ 1.400.971,64 (um milhão, quatrocentos mil, novecentos e setenta e um reais e sessenta e quatro centavos), como garantia da futura execução;
+
+Quanto à suspensão do CAR em relação à área onde se verificou o dano ambiental em causa, verificou-se que a área do dano está situação em Floresta Nacional, de modo que não incide nenhum CAR na área. Assim, neste particular, é o caso de
+
+revogar a tutela de urgência, já que não há CAR a ser suspenso.
+
+Registro que as medidas determinadas estão de acordo com os princípios da prevenção, precaução e reparação integral, e com compromissos internacionais assumidos pelo Brasil, como o Acordo de Paris e os Princípios da Declaração do Rio de Janeiro (1992).
+
+III – DISPOSITIVO
+
+Diante do exposto, e com fundamento no art. 487, I, do Código de Processo Civil, JULGO PROCEDENTE o pedido inicial, para:
+
+a) Reconhecer a responsabilidade civil objetiva de Amilton Francisco da Conceição pelos danos ambientais causados na área localizada na Floresta Nacional do Jamanxim, Município de Novo Progresso/PA;
+
+b) Condená-lo a reparar integralmente os danos ambientais apurados nos autos, mediante:
+
+b.1) Obrigação de fazer: apresentação, no prazo de 60 (sessenta) dias, de Plano de Recuperação de Área Degradada (PRAD), a ser aprovado pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, e executado às suas expensas, sob pena de multa diária de R$ 1.000,00 (mil reais), limitada a multa a R$ 50.000,00;
+
+b.2) Obrigação de não fazer: abstenção de qualquer nova supressão de vegetação ou uso econômico da área degradada, sob pena de multa diária de R$ 5.000,00 (cinco mil reais);
+
+c) Condená-lo ao pagamento de:
+
+c.1) Indenização por danos materiais ambientais no valor de R$ 1.400.971,64 (um milhão, quatrocentos mil, novecentos e setenta e um reais e sessenta e quatro centavos), conforme metodologia de cálculo constante na petição inicial, com incidência de juros e correção monetária na forma do Manual de Cálculos da Justiça Federal, a ser fixada na fase de liquidação de sentença;
+
+c.2) Indenização por danos morais coletivos no valor de R$ 70.048,58 (setenta mil e quarenta e oito reais e cinquenta e oito centavos), a ser revertida ao Fundo de Defesa de Direitos Difusos, nos termos do art. 13 da Lei nº 7.347/85, com incidência de juros e correção monetária na forma do Manual de Cálculos da Justiça Federal, a ser fixada na fase de liquidação de sentença;
+
+d) Determinar:
+
+d.1) A indisponibilidade de bens do réu até o valor de R$ 1.471.020,22 (um milhão, quatrocentos e setenta e um mil e vinte e dois reais e vinte e dois centavos), para assegurar a efetividade da execução da sentença;
+
+e) Revogo a tutela de urgência no ponto em que se determina a suspensão do CAR da área referente ao dano ambiental, mantendo no restante a tutela de urgência anteriormente concedida, a qual se converte em tutela definitiva com o trânsito em julgado da presente sentença.
+
+f) Deixo de condenar em honorários advocatícios, nos termos do art. 18 da Lei nº 7.347/85, por se tratar de ação civil pública proposta pelo Ministério Público Federal.
+
+g) Condeno o réu ao pagamento das custas processuais, ressalvada a gratuidade da justiça já deferida, conforme art. 98, §3º, do CPC.
+
+h)Oficie-se aos Órgãos competentes para que procedam com a suspensão ou retirada dos réus da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público
+
+Expeça-se os honorários honorários advocatícios à advogada, Dra. CAMILA MAYARA FEITOZA DOS PASSOS - CPF: 072.549.093-41, a serem pagos de acordo com a Res. 305, Resolução nº 305-CJF, de 07 de outubro de 2014.
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intime-se.
+
+Frank Eugênio Zakalhuk
+
+Juiz Federal Substituto em auxílio à Vara Única da SSJ de Itaituba - PA
+
+Assinado eletronicamente por: FRANK EUGENIO ZAKALHUK - 01/04/2025

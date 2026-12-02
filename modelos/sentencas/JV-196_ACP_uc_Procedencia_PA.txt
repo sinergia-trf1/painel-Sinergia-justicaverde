@@ -1,0 +1,180 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-196
+Ação civil pública · Unidades de conservação · Procedência
+Processo: 1001498-73.2020.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Procedência
+Temas: Unidades de conservação; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Dano moral coletivo; Valor por hectare (Nota Técnica IBAMA); Prescrição; Nexo causal
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1001498-73.2020.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+CURADOR: KAROLAINY SOARES DE SOUZA
+
+REU: ORTENCIO PEREIRA NETO
+
+Advogado do(a) REU: KAROLAINY SOARES DE SOUZA - PA30514
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria COGER 15/2025)
+
+I – Relatório
+
+Trata-se de Ação Civil Pública por dano ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, em face de Ortêncio Pereira Neto, visando à responsabilização civil em razão de desmatamento irregular realizado no município de São Félix do Xingu/PA, dentro da Área de Proteção Ambiental (APA) Triunfo do Xingu, integrante do Bioma Amazônico, sem autorização do órgão ambiental competente.
+
+Narra a inicial (ID 233113889) que o requerido suprimiu vegetação nativa em extensão correspondente a 5 hectares, localizada no interior da propriedade cadastrada sob o código PA- 1507300-C4B79EBA04DB43DE9FCF8CC0E858375A, registrada em seu nome no Cadastro Ambiental Rural (CAR). A área degradada foi identificada por meio de sensoriamento remoto, com base em dados do sistema PRODES/2018, no âmbito do Projeto Amazônia Protege.
+
+A petição inicial destaca que a supressão de vegetação foi realizada sem qualquer autorização
+
+ambiental prévia, violando normas federais de proteção ambiental, notadamente a Lei nº 12.651/2012, sendo a responsabilidade civil do réu em razão da vinculação formal com o imóvel, conforme inscrição no CAR.
+
+Diante da ausência de localização do réu, foi determinada sua citação por edital (ID 856660574), com publicação no DJe (ID 949461172). O prazo transcorreu in albis, sendo certificada a ausência de manifestação da parte ré (ID 1043957755). Em consequência, foi nomeada curadora especial (ID 1621546414), que apresentou contestação (ID 1845933673), suscitando preliminar de inépcia da inicial, contestando o nexo de causalidade, a distribuição do ônus da prova e o cabimento da indenização por danos morais coletivos.
+
+O Ministério Público Federal (ID 2124171107) e o IBAMA (ID 2124731425) apresentaram réplica rebatendo as teses da defesa, requerendo o prosseguimento do feito e o julgamento antecipado da lide, por reputarem incontroversos os fatos.
+
+Intimada, a parte ré não especificou provas.
+
+É o relatório.
+
+II – Fundamentação
+
+1. Questões Preliminares
+
+1.1 Inépcia da Petição Inicial
+
+A curadora especial suscita, em contestação, a inépcia da petição inicial, alegando ausência de individualização da conduta do réu, inexistência de descrição clara do nexo causal entre o agente e o dano ambiental e fragilidade probatória quanto à autoria.
+
+A preliminar não merece acolhida. A petição inicial atende aos requisitos do art. 319 do CPC e delimita com clareza os fatos (desmatamento de 5 hectares), a área afetada (APA Triunfo do Xingu), o vínculo jurídico do réu com o imóvel (CAR nº PA-1507300- C4B79EBA04DB43DE9FCF8CC0E858375A) e os pedidos deduzidos (recomposição ambiental e indenização). Apresenta ainda farta documentação técnica que respalda a narrativa, especialmente a Nota Técnica nº 02001.000483/2016-33 (IBAMA), laudo PRODES/2018 e cruzamento geoespacial da área desmatada com o perímetro do imóvel registrado no CAR.
+
+A alegação de ausência de prova do nexo causal confunde-se com o mérito e será analisada no item seguinte.
+
+Rejeita-se, portanto, a preliminar
+
+2. Mérito
+
+2.1 Comprovação do Dano Ambiental
+
+A documentação técnica constante dos autos (Laudo Laudo referente ao PRODES-12655 - ID 233119927) comprova que houve supressão não autorizada de vegetação nativa em área de 5 hectares, inserida na APA Triunfo do Xingu, unidade de conservação federal.
+
+O Projeto Amazônia Protege, com base em dados satelitais do PRODES/2018, detectou o desmatamento na área cuja localização corresponde ao imóvel rural registrado no CAR em nome do réu. O vínculo entre a área degradada e o requerido encontra-se consolidado pela sobreposição entre os polígonos do laudo e os dados do CAR, os quais foram submetidos à
+
+verificação por órgãos federais (MPF e IBAMA).
+
+A ausência de autorização para a intervenção na área, a natureza da vegetação nativa suprimida e a situação de proteção legal da unidade de conservação em que está inserida (APA) compõem o conjunto probatório suficiente para caracterizar o dano ambiental.
+
+A responsabilidade decorre, ainda, da ausência de qualquer medida de reparação espontânea por parte do réu, ou justificativa técnica idônea que afastasse a caracterização do dano.
+
+2.2 Responsabilidade Civil Objetiva e Obrigação Propter Rem
+
+O regime jurídico aplicável à reparação de danos ambientais é o da responsabilidade objetiva, nos termos do art. 14, §1º da Lei nº 6.938/81, que prevê:
+
+"Sem obstar a aplicação das penalidades previstas neste artigo, o poluidor é obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros afetados por sua atividade."
+
+Esse regime, combinado com os preceitos constitucionais do art. 225, §§ 3º e 4º da CF/88, prescinde de demonstração de culpa, bastando a existência do dano e seu nexo com a atividade ou a condição jurídica do agente.
+
+A jurisprudência pacífica do Superior Tribunal de Justiça, consubstanciada no Tema 1.204 e na Súmula 623/STJ, reconhece a responsabilidade propter rem em matéria ambiental, imputando ao titular da área o dever de reparar, independentemente de autoria direta do desmatamento.
+
+No presente caso, o réu declarou, de forma voluntária, a posse do imóvel por meio do Cadastro Ambiental Rural, sendo essa vinculação suficiente para atrair sua responsabilidade.
+
+2.3 Reparação In Natura e Imprescritibilidade
+
+A pretensão do Ministério Público Federal visa à condenação do réu à reparação in natura, por meio da apresentação e execução de Plano de Recuperação da Área Degradada (PRAD), conforme previsão da Lei nº 12.651/2012 e diretrizes técnicas do IBAMA.
+
+Tal obrigação encontra respaldo no princípio da reparação integral e na imprescritibilidade da pretensão de recomposição ambiental, conforme assentado pelo Supremo Tribunal Federal no julgamento do Tema 999 da Repercussão Geral, que fixou a tese:
+
+"É imprescritível a pretensão de reparação civil de dano ambiental."
+
+Assim, constatado o dano e a condição jurídica do réu como possuidor ou proprietário, impõe-se o dever de recuperação integral da área, sem prejuízo de outras sanções, conforme os princípios da precaução, prevenção e do poluidor-pagador.
+
+3. Dever de Reparação e Indenização
+
+3.1. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir
+
+danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+3.2. Indenização por Danos Materiais
+
+Conforme explanado acima, o dano ambiental narrado na inicial encontra-se devidamente comprovado, não havendo dúvida da supressão florestal de 5 hectares de floresta nativa inserida na APA Triunfo do Xingu, unidade de conservação federal, sem autorização da autoridade ambiental competente, assim como não subsiste controvérsia acerca da responsabilidade pelo dano.
+
+No tocante a quantificação do dano material, a Nota Técnica 02001.000483/2016- 33 DBFLO/IBAMA dispõe para cada hectare de área desmatada o valor a ser indenizado é de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais). Sendo assim, considerar tal valor (5 ha x R$ 10.742,00 = R$ 53.710,00) é razoável para recuperação da área degradada.
+
+Importante frisar que, a despeito de o cálculo apresentado pelo Parquet ter sido produzido unilateralmente, pois confeccionado sem intervenção dos réus, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade dos demandados.
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206- 64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+3.3. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 2.685,50 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802- 3.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+III – Dispositivo
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+Ante o exposto, JULGO PROCEDENTES os pedidos formulados na inicial, com resolução de mérito, nos termos do art. 487, I, do CPC, para:
+
+CONDENAR o réu ao pagamento de indenização por danos materiais no valor de R$ 746.783,84, a ser atualizado (correção monetária e juros) com aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do Fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública);
+
+CONDENAR o réu ao pagamento de indenização por danos morais no valor de R$ 2.685,50, correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública); CONDENAR o réu. à obrigação de fazer consistente na recomposição da área de 5 hectares desmatada ilegalmente no inserida na APA Triunfo do Xingu.
+
+O réu deverá apresentar, no prazo de 01 (um ano), projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+Determinar que o réu apresente laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Local, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

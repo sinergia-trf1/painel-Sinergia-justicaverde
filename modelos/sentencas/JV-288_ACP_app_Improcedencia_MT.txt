@@ -1,0 +1,86 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-288
+Ação civil pública · APP e reserva legal · Improcedência
+Processo: 1004320-63.2023.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Improcedência
+Temas: APP e reserva legal; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Imagens de satélite (PRODES/DETER)
+Municípios citados: Alta Floresta
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1004320-63.2023.4.01.3603
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA), INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REU: ANTONIO DE MEDEIROS BULLE
+
+Advogado do(a) REU: VANESSA ROSIN FIGUEIREDO - MT6975/O
+
+SENTENÇA
+
+I – Relatório
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de Antônio de Medeiros Bulle, visando à responsabilização civil por dano ambiental decorrente de suposto desmatamento irregular de 74,01 hectares de floresta nativa, ocorrido entre agosto de 2016 e julho de 2017, em área localizada no Município de Alta Floresta/MT, no bioma Amazônico, conforme identificado por meio de imagens satelitais processadas pelo sistema PRODES/INPE.
+
+A petição inicial relata que a supressão da vegetação teria ocorrido sem autorização do órgão ambiental competente, e está fundamentada em dados geoespaciais obtidos pelo Projeto Amazônia Protege, desenvolvido por MPF, IBAMA e ICMBio, com apoio técnico do INPE. Pleiteia-se a condenação do requerido à reparação do dano ambiental, mediante recuperação da área degradada, além da condenação ao pagamento de indenização por danos materiais e morais coletivos, fixando-se o valor da causa em R$ 1.270.027,00.
+
+Em sede de contestação, o requerido Antônio de Medeiros Bulle alega possuir autorização ambiental válida, expedida pela Secretaria Estadual de Meio Ambiente do Estado de Mato Grosso – SEMA/MT, por meio da Autorização de Desmatamento n.º 4347/2016, com vigência de 23/11/2016 a 23/11/2018. Afirma que o desmatamento de 176,9379 ha foi realizado dentro da legalidade, com reposição florestal devidamente quitada.
+
+A defesa junta laudo técnico pericial elaborado por engenheiro florestal, imagens de satélite, comprovantes de inscrição no CAR, documentos da matrícula do imóvel (Fazenda Perseverança) e licenças ambientais, sustentando que o polígono de desmatamento identificado pelo INPE encontra-se abrangido pela autorização e que os limites legais de Reserva Legal e APP foram respeitados.
+
+O IBAMA, por sua vez, informa (ID 1746195570) que, com base no Acordo de Cooperação Técnica n.º 02/2020 firmado com o MPF e AGU, não apresentaria manifestação técnica ou jurídica nos autos, considerando idônea a prova pré-constituída pelo MPF.
+
+Posteriormente, o MPF apresentou manifestação (ID 1806134183), argumentando que os dados do CAR já foram apresentados pelos próprios réus, e que a individualização da área objeto da ação está suficientemente clara nos autos. Informa, ademais, que requisitou à equipe técnica pericial da instituição a elaboração de laudo complementar, para subsidiar os esclarecimentos solicitados judicialmente.
+
+Em continuidade, juntou o parecer (ID 2136321553), contendo as conclusões do Laudo Técnico Pericial n.º 1204/2023-ANPMA/CNP. O documento confirma que a área desmatada indicada na inicial corresponde, em sua maioria (90,32%), à área da Fazenda Perseverança, de propriedade do requerido Antônio, abrangida pela autorização expedida pela SEMA/MT, válida no período do desmatamento. O laudo atesta ainda que não houve supressão de APP, Reserva Legal ou Área de Uso Restrito, e que o percentual desmatado está dentro dos limites legais previstos no Código Florestal.
+
+Quanto à porção remanescente do polígono, identificada nas bordas, esta incidiria sobre a Fazenda Bulle (de propriedade de André), tratada em outro processo (1000237-43.2019.4.01.3907), e já consolidada para uso agropecuário antes de 2008.
+
+Em conclusão, o Ministério Público Federal requer a extinção do feito com julgamento de mérito, manifestando-se pela improcedência dos pedidos iniciais, diante da comprovação de legalidade da conduta e inexistência de dano ambiental a ser reparado.
+
+É o relatório.
+
+II – Fundamentação
+
+Nos termos do art. 14, §1º, da Lei nº 6.938/81, a responsabilidade civil ambiental é objetiva, mas exige a configuração de três pressupostos: (i) conduta, (ii) dano, e (iii) nexo causal.
+
+No caso concreto, o Laudo Técnico nº 1204/2023-ANPMA/CNP, elaborado pelo Centro Nacional de Perícia do Ministério Público Federal, analisou os elementos ambientais e fundiários relacionados, com o objetivo de esclarecer a legalidade da supressão de 79,55 hectares de floresta nativa no município de Alta Floresta/MT, detectada por satélite (Prodes) entre agosto de 2016 e julho de 2017.
+
+A análise pericial confirmou que o desmatamento ocorreu em imóveis devidamente registrados no cartório de imóveis de Alta Floresta/MT, sendo eles a Fazenda Bulle (matrícula nº 16.034), de titularidade de André de Medeiros Bulle, e a Fazenda Perseverança (matrícula nº 16.036), de titularidade de Antônio de Medeiros Bulle. Parte da área analisada está vinculada à Autorização de Desmatamento nº 4347/2016, emitida pela Secretaria de Estado de Meio Ambiente de Mato Grosso (Sema-MT), com validade entre 23/11/2016 e 23/11/2018, abrangendo 90,32% da área desmatada.
+
+As imagens de satélite revelaram que a supressão da vegetação ocorreu em maio de 2017, dentro do período autorizado. Ademais, as imagens do satélite Landsat 5, de julho de 2008, demonstraram que parte da área da Fazenda Bulle já se encontrava convertida para uso agropecuário antes de 22/07/2008, caracterizando-se, assim, como área rural consolidada.
+
+O laudo também verificou que as Áreas de Preservação Permanente (APPs) situadas ao longo dos cursos d’água foram respeitadas, apresentando faixas de vegetação superiores a 60 metros de largura, sem sinais de degradação. Do mesmo modo, não foram constatadas irregularidades nas Reservas Legais (RLs) ou nas Áreas de Uso Restrito, sendo que os percentuais mínimos exigidos pela Lei nº 12.651/2012 foram mantidos em ambas as propriedades. Assim, o laudo não identifica infrações ambientais decorrentes da intervenção objeto da perícia.
+
+Portanto, com base nessas constatações, evidencia-se que a supressão de vegetação analisada não configura desmatamento ilegal, por ter sido realizada em áreas privadas devidamente registradas, autorizadas pelo órgão competente, e sem comprometer áreas legalmente protegidas ou limites legais de uso do solo, logo, não se faz presente o suporte fático-jurídico para imposição de dever de indenizar ou de recuperar área.
+
+Nesse sentido também é o parecer final o órgão ministerial, autor da demanda, que reconheceu a licitude da supressão e requereu, expressamente, a improcedência do pedido inicial.
+
+III – Dispositivo
+
+Ante o exposto, JULGO IMPROCEDENTE O PEDIDO, com resolução de mérito, nos termos do art. 487, inciso I, do Código de Processo Civil.
+
+Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel. Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Após o trânsito em julgado, arquivem-se os autos.
+
+Publique-se. Registre-se. Intimem-se.
+
+Local, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 02/04/2025

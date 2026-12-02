@@ -1,0 +1,95 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-212
+Procedimento comum (anulatória e outras) · Outros temas · Procedência
+Processo: 1001841-57.2024.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 24/04/2025
+Resultado: Procedência
+Temas: Outros temas
+Municípios citados: Santa Terezinha
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001841-57.2024.4.01.3605
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MARIO JORGE BUCATER
+
+REPRESENTANTES POLO ATIVO: BRUNO DA COSTA VALERIO - MT23066/O
+
+POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I – RELATÓRIO
+
+MARIO JORGE BUCATER ajuizou a presente ação anulatória de débito fiscal em face da UNIÃO FEDERAL (FAZENDA NACIONAL), visando a declaração de nulidade de lançamentos suplementares do Imposto sobre a Propriedade Territorial Rural – ITR, relativos aos exercícios de 2018, 2019 e 2020, realizados com base em DITRs apresentadas em seu nome.
+
+Sustenta o autor que nunca foi proprietário, possuidor ou detentor de qualquer direito real sobre o imóvel rural denominado “Fazenda Copema”, situado na zona rural do município de Santa Terezinha/MT, com área de 18.402,7 hectares, objeto da matrícula nº 6.833 do 1º Ofício de Registro de Imóveis da Comarca de Vila Rica/MT.
+
+Afirma que o verdadeiro proprietário do imóvel é a empresa Colonizadora Vila Rica S/A, conforme comprovam a certidão de matrícula atualizada e a certidão negativa de propriedade emitida pelo cartório de imóveis competente, a qual atesta que, desde 17/03/2004 até a presente data, não há bens imóveis registrados em nome do autor na circunscrição de Vila Rica, Santa Terezinha e Santa Cruz do Xingu.
+
+Alega, ainda, que os procedimentos de lançamento foram conduzidos sem observância ao devido processo legal, destacando que: (i) as notificações foram enviadas
+
+a endereços diversos do seu domicílio fiscal; (ii) a intimação por edital foi realizada sem tentativa válida de notificação pessoal; (iii) os editais não indicaram o prazo para apresentação de defesa; e (iv) os atos de lançamento foram praticados por secretários municipais investidos em cargos comissionados, o que violaria a legalidade.
+
+Por fim, quanto ao exercício de 2018, alega a ocorrência de decadência, uma vez que teria havido pagamento antecipado do imposto e o lançamento foi efetuado fora do prazo legal de cinco anos.
+
+O pedido de tutela de urgência foi indeferido (ID 2148629420), e a União Federal apresentou contestação (ID 2157678345), sustentando a regularidade dos lançamentos e das notificações, a presunção de legitimidade dos atos administrativos e a ausência de comprovação das alegações do autor.
+
+Apresentada impugnação à contestação (ID 2161547174), os autos foram conclusos para julgamento.
+
+É o relatório. Decido.
+
+I – FUNDAMENTAÇÃO
+
+As questões suscitadas nos autos envolvem análise sobre a validade dos lançamentos suplementares de ITR efetuados em nome do autor, no valor de R$ 25.487.073,23 (vinte e cinco milhões, quatrocentos e oitenta e sete mil, setenta e três reais e vinte e três centavos), cuja origem é atribuída a declarações supostamente entregues em seu nome, referentes ao imóvel rural denominado Fazenda Copema, objeto da matrícula nº 6.833.
+
+I.1. Da ausência de legitimidade tributária do autor – propriedade do imóvel
+
+Nos termos do art. 4º da Lei nº 9.393/96 e do art. 31 do Código Tributário Nacional, são contribuintes do ITR o proprietário, o titular do domínio útil ou o possuidor a qualquer título do imóvel rural.
+
+O autor produziu prova documental robusta e suficiente a demonstrar que não possui qualquer vínculo jurídico com o imóvel objeto dos lançamentos, a saber:
+
+a) Certidão negativa de propriedade imobiliária, emitida pelo 1º Ofício de Registro de Imóveis de Vila Rica/MT, atestando que, desde 2004, não há registro de imóveis em nome do autor na circunscrição territorial competente;
+
+b) Certidão de matrícula nº 6.833, atualizada, confirmando que o imóvel rural denominado “Fazenda Copema” é, desde 10/07/2015, de propriedade exclusiva da Colonizadora Vila Rica S/A;
+
+Além disso, a própria Fazenda Nacional reconheceu que houve alteração do contribuinte do imóvel em abril de 2022, passando a constar como titular a referida empresa.
+
+Dessa forma, restou comprovado que o autor não é contribuinte do imposto discutido, pois não detém e jamais deteve a propriedade, posse ou domínio útil do imóvel, sendo, portanto, ilegítima a exigência fiscal em seu nome.
+
+III – DISPOSITIVO
+
+Diante de todo o exposto, JULGO PROCEDENTE o pedido, nos termos do art. 487, I, do Código de Processo Civil, para:
+
+a) Declarar a nulidade das Notificações de Lançamento de nº 9897/00014/2023, nº 9897/00015/2023, nº 9897/00016/2023 e nº 9197/00002/2024, constantes dos processos administrativos nº 10183.746039/2023-24, nº 10183.746040/2023-59, nº 10183.746042/2023-48 e nº 1083.723209/2024-83;
+
+b) Anular os créditos tributários correspondentes, inscritos em dívida ativa sob os nºs 12 8 24 001780-04, 12 8 24 001782-68, 12 8 24 001784-20 e 12 8 24 001778- 81, atribuídos indevidamente ao nome do autor.
+
+Condeno a União ao pagamento das custas processuais e dos honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, atualizado, nos termos do art. 85, §3º, I, do CPC.
+
+Interposto eventual recurso, caberá à Secretaria intimar a parte contrária para contrarrazões, e, na sequência, remeter os autos ao Tribunal Federal da 1ª Região.
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado, arquivem-se com as cautelas legais.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 24/04/2025

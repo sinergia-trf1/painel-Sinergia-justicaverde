@@ -1,0 +1,122 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-115
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência
+Processo: 1000385-88.2018.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Embargo da área; Revelia
+Municípios citados: Itinga do Maranhão
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000385-88.2018.4.01.3700
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: HEBROM CONSTRUTORA E AGRONEGOCIOS EIRELI - EPP
+
+REPRESENTANTES POLO ATIVO: EDUARDO PINHO ALVES DE SOUZA - MA12147
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+1. RELATÓRIO
+
+Trata-se de ação de anulação de auto de infração ambiental, ajuizada por Hebrom Construtora e Agronegócios EIRELI - EPP, em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA e do Estado do Maranhão, objetivando a declaração de nulidade do Auto de Infração nº 9090269-E, do Termo de Embargo nº 623352-E e das ordens de débito florestal nº 64/2015 e 16/2016. Alega a parte autora que a área rural embargada já se encontrava consolidada antes de 22 de julho de 2008 e que a penalidade ambiental imposta estaria prescrita. Pleiteia ainda a suspensão de restrições administrativas derivadas dos atos questionados (ID 4223209).
+
+A tutela de urgência foi indeferida por decisão interlocutória (ID 5284984), sob o fundamento de que não restou demonstrada a probabilidade do direito alegado, especialmente porque não teria sido comprovado, naquele momento, que o desmatamento da vegetação nativa ocorreu antes de 2008. A decisão destacou que as licenças LUAR apresentadas não substituem a necessária autorização específica para supressão de vegetação, nos termos da Portaria SEMA nº 13/2013, e ressaltou que o IBAMA possui competência fiscalizatória concorrente.
+
+Em sede de contestação, o Estado do Maranhão sustentou preliminares de incompetência da Justiça Federal para julgar os atos administrativos estaduais (ordens de débito) e de ilegitimidade ativa da parte autora, argumentando que a propriedade das fazendas Espanhola I e II pertence a terceiro, Francivaldo da Silva Sousa (ID 6207372). No mérito, defendeu a legalidade da reposição florestal exigida, com base na legislação estadual e federal aplicável, especialmente quanto à obrigação de compensação pelo uso de matéria-prima florestal.
+
+Na fase de saneamento, o Juízo reconheceu a incompetência absoluta parcial da Justiça Federal quanto aos atos administrativos estaduais e determinou a exclusão do Estado do Maranhão do polo passivo, delimitando a controvérsia à atuação do IBAMA (ID 45222033). Foi reconhecida a revelia do IBAMA por ausência de contestação. Na mesma decisão, foi deferida a produção de prova pericial judicial e nomeada a perita Dra. Andréia Pereira Amorim, com arbitramento de honorários.
+
+Posteriormente, o IBAMA apresentou petição intercorrente (ID 64063134) com defesa técnica, reafirmando a regularidade do auto de infração e da fiscalização, sustentando que a supressão da vegetação ocorreu em 2016, sem a devida autorização específica. A autuação se deu com base em vistorias de campo, uso de GPS, imagens orbitais e análise temporal, tendo sido constatado desmatamento por corte raso recente com uso de máquinas e presença de vegetação de grande porte.
+
+Em despacho subsequente (ID 68982134), o Juízo deferiu o pedido do IBAMA, reiterou os termos da nomeação da perita e requisitou a liberação parcial dos honorários. Também determinou a manifestação da parte autora sobre o processo administrativo anexado.
+
+Foi então juntado o Laudo Pericial Judicial Ambiental (ID 409306876), elaborado pela Dra. Andréia Pereira Amorim, que concluiu que não houve corte raso de vegetação primária na área embargada em período recente, e que o desmatamento relevante ocorreu antes de julho de 2008, tendo a vegetação atual caráter secundário em regeneração. A análise utilizou imagens satelitais de alta resolução, cálculo de NDVI, georreferenciamento e diligência em campo, constatando inclusive benfeitorias e sinais de uso agrossilvipastoril anterior à data-limite legal.
+
+Em resposta, o IBAMA apresentou parecer técnico (ID 232263940), elaborado pelo Analista Ambiental Eder Carvalho dos Santos, contestando o laudo judicial. Argumentou que as imagens utilizadas pela perita apresentariam falhas técnicas, notadamente na imagem de 1995, e sustentou que o NDVI não é suficiente para caracterizar área como consolidada. Defendeu que houve desmatamento ilegal recente, com base em dados multitemporais, imagens Landsat confiáveis e vistorias em campo, indicando supressão de vegetação nativa em 2016.
+
+A parte autora apresentou manifestação de seu assistente técnico Amaury Cézar Macedo (ID 448577850), confirmando integralmente as conclusões do laudo judicial. Defendeu o uso do NDVI como ferramenta cientificamente reconhecida, citando vasta literatura e uso institucional pela EMBRAPA e instituições de pesquisa.
+
+A perita judicial apresentou esclarecimentos técnicos complementares (ID 1329868264), reafirmando a regularidade da metodologia utilizada e sanando os questionamentos do IBAMA com uso de imagens de satélite oficiais (EarthExplorer), novas composições RGB com bandas específicas e confirmação por registro no CAR e georreferenciamento. Confirmou que as áreas embargadas apresentavam sinais de uso agropecuário consolidado antes de 2008.
+
+Finalmente, nova Manifestação Técnica do IBAMA (nº 39/2022) (ID 1446662882), elaborada pelo Núcleo de Biodiversidade e Florestas – NUBIO-MA, reiterou os argumentos do Parecer Técnico anterior. Sustenta que a complementação do laudo pericial não refutou o entendimento de que não houve conversão efetiva da área para uso alternativo antes de 2008. O órgão conclui pela ausência de consolidação da área, reforçando a legalidade da autuação.
+
+É o relatório. Decido.
+
+2. FUNDAMENTAÇÃO
+
+Como já destacado na decisão do ID 45222033, embora o IBAMA tenha sido considerado revel, “não incide o efeito material da revelia (presunção de veracidade dos fatos alegados), em razão da indisponibilidade dos interesses da Fazenda Pública (CPC, art. 345, II)”.
+
+Dessa forma, passa-se a analisar o mérito.
+
+Sobre o ponto, verifica-se que o autor alegou a existência de prescrição. Embora se trate de questão prejudicial, entendo que no caso em análise a questão confunde-se com o mérito propriamente dito, motivo pelo qual deve ser analisada como um todo.
+
+Na inicial o autor alegou que o auto de infração nº 9090269-E, lavrado em 28/06/2016, referente à infração de “desmatar a corte raso 1590,65 hectares de vegetação nativa, fora da reserva legal, sem autorização da autoridade competente” diz respeito a desmatamento anterior a 22/07/2008, o que, além de enquadrar a área rural como consolidada, acaba tornando prescrita a autuação do IBAMA.
+
+O IBAMA, em suma, defendeu que o desmatamento objeto da autuação foi contemporâneo à fiscalização e lavratura do auto, conforme demonstra o processo administrativo (ID 64063134).
+
+Para dirimir essa questão controvertida, foi determinada a realização de perícia técnica. A perita, por sua vez, foi assertiva ao afirmar o seguinte (ID 409306876, p. 11/12):
+
+1. Houve o desmatamento, a corte raso, de 1.590,65 hectares de vegetação nativa na propriedade rural denominada Fazenda Espanhola (que congrega as Fazendas Espanholas I e II), localizada no Município de Itinga do Maranhão, neste Estado, objeto do Auto de Infração n. Infração n. 9090269/E e Termo de Embargo n.
+
+613352/E).
+
+Resposta – NÃO. Não se observou indício de corte raso na área das Fazendas Espanhola I e Espanhola II no dia da diligência para elaboração do laudo. A vegetação primária desse imóvel rural já foi removida desde a década de 1980 sendo considerada área consolidada em 2008 conforme Código Florestal.
+
+2. A perita deverá esclarecer, a partir do exame temporal de imagens de satélites, se o desmatamento que serviu de base à autuação ocorreu antes de 22 de julho de 2008 ou em período posterior, com a especificação da(s) data(s) e qualificação da vegetação suprimida (se vegetação nativa ou outra formação florestal);
+
+Resposta – Através das análises das imagens aéreas seguintes, da área da Lide, observou-se que o desmatamento que serviu de base à autuação ocorreu antes de 22 de julho de 2008.
+
+Destaca-se que o IBAMA não logrou êxito em afastar as conclusões periciais, já que se limita basicamente a questionar a metodologia utilizada, e a profissional reiterou a confiabilidade e o reconhecimento científico dos meios por ela utilizados. Ademais, na linha do que reiteradamente é decidido pela jurisprudência do Tribunal Regional Federal da 1ª Região, “a
+
+perícia judicial tem presunção de veracidade e legitimidade. A partir do momento em que o perito é nomeado pelo juiz para participar do processo judicial, passa a ser considerado um serventuário especial no auxílio à justiça, devendo atuar com presteza e imparcialidade, pois responde na esfera civil, penal e administrativa por eventual dano que venha a causar aos interessados. O perito não tem interesse que uma ou outra parte se consagre vencedora na demanda, sua função é fornecer os elementos informativos de ordem técnica conforme determinado pelo juízo, e sua atuação está jungida à forma estabelecida em lei” (AC 0003448- 77.2005.4.01.3803 / MG, Rel. DESEMBARGADOR FEDERAL JIRAIR ARAM MEGUERIAN, SEXTA TURMA, e-DJF1 de 25/08/2017).
+
+A partir dessas conclusões, hão de ser acolhidas as alegações do autor.
+
+O Decreto 6.514/2008, que trata das infrações e sanções administrativas ambientais, prevê o seguinte:
+
+Art. 21. Prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado.
+
+§ 1o Considera-se iniciada a ação de apuração de infração ambiental pela administração com a lavratura do auto de infração.
+
+§ 2o Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação.
+
+Embora a perita não tenha precisado exatamente a data em que ocorreu o desmatamento objeto do auto de infração, apenas de que foi anterior a 22/07/2008, fato é que tal informação já é suficiente para se vislumbrar a prescrição da infração, já que transcorrido prazo superior a 5 anos entre a data do fato e a lavratura do auto.
+
+Assim, a pretensão do autor para declaração de nulidade do Auto de Infração nº 9090269-E e do consequente Termo de Embargo nº 623352-E deve ser acolhida.
+
+3. DISPOSITIVO
+
+Ante o exposto, com fulcro no art. 487, I, do CPC, JULGO PROCEDENTES OS PEDIDOS para anular o Auto de Infração nº 9090269-E e o Termo de Embargo nº 623352-E.
+
+Condeno o IBAMA ao reembolso dos custos da perícia, e aos honorários advocatícios nos patamares mínimos previstos no §3º, art. 85, do CPC, consoante previsão do §5º do mencionado dispositivo.
+
+Sentença não sujeita ao reexame necessário.
+
+Transitado em julgado, certifique-se. Nada sendo requerido, ao arquivo.
+
+Em caso de recurso voluntário, compra-se conforme rotina praticada nesta Vara Federal.
+
+Intimem-se.
+
+GUILHERME NASCIMENTO PERETTO
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: GUILHERME NASCIMENTO PERETTO - 03/04/2025

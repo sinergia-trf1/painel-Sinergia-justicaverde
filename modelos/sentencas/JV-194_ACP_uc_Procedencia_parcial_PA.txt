@@ -1,0 +1,182 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-194
+Ação civil pública · Unidades de conservação · Procedência parcial
+Processo: 1001470-28.2022.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência parcial
+Temas: Unidades de conservação; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira
+Pontos enfrentados: Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Dano moral coletivo; Tutela de urgência na sentença; Responsabilidade objetiva e risco integral; Obrigação propter rem; Inversão do ônus da prova
+Municípios citados: Novo Progresso
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA SENTENÇA TIPO "A"
+
+PROCESSO: 1001470-28.2022.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:DONATO FERNANDES DE SOUZA
+
+REPRESENTANTES POLO PASSIVO: GABRIELA PAVANELLI DE CARVALHO - G052894 SENTENÇA
+
+O Ministério Público Federal ajuizou Ação Civil Pública com pedido de tutela provisória de urgência cautelar e de evidência em face de Donato Fernandes de Souza. A demanda tem por objeto a responsabilização civil por danos ambientais decorrentes da supressão de vegetação nativa na Floresta Nacional do Jamanxim, localizada no município de Novo Progresso/ PA, inserida no bioma amazônico, área pública federal sob regime de proteção por tratar-se de Unidade de Conservação de Uso Sustentável.
+
+Segundo narra a inicial, o réu promoveu, sem autorização do órgão ambiental competente, o desmatamento de 147,66 hectares de floresta nativa, em duas ocasiões distintas: 25,5 ha em 18 de agosto de 2020 e 122,16 ha em 19 de junho de 2021. As condutas foram objeto de autuações pelos órgãos de fiscalização ambiental (ICMBio e IBAMA), com a lavratura dos autos de infração YAC2N57R e JLM7V9FX. Os desmatamentos teriam sido praticados no interior da Flona Jamanxim, sendo o réu identificado como proprietário da área, conforme Cadastro Ambiental Rural (CAR) vinculado à Fazenda Nossa Senhora Aparecida, em nome de Donato Fernandes de Souza.
+
+Em sede de tutela provisória de urgência, o MPF requereu: (I) impor a obrigação de fazer consistente na recuperação das áreas degradadas mencionadas no auto de infração, mediante prévia apresentação ao IBAMA ou outro órgão ambiental, de um plano de recuperação da área degradada — PRAD constando as medidas a serem realizadas, sob pena de multa diária de R$ 50.000,00 (cinquenta mil reais); (II) impor a obrigação de não fazer, consistente em abster-se de realizar desmatamento, sob pena de multa diária no valor de R$ 50.000,00 (cinquenta mil reais); (III) perda ou suspensão da participação em linhas de financiamento oferecidas aos estabelecimentos oficiais de crédito e a perda ou restrição de acesso
+
+a incentivos e benefícios fiscais oferecidos pelo Poder Público; (IV) suspensão do cadastro ambiental rural - CAR obtido pelo Requerido. . No mérito, pleiteou a confirmação das medidas liminares, a condenação ao pagamento de R$ 1.586.163,72 a título de indenização por dano material, com base em metodologia de cálculo do IBAMA (R$ 10.742,00/ha), além da condenação por dano moral coletivo no valor de R$ 1.490.000,00, totalizando R$ 3.076.163,72. Requereu ainda a reversão das indenizações ao Fundo de Defesa de Direitos Difusos. A decisão liminar proferida (ID 1322623253) deferiu parcialmente o pedido, determinando: (a) a obrigação de não fazer, para que o réu se abstenha de promover novos desmatamentos, sob pena de multa diária de R$ 10.000,00; e (b) a suspensão do CAR relativo à área em questão, com a devida comunicação à SEMAS/ PA. Foram indeferidos, nesse momento, os pedidos de obrigação de fazer (recuperação da área), suspensão de acesso a financiamentos e a inversão do ônus da prova.
+
+Em resposta ao ofício encaminhado pelo juízo, a Secretaria de Estado de Meio Ambiente e Sustentabilidade do Pará — SEMAS confirmou o cumprimento da decisão, informando que o CAR do imóvel foi efetivamente suspenso em razão da sobreposição com Unidade de Conservação Federal e domínio público. A citação do réu foi realizada em 17 de abril de 2023, conforme certificado nos autos (ID 1599940391), tendo sido efetuada por meio de contato direto com o oficial de justiça, inclusive com comprovação documental das comunicações realizadas por aplicativo de mensagens.
+
+O réu, por intermédio de advogado constituído, apresentou contestação (ID 1632668395), alegando, em preliminar, a necessidade de concessão da gratuidade de justiça, diante de sua hipossuficiência econômica. No mérito, argumentou que os autos de infração que embasam a inicial não são suficientes para comprovar a materialidade e autoria dos danos ambientais, sustentando que tais documentos têm natureza administrativa e não possuem presunção absoluta de veracidade. Afirmou, ainda, a inexistência de interesse processual do MPF e a impossibilidade de cumulação das obrigações de fazer e indenizar, sob pena de violação ao princípio do non bis in idem. Contestou também a metodologia de cálculo do dano material, apontando duplicidade na reparação (recuperação ambiental e indenização financeira), além de impugnar o pedido de indenização por dano moral coletivo. Por fim, protestou pela produção de provas e pela improcedência integral da ação.
+
+O MPF apresentou réplica (ID 2129407410), rebatendo os argumentos da defesa. Reafirmou a suficiência da prova documental constante dos autos para comprovar o dano ambiental e a responsabilidade objetiva do réu, com base nas informações constantes dos autos de infração, relatórios de fiscalização e inquérito policial. Sustentou que a cumulação dos pedidos de obrigação de fazer e indenizar é plenamente admitida pela jurisprudência, sobretudo em se tratando de danos ambientais de grande monta. Rejeitou a alegação de ausência de interesse processual e manifestou desnecessidade de produção de outras provas, por considerar suficientemente instruída a causa com os documentos já colacionados aos autos.
+
+Foi então proferido ato ordinatório (ID 2139179281), concedendo prazo para o réu especificar as provas que pretende produzir, com intimação regular (ID 2139185400).
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+FUNDAMENTAÇÃO
+
+PRELIMINARES
+
+1.1. GRATUIDADE DE JUSTIÇA
+
+O pedido de concessão dos benefícios da justiça gratuita deve ser indeferido. Conforme o art. 99, S20, do Código de Processo Civil, a simples afirmação de hipossuficiência não vincula o juízo quando existirem elementos nos autos que infirmem essa condição. No caso, o réu não apresentou declaração formal de hipossuficiência, tampouco documentos que demonstrem sua real condição econômica. Além disso, as circunstâncias do caso, notadamente a ampla extensão da área desmatada (147,66 ha) e a utilização de terceiro contratado para realizar a atividade ilícita, revelam a existência de estrutura logística e domínio sobre o imóvel rural, o que constitui indício suficiente de capacidade econômica para suportar as despesas processuais.
+
+1.2. INÉPCIA DA INICIAL E AUSÊNCIA DE INTERESSE PROCESSUAL
+
+Não merece acolhimento a preliminar de inépcia da petição inicial. O Ministério Público Federal descreveu com clareza os fatos, fundamentos jurídicos do pedido e as provas que embasam suas pretensões, atendendo aos requisitos do art. 319 do CPC. O processo está instruído com elementos documentais robustos: autos de infração, laudos periciais, relatórios de fiscalização, Cadastro Ambiental Rural e depoimentos colhidos no inquérito policial. Não há nulidade formal a ser sanada.
+
+Tampouco prospera a alegação de ausência de interesse processual. A legitimidade ativa do Ministério Público para a tutela do meio ambiente encontra respaldo no art. 129, III, da Constituição Federal e no art. 50, I, da Lei no 7-347/85. O dano ambiental, por sua natureza difusa, justifica a atuação do MPF, principalmente em se tratando de área de Unidade de Conservação federal (Flona Jamanxim), de domínio público.
+
+Assim, rejeitam-se todas as preliminares suscitadas na contestação.
+
+MÉRITO
+
+2.1 RESPONSABILIDADE CIVIL AMBIENTAL
+
+OBJETIVO E PROPTER REM
+
+FUNDAMENTO
+
+A responsabilidade civil ambiental, nos termos do art. 225, S30, da Constituição Federal e do art. 14, SIO, da Lei no 6.938/81, é objetiva e se funda no risco integral. Dispensa-se a comprovação de dolo ou culpa, sendo suficiente a demonstração do nexo entre a conduta (comissiva ou omissiva) e o dano ambiental.
+
+A natureza propter rem da obrigação decorre do vínculo do réu com o bem ambiental degradado, o que se materializa por meio de cadastros públicos (CAR e embargos do IBAMA) que associam o nome do réu à área desmatada. Essa vinculação gera presunção relativa de responsabilidade, a qual não foi elidida pela prova produzida.
+
+A controvérsia dos autos gira em torno da supressão de vegetação nativa em área de Unidade de Conservação Federal, sem autorização do órgão ambiental competente. Conforme consta dos autos, o réu foi autuado em duas ocasiões distintas:
+
+Em 18/08/2020, por intermédio do Auto de Infração YAC2N57R, lavrado pelo ICMBio, pela destruição de 25,5 hectares de floresta na Flona Jamanxim.
+
+Em 19/06/2021, com base no Auto de Infração JLM7V9FX, lavrado pelo IBAMA, pela destruição de 122,16 hectares adicionais.
+
+Esses fatos totalizam a supressão de 147,66 hectares de floresta nativa, conforme descrito nos relatórios de fiscalização, laudo pericial da Polícia Federal e inquérito policial ( ID 1275839778). O local desmatado está inserido em área pública federal, na Gleba Imbaúba, conforme identificado pelo CAR no PA- 1505031-D0201B4F412945A78412AF7A785C9DF9, vinculado à Fazenda Nossa Senhora da Aparecida, de titularidade do réu.
+
+Além disso, o próprio réu confessou, em sede policial (ID 1275839782), ter contratado terceiro para realizar o desmatamento, e reconheceu que a área estava inserida na Floresta Nacional do Jamanxim, o que evidencia ciência e voluntariedade da conduta.
+
+Configurado o dano ambiental, passa-se à análise da responsabilidade.
+
+A responsabilidade civil por dano ambiental é objetiva, nos termos do art. 14, SI 0, da Lei no 6.938/81, e independe de culpa ou dolo, bastando a demonstração do nexo causal entre a conduta e o resultado lesivo. No caso, há provas suficientes para reconhecer que a supressão da vegetação nativa decorreu de conduta diretamente imputável ao réu, proprietário do imóvel e contratante da intervenção ilícita, o que configura o nexo de causalidade direto e imediato. A parte ré não produziu provas suficientes para afastar a presunção de responsabilidade que pesa contra si. Ao contrário, reconheceu que exerce posse na área a partir de 2019,
+
+Diante do conjunto probatório, o vínculo do réu com a área e a materialidade do dano são incontroversos. Ainda que o réu alegue não ter praticado pessoalmente o desmatamento, sua responsabilidade decorre da posição jurídica de possuidor e gestor da propriedade rural, segundo o princípio da responsabilidade ambiental propter rem.
+
+Portanto, configuram-se a materialidade do dano e a responsabilidade objetiva do réu.
+
+2.2. DA OBRIGAÇÃO DE NÃO FAZER
+
+Diante do reconhecimento da prática de desmatamento ilegal e do risco de reiteração da conduta, impõe-se a confirmação da obrigação de não fazer, consubstanciada no dever de abster-se de novas intervenções ambientais na área da Flona Jamanxim. Essa medida encontra respaldo no princípio da prevenção e no poder geral de cautela conferido ao magistrado (art. 497 do CPC), visando garantir a efetividade da tutela jurisdicional e a integridade do meio ambiente. 2.3. DO PEDIDO DE TUTELA ESPECÍFICA: PRAD
+
+O art. 225, SIO, inciso VII, da Constituição Federal impõe ao poder público e à coletividade o dever de recuperar áreas degradadas. A legislação infraconstitucional reforça esse dever no art. 40 da Lei no 6.938/81. O pedido de condenação do réu à recuperação da área desmatada (147,66 ha) mediante apresentação e execução de Plano de Recuperação de Área Degradada (PRAD) é plenamente cabível. A reparação in natura é, no Direito Ambiental, a forma prioritária de recomposição do equilíbrio ecológico. A apresentação e execução do PRAD, no prazo de 90 dias, com assinatura de profissional legalmente habilitado, com ART, e submissão à aprovação do ICMBIO, é medida razoável e proporcional à gravidade do dano. Tal obrigação decorre do próprio art. 14, SIO da Lei no 6.938/81 e dos princípios da reparação integral e da restauração ecológica, que regem a política nacional do meio ambiente.
+
+Desta forma, deve o réu, no prazo razoável de 90 (noventa) dias, a obrigação de fazer consistente na recuperação das áreas degradadas mencionadas nos autos de infração, sob pena de multa diária de R$ 50.000,00 (cinquenta mil reais) em caso de descumprimento. A recuperação da área degradada dependerá de prévia apresentação ao ICMBio de um Plano de Recuperação da Área Degradada — PRAD, no qual estejam expressas as medidas que serão realizadas, devidamente acompanhadas de um cronograma de execução e informações detalhadas acerca dos procedimentos metodológicos e técnicas que serão utilizados, conforme for exigido pela autarquia ambiental. Ademais, o PRAD deverá conter, ainda, propostas para o monitoramento e manutenção das medidas corretivas implementadas
+
+2.4. DANO MATERIAL AMBIENTAL
+
+O pedido de indenização por dano material, no valor de R$ 1.586.163,72, deve ser analisado de forma subsidiária à obrigação de fazer, conforme entendimento consolidado do Superior Tribunal de Justiça (RESP 1180078/MG).
+
+No caso, reconhece-se o direito à indenização somente na hipótese de descumprimento da obrigação de recuperar, hipótese em que deverá ser convertida a obrigação in natura em perdas e danos, com base no custo de R$ 10.742,00/ha. Considerando a área degradada de 147,66 hectares, o valor total da indenização por dano material é de R$ 1.586.163,72.
+
+2.5 DA IMPOSSIBILIDADE DE CONDENAÇÃO POR DANOS
+
+AMBIENTAIS INTERMEDIÁRIOS E RESIDUAIS NO CASO CONCRETO
+
+Embora o Ministério Público Federal tenha requerido a condenação ao pagamento de indenização adicional por danos ambientais intermediários e residuais, tal pretensão não encontra amparo suficiente no conjunto fático-probatório dos autos, razão pela qual será afastada. Com efeito, a jurisprudência do STJ admite, em tese, a cumulação entre a obrigação de fazer (reparação ambiental in natura) e indenização pecuniária complementar, especialmente nos casos de perda definitiva de serviços ecossistêmicos ou de recomposição técnica limitada.
+
+Contudo, tais hipóteses exigem demonstração concreta da impossibilidade ou da insuficiência da recuperação integral da área, o que não se verifica no caso presente. Não houve, nos autos, laudo técnico conclusivo que atestasse a existência de dano ambiental residual irreversível ou de perda permanente da funcionalidade ecológica da área afetada. Tampouco foi demonstrado que a execução adequada do PRAD seja incapaz de restituir o equilíbrio ambiental da região impactada.
+
+Dessa forma, não se configura o pressuposto fático-jurídico necessário para a imposição de indenização autônoma por danos ambientais complementares, de modo que o pedido deve ser rejeitado parcialmente nesse ponto, com base na ausência de comprovação robusta de dano residual.
+
+2.5. DO DANO MORAL COLETIVO
+
+A fixação de indenização por dano moral coletivo decorre da violação a valores fundamentais protegidos pela Constituição, especialmente no que se refere ao meio ambiente ecologicamente equilibrado (art. 225, CF). A conduta do réu comprometeu área relevante da Floresta Nacional do Jamanxim, gerando reflexos negativos sobre a coletividade e a biodiversidade local, além de afrontar normas constitucionais e legais de proteção ambiental.
+
+Entretanto, o valor pleiteado pelo MPF (R$ 1.490.000,00) revela-se desproporcional à gravidade dos fatos e à extensão da responsabilização, devendo ser moderado de forma a preservar o caráter pedagógico, sancionatório e reparatório da medida, sem configurar enriquecimento sem causa.
+
+Assim, fixa-se o valor do dano moral coletivo em 5% sobre o valor da indenização por dano material (R$ 1.586.163,72), resultando em R$ 79-308,18, a serem revertidos ao Fundo de Defesa de Direitos Difusos, nos termos do art. 13 da Lei no 7-347/85
+
+2.6. DA INVERSÃO DO ÔNUS DA PROVA
+
+A inversão do ônus da prova foi indeferida na decisão interlocutória de ID 1322623253, sob o fundamento de ausência de hipossuficiência técnica da parte autora (MPF). Nada nos autos justifica a revisão desse entendimento. Assim, mantém-se a distribuição ordinária do ônus da prova, nos termos do art. 373, I, do CPC.
+
+DISPOSITIVO
+
+Ante o exposto, julgo parcialmente procedente o pedido, com fundamento no art. 487, I, do Código de Processo Civil, para condenar o réu DONATO FERNANDES DE SOUZA às seguintes obrigações: :
+
+1. Obrigação de Fazer (Reparação Ambiental) e Não Fazer
+
+a)Apresentar, no prazo de 90 (noventa) dias, a obrigação de fazer consistente na recuperação das áreas degradadas mencionadas nos autos de infração, sob pena de multa diária de R$ 50.000,00 (cinquenta mil reais) em caso de descumprimento. A recuperação da área degradada dependerá de prévia apresentação ao ICMBio de um Plano de Recuperação da Área Degradada — PRAD, no qual estejam expressas as medidas que serão realizadas, devidamente acompanhadas de um cronograma de execução e informações detalhadas acerca dos procedimentos metodológicos e técnicas que serão utilizados, conforme for exigido pela autarquia ambiental. Ademais, o PRAD deverá conter, ainda, propostas para o monitoramento e manutenção das medidas corretivas implementadas.
+
+b)Obrigação de não fazer: abster-se de realizar qualquer nova intervenção ambiental ou desmatamento na área objeto da presente ação, localizada na Gleba Imbaúba, Flona Jamanxim, vinculada ao CAR no PA-1505031- D0201B4F412945A78412AF7A785C9DF9.
+
+— Multa diária por descumprimento: R$ 10.000,00 (dez mil reais). c) Mantenho a suspensão do Cadastro Ambiental Rural (CAR) do imóvel em questão, conforme já determinado em sede de tutela de urgência, permanecendo válida até nova deliberação administrativa do órgão ambiental competente.
+
+d) Indefiro o pedido de imposição de sanções acessórias (suspensão de acesso a linhas de financiamento e benefícios fiscais), por ausência de previsão legal para aplicação judicial autônoma sem respaldo normativo específico ou trânsito em julgado de sanção administrativa correlata.
+
+2. Indenização por Dano Material e Moral
+
+a) Condeno o réu, subsidiariamente, caso não seja cumprida a obrigação de fazer, ao pagamento de 1.586.163,72 (um milhão, quinhentos e oitenta e seis mil, cento e sessenta e três reais e setenta e dois centavos), devida somente na hipótese de não recuperação da área degradada. Juros e correção monetária conforme Manual de Cálculos da Justiça Federal.
+
+b) Condenação ao pagamento de indenização por dano moral coletivo, no valor de R$ 79-308,18 (setenta e nove mil, trezentos e oito reais e dezoito centavos), equivalente a 5% do valor fixado a título de dano material. Juros e correção monetária conforme Manual de Cálculos da Justiça Federal.
+
+c) Rejeitar o pedido de indenização por danos ambientais intermediários e residuais, por ausência de prova técnica conclusiva quanto à irreversibilidade ou à insuficiência da recomposição in natura.
+
+3. Destino dos Recursos
+
+Determino que os valores pagos a título de indenização deverão ser revertidos ao IBAMA e ao ICMBio, em conformidade com o art. 13 da Lei no 7-347/85, preferencialmente aplicados em projetos de recomposição ambiental. Sem condenação em custas e honorários (art. 18 da Lei n. 7-347/1985, aplicável por simetria - Aglnt no RESP 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, 30, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1a Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado:
+
+Inclua-se os nome da ré no Cadastro de Devedores Ambientais (CDA); Proceda-se à comunicação ao IBAMA e ao MPF para fins de execução ambiental;
+
+Certifiquem-se os prazos para elaboração do plano de recuperação ambiental (PRAD) e adotem-se as medidas executivas cabíveis.
+
+Marcelo Fidalgo Neves
+
+Juiz Federal Substituto
+
+ITAITUBA, 7 de abril de 2025.
+
+ID do documento:
+
+IMPRIMIR
+
+2504071714112620000C
+
+GERAR PDF

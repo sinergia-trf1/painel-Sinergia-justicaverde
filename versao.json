@@ -1,9 +1,19 @@
 {
- "versao": "0.12",
- "data": "30/11/2026",
+ "versao": "0.13",
+ "data": "02/12/2026",
  "pacote": "baixar/pacote-justica-verde-ia.zip",
  "atualizacao": "baixar/atualizacao-pacote-justica-verde.zip",
  "novidades": [
+  {
+   "v": "0.13",
+   "data": "02/12/2026",
+   "itens": [
+    "Sentenças do projeto: 627 peças do Justiça Verde e do Curso de Formação em Sentenças Ambientais (456 sentenças, 131 decisões e 40 despachos), em texto integral, como publicadas no PJe.",
+    "Página Modelos com catálogo das sentenças, filtros por tipo, classe, tema, resultado, estado e subseção, busca por palavra e índice completo para baixar.",
+    "Buscador com a fonte Sentenças do projeto: a busca corre no texto integral e mostra o trecho em que as palavras aparecem; a opção Todas as fontes reúne STJ, TRF1 e sentenças.",
+    "Pacote: as sentenças entram em sistema/sentencas_de_referencia, agrupadas por classe e tema, com índice; a cabine mostra cada sentença separadamente na aba Modelos."
+   ]
+  },
   {
    "v": "0.12",
    "data": "30/11/2026",

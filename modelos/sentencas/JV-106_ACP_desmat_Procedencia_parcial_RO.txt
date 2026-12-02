@@ -1,0 +1,152 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-106
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000234-52.2019.4.01.4100
+Juízo: não identificado (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: não identificada
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Dano moral coletivo; Recuperação da área e PRAD; Obrigação propter rem; Nexo causal; Responsabilidade objetiva e risco integral; Projeto Amazônia Protege; Cadastro Ambiental Rural (CAR)
+Municípios citados: Porto Velho
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5a Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000234-52.2019.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:BLEIDE MERENCIANO DA SILVA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL e pelo IBAMA, em face de BLEIDE MERENCIANO DA SILVA, com pedido de responsabilização por desmatamento ilegal de 118,54 hectares de floresta amazônica, ocorrido no imóvel denominado "Sítio Renascer (Lote 02/A Gleba Capitão Sílvio)", localizado no município de Porto Velho/RO.
+
+Foi juntado documento comprobatório técnico (ID 30483950), no qual se confirma o desmatamento de 118,54 hectares com base em imagens georreferenciadas do sistema PRODES/INPE.
+
+Com base nesses fatos, requereu: (a) a condenação do requerido à obrigação de fazer, consistente na recuperação da área degradada por meio de regeneração natural assistida ou revegetação; (b) a abstenção de novas supressões de vegetação nativa; (c) a condenação ao pagamento de indenização por danos materiais no valor de R$ 1.896.661 ,00; (d) a condenação ao pagamento de indenização por danos morais coletivos, a serem revertidos ao Fundo de Defesa dos Direitos Difusos.
+
+O réu, Bleide Merenciano da Silva apresentou contestação (ID 1591567847) argumentando: (a) ausência de demonstração do nexo de causalidade entre sua conduta e o dano ambiental; (b) inidoneidade das imagens de satélite como meio de prova autônomo; (c) aplicação da teoria da distribuição dinâmica do ônus da prova; (d) impossibilidade jurídica de cumulação de indenização com obrigação de fazer no mesmo polo passivo.
+
+Foi proferida decisão (ID 2000242678): (a) deferindo o pedido de produção de prova pericial requerida pelo réu; (b) oportunizando a inclusão de quesitos e a juntada de carta imagem; (c) deferindo também a produção de prova oral, com posterior designação de audiência.
+
+Posteriormente, foi homologada a desistência da produção da prova pericial pelo réu (ID 2142136163). A audiência foi mantida, com designação para realização híbrida.
+
+Realizada audiência (ID 2158328520) em 13/11/2024, constatou-se a ausência do réu e de suas testemunhas. A Defensoria Pública da União requereu prazo para apresentação de declarações escritas, deferido pelo Juízo, sendo as partes intimadas a apresentar razões finais.
+
+O Ministério Público Federal apresentou alegações finais (ID 2161599024) reiterando a procedência da ação e os fundamentos técnicos e jurídicos do Projeto Amazônia Protege.
+
+A Defensoria Pública da União apresentou memoriais em nome do réu (ID 2164966284), sustentando: (a) ausência de provas quanto à autoria do desmatamento; (b) falhas técnicas nas imagens utilizadas como prova; (c) presunção de inocência e ônus da prova a cargo do autor; (d) que o réu reside no Estado do Acre desde 2010, afastando qualquer vínculo com a área degradada.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+ll- FUNDAMENTAÇÃO
+
+Encerrada a fase instrutória, passo a proferir sentença, nos termos dos arts. 203, SIO 366 e 487, todos do Código de Processo Civil.
+
+Deixo para apreciar a legitimidade passiva juntamente com o mérito, vez que com esse se confunde.
+
+Não há questões processuais pendentes. Além disso, estão presentes os pressupostos processuais e as condições da ação, de modo que passo ao julgamento do mérito.
+
+a) Responsabilidade Objetiva pelo Dano Ambiental O art. 225, S 30, da Constituição Federal, em conjunto com o art. 14, S 10, da Lei n.0 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+É inaplicável, ainda, o princípio da insignificância, porquanto não se questiona a ocorrência de impacto ambiental do desmatamento ilegal ocorrido no bioma amazônico.
+
+A presente demanda visa à reparação civil de danos ambientais decorrentes do desmatamento de 118,54 hectares de floresta amazônica, ocorrido no imóvel denominado "Sítio Renascer (Lote 02/A Gleba Capitão Sílvio)", localizado no município de Porto Velho/RO.
+
+b) Natureza propter rem e solidária das Obrigações Ambientais A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, mesmo que o réu alegue não ser o causador direto dos danos, a responsabilidade por sua reparação deve ser mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade. Os dados do Sistema Nacional de Certificação de Imóveis (SNCI) indicam que BLEIDE MERENCIANO DA SILVA é o proprietário da área degradada. Por sua vez, o dano ambiental ficou comprovado nos autos, conforme se verifica nos dados constantes no PRODES 714625, documento ID 30483950, páginas 03/04, assim como o Parecer n. 885/2017 — SEAP.
+
+É de se observar que os documentos produzidos pela administração possuem atributos de veracidade e legitimidade, corolários da presunção juris tantum, de modo que se pressupõe terem sidos produzidos conforme o direito, de modo que todos os seus elementos e requisitos (forma, objeto, motivo, finalidade e sujeitos) foram devidamente cumpridos, de acordo com as regras legais aplicáveis ao caso.
+
+Por sua vez, o requerido não se desincumbiu em infirmar as provas, circunstância que demonstra a higidez dos atos administrativos, diante da legitimidade e presunção de veracidade que lhe são inerentes, os quais somente podem ser afastados mediante prova robusta a cargo do administrado.
+
+Constatado o dano ambiental, impõe-se ao demandado o dever de repará-lo, nos termos do art. 14, SIO da Lei no 6.938/81.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente. A orientação do STJ é firme no sentido de que o proprietário do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador e tampouco possuidor do bem, este último também responsável solidariamente. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita. c) Da Prova
+
+Os danos narrados na inicial estão cabalmente comprovados (Id. 30483950). A utilização de imagens de satélite do PRODES, aliada à sobreposição com os dados do Sistema Nacional de Certificação de Imóveis (SNCl)e aos documentos técnicos produzidos pelo IBAMA e pelo Ministério Público Federal, constitui prova robusta e suficiente para demonstrar o desmatamento da área de 118,54 hectares atribuída ao requerido.
+
+O TRF da 1 a Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar. Além disso, a AC 1000400-93.2019.4.01.3903 (TRFI) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+A utilização de provas de georreferenciamento no presente feito é plenamente justificável, conforme demonstrado pelo Ministério Público Federal, que embasou sua atuação nos dados técnicos do Projeto Amazônia Protege. As imagens de satélite do PRODES/INPE, sobrepostas ao Cadastro Ambiental Rural (CAR), permitiram a identificação precisa da área desmatada e sua vinculação ao requerido. Além disso, o MPF destacou que essa metodologia é reconhecida por sua alta precisão e segurança técnica, sendo inclusive respaldada pela Resolução CNJ no 433/2021, que admite o sensoriamento remoto como meio legítimo de prova em ações ambientais.
+
+A tese de ausência de nexo causal sustentada pelo réu não merece prosperar. Conforme demonstrado nos autos, o desmatamento de 111 ,23 hectares, sendo 75 hectares sobrepostos ao CAR de titularidade do requerido, foi identificado por meio de tecnologia de georreferenciamento do Projeto Amazônia Protege, com base em imagens do PRODES/INPE.
+
+Como já demonstrado, a jurisprudência consolidada do Superior Tribunal de Justiça reconhece que, em matéria ambiental, a responsabilidade é objetiva e propter rem, de modo que a vinculação entre o dano e o imóvel é suficiente para ensejar a responsabilização, independentemente da comprovação da autoria direta da conduta lesiva. Assim, estando o réu vinculado à área degradada, presume-se o nexo de causalidade necessário para sua responsabilização, competindo-lhe demonstrar a regularidade ambiental ou a ausência de vínculo fático com o dano, ônus do qual não se desincumbiu.
+
+Diante da comprovação da degradação ambiental, resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+d) Reparação e Indenização por Danos Materiais e Morais Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado da Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (Aglnt no
+
+AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRFI - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais 11. Remessa necessária parcialmente provida (REO 0000875-85.2018.4.01.3908, apontados na peça inicial.
+
+DESEMBARGADORA FEDERAL ROSANA NOVA ALVES WEIBEL KAUFMANN, TRFI - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+No caso, baseado na NOT. TEC. 02001.000483/2016-33 DBFLO/IBAMA, além do pleito de reparação, 0 MPF requereu indenização por dano material no valor de R$ 1.896.661,00. Não se trata de dano interino, e sim dano para recuperação da área, o qual somente deve ser adimplido pela parte ré em caso de impossibilidade de recuperação in natura. Desse modo, sob pena de bis in idem, deve ser afastada a condenação por dano material, sem prejuízo de, em caso de descumprimento, eventual conversão da obrigação de reparar em perdas e danos, inclusive na fase de cumprimento de sentença.
+
+Por fim, quanto ao dano moral coletivo, tem-se, na lição de Carlos Alberto Bittar, que este consiste "na injusta lesão da esfera moral de uma dada comunidade, ou seja, na violação antijurídica de um determinado círculo de valores coletivos. Quando se fala em dano moral coletivo, está-se fazendo menção ao fato de que o patrimônio valorativo de uma certa comunidade (maior ou menor), idealmente considerado, foi agredido de maneira absolutamente injustificável do ponto de vista jurídico." (Revista Consultor Jurídico — http: conjur.estadão.com.br, 25.02.2004, in Coletividade também pode ser vítima de dano moral).
+
+É certo que a Lei n. 7.347/85, previu em seu art. 10, IV, a possibilidade de indenização por dano moral coletivo e difuso. No entanto, para que o mesmo seja configurado faz-se necessária a demonstração objetiva de que o fato praticado pelo réu tenha gerado um sentimento de dor, constrangimento, desgosto, infelicidade ou angústia na comunidade respectiva.
+
+Nesse ponto, destaco a orientação do Superior Tribunal de Justiça sobre o tema:
+
+RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. PLANO DE SAÚDE. CIRURGIA DE CATARATA. FALTA DE COBERTURA
+
+DE LENTES INTRAOCULARES. CONTRATOS ANTIGOS E NÃO ADAPTADOS. ABUSIVIDADE. DANO MORAL
+
+COLETIVO. NÃO OCORRÊNCIA. CONDUTA RAZOÁVEL. ENTENDIMENTO JURÍDICO DA ÉPOCA DA CONTRATAÇÃO.
+
+TECNOLOGIA MÉDICA E TÉCNICAS DE INTERPRETAÇÃO DE NORMAS. EVOLUÇÃO. OMISSÃO DA ANS. NÃO
+
+CONFIGURAÇÃO. PRETENSÃO DE REEMBOLSO DOS USUÁRIOS. PRESCRIÇÃO. DEMANDA COLETIVA. PRAZO
+
+QUINQUENAL. RESSARCIMENTO AO SUS. AFASTAMENTO. OBSERVÂNCIA DE DIRETRIZES GOVERNAMENTAIS.
+
+2. O dano moral coletivo, compreendido como o resultado de uma lesão à esfera extrapatrimonial de determinada comunidade, se dá quando a conduta agride, de modo totalmente injusto e intolerável, o ordenamento jurídico e os valores éticos fundamentais da sociedade em si considerada, a provocar repulsa e indignação na consciência coletiva (arts. 10 da Lei no 7.347/1985, 60, VI, do CDC e 944 do CC, bem como Enunciado no 456 da V Jornada de Direito Civil).
+
+3. Não basta a mera infringência à lei ou ao contrato para a caracterização do dano moral coletivo. É essencial que o ato antijurídico
+
+praticado atinja alto grau de reprovabilidade e transborde os lindes do individualismo, afetando, por sua gravidade e repercussão, o círculo primordial de valores sociais. Com efeito, para não haver o seu desvirtuamento, a banalização deve ser evitada. (Terceira Turma, RESP 1473846/SP, DJe 24/02/2017).
+
+Destarte, a configuração do dano moral coletivo decorre de uma agressão gravíssima contra determinada comunidade, o que não restou demonstrado no presente caso.
+
+Ill- DISPOSITIVO
+
+Ante 0 exposto, JULGO PARCIALMENTE PROCEDENTES OS PEDIDOS feitos na presente ação civil pública, para, na forma do inciso I do art. 487 do CPC, condenar o réu BLEIDE MERENCIANO DA SILVA a obrigação de fazer, consistente na recomposição da área desmatada de 118,5 hectares indicada no Laudo referente ao PRODES-714625, mediante apresentação, em até 90 dias, de Projeto de Recuperação de Área Degradada (PRAD) perante o IBAMA, sob pena de multa diária de R$ 1.000,00 (um mil reais).
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - Aglnt no RESP 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, S 30, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1 a Região, independentemente de novo despacho. Sentença registrada por ocasião da assinatura eletrônica.
+
+Intimem-se.
+
+Brasília/DF, datada eletronicamente.
+
+Assinado eletronicamente
+
+REGINALDO ACHRE SIQUEIRA
+
+Juiz Federal Substituto em auxílio na 5a Vara Federal da SJRO ID do documento:
+
+IMPRIMIR
+
+25040213341535500000019809748
+
+GERAR PDF

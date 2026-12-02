@@ -1,0 +1,98 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-472
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1000117-28.2018.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Decisão · Data: 10/04/2025
+Resultado: Decisão: deferimento
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Inversão do ônus da prova; Nexo causal; Imagens de satélite (PRODES/DETER)
+Municípios citados: Santa Cruz do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000117-28.2018.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:AGROCOM COMERCIO, INDUSTRIA, IMPORTACAO E EXPORTACAO AGRICOLA E PECUARIA
+
+LTDA - ME
+
+REPRESENTANTES POLO PASSIVO: KARLA BARTIRA RODRIGUES - GO50502
+
+DECISÃO
+
+O Ministério Público Federal ajuizou Ação Civil Pública por dano ambiental em face de AGROCOM Comércio, Indústria, Importação e Exportação Agrícola e Pecuária Ltda. O autor alega, em resumo, o seguinte: (a) supressão irregular de vegetação nativa em área correspondente a 62,21 hectares de floresta primária, sem autorização ambiental válida; (b) a área degradada localiza-se na Fazenda Rio Vermelho, situada no Município de Santa Cruz do Xingu/MT, Bioma Amazônia, georreferenciada pelo SNCI sob o código 9010590125057; (c) o desmatamento ilegal foi identificado por meio de imagens de satélite e confirmado por cruzamento de dados públicos (CAR, SIGEF, SNCI, Terra Legal); (d) os danos ambientais atingem patrimônio ecológico de valor inestimável, havendo risco de impunidade e incentivo à reincidência.
+
+Com base nesses fatos, requereu: (a) a inversão do ônus da prova, nos termos do art. 373, §1º, do CPC; (b) obrigação de fazer, consistente na recuperação da área degradada; (c) obrigação de não fazer, impedindo novas intervenções sem licença; (d) indenização pelos danos ambientais causados, inclusive morais coletivos.
+
+Foi apresentado laudo técnico elaborado no âmbito do Projeto Amazônia Protege, com base em metodologia do PRODES/INPE e fiscalização do IBAMA. O laudo concluiu pela ocorrência de desmatamento ilegal e identificou a ré como titular da área no momento da infração.
+
+A empresa AGROCOM apresentou contestação em 08/07/2024, sustentando: (a) preliminar de ausência de interesse de agir, sob o argumento de que o MPF não esgotou diligências no inquérito civil; (b) ilegitimidade passiva, alegando perda da posse do imóvel desde 2012 por esbulho, inclusive com propositura de ação de reintegração de posse; (c) impugnação ao valor da causa fixado pelo MPF em R$ 668.259,82, propondo alternativamente os valores de R$ 15.552,50 (calculadora “Amazônia Protege”) ou R$ 1.000,00 (valor simbólico); (d) no mérito, afirmou ausência de nexo de causalidade e inexistência de conduta comissiva ou omissiva imputável à empresa; (e) rejeitou a existência de dano moral coletivo, por entender que o impacto foi restrito e sem repercussão social relevante.
+
+O Ministério Público Federal apresentou réplica em 23/08/2024, refutando os argumentos da PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+contestação: (a) defendeu a presença de interesse processual com base na inafastabilidade da jurisdição e na função autônoma da ação civil pública; (b) sustentou que a responsabilidade ambiental é objetiva e propter rem, sendo atribuível ao proprietário ou possuidor, inclusive pretérito; (c) reafirmou a validade do valor da causa com base na Nota Técnica n.º 02001.000483/2016-33, elaborada pelo IBAMA, a qual abrange critérios ecológicos, sociais e institucionais.
+
+Em 27/03/2025, a requerida AGROCOM manifestou-se sobre a produção de provas, reiterando: (a) perda da posse do imóvel desde 2012; (b) ausência de responsabilidade pela degradação; (c) necessidade de produção de prova testemunhal para demonstrar a descontinuidade da posse; (d) realização de prova pericial para delimitar a área degradada, a natureza do dano e verificar o eventual nexo de causalidade.
+
+Ante o exposto, passo a decidir.
+
+REJEITO a preliminar suscitada pela requerida, uma vez que é desnecessário o esgotamento das diligências no âmbito do inquérito civil para a propositura da presente ACP, que já se encontra lastreada em elementos suficientes para justificar o interesse de agir processual.
+
+A redistribuição judicial do ônus da prova consiste na possibilidade de ser excepcionada a regra de distribuição prevista no art. 373 do CPC/15, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra[1]se pacificada no Superior Tribunal de Justiça, ao enfatizar que “o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva” (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: REsp 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 6º, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou mesmo a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a
+
+licitude e regularidade de suas atividades empreendedoras potencialmente poluidoras. A possível atividade exercida pelos requeridos (desmatamento) está sujeita à autorização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas da respectiva atividade, com o impacto mínimo ao meio ambiente, ou demonstrar não terem contribuído para o dano ambiental.
+
+Pelas razões acima expostas, compete à requerida demonstrar a conformidade legal de seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los total ou parcialmente de sua responsabilidade.
+
+Cumpre esclarecer que no Direito Ambiental brasileiro, a inversão do ônus da prova é de ordem substantiva e ope legis, direta ou indireta (esta última se manifesta, p. ex., na derivação inevitável do princípio da precaução), como também de cunho estritamente processual e ope judicis, como é o caso em que há verossimilhança da alegação do MPF, consubstanciada nos documentos juntados à inicial (id 15818971, 15818972 e 15818973), especialmente o laudo pericial, que demonstrou a alteração da cobertura vegetal na área pertencente à requerida.
+
+Ante o exposto, DEFIRO o pedido de inversão do ônus da prova, nos termos do art. 373, §1º, do CPC, formulado pelo Ministério Público Federal, tendo como fundamento o enunciado sumular nº 618 do STJ, segundo o qual “a inversão do ônus da prova aplica-se às ações de degradação ambiental”.
+
+No tocante à produção de prova testemunhal e pericial, verifico serem desnecessárias, vez que a matéria debatida nos autos pode ser apreciada apenas por análise documental.
+
+Esse entendimento está em consonância com o que vem decidindo o Tribunal Regional Federal da 1ª Região. No julgamento da Apelação Cível n. 1000400-93.2019.4.01.3903, a 12ª Turma, sob relatoria da Desembargadora Federal Ana Carolina Roman, consignou que: “É sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescinde de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o correspondente valor indenizável.”
+
+Dessa forma, verifica-se que o pedido de prova pericial não se mostra necessário à adequada formação do convencimento do Juízo, uma vez que os argumentos são genéricos.
+
+Ademais, a análise efetiva da área de desmatamento, podem ser obtidas de banco de imagens de satélites disponíveis gratuita e publicamente na rede mundial de computadores (http://www.dgi.inpe.br/CDSR/) para que a parte possa se desincumbir de seu ônus da prova.
+
+Ante o exposto,
+
+a) REJEITO a preliminar aventada pela parte ré, reconhecendo o interesse de agir da presente demanda;
+
+b) DEFIRO a inversão do ônus da prova em favor da parte autora;
+
+c) INDEFIRO os pedidos de produção de prova testemunhal e pericial requeridas pela parte ré (id 2178999873) e oportunizo, pelo prazo de 15 (quinze) dias, a juntada de carta imagem da área objeto deste processo, referente ao período em análise, ou outro documento apto a comprovar sua tese defensiva.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, 10 de abril de 2025.
+
+LUCIANE BENEDITA DUARTE PIVETTA
+
+Juíza Federal Substituta em auxílio à SSJ Barra do Garças/MT
+
+Assinado eletronicamente por: LUCIANE BENEDITA DUARTE PIVETTA - 10/04/2025

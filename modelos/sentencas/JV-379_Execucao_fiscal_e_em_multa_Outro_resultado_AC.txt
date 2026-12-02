@@ -1,0 +1,115 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-379
+Execução fiscal e embargos · Auto de infração, multa e embargo · Outro resultado
+Processo: 1012246-61.2023.4.01.3000
+Juízo: 1ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Outro resultado
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível
+Pontos enfrentados: Prescrição
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1012246-61.2023.4.01.3000
+
+CLASSE: EMBARGOS À EXECUÇÃO (172)
+
+POLO ATIVO: IVANIR MEDEIROS DO NASCIMENTO
+
+REPRESENTANTES POLO ATIVO: THALLIS FELIPE MENEZES DE SOUZA BRITO - AC5633 e CAROLINE SILVA LEITAO - AC4755
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de embargos à execução ajuizada pelo espólio de Danubio Ribeiro de Souza, representado por Ivanir Medeiros do Nascimento em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) visando a anulação da CDA n. 191529, decorrente do processo administrativo n. 02002.001373/2007-98.
+
+O autor, em sua petição inicial, sustenta que o referido processo administrativo foi instaurado para apurar ao auto de infração n. 16287/D, por suposto desmatamento de 17 hectares de mata primária, sem autorização do órgão competente.
+
+Alega que o processo ficou paralisado por mais de cinco anos, entre a apresentação da defesa e o julgamento na segunda instância administrativa, sem que houvesse a prática de atos instrutórios capazes de interromper o prazo prescricional. Sustenta, ainda, que: - houve violação ao princípio do contraditório e ampla defesa, tendo
+
+G
+
+G
+
+G
+
+em vista a intimação por edital; - impenhorabilidade da pequena propriedade rural e atividade de economia familiar.
+
+O réu, IBAMA, em sua contestação, sustenta a presunção de certeza e liquidez da CDA; refuta a ocorrência de prescrição, argumentando que houve atos suficientes para interromper o prazo prescricional, e argumenta inexistência de prejuízo à ampla defesa, que a intimação foi feita de maneira regular, não havendo nulidade no procedimento.
+
+Em sua impugnação à contestação, o autor reforça os argumentos da inicial.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+O autor argumenta que houve a prescrição intercorrente no curso do processo administrativo n. 02002.001373/2007-98. Tal prescrição ocorre quando o processo administrativo permanece paralisado por mais de três anos, conforme previsto no art. 1º, §1º da Lei nº 9.873/1999 e art. 21, §2º do Decreto Federal nº 6.514/2008.
+
+Conforme pacificado na jurisprudência, não é qualquer despacho que interrompe a prescrição intercorrente, mas sim os atos e decisões de apuração de infração, de instrução do processo e os atos de comunicação ao infrator. Isto é, despachos de mero encaminhamento ou de certificação do estado do processo administrativo não obstam o curso do prazo prescricional (AC 1001039- 70.2021.4.01.3603, DESEMBARGADOR FEDERAL EDUARDO FILIPE ALVES
+
+MARTINS, TRF1 - QUINTA TURMA, PJe 19/09/2024).
+
+No caso, verifico que o processo ficou paralisado por mais de três anos, sem a realização de atos instrutórios, o que resulta na consumação da prescrição intercorrente.
+
+No caso em exame, verifica-se que o autuado apresentou recurso administrativo em 18/08/2008, conforme consta às pgs. 26/28 do ID 1918694691.
+
+A partir dessa data, observa-se que a primeira movimentação efetivamente capaz de interromper o curso da prescrição ocorreu apenas com a emissão do parecer técnico registrado na pg. 38, datado de 02/05/2013.
+
+Entre esses dois marcos temporais – 18/08/2008 (protocolo do recurso) e 02/05/2013 (parecer técnico) – decorreu período de quase cinco anos sem a prática de atos que demonstrem efetivo impulso processual por parte da Administração.
+
+As movimentações intermediárias registradas no processo administrativo foram:
+
+Encaminhamento para análise da defesa em 19/08/2008 (pg. 31);
+
+Novo encaminhamento interno em 01/07/2009 (pg. 32);
+
+Outro encaminhamento em 11/11/2010 (pg. 33), e
+
+G Certidão negativa de agravamento em 04/04/2013) (pg. 36)
+
+Em todos esses períodos, de fato, não houve prática de atos de natureza instrutória por parte do IBAMA, ou seja, os despachos emitidos eram apenas de caráter protelatório, sem efeito interruptivo da prescrição. Nesse sentido:
+
+APELAÇÃO. ADMINISTRATIVO, PROCESSUAL CIVIL E AMBIENTAL. AUTO DE
+
+INFRAÇÃO. PROCESSO ADMINISTRATIVO. MULTA. PRESCRIÇÃO
+
+INTERCORRENTE. LEI Nº 9.873/1999, ART. 1º, § 1º. DECRETO Nº 6.514/2008, ART. 21, § 2º. OCORRÊNCIA. AUSÊNCIA DE CAUSA INTERRUPTIVA.
+
+APELAÇÃO PROVIDA. 1. Nos termos do art. 1º, § 1º, da Lei 9.873/99 e do art. 21, § 2º, do Decreto nº 6.514/2008, incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada. 2. A orientação jurisprudencial deste Tribunal é no sentido de que os atos de encaminhamento ou movimentação processual, caso não impulsionarem o processo efetivamente, não se prestam a interromper a prescrição. 3. No caso, a decisão da gerência executiva do IBAMA ocorreu em 05/08/2013 e a decisão do recurso foi proferida somente em 23/09/2017, momento em que o prazo trienal da prescrição já tinha sido ultrapassado. 4. Apelação provida para reconhecer a prescrição intercorrente e tornar inexigível o crédito oriundo da multa aplicada por meio do processo administrativo nº 02055.001223/2008-40 (AC 1000317-95.2019.4.01.3606, DESEMBARGADOR FEDERAL NEWTON PEREIRA RAMOS NETO, TRF1 -
+
+DÉCIMA-PRIMEIRA TURMA, PJe 17/09/2024).
+
+Tendo em vista o reconhecimento da prescrição intercorrente, torna-se inócua a análise dos demais pleitos autorais.
+
+III -DISPOSITIVO
+
+Diante do exposto, resolvo o mérito, com apoio no art. 487, I, do CPC para julgar procedente o pedido feito na inicial para declarar a nulidade do auto de infração n. 16287/D, que originou a CDA n. 191529, decorrente do processo administrativo n. 02002.001373/2007-98, em razão da prescrição da intercorrente.
+
+Condeno o réu ao pagamento das custas processuais e honorários advocatícios, fixados em 10% sobre o valor da causa, conforme o disposto no art. 85, §2º, do CPC.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

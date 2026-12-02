@@ -1,0 +1,134 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-175
+Ação civil pública · APP e reserva legal · Procedência
+Processo: 1001115-59.2019.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 09/04/2025
+Resultado: Procedência
+Temas: APP e reserva legal; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Auto de infração, multa e embargo
+Pontos enfrentados: Recuperação da área e PRAD; Tutela de urgência na sentença; Inversão do ônus da prova
+Municípios citados: Querência
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001115-59.2019.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO: Superintendencia Regional do INCRA em Mato Grosso e outros
+
+SENTENÇA
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal contra o INCRA e contra Genóbio Bester pretendendo, em resumo, a reparação do dano ambiental apurado pelo IBAMA em imóvel localizado em assentamento do INCRA. Basicamente, alegou-se a destruição de 16,11ha de floresta nativa, conforme auto de infração de 07/05/2019, o que teria ensejado uma multa de R$95.000,00 (noventa e cinco mil reais).
+
+Pretendeu-se o deferimento de tutela de urgência e, no mérito, a recomposição da área degradada e não explorável do imóvel (área de reserva legal e área de preservação permanente), bem como a regularização ambiental o imóvel, sob pena de multa diária de dez mil reais ao INCRA ou de cem reais à pessoa física.
+
+Foi indeferida a tutela de evidência e deferida a inversão do ônus da prova (Id. 77928077).
+
+O corréu Genóbio Bester foi citado e não apresentou contestação (Id.
+
+401888410, p. 32).
+
+O INCRA apresentou contestação (Id. 440897383) alegando, em resumo, ilegitimidade passiva e a necessidade de inclusão da União no polo passivo; impossibilidade de inversão do ônus da prova; impossibilidade de responsabilização pelo dano ambiental provocado por assentado ocupante de lote da reforma agrária; a necessidade de comprovação de culpa; que os danos ambientais evidenciados no auto de infração do IBAMA teriam sido praticados de forma clandestina e sorrateira, à revelia do INCRA; que, se o IBAMA não autuou o INCRA, é porque não detectou a responsabilidade da autarquia; e que deveria se levar em consideração a reserva do possível em relação à atuação do INCRA na preservação ambiental dos imóveis objeto da
+
+reforma agrária.
+
+Foi apresentada réplica (Id. 527959376), pela rejeição das preliminares e pelo julgamento antecipado da demanda.
+
+Determinada a especificação de provas, o INCRA manifestou-se pelo julgamento antecipado (Id. 625243884) e o MPF apresentou documentos novos, referentes à fiscalização do IBAMA no imóvel (Id. 943430655).
+
+O INCRA foi intimado e manifestou ciência aos documentos, pleiteando a improcedência da demanda (Id. 1553344878).
+
+É o relatório. Decido.
+
+Os pedidos da inicial comportam acolhimento.
+
+Preliminarmente, afasta-se a alegação de ilegitimidade passiva, uma vez que, à luz da Teoria da Asserção, o INCRA poderia ser responsabilizado pela reparação ambiental de imóvel integrante dentro de seu assentamento de reforma agrária.
+
+No mérito, procede-se ao julgamento antecipado, uma vez que não há necessidade de outras provas.
+
+No caso, não há dúvidas a respeito dos danos causados ao meio ambiente, no imóvel indicado na inicial.
+
+Segundo auto de infração do IBAMA, no imóvel, ficou evidenciada a destruição de 16,11ha de floresta nativa objeto de especial preservação sem licença do órgão ambiental competente (Id. 74517581, p. 06). O auto de infração do IBAMA (Id. 943430655), por sua vez, identifica adequadamente o imóvel e o dano constatado.
+
+Segundo documento apresentado pelo réu, ainda, o imóvel indicado pelas coordenadas do IBAMA está localizado no Projeto de Assentamento Coutinho União, no Município de Querência/MT (Id. 440897394, pp. 12/13).
+
+Além da comprovação desse fato, acrescenta-se que, nos termos da Súmula 618 do Superior Tribunal de Justiça, é possível a inversão do ônus da prova em ações versando sobre degradação do meio ambiente.
+
+Logo, caberia ao INCRA comprovar a inexistência de dano ambiental ou que, a despeito de medidas proporcionais e adequadas, elas não foram suficientes para evitar os danos causados por terceiros (assentados ou não).
+
+Contudo, na contestação, o INCRA limitou-se à atribuir a responsabilidade genericamente a terceiros, sem comprovação de ter minimamente fiscalizado o imóvel concedido ao corréu.
+
+A responsabilidade pela reparação do dano ambiental do INCRA persiste em razão de essa obrigação ser de caráter propter rem.
+
+O próprio INCRA reconhece que, no contrato de concessão de uso, há a necessidade de observância, pelo assentado da reforma agrária, da legislação ambiental, especialmente quanto à reserva legal e à área de preservação permanente.
+
+Entretanto, a mera previsão em contrato não é suficiente, por si, para isentar o INCRA de responsabilidade. Na verdade, pelo contrário: como poder concedente de imóvel objeto de reforma agrária, era obrigação do INCRA fiscalizar o devido cumprimento do contrato pelo assentado, seja informando adequadamente sobre a preservação ambiental da reserva legal e das APPs especificamente de cada um dos lotes ou módulos; seja fiscalizando e aplicando as sanções contratuais existentes contra os assentados que não cumprirem com as regras ambientais.
+
+No caso, porém, não há qualquer comprovação de que o INCRA tomou as medidas adequadas e razoáveis para impedir a ocorrência do dano indicado pelo IBAMA.
+
+À luz do conceito amplo de poluidor (art. 3º, IV da Lei 6.938/1981), o INCRA é responsável, ainda que indiretamente, pela degradação do meio ambiente, no imóvel objeto da demanda.
+
+A responsabilidade aqui é objetiva (art. 14, par. 1º da Lei 6.938/1981), mesmo que decorrente de uma omissão do INCRA quanto à fiscalização do contrato celebrado com o corréu.
+
+Com esse entendimento:
+
+DIREITO CONSTITUCIONAL. AMBIENTAL E ADMINISTRATIVO. AÇÃO CIVIL PÚBLICA. DESMATAMENTO DE FLORESTA NATIVA EM ASSENTAMENTO DO INCRA.
+
+RESPONSABILIDADE SOLIDÁRIA DA AUTARQUIA POR SUAS FUNÇÕES LEGAIS..
+
+CUMULAÇÃO DE OBRIGAÇÕES DE FAZER E INDENIZAR. PROCEDÊNCIA PARCIAL DO
+
+PEDIDO. I. CASO EM EXAME 1. Ação civil pública ajuizada pelo Ministério Público Federal (MPF) visando à reparação de danos ambientais decorrentes do desmatamento de 34,3 hectares de floresta nativa em área do Projeto de Assentamento Tapurah/Itanhangá (lote nº 683), localizado no bioma amazônico, sem autorização ambiental. A sentença condenou o INCRA e o beneficiário do assentamento, José Volken, à recomposição da área degradada mediante regeneração natural, com possibilidade de resolução do contrato em caso de descumprimento. O MPF apelou para incluir indenização pecuniária pelos danos materiais, enquanto o INCRA recorreu para excluir ou mitigar sua responsabilidade. II. QUESTÃO EM DISCUSSÃO 2. Há duas questões em discussão: (i) a possibilidade de cumular a obrigação de recomposição ambiental com a indenização por danos materiais; (ii) a responsabilidade solidária do INCRA pelos danos ambientais causados no assentamento. III. RAZÕES DE DECIDIR 3. A responsabilidade por dano ambiental é objetiva, fundamentada na teoria do risco integral, bastando a demonstração do dano e do nexo causal, conforme art. 225, § 3º, da CF e art. 14, § 1º, da Lei nº 6.938/1981. 4. É admissível a cumulação de obrigações de fazer, não fazer e indenizar em matéria ambiental, como consolidado na Súmula nº 629 do STJ, visando à reparação integral dos danos. 5. A compensação pecuniária é necessária, considerando que a regeneração natural da área degradada pode não restaurar plenamente o ecossistema. O valor será apurado em liquidação de sentença. 6. O INCRA, como gestor e proprietário da área, tem dever legal de fiscalizar e adotar medidas para prevenir danos ambientais, sendo responsável solidariamente, nos termos do art. 3º, IV, da Lei nº 6.938/81, ainda que não tenha atuado diretamente na degradação. 7. Não se aplica a exclusão ou subsidiariedade da responsabilidade do INCRA, considerando sua omissão em fiscalizar adequadamente as atividades dos assentados. IV. DISPOSITIVO E TESE 8. Apelação do MPF provida
+
+para incluir condenação do INCRA e de José Volken ao pagamento de indenização pecuniária pelos danos materiais, a ser fixada em liquidação de sentença. 9. Apelação do INCRA desprovida, mantida sua responsabilidade solidária. Tese de julgamento: 1. A responsabilidade por danos ambientais é objetiva e admite cumulação de obrigações de fazer, não fazer e indenizar, visando à reparação integral. 2. O gestor de área de assentamento agrário responde solidariamente pelos danos ambientais decorrentes de omissões no cumprimento de seus deveres legais de fiscalização e gestão socioambiental. Dispositivos relevantes citados: CF/1988, art. 225, § 3º; Lei nº 6.938/1981, art. 14, § 1º; Lei nº 7.347/1985, art. 3º. Jurisprudência relevante citada: STJ, Súmula nº 629; REsp nº 1.374.284/MG, rel. Min. Luis Felipe Salomão, j. 27.08.2014; AgInt no REsp nº 1.633.715/SC, rel. Min. Benedito Gonçalves, j. 11.05.2017, TRF1, AC 1000406- 03.2019.4.01.3903, rel. Des. Fed. Alexandre Jorge Fontes Laranjeira, Décima Segunda Turma, PJe 20/09/2024. (TRF1, 12ª Turma, AC 1000223-56.2019.4.01.3604, Des. Federal ROSANA NOYA ALVES WEIBEL KAUFMANN, PJe 19/12/2024 PAG.)
+
+A única ressalva aqui é de que, para fins de execução em cumprimento de sentença, a execução é subsidiária, nos termos da Súmula 652 do STJ: “A responsabilidade civil da Administração Pública por danos ao meio ambiente, decorrente de sua omissão no dever de fiscalização, é de caráter solidário, mas de execução subsidiária.”
+
+No mais, em relação ao corréu Genóbio Bester, sua responsabilidade pela degradação do dano ambiental decorre do próprio fato de ele ser assentado e de ser o causador direto do dano, como apurado pelo IBAMA. Inclusive, no processo administrativo, foi juntada declaração em que ele confirma a destruição de 16,11ha do imóvel localizado na PA Coutinho União.
+
+Por fim, presentes os requisitos legais, DEFERE-SE a tutela de urgência, para fins de que os réus adotem, no prazo de 180 (cento e oitenta dias), as medidas adequadas e razoáveis para fins iniciar a regularização do imóvel, iniciando um plano de recuperação da área com aprovação do IBAMA.
+
+O perigo de dano é evidente, diante da degradação ao meio ambiente e do risco sistêmico e contínuo de deixar desprotegida uma área objeto de reserva legal e de APP.
+
+As consequências de tal degradação, inclusive, são incalculáveis e as medidas de proteção e recuperação devem começar o quanto antes, sob pena de, ao final do processo, correr o risco de o dano se tornar irreparável ou de tomar dimensões bem maiores do que aquelas existentes atualmente.
+
+Diante do exposto, com resolução do mérito (art. 487, I do CPC/2015), JULGO PROCEDENTES os pedidos da inicial para: CONDENAR os réus, solidariamente, na obrigação de fazer, para fins de recuperação da área degradada apontada na inicial, bem como para regularizar ambientalmente o imóvel, conforme plano de regularização ambiental (PRAD) a ser aprovado pelo IBAMA.
+
+Em relação à determinação acima, porém, deverá se observar que, para fins de execução, a responsabilidade do INCRA é subsidiária (Súmula 652 do STJ).
+
+DEFERE-SE a tutela de urgência, para fins de que os réus adotem, no prazo de 180 (cento e oitenta dias), as medidas adequadas e razoáveis para fins de iniciar a
+
+regularização do imóvel, iniciando um plano de recuperação da área com aprovação do IBAMA.
+
+Em caso de descumprimento, fixam-se as astreintes em R$500,00 (quinhentos reais) por dia em desfavor do INCRA e R$100,00 (cem reais) por dia em desfavor do réu Genóbio.
+
+Sem custas (art. 4º, I da Lei nº 9.289/96). Sem honorários advocatícios (art. 128, § 5º, II, "a" da CF).
+
+Sentença não sujeita a reexame necessário, tendo em vista o acolhimento do pedido inicial (art. 19, da Lei 4.717/1965).
+
+Interposto recurso, intime-se para contrarrazões, remetendo-se oportunamente o recurso ao Tribunal Regional Federal da 1ª Região.
+
+Não interposto o recurso e/ou certificado o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Publique-se. Registre-se.
+
+Brasília, 09 de abril de 2025.
+
+Guilherme Gomes da Silva
+
+Juiz Federal Substituto em auxílio à Vara Federal Cível e Criminal da SSJ de Barra do Garças/MT
+
+Assinado eletronicamente por: GUILHERME GOMES DA SILVA - 09/04/2025

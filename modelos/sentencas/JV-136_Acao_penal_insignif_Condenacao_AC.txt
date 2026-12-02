@@ -1,0 +1,252 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-136
+Ação penal · Insignificância e tipicidade · Condenação
+Processo: 1000648-18.2020.4.01.3000
+Juízo: 3ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo D · Data: 02/04/2025
+Resultado: Condenação
+Temas: Insignificância e tipicidade; Desmatamento, flora e madeira
+Pontos enfrentados: Dosimetria da pena; Art. 38 a 50-A da Lei 9.605 (flora); Princípio da insignificância; Valor por hectare (Nota Técnica IBAMA); Terra pública e Terra Legal
+Municípios citados: Capixaba
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+3ª Vara Federal Cível e Criminal da SJAC
+
+PROCESSO: 1000648-18.2020.4.01.3000
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ANTONIO AGUIAR DE LIMA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de AÇÃO PENAL PÚBLICA promovida pelo Ministério Público Federal em face de Antônio Aguiar Lima, por meio da qual objetiva provimento judicial que condene o réu pela prática do crime previsto no art. 50-A da Lei n. 9.605/1998 (Lei de Crimes Ambientais), na forma do art. 71 do Código Penal (crime continuado), em razão do desmatamento irregular de floresta nativa situada em área de domínio público.
+
+Consta na denúncia que, entre os anos de 2015 e 2021, o acusado desmatou 42,35 hectares de floresta amazônica nativa, localizada no interior do Projeto de Assentamento Extrativista – PAE São Luiz Remanso, em Capixaba/AC, sem autorização do órgão ambiental competente. A área encontra-se em terras da União, sob responsabilidade do INCRA, sendo ocupada pelo réu de forma regular desde, ao menos, o ano de 2013.
+
+A denúncia detalha que o desmatamento ocorreu de forma contínua e progressiva ao longo de sete anos, com registros de supressão vegetal em datas e áreas distintas, conforme laudo pericial acostado. A motivação apontada para o desmatamento seria a criação de gado, já que o acusado mantinha no local, à época, 284 bovinos registrados em seu nome, conforme dados do IDAF.
+
+A peça acusatória foi instruída com auto de infração, relatório de fiscalização, laudo pericial, depoimento do acusado e relatório de pesquisa fundiária. Ressaltou-se, ainda, que foi ofertada proposta de acordo de não persecução penal (ANPP), que foi recusada pelo acusado.
+
+A denúncia foi recebida em 26/05/2023, conforme decisão lançada no ID 1634178385.
+
+O acusado, regularmente citado, apresentou resposta à acusação por meio da Defensoria Pública
+
+da União (ID 2016721654).
+
+Foi realizada audiência de instrução e julgamento em 11/07/2024 (ID 2136964347), de forma híbrida.
+
+Na ocasião, foram ouvidos a testemunha de defesa Ari de Oliveira Silva – inquirido sem compromisso por estar ele próprio sob investigação por crime ambiental semelhante – e o acusado Antônio Aguiar Lima, cujo interrogatório foi registrado por meio audiovisual.
+
+Não foram requeridas diligências complementares. Concluída a instrução, as partes requereram prazo para apresentação de alegações finais por memoriais escritos, deferido sucessivamente, conforme despacho em audiência.
+
+Nas alegações finais, o Ministério Público Federal reiterou o pedido de condenação, sustentando a presença dos elementos do tipo penal previsto no art. 50-A da Lei 9.605/98, e requereu a fixação de valor mínimo para reparação dos danos ambientais no montante de R$ 454.923,70, com base em Nota Técnica do IBAMA que estima o custo de recomposição por hectare de floresta amazônica.
+
+A defesa técnica, por sua vez, reiterou a tese de que o desmatamento foi realizado em razão de necessidade de subsistência do acusado e sua família, invocando o art. 50-A, § 1º, da Lei 9.605/98, e o estado de necessidade como excludente de ilicitude. Sustentou ainda a atipicidade material da conduta, diante da aplicação do princípio da insignificância. Subsidiariamente, requereu fixação da pena no mínimo legal, reconhecimento da atenuante da confissão e substituição da pena privativa de liberdade por restritiva de direitos.
+
+É o essencial a relatar. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+A presente ação penal foi regularmente instaurada, a partir do recebimento da denúncia ofertada pelo Ministério Público Federal, em 26/05/2023, nos termos do artigo 396 do Código de Processo Penal, estando presentes os requisitos legais para tanto.
+
+O réu Antônio Aguiar Lima foi devidamente citado e apresentou resposta à acusação por meio da Defensoria Pública da União, sendo oportunizado o exercício do contraditório e da ampla defesa, nos termos do artigo 5º, inciso LV, da Constituição Federal. A instrução criminal transcorreu com observância do devido processo legal, tendo sido colhidos o depoimento de testemunha e o interrogatório do acusado, além de juntados documentos técnicos e periciais, não havendo qualquer alegação de nulidade processual relevante ou irregularidade apta a comprometer a validade dos atos instrutórios.
+
+As partes apresentaram alegações finais por memorial escrito, após o encerramento da instrução, nos moldes do artigo 403, §3º, do CPP, o que demonstra a regularidade procedimental do feito.
+
+Dessa forma, estão presentes os pressupostos processuais subjetivos (jurisdição, legitimidade das partes, capacidade postulatória) e objetivos (existência de demanda penal, regularidade formal da acusação, competência do juízo), bem como as condições da ação e a justa causa para o prosseguimento do feito.
+
+Assim, superada essa fase de admissibilidade, passa-se à análise de mérito.
+
+II.1. Da materialidade
+
+A materialidade delitiva está amplamente demonstrada nos autos, por meio de prova técnica e
+
+documental robusta, que confirma a ocorrência da conduta típica descrita no artigo 50-A da Lei 9.605/1998, consistente no desmatamento não autorizado de floresta nativa em área de domínio público.
+
+Consta dos autos o laudo pericial ambiental (ID 936220667, p. 3 e seguintes), que atestou a supressão de hectares de vegetação nativa da floresta amazônica, localizada no interior do Projeto de Assentamento Extrativista – PAE São Luiz Remanso, situado no município de Capixaba/AC. O laudo detalha a ocorrência de desmatamento progressivo e contínuo entre os anos de 2015 e 2021, com identificação precisa das datas e das áreas afetadas, respaldado por georreferenciamento e imagens de satélite.
+
+Além disso, o auto de infração ambiental e o relatório de fiscalização do IBAMA (ID 164861366) corroboram o teor do laudo técnico, evidenciando a inexistência de autorização ou licença válida emitida por órgão ambiental competente, condição indispensável para a intervenção em área de preservação, nos termos da legislação ambiental vigente.
+
+A prova documental é reforçada por registros do IDAF (Instituto de Defesa Agropecuária e Florestal no Acre), que indicam a presença de 284 bovinos em nome do acusado na área afetada, evidenciando o uso agropecuário da região suprimida, conduta que integra a tipicidade material do delito imputado.
+
+Dessa forma, diante do conjunto probatório idôneo, a materialidade do crime ambiental encontra-se satisfatoriamente comprovada, não havendo qualquer dúvida razoável quanto à ocorrência do fato descrito na denúncia.
+
+II.2. Da autoria.
+
+A autoria delitiva recai de forma inequívoca sobre o acusado Antônio Aguiar Lima, cuja vinculação direta à área desmatada é manifesta.
+
+Conforme se extrai do relatório realizado pelo IBAMA (ID 164861366), o réu ocupa regularmente, desde 2013, parcela de terras públicas inseridas no Projeto de Assentamento Extrativista – PAE São Luiz Remanso, sob a gestão do INCRA, área na qual se verificou a supressão não autorizada de 42,35 hectares de floresta nativa.
+
+O total da área desmatada equivale a soma das áreas desmatadas desde a primeira apuração pelas autoridades ambientais.
+
+Durante o interrogatório judicial, o réu admitiu a prática do desmatamento, alegando que o fez com o propósito de desenvolver atividades agropecuárias para sustento próprio e de sua família. Declarou, ainda, ter dividido parte da área com familiares, permanecendo com parte do terreno para si, porção sobre a qual recaiu a maior parte da intervenção ambiental.
+
+Não negou, em momento algum, que tenha efetuado ou autorizado a supressão da vegetação. Alega, ao revés, que fez para fins de subsistência própria.
+
+Essa confissão corrobora a autoria do réu. Ao admitir a conduta, confirmando a destinação da área desmatada à criação de gado, cuja existência restou demonstrada nos registros do IDAF (com 284 cabeças de gado em seu nome), o acusado revela, também, plena consciência quanto ao seu comportamento e a voluntariedade da sua execução.
+
+Ademais, a continuidade da conduta ao longo de vários anos — entre 2015 e 2021 — revela planejamento e estabilidade no agir, o que evidencia a presença de dolo direto, afastando qualquer hipótese de mera negligência ou erro de tipo.
+
+A ausência de qualquer requerimento administrativo junto aos órgãos ambientais para fins de licenciamento também reforça a conclusão de que o agente assumiu o risco da ilicitude da conduta.
+
+Portanto, a autoria está inequivocamente comprovada nos autos, e a conduta do réu revela pleno dolo na prática do crime ambiental tipificado no art. 50-A da Lei 9.605/98.
+
+II.3. Da alegada excludente de ilicitude (alegação de Estado de Necessidade)
+
+A defesa técnica sustentou que o desmatamento promovido pelo réu estaria acobertado pela excludente de ilicitude prevista no §1º do art. 50-A da Lei 9.605/1998, bem como no art. 24 do Código Penal, por se tratar de conduta necessária à subsistência própria e familiar.
+
+No entanto, tais alegações não encontram amparo no conjunto probatório dos autos e tampouco preenchem os requisitos legais e jurisprudenciais exigidos para o reconhecimento do estado de necessidade penalmente relevante.
+
+O estado de necessidade, previsto no art. 24 do CP, exige, para sua configuração, a presença de situação de perigo atual e inevitável, bem como a inexistência de outro meio menos gravoso para evitar o perigo e a ação em proteção de direito próprio ou alheio, de valor igual ou superior ao bem sacrificado. Além disso, deve haver proporcionalidade entre a conduta praticada e o bem jurídico tutelado.
+
+No caso em análise, o desmatamento se deu de forma progressiva e contínua ao longo de sete anos, entre 2015 e 2021, o que descaracteriza por completo qualquer alegação de perigo atual e iminente. Não se trata de conduta praticada em momento emergencial, instintiva ou diante de risco imediato à sobrevivência, mas de uso sistemático e deliberado do solo para fins de exploração agropecuária extensiva.
+
+O próprio réu, em interrogatório judicial, reconheceu que dividiu a área com familiares, e que desmatou após receber negativa do direito de desmatar.
+
+A extensão da área desmatada – 42,35 hectares – praticamente abrange a totalidade da área que lhe restou, denotando a clara intenção de consolidar atividade produtiva estável e não apenas suprir necessidades pontuais de subsistência.
+
+Ademais, a prova constante nos autos evidencia a existência de 284 cabeças de gado vinculadas ao nome do acusado, o que indica a existência de atividade econômica organizada e incompatível com o conceito jurídico de subsistência imediata. Trata-se de iniciativa voltada à pecuária extensiva, com objetivo de produção e, presumivelmente, comercialização, além da venda de maracujás (produção do réu).
+
+O §1º do art. 50-A da Lei 9.605/98, por sua vez, dispõe que não constitui crime a conduta praticada em terras públicas quando necessária à subsistência imediata pessoal do agente ou de sua família. No entanto, a jurisprudência majoritária tem limitado sua aplicação a casos excepcionais, nos quais reste comprovada a real precariedade da condição social do agente, a mínima extensão da área desmatada, e a ausência de reprovabilidade social da conduta — o que não é o caso presente.
+
+O desmatamento aqui examinado é de grande porte, com impacto ambiental significativo, registrado tecnicamente em laudo pericial e acompanhado de documentação oficial (auto de infração, relatório de fiscalização), e não se refere a pequena roça de subsistência ou cultivo de hortaliças para consumo familiar, mas a uma alteração substancial da cobertura vegetal em terras da União, destinada à criação de rebanho bovino em larga escala.
+
+Friso, ademais, que a testemunha ouvida em Juízo não prestou depoimento capaz de infirmar tais conclusões, impondo-se, portanto, rejeitar a tese defensiva.
+
+Logo, não estão presentes os requisitos legais nem fáticos para o reconhecimento da excludente de ilicitude por estado de necessidade, tampouco se aplica ao caso a ressalva do §1º do art. 50-A da Lei 9.605/98, razão pela qual a tese defensiva deve ser integralmente afastada.
+
+II.4. Da alegação de atipicidade material (princípio da insignificância)
+
+A defesa também sustenta que a conduta imputada ao réu seria penalmente atípica por ausência de lesividade significativa ao bem jurídico tutelado, propondo a aplicação do princípio da insignificância. Tal tese, contudo, não encontra respaldo jurídico ou fático no caso concreto, motivo pelo qual deve ser afastada de forma categórica.
+
+A aplicação do princípio da insignificância, segundo a jurisprudência consolidada do Supremo Tribunal Federal, exige a presença cumulativa de quatro requisitos: (i) mínima ofensividade da conduta do agente; (ii) nenhuma periculosidade social da ação; (iii) reduzidíssimo grau de reprovabilidade do comportamento; e (iv) inexpressividade da lesão jurídica provocada.
+
+No presente caso, nenhum desses critérios está atendido.
+
+A conduta do réu envolveu o desmatamento ilegal de 42,35 hectares de floresta amazônica nativa, área de significativa importância ambiental, localizada em terras públicas sob responsabilidade do INCRA, integrante de projeto de assentamento extrativista. Tal dimensão de área suprimida não pode ser considerada irrelevante ou de reduzido impacto ecológico.
+
+A perícia ambiental juntada aos autos demonstrou a existência de degradação progressiva e extensa ao longo de sete anos consecutivos, com uso intensivo do solo para atividade agropecuária, inclusive a criação de centenas de bovinos. Esses elementos afastam a ideia de uma conduta de “baixíssima ofensividade”, tratando-se, ao contrário, de prática grave, reiterada e causadora de danos ambientais acumulativos em bioma especialmente protegido.
+
+Ademais, o contexto da infração revela reprovabilidade social acentuada, tanto pelo porte da área desmatada, quanto pela ausência de qualquer tentativa de regularização fundiária ou obtenção de autorização ambiental. Não houve prova de desconhecimento da ilicitude nem de tentativa de agir dentro dos limites legais.
+
+O réu, ainda que seja pessoa de baixa instrução, optou por agir à margem da legislação ambiental, valendo-se do uso indevido de área pública para fins econômicos privados.
+
+Em que pese a jurisprudência já tenha admitido, de forma excepcional, o princípio da insignificância em crimes ambientais de ínfima lesão, esses precedentes restringem-se a hipóteses de desmatamentos irrisórios, em áreas inferiores a um hectare, geralmente para cultivo de subsistência familiar, o que não guarda qualquer similitude com o caso em análise.
+
+A aplicação da insignificância, em matéria ambiental, exige cautela e proporcionalidade, tendo em vista o mandamento constitucional de proteção ao meio ambiente como bem de uso comum do povo (art. 225 da CF), sendo o direito penal aplicado apenas nos casos em que a repressão administrativa se mostre insuficiente — o que não se verifica aqui.
+
+Portanto, diante da expressiva extensão da área degradada, da natureza dolosa da conduta, da ausência de autorização ambiental e da relevância do bem jurídico lesado, não há espaço para o reconhecimento da atipicidade material da conduta nem para a aplicação do princípio da insignificância.
+
+III – DISPOSITIVO
+
+Ante o exposto, julgo PROCEDENTE a pretensão punitiva deduzida na denúncia e, por conseguinte, CONDENO o réu ANTÔNIO AGUIAR LIMA como incurso nas sanções do art. 50-A, caput, da Lei nº 9.605/1998.
+
+Passo à dosimetria.
+
+IV – DOSIMETRIA
+
+IV.1. Pena-base (Art. 59 do Código Penal)
+
+Na primeira fase da dosimetria, passo à análise das circunstâncias judiciais previstas no art. 59 do Código Penal.
+
+A culpabilidade do réu não ultrapassa aquela inerente ao tipo penal violado, razão pela qual não será valorada negativamente. O acusado é primário, inexistindo nos autos qualquer registro de antecedentes criminais que o desabone.
+
+Quanto à conduta social e à personalidade, não há elementos nos autos que permitam qualquer juízo valorativo, motivo pelo qual tais vetores permanecem neutros. Os motivos do crime tampouco apresentam peculiaridades que mereçam valoração negativa ou positiva.
+
+O comportamento da vítima é irrelevante, tendo em vista que o sujeito passivo é o meio ambiente, bem jurídico de titularidade difusa.
+
+As circunstâncias do crime não extrapolam aquelas próprias do tipo penal, razão pela qual também não influenciam a pena-base.
+
+Já as consequências do crime merecem especial censura. O desmatamento ocorreu na Amazônia Legal, bioma de reconhecida fragilidade ambiental e de importância estratégica para o equilíbrio climático regional, nacional e até global. A supressão de vegetação nativa nessa região contribui diretamente para a redução da biodiversidade, para o agravamento das crises hídricas e para o comprometimento de ciclos naturais fundamentais à estabilidade climática. Assim, trata-se de consequência concreta mais gravosa, que autoriza a exasperação da pena-base.
+
+Diante disso, valoro negativamente apenas o vetor das consequências do crime, mantendo os demais em grau neutro ou favorável.
+
+Fixo, portanto, a pena-base para o delito previsto no art. 50-A da Lei n. 9.605/1998 em 02 (dois) anos e 04 (quatro) meses de reclusão.
+
+IV.2. Circunstâncias Atenuantes e Agravantes (2ª Fase – Art. 65 e 61 do CP)
+
+Na segunda fase da dosimetria, reconheço, em favor do réu, a circunstância atenuante da confissão espontânea, prevista no art. 65, inciso III, alínea “d”, do Código Penal. Durante seu interrogatório judicial, o acusado admitiu a prática do desmatamento, confirmando os fatos narrados na denúncia, ainda que tenha alegado ter agido por necessidade de subsistência. A confissão, mesmo parcial ou qualificada, é suficiente para a incidência da atenuante, nos termos da jurisprudência pacífica dos tribunais superiores.
+
+Não há nos autos nenhuma circunstância agravante a ser considerada.
+
+Dessa forma, reduzo a pena fixada na primeira fase, em razão da atenuante da confissão espontânea, e estabeleço a pena provisória em 02 (dois) anos de reclusão.
+
+IV.3. Causa de Aumento – (3ª fase)
+
+Na terceira fase da dosimetria, rejeito a incidência da causa de aumento de pena prevista no art. 71, caput, do Código Penal, pois, a despeito da tese sustentada pelo MPF, não estão preenchidos os pressupostos necessários para aplicação da ficção jurídica em questão.
+
+Assim, fixo a pena definitiva de 2 (dois) anos de reclusão.
+
+V – DO REGIME DA PENA E DA SUBSTITUIÇÃO DA PENA PRIVATIVA DE LIBERDADE
+
+Em observância ao art. 33, §2º, “c”, do CP, fixo para início do cumprimento da pena privativa de liberdade, o regime aberto.
+
+No mais, tendo em vista o preenchimento dos requisitos exigidos pela lei, vez que a pena aplicada foi inferior a quatro anos, esta é passível de substituição por duas restritivas de direito a seguir fixadas (art. 44, §2º)
+
+Presentes os requisitos legais, substituo a pena privativa de liberdade aplicada por duas penas restritivas de direitos, nos termos do art. 44, §2º, do Código Penal, consistentes em:
+
+a) Prestação pecuniária no valor de 5 (cinco) salários-mínimos;
+
+b) Prestação de serviços à comunidade ou a entidades públicas, nos moldes do art. 43, inciso IV, e art. 46, caput e §§ do Código Penal, à razão de 1 (uma) hora de tarefa por dia de condenação, a ser cumprida nas dependências de entidade a ser definida pelo Juízo da Execução. Faculta-se ao condenado o cumprimento do total das horas em período não inferior à metade do tempo da pena, conforme §4º do art. 46 do CP, mediante fiscalização da instituição responsável e com comprovação periódica.
+
+VI – DA PENA DE MULTA
+
+Por fim, fixo a pena de multa nos patamares mínimos legais, conforme art. 49, caput, do Código Penal. Tendo em vista a pena de 2 anos, proporcionalmente aplico 10 (dez) dias-multa, à razão mínima de 1/30 (um trigésimo) do salário-mínimo vigente à época dos fatos, observando-se o disposto no art. 60, caput e parágrafo único, do Código Penal.
+
+VII – DA FIXAÇÃO DO VALOR MÍNIMO DE INDENIZAÇÃO
+
+Fixo, nos termos do art. 387, inciso IV, do Código de Processo Penal, e com fundamento no art. 927 do Código Civil e art. 4º da Lei nº 9.605/1998, o valor mínimo para reparação dos danos ambientais em R$ 454.923,70 (quatrocentos e cinquenta e quatro mil, novecentos e vinte e três reais e setenta centavos), conforme estimativa técnica apresentada pelo IBAMA quanto ao custo de recomposição por hectare de floresta amazônica degradada, sem prejuízo da apuração do valor integral em sede própria.
+
+Os valores devem ser atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), limitada aos valores requeridos para os danos materiais na inicial, devidamente atualizados. Considero como a data do evento danoso (infração ambiental) para fins de atualização da indenização objeto da presente condenação, a data mais antiga do demonstrativo ou imagem de satélite que comprova o dano;
+
+VIII – DISPOSIÇÕES FINAIS
+
+Fique o condenado ciente de que o descumprimento injustificado das sanções impostas
+
+ocasionará a conversão da pena restritiva de direito em pena privativa de liberdade (art. 44, §4º, do Código Penal).
+
+Considerando que o réu permaneceu em liberdade durante toda a instrução, o montante da pena aplicada e o regime inicial de seu cumprimento, bem como a ausência de qualquer circunstância justificadora de suas segregações preventivas, deverá permanecer em liberdade.
+
+Transitada em julgado a presente sentença:
+
+a) Lance-se o nome do réu no rol de culpados;
+
+b) REGISTRE-SE o nome do réu no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeça-se guia de execução definitiva, para encaminhamento do condenado ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) PROCEDA-SE ao cálculo dos valores das penas de multa e das custas processuais;
+
+e) Em cumprimento ao art. 72, §2º do CE, oficie-se o E. TRE da circunscrição de residência do condenado, dando-lhe ciência da sentença para que adote as providências ao cumprimento do art. 15, III da CF/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) PROCEDA-SE a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) FAÇAM-SE as demais comunicações de praxe;
+
+Custas devidas pelo réu condenado (Lei n. 9.289/96, art. 6º).
+
+Intimem-se. Cumpra-se.
+
+Brasília, data da assinatura eletrônica.
+
+PAULO VITOR AVELINO SILVA BARROS
+
+Juiz Federal Substituto
+
+Em auxílio junto à SJAC
+
+Assinado eletronicamente por: PAULO VITOR AVELINO SILVA BARROS - 02/04/2025

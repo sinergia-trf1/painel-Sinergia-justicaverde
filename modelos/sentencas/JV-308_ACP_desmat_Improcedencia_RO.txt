@@ -1,0 +1,116 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-308
+Ação civil pública · Desmatamento, flora e madeira · Improcedência
+Processo: 1005749-34.2020.4.01.4100
+Juízo: não identificado (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: não identificada
+Resultado: Improcedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Ilegitimidade passiva; Nexo causal
+Municípios citados: Alto Paraíso
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5a Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1005749-34.2020.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:BENTO SAURA SILVA
+
+REPRESENTANTES POLO PASSIVO: ADEMIR DIAS DOS SANTOS - R03774
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL, com adesão do IBAMA ao polo ativo, em face de BENTO SAURA SILVA, com pedido de responsabilização por desmatamento ilegal de 114,18 hectares de floresta nativa, no Município de Alto Paraíso/RO, ocorrido entre agosto de 2017 e julho de 2018. Em contestação, o autor defendeu sua ilegitimidade passiva, afirmando que a posse da área foi transferida por meio de contrato de compra e venda em 10/11/2016 a Josimar Pereira de Lima. Alega que não praticou qualquer desmatamento e impugna a inversão do ônus da prova.
+
+Foi proferida decisão (ID 583569889) recebendo a emenda à petição inicial, deferindo a ratificação do IBAMA, determinando a citação do réu e autorizando a inversão do ônus da prova.
+
+O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA apresentou manifestação técnica (ID 2162726793), confirmando que o réu foi autuado em 13/04/2019 pelos desmatamentos realizados na área descrita, que a área autuada corresponde à indicada na petição inicial, e que as informações do CAR vinculavam a propriedade ao nome de Bento Saura Silva na época do desmatamento.
+
+O réu, Bento Saura Silva, apresentou contestação (ID 1679771462) alegando ilegitimidade passiva por não ser o possuidor da área desde 10 de novembro de 2016, data da assinatura do contrato de compra e venda. Argumentou que o desmatamento ocorreu após a transferência da posse, sendo ausente o nexo causal entre sua conduta e os fatos apurados. O Ministério Público Federal apresentou réplica (ID 1826233682), refutando as alegações de ilegitimidade passiva e reafirmando que a obrigação ambiental possui natureza propter rem. Argumentou, ainda, que o contrato apresentado pelo réu não foi registrado em cartório, não possuindo efeitos perante terceiros, além de reforçar que o requerido constava como responsável no CAR à época dos fatos.
+
+Realizou-se audiência em 17 de setembro de 2024 (ID 2148367260), na qual foram ouvidas duas testemunhas da parte requerida. O réu requereu prazo para juntada de imagens e nova cópia do contrato de compra e venda com firma reconhecida, o que foi deferido pelo juízo por 30 dias.
+
+Posteriormente, o réu apresentou manifestação (ID 2154323977), reiterando sua ilegitimidade passiva, alegando que o desmatamento ocorreu após a venda da área, ainda coberta por floresta nativa à época da transação. Nova petição (ID 2169554290) foi protocolada pelo réu, impugnando os documentos apresentados pela parte autora e reiterando a inexistência de responsabilidade pelos danos ambientais imputados.
+
+A parte autora juntou aos autos laudo técnico (ID 234515392) com base nos dados do PRODES/INPE, confirmando o desmatamento de 114,18 hectares, localizado no Município de Alto Paraíso/RO, sobre a área vinculada ao CAR de Bento Saura Silva, coincidindo com os dados do auto de infração lavrado pelo IBAMA.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+A controvérsia principal reside na verificação da legitimidade passiva do réu, sob o argumento de que, na época da supressão da vegetação nativa, este já não detinha a posse da área, tendo a transmitido a Josimar Pereira de Lima mediante contrato particular de cessão de direitos possessórios datado de 10/11/2016.
+
+De fato, em se tratando de reparação por dano ambiental, a responsabilidade é objetiva, ou seja, independe da existência de dolo ou culpa por parte do agente causador, basta que exista uma ação ou omissão que resulte em dano ao meio ambiente, provando-se apenas o nexo de causalidade entre a conduta e o resultado.
+
+Nesse sentido, é cediço que o reconhecimento da responsabilidade objetiva por dano ambiental não dispensa a demonstração do nexo de causalidade entre a conduta e o resultado Aglnt no AREsp 1311669/SC, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 03/12/2018.
+
+No presente caso, os autores coletivos argumentam que o nexo de causalidade que liga o requerido ao dano ambiental cuja responsabilidade lhe é imputada estaria devidamente comprovado a a partir dos dados do CAR. Entretanto, o Cadastro Ambiental Rural (CAR), previsto no art. 29 da Lei no 12.651/2012, é um registro destinado ao controle ambiental, não possuindo natureza constitutiva de domínio ou posse. Sua permanência em nome do réu, até outubro de 2019, não é suficiente, por si só, para caracterizar sua responsabilidade, mormente diante de robusta prova em sentido contrário.
+
+Com efeito, o réu anexou contrato particular de cessão de direitos possessórios firmado com Josimar Pereira de Lima em 10/11/2016, anterior ao lapso temporal do desmatamento, confirmado em audiência pelas testemunhas Adrivaldo Fialho da Costa e José Oliveira de Lima.
+
+A testemunha Adrivaldo, morador da região e com propriedade vizinha, declarou em juízo:
+
+"Entre 7 e 8 anos [atrás], o Bento vendeu essa área para o Josimar. (...) Quando ele fez essa venda, não havia benfeitoria, era só mata mesmo. Depois disso, quem fez desmatamento foi o Josimar. O Bento nunca mais teve relação com aquela terra. ' A testemunha também afirmou que o novo possuidor passou a fazer benfeitorias na área, como cercas, curral e criação de gado, após a negociação, reforçando que o exercício da posse foi integralmente assumido pelo adquirente.
+
+Já a testemunha José Oliveira de Lima, também morador local, confirmou:
+
+"Sim, houve venda da área do Bento para o Josimar, meu sobrinho. Foi entre 2016 e 2017. Depois disso, quem passou a cuidar foi o Josimar. O Bento saiu da área e cuidava de outra propriedade. E prosseguiu:
+
+"O Josimar foi notificado por desmatamento, e ele mesmo reconheceu a responsabilidade, disse que comprou, derrubou e precisava trabalhar. O Bento não teve mais contato com aquela terra."
+
+Tais declarações são claras, coerentes entre si e compatíveis com os demais elementos dos autos, especialmente com os dados técnicos do IBAMA, que confirmam o início do desmatamento apenas a partir de julho de 2017, após a cessão da posse.
+
+Importa destacar que ambas as testemunhas demonstraram conhecimento direto sobre os fatos e não foram contraditadas com eficácia pela parte autora. Seus depoimentos revelam convicção quanto à transferência real e efetiva da posse, bem como à inexistência de intervenções por parte do réu após a cessão, sendo enfáticos ao atribuírem a responsabilidade pela exploração da área a Josimar.
+
+Embora o contrato particular de cessão não tenha sido registrado, ele produz efeitos entre as partes sendo reconhecido como título apto a comprovar a transferência da posse, especialmente quando há tradição da área e início do exercício da posse pelo cessionário, como aqui evidenciado pelas testemunhas e documentos colacionados. Em se tratando de áreas rurais na Amazônia Legal, onde a informalidade dos contratos é regra e a regularização fundiária é precária, a realidade fática e a ocupação de fato da terra devem prevalecer sobre formalismos registrários. Assim, o CAR apenas refletiu com atraso a realidade fática já consumada, não servindo como fundamento isolado para atribuição de responsabilidade ambiental ao declarante anterior.
+
+Ademais, foi juntado aos autos auto de infração ambiental, lavrado pelo órgão de fiscalização ambiental estadual, em nome de Josimar Pereira de Lima, corroborando a versão apresentada.
+
+Em suma, o conjunto probatório, composto por documentos, manifestação técnica e testemunhos, revela que Bento Saura Silva não mais exercia posse ou qualquer controle sobre o imóvel no momento do desmatamento. O contrato de cessão de direitos possessórios é datado de 10/11/2016, anterior ao primeiro registro de supressão da vegetação (julho de
+
+2017).
+
+Reconhecida, portanto, a ausência de legitimidade passiva do réu, não como questão preliminar, mas com análise de mérito, impõe-se a improcedência do pedido inicial, com base no art. 487, l, do Código de Processo Civil. Ill- DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTE o pedido formulado na presente Ação Civil Pública, reconhecendo, no mérito, a ilegitimidade passiva de Bento Saura Silva, uma vez comprovado nos autos que não exercia mais posse ou controle sobre o imóvel no momento do desmatamento.
+
+Sem condenação em custas ou honorários, nos termos da Lei n.0 7.347/85, tendo em vista tratar-se de ação proposta pelo Ministério Público Federal, com adesão do IBAMA.
+
+Sentença sujeita a remessa necessária.
+
+Interposto recurso, intime-se para contrarrazões, remetendo-se oportunamente o recurso ao Tribunal Regional Federal da 1 a Região.
+
+Não interposto o recurso elou certificado o trânsito em julgado, arquivem-se os autos.
+
+Sentença publicada e registrada eletronicamente.
+
+Brasília/DF, datada eletronicamente.
+
+Assinado eletronicamente
+
+REGINALDO ACHRE SIQUEIRA
+
+Juiz Federal Substituto em auxílio na 5a Vara Federal da SJRO
+
+ID do documento:
+
+IMPRIMIR
+
+25040210444833100000019709936
+
+GERAR PDF

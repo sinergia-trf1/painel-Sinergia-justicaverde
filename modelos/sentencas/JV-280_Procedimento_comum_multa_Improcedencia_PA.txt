@@ -1,0 +1,154 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-280
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1003927-83.2024.4.01.3901
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Marabá-PA (Marabá/PA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira
+Pontos enfrentados: Tutela de urgência na sentença
+Municípios citados: Ulianópolis
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Marabá-PA
+
+2ª Vara Federal Cível e Criminal da SSJ de Marabá-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1003927-83.2024.4.01.3901
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: T. S. INDUSTRIA E COMERCIO DE CARVAO LTDA
+
+REPRESENTANTES POLO ATIVO: ANDRE SANTOS RIBEIRO - ES16333
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação anulatória de auto de infração e auto de apreensão ambiental com pedido de tutela de urgência, ajuizada por T. S. Indústria e Comércio de Carvão Ltda., em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, perante a 2ª Vara Federal Cível e Criminal da SSJ de Marabá/PA.
+
+A parte autora alega que atua no setor de produção de carvão vegetal, transportando o produto a diversas siderúrgicas da região, inclusive por meio de veículos próprios. Afirma que, em 12/04/2024, um de seus caminhões, modelo VW/24.280, placa QEH1955, foi interceptado pela Polícia Rodoviária Federal no município de Ulianópolis/PA, transportando 70 metros de carvão vegetal (mdc). Na ocasião, o veículo foi levado à Secretaria de Agricultura de Marabá – SEAGRI, onde permaneceu até a chegada do IBAMA, que lavrou o Auto de Infração nº D50I2L5A, com base na alegação de que a carga estava sendo transportada “em desacordo com a GF nº 1256989”.
+
+Segundo a autora, toda a documentação necessária, incluindo a Nota Fiscal nº 000000656 e a Guia Florestal nº 1256959, foi devidamente apresentada no momento da abordagem, não havendo qualquer irregularidade no transporte da carga. Sustenta que a descrição contida no auto de infração é genérica e carece de elementos fáticos mínimos, o que violaria o direito ao contraditório e à ampla defesa. Informa ainda que o veículo foi entregue à SEAGRI como fiel depositária, mas que, posteriormente, teve sua carroceria retirada e estaria sendo utilizado pela Prefeitura de Itupiranga, o que teria agravado o prejuízo sofrido.
+
+Requereu, liminarmente, a restituição imediata do caminhão, com sua nomeação como fiel depositária, e, ao final, a anulação do auto de infração e do termo de apreensão, bem como a condenação do réu ao pagamento de honorários advocatícios.
+
+Em decisão proferida em 05/07/2024, o juízo deferiu parcialmente a tutela de urgência, reconhecendo que a manutenção do veículo apreendido não era necessária à continuidade da persecução administrativa ou penal, e que sua permanência em depósito sem uso poderia causar deterioração desnecessária. Assim, determinou a entrega do caminhão à parte autora, sob a condição de fiel depositária, com lavratura de novo termo de compromisso. Ainda, impediu a realização de atos de perdimento até o trânsito em julgado do processo administrativo, ordenando o bloqueio do veículo no sistema RENAJUD, com proibição de sua alienação.
+
+O réu, IBAMA, apresentou contestação alegando a legalidade e necessidade da apreensão do veículo, com base na Lei nº 9.605/1998 (arts. 25 e 72), no Decreto nº 6.514/2008 (arts. 3º, 14, 101, 102, 105 e 106) e na Instrução Normativa IBAMA nº 19/2014. Argumentou que a apreensão é medida acautelatória e sancionatória, obrigatória diante da constatação de infração ambiental, independentemente de o veículo ser utilizado exclusivamente para tal fim. Destacou ainda que o autuado não possui direito subjetivo à nomeação como fiel depositário, cabendo tal decisão ao juízo de conveniência da Administração Pública.
+
+Ao final, o IBAMA requereu a improcedência total dos pedidos iniciais, com julgamento antecipado da lide e condenação da parte autora ao pagamento dos ônus sucumbenciais.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+As questões em debate neste processo envolvem, essencialmente, a legalidade do auto de infração ambiental lavrado pelo IBAMA e a consequente apreensão do caminhão pertencente à parte autora, utilizado no transporte de 70 mdc de carvão vegetal com base na Guia Florestal nº 1256989.
+
+Sustenta-se a nulidade do auto de infração por alegada descrição genérica da conduta, bem como se requer a restituição do veículo com nomeação da autora como fiel depositária.
+
+Contudo, entendo que não assiste razão o autor, visto que a análise dos autos revela elemento fático incontornável: a Guia Florestal apresentada pela parte autora estava vencida na data da fiscalização, ocorrida em 12/04/2024, ao passo que a validade do documento se encerrou em 09/04/2024, conforme consta expressamente na GF nº 1256989, acostada aos autos sob Id 2130377034.
+
+Consoante dispõe o art. 47 do Decreto nº 6.514/2008, com redação vigente à época dos fatos:
+
+Art. 47. Receber ou adquirir, para fins comerciais ou industriais, madeira serrada ou em tora, lenha, carvão ou outros produtos de origem vegetal, sem exigir a exibição de licença do vendedor, outorgada pela autoridade competente, e sem munir-se da via que deverá acompanhar o produto até final beneficiamento:
+
+§ 1o Incorre nas mesmas multas quem vende, expõe à venda, tem em depósito, transporta ou guarda madeira, lenha, carvão ou outros produtos de origem vegetal, sem licença válida para todo o tempo da viagem ou do armazenamento, outorgada pela autoridade competente ou em desacordo com a obtida.
+
+Logo, a constatação de que o transporte de carvão vegetal ocorreu com documentação expirada retira a validade jurídica da alegação de legalidade da conduta, afastando a tese central da parte autora quanto à regularidade do transporte.
+
+Deve-se reconhecer que a fiscalização não está adstrita à verificação formal da existência de
+
+Nota Fiscal ou Guia Florestal, mas também à sua vigência e correspondência com a carga transportada no momento da abordagem. A mera existência de documentação vencida equivale, para fins legais, à ausência de autorização ambiental válida, incidindo, portanto, a infração administrativa prevista no art. 47, §1º, do Decreto nº 6.514/08.
+
+A descrição da infração no auto lavrado pelo IBAMA, embora sucinta, identifica com clareza o elemento central da irregularidade, ao consignar:
+
+“Transportar 70 mdc de carvão vegetal em desacordo com a GF 1256959 em caminhão VW 24.280, placa QEG1J55.”
+
+Não se trata, aqui, de simples imprecisão, mas de uma descrição objetiva da desconformidade entre a carga e a documentação apresentada, cuja validade já havia expirado à data da fiscalização. Assim, não há que se falar em nulidade do auto por descrição genérica ou desconhecimento do motivo da infração.
+
+No tocante à apreensão do veículo, o Superior Tribunal de Justiça, em sede de recurso repetitivo, já fixou a seguinte tese:
+
+Tema 1043: "O proprietário do veículo apreendido em razão de infração de transporte irregular de madeira não titulariza direito público subjetivo de ser nomeado fiel depositário do bem, as providências dos arts. 105 e 106 do Decreto Federal n. 6.514/2008 competindo ao alvedrio da Administração Pública, em fundamentado juízo de oportunidade e de conveniência".
+
+No caso dos autos, não há dúvida de que o veículo transportava produto florestal com documentação vencida, o que o caracteriza como instrumento da infração
+
+O veículo apreendido pelo IBAMA é elemento imprescindível para a conclusão do ato ilícito, não sendo razoável permitir que o bem volte, de imediato, às mãos do infrator se há possibilidade de que continue a ser indevidamente utilizado para atividades ilegais.
+
+Nesse sentido, a Lei nº 9.605/1998 – que trata das sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente – definiu no art. 70 as infrações administrativas ambientais e cominou-lhes as sanções aplicáveis, dentre as quais a apreensão de equipamentos e veículos de qualquer natureza utilizados na prática da infração administrativa ambiental.
+
+A legislação vigente (arts. 25 e 72 da Lei n. 9.605/98) determina a apreensão do veículo/instrumento utilizado na infração ambiental, com posterior destinação do bem apreendido. Trata-se de medida acautelatória para evitar novas infrações. Além disso, representa importante mecanismo de reprimenda, que não pode ser tolhida pelo Judiciário, sob pena de incentivar a prática do ato ilícito.
+
+Para além, a Primeira Seção do Superior Tribunal de Justiça (STJ), em julgamento sob o rito dos recursos repetitivos, definiu que a apreensão do instrumento usado para cometer infração ambiental não exige que ele seja utilizado de forma específica, exclusiva ou habitual para a atividade lesiva ao meio ambiente (Tema 1036):
+
+Tema 1036: "A apreensão do instrumento utilizado na infração ambiental, fundada na atual redação do § 4º do art. 25 da Lei 9.605/1998, independe do uso específico, exclusivo ou habitual para a empreitada infracional".
+
+Por seu turno, a jurisprudência mais recente do TRF da 1ª se encontra alinhada às teses acima transcritas, inclusive no tocante a veículos já liberados na via judicial. Confira-se:
+
+ADMINISTRATIVO. APELAÇÃO. REMESSA NECESSÁRIA. JUÍZO DE RETRATAÇÃO. ART.
+
+1.030, INCISO II, DO CPC. INFRAÇÃO AMBIENTAL. LEI N. 9.605/1998. ART. 47 DO
+
+DECRETO Nº 6.514/08. LEGALIDADE DA APREENSÃO. DESNECESSIDADE DE COMPROVAÇÃO DA UTILIZAÇÃO ESPECÍFICA E REITERADA NA ATIVIDADE ILÍCITA. STJ.
+
+RESP N. 1.814.944/RN. RITO DOS RECURSOS REPETITIVOS. TEMA 1.036. RETRATAÇÃO
+
+EXERCIDA. APELAÇÃO E REMESSA NECESSÁRIA PROVIDAS. SENTENÇA REFORMADA.
+
+1. No julgamento do AgRg no RMS 28220 DF 2008/0251026-4, precedente originário da Súmula nº 613, o STJ assentou que "a aceitação da teoria equivaleria a perpetuar o suposto direito de poluir, de degradar, indo de encontro ao postulado do meio ambiente equilibrado, bem de uso comum do povo essencial à qualidade sadia de vida." 2. A apreensão dos bens utilizados na infração ambiental não é uma sanção meramente administrativa; mas uma medida eficaz no combate à degradação do meio ambiente, pois acarreta desvantagem econômica imediata para o infrator, desestimulando a prática de novas infrações ambientais. 3. Por esse motivo, não se pode aplicar a teoria do fato consumado para impedir que o IBAMA proceda à apreensão do veículo utilizado na infração ambiental, mesmo que o bem tenha sido devolvido ao proprietário por decisão judicial proferida há muitos anos. 4. A Primeira Turma do STJ decidiu dessa forma no julgamento do Agravo em Recurso Especial nº 1.033.647/RO. 5. No presente caso, deve-se aplicar sem ressalvas o entendimento firmado no Tema nº 1.036 STJ, que legitima a apreensão do veículo envolvido na infração ambiental pelo IBAMA independentemente do uso específico, exclusivo ou habitual para a empreitada infracional. 6. A posse do bem, até o término do processo administrativo, cabe ao juízo de conveniência e oportunidade do IBAMA, conforme decidiu o STJ ao fixar o Tema nº 1.043: "[o] proprietário do veículo apreendido em razão de infração de transporte irregular de madeira não titulariza direito público subjetivo de ser nomeado fiel depositário do bem, cabendo à Administração Pública a adoção das providências dos arts. 105 e 106 do Decreto Federal n. 6.514/2008, em fundamentado juízo de oportunidade e de conveniência". 7. Apelação e remessa necessária providas. Sem honorários (art. 25, Lei nº 12.016/200). (AC 1006006-84.2018.4.01.3500; Relator(a) DESEMBARGADOR FEDERAL FLAVIO JAIME DE MORAES JARDIM; TRF - PRIMEIRA REGIÃO; Órgão julgador SEXTA TURMA; Fonte da publicação PJe 14/11/2024) Grifei.
+
+ADMINISTRATIVO E AMBIENTAL. MANDADO DE SEGURANÇA. INFRAÇÃO AMBIENTAL.
+
+APREENSÃO CAUTELAR DE VEÍCULO. POSSIBILIDADE. USO ESPECÍFICO OU HABITUAL
+
+PARA A EMPREITADA INFRACIONAL. DESNECESSIDADE. TEMA REPETITIVO 1036. STJ.
+
+GUARDA DO BEM AO PROPRIETÁRIO NA CONDIÇÃO DE FIEL DEPOSITÁRIO. AUSÊCIA
+
+DE DIREITO SUBJETIVO. TEMA 1043. STJ. DIREITO DE PROPRIEDADE. MITIGAÇÃO.
+
+PRINCÍPIO DA PREVENÇÃO, DA RESPONSABILIDADE SOCIAL E DO POLUIDOR-
+
+PAGADOR. SENTENÇA REFORMADA. SEGURANÇA DENEGADA. 1. O Superior Tribunal de Justiça, em julgamento de Recurso Especial sujeito ao regime do art. 1.036 do CPC, fixou a tese segundo a qual "a apreensão do instrumento utilizado na infração ambiental, fundada na atual redação do § 4º do art. 25 da Lei 9.605/1998, independe do uso específico, exclusivo ou habitual para a empreitada infracional". (Tema 1036, REsp 1814944/RN, Rel. Ministro Mauro Campbell Marques, Primeira Seção, DJe 24/02/2021). 2. Também o STJ, por ocasião da apreciação do Tema Repetitivo nº 1043, firmou o entendimento de que "o proprietário do veículo apreendido em razão de infração de transporte irregular de madeira não titulariza direito público subjetivo de ser nomeado fiel depositário do bem, as providências dos arts. 105 e 106 do Decreto Federal n. 6.514/2008 competindo ao alvedrio da Administração Pública, em fundamentado juízo de oportunidade e de conveniência." (REsp 1.805.706/CE, Rel. Ministro Mauro Campbell Marques, Primeira Seção, julgado em 10/02/2021, DJe 26/03/2021). 3. É firme a orientação jurisprudencial desta Corte no sentido de que, em razão do princípio da solidariedade em matéria ambiental, devem ser responsabilizados nos âmbitos cível, administrativo e criminal todos aqueles que concorreram para a infração, sendo assente nesta Turma a irrelevância de eventual discussão sobre a isenção do patrimônio invocada pelo transportador ou por suposto terceiro de boa-fé (MS 0008139-63.2012.4.01.4200, Desembargador Federal Souza Prudente, Quinta Turma, e- DJF1 08/05/2018). No mesmo sentido: AREsp 1084396/RO, Rel. Ministro Og Fernandes, Segunda Turma, julgado em 19/09/2019, DJe 18/10/2019. 4. (...) 5. Não havendo elementos nos autos que se sobreponham à presunção de legitimidade da apreensão realizada, que se trata de ato administrativo vinculado e que prescinde de demonstração de uso específico do bem para a prática de infração ambiental, conforme Tema 1.036 do STJ, impõe-se a reforma da sentença
+
+que concedeu a segurança para determinar a restituição dos veículos apreendidos ao impetrante, devendo, ainda, ser resguardada a discricionariedade da Administração quanto ao depósito e guarda dos bens apreendidos, sem prejuízo de eventual desfecho do processo administrativo no sentido da liberação. 6. Apelação do Ibama e remessa necessária a que se dá provimento para reformar a sentença e denegar a segurança vindicada na ação mandamental. 7. Honorários advocatícios incabíveis na espécie (art. 25 da Lei nº 12.016/2009) (AMS 0005229- 11.2012.4.01.3603; Relator(a) DESEMBARGADOR FEDERAL CARLOS AUGUSTO PIRES BRANDÃO; Origem TRF - PRIMEIRA REGIÃO; Órgão julgador QUINTA TURMA; Fonte da publicação PJe 19/11/2024) Grifei.
+
+As decisões dos Tribunais e a legislação vigente obstam, portanto, a liberação imediata do objeto envolvido em infração ambiental e a colocação do proprietário do bem apreendido como fiel depositário de forma automática. Com efeito, a Administração, que apreendeu o veículo, é que deve aquilatar, segundo juízo de conveniência e oportunidade, a quem irá entregar a posse do bem na condição de depositário fiel.
+
+Nesse contexto, a revogação da medida liminar concedida previamente é medida que se impõe.
+
+Ainda, considerando o uso indevido posterior do veículo por ente municipal (Prefeitura de Itupiranga), sem autorização judicial e com evidente desvio de finalidade, é cabível determinar o imediato retorno do bem à guarda do IBAMA, com posterior destinação nos termos legais.
+
+III - DISPOSITIVO
+
+Ante o exposto, julgo improcedentes os pedidos formulados por T. S. Indústria e Comércio de Carvão Ltda., nos autos da Ação Anulatória de Auto de Infração Ambiental c/c Pedido de Restituição de Bem Apreendido.
+
+Em face do exposto:
+
+Mantenho a validade do Auto de Infração e do Auto de Apreensão ambiental lavrados pelo IBAMA;
+
+Determino o retorno do veículo apreendido (caminhão VW 24.280, placa QEG1J55) à guarda do IBAMA, para regular prosseguimento do processo administrativo;
+
+Revogo a tutela de urgência anteriormente deferida.
+
+Condeno a parte autora ao pagamento das custas processuais e honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor da causa, nos termos do art. 85, §2º, do Código de Processo Civil.
+
+Intimem-se.
+
+Brasília, data e assinatura no rodapé.
+
+HIRAM ARMENIO XAVIER PEREIRA
+
+Juiz Federal
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

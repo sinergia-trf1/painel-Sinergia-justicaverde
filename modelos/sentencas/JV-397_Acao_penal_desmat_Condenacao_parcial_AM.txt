@@ -1,0 +1,302 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-397
+Ação penal · Desmatamento, flora e madeira · Condenação parcial
+Processo: 1015883-07.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 18/04/2025
+Resultado: Condenação parcial
+Temas: Desmatamento, flora e madeira
+Pontos enfrentados: Art. 38 a 50-A da Lei 9.605 (flora); Dosimetria da pena; Terra pública e Terra Legal; Imagens de satélite (PRODES/DETER); Embargo da área
+Municípios citados: Apuí
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1015883-07.2020.4.01.3200
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ALCIDES INACIO LAUSCHNER
+
+REPRESENTANTES POLO PASSIVO: ANDERSON VIEIRA DOS SANTOS - SP351050
+
+SENTENÇA
+
+RELATÓRIO
+
+O Ministério Público Federal ofereceu denúncia em face de Alcides Inácio Lauschner pela prática, em tese, dos crimes previstos no artigo 50-A e artigo 41 da Lei nº 9.605/98, em concurso material com fundamento no artigo 69 do Código Penal.
+
+O órgão ministerial alega, em resumo, o seguinte: (a) O acusado, no período compreendido entre 2016 e 07/08/2018, teria destruído 1.143 hectares de floresta amazônica primária, localizada no interior do Projeto de Assentamento Rio Juma, município de Apuí/AM, com o uso de fogo e sem a devida licença ambiental; (b) A materialidade e a autoria foram evidenciadas por meio do Auto de Infração nº 432/18- GEFA, do Auto de Infração nº 443/18-GEFA, do Termo de Embargo/Interdição nº 052/18- GEFA, do Relatório Técnico de Fiscalização nº 611/18-GEFA e da Informação de Polícia Judiciária nº 353/2021.
+
+Com base nesses fatos, o Ministério Público Federal requereu: (a) O recebimento da denúncia; (b) A citação do denunciado para responder aos termos da ação penal; (c) A condenação do acusado nos termos legais; (d) A fixação de valor mínimo para reparação dos danos ambientais, nos termos do artigo 20 da Lei nº 9.605/98.
+
+Foi proferida decisão (ID 1360737775) determinando: (a) O recebimento da denúncia; (b) A alteração da classe processual de Inquérito Policial para Ação Penal – Procedimento Ordinário; (c) A citação do acusado, com as advertências legais do artigo 396 do Código de Processo Penal; (d) A comunicação da Defensoria Pública da União, caso haja declaração de hipossuficiência.
+
+O acusado Alcides Inácio Lauschner foi regularmente citado em 21/11/2022, tendo apresentado resposta à acusação (ID 1477788389), na qual: (a) Requereu a reclassificação da infração administrativa para o art. 52 do Decreto 6.514/08; (b) Alegou atipicidade da conduta e desproporcionalidade das sanções aplicadas; (c) Requereu o reconhecimento de atenuantes previstas no art. 14 da Lei nº 9.605/98 e a redução da multa.
+
+Foi proferida decisão (ID 2043400159), pela qual: (a) Indeferiu-se o pedido de absolvição sumária, com fundamento no artigo 397 do CPP; (b) Determinou-se o prosseguimento do feito com designação de audiência de instrução e julgamento por videoconferência.
+
+Foi realizada audiência de instrução e julgamento em 11/03/2024 (ID 2077154169), na qual: (a) O réu não compareceu por dificuldades técnicas de conexão (zona rural); (b) As testemunhas de acusação não foram ouvidas: Enio José Botelho encontrava-se falecido e Uziel Sevalho da Silva havia sido afastado judicialmente em razão da Operação Arquimedes; (c) O Ministério Público Federal desistiu da oitiva das testemunhas, pedido homologado pelo Juízo; (d) Foi redesignada audiência para o interrogatório do réu.
+
+A audiência de instrução e julgamento foi novamente realizada em 01/04/2024 (ID 2111072190), oportunidade em que: (a) O réu Alcides Inácio Lauschner compareceu e exerceu o direito ao silêncio quanto aos fatos imputados; (b) O Ministério Público Federal nada requereu na fase do artigo 402 do CPP; (c) A defesa requereu a expedição de ofícios ao IPAAM e IBAMA e prazo para juntada de documentos.
+
+O Ministério Público Federal apresentou alegações finais (ID 2163936974), nas quais: (a) Requereu a condenação do acusado exclusivamente pelo crime do art. 50- A da Lei nº 9.605/98, com aplicação da causa de aumento prevista no §2º do mesmo artigo, tendo em vista a área desmatada superior a 1.000 ha; (b) Requereu a desclassificação do crime previsto no art. 41 da Lei nº 9.605/98, por ausência de provas em juízo quanto ao uso do fogo; (c) Sugeriu a fixação de regime inicial aberto e a substituição da pena por restritivas de direitos; (d) Considerou atenuante a baixa instrução do réu (art. 14, I, da Lei 9.605/98) e agravante a motivação econômica (art. 15, II, “a”); (e) Requereu a procedência parcial da ação penal, com aplicação de pena adequada.
+
+A defesa apresentou documentos (ID 2127786359), alegando, em suas razões finais, inexigibilidade de conduta diversa em razão de necessidade econômica do réu para subsistência, bem como reafirmou a tese de atipicidade e desproporcionalidade das sanções administrativas.
+
+É o relatório. Passo a decidir.
+
+FUNDAMENTAÇÃO
+
+PRESSUPOSTOS DE ADMISSIBILIDADE
+
+O feito apresenta-se em condições regulares para julgamento de mérito. A denúncia ofertada pelo Ministério Público Federal preenche os requisitos do artigo 41 do Código de Processo Penal, contendo a exposição do fato criminoso com todas as suas
+
+circunstâncias, a qualificação do acusado, a classificação do crime e o rol de testemunhas.
+
+O réu foi devidamente citado e apresentou resposta à acusação. As partes foram regularmente intimadas para os atos processuais, garantindo-se o contraditório e a ampla defesa. Não se vislumbram vícios formais capazes de macular a marcha processual ou de comprometer a validade dos atos instrutórios.
+
+O juízo competente foi regularmente provocado, inexistindo arguição de incompetência ou de outras causas de nulidade processual absoluta. Não há preliminares pendentes de análise e tampouco foram verificadas hipóteses de extinção da punibilidade.
+
+Verifico, ainda, que o feito se desenvolveu de maneira escorreita, com observância das garantias processuais fundamentais, sendo possível avançar para o exame do mérito da imputação penal.
+
+DO CRIME DE DESMATAMENTO (ART. 50-A, DA LEI N.º 9.605/98)
+
+Da materialidade
+
+Trata-se de ação penal promovida pelo Ministério Público Federal em face de Alcides Inácio Lauschner, imputando-lhe a prática do crime previsto no artigo 50-A da Lei nº 9.605/98, consistente em destruir ou danificar floresta nativa localizada em terras públicas, sem a devida autorização do órgão ambiental competente, conduta esta praticada, segundo a acusação, entre os anos de 2016 e 07 de agosto de 2018, no interior do Projeto de Assentamento PA RIO JUMA, zona rural do município de Apuí/AM.
+
+A denúncia foi recebida em 17/10/2022 (ID 1360737775), com base nos elementos colhidos no Inquérito Policial nº 2020.0064704-SR/PF/AM e na documentação produzida no procedimento administrativo ambiental instaurado pelo Instituto de Proteção Ambiental do Estado do Amazonas (IPAAM), especialmente os Autos de Infração, o Termo de Embargo e o Relatório Técnico de Fiscalização.
+
+O art. 50-A, da Lei nº 9.605/98 tipifica o ato de “desmatar, explorar economicamente ou degradar floresta, plantada ou nativa, em terras de domínio público ou devolutas, sem autorização do órgão competente” cuja pena é de reclusão de 2 (dois) a 4 (quatro) anos e multa.
+
+O tipo penal se volta para a tutela do meio ambiente, em especial a flora, buscando a proteção das florestas situadas em terras de domínio público ou devolutas contra desmatamento, exploração econômica ou degradação, tendo com elementos normativos a expressão “floresta” bem como a condição de que as condutas do tipo sejam perpetradas “sem autorização do órgão competente”.
+
+Ademais, exige-se que a conduta seja dolosa, ou seja, com a vontade livre e consciente de desmatar, explorar economicamente ou degradar florestas públicas ou localizadas em terras devolutas, sem a devida autorização.
+
+A materialidade delitiva encontra-se amplamente demonstrada nos autos, por
+
+meio de um conjunto probatório robusto e convergente. O Auto de Infração nº 432/18- GEFA, lavrado por fiscais do IPAAM em 07/08/2018, atestou a supressão de vegetação primária da floresta amazônica em área de 1.143 hectares, sem qualquer licença ambiental válida, no interior de imóvel rural situado no PA RIO JUMA. No mesmo ato, foi lavrado o Termo de Embargo nº 052/18-GEFA, impondo a paralisação das atividades na área degradada.
+
+O Relatório Técnico de Fiscalização n. 611/18-GEFA descreve em detalhes a vistoria realizada no local, indicando que a supressão ocorreu por meio de uso de motosserras e foices, visando à implantação de pastagem para criação de gado, com destruição da vegetação nativa classificada como floresta primária. A constatação foi registrada com dados georreferenciados, coordenadas precisas e imagens LANDSAT-8, o que confere elevado grau de fidedignidade técnica à constatação.
+
+Os elementos colhidos no inquérito policial confirmam e reforçam os dados administrativos. A Informação de Polícia Judiciária nº 353/2021, elaborada pela Polícia Federal, concluiu que a área desmatada pertence à Fazenda J4, de titularidade de A l c i d e s
+
+I n á c i o
+
+L a u s c h n e r
+
+( C A R
+
+n º
+
+A M - 1 3 0 0 1 4 4 -
+
+E96E963433AB47E3BA52C9E5F0D1149D), inserida em terras da União no contexto do assentamento PA RIO JUMA, conforme certificado pelo INCRA. A análise comparativa de imagens de satélite confirmou alteração da cobertura vegetal na área entre os anos de 2016 e 2018, coincidindo com o período descrito na exordial acusatória.
+
+Não há, nos autos, qualquer elemento técnico que ponha em dúvida a exatidão das medições, das coordenadas ou da metodologia utilizada para a identificação e quantificação da área degradada. Ao contrário, os documentos possuem fé pública, foram produzidos por agentes devidamente investidos em suas funções legais e convergem para uma única narrativa factual.
+
+A própria defesa, ao apresentar resposta à acusação e alegações finais, não negou a ocorrência da supressão, tampouco apresentou prova em sentido contrário, limitando-se a discutir a qualificação jurídica da conduta no âmbito administrativo e a alegar razões econômicas para a prática do ato, o que, mesmo se comprovado, não afasta a configuração do ilícito penal.
+
+Dessa forma, diante da farta documentação técnica, da ausência de impugnação relevante quanto à ocorrência do fato e da verificação positiva da extensão e da localização da área suprimida, entendo plenamente demonstrada a materialidade do crime ambiental previsto no artigo 50-A da Lei nº 9.605/98.
+
+Da autoria
+
+A autoria do crime ambiental previsto no art. 50-A da Lei nº 9.605/98 é atribuída de forma clara, direta e respaldada por múltiplos elementos probatórios a Alcides Inácio Lauschner, conforme exaustivamente documentado na fase investigativa e corroborado ao longo da instrução processual penal.
+
+O início da apuração deu-se por intermédio do Auto de Infração nº 432/18- GEFA, lavrado pelo IPAAM em 07/08/2018, em decorrência de ação fiscalizatória realizada no local dos fatos, na qual o réu foi identificado pessoalmente pelos fiscais
+
+ambientais como o responsável pela área onde se constatou a supressão não autorizada de 1.143 hectares de vegetação primária da Floresta Amazônica. No mesmo ato, foi lavrado o Termo de Embargo nº 052/18, restringindo o uso da área.
+
+A abordagem dos fiscais foi registrada por meio do Relatório Técnico de Fiscalização nº 611/18-GEFA, o qual detalha que a área desmatada integra a chamada “Fazenda J4”, situada no interior do Projeto de Assentamento PA RIO JUMA, sob domínio da União.
+
+Ainda, consta no relatório que o réu reconheceu, espontaneamente e sem coação, ser o proprietário da área e o responsável direto pela supressão florestal, informando que seu objetivo era a formação de pastagem para atividade pecuária extensiva.
+
+Essas informações foram posteriormente confirmadas e detalhadas pela Informação de Polícia Judiciária nº 353/2021, elaborada no curso do IPL nº 2020.0064704-SR/PF/AM. A análise técnica realizada pela Polícia Federal, com base em imagens de satélite (LANDSAT-8), cruzamento de dados geoespaciais e informações do Cadastro Ambiental Rural, indicou com precisão que a área objeto da supressão c o r r e s p o n d e
+
+à q u e l a
+
+r e g i s t r a d a
+
+n o
+
+C A R
+
+n º
+
+A M - 1 3 0 0 1 4 4 -
+
+E96E963433AB47E3BA52C9E5F0D1149D, em nome de Alcides Inácio Lauschner.
+
+Ademais, o INCRA confirmou que o réu detém cadastro como beneficiário de parcela localizada no assentamento PA RIO JUMA, reforçando o vínculo jurídico e fático entre o acusado e o imóvel rural impactado.
+
+Registre-se que a confissão extrajudicial do réu, ainda que não reiterada em juízo, foi prestada espontaneamente, em ambiente de fiscalização administrativa, sem qualquer indício de vício ou coação, e encontra-se amplamente corroborada pelos demais elementos objetivos dos autos, o que lhe confere plena validade e eficácia probatória, nos termos do art. 197 do Código de Processo Penal. A ausência de retratação formal e a inexistência de alegações de nulidade ou irregularidade no ato de fiscalização reforçam sua credibilidade.
+
+Durante a instrução processual, o réu exerceu o direito constitucional ao silêncio no interrogatório judicial, conduta que, embora legítima e assegurada pelo art. 186 do CPP, não impede a valoração das provas previamente colhidas, sobretudo quando estas são harmônicas, consistentes e oriundas de fontes oficiais.
+
+Ressalte-se que a postura adotada pelo acusado ao longo do processo administrativo ambiental corrobora o dolo na conduta praticada. A defesa administrativa apresentada perante o IPAAM (ID 2127786359) não negou a autoria do desmatamento, tampouco alegou ignorância quanto à necessidade de licenciamento ambiental. Limitou-se a argumentar em torno da dosimetria da penalidade aplicada, da tipificação normativa adotada e da intenção de firmar eventual Termo de Ajustamento de Conduta (TAC), demonstrando, inclusive, conhecimento das normas ambientais aplicáveis.
+
+A alegação de que o ato foi praticado por necessidade econômica ou em decorrência da ausência de alternativas viáveis para a subsistência carece de comprovação idônea. Não se produziu nos autos qualquer elemento que indique estado
+
+de miserabilidade, insegurança alimentar ou impossibilidade concreta de manutenção do sustento por meios lícitos.
+
+A mera menção à "necessidade" não configura, por si só, excludente de ilicitude ou de culpabilidade, sendo inaplicável a tese de inexigibilidade de conduta diversa sem prova robusta e contextualizada que a fundamente, conforme exigido pela jurisprudência pacífica dos tribunais superiores.
+
+É notório que o direito ambiental impõe ao proprietário ou possuidor rural o dever de diligência na gestão dos recursos naturais sob sua responsabilidade, devendo este agir segundo os princípios da precaução, prevenção e responsabilidade.
+
+No caso dos autos, o réu deliberadamente suprimira vegetação primária em larga escala, sem promover qualquer requerimento ou consulta prévia aos órgãos competentes, infringindo frontalmente a legislação ambiental.
+
+Diante da ampla documentação oficial, da confissão extrajudicial, da ausência de impugnação relevante quanto à autoria e da evidência de vontade dirigida à finalidade econômica, reputo plenamente caracterizado o elemento subjetivo do tipo penal (dolo direto), na medida em que o réu agiu com ciência da ilicitude e vontade de alcançar os resultados ambientais danosos.
+
+Assim, a autoria do crime ambiental previsto no art. 50-A da Lei nº 9.605/98, com incidência da causa de aumento do §2º (área superior a mil hectares), esta demonstrada em relação ao acusado Alcides Inácio Lauschner.
+
+Da tipicidade da conduta
+
+A materialidade e a autoria do réu quanto ao delito ambiental em análise encontram-se amplamente comprovadas por meio de elementos probatórios robustos. Contudo, cumpre nesta etapa destacar e aprofundar a análise da tipicidade da conduta imputada ao réu, sob o enfoque da conformidade entre o fato narrado e o tipo penal previsto no artigo 50-A da Lei nº 9.605/98.
+
+Diz o caput do referido artigo: "Destruir ou danificar florestas nativas ou plantadas, ou vegetação fixadora de dunas, protetora de mangues, objeto de especial preservação, mesmo que em formação, em terras de domínio público ou devolutas, sem autorização do órgão competente."
+
+A norma tutela bens jurídicos de elevado valor constitucional e coletivo: o meio ambiente ecologicamente equilibrado, o patrimônio natural da União, e os interesses difusos da coletividade, em especial no que se refere à proteção da vegetação nativa de áreas públicas.
+
+Por sua vez, a conduta típica exige, para sua configuração, a ação de destruir ou danificar vegetação nativa em terras públicas, sem a devida autorização ambiental.
+
+No presente caso, os elementos dos autos indicam com clareza a prática de supressão de vegetação nativa em área de 1.143 hectares, localizada no interior do Projeto de Assentamento Rio Juma, conforme certidão do INCRA e imagens
+
+georreferenciadas colacionadas aos autos.
+
+Trata-se, portanto, de terra pública de domínio da União, cujo uso está vinculado a fins específicos, não podendo ser objeto de ocupação ou exploração indiscriminada e sem autorização dos órgãos competentes.
+
+A conduta do réu subsume-se integralmente à descrição típica. A destruição da vegetação nativa foi comprovada por imagens de satélite e relatório técnico do IPAAM (RTF nº 611/18-GEFA), tendo sido realizada com o objetivo de implantação de pastagem para pecuária extensiva. O próprio investigado, identificado no local, confessou informalmente que realizava o desmate com essa finalidade, sem jamais apresentar qualquer documento autorizativo.
+
+Ressalta-se que, para a configuração do tipo penal, não é exigida a demonstração de dolo específico, bastando o dolo genérico, ou seja, a consciência e vontade de realizar a ação típica. No caso, o réu atuou de forma voluntária, consciente e dirigida à realização do resultado naturalístico, qual seja, a destruição da cobertura florestal.
+
+A jurisprudência do Superior Tribunal de Justiça é pacífica no sentido de que a tipicidade do art. 50-A exige apenas a destruição ou dano em vegetação nativa em terras públicas sem autorização, sendo irrelevante a demonstração de efetivo prejuízo ambiental ou a ocorrência de reincidência administrativa:
+
+"É irrelevante, para a tipificação do delito do art. 50-A da Lei 9.605/98, o grau de prejuízo ambiental efetivo causado pela supressão de vegetação, bastando a realização da conduta em área protegida ou de domínio público, sem prévia autorização do órgão competente." (AgRg no REsp 1.783.258/AM, Rel. Min. Reynaldo Soares da Fonseca, 5ª T., j. 12/03/2019).
+
+A ausência de autorização ambiental para a intervenção na vegetação primária foi devidamente certificada nos autos e jamais foi apresentada licença válida por parte do réu.
+
+Conclui-se, pois, pela tipicidade formal e material da conduta, uma vez que os elementos do tipo penal — conduta, objeto jurídico, objeto material, e resultado naturalístico — encontram-se plenamente presentes e comprovados nos autos.
+
+Portanto, o conjunto probatório, formado por documentos oficiais, declarações administrativas, imagens de satélite, dados de georreferenciamento e informações técnicas produzidas tanto por órgãos ambientais quanto pela Polícia Federal, permite concluir pela materialidade e autoria do crime previsto no artigo 50-A da Lei nº 9.605/98.
+
+Ademais, o parágrafo 2º do artigo 50-A prevê causa de aumento de pena quando a área desmatada for superior a 1.000 hectares. No caso, conforme apurado pelos autos de infração e relatório técnico, a área devastada alcançou 1.143 hectares, o que impõe a incidência do referido majorante.
+
+Desse modo, considerando que a área desmatada pelo réu ultrapassou os 1.000 hectares, é caso de incidência da causa de aumento de pena prevista no §2º do referido dispositivo legal.
+
+DO CRIME DO ART. 41 DA LEI Nº 9.605/98
+
+A denúncia do Ministério Público Federal incluiu, além do crime de desmatamento tipificado no art. 50-A da Lei nº 9.605/98, a imputação referente ao art. 41 da mesma lei, que dispõe: "Provocar incêndio em mata ou floresta."
+
+Contudo, ao longo da instrução criminal, não foram colhidos elementos suficientes a comprovar, de forma segura e individualizada, que o réu tenha praticado a conduta de provocar incêndio, nos termos exigidos pelo tipo penal em questão.
+
+Embora o Auto de Infração nº 443/18-GEFA e o Relatório Técnico de Fiscalização nº 611/18 façam menção à presença de vestígios de uso de fogo na área objeto da fiscalização, tais documentos possuem natureza administrativa e foram produzidos de forma unilateral. Não houve, na fase judicial, confirmação da autoria por meio de prova testemunhal ou pericial conclusiva.
+
+A prova oral, que poderia corroborar a imputação, restou prejudicada. As duas testemunhas arroladas pelo órgão acusador — fiscais ambientais responsáveis pela lavratura do auto — não foram ouvidas em juízo: um por motivo de falecimento (Enio José Botelho) e outro em razão de afastamento por decisão judicial (Uziel Sevalho da Silva).
+
+Ademais, o réu optou por exercer o direito ao silêncio durante o interrogatório, não havendo, portanto, nenhum elemento de prova produzido sob contraditório que comprove sua responsabilidade direta e consciente pela ação de provocar incêndio na vegetação.
+
+Ainda que o uso de fogo em desmatamentos seja prática comum, a imputação penal requer prova inequívoca do nexo entre a conduta e o resultado típico, o que não se demonstrou no presente caso.
+
+A mera menção à existência de “focos de calor” ou “vestígios de queimada” não é suficiente para sustentar juízo condenatório no âmbito penal, que exige certeza positiva da autoria e da materialidade, aferida sob o crivo do contraditório e da ampla defesa.
+
+Em vista disso, impõe-se o reconhecimento da insuficiência de provas quanto ao crime previsto no art. 41 da Lei nº 9.605/98, sendo cabível a absolvição com fundamento no art. 386, inciso VII, do Código de Processo Penal.
+
+INDIVIDUALIZAÇÃO DA PENA
+
+Passa-se à aplicação da pena, em atenção ao critério trifásico previsto no artigo 68 do Código Penal, com as adaptações exigidas pela Lei nº 9.605/98.
+
+1ª Fase – Análise das Circunstâncias Judiciais (art. 59 do CP)
+
+As circunstâncias judiciais são todas favoráveis ao réu. A culpabilidade não se apresenta exacerbada, os antecedentes são inexistentes no âmbito penal, a conduta social e a personalidade não foram objeto de desabono nos autos. Os motivos do crime revelam finalidade econômica, própria das infrações ambientais de caráter patrimonial, sem particular reprovabilidade. As circunstâncias da infração e suas consequências, embora atinjam área de relevante extensão ambiental, já são contempladas pela causa de aumento prevista no §2º do art. 50-A da Lei 9.605/98, o que impede a sua valoração nesta fase, sob pena de bis in idem. O comportamento da vítima, neste caso inexistente, não interfere na análise.
+
+Dessa forma, fixo a pena-base no mínimo legal de 02 anos de reclusão e 10 dias multa.
+
+2ª Fase – Agravantes e Atenuantes (arts. 61 e 65 do CP; arts. 14 e 15 da Lei 9.605/98)
+
+Incide como atenuante o disposto no art. 14, I, da Lei nº 9.605/98, em razão da baixa instrução do réu, circunstância evidenciada nos autos.
+
+Por outro lado, aplica-se a agravante prevista no art. 15, II, alínea “a”, da mesma lei, em razão de ter sido o delito motivado por interesse econômico vinculado à exploração pecuária extensiva, finalidade expressamente declarada pelo réu em sede administrativa.
+
+Diante da compensação entre a agravante e a atenuante, mantenho a pena provisória no mesmo patamar da pena-base de 02 anos de reclusão e 10 dias multa
+
+3ª Fase – Causas de Aumento e de Diminuição
+
+Incide a causa de aumento prevista no §2º do art. 50-A da Lei nº 9.605/98, uma vez que a área desmatada, conforme comprovado nos autos, ultrapassa 1.000 hectares, totalizando 1.143 ha. Assim, majoro a pena em 1 (um) ano, conforme autorizado pela legislação especial e em consonância com os princípios da proporcionalidade e da individualização da pena.
+
+Diante da incidência da causa de aumento de pena, torno definitivo a pena em 03 anos de reclusão e 25 dias multa.
+
+Valor da multa
+
+Fixo o dia-multa (segunda fase - art. 49, § 1º, do Código Penal) em valor correspondente a 1/30 do salário-mínimo vigente ao tempo do crime, dada a ausência de informações sobre a situação econômica do réu (art. 60 do Código Penal). Esse montante ser atualizado monetariamente quando da sua execução (art. 49, § 2º, do Código Penal).
+
+Regime inicial do cumprimento da pena
+
+Nos termos do artigo 33 do Código Penal, considerando que a pena definitiva ultrapassa não ultrapassa o patamar de 04 anos, o regime inicial de cumprimento de pena a ser fixado para o réu deve ser o ABERTO.
+
+Substituição da Pena Privativa de Liberdade (art. 44 do Código Penal)
+
+Nos termos do art. 44, inciso I, do CP, com a nova redação que lhe foi dada pela Lei nº 9.714/98: "As penas restritivas de direito são autônomas e substituem as privativas de liberdade, quando aplicada pena privativa de liberdade não superior a quatro anos e o crime não for cometido com violência ou grave ameaça à pessoa (...)".
+
+No caso dos autos, o réu foi condenado à pena inferior a quatro anos, em infração cometida sem violência ou grave ameaça à pessoa. Assim, estão presentes os requisitos objetivos para a substituição da pena privativa de liberdade pela restritiva de direitos. Conforme estabelece, ainda, o inciso III do citado art. 44, CP, com a redação introduzida pela Lei 9.714/98, a substituição somente será feita quando "a culpabilidade, os antecedentes, a conduta social e a personalidade do condenado, bem como os motivos e as circunstâncias indicarem que essa substituição seja suficiente".
+
+De acordo com as circunstâncias judiciais do art. 59, CP, já analisadas, encontram-se também presentes os requisitos subjetivos exigidos para a substituição da pena. Ademais, o acusado preenche os requisitos do inciso II, art. 44, CP, pois não há nos autos prova de que seja reincidente na prática de crime doloso. Diante disso, com fulcro nos arts. 43, inc. I; 44, incs. I, II e III, e § 2º, do Código Penal, substituo as penas privativas de liberdade imposta ao acusado por duas restritivas de direitos assim estabelecidas:
+
+1) Prestação pecuniária, no valor de 40 (quarenta) salários-mínimos, a ser revertida em favor de entidade pública ou privada com finalidade ambiental, a ser definida pelo juízo da execução, conforme art. 9º da Lei 9.605/98.
+
+2) Prestação de serviços à comunidade, a ser cumprida pelo réu à razão de 1 (uma) hora de tarefa por dia de condenação, preferencialmente junto a entidades de proteção ambiental, jardins públicos ou instituições congêneres.
+
+DISPOSITIVO
+
+Ante o exposto, julgo parcialmente procedente a pretensão punitiva estatal, para:
+
+1. Condenar o réu ALCIDES INÁCIO LAUSCHNER, nas sanções do artigo 50-A, caput, da Lei nº 9.605/98, com incidência da causa de aumento prevista em seu §2º, à pena privativa de liberdade que será cumprida em regime inicial aberto, a ser posteriormente substituída por duas penas restritivas de direitos, consistentes em:
+
+- Prestação pecuniária, no valor de 40 (quarenta) salários-mínimos, a ser revertida em favor de entidade pública ou privada com finalidade ambiental, a ser definida pelo juízo da execução, conforme art. 9º da Lei 9.605/98.
+
+- Prestação de serviços à comunidade, a ser cumprida pelo réu à razão de 1 (uma) hora de tarefa por dia de condenação, preferencialmente junto a entidades de proteção ambiental, jardins públicos ou instituições congêneres.
+
+2. Absolver o réu quanto ao crime previsto no artigo 41 da Lei nº 9.605/98,
+
+com fundamento no artigo 386, inciso VII, do Código de Processo Penal, por insuficiência de provas.
+
+Mínimo indenizatório
+
+Fixar o valor mínimo para reparação dos danos ambientais nos termos do artigo 20 da Lei nº 9.605/98, correspondente à restauração de 1.143 hectares de floresta amazônica, a ser apurado em liquidação de sentença, com base nos custos médios de recomposição ambiental.
+
+Custas processuais
+
+Condeno o réu ao pagamento das custas (art. 804 do CPP), ressalvada eventual isenção na fase de execução penal.
+
+Direito de recorrer em liberdade
+
+Por não estarem presentes os requisitos do art. 312 do CPP, concedo ao réu o direito de recorrer em liberdade, mantidas as condições da liberdade provisória já em vigor, inclusive a fiança anteriormente fixada, que deverá ser revertida ao pagamento da prestação pecuniária e da multa (art. 336 do CPP).
+
+Bens apreendidos
+
+Oficie-se à Polícia Federal para restituição de eventuais bens apreendidos e não relacionados diretamente ao crime ambiental ou objeto de perdimento.
+
+Providências finais:
+
+Com o trânsito em julgado: a) Lance-se a condenação no sistema SEEU; b) Oficie-se ao TRE para fins do art. 15, III, da Constituição Federal; c) Remetam-se os autos à contadoria para cálculo da multa e custas; d) Intime-se o réu para pagamento no prazo de 10 dias, sob pena de inscrição e cobrança nos termos do art. 51 do Código Penal; e) Oficie-se ao IBAMA para ciência da condenação.
+
+Publique-se. Registre-se. Intimem-se.
+
+De Brasília/DF para Manaus/AM, data do sistema.
+
+Diandra Pietraroia Bonfante
+
+Juíza Federal Substituta em auxílio
+
+Assinado eletronicamente por: DIANDRA PIETRAROIA BONFANTE - 18/04/2025

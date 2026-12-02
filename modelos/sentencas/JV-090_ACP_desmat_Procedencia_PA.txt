@@ -1,0 +1,162 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-090
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000099-43.2019.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Nexo causal; Responsabilidade objetiva e risco integral; Cadastro Ambiental Rural (CAR); Obrigação propter rem; Inversão do ônus da prova; Dano moral coletivo
+Municípios citados: Cumaru do Norte
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1000099-43.2019.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+INVENTARIANTE: JULIANA MARIA ALMEIDA DIAS
+
+REU: JOSE MAURICIO BICALHO DIAS, JULIANA MARIA ALMEIDA DIAS
+
+Advogados do(a) INVENTARIANTE: JACQUES MAURICIO FERREIRA VELOSO DE MELO - DF13558, JOSE WELLINGTON OMENA FERREIRA - DF28613, SUENY ALMEIDA DE MEDEIROS - DF20226, TATHIANA
+
+EMANUELLE BARBOSA DEL AGUILA VELOSO DE MELO - DF31367
+
+Advogados do(a) REU: JACQUES MAURICIO FERREIRA VELOSO DE MELO - DF13558, JOSE WELLINGTON OMENA FERREIRA - DF28613, SUENY ALMEIDA DE MEDEIROS - DF20226, TATHIANA EMANUELLE BARBOSA DEL AGUILA VELOSO DE MELO - DF31367
+
+SENTENÇA
+
+Tipo A - Resolução CJF 535/2006
+
+I - Relatório
+
+Trata-se de ação civil pública proposta pelo Ministério Público Federal e pelo IBAMA em face de José Maurício Bicalho Dias, com o objetivo de obter a condenação pela prática de desmatamento ilegal de 66,79 hectares no município de Cumaru do Norte/PA, ocorrido em 2017, dentro da Amazônia Legal, pleiteando-se a reparação integral do dano ambiental, com indenização por danos materiais e morais difusos e a recuperação da área degradada (ID 49093526).
+
+A petição inicial foi emendada para individualizar a conduta do réu e incluir documentos como o CAR e laudos técnicos, atendendo despacho anterior (ID 70553108). Após o falecimento do réu, foi requerida e deferida a citação da inventariante Juliana Maria Almeida Dias, por edital (IDs 227669425 e 1374306292).
+
+O espólio apresentou contestação (ID 1485535883), alegando inépcia da inicial, ausência de interesse processual, prescrição e impossibilidade de inversão do ônus da prova. Impugnou os pedidos de indenização, negando o nexo causal e a comprovação da posse ou responsabilidade.
+
+O MPF respondeu com réplica (ID 1772587093), reafirmando a robustez das provas obtidas por satélite e registros públicos, defendendo a responsabilidade objetiva e a reparação integral, com valores indicados para danos materiais (R$ 717.458,18) e morais (R$ 358.729,09).
+
+Na decisão de saneamento (ID 2130760004), o Juízo afastou as preliminares, reconheceu a imprescritibilidade da pretensão reparatória (Tema 999 do STF), inverteu o ônus da prova em desfavor do réu (Súmula 618 do STJ) e fixou os pontos controvertidos: existência de desmatamento, nexo causal e definição do valor indenizatório. Determinou às partes que especifiquem as provas a serem produzidas, no prazo legal.
+
+II - Fundamentação
+
+1. Preliminares e Prejudiciais de mérito
+
+Não há preliminares ou prejudiciais de mérito pendentes de apreciação.
+
+2. Mérito
+
+As questões suscitadas nos autos dizem respeito à responsabilização civil ambiental por desmatamento ilegal ocorrido em área de vegetação nativa da Amazônia Legal, sem autorização do órgão competente, com fundamento no regime jurídico da Política Nacional do Meio Ambiente (Lei nº 6.938/81), nos princípios constitucionais ambientais (art. 225 da CF), e no sistema processual de tutela coletiva.
+
+A análise demanda a apreciação de três eixos fundamentais: (i) a existência do dano ambiental, (ii) o nexo de causalidade com o espólio réu e (iii) a extensão da responsabilidade civil, incluindo a cumulação de obrigações de fazer e de indenizar, além da validade da inversão do ônus da prova.
+
+2.1. Responsabilidade Objetiva pelo Dano Ambiental
+
+Conforme a Constituição Federal de 1988, em seu art. 225, §3º, "as condutas e atividades lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados". Este dispositivo constitucional é reiterado pela Lei nº 6.938/81, em seu art. 14, §1º, que estabelece o regime de responsabilidade objetiva para o causador de danos ambientais. A responsabilidade objetiva se funda na teoria do risco integral, em que basta a comprovação do dano e do nexo causal entre a atividade lesiva e o prejuízo ao meio ambiente, não sendo necessária a demonstração de dolo ou culpa.
+
+2.2.Da natureza propter rem da obrigação ambiental
+
+A obrigação de reparar o dano ambiental possui natureza propter rem, vinculando-se ao bem jurídico — no caso, o imóvel rural — e não exclusivamente à conduta subjetiva do agente. A Súmula 623 do STJ pacificou esse entendimento:
+
+“As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+A responsabilização do proprietário da área — ainda que não tenha sido o autor direto da degradação — decorre da sua posição de titular de um bem que tem implicações socioambientais. O domínio de imóvel em área de preservação ou de floresta amazônica, como no presente caso, impõe um ônus ambiental, fundado no princípio da função socioambiental da propriedade rural.
+
+2.3.Da existência do dano ambiental e sua prova
+
+A materialidade do dano foi demonstrada por meio de laudos técnicos e documentos públicos, acostados aos autos:
+
+As imagens do PRODES/INPE (ID 49093543) registram a supressão de vegetação nativa no exercício de 2017, em área contínua de 66,79 hectares, dentro dos limites do imóvel cadastrado.
+
+O Demonstrativo de Alteração da Cobertura Vegetal, constante da petição inicial e da emenda (ID 86825149), delimita com precisão geográfica o polígono de desmatamento.
+
+O CAR vinculado ao réu (PA-1502764-60A4287CCECC4628A26430A337FFA98B), cruzado com os dados do SIGEF, SNCI e Terra Legal, identifica como titular da área desmatada o Sr. José Maurício Bicalho Dias.
+
+Tais elementos — públicos, técnicos e idôneos — são suficientes para a formação de juízo de probabilidade quanto à ocorrência do ilícito ambiental, nos moldes do princípio da precaução.
+
+É certo que a ausência de auto de infração ambiental não elide a configuração do ilícito ambiental. A função do auto de infração é administrativa, e não é requisito para a responsabilização civil. A própria jurisprudência tem reconhecido que a constatação técnica e pericial do dano basta, ainda que não haja processo sancionador administrativo paralelo.
+
+2.4. Do nexo de causalidade e da responsabilidade do espólio
+
+O segundo elemento da responsabilidade civil — o nexo causal — está satisfeito na medida em que os dados oficiais de georreferenciamento e registros fundiários vinculam diretamente o imóvel desmatado ao espólio do réu.
+
+O ponto de controvérsia está no fato de que o réu faleceu após a propositura da ação e, portanto, a demanda passou a tramitar contra o seu espólio, representado pela inventariante. Contudo, o falecimento do titular não extingue a obrigação, pois, nos termos do art. 1.997 do Código Civil e do art. 690 do CPC, os herdeiros respondem até o limite do valor do quinhão recebido, o que não impede a continuidade da ação para fins de reparação civil.
+
+A decisão de saneamento (ID 2130760004) corretamente inverteu o ônus da prova, nos termos do art. 373, §1º do CPC, fundamentando-se, ainda, na Súmula 618 do STJ, que dispõe:
+
+“A inversão do ônus da prova aplica-se às ações de degradação ambiental.”
+
+A parte ré não trouxe aos autos nenhum elemento probatório capaz de afastar o vínculo com a área degradada, tampouco produziu prova em sentido contrário às imagens ou registros. Assim, a presunção relativa de veracidade dos cadastros públicos resta intacta, configurando-se plenamente a responsabilidade civil ambiental do espólio demandado.
+
+3. Dever de Reparação e Indenização
+
+3.1. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverão promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+3.2. Indenização por Danos Materiais
+
+Conforme explanado acima, o dano ambiental narrado na inicial encontra-se devidamente comprovado, não havendo dúvida da supressão florestal de 66,79 hectares de floresta nativa no no município de Cumaru do Norte/PA, ocorrido em 2017, dentro da Amazônia Legal, sem autorização da autoridade ambiental competente, assim como não subsiste controvérsia acerca da responsabilidade pelo dano.
+
+No tocante a quantificação do dano material, a Nota Técnica 02001.000483/2016- 33 DBFLO/IBAMA dispõe para cada hectare de área desmatada o valor a ser indenizado é de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais). Sendo assim, considerar tal valor (66,79 ha x R$ 10.742,00 = R$ 717.458,18) é razoável para recuperação da área degradada. Importante frisar que, a despeito de o cálculo apresentado pelo Parquet ter sido produzido unilateralmente, pois confeccionado sem intervenção dos réus, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade dos demandados.
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206-64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+3.3. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 35.872,91 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802- 3.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+III – Dispositivo
+
+Ante o exposto, com fundamento no art. 487, I, do CPC, julgo procedente a Ação Civil Pública movida pelo Ministério Público Federal para e ratifico a tutela provisória para:
+
+Condenar o réu ao pagamento de indenização por danos materiais no valor de R$ 717.458,18, a ser atualizado (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública);
+
+Condenar o réu ao pagamento de indenização por danos morais no valor de R$ 35.872,91, correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+Condenar o réu à recomposição da área degradada indicada na inicial (66,79 ha). O réu deverão apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+Determinar que o réu apresente laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão,
+
+retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente. Intimem-se.
+
+Redenção-PA, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 02/04/2025

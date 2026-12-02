@@ -1,0 +1,128 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-403
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1016915-24.2024.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 11/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Embargo da área
+Municípios citados: Nova Mamoré
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1016915-24.2024.4.01.4100
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+AUTOR: MARIO GARCIA DE OLIVEIRA
+
+Advogados do(a) AUTOR: ALAN JHONES ROSA SILVA - MT21812/O, CLARI JOSE STUANI - MT21949/O
+
+REU: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – Relatório.
+
+Trata-se de ação anulatória de auto de infração ambiental c/c pedido de tutela provisória de urgência, ajuizada por Mário Garcia de Oliveira em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, visando à anulação do Auto de Infração nº 628175-D e do Termo de Embargo nº 555459-C, bem como a cessação de todos os efeitos decorrentes do processo administrativo ambiental nº 02024.000996/2008-76.
+
+O autor alega que foi autuado em 26/04/2008, por suposto desmatamento de 4,5 hectares de vegetação nativa (mata primária) sem autorização do órgão competente, em propriedade localizada no município de Nova Mamoré/RO. Foram lavrados o Auto de Infração e o Termo de Embargo/Interdição, com imposição de multa no valor de R$ 7.500,00.
+
+Com a inicial veio o Processo Administrativo SEI 02024.000996.200876 contendo Auto de Infração, Termo de Embargo, defesa administrativa, invocando o caráter de subsistência da exploração e a ausência de dolo ou intenção de degradação ambiental. Após tramitação, foi proferida decisão administrativa de homologação em 15/01/2015. Decorridos mais de três anos sem movimentação, o IBAMA reconheceu, em 17/09/2020, por meio da Decisão nº 8393929/2020-SUPES-RO, a ocorrência de prescrição intercorrente, com fundamento no art. 21 do Decreto nº 6.514/2008, extinguindo a pretensão punitiva.
+
+Na petição inicial, o autor alega que os efeitos do processo administrativo persistem
+
+indevidamente, em especial o embargo da área rural, o que inviabiliza sua produção agrícola. Requer o reconhecimento de que o embargo também está prescrito, a anulação dos atos administrativos e a concessão da justiça gratuita.
+
+A tutela provisória foi indeferida em decisão, que também negou a justiça gratuita (ID 2156629587).
+
+O IBAMA apresentou contestação (ID 2172096000), reconhecendo a prescrição da multa, mas defendendo a validade do embargo como medida cautelar e imprescritível, voltada à proteção ambiental.
+
+O autor apresentou réplica (ID 2173139227), sustentando que o embargo é acessório da penalidade prescrita, e que sua manutenção compromete o direito fundamental ao mínimo existencial. Requereu a procedência integral dos pedidos.
+
+É o relatório. Decido.
+
+II – Fundamentação
+
+Diz o art. 355, inciso I, do CPC que o juiz julgará antecipadamente o pedido quando não houver necessidade de produção de outras provas. Considerando, portanto, que o cerne da controvérsia repousa sobre matéria eminentemente jurídica, a documentação já acostada aos autos é suficiente para o enfrentamento do mérito da demanda, sendo desnecessária dilação probatória no feito.
+
+A controvérsia da demanda abrange nulidade de auto de infração e de termo de embargo, em virtude da ocorrência da prescrição intercorrente.
+
+Primeiramente, cabe destacar que, para um ato administrativo ser considerado nulo, é necessário que esteja eivado de vício que o torne ilegal.
+
+No caso em apreço, o Auto de Infração nº 628175-D e o processo administrativo ambiental nº 02024.000996/2008-76 seguiram a regularidade formal exigida. Inclusive, o autor Mario Garcia de Oliveira apresentou recurso administrativo, exercendo seu direito ao contraditório e à ampla defesa.
+
+Além disso, o próprio IBAMA reconheceu a ocorrência da prescrição intercorrente e a extinção da punibilidade, bem como determinou o lançamento da prescrição no SICAFI, para que não houvesse a cobrança da multa administrativa.
+
+Não há nos autos qualquer prova de cobrança judicial ou de inscrição em dívida, com relação à multa prescrita.
+
+Desta forma, os atos administrativos seguiram o princípio da legalidade, razão pela qual não é possível o reconhecimento de nulidade por ausência de fundamento.
+
+Por outro lado, deve ser feito o levantamento do Termo de Embargo nº 555459-C, em decorrência da prescrição intercorrente reconhecida no processo administrativo ambiental nº 02024.000996/2008-76.
+
+O IBAMA sustenta que o embargo possui natureza jurídica de medida cautelar ambiental,
+
+autônoma e imprescritível, vinculada à obrigação permanente de recuperação ambiental. Por outro lado, o autor argumenta que o embargo é acessório da penalidade administrativa, e que, com a prescrição da sanção principal, devem ser extintos também os atos que dela derivam.
+
+No caso concreto, o embargo não foi objeto de qualquer ato decisório autônomo ou reavaliação técnica posterior, foi lavrado como efeito direto do auto de infração, sem fundamentação própria, permanecendo por mais de 15 anos. Assim, em decorrência da natureza acessória do Termo de Embargo, havendo prescrição intercorrente no processo administrativo, os demais atos dele decorrentes também estão prescritos.
+
+A prescrição intercorrente encerra a instância da responsabilização administrativa, mas não impede a responsabilização civil e criminal, devido à independência entre elas.
+
+A jurisprudência do Tribunal Regional Federal da 1ª Região já se manifestou de forma clara e expressa no sentido de que:
+
+DIREITO ADMINISTRATIVO E AMBIENTAL. REMESSA NECESSÁRIA E APELAÇÃO CÍVEL.
+
+PRESCRIÇÃO INTERCORRENTE. AUTO DE INFRAÇÃO E TERMO DE EMBARGO.
+
+PROCESSO ADMINISTRATIVO PARALISADO POR MAIS DE TRÊS ANOS. INTERRUPÇÃO
+
+DA PRESCRIÇÃO. ATOS DE MERA MOVIMENTAÇÃO PROCESSUAL. INEXISTÊNCIA.
+
+HONORÁRIOS MAJORADOS. APELAÇÃO E REMESSA NECESSÁRIA DESPROVIDOS. I.
+
+CASO EM EXAME 1. Remessa necessária e apelação interposta pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) contra sentença que reconheceu a prescrição intercorrente e determinou a anulação do Termo de Embargo nº 0238738/C, cancelando o Auto de Infração nº 380520/D. 2. O processo administrativo apurava a destruição de 17,57 hectares de floresta, área de preservação especial, sem a devida licença ambiental. 3. A sentença de primeiro grau baseou-se na paralisação do processo por mais de três anos, sem qualquer ato interruptivo válido, conforme o art. 1º, §1º, da Lei nº 9.873/1999. II. QUESTÃO EM DISCUSSÃO 4. A controvérsia reside em saber se houve ou não a prescrição intercorrente no âmbito do processo administrativo, considerando a ausência de atos interruptivos válidos durante o período de paralisação. 5. Questiona-se, ainda, se os atos processuais de mera movimentação interna no IBAMA seriam suficientes para interromper o prazo prescricional. III. RAZÕES DE DECIDIR 6. A prescrição intercorrente está prevista no art. 1º, §1º, da Lei nº 9.873/1999 e no art. 21, §2º, do Decreto nº 6.514/2008, ocorrendo quando o processo administrativo permanece paralisado por mais de três anos, sem julgamento ou despacho válido. 7. A jurisprudência do Superior Tribunal de Justiça (Tema nº 328) e deste Tribunal Regional Federal é no sentido de que atos de mera movimentação ou encaminhamento interno, sem efetivo impulso processual, não interrompem o prazo prescricional. 8. No caso concreto, a lavratura do Auto de Infração nº 380520/D e do Termo de Embargo nº 0238738/C ocorreu em 06/05/2009, e, conforme reconhecido pela própria autarquia, não houve atos interruptivos válidos até a decisão administrativa revisional de 26/09/2019. 9. A jurisprudência desta Corte é clara ao considerar que a prescrição abrange a infração como um todo, incluindo o termo de embargo, sendo descabida sua manutenção após o reconhecimento da prescrição. IV. DISPOSITIVO E TESE 10. Recurso de apelação e remessa necessária desprovidos. Honorários advocatícios majorados em 1% sobre o valor fixado em primeiro grau, nos termos do art. 85, §11, do CPC. Tese de julgamento: "1. Configura-se a prescrição intercorrente no processo administrativo paralisado por mais de três anos, sem julgamento ou despacho válido, conforme o art. 1º, §1º, da Lei nº 9.873/1999 e o art. 21, §2º, do Decreto nº 6.514/2008. 2. Atos de mera movimentação processual interna não têm o condão de interromper
+
+o prazo prescricional. 3. A prescrição administrativa alcança a infração como um todo, tornando insubsistente o auto de infração e o respectivo termo de embargo." Legislação relevante citada: Lei nº 9.873/1999, art. 1º, §1º e art. 2º; Decreto nº 6.514/2008, art. 21 e §2º; CPC, art. 85, §11. Jurisprudência relevante citada: STJ, Tema nº 328, REsp nº 1115078/RS, Rel. Min. Herman Benjamin; TRF1, AC 1004615-24.2019.4.01.3900, Juiz Federal Mark Yshida Brandão, Sexta Turma, PJe 25/10/2023; TRF1, AG 1027151-55.2020.4.01.0000, Des. Federal Daniel Paes Ribeiro, Sexta Turma, PJe 27/09/2022.
+
+(TRF1, 11ª Turma, Apelação nº. 1002393-53.2023.4.01.3606, PJe 19/03/2025 )
+
+Portanto, como a prescrição abrange a infração administrativa como um todo, é descabida a manutenção do Termo de Embargo após o reconhecimento da prescrição intercorrente.
+
+Por fim, também é preciso ressaltar que a medida de embargo, ainda que cautelar, não possui um fim em si mesmo. O IBAMA alega a necessidade do embargo para proteger o meio ambiente, mas sequer demonstra que há risco de continuidade do dano ambiental, após quase 17 anos da lavratura do Auto de Infração nº. 555459 datado em 26/08/2008. Não se pode manter o embargo sem qualquer fundamentação em concreto.
+
+III – Dispositivo
+
+Ante o exposto, julgo PARCIALMENTE PROCEDENTES os pedidos contidos na petição inicial, resolvendo o mérito nos termos do art. 487, I, do CPC, para determinar que o IBAMA proceda ao levantamento do Termo de Embargo nº. 555459-C, em virtude da ocorrência da prescrição intercorrente reconhecida no processo administrativo ambiental nº 02024.000996/2008-76.
+
+Tendo em vista a sucumbência mínima da parte autora (art. 86, parágrafo único, do CPC), condeno a parte ré ao pagamento de honorários advocatícios, a serem fixados com base no valor da causa e nos percentuais mínimos previstos nos incisos I a V do § 3º do art. 85 do CPC, observando-se os limites das cinco faixas ali referidas, nos termos do art. 85, § 4º, II e III, e § 5º, todos do CPC.
+
+Condeno, ainda, a parte ré ao pagamento das custas antecipadas pela parte autora, mas isento das custas remanescentes (art.4º da Lei 9.289/96).
+
+Sentença não sujeita a reexame necessário.
+
+Havendo apelação, intime-se a parte contrária para contrarrazões, no prazo legal e, em seguida, remetam-se os autos ao TRF da 1ª Região.
+
+Sem recurso, certifique-se o trânsito em julgado e intimem-se.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília/DF, 11 de abril de 2025.
+
+(Assinado eletronicamente)
+
+RENATA PINTO ANDRADE
+
+Juíza Federal Substituta em auxílio na 5ª Vara Federal Ambiental e Agrária da SJRO
+
+Assinado eletronicamente por: RENATA PINTO ANDRADE - 11/04/2025

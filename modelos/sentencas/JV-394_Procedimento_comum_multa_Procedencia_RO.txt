@@ -1,0 +1,123 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-394
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência
+Processo: 1015401-36.2024.4.01.4100
+Juízo: não identificado (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: não identificada
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Embargo da área; Cadastro Ambiental Rural (CAR)
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5a Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1015401-36.2024.4.01.4100
+
+CLASSE: PROCEDIMENTO COMUM cíVEL (7)
+
+POLO ATIVO: EDILENE DA COSTA SILVA
+
+REPRESENTANTES POLO ATIVO: MELINA DE SOUZA MARQUES - MT29433/O
+
+POLO PASSIVO•.INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVAS - IBAMA
+
+SENTENÇA
+
+Trata-se de ação anulatória ajuizada por EDILENE DA COSTA SILVA em desfavor do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA, objetivando a anulação do Auto de Infração n. U590YDL6 e do Termo de Embargo n. 8EPJYNYQ.
+
+A parte autora sustenta que atendeu aos requisitos legais para a supressão de vegetação nativa, dispondo de Cadastro Ambiental Rural (CAR) válido e Autorização de Supressão de Vegetação (ASV) emitida pelo órgão estadual competente, e que os documentos comprobatórios foram desconsiderados pela autoridade fiscalizadora. Inicial instruída com procuração e documentos.
+
+Decisão deferindo o pedido de liminar, determinando a suspensão dos efeitos do Termo de Embargo n. 8EPJYNYQ e do Auto de Infração n. U590YDL6 (ID 2150550659).
+
+O IBAMA apresentou contestação (ID 2160003517), aduzindo, em síntese, quanto à legalidade do processo administrativo e regularidade do termo de embargo, ao final, propôs reconvenção requerendo a reparação dos supostos danos ambientais causados pela autora.
+
+A autora apresentou impugnação à contestação e à reconvenção (ID 2168007936).
+
+Por fim, vieram os autos conclusos para julgamento.
+
+É o relatório.
+
+2. FUNDAMENTAÇÃO
+
+Inicialmente verifico que o objeto dos autos se encontra apto a um julgamento antecipado do mérito, visto que não há necessidade de produção de outras provas, ensejando a hipótese do art. 355, l, do CPC.
+
+Na presente fundamentação, será analisada primeiramente a ação originária e em seguida a reconvenção. 2.1. AÇÃO ORIGINÁRIA
+
+A questão dos autos cinge-se acerca de eventual nulidade de auto de infração e respectivo termo de embargo lavrados em área que possui autorização para desmate.
+
+O artigo 26 da Lei n. 12.651/2012 disciplina que:
+
+"A supressão de vegetação nativa para uso alternativo do solo, tanto de domínio público como de domínio privado, dependerá do cadastramento do imóvel no CAR, de que trata o art. 29, e de prévia autorização do órgão estadual competente do Sisnama' . Desse modo, a supressão de vegetação nativa em propriedades rurais está condicionada ao cadastramento do imóvel no Cadastro Ambiental Rural (CAR) e à prévia autorização do órgão ambiental competente. Na espécie, a parte autora demonstrou ter cumprido os requisitos legais, apresentando: o CAR do imóvel rural em questão; as Autorizações de Supressão de Vegetação emitidas pela Secretaria de Estado do Desenvolvimento Ambiental de Rondônia - SEDAM/RO, sendo a ASV n.0 030/2020, válida até 12/11/2021, e a ASV n.0 2011.9.2022.62898, emitida em 27/01/2022, válida por um ano, abrangendo a área de 311 ,9009 hectares, vinculadas ao processo SEI n.0 0028.372545/2021- 40 (ID 2150145373, p. 3-14).
+
+As informações técnicas constantes da impugnação (ID 2168007936), acompanhadas de imagens satelitais, confirmam que a supressão da vegetação ocorreu exclusivamente após a emissão das autorizações ambientais competentes, em conformidade com a legislação e os prazos estabelecidos.
+
+Ressalte-se que os atos administrativos impugnados estão sujeitos à presunção de legitimidade, a qual, entretanto, pode ser afastada quando houver prova em sentido contrário.
+
+No presente caso, constatou-se que o desmatamento de 236,08 hectares alegado pelo IBAMA está inserido dentro da área autorizada para supressão de vegetação, não havendo evidência de irregularidade, extrapolação ou dano não autorizado.
+
+A fundamentação apresentada nos autos administrativos carece de justificativa adequada para desconsiderar os documentos apresentados pela parte autora, que tramitou regularmente seus pedidos de autorização no sistema federal SINAFLOR.
+
+Nesse contexto, a ausência de motivação suficiente para desqualificar a documentação apresentada e o cumprimento dos requisitos previstos no art. 26 da Lei n. 12.651/2012 levam à nulidade do Auto de Infração n. U590YDL6 e do Termo de Embargo n. 8EPJYNYQ, nos termos do art. 50, II, da Lei n. 9.784/1999, que exige motivação clara para atos que imponham sanções.
+
+2.2. RECONVENÇÃO
+
+Quanto ao pleito reconvencional, em 02 de setembro de 2020, foi proferido julgado na APELAÇÃO / REMESSA NECESSÁRIA 1001775-59.2019.4.01.3603, pela Quinta Turma do Tribunal Regional Federal da Primeira Região, no qual houve mudança de entendimento quanto ao cabimento da reconvenção em demandas ajuizadas pelos autuados que pretendem a anulação, redução ou readequação das multas e embargos à atividade.
+
+Assentou-se quanto à ausência de conexão entre a demanda ordinária em que se discute as responsabilidades administrativa e civil, aquela subjetiva e pessoal, e o pleito reconvencional, cujo debate envolve a responsabilidade objetiva e propter rem, in verbis:
+
+PJe. ADMINISTRATIVO. PROCESSUAL CIVIL. AUTO DE INFRAÇÃO AMBIENTAL. PROCESSO ADMINISTRATIVO. MULTA. RECONVENÇÃO. NÃO ADMISSÃO. PRESCRIÇÃO INTERCORRENTE. LEI 9.873/99, ART. 10, SIO. AUSÊNCIA DE CAUSA INTERRUPTIVA. SENTENÇA MANTIDA.
+
+1 . A reconvenção é instituto processual que tem por escopo a economia e a eficiência do processo, cuja utilização submete-se a condições de procedibilidade próprias, não sendo adequada a sua utilização em se tratando de lides que não tenham relação de conexão e que venham retardar a solução da ação originária, nos termos do que dispõe o art. 343 do CPC. 2. É de se impor a manutenção da sentença que indeferiu a petição inicial relativamente à reconvenção, que pretende instaurar discussão totalmente destoante do objeto da ação, que inclusive demanda instrução probatória independente e mais complexa. Essa distinção a inviabilizar a pretensão reconvencional se evidencia ao se analisar o objeto da ação quanto à nulidade do ato administrativo pautado no poder de polícia, cuja sanção tem natureza administrativa, e àquela tratada na reconvenção, que objetiva condenação do infrator por danos difusos ao meio ambiente, de natureza eminentemente cível, afastando-se, destarte, qualquer possibilidade de conexão com o objeto da ação primeira ou ao fundamento da defesa.
+
+(Omissis)
+
+7. Remessa necessária e apelação do IBAMA a que se nega provimento, mantendo integralmente a sentença de primeiro grau. (Quinta Turma TRFI, APELAÇÃO / REMESSA NECESSÁRIA 1001775-59.2019.4.01.3603, Rel. Des. Fed. Daniele Maranhão, 02/09/2020, por unanimidade, negaram provimento).
+
+Nesse contexto, atento à celeridade processual e a fim de evitar atos processuais desnecessários, vislumbro que se torna cogente inadmitir a reconvenção nos casos tratado nos autos.
+
+Desse modo, deve a autarquia ambiental promover por demanda própria a reparação pelo suposto dano ambiental.
+
+3. DISPOSITIVO
+
+Ante o exposto:
+
+JULGO PROCEDENTE o pedido formulado por EDILENE DA COSTA SILVA para, confirmando a decisão que antecipou os efeitos da tutela, declarar a nulidade do Auto de Infração no U590YDL6 (Processo Administrativo no 02001.02790/2024-54) e do Termo de Embargo no 8EPJYNYQ;
+
+DECLARO EXTINTA a reconvenção sem resolução do mérito (art. 485, l, c/c art. 330, l, e seu S 10, IV, ambos do CPC), sem prejuízo de que a pretensão seja deduzida em ação autônoma, bem como sem custas, nem honorários advocatícios, por força do art. 18 da Lei n. 7.347/85.
+
+CONDENO o IBAMA ao pagamento de honorários advocatícios, fixados sobre o proveito econômico perseguido, e calculado nas alíquotas mínimas do art. 85, SS 10 20 30 e 50, do CPC;
+
+Sentença sujeita ao reexame necessário (art. 496 do CPC).
+
+Comunique-se o inteiro teor da presente sentença ao eminente Relator do Agravo de Instrumento, se existente. Em caso de apelação, oportunize-se o contraditório e, após, remetam-se os autos ao Tribunal Regional Federal da 1 a Região.
+
+Decorrido o prazo legal sem recurso, arquivem-se os autos com baixa.
+
+Traslade-se cópia da presente sentença aos autos de eventual execução fiscal decorrente do auto de infração ora anulado.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Intimem-se.
+
+Brasília/DF, datada eletronicamente.
+
+Assinado eletronicamente
+
+REGINALDO ACHRE SIQUEIRA
+
+Juiz Federal Substituto em auxílio na 5a Vara Federal da SJRO ID do documento:
+
+25040310443818300000020037959
+
+IMPRIMIR
+
+GERAR PDF

@@ -1,0 +1,169 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-275
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1003645-32.2024.4.01.3000
+Juízo: não identificado (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Prova, perícia e imagens de satélite; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR); Valor por hectare (Nota Técnica IBAMA); Nulidade do auto de infração; Embargo da área
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1a Vara Federal Cível e Criminal da SJAC
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1003645-32.2024.4.01.3000
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MARLUCIAALVES DE SOUZA
+
+REPRESENTANTES POLO ATIVO: SAYMON FERNANDES CASTRO SANTOS - AC5310 e SILVIO FERREIRA LIMA - AC2435
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REPRESENTANTES POLO PASSIVO: BRUNO BENFICA MARINHO - G09809
+
+SENTENÇA
+
+Marlucia Alves de Souza ajuizou ação anulatória de auto de infração ambiental em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA. A autora, produtora rural residente em Manoel Urbano/AC, sustenta que foi indevidamente autuada por suposto desmatamento de 89,14 hectares de floresta nativa, por corte raso, em área classificada como reserva legal, sem autorização do órgão ambiental competente.
+
+A autora alega que as coordenadas constantes no auto de infração não delimitam de forma precisa a área supostamente desmatada, uma vez que correspondem a pontos isolados que não formam polígono fechado, em desconformidade com os requisitos técnicos e legais estabelecidos no Decreto no 6.514/2008. Sustenta, ainda, a inexistência de provas materiais que vinculem sua conduta diretamente ao dano ambiental descrito, afirmando que não houve comprovação de que o desmatamento ocorreu, de fato, em área de reserva legal da sua propriedade.
+
+Alega também violação aos princípios constitucionais do devido processo legal e do contraditório, argumentando que o IBAMA não possibilitou a realização de audiência de conciliação ambiental nos termos do art. 97-A do Decreto no 6.514/2008. Ressalta que não apresentou qualquer autorização ambiental para intervenção na vegetação, mas nega responsabilidade pelos fatos narrados no auto, destacando a ausência de dolo ou culpa em sua conduta.
+
+Com base nesses fundamentos, requereu, na petição inicial, a declaração de nulidade do Auto de Infração no SRGKEIJO e do Termo de Embargo no U4J630M1, bem como a concessão da gratuidade da justiça. De forma subsidiária, pleiteou a redução da multa administrativa de R$ 450.000,00 (calculada à razão de R$ 5.000,00 por hectare) para o patamar de R$ 50,00 por hectare, com base no art. 75 da Lei no 9.605/1998, invocando os princípios da razoabilidade, proporcionalidade e sua condição socioeconômica.
+
+A autora juntou à inicial diversos documentos, incluindo o Auto de Infração e o Termo de Embargo, imagens de satélite, registros de coordenadas e o Laudo Técnico no 003/2024, elaborado pelo engenheiro agrônomo Sebastião Fernando Ferreira Lima (CREA no 7914D/AC), contratado pela defesa. Esse laudo, datado de 22 de abril de 2024, concluiu que os pontos indicados pelo IBAMA não permitem a formação de um polígono fechado, inviabilizando a delimitação precisa da área degradada. O documento ainda apresentou mapa ilustrativo (Figura 1), reforçando que a descrição constante no auto não atende aos critérios de objetividade exigidos pela norma ambiental.
+
+O IBAMA apresentou contestação, na qual defendeu a legalidade do Auto de Infração e a presunção de veracidade dos atos administrativos. Sustentou que a infração foi devidamente constatada no curso da operação de campo, mediante a análise de imagens de satélite, vinculação da área autuada ao Cadastro Ambiental Rural (CAR) em nome da autora.
+
+Quanto ao valor da multa, afirmou que se trata de penalidade prevista em valor fixo no art. 51 do Decreto no 6.514/2008 (R$ 5.000,00 por hectare), razão pela qual não caberia ao Judiciário proceder à sua redução, sob pena de violação ao princípio da separação dos poderes. Ressaltou que as chamadas "multas fechadas" não comportam aplicação de atenuantes nem modulação judicial do quantum sancionatório, ao contrário das "multas abertas", previstas em outros dispositivos legais.
+
+Na mesma peça, o IBAMA formulou pedido reconvencional, com fundamento no art. 343 do CPC e art. 50 da Lei no 7-347/85, requerendo a condenação da autora à reparação integral do dano ambiental, mediante recuperação da área degradada de 89,14 hectares. Justificou o pedido na omissão da autora quanto à adoção de medidas reparatórias e na obrigação legal de recompor os danos causados ao meio ambiente, nos termos do art. 14, SIO, da Lei no 6.938/81, e do art. 225, SIO, I, da Constituição Federal.
+
+Os autos vieram conclusos para sentença em 03 de abril de 2025.
+
+E o relatório.
+
+FUNDAMENTAÇÃO
+
+2.1 PRELIMINARES
+
+A) DA RECONVENÇÃO
+
+O IBAMA busca através da reconvenção, a inauguração de uma lide totalmente distinta, uma vez que o objeto da reconvenção é a comprovação de dano ambiental, que, para tanto, será exigida ampla dilação probatória, sendo possível, inclusive a necessidade de designação de perícia para verificação da ocorrência e extensão do dano, mostrando assim ausência de conexão com a ação principal (AI 0069375-98.2015-4.01.0000, DESEMBARGADORA FEDERAL ANA CAROLINA
+
+ROMAN, TRFI, PJe 17/09/2024).
+
+E conforme jurisprudência o TRF da 1a Região, no caso dos autos, na ação principal o IBAMA responde em nome próprio e se relaciona ao exercício do poder de polícia que lhe confere a lei. Na ação civil pública, embora a autarquia seja legitimada a figurar no polo ativo, o faz em nome da coletividade, para preservar direito difuso. Não se configura, portanto, a identidade subjetiva entre uma ação e outra, já que aqui responde por interesse individual, lá por interesse coletivo. Essa diversidade de sujeitos inviabiliza a via reconvencional. Assim, tendo em vista que a reconvenção proposta pelo agravante busca a reparação do dano (de natureza cível) com base na Lei 7-347/85, que inclusive demanda instrução probatória independente e mais complexa, configura-se discussão destoante do objeto da ação de origem (nulidade do ato administrativo pautado no poder de polícia, de natureza administrativa). Resta afastada, destarte, qualquer possibilidade de conexão com o objeto da primeira ação (AG 1008284- 14.2020.4.01.0000, JUIZ FEDERAL WILTON SOBRINHO DA SILVA, TRFI -
+
+DÉCIMA-PRIMEIRA TURMA, PJe 23/09/2024).
+
+Assim, é o caso de extinção da reconvenção por inadequação da via eleita.
+
+B) DA ALEGADA NULIDADE POR AUSÊNCIA DE AUDIÊNCIA DE
+
+CONCILIAÇÃO AMBIENTAL (ART. 97-A DO DECRETO NO 6.514/2008)
+
+A autora sustenta a nulidade do auto por ausência de intimação sobre a possibilidade de audiência de conciliação ambiental, conforme previsão do art. 97-A do Decreto no 6.514/2008. No entanto, não assiste razão à parte. A audiência de conciliação ambiental é facultativa e visa promover soluções alternativas à imposição das sanções administrativas. O normativo exige a oferta da possibilidade, não sua obrigatoriedade. A ausência de menção expressa à audiência não invalida o auto, tampouco configura cerceamento de defesa, sobretudo quando a autora apresentou defesa administrativa tempestiva e ampla. Não há nulidade a ser reconhecida neste ponto.
+
+2.2 MÉRITO
+
+A controvérsia central entre as partes envolve a delimitação técnica do dano ambiental apontado, especialmente no que diz respeito à validade e precisão das coordenadas geográficas que fundamentaram o Auto de Infração. Enquanto o laudo da defesa sustenta a ausência de materialidade e delimitação adequada da área, o IBAMA mantém o argumento da presunção de validade dos dados administrativos, sem ter apresentado, até o momento, mapeamento poligonal técnico no processo judicial que confirme a exata extensão da suposta infração. Conforme relatório de fiscalização anexo aos autos, os dados utilizados na autuação foram extraídos de imagens orbitais processadas e vinculadas a polígonos identificados sob os códigos 2021AWS000013999, 2021AWS000024019 e 2020AWS000021107. O laudo técnico da defesa, por sua vez, afirma que tais identificadores não foram corretamente vinculados aos pontos apresentados e que não há formação de polígono, o que comprometeria a descrição objetiva do fato infracional.
+
+Ressalte-se que a autora apresentou defesa administrativa junto ao IBAMA reiterando os mesmos argumentos apresentados na ação judicial, inclusive quanto à nulidade do auto por ausência de comprovação da infração e à necessidade de aplicação de atenuantes legais.
+
+Da Prova.
+
+A utilização de imagens de satélite, aliada à sobreposição com o Cadastro Ambiental Rural (CAR) da autora e aos documentos técnicos produzidos pelo IBAMA constituem prova robusta e suficiente para demonstrar o desmatamento da área de 89,14 hectares de floresta nativa atribuída a parte autora
+
+Outrossim, o TRF da 1a Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.
+
+Como se não bastasse, o CNJ editou a Recomendação CNJ n.
+
+143/2023 que prevê a adoção do Protocolo para Julgamento das Ações Ambientais. O Protocolo para Julgamento de Ações Ambientais poderá ser adotado no âmbito de todos os órgãos do Poder Judiciário brasileiro com competência para o processo e julgamento da matéria ambiental.
+
+Art. 11 da Resolução CNJ n. 433/2021. Os magistrados poderão considerar as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório das ações judiciais ambientais. O teor do art. 11 da Resolução 433/21 reforçou a autorização às magistradas e aos magistrados quanto à possibilidade de se considerarem as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório de ações judiciais ambientais.
+
+Outrossim, o TRF 1 e o STJ foram enfáticos em suas decisões em atribuir maior precisão e confiabilidade às provas obtidas por meio do uso de bancos de dados públicos e de imagens de satélite para identificar desmatamentos ilegais, bem como chancelar a validade da dispensa de vistoria no local do dano nesses casos.
+
+O protocolo reforça que a atuação dos órgãos de meio ambiente, sejam da administração federal, dos estados ou municípios, goza de presunção de veracidade e legitimidade do ato administrativo, prevista no art. 405 do CPC, exigindo-se a prova da falsidade (CPC, art. 427). Nessa atuação, incluem-se as imagens utilizadas pelas autoridades administrativas para subsidiar a lavratura de autos de infração, laudos e posteriores procedimentos correlatas.
+
+Consequentemente, o protocolo considera que todo e qualquer pedido de realização de perícia em complemento aos elementos que embasam a propositura da ação ambiental (cível ou criminal) deverá demonstrar concretamente a necessidade da medida. A parte que requerer o complemento de prova pericial sobre área, cuja materialidade está identificada pelo uso de imagens, deverá indicar a imprescindibilidade da providência ao deslinde do caso, vedando-se a limitação de formulas genérica.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1a Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO
+
+DE MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CERCEAMENTO DE DEFESA INEXISTENTE.
+
+CARREGADEIRA.
+
+INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO COMPROVADO POR
+
+DOCUMENTO. JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA
+
+AO PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA UTILIZAÇÃO DO
+
+BEM NO ILÍCITO AMBIENTAL. INOCORRÊNCIA. IDENTIDADE PARCIAL DOS
+
+INTEGRANTES DO QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM
+
+APREENDIDO E DA EMPRESA AUTUADA. APELAÇÃO DESPROVIDA.
+
+HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão no GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO no 02, de 29 de janeiro de 2020, art. 15, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084-396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449-66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO FERREIRA,
+
+TRFI - SEXTA TURMA, PJe 23/06/2024).
+
+Por imperativo da presunção da legitimidade, não se pode simplesmente ignorar a prova produzida por agentes públicos ou qualquer medição oficial feita por órgão do Estado ou conveniado a este, sem que se apresentem elementos jurídicos ou técnicos que minimamente justifiquem a realização da prova pericial e/ou se argumente indicando quais prejuízos concretos teriam com a não realização desta prova.
+
+O Relatório de Fiscalização aponta que os dados foram extraídos de imagens de satélite georreferenciadas e vinculadas a polígonos ambientais com identificação oficial, os quais constam do banco de dados do IBAMA. Embora o laudo da defesa questione a disposição gráfica dos pontos extraídos, não há demonstração de que os polígonos utilizados na autuação sejam tecnicamente inexistentes ou inválidos. Ao contrário, há nos autos vinculação da área ao Cadastro Ambiental Rural (CAR) em nome da autora.
+
+Pelo exposto acima, entendo comprovado o dano ambiental e o nexo de causalidade.
+
+DA LEGALIDADE DA MULTA E IMPOSSIBILIDADE DE SUA REDUÇÃO
+
+JUDICIAL
+
+A penalidade imposta à autora (R$ 450.000,00) corresponde exatamente à previsão do art. 51 do Decreto no 6.514/2008, que estabelece multa de R$ 5.000,00 por hectare de vegetação nativa suprimida em área de reserva legal, sem autorização.
+
+Esse tipo de sanção é classificado pela doutrina como multa de valor fixo (fechada), não sujeita a gradação por circunstâncias atenuantes ou agravantes. A tentativa de reduzir o valor com base em critérios de razoabilidade ou situação econômica encontra óbice na natureza vinculada do valor previsto legalmente e na própria reserva legal à atuação discricionária da Administração em matéria sancionatória ambiental.
+
+DISPOSITIVO
+
+Diante de todo o exposto:
+
+a) Julgo improcedente o pedido formulado na ação anulatória, mantendo-se a validade do Auto de Infração no SRGKEIJO e do Termo de Embargo no U4J630M1, lavrados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA.
+
+b)Declaro extinta a reconvenção sem resolução do mérito, nos termos do art. 485, VI, do CPC.
+
+Na forma do art. 85 do Código de Processo Civil, condeno a parte autora ao pagamento das custas processuais e de honorários advocatícios, os quais fixo em 10% (dez por cento) sobre o valor atualizado da causa, observada, contudo, a concessão da gratuidade da justiça, conforme já requerida nos autos. Outrossim, julgo extinto o pedido reconvencional, sem resolução de mérito, com fundamento no art. 485, inciso VI, do CPC. Cada parte arcará com os honorários de seus respectivos patronos na reconvenção.
+
+Publique-se. Registre-se. Intimem-se.
+
+Marcelo Fidalgo Neves
+
+Juiz Federal Substituto
+
+RIO BRANCO, 3 de abril de 2025.
+
+03/04/2025 1 1
+
+ID do documento: 2180246918
+
+IMPRIMIR
+
+2504031 122283640000C
+
+GERAR PDF

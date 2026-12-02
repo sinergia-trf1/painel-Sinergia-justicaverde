@@ -1,0 +1,238 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-034
+Ação penal · Garimpo e mineração · Condenação parcial
+Processo: 0002998-35.2017.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Sentença tipo D · Data: 08/04/2025
+Resultado: Condenação parcial
+Temas: Garimpo e mineração; Prescrição e extinção da punibilidade
+Pontos enfrentados: Prescrição; Crime de usurpação (Lei 8.176/91); Suspensão condicional e acordo (ANPP, transação); Art. 55 da Lei 9.605 (lavra); Dosimetria da pena
+Municípios citados: Peixoto de Azevedo
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 0002998-35.2017.4.01.3603
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JOSE BONIFACIO NOLETO e outros
+
+REPRESENTANTES POLO PASSIVO: LUIZ CARLOS BOFI - PR30515, FLAVIO BUENO PEDROZA - MT21797/O, JULIANO DE MELO MAGALHAES - MG85006, RENATA PERDIGAO DE PAIVA COTA - MG80594 e MARYANE LARISA DE SOUZA - MT30876/O
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de AÇÃO PENAL PÚBLICA promovida pelo MINISTÉRIO PÚBLICO FEDERAL em face de JOSÉ BONIFÁCIO NOLETO, WILSON BARBOSAS DE MATOS e PAULO CEZAR DENDENA, imputando-lhes a prática dos crimes previstos no art. 2º da Lei n.º 8.176/91 (usurpação de bem da União), art. 55 da Lei n.º 9.605/98 (extração de recursos minerais sem autorização), bem como pelos arts. 29 e 70 do Código Penal (concurso de pessoas e concurso formal).
+
+O órgão ministerial alega, em resumo, o seguinte: (a) Os acusados, de forma conjunta e voluntária, teriam realizado extração irregular de ouro na propriedade denominada “Sítio Ana Rosa”, zona rural de Peixoto de Azevedo/MT, nas coordenadas 10°14'42,7"S e 54°59'56,6"W. (b) José Bonifácio Noleto seria o proprietário do imóvel rural onde a atividade ocorreu; Wilson Barbosa de Matos, proprietário de retroescavadeira e caminhão utilizados na lavra; e Paulo Cezar Dendena, proprietário de motores e bombas d’água empregados na extração. (c) A materialidade foi confirmada por laudo pericial elaborado por peritos criminais federais da DPF/SIC/MT (Laudo nº 101/2016), relatórios técnicos da SEMA/MT, autos de infração ambientais e declarações prestadas pelos denunciados. (d) A competência da Justiça Federal se justifica pela natureza do bem extraído (ouro), que constitui patrimônio da União.
+
+Com base nesses fatos, requereu: (a) O recebimento da denúncia (b) A instauração da ação penal, sob o rito ordinário (art. 394, §1º, I, CPP) (c) A fixação de valor mínimo para reparação dos danos ambientais, no montante de R$ 398.862,63.
+
+A denúncia foi recebida em 26/07/2017 (Id 224093939 – fl. 45/46).
+
+Resposta escrita à acusação apresentada pela DEFESA dos réus WILSON BARBOSA DE MATOS (Id 224093939 – fl. 74 a 98) e JOSÉ BONIFÁCIO NOLETO (Id 224106416 – fl. 4 a 14). Citado pessoalmente, o réu PAULO CEZAR DENDENA não apresentou defesa no prazo legal, razão pela qual lhe fora nomeada DEFESA DATIVA, a qual apresentou resposta escrita à acusação (Id 224106416 – fl. 34 a 36).
+
+Decisão que afastou as preliminares de incompetência absoluta e inépcia da denúncia, que rejeitou o pedido de absolvição sumária, confirmou o recebimento da denúnciae determinou o prosseguimento do feito (Id 224106416 – fl. 38 a 44).
+
+Decisão que determinou a suspensão do prazo processual por 90 (noventa) dias, para o fim de manifestação ministerial acerca da eventual propositura de Acordo de Não Persecução Penal – ANPP (Id 259986429).
+
+MINISTÉRIO PÚBLICO FEDERAL manifestou pelo oferecimento de acordo de não persecução penal - ANPP aos réus (Id 314128868), propostas em Id’s 314128869, 314128870 e 314128871. Decisão de intimação dos réus para manifestação sobre interesse na celebração de ANPP (Id 765279479).
+
+Manifesta das defesas dos réus Wilson Barbosa de Matos (Id 785600482) e Paulo Cezar Dendena (Id 1024584756), da impossibilidade de firmar o ANPP nas condições propostas.
+
+Decisão sobre os pedidos de produção de provas (Id 1036852779).Deliberação sobre a inquirição de testemunhas e sobre o indeferimento de prova pericial, tendo em vista que as questões foram abordadas no Laudo de Perícia Criminal Federal nº 101/2016- UTEC/DPF/SIC/MT produzido pela Polícia Federal (fls. 65/102 dos Id’s nº 224093936 e 224093939).
+
+Manifestação da defesa do réu Wilson Barbosa de Matos, reiterando o pedido de realização de prova pericial (Id 1054890284) e respectiva decisão de indeferimento (Id 1339312258).
+
+Despacho informando do indeferimento de inquirição de testemunha e designação de audiência de instrução (Id 1772529051).
+
+Realização da audiência de instrução em 09 de novembro de 2023 (ata de audiência em Id 1907287171), por meio de videoconferência, com a participação do Procurador da República PAULO HENRIQUE CARDOZO e dos defensores dos réus. Presentes e ouvidas as testemunhas: Clebérson Ferreira Borges e Rômulo Sedlacek. A oitiva das testemunhas Alan Castro da Silva Bernardes e Valter Antônio Campos, tiveram a pedido da defesa de Wilson Barbosa de Matos, seus depoimentos substituídos por declarações reduzidas a termo, a serem apresentadas nas alegações finais. O Procurador da República apresentou alegações finais orais, pugnando pela absolvição dos réus WILSON BARBOSA DE MATOS e PAULO CÉZAR DENDENA, alvitrando contudo pela condenação de JOSÉ BONIFÁCIO NOLETO, ao ensejo e feitas as considerações sobre os delitos tipificados, asseverou que o lapso temporal entre o fato e o atual momento do processo implicaria em prescrição de algumas das condutas, oferecendo para aquela ainda não prescrita (art. 2º da Lei 8.176/91), a propositura de suspensão condicional do processo, à lume do que elucida a legislação processual penal.
+
+Manifestação da defesa de Wilson Barbosa de Matos, desistindo da oitiva das testemunhas arroladas e requerendo a declaração da prescrição do crime previsto no art. 55 da Lei n° 9.605/98 e a sua absolvição (Id 1921916658).
+
+Manifestação da defesa de Paulo Cézar Dendena, requerendo a declaração da prescrição do crime previsto no art. 55 da Lei n° 9.605/98 e a sua absolvição (Id 1925555158).
+
+Decisão indicando a falta de alegações finais do réu José Bonifácio Noleto (Id 2127769270) para manifestação sobre a oferta de suspensão condicional do processo, sob pena de comunicação do fato à Ordem dos Advogados do Brasil para apuração de infração disciplinar (art. 265 do CPP), e para apresentação de memoriais finais, sob pena de nomeação de defensor dativo para fazê-lo.
+
+Manifestação do réu José Bonifácio Noleto (Id 2130155673). Relata que não possui interesse na suspensão condicional do processo e apresenta alegações finais.
+
+É o relatório. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+Verifico presentes os pressupostos processuais objetivos e subjetivos indispensáveis à válida constituição e desenvolvimento do processo penal. A denúncia apresentada pelo Ministério Público Federal preenche os requisitos do art. 41 do Código de Processo Penal, pois descreve, de forma clara e individualizada, os fatos criminosos atribuídos aos acusados, as circunstâncias em que ocorreram, o local, a data aproximada, a qualificação dos réus e a tipificação legal das condutas, permitindo o pleno exercício do contraditório e da ampla defesa.
+
+A ação penal é pública incondicionada e foi regularmente promovida por órgão ministerial legitimado, em juízo competente e perante autoridade judiciária dotada de jurisdição e imparcialidade. Os acusados foram regularmente citados, apresentaram resposta à acusação por intermédio de advogados constituídos ou dativos, garantindo-se a paridade de armas entre as partes.
+
+Por fim, os atos instrutórios foram conduzidos em observância ao devido processo legal, a audiência de instrução foi devidamente realizada, com a colheita de prova oral e a oitiva dos réus, assegurando-se a paridade processual e o devido processo legal.
+
+Assim, não havendo vícios formais, nulidades processuais ou irregularidades que obstem o prosseguimento do feito, declaro presentes os pressupostos de admissibilidade e passo ao exame do mérito.
+
+II.1. Questão Prejudicial
+
+A denúncia oferecida pelo Ministério Público Federal imputa aos acusados, dentre outros, o crime previsto no art. 55 da Lei nº 9.605/98, consistente em executar lavra de recursos minerais sem a devida autorização legal ou licenciamento ambiental. Referido tipo penal prevê pena máxima de 1 (um) ano de detenção, motivo pelo qual se aplica, nos termos do art. 109, inciso V, do Código Penal, o prazo prescricional de quatro anos, entre os marcos interruptivos previstos no artigo 117 do Código Penal, sendo a prescrição regulada pela pena máxima cominada abstratamente ao delito.
+
+No presente caso, a denúncia fora recebida em 26 de julho de 2017. Desde então, não sobreveio qualquer novo marco interruptivo da prescrição, bem como não foi determinada, por qualquer motivo, a suspensão da contagem do prazo.
+
+Neste sentido, é evidente que entre o recebimento da denúncia e a presente data decorreu
+
+lapso superior a quatro anos.
+
+Destaca-se que o próprio Ministério Público Federal, em alegações finais orais, reconheceu expressamente a ocorrência da prescrição quanto ao delito ambiental imputado aos acusados.
+
+Ademais, nos termos do art. 119 do Código Penal, em caso de concurso de crimes, a prescrição é analisada isoladamente para cada infração penal. Assim, a extinção da punibilidade pelo crime ambiental em nada obsta o exame do mérito quanto ao outro delito.
+
+Ante o exposto, acolho parcialmente a prejudicial de mérito arguida pelas defesas, para reconhecer a extinção da punibilidade dos réus José Bonifácio Noleto, Wilson Barbosa de Matos e Paulo Cezar Dendena, exclusivamente em relação ao crime descrito no art. 55 da Lei nº 9.605/98, com fundamento no art. 107, inciso IV, combinado com o art. 109, inciso V, ambos do Código Penal, pela incidência da prescrição da pretensão punitiva.
+
+Passo a análise de mérito no que se refere ao delito previsto no art. 2º da Lei nº 8.176/91.
+
+II.2. Da materialidade
+
+A materialidade delitiva encontra-se amplamente demonstrada nos autos por meio do conjunto probatório coligido na fase inquisitorial e confirmado na instrução judicial.
+
+Conforme descrito na denúncia, os fatos ocorreram em 21 de agosto de 2014, na área denominada “Sítio Ana Rosa”, situada na zona rural do município de Peixoto de Azevedo/MT. Na ocasião, agentes da Secretaria de Estado de Meio Ambiente - SEMA constataram a ocorrência de atividade de extração mineral de ouro, sem qualquer tipo de autorização legal ou licenciamento ambiental.
+
+Foi lavrado o Auto de Infração nº 123304, acompanhado do Termo de Notificação nº 118131 e do Auto de Inspeção nº 163992, além do Relatório Técnico de Fiscalização, documentos esses que atestam a realização da lavra ilegal na área mencionada, bem como a identificação de maquinário no local compatível com a atividade minerária.
+
+A prova pericial, por sua vez, foi formalizada no Laudo de Perícia Criminal Federal nº 101/2016, elaborado por perito da Polícia Federal, o qual confirma a ocorrência de extração mineral no local, sem título autorizativo expedido pelo Departamento Nacional de Produção Mineral (DNPM).
+
+Segundo o referido laudo, a lavra causou degradação ambiental significativa, com movimentação de solo, alteração de curso hídrico e ausência de medidas de recuperação. A perícia estimou o dano ambiental em R$ 398.862,63.
+
+Assim, está plenamente demonstrada a materialidade do delito previsto no art. 2º da Lei nº 8.176/91, consubstanciado na usurpação de bem da União, qual seja, minério (ouro) extraído sem título minerário.
+
+II.2. Da autoria e dos fundamentos
+
+a) Wilson Barbosa de Matos: A acusação atribuiu a Wilson Barbosa de Matos a condição de partícipe na lavra ilegal, na medida em que teria fornecido uma retroescavadeira para utilização na extração do minério. No entanto, a prova judicializada não permitiu confirmar sua efetiva adesão subjetiva ao fato típico, tampouco demonstrar conhecimento inequívoco da ilicitude da atividade.
+
+O próprio réu, em interrogatório, confirmou que alugou a retroescavadeira ao corréu José Bonifácio por poucos dias, mediante pagamento por hora de serviço. Alegou que não discutiu com o contratante sobre a regularidade da exploração mineral, pois havia, no local, uma placa com informações de um plano de recuperação ambiental, o que, segundo afirmou, conferia aparência de legalidade à operação.
+
+A versão apresentada encontra respaldo no depoimento de José Bonifácio, que declarou expressamente que Wilson “não tinha participação no garimpo”, e que apenas alugava a máquina.
+
+O Ministério Público Federal, em suas alegações finais, reconheceu expressamente a insuficiência de provas quanto à participação do réu nos fatos imputados, opinando pela absolvição.
+
+Não há nos autos elemento probatório capaz de infirmar tais declarações ou demonstrar que Wilson concorreu de forma consciente para a extração ilícita de minério. A ausência de qualquer prova que demonstre o conhecimento prévio e a adesão subjetiva do réu à conduta ilícita impede o reconhecimento de vínculo material com o fato típico, não permite a responsabilização criminal pela prática de usurpação de bem da União.
+
+Diante disso, não existem provas suficientes para a condenação do acusado Wilson Barbosa de Matos. A absolvição é medida que se impõe.
+
+b) Paulo Cezar Dendena: Também foi imputada a Paulo Cezar Dendena a condição de partícipe, sob o fundamento de que ele teria fornecido máquinas empregadas na atividade garimpeira. Em juízo, o réu confirmou que disponibilizou tais equipamentos a José Bonifácio, afirmando, contudo, que o fez de forma ocasional e sem qualquer vínculo com a lavra em si.
+
+Paulo declarou que não era amigo do corréu, apenas o conhecia, e que os equipamentos estavam parados em sua propriedade. Alegou que não chegou a discutir com o contratante a regularidade da atividade, confiando na aparência de legalidade, também com base na existência de uma placa no local, que indicava suposta regularização ambiental.
+
+José Bonifácio, em seu interrogatório, igualmente isentou Paulo Cezar de qualquer participação consciente no garimpo, limitando-se a confirmar que alugava os equipamentos, sem diálogo sobre a natureza da atividade. Nenhuma das testemunhas ouvidas atribuiu a Paulo qualquer papel ativo ou conhecimento do caráter ilícito da extração.
+
+O Ministério Público Federal, em suas alegações finais, reconheceu expressamente a insuficiência de provas quanto à participação do réu nos fatos imputados, opinando pela absolvição.
+
+Não há nos autos elemento probatório capaz de infirmar tais declarações ou demonstrar que Paulo Cezar concorreu de forma consciente para a extração ilícita de minério. A ausência de qualquer prova que demonstre o conhecimento prévio e a adesão subjetiva do réu à conduta ilícita impede o reconhecimento de vínculo material com o fato típico, não permite a responsabilização criminal pela prática de usurpação de bem da União.
+
+Diante disso, não existem provas suficientes para a condenação do acusado Paulo Cezar Dendena. A absolvição é medida que se impõe.
+
+Diante disso, nos termos do art. 386, inciso VII, do Código de Processo Penal, absolvo os
+
+réus Wilson Barbosa de Matos e Paulo Cezar Dendena da imputação do crime previsto no art. 2º da Lei nº 8.176/91, por ausência de provas suficientes para a condenação.
+
+b) José Bonifácio Noleto: A autoria delitiva de José Bonifácio Noleto encontra-se devidamente comprovada nos autos. Em juízo, o próprio réu confessou que realizava atividade de extração de ouro na propriedade rural de sua titularidade, denominada “Sítio Ana Rosa”, situada no município de Peixoto de Azevedo/MT. Admitiu, ainda, que contratou terceiros para operar os equipamentos utilizados na atividade garimpeira, os quais pertenciam a Wilson Barbosa de Matos e Paulo Cezar Dendena.
+
+Segundo sua versão, os equipamentos eram pagos por hora ou por mês, e não havia discussão entre as partes sobre a legalidade da atividade, a qual, segundo afirmou, ele assumia como de sua responsabilidade exclusiva.
+
+Tal confissão é corroborada por documentos técnicos e laudos periciais constantes dos autos, que atestam a ocorrência de lavra mineral não autorizada na área em questão, bem como a presença de maquinário compatível com esse tipo de exploração.
+
+A prova testemunhal também confirmou que José Bonifácio era o responsável direto pela lavra. A testemunha Cleberson Ferreira Borges relatou que José estava no local “reaproveitando curimã”, ou seja, resíduos de atividade garimpeira anterior, reforçando o vínculo entre o réu e a prática delitiva.
+
+Ainda que a defesa tenha sustentado que a área já estava degradada anteriormente, tal fato não afasta a responsabilidade penal pela continuidade da exploração sem autorização legal, em área de domínio da União, tipificada como crime no art. 2º da Lei nº 8.176/91. Configura-se, portanto, a autoria do delito.
+
+A conduta praticada por José Bonifácio Noleto amolda-se ao tipo penal descrito no art. 2º da Lei nº 8.176/91, que incrimina a usurpação de bens da União, nos seguintes termos:
+
+“Art. 2° Constitui crime contra o patrimônio, na modalidade de usurpacão, produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo.”
+
+Conforme delineado anteriormente, restou plenamente demonstrado que o acusado extraiu ouro, bem mineral pertencente à União nos termos do art. 20, inciso IX, da Constituição Federal, sem qualquer autorização do Departamento Nacional de Produção Mineral (DNPM) ou outro título legítimo que amparasse a atividade de lavra.
+
+A materialidade do fato foi confirmada por meio do relatório técnico da SEMA/MT, dos autos de infração lavrados no local, bem como do laudo de perícia criminal federal, que apontou a ocorrência de atividade minerária não autorizada, com danos ambientais relevantes e movimentação de solo em área de domínio federal.
+
+Quanto à autoria, o próprio acusado confessou que mantinha a atividade garimpeira na área rural de sua propriedade, assumindo a responsabilidade pela exploração do minério. A contratação de maquinário e operadores para a lavra foi realizada por ele, que também confirmou o pagamento pelos serviços prestados por terceiros.
+
+Mesmo que o réu acreditasse, subjetivamente, que a área estava “liberada”, não diligenciou junto ao DNPM ou à SEMA/MT para obter qualquer autorização formal. A presença de placa indicativa de recuperação ambiental, citada pela defesa, não constitui título jurídico válido para extração mineral.
+
+O dolo está presente na conduta do agente, que assumiu o risco e executou, voluntariamente, a extração de ouro sem qualquer respaldo legal, apropriando-se, de forma indevida, de recurso pertencente à União. Inexiste causa de exclusão de ilicitude, de culpabilidade ou qualquer excludente legal que afaste a tipicidade ou a antijuridicidade do fato.
+
+Portanto, a condenação de José Bonifácio Noleto é de rigor quanto ao delito previsto no art. 2º da Lei nº 8.176/91, em sua forma simples, não sendo possível responsabilizá-lo pelo crime ambiental, cuja punibilidade foi extinta pela prescrição reconhecida neste feito.
+
+III – DOSIMETRIA DA PENA
+
+Considerando as diretrizes do art. 59 do Código Penal, observo que nenhuma das circunstâncias judiciais deve ser valorada negativamente em relação ao réu José Bonifácio Noleto. Com efeito: A culpabilidade é inerente ao tipo penal e não excede o padrão do injusto. O acusado é primário e não possui antecedentes criminais. Nada consta nos autos quanto à conduta social ou personalidade que justifique exasperação da pena. Os motivos e circunstâncias do crime são típicos da espécie e não se revelam mais gravosos que o comum, bem como foi comprovado que o réu estava no local reaproveitando resíduos de atividade garimpeira anterior (“reaproveitando curimã”). As consequências do delito são consideradas na própria tipificação penal e foram objeto de reparação ambiental parcial. Inaplicável a análise do comportamento da vítima. Dessa forma, fixo a pena-base no patamar mínimo legal previsto para o crime do art. 2º da Lei nº 8.176/91, qual seja, 1 (um) ano de detenção e 10 (dez) dias-multa.
+
+Na segunda fase, reconheço, em favor de José Bonifácio Noleto, a atenuante prevista no art. 65, inciso III, alínea “d”, do Código Penal, consistente na confissão espontânea da prática delitiva, realizada de forma expressa durante o interrogatório judicial. O réu admitiu ser o responsável pela atividade de extração de minério na propriedade rural, tendo contratado os serviços de terceiros para viabilizar a lavra, assumindo integralmente a conduta típica.A confissão contribuiu para a formação do convencimento judicial e está em harmonia com as demais provas dos autos, razão pela qual merece pleno reconhecimento.
+
+Não incide, no caso, qualquer circunstância agravante legalmente prevista.
+
+Diante disso, reduzo a pena em fração compatível com a atenuante, sem, contudo, ultrapassar o mínimo legal (súmula 231 STJ), motivo pelo qual a pena permanece fixada em 1 (um) ano de detenção e 10 (dez) dias-multa, diante da impossibilidade de redução abaixo desse patamar.
+
+Na terceira fase de aplicação da pena, ausentes causas de aumento ou diminuição, tornando definitiva a pena em1 (um) ano de detenção e 10 (dez) dias-multa.
+
+Fixo o valor do dia-multa em 1/30 do salário-mínimo, considerando ausência de informação sobre a condição econômica do réu. O valor do salário-mínimo a ser considerado é o vigente à época dos fatos (agosto de 2014), que deverá ser atualizado na forma da lei (§§ 1º e 2º do artigo 49 do Código Penal).
+
+O regime inicial de cumprimento da pena privativa de liberdade será o aberto, considerando o tempo de pena e as circunstâncias judiciais favoráveis (art. 33, §2º, “c”, e §3º do CP).
+
+Preenchidos os requisitos legais do art. 44 do Código Penal, substituo a pena privativa de liberdade aplicada ao réu José Bonifácio Noleto por uma pena restritiva de direitos, consistente na p restação de serviços à comunidade ou a entidades públicas, a ser definida na fase de execução, pelo prazo equivalente à pena privativa de liberdade fixada (1 ano), conforme a regulamentação do art. 46 do Código Penal e critérios estabelecidos pelo juízo da execução penal.
+
+A substituição mostra-se adequada e suficiente para a reprovação e prevenção do delito, em razão da natureza do crime, da primariedade do agente, da inexistência de violência ou grave ameaça, e das circunstâncias judiciais plenamente favoráveis.
+
+IV – DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia, para:
+
+Extinguir a punibilidade dos acusados José Bonifácio Noleto, Wilson Barbosa de Matos e Paulo Cezar Dendena quanto ao crime previsto no art. 55 da Lei nº 9.605/98, em razão da ocorrência da prescrição da pretensão punitiva, com fundamento no art. 107, inciso IV, combinado com o art. 109, inciso V, ambos do Código Penal;
+
+Absolver os acusados Wilson Barbosa de Matos e Paulo Cezar Dendena da imputação contida no art. 2º da Lei nº 8.176/91, com fulcro no art. 386, inciso VII, do Código de Processo Penal, por insuficiência de provas para a condenação.
+
+Condenar o acusado José Bonifácio Noleto, como incurso nas sanções do art. 2º da Lei nº 8.176/91, à pena de 1 (um) ano de detenção, em regime inicial aberto (art. 33, §2º, "c", do código penal), e 10 (dez) dias-multa, à razão mínima legal de 1/30 (um trigésimo) do salário mínimo vigente à época dos fatos, com base no art. 49 do Código Penal.
+
+Nos termos do art. 44 do Código Penal, substituo a pena privativa de liberdade aplicada por uma pena restritiva de direitos, consistente na prestação de serviços à comunidade ou a entidades públicas, a ser definida na fase de execução, pelo prazo equivalente à pena privativa de liberdade fixada (1 ano), conforme a regulamentação do art. 46 do Código Penal e critérios estabelecidos pelo juízo da execução penal.
+
+Custas pelo condenado. Publique-se. Registre-se. Intimem-se.
+
+V – DISPOSIÇÕES FINAIS
+
+Após o trânsito em julgado para o Ministério Público Federal, retornem os autos conclusos para análise de eventual prescrição da pretensão punitiva estatal.
+
+Se não for o caso, com o trânsito em julgado:
+
+a) Lance-se o nome do réu no rol de culpado;
+
+b) REGISTRE-SE o nome do réu no SINIC (Sistema Nacional de Informações Criminais), bem como no sistema INFODIP, segundo a Resolução Conjunta CNJ n. 06/2020;
+
+c) Expeça-se guia de execução definitiva, para encaminhamento do condenado ao estabelecimento prisional estabelecido e/ou a fim de cumprimento da pena alternativa;
+
+d) Proceda-se ao cálculo dos valores das penas de multa e das custas processuais;
+
+e) Em cumprimento ao art. 72, §2º do CE, oficie-se o E. TRE da circunscrição de residência do condenado, dando-lhe ciência da sentença para que adote as providências ao cumprimento do art. 15, III da CF/88;
+
+f) Oficie-se o órgão estadual de cadastro dos dados criminais, dando-lhe ciência do resultado;
+
+g) Proceda-se a realização da audiência admonitória para fixação das condições da pena substitutiva e início de seu cumprimento.
+
+h) Façam-se as demais comunicações de praxe;
+
+Custas devidas pelo réu condenado.
+
+Intimem-se. Cumpra-se.
+
+Brasília, data da assinatura eletrônica.
+
+VERÔNICA APARECIDA DA COSTA
+
+Juíza Federal Substituta em auxílio
+
+Assinado eletronicamente por: VERONICA APARECIDA DA COSTA - 08/04/2025

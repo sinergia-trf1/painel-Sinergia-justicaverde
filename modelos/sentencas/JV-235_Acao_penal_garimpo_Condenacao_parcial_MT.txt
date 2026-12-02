@@ -1,0 +1,436 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-235
+Ação penal · Garimpo e mineração · Condenação parcial
+Processo: 1002379-55.2021.4.01.3601
+Juízo: 1ª Vara Federal Cível e Criminal da SSJ de Cáceres-MT (Cáceres/MT)
+Tipo: Sentença tipo D · Data: 23/04/2025
+Resultado: Condenação parcial
+Temas: Garimpo e mineração
+Pontos enfrentados: Crime de usurpação (Lei 8.176/91); Art. 55 da Lei 9.605 (lavra); Dosimetria da pena; Suspensão condicional e acordo (ANPP, transação)
+Municípios citados: Tarilândia, Jaru, Pontes
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Cáceres-MT
+
+1ª Vara Federal Cível e Criminal da SSJ de Cáceres-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1002379-55.2021.4.01.3601
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Polícia Federal no Estado de Mato Grosso (PROCESSOS CRIMINAIS)
+
+POLO PASSIVO:RAIMUNDO JOAO DE SOUZA e outros
+
+REPRESENTANTES POLO PASSIVO: ANA LUCIA DUARTE VIDAL - MT27036/O, ALINE PEREIRA BARCELOS GARBIM - MT28893/O, RODRIGO CORRENTE SILVEIRA - RO7043 e DOUGLAS LEONARDES MUNIZ - RJ179737
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+O MINISTÉRIO PÚBLICO FEDERAL ofereceu denúncia contra RAIMUNDO JOÃO DE SOUZA, RUBENS RIBEIRO DOS SANTOS e MARIA BATISTA DE OLIVEIRA DE SOUZA, imputando-lhes a prática dos seguintes crimes:
+
+Entre 26/04/2021 e 12/06/2021, teriam praticado extração ilegal de recursos minerais (ouro) do leito do Rio Jaru, no município de Jaru/RO, sem autorização legal ou licença ambiental, incorrendo na conduta tipificada no art. 2º, caput, da Lei 8.176/91 (usurpação de bem da União) e art. 55 da Lei 9.605/98 (crime ambiental), em concurso formal (art. 71 do Código Penal);
+
+No mesmo período e local, teriam se associado de forma estável com a finalidade específica de cometer o crime descrito acima, incorrendo na conduta tipificada no art. 288 do Código Penal (associação criminosa).
+
+Consta da denúncia que RAIMUNDO JOÃO DE SOUZA foi preso em flagrante no dia 12/06/2021, na BR 174, km 294, município de Pontes e Lacerda/MT, transportando 79,9g de ouro bruto oculto em seu sapato, sem qualquer documentação ou autorização para o transporte ou comercialização do minério.
+
+Segundo o MPF, a atividade de extração teria ocorrido de forma rudimentar, utilizando-se de balsa artesanal pertencente a RUBENS RIBEIRO DOS SANTOS no leito do Rio Jaru, município de Tarilândia/RO. MARIA BATISTA DE OLIVEIRA DE SOUZA, esposa de RAIMUNDO, teria prestado apoio logístico e financeiro, recebendo em sua conta bancária valores transferidos por RUBENS relacionados à atividade ilícita.
+
+A denúncia foi recebida em 28/09/2023 (ID 1827987162), sendo determinada a citação dos acusados para apresentação de resposta à acusação.
+
+RUBENS RIBEIRO DOS SANTOS apresentou resposta à acusação em 27/10/2023 (ID 1886011694), alegando regularidade da atividade de extração mineral, afirmando ser cooperado da COOMIGA - Cooperativa Mineradora dos Garimpeiros de Ariquemes, tendo inclusive pago taxas de licenciamento ambiental. Juntou documentos como notas fiscais emitidas pela cooperativa, guias de transporte de ouro, comprovantes de venda à empresa Parmetal e comprovante de pagamento de licença ambiental.
+
+RAIMUNDO JOÃO DE SOUZA e MARIA BATISTA DE OLIVEIRA DE SOUZA apresentaram resposta à acusação em 31/01/2024 (ID 2017077660), reservando-se ao direito de rebater o mérito da acusação durante a instrução criminal e em sede de alegações finais.
+
+A defesa de RUBENS requereu a celebração de Acordo de Não Persecução Penal (ANPP), o que foi indeferido pelo Ministério Público Federal em manifestação (ID 2127186830), sob fundamento de reiteração delitiva e insuficiência da medida para reparação dos danos ambientais.
+
+Em decisão datada (ID 2133277264), o Juízo rejeitou as preliminares arguidas, indeferiu o pedido de ANPP e designou audiência de instrução.
+
+Realizada a audiência de instrução foram ouvidas as testemunhas MARCELLUS VICTOR SILVA FERREIRA e SÉRGIO FERREIRA DE MORAES JÚNIOR (policiais rodoviários federais), além de JOSÉ RICARDO ROCHA BRITO (motorista).
+
+Em seus interrogatórios, RUBENS RIBEIRO DOS SANTOS confirmou ter participado de atividade de garimpagem, mas alegou ser cooperado da COOMIGA e que o ouro apreendido com RAIMUNDO teria sido levado sem sua autorização. Já RAIMUNDO JOÃO DE SOUZA e MARIA BATISTA DE OLIVEIRA DE SOUZA optaram por permanecer em silêncio.
+
+Em alegações finais (ID 2148061495), o Ministério Público Federal requereu a condenação de RAIMUNDO JOÃO DE SOUZA e RUBENS RIBEIRO DOS SANTOS pelos três crimes imputados na denúncia (art. 2º da Lei 8.176/91, art. 55 da Lei 9.605/98 e art. 288 do CP). Quanto a MARIA BATISTA DE OLIVEIRA DE SOUZA, requereu a condenação pelos crimes do art. 2º da Lei 8.176/91 e art. 288 do CP, mas sua absolvição quanto ao crime do art. 55 da Lei 9.605/98, com fundamento no art. 386, V, do CPP.
+
+A defesa de RUBENS RIBEIRO DOS SANTOS, em alegações finais (ID 2150717263), pugnou pela absolvição, reafirmando sua atuação como cooperado da COOMIGA, com licenciamento ambiental e regular comercialização do ouro, sem prática de qualquer ilícito penal.
+
+A defesa de RAIMUNDO JOÃO DE SOUZA, em alegações finais (ID 2153139060), pleiteou a absolvição com base na ausência de dolo, alegando erro de tipo invencível ou vencível, pois acreditava estar acobertado pela documentação apresentada por RUBENS. Subsidiariamente, requereu o reconhecimento da atenuante da confissão espontânea.
+
+A defesa de MARIA BATISTA DE OLIVEIRA DE SOUZA, em alegações finais (ID 2153139087), requereu sua absolvição por ausência de dolo ou erro de tipo, sustentando que apenas recebeu valores sem ter conhecimento da ilicitude da atividade, presumindo a legalidade com base nas
+
+G
+
+informações do esposo.
+
+É o relatório. Decido.
+
+II - Fundamentação
+
+1. Tipificação Penal
+
+A denúncia imputa aos acusados a prática dos seguintes delitos:
+
+Art. 2º, caput, da Lei nº 8.176/91:
+
+"Constitui crime contra o patrimônio, na modalidade de usurpação, produzir bens ou explorar matéria-prima pertencentes à União, sem autorização legal ou em desacordo com as obrigações impostas pelo título autorizativo. Pena: detenção, de um a cinco anos e multa."
+
+Art. 55 da Lei nº 9.605/98:
+
+"Executar pesquisa, lavra ou extração de recursos minerais sem a competente autorização, permissão, concessão ou licença, ou em desacordo com a obtida. Pena: detenção, de seis meses a um ano, e multa."
+
+Art. 288 do Código Penal:
+
+"Associarem-se 3 (três) ou mais pessoas, para o fim específico de cometer crimes. Pena: reclusão, de 1 (um) a 3 (três) anos."
+
+O MPF sustenta que as condutas relacionadas à extração mineral ilegal foram praticadas em concurso formal (art. 71 do CP), enquanto o crime de associação criminosa teria sido praticado em concurso material (art. 69 do CP) com os demais.
+
+Quanto ao concurso formal entre os crimes dos arts. 2º da Lei 8.176/91 e 55 da Lei 9.605/98, trata-se de entendimento consolidado na jurisprudência, uma vez que, apesar de derivarem da mesma conduta, tutelam bens jurídicos distintos. O primeiro protege o patrimônio da União (bem econômico), enquanto o segundo protege o meio ambiente. Nesse sentido, cito precedentes do STJ:
+
+"A jurisprudência desta Eg. Corte Superior pacificou-se no sentido de que o art. 2º da Lei n. 8.176/91 tutela a ordem econômica, enquanto o art. 55 da Lei n. 9.605/98, tutela o meio ambiente, dessa forma, não há que se falar em conflito aparente de normas por tutelarem bens jurídicos distintos, existindo concurso formal." (STJ, AgRg no REsp 1678419/SE, Rel. Ministro FELIX FISCHER, QUINTA TURMA, julgado em 20/09/2018, DJe 26/09/2018)
+
+2. Análise da Materialidade e da Autoria
+
+2.1. Materialidade
+
+a) Crimes dos arts. 2º da Lei 8.176/91 e 55 da Lei 9.605/98:
+
+A materialidade dos crimes de usurpação de bem da União e de extração ilegal de recursos minerais está amplamente comprovada pelos seguintes elementos:
+
+Auto de Prisão em Flagrante de Raimundo João de Souza, lavrado em 12/06/2021, que registra a
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+apreensão de 79,9g de ouro bruto, oculto no sapato do acusado;
+
+Termo de Apreensão nº 2666473/2021, que documenta formalmente o material apreendido; Laudo de Perícia Mineral nº 380/2021 - SETEC/SR/PF/MT, que confirmou tratar-se de ouro bruto, não beneficiado, extraído de forma artesanal e ilegal;
+
+Depoimentos dos policiais rodoviários federais MARCELLUS VICTOR SILVA FERREIRA e SÉRGIO FERREIRA DE MORAES JÚNIOR, que confirmaram a abordagem, prisão e apreensão do ouro; Ausência de licenciamento ambiental para exploração mineral em nome dos acusados.
+
+Quanto à regularidade da extração, o acusado Rubens Ribeiro dos Santos apresentou documentos alegando sua condição de cooperado da COOMIGA (Cooperativa Mineradora dos Garimpeiros de Ariquemes), incluindo comprovante de pagamento de taxa ambiental (DARE), notas fiscais de comercialização de ouro e guias de transporte.
+
+Entretanto, tais documentos não são suficientes para afastar a materialidade delitiva, uma vez que não foram apresentadas provas da condição de cooperado do acusado, de permissão de lavra garimpeira (PLG) específica para o local da extração (Rio Jaru, município de Tarilândia/RO) em nome dos acusados ou da cooperativa.
+
+Ademais, a mera vinculação a uma cooperativa não dispensaria a necessidade de autorização específica para extração mineral e licenciamento ambiental para o local exato da lavra e o pagamento de taxa ambiental, por si só, não configura autorização para a atividade, sendo necessário o efetivo licenciamento, que não foi comprovado.
+
+Importante destacar que a Lei nº 7.805/1989, que regulamenta a atividade garimpeira, exige expressamente em seu art. 3º que "a outorga da permissão de lavra garimpeira depende de prévio licenciamento ambiental concedido pelo órgão ambiental competente."
+
+Assim, está comprovada a materialidade dos crimes de usurpação de bem da União (art. 2º da Lei 8.176/91) e extração ilegal de recursos minerais (art. 55 da Lei 9.605/98).
+
+b) Materialidade do crime de associação criminosa (art. 288 do CP)
+
+Quanto ao crime de associação criminosa, a materialidade encontra-se plenamente demonstrada pelos seguintes elementos:
+
+Depoimento de JOSÉ RICARDO ROCHA BRITO (motorista), que confirmou que Raimundo e ele se hospedaram na casa de Rubens em Rondônia;
+
+Extração de dados do celular apreendido, que revelou conversas por WhatsApp entre os acusados sobre a operação e divisão de valores;
+
+Comprovantes de transferência bancária de Rubens para Maria Batista (R$ 15.000,00 e R$ 11.000,00), evidenciando a ligação financeira entre os réus;
+
+Próprio depoimento de RUBENS RIBEIRO DOS SANTOS, que admitiu ter realizado atividade de extração de ouro junto com RAIMUNDO.
+
+No caso em análise, ficou comprovada a relação entre os três acusados, e o vínculo entre eles era estabelecido com a finalidade específica de praticar crimes. RAIMUNDO e RUBENS, nas condições de extrator e dono da balsa, respectivamente, realizavam conjuntamente a extração mineral ilegal, enquanto MARIA recebia em sua conta bancária valores oriundos dessa atividade ilícita, comprovando, assim, a estabilidade e permanência na associação.
+
+A divisão de tarefas entre os três acusados demonstra organização e planejamento: RUBENS fornecia os equipamentos e coordenava a operação de extração, RAIMUNDO executava o trabalho de garimpagem e transporte do minério, e MARIA operacionalizava a parte financeira,
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+recebendo os valores resultantes da atividade criminosa.
+
+As transferências bancárias comprovadas nos autos (R$ 15.000,00 e R$ 11.000,00) evidenciam que não se tratava de atividade ocasional, mas sim de empreendimento ilícito constante e duradouro, com fluxo financeiro estabelecido entre os participantes.
+
+O fato de RAIMUNDO ter sido flagrado transportando o ouro de forma oculta em seu sapato reforça a consciência da ilicitude por parte dos acusados, demonstrando que sabiam estar atuando à margem da lei.
+
+Portanto, considero plenamente comprovada a materialidade do crime de associação criminosa (art. 288 do CP).
+
+2.2. Autoria
+
+a) RAIMUNDO JOÃO DE SOUZA
+
+Em relação a RAIMUNDO JOÃO DE SOUZA, a autoria dos crimes de usurpação de bem da União (art. 2º da Lei 8.176/91) e extração ilegal de recursos minerais (art. 55 da Lei 9.605/98) encontra-se devidamente comprovada pelos seguintes elementos:
+
+Prisão em flagrante portando 79,9g de ouro bruto oculto no sapato;
+
+Confissão, em sede policial, de que extraiu o ouro juntamente com RUBENS RIBEIRO DOS SANTOS;
+
+Declaração de que pretendia vender o ouro em Três Rios/RJ;
+
+Testemunho de JOSÉ RICARDO ROCHA BRITO, que confirmou a viagem a Rondônia e a estadia na casa de RUBENS.
+
+A defesa de RAIMUNDO alega erro de tipo, sustentando que ele acreditava estar acobertado pela documentação apresentada por RUBENS vinculada à cooperativa. Contudo, tal argumento não prospera, uma vez que foi flagrado com o outro oculto em seu sapato, sem qualquer documento que autorizasse o trasporte do minério.
+
+O erro de tipo, previsto no art. 20 do Código Penal, ocorre quando o agente se engana sobre circunstância que constitui elemento do tipo penal. Para que se configure, é necessário que o erro seja escusável e que o agente não tenha como conhecer a realidade dos fatos. No caso, a forma clandestina como transportava o minério evidencia a consciência da ilicitude da conduta.
+
+Assim, considero comprovada a autoria de RAIMUNDO JOÃO DE SOUZA quanto aos crimes dos arts. 2º da Lei 8.176/91 e 55 da Lei 9.605/98.
+
+b) RUBENS RIBEIRO DOS SANTOS
+
+Quanto a RUBENS RIBEIRO DOS SANTOS, a autoria dos crimes de usurpação de bem da União (art. 2º da Lei 8.176/91) e extração ilegal de recursos minerais (art. 55 da Lei 9.605/98) também está devidamente comprovada pelos seguintes elementos:
+
+Confissão parcial em seu interrogatório, admitindo ter realizado "pesquisa" de ouro juntamente com RAIMUNDO;
+
+Declaração de ser proprietário da balsa utilizada para a extração;
+
+Comprovação de envio de valores a MARIA BATISTA, relacionados à atividade;
+
+Conversas de WhatsApp que evidenciam sua atuação como líder operacional da extração.
+
+A defesa de RUBENS alega que ele atuava regularmente como cooperado da COOMIGA, tendo
+
+pago taxas de licenciamento e comercializado o ouro legalmente. Entretanto, conforme já analisado no item referente à materialidade, os documentos apresentados não comprovam a regularidade da exploração específica realizada no Rio Jaru, município de Tarilândia/RO.
+
+O acusado alegou, ainda, que já autou anteriormente em atividade similar (extração de areia), o que reforça a culpabilidade do acusado e demonstra seu conhecimento das exigências legais para a atividade.
+
+Portanto, considero comprovada a autoria de RUBENS RIBEIRO DOS SANTOS quanto aos crimes dos arts. 2º da Lei 8.176/91 e 55 da Lei 9.605/98.
+
+c) MARIA BATISTA DE OLIVEIRA DE SOUZA
+
+Em relação a MARIA BATISTA DE OLIVEIRA DE SOUZA, a autoria dos crimes de usurpação de bem da União (art. 2º da Lei 8.176/91) e associação criminosa (art. 288 do CP) está devidamente comprovada.
+
+Quanto ao crime de usurpação de bem da União, as provas dos autos demonstram que MARIA BATISTA recebeu em sua conta bancária valores transferidos por RUBENS RIBEIRO DOS SANTOS (R$ 15.000,00 e R$ 11.000,00), diretamente relacionados à atividade de extração mineral ilegal. A regularidade e o expressivo montante dessas transferências (totalizando R$ 26.000,00) demonstram que não se tratava de mero recebimento ocasional, mas de participação efetiva no esquema criminoso, através do gerenciamento financeiro dos lucros obtidos com a atividade ilícita.
+
+O fato de ser esposa de RAIMUNDO não afasta sua responsabilidade criminal, uma vez que o contexto probatório indica sua participação consciente no esquema. A alegação defensiva de que ela apenas recebeu os valores a pedido do marido, sem conhecimento da ilicitude, não se sustenta diante das circunstâncias do caso, especialmente considerando o montante expressivo e as transferências diretas de RUBENS para sua conta.
+
+Quanto ao crime de associação criminosa, sua participação está evidenciada pela divisão de tarefas dentro do grupo: enquanto RUBENS e RAIMUNDO executavam a extração mineral ilegal, MARIA BATISTA operacionalizava a parte financeira, recebendo e gerenciando os valores resultantes da atividade. Esta divisão de funções demonstra estabilidade e permanência na associação criminosa.
+
+Portanto, considero comprovada a autoria de MARIA BATISTA DE OLIVEIRA DE SOUZA quanto aos crimes dos arts. 2º da Lei 8.176/91 e 288 do CP.
+
+Em relação ao crime do art. 55 da Lei 9.605/98 (extração ilegal de recursos minerais), acolho a manifestação do Ministério Público Federal, que reconheceu a insuficiência de provas quanto à participação direta de MARIA BATISTA na extração mineral ilegal, não havendo evidências de que ela tenha efetivamente contribuído para a execução material desse crime específico. Assim, deve ser absolvida quanto a esta imputação, com fundamento no art. 386, VII, do Código de Processo Penal.
+
+2.3. Concurso de Crimes
+
+Conforme já fundamentado anteriormente, os crimes dos arts. 2º da Lei 8.176/91 (usurpação de bem da União) e 55 da Lei 9.605/98 (extração ilegal de recursos minerais) foram praticados em concurso formal (art. 71 do CP), uma vez que, mediante uma única ação, os agentes praticaram dois crimes distintos.
+
+Além disso, o crime de associação criminosa (art. 288 do CP) foi praticado em concurso material (art. 69 do CP) com os demais crimes, uma vez que se trata de conduta autônoma, com objetivos e momentos de consumação
+
+distintos.
+
+Diante da comprovação de materialidade e autoria em relação aos três acusados, passo à fixação das penas.
+
+III - Dispositivo
+
+Ante o exposto:
+
+1) ABSOLVO MARIA BATISTA DE OLIVEIRA DE SOUZA da acusação de prática do crime previsto no art. 55 da Lei 9.605/98, com fundamento no art. 386, VII, do Código de Processo Penal, por não existir prova suficiente para a condenação.
+
+2) CONDENO RAIMUNDO JOÃO DE SOUZA e RUBENS RIBEIRO DOS SANTOS pela prática dos crimes previstos no art. 2º, caput, da Lei 8.176/91 (usurpação de bem da União) e art. 55 da Lei 9.605/98 (extração ilegal de recursos minerais), em concurso formal (art. 71 do Código Penal), e art. 288 do Código Penal (associação criminosa), em concurso material (art. 69 do Código Penal).
+
+3) CONDENO MARIA BATISTA DE OLIVEIRA DE SOUZA pela prática dos crimes previstos no art. 2º, caput, da Lei 8.176/91 (usurpação de bem da União) e art. 288 do Código Penal (associação criminosa), em concurso material (art. 69 do Código Penal).
+
+Passo à dosimetria das penas.
+
+RAIMUNDO JOÃO DE SOUZA
+
+a) Crime do art. 2º da Lei 8.176/91 (pena: detenção de 1 a 5 anos e multa)
+
+Analisando as circunstâncias judiciais do art. 59 do Código Penal:
+
+Culpabilidade: normal à espécie, nada a valorar;
+
+Antecedentes: não registra antecedentes criminais, conforme boletim de vida pregressa;
+
+Conduta social: não há elementos para valoração negativa;
+
+Personalidade: não há elementos para valoração;
+
+Motivos: inerentes ao tipo penal (lucro fácil);
+
+Circunstâncias: normais à espécie;
+
+Consequências: não há comprovação de dano ambiental de grande monta;
+
+Comportamento da vítima: não se aplica.
+
+Considerando a análise das circunstâncias judiciais, fixo a pena-base em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa.
+
+Reconheço a atenuante da confissão espontânea (art. 65, III, "d", do CP), uma vez que o réu confessou, em sede policial, a prática do crime, o que foi utilizado para fundamentar a condenação. Atenuo a pena em 6 (seis) meses e 5 (cinco) dias-multa, resultando em 1 (um) ano de detenção e 10 (dez) dias-multa.
+
+Não há agravantes a serem consideradas.
+
+Não há causas de aumento ou diminuição de pena.
+
+Torno definitiva a pena em 1 (um) ano de detenção e 10 (dez) dias-multa para o crime do art. 2º da Lei 8.176/91.
+
+b) Crime do art. 55 da Lei 9.605/98 (pena: detenção de 6 meses a 1 ano e multa)
+
+Analisando as circunstâncias judiciais do art. 59 do Código Penal:
+
+Culpabilidade: normal à espécie, nada a valorar;
+
+Antecedentes: não registra antecedentes criminais;
+
+Conduta social: não há elementos para valoração negativa;
+
+Personalidade: não há elementos para valoração;
+
+Motivos: inerentes ao tipo penal (lucro fácil);
+
+Circunstâncias: normais à espécie;
+
+Consequências: não há comprovação de dano ambiental de grande monta;
+
+Comportamento da vítima: não se aplica.
+
+Considerando a análise das circunstâncias judiciais, fixo a pena-base em 8 (oito) meses de detenção e 10 (dez) dias-multa.
+
+Reconheço a atenuante da confissão espontânea (art. 65, III, "d", do CP). Atenuo a pena em 2 (dois) meses e 3 (três) dias-multa, resultando em 6 (seis) meses de detenção e 7 (sete) dias-multa.
+
+Não há agravantes a serem consideradas.
+
+Não há causas de aumento ou diminuição de pena.
+
+Torno definitiva a pena em 6 (seis) meses de detenção e 7 (sete) dias-multa para o crime do art. 55 da Lei 9.605/98.
+
+c) Concurso formal (art. 71 do CP)
+
+Configurado o concurso formal entre os crimes, aplico a pena mais grave (1 ano de detenção e 10 dias-multa), aumentada de 1/6 (um sexto), resultando em 1 (um) ano e 2 (dois) meses de detenção e 11 (onze) dias-multa, que torno definitiva para RAIMUNDO JOÃO DE SOUZA.
+
+Fixo o valor do dia-multa em 1/30 (um trigésimo) do salário-mínimo vigente à época dos fatos, corrigido monetariamente até a data do efetivo pagamento.
+
+RUBENS RIBEIRO DOS SANTOS
+
+a) Crime do art. 2º da Lei 8.176/91 (pena: detenção de 1 a 5 anos e multa)
+
+Analisando as circunstâncias judiciais do art. 59 do Código Penal:
+
+Culpabilidade: mais elevada, pois era o proprietário da balsa e organizador da atividade;
+
+Antecedentes: registra ocorrência anterior por fato análogo conforme Sistema SINESP;
+
+Conduta social: não há elementos para valoração negativa;
+
+Personalidade: não há elementos para valoração;
+
+Motivos: inerentes ao tipo penal (lucro fácil);
+
+Circunstâncias: normais à espécie;
+
+Consequências: não há comprovação de dano ambiental de grande monta;
+
+Comportamento da vítima: não se aplica.
+
+Considerando a análise das circunstâncias judiciais, fixo a pena-base em 2 (dois) anos de detenção e 20 (vinte) dias-multa.
+
+Reconheço a atenuante da confissão parcial, uma vez que o réu admitiu ter participado da atividade de garimpagem com RAIMUNDO, o que foi utilizado para fundamentar a condenação. Atenuo a pena em 6 (seis) meses e 5 (cinco) dias-multa, resultando em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa.
+
+Não há agravantes a serem consideradas.
+
+Não há causas de aumento ou diminuição de pena.
+
+Torno definitiva a pena em 1 (um) ano e 6 (seis) meses de detenção e 15 (quinze) dias-multa para o crime do art. 2º da Lei 8.176/91.
+
+b) Crime do art. 55 da Lei 9.605/98 (pena: detenção de 6 meses a 1 ano e multa)
+
+Analisando as circunstâncias judiciais do art. 59 do Código Penal:
+
+Culpabilidade: mais elevada, pois era o proprietário da balsa e organizador da atividade;
+
+Antecedentes: registra ocorrência anterior por fato análogo conforme Sistema SINESP;
+
+Conduta social: não há elementos para valoração negativa;
+
+Personalidade: não há elementos para valoração;
+
+Motivos: inerentes ao tipo penal (lucro fácil);
+
+Circunstâncias: normais à espécie;
+
+Consequências: não há comprovação de dano ambiental de grande monta;
+
+Comportamento da vítima: não se aplica.
+
+Considerando a análise das circunstâncias judiciais, fixo a pena-base em 10 (dez) meses de detenção e 15 (quinze) dias-multa.
+
+Reconheço a atenuante da confissão parcial. Atenuo a pena em 2 (dois) meses e 5 (cinco) dias-multa, resultando em 8 (oito) meses de detenção e 10 (dez) dias-multa.
+
+Não há agravantes a serem consideradas.
+
+Não há causas de aumento ou diminuição de pena.
+
+Torno definitiva a pena em 8 (oito) meses de detenção e 10 (dez) dias-multa para o crime do art. 55 da Lei 9.605/98.
+
+1.
+
+2.
+
+1.
+
+2.
+
+3.
+
+Configurado o concurso formal entre os crimes, aplico a pena mais grave (1 ano e 6 meses de detenção e 15 dias-multa), aumentada de 1/6 (um sexto), resultando em 1 (um) ano e 9 (nove) meses de detenção e 17 (dezessete) dias-multa, que torno definitiva para RUBENS RIBEIRO DOS SANTOS.
+
+Fixo o valor do dia-multa em 1/30 (um trigésimo) do salário-mínimo vigente à época dos fatos, corrigido monetariamente até a data do efetivo pagamento.
+
+Regime de Cumprimento das Penas e Substituição
+
+Para ambos os condenados, com fundamento no art. 33, § 2º, "c", do Código Penal, fixo o regime ABERTO para início de cumprimento da pena privativa de liberdade.
+
+Presentes os requisitos do art. 44 do Código Penal (pena não superior a quatro anos, crime cometido sem violência ou grave ameaça, réus não reincidentes em crime doloso, circunstâncias judiciais favoráveis), SUBSTITUO as penas privativas de liberdade por duas penas restritivas de direitos, a serem definidas pelo Juízo da Execução Penal, sendo:
+
+Prestação de serviços à comunidade ou a entidades públicas, preferencialmente em unidades de conservação ambiental, pelo mesmo período da pena privativa de liberdade substituída;
+
+Prestação pecuniária no valor de 5 (cinco) salários-mínimos, destinada ao órgão ambiental responsável pela fiscalização na região.
+
+PROVIDÊNCIAS FINAIS
+
+Condeno os réus RAIMUNDO JOÃO DE SOUZA e RUBENS RIBEIRO DOS SANTOS ao pagamento das custas processuais, na proporção de 50% para cada.
+
+DECRETO o perdimento do ouro apreendido (79,9g), com fundamento no art. 91, II, "a", do Código Penal, determinando sua reversão à União.
+
+Após o trânsito em julgado:
+
+a) Lance-se o nome dos réus no rol dos culpados;
+
+b) Comunique-se à Justiça Eleitoral para os fins do art. 15, III, da Constituição Federal;
+
+c) Expeçam-se as guias de execução penal; d) Proceda-se às demais comunicações e anotações de estilo.
+
+4. Não há motivos para a decretação de prisão preventiva, podendo os réus recorrerem em liberdade.
+
+Publique-se. Registre-se. Intimem-se.
+
+Local, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 23/04/2025

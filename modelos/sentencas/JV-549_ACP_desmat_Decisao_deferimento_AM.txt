@@ -1,0 +1,73 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-549
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1007838-14.2020.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Decisão · Data: 04/04/2025
+Resultado: Decisão: deferimento
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Inversão do ônus da prova
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+PROCESSO: 1007838-14.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:INACIO LESMO e outros
+
+REPRESENTANTES POLO PASSIVO: MARIA DA CONCEICAO SOUZA VERA - R0573, LUANA JANAINA SOUZA VERA - R01215-E e DENIS AUGUSTO MONTEIRO LOPES - R02433 DECISÃO
+
+A redistribuição judicial do ônus da prova consiste na possibilidade de ser excepcionada a regra de distribuição prevista no art. 373 do CPC/15, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva.
+
+A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o beneficio da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos.
+
+Ademais, a inversão do ônus da prova ocorre em beneficio da coletividade (art. 60, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra[l]se pacificada no Superior Tribunal de Justiça, ao enfatizar que "o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva" (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: RESP 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 60, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n.
+
+7.347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou mesmo a sua mínima ofensividade.
+
+Destaque-se que as pessoas fisicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude e regularidade de suas atividades empreendedoras potencialmente poluidoras. A possível atividade exercida pelos requeridos (desmatamento) está sujeita à autorização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas da respectiva atividade, com o impacto mínimo ao meio ambiente, ou demonstrar não terem contribuído para o dano ambiental. Pelas razões acima expostas, compete aos requeridos demonstrar a conformidade legal de seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los total ou parcialmente de sua responsabilidade.
+
+Quanto ao requerimento de ID-2134736748 , trata-se de pedido formulado pelo réu Inácio Lesmo, no qual requer a produção de prova pericial ambiental, com o objetivo de esclarecer aspectos técnicos relacionados à suposta prática de desmatamento imputada pelo Ministério Público.
+
+Inicialmente, cumpre destacar que o direito à prova constitui garantia fundamental das partes no processo, nos termos dos arts. 50, inciso LV, da Constituição Federal, e 369 do Código de Processo Civil, que assegura o direito de empregar todos os meios legais e moralmente legítimos para demonstrar a verdade dos fatos. Contudo, nos termos do art. 370 do CPC, compete ao juiz indeferir as diligências inúteis ou meramente protelatórias, bem como aquelas que se mostrem desnecessárias diante das provas já constantes nos autos.
+
+Na hipótese dos autos, a perícia requerida revela-se prescindível. Os documentos técnicos que instruem a petição inicial são suficientes para identificação da ocorrência do dano ambiental, sua autoria, extensão e localização. Tais documentos foram produzidos com base em georreferenciamento e identificação da área mediante número do Cadastro Ambiental Rural (CAR) - ID 226701883
+
+sendo possível verificar com clareza o período da supressão de vegetação e os limites da área desmatada.
+
+Esse entendimento está em consonância com o que vem decidindo o Tribunal Regional Federal da 1a Região. No julgamento da Apelação Cível n. 1000400-93.2019.4.01.3903, a 12a Turma, sob relatoria da Desembargadora Federal Ana Carolina Roman, consignou que: "E sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescinde de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o correspondente valor indenizável. Dessa forma, verifica-se que o pedido de prova pericial não se mostra necessário à adequada formação do convencimento do Juízo, uma vez que os argumentos são genéricos. Por todo o exposto, DEFIRO a inversão do ônus da prova nos termos da fundamentação e DECLARO O PROCESSO SANEADO e indefiro o pedido de produção de prova pericial formulado pelo réu (ID 2134736748).
+
+Determino a INTIMAÇÃO das partes para especificar as provas que pretendem produzir, no prazo de 15 (quinze) dias, com indicação da finalidade a que se destina cada prova, bem como fundamentando a sua necessidade, iniciando-se pelos requeridos.
+
+Publique-se.
+
+Cumpra-se.
+
+Brasília/DF, 04 de abril de 2025
+
+Andressa Goebel Pillon
+
+Juíza Federal Substituta
+
+ID do documento: 2180484599
+
+IMPRIMIR
+
+2504041558461620000C
+
+GERAR PDF

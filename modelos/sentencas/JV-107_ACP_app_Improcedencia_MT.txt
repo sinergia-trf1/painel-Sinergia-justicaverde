@@ -1,0 +1,104 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-107
+Ação civil pública · APP e reserva legal · Improcedência
+Processo: 1000237-43.2019.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Sentença tipo A · Data: 04/04/2025
+Resultado: Improcedência
+Temas: APP e reserva legal; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Projeto Amazônia Protege; Imagens de satélite (PRODES/DETER)
+Municípios citados: Alta Floresta
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000237-43.2019.4.01.3603
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros
+
+POLO PASSIVO:ANDRE DE MEDEIROS BULLE
+
+REPRESENTANTES POLO PASSIVO: VANESSA ROSIN FIGUEIREDO - MT6975/O
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de Ação Civil Pública Ambiental ajuizada pelo Ministério Público Federal e Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) em face de André de Medeiros Bulle e Antônio de Medeiros Bulle, alegando desmatamento ilegal de 79,55 hectares de floresta primária da Amazônia Legal, no município de Alta Floresta/MT, sem autorização ambiental. O desmatamento foi identificado por meio do sistema PRODES/INPE, no âmbito do Projeto Amazônia Protege, sendo atribuídos 74,01 hectares a Antônio e 4,81 hectares a André (ID 84201590). Os autores requereram a condenação dos réus à recuperação das áreas degradadas mediante elaboração e execução de Projeto de Recuperação de Área Degradada (PRAD), bem como ao pagamento de indenização por danos materiais e morais coletivos (ID 84201590).
+
+André de Medeiros Bulle apresentou contestação (ID 84193718), arguindo litisconsórcio passivo irregular, ausência de interesse processual e inexistência de dano ambiental atual. Alegou que a área apontada já estava consolidada para uso agropecuário desde 2004, apresentando imagens de satélite de 2004 e 2019 e laudo técnico particular que conclui que não houve alteração recente. Sustentou ainda que o PRAD é inaplicável à área, pois se trata de uso permitido fora de APP ou Reserva Legal.
+
+Antônio de Medeiros Bulle também apresentou contestação (ID 84193718), alegando que o desmatamento foi realizado com autorização válida da SEMA/MT (AD nº 4347/2016), abrangendo os polígonos indicados na inicial. Alegou ainda a inexistência de
+
+APPs degradadas e de reserva legal irregular, apresentando documentação e laudo técnico sobreposto às imagens utilizadas pelos autores, com crítica à metodologia do IBAMA.
+
+O Ministério Público Federal apresentou réplica (ID 265545865), reafirmando os fundamentos da inicial e a responsabilidade objetiva dos réus, observando que a materialidade do dano estaria comprovada, cabendo à parte ré apresentar prova excludente. O MPF destacou ainda que não possuía outras provas a produzir, requerendo o prosseguimento do feito com acolhimento dos pedidos iniciais.
+
+Os réus requereram a produção de prova pericial e a intimação da Secretaria de Estado de Meio Ambiente do Mato Grosso (SEMA/MT) para manifestação sobre a existência ou não de passivo ambiental nas áreas apontadas (ID 265545865).
+
+Em 13/04/2021, foi proferida decisão judicial (ID 376357965) determinando a intimação do MPF e do IBAMA para que, no prazo de 30 dias, justificassem a formação do litisconsórcio passivo facultativo e emendassem a petição inicial para incluir as matrículas imobiliárias, delimitações geográficas e a caracterização da natureza das áreas desmatadas.
+
+O IBAMA apresentou petição intercorrente em 25/05/2021 (ID 554516404), defendendo a validade do litisconsórcio com base na proximidade das propriedades e no vínculo familiar entre os réus, bem como a suficiência dos documentos acostados no inquérito civil que identificariam com precisão os imóveis, suas áreas e coordenadas.
+
+O MPF ratificou integralmente as alegações do IBAMA por meio da manifestação de ID PRM-SINOP-MANIFESTAÇÃO-1383/2021, requerendo o prosseguimento do feito nos termos em que proposto.
+
+Em 16/03/2023, foi proferida nova decisão judicial (ID 1520481876), na qual o juízo acolheu as alegações de litisconsórcio passivo irregular e determinou o desmembramento do processo, mantendo André de Medeiros Bulle como réu no feito original e determinando a redistribuição da ação relativa a Antônio. Reiterou-se a necessidade de emenda à petição inicial com a inclusão de matrículas, limites e classificação das áreas desmatadas.
+
+Em 25/04/2023, o MPF comunicou a interposição de agravo de instrumento contra a decisão de desmembramento e exigência de emenda, buscando o juízo de retratação (ID PRM-CÁCERES-MANIFESTAÇÃO-1807/2023).
+
+Posteriormente, em 31/07/2023, o MPF informou não possuir condições materiais para atender integralmente às determinações judiciais, por limitações operacionais e estruturais do Projeto Amazônia Protege e da Procuradoria Regional (ID PRM-CÁCERES-MANIFESTAÇÃO-3269/2023).
+
+Em nova decisão de 23/08/2024 (ID 2144540975), o juiz observou que o próprio MPF já havia manifestado desinteresse em prosseguir com ações em que o dano ambiental fosse inferior a 60 hectares, citando precedente da ACP nº 100880- 35.2018.4.01.3603. Diante disso, determinou a intimação do MPF e do IBAMA para que se manifestassem, no prazo de cinco dias, quanto ao interesse na continuidade do feito,
+
+considerando que a área atribuída a André de Medeiros Bulle é de apenas 4,81 hectares. Determinou, ainda, a exclusão de Antônio de Medeiros Bulle do polo passivo no presente processo.
+
+Por fim, em 02/09/2024, a Procuradoria-Geral da República apresentou manifestação (ID PGR-MANIFESTAÇÃO-1093627/2024), com base no Laudo Técnico nº 1204/2023-ANPMA/CNP, no qual se concluiu que a área atribuída a André já estava consolidada para uso agropecuário desde 16/07/2008, sem incidência sobre APPs, Reservas Legais ou áreas de uso restrito. Verificou-se que o percentual de vegetação remanescente se encontrava dentro dos limites legais e que o desmatamento não configurava irregularidade ambiental. Diante disso, a Procuradoria requereu a improcedência dos pedidos formulados na petição inicial, com o consequente julgamento de mérito.
+
+É o relatório.
+
+II – Fundamentação
+
+As questões em debate neste feito concentram-se na análise da responsabilidade ambiental atribuída ao réu André de Medeiros Bulle, em razão de suposto desmatamento irregular de 4,81 hectares de floresta nativa, localizado no Município de Alta Floresta/MT, conforme apontado na petição inicial, no âmbito do Projeto Amazônia Protege.
+
+As provas dos autos permitem evidenciar que a área em questão, vinculada à Fazenda Bulle, já se encontrava consolidada para uso agropecuário desde data anterior a 22 de julho de 2008, marco legal estabelecido pelo artigo 61-A da Lei nº 12.651/2012 (Código Florestal). A defesa, desde sua contestação, sustentou que a área estava desmatada e vinha sendo utilizada com atividade pecuária desde, ao menos, 2004, o que foi confirmado por imagens históricas de satélite e por laudo técnico particular.
+
+A análise técnica realizada no âmbito do próprio Ministério Público Federal, corroborou essa tese. O laudo elaborado pela Assessoria Nacional de Perícia e Meio Ambiente do MPF concluiu que:
+
+“O desmatamento em questão recai sobre área consolidada anteriormente a julho de 2008, sem ocorrência de impacto em Áreas de Preservação Permanente, Reserva Legal ou áreas de uso restrito, estando o imóvel em conformidade com os percentuais de cobertura exigidos pela legislação ambiental.”
+
+A perícia, conduzida com base em imagens de satélite de alta resolução pelo próprio MPF, demonstrou que a área questionada não possui qualquer passivo ambiental relevante. Conforme esclarecido, não houve supressão de vegetação em Área de Preservação Permanente, nem em Reserva Legal, tampouco em área de uso restrito
+
+ou protegida.
+
+Importante destacar que, diante dessas constatações, o Ministério Público Federal manifestou-se expressamente pela improcedência da presente ação civil pública, reconhecendo que não subsiste responsabilidade civil ambiental no caso concreto. A Procuradoria-Geral da República, por meio do Ofício Especial do Projeto Amazônia Protege, afirmou categoricamente:
+
+“O desmatamento foi realizado em terras registradas, sob uso regular consolidado, sem infringência à legislação ambiental vigente. Não houve impacto em áreas protegidas e não se verifica dano ambiental indenizável. Assim, requer-se a improcedência da presente ação civil pública, com julgamento de mérito.”
+
+A responsabilidade civil ambiental, embora objetiva, pressupõe a existência de dano efetivo ao meio ambiente, juridicamente qualificado, o que não se verifica nos autos. O simples histórico de conversão de uso da terra, ainda que não formalmente licenciado à época, não caracteriza por si só ilícito ambiental reparável, quando se comprova, como aqui, que o uso é antigo, regular e que não compromete áreas ambientalmente sensíveis.
+
+Dessa forma, diante do conjunto probatório, da comprovação do uso consolidado da área, da ausência de impacto ambiental atual e relevante, e do expresso requerimento do Ministério Público Federal com a improcedência da ação , impõe-se a rejeição do pedido inicial, com resolução do mérito, nos termos do artigo 487, inciso I, do Código de Processo Civil.
+
+III – Dispositivo
+
+Ante o exposto, julgo improcedente o pedido, com resolução de mérito, nos termos do art. 487, inciso I, do Código de Processo Civil.
+
+Sem custas e honorários, nos termos do art. 18 da Lei nº 7.347/85.
+
+Intimem-se.
+
+Pedro Lucas Leite Lôbo Siebra
+
+Juiz Federal Substituto em auxílio
+
+Assinado eletronicamente por: PEDRO LUCAS LEITE LOBO SIEBRA - 04/04/2025

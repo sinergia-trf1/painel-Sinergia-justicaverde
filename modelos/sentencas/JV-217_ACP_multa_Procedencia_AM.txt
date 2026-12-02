@@ -1,0 +1,154 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-217
+Ação civil pública · Auto de infração, multa e embargo · Procedência
+Processo: 1001977-13.2021.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença tipo A · Data: não identificada
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Tutela de urgência na sentença; Recuperação da área e PRAD; Embargo da área; Dano moral coletivo
+Municípios citados: Apuí
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001977-13.2021.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:CLEDISSON DINIZ CARDOSO
+
+REPRESENTANTES POLO PASSIVO: EVERTON CARLOS LISE - AM10411 e THAIS BRUNELLI CAMPOS - AM14598
+
+SENTENÇA
+
+I - RELATÓRIO
+
+O Ministério Público Federal ajuizou Ação Civil Pública com pedido de tutela de urgência em face de Cledisson Diniz Cardoso, a qual visa a responsabilização civil por dano ambiental decorrente da utilização irregular de área desmatada e embargada.
+
+Com base nesses fatos, o Ministério Público Federal requereu, em sede de tutela de urgência, a imediata retirada do gado da área embargada no prazo de 15 dias, bem como a suspensão de emissão de Guias de Trânsito Animal (GTAs) e notas fiscais relativas aos animais oriundos da área até sua regularização ambiental. No mérito, pleiteou: a) obrigação de não fazer, para proibir o uso produtivo da área; b) obrigação de fazer, com imposição de inscrição da área no CAR, apresentação de PRAD aprovado pelo IPAAM e reflorestamento da área degradada; c) condenação por danos materiais no valor de R$ 798.861,06; e d) fixação de multa de R$ 10.000,00 por cabeça de gado mantida na área e multa diária de mesmo valor em caso de descumprimento das obrigações impostas.
+
+Foi proferida decisão liminar (ID 442765912), deferindo a tutela antecipada e determinando a retirada do rebanho bovino da área embargada no prazo de 30 dias, a proibição de emissão de GTAs e notas fiscais relacionadas ao gado do imóvel, e a imposição de multa de R$ 10.000,00 por cabeça de gado mantida ou movimentada irregularmente.
+
+Foram juntados aos autos (id 440131415) relatórios do IBAMA e do IPAAM confirmando a ausência de regularização ambiental da área, bem como relatório técnico-fotográfico que atesta a existência de pastagem ativa e ausência de vegetação nativa. O INCRA confirmou que o requerido não possui título de domínio ou regularização fundiária da área em questão.
+
+O réu foi devidamente citado e apresentou contestação em 07/12/2022. Alegou, em preliminar, a incompetência absoluta da Justiça Federal. No mérito, afirmou que a posse da área é exercida com finalidade de subsistência familiar, tendo declarado renda mensal de R$ 800,00 e solicitado justiça gratuita. Sustentou, ainda, que não teve conhecimento dos embargos e que a área desmatada seria inferior à indicada na inicial, totalizando apenas 44,82 hectares.
+
+Argumentou, ainda, inexigibilidade de conduta diversa e estado de necessidade, invocando sua condição de pobreza e baixa escolaridade. Impugnou o valor da indenização por danos materiais, defendendo que, caso seja considerada, deve ser limitada à área efetivamente utilizada. Também rejeitou o pedido de indenização por danos morais coletivos, sob a alegação de ausência de repercussão social e comoção, e requereu a produção de provas.
+
+O Ministério Público Federal apresentou réplica em 30/03/2023, refutando a preliminar de incompetência da Justiça Federal, com fundamento na titularidade da área pela União, sob gestão do INCRA. Quanto ao mérito, o MPF defendeu a inaplicabilidade do estado de necessidade, diante da posse de outros lotes rurais pelo réu, e reiterou a possibilidade jurídica da cumulação de indenização por danos materiais e obrigação de fazer.
+
+Em decisão interlocutória (ID 18851 06161), proferida em 30/10/2023, o juízo rejeitou a preliminar de incompetência da Justiça Federal, concedeu o benefício da justiça gratuita ao requerido e redistribuiu o ônus da prova, com base no princípio da precaução e no art. 60 VIII, do Código de Defesa do Consumidor. Ficou a cargo do réu comprovar a existência de licenciamento ambiental, a legalidade da ocupação e do uso da área, a ausência de dano e o eventual nexo causal. Posteriormente, foi proferida nova decisão interlocutória (id 2104053188), encerrando a fase de instrução probatória. Consta que o Ministério Público Federal informou não ter interesse na produção de novas provas e que o réu, apesar de intimado, permaneceu inerte. Determinou-se a abertura de prazo comum para apresentação de alegações finais.
+
+O MPF apresentou suas alegações finais (id 2129499178), reiterando os fundamentos da inicial. Em 17/06/2024, o réu apresentou suas alegações finais (id 2132767147), reafirmando que exerce a posse sobre área de 82,17 hectares, dos quais 37,35 hectares permanecem preservados. Reiterou a tese de estado de necessidade e na inexistência de conduta dolosa ou reprovável. Os autos vieram conclusos para sentença após encerramento da fase de instrução e apresentação das alegações finais pelas partes, conforme registrado na decisão interlocutória (ID XX).
+
+E o relatório. Passo a fundamentar e decidir.
+
+II - FUNDAMENTAÇÃO
+
+A área objeto da demanda está localizada no Projeto de Assentamento Juma, Linha Linhares, município de Apuí/AM, em gleba de 74,368 hectares vinculada ao INCRA, no interior do bioma Amazônia.
+
+1. Competência da Justiça Federal
+
+A preliminar de incompetência da Justiça Federal, arguida pela defesa, foi corretamente rejeitada na decisão saneadora (ID 18851061 61), com amparo no art. 109, l, da Constituição Federal. Trata-se de terra pública federal sob domínio e gestão do INCRA, de modo que o interesse jurídico da União resta evidente. Ainda que se discuta posse privada, a controvérsia gira em torno de uso e ocupação de bem federal, atraindo a competência desta Justiça especializada.
+
+2. Responsabilidade Civil Ambiental Objetiva
+
+A responsabilização ambiental, como consolidado na jurisprudência do Superior Tribunal de Justiça, rege-se pelo regime da responsabilidade objetiva, fundada no risco da atividade, independentemente da comprovação de dolo ou culpa. O art. 14, SI 0, da Lei no 6.938/81 é categórico ao dispor que o poluidor é obrigado a indenizar ou reparar o dano, "independentemente da existência de culpa".
+
+No caso concreto, restou demonstrado por farta prova documental que o requerido, Sr. Cledisson Diniz Cardoso, utilizou economicamente área embargada e desmatada irregularmente, sem licenciamento ambiental, conforme atestado por autos de infração (Al no U07Z2WV9), Termo de Embargo (no 682835-E) e relatório técnico do IBAMA. Além disso, a informação do IPAAM comprova a inexistência de inscrição no CAR e de autorização de supressão vegetal. O requerido admite ser possuidor da área, e não há controvérsia quanto à manutenção de rebanho bovino sobre o imóvel, mesmo após ciência da autuação. O uso produtivo da área já basta, por si só, para configurar o nexo de causalidade com o dano ambiental, a ensejar responsabilidade civil objetiva — como decidido pelo STJ, responde quem faz, quem deixa fazer ou se beneficia da atividade poluidora (RESP 1.071.741/SP).
+
+A tese defensiva de que a área já estaria desmatada quando da posse não se sustenta diante da prova pericial e técnica constante nos autos, tampouco afasta o dever de reparar. Ademais, a responsabilidade civil ambiental é propter rem, recaindo sobre aquele que, mesmo não sendo o causador direto do dano, é titular da posse e retira proveito da situação irregular, conforme pacífico entendimento do STJ.
+
+3. Inexigibilidade de Conduta Diversa e Estado de Necessidade A alegação de inexigibilidade de conduta diversa, fundada no estado de necessidade e na condição socioeconômica do requerido, também não procede. Isso porque a situação de vulnerabilidade não exime a obrigação de observância às normas ambientais, especialmente quando há indícios de concentração indevida de lotes — o que deslegitima o argumento de mera subsistência.
+
+De acordo com informações técnicas constantes nos autos, o requerido ou pessoas de sua família seriam titulares de outros seis lotes na mesma região, totalizando mais de 500 hectares. A exploração de 74 hectares com atividade pecuária, incluindo a manutenção de 200 cabeças de gado, transcende os limites do uso de subsistência e revela nítido aproveitamento econômico em área ilegalmente desmatada e embargada.
+
+O estado de necessidade, por sua natureza jurídica, deve ser interpretado restritivamente e não pode ser invocado como salvo-conduto para a degradação ambiental de bens difusos, sobretudo no bioma amazônico, cuja proteção é assegurada pelo art. 225 da Constituição Federal como dever do Estado e da coletividade.
+
+4. Regularidade Fundiária e Ausência de Licenciamento Ambiental A área encontra-se desprovida de título de domínio, registro fundiário ou qualquer documento expedido pelo INCRA que autorize a ocupação. O requerido tampouco promoveu inscrição no Cadastro Ambiental Rural (CAR), nem obteve autorização de supressão vegetal, conforme certificado pelo órgão ambiental. Em razão disso, a atividade desenvolvida sobre o imóvel é manifestamente ilícita, e fere os princípios da prevenção, da precaução e do poluidor-pagador, basilares do Direito Ambiental.
+
+5. Danos Materiais e Reparação Integral
+
+O pedido de indenização por danos materiais, no valor de R$ 798.861,00, baseia-se em metodologia técnica do IBAMA (Nota Técnica no 02001.000483/2016-33), que estipula o custo médio de recomposição por hectare em R$ 10.742,00. A metodologia adotada é idônea, regularmente utilizada em diversos precedentes judiciais e não foi infirmada pela defesa com prova técnica equivalente.
+
+Além disso, a cumulação da obrigação de fazer (recomposição) com indenização por danos materiais é admissível no regime da reparação integral, conforme consolidado pelo STJ na Súmula 629 e no RESP 1.180.078/MG. A reparação deve abranger não só os danos permanentes e
+
+definitivos (residuais), como também os danos interinos decorrentes da supressão temporária das funções ecológicas do ambiente.
+
+6. Dano Moral Coletivo
+
+O pedido de indenização por dano moral coletivo também merece acolhimento. A degradação ambiental ilícita de área extensa da Floresta Amazônica, com desmatamento não autorizado, manutenção de atividade econômica ilegal e descumprimento de embargo ambiental, viola valores jurídicos fundamentais e repercute sobre a coletividade, ainda que não haja comoção pública específica ou cobertura midiática.
+
+O meio ambiente equilibrado é direito difuso por excelência, e sua agressão sistemática em áreas de proteção configura lesão à esfera moral da sociedade como um todo, autorizando a condenação ao pagamento de indenização correspondente, conforme já reconhecido em julgados citados pelo autor (v.g., RESP 1.056.540, STJ).
+
+7. Medidas de Reparação e Tutela de Urgência
+
+A tutela antecipada anteriormente concedida (ID 442765912) será convertida em definitiva, com a imposição de obrigações de fazer e de não fazer, conforme os termos requeridos pelo MPF. São elas:
+
+Proibição de qualquer uso produtivo da área enquanto não regularizado o imóvel (inclusão no CAR e aprovação do PRAD);
+
+Retirada imediata de qualquer rebanho bovino;
+
+Apresentação de Projeto de Recuperação de Área Degradada (PRAD) no prazo de 60 dias, com ART de técnico responsável;
+
+Multa diária de R$ 10.000,00 em caso de descumprimento;
+
+Indenização por danos materiais no valor de R$ 798.861 ,00, reversível ao Fundo de Defesa dos Direitos Difusos.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 487, l, do cpc, JULGO PROCEDENTE O PEDIDO, nos termos requeridos pelo Ministério Público Federal, para:
+
+Converter em definitiva a tutela de urgência anteriormente deferida, tornando obrigatóriasas seguintes medidas:
+
+a) Proibir o uso produtivo da área embargada até sua completa regularização ambiental, com apresentação de CAR e PRAD válidos;
+
+b) Determinar a retirada integral do rebanho bovino da área embargada no prazo de 15 (quinze) dias, sob pena de multa de R$ 10.000,00 (dez mil reais) por cabeça de gado mantida ou movimentada irregularmente;
+
+c) Suspender a emissão de Guias de Trânsito Animal (GTAs) e notas fiscais relacionadas à atividade pecuária no imóvel, até a regularização ambiental da área;
+
+Condenar o requerido à obrigação de fazer, consistente em:
+
+a) Promover a inclusão do imóvel no Cadastro Ambiental Rural (CAR) em até 30 (trinta) dias; b) Apresentar, no prazo de 60 (sessenta) dias, Projeto de Recuperação de Área Degradada (PRAD), elaborado por profissional legalmente habilitado e com Anotação de Responsabilidade Técnica (ART), observando os critérios estabelecidos pelo IPAAM;
+
+c) Executar integralmente o PRAD aprovado, sob pena de multa diária de R$ 10.000,00 (dez mil reais), em caso de mora ou descumprimento injustificado.
+
+Condenar o requerido ao pagamento de indenização por danos materiais, no valor de R$ 3)
+
+798.861,00 (setecentos e noventa e oito mil, oitocentos e sessenta e um reais), nos termos da Nota Técnica DBFLO/IBAMA (Processo no 02001.000483/201 6-33), com correção monetária pelo IPCA-E desde a data do fato danoso e juros de mora de 1% ao mês, a contar da citação. O valor deverá ser revertido ao Fundo de Defesa de Direitos Difusos (FDDD), conforme prevê o art. 13 da Lei no 7.347/85.
+
+Condenar o requerido ao pagamento das custas processuais e honorários advocatícios, 4)
+
+estes fixados em 10% (dez por cento) sobre o valor atualizado da condenação, nos termos do art. 85, 520, do CPC.
+
+Oficie-se a SEFAZ/AM e a ADAF, para ciência e cumprimento das medidas de restrição determinadas nos itens 1 .c e 1 .b, respectivamente.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília (DF), data da assinatura eletrônica.
+
+MAÍRA MICAELE DE GODOI CAMPOS
+
+Juíza Federal Substituta em auxílio
+
+10/04/2025 14:57:14
+
+ID do documento: 2180833490
+
+IMPRIMIR
+
+2504101457140740000C
+
+GERAR PDF

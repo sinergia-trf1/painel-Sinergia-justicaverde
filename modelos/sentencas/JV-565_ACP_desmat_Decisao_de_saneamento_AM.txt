@@ -1,0 +1,162 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-565
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1008943-26.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 10/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Citação por edital; Ilegitimidade passiva; Nexo causal; Inversão do ônus da prova
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1008943-26.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:ALEX AZEVEDO DE OLIVEIRA e outros REPRESENTANTES POLO PASSIVO: EDSON BOVO - SP136468, CRISTIANE STEVANELLI - RO6729, GABRIEL FELTZ - RO5656, BRUNO LEONARDO MOREIRA E VIEIRA PINTO - RO3585, ERIK FRANCO DE SA - AM3786, ANDRE LUIS DE SA CARLOS PORTELA - PE29068 e ANTONIO SYLVIO NOVAES DOURADO JUNIOR - PE29343
+
+DECISÃO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com fundamento na responsabilidade civil ambiental objetiva, visando à reparação de danos ambientais identificados por meio de laudos técnicos e dados oficiais de sistemas de monitoramento, relativos a desmatamentos ilegais em áreas situadas na região de Lábrea/AM. São requeridos no feito as pessoas físicas Dorvalino Scapin, Emerson Ricardo Persch, Alex Azevedo de Oliveira, Ivan Sebastião Alves de Castro, bem como a pessoa jurídica Manasa Madeireira Nacional S.A.
+
+Dorvalino Scapin argui preliminarmente sua ilegitimidade passiva, sob o fundamento de que não detém posse ou propriedade sobre a área objeto do desmatamento apontado, além de requerer a denunciação da lide de servidores e gestores do INCRA, atribuindo a estes a responsabilidade pelos dados cadastrais supostamente incorretos que o vinculam à área.
+
+A empresa Manasa Madeireira Nacional S.A. suscita preliminares de incompetência da Justiça Federal, sob alegação de que não haveria interesse federal envolvido, e de ilegitimidade ativa do Ministério Público Federal e do IBAMA. Requer PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+também o reconhecimento de sua ilegitimidade passiva, sustentando que encerrou suas atividades na região há décadas, e aponta nulidade por ausência de prévio processo administrativo que apurasse sua responsabilidade.
+
+Emerson Ricardo Persch suscita, em preliminar, sua ilegitimidade passiva, afirmando não haver auto de infração ambiental em seu nome nem vínculo direto com a área desmatada. Sustenta ainda a inépcia da petição inicial, por ausência de narrativa concreta que relacione sua conduta ao dano imputado, além de alegar ausência de interesse processual dos autores.
+
+Alex Azevedo de Oliveira alega ilegitimidade passiva, sob a justificativa de que não exerce posse sobre o imóvel, o qual teria sido invadido por terceiros em momento anterior ao desmatamento detectado pelos órgãos ambientais.
+
+Ivan Sebastião Alves de Castro, representado pela Defensoria Pública da União, alega nulidade da citação por edital, sob o argumento de que não foram esgotadas as tentativas de localização pessoal, contrariando os requisitos legais. Aponta ainda a inépcia da petição inicial, por ausência de causa de pedir específica e de correlação lógica entre os fatos narrados e os pedidos formulados.
+
+Em réplica, o Ministério Público Federal impugnou todas essas preliminares, defendendo a regularidade da petição inicial, a legitimidade ativa e passiva, a competência da Justiça Federal, a validade da citação por edital e a inadmissibilidade da denunciação da lide em ações coletivas.
+
+É o relatório. DECIDO.
+
+A presente lide versa sobre danos ao meio ambiente decorrente do desmatamento de floresta, sem autorização do órgão competente, no município de Lábrea/AM.
+
+1. Acerca da preliminar de incompetência da Justiça Federal, ilegitimidade ativa e interesse processual.
+
+A competência da Justiça Federal está fixada em rol taxativo no art. 109 da CF/88, dentre as quais estão as causas nas quais a União, suas autarquias e empresas públicas forem parte na condição de interessadas (inciso I).
+
+O IBAMA é autarquia federal que manifestou seu interesse, quando do ajuizamento da ação, na condição de órgão federal integrante do SISNAMA, ao qual foi confiado o poder de polícia ambiental, inclusive quanto às infrações ambientais constantes da Lei n. 9.605/98.
+
+Além disso, o STJ entende que só a presença do MPF no polo ativo do feito atrai a competência deste Juízo Federal, nesse sentido: “A Primeira Seção desta Corte tem firmado a compreensão de que a presença do Ministério Público Federal no polo ativo da demanda, por si só, determina a competência da Justiça Federal, nos termos do art. 109, I, da Constituição Federal, tendo em vista se tratar de instituição federal”. (STJ - AgInt no CC: 163268 SC 2019/0009022-9, Relator: Ministro GURGEL DE FARIA, Data de Julgamento: 20/08/2019, S1 - PRIMEIRA SEÇÃO, Data de Publicação: DJe 29/08/2019).
+
+A ilegitimidade ativa do Ministério Público Federal e do IBAMA deve ser igualmente rejeitada. Ambos possuem previsão legal expressa para atuação em ações civis públicas ambientais: o MPF pelo artigo 129, inciso III, da Constituição Federal e o artigo 5º, inciso I, da Lei nº 7.347/85; e o IBAMA como autarquia federal com atribuições de fiscalização e reparação ambiental.
+
+O Ministério Público e o IBAMA instruíram a inicial com prova técnica e documental suficiente para demonstrar a existência de dano ambiental e sua vinculação com a área atribuída ao requerido, conforme dados oficiais, circunstância que demonstra o interesse processual.
+
+Nesse contexto, não subsiste razão às preliminares.
+
+2. Da inépcia da inicial
+
+Contudo, a exordial narrou causa de pedir (desmatamento ilegal e não autorizado) e apresentou pedidos (responsabilidade civil ambiental), instruído com documentos que afirmam ser suficientes para provar os fatos, cabendo a este juízo a análise da efetiva subsistência ou não da documentação colacionada, contrapondo-os com eventuais provas produzidas.
+
+Ademais, a peça de ingresso apresentada pelo MPF e pelo IBAMA preenche os requisitos do art. 319 do Código de Processo Civil, com a adequada descrição dos fatos e dos fundamentos do pedido, possibilitando às partes requeridas exercitar o direito de defesa e do contraditório.
+
+3. Nulidade da citação por edital
+
+A citação por edital realizada em observou os requisitos legais.
+
+O artigo 256, inciso II, e §3º, do CPC admite a citação por edital nos casos em que o citando se encontra em local incerto ou não sabido, condição que restou demonstrada nos autos. Nesse contexto, admite-se a citação por edital, desde que esgotadas as diligências razoáveis, como ocorreu no presente caso. A designação de curador especial após a revelia observou os termos do artigo 72, II, do CPC.
+
+4. Da denunciação da lide
+
+A responsabilidade por dano ambiental é de natureza objetiva, fundamentada na teoria do risco integral, sendo suficiente a demonstração do nexo causal entre a conduta e o resultado danoso para que se configure a obrigação de reparar. Ademais, trata-se de responsabilidade propter rem, isto é, vinculada à coisa, recaindo sobre o atual ou o antigo proprietário/possuidor do bem, independentemente de culpa ou dolo do agente causador do dano.
+
+Dessa forma, por se tratar de responsabilidade objetiva, a denunciação da lide mostra-se incabível, sob pena de indevido prolongamento da demanda, uma vez que sua admissão acarretaria a introdução de debates acerca da culpa, incompatíveis com a celeridade e simplicidade que caracterizam as ações fundadas nessa modalidade de responsabilidade.
+
+Ademais, a Súmula 623 do STJ disciplina que “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor”. Portanto, desnecessária a denunciação da lide.
+
+5. Não prospera a preliminar de ilegitimidade passiva
+
+A valoração da prova, bem como enfrentamento das teses de nexo de vínculo com a área, ausência de nexo causal, ou negativa de contribuição para o evento danoso são questões de mérito, que não se confundem com condições da ação. Em outras palavras, a discussão acerca da efetiva responsabilidade civil pela atividade de desmatamento sem autorização do órgão competente é matéria que se confunde com o mérito, que será analisado por ocasião da prolação da sentença.
+
+6. A redistribuição judicial do ônus da prova consiste na possibilidade de ser excepcionada a regra de distribuição prevista no art. 373 do CPC/15, diante das peculiaridades do caso concreto, impondo a outra parte o encargo probatório.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva. A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos. Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 6º, VIII do CDC c/c o art. 21 da Lei n. 7.347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009). Este tem sido o posicionamento recente do Superior Tribunal de Justiça: REsp 1237893/SP, Rel. Ministra ELIANA CALMON, S
+
+E
+
+G
+
+U
+
+N
+
+D
+
+A
+
+T
+
+U
+
+R
+
+M
+
+A
+
+,
+
+j
+
+u
+
+l
+
+g
+
+a
+
+d
+
+o
+
+e
+
+m
+
+24/09/2013, DJe 01/10/2013; AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A petição inicial narrou que os requeridos teriam provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em Demonstrativo de Alteração na Cobertura Florestal.
+
+Em princípio, cabe aos requeridos demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade; ônus que lhe seria próprio.
+
+De qualquer forma, a eventual inversão do ônus da prova será feita após a fase de saneamento, quando fixados os pontos controvertidos, de forma a aferir QUEM POSSUI MELHORES CONDIÇÕES DE ASSUMIR O ÔNUS RELATIVO A
+
+DETERMINADO FATO ou QUESTÃO, de forma a evitar a inversão genérica e apriorística que possa ser interpretada pelo MPF como autorização para pouco contribuir para uma
+
+melhor instrução do feito, mesmo quando determinada prova esteja à sua disposição, ou seja, fora das hipóteses de hipossuficiência econômica, técnica, documental ou qualquer outra desvantagem que, via de regra, possa justificar a inversão.
+
+Diante do exposto, REJEITO as preliminares arguidas pelos requeridos.
+
+Quanto ao pedido de inversão do ônus da prova, reconheço que cabe aos requeridos os ônus que lhes são próprios, notadamente para apresentar licenças ambientais ou demonstrar a legalidade de suas atividades;
+
+INTIMEM-SE as partes, para manifestarem-se acerca da produção das provas, no prazo de 15 (quinze) dias, especificando, fundamentadamente, a sua finalidade e necessidade, com a qualificação de eventuais testemunhas arroladas, sob pena de indeferimento.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

@@ -1,0 +1,130 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-240
+Mandado de segurança · Licenciamento · Segurança denegada
+Processo: 1002501-27.2023.4.01.3301
+Juízo: Vara Federal Cível e Criminal da SSJ de Ilhéus-BA (Ilhéus/BA)
+Tipo: Sentença tipo A · Data: 26/05/2025
+Resultado: Segurança denegada
+Temas: Licenciamento; Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Embargo da área; Cadastro Ambiental Rural (CAR)
+Municípios citados: Canavieiras
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ilhéus-BA
+
+Vara Federal Cível e Criminal da SSJ de Ilhéus-BA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002501-27.2023.4.01.3301
+
+CLASSE: MANDADO DE SEGURANÇA CÍVEL (120)
+
+POLO ATIVO: JAUDENIR POST FILIPPE
+
+REPRESENTANTES POLO ATIVO: CINTHIA ALEYDE SOUZA FREIRE - BA69826
+
+POLO PASSIVO:Superitendente do IBAMA Bahia e outros
+
+SENTENÇA
+
+RELATÓRIO
+
+JAUDENIR POST FILIPPE impetrou mandado de segurança com pedido liminar em face do SUPERINTENDENTE DO IBAMA NA BAHIA e do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - SUPERINTENDÊNCIA REGIONAL NA BAHIA – IBAMA/BA.
+
+O impetrante alega, em resumo, o seguinte: (a) que foi surpreendido com embargo de parte de imóvel rural de sua propriedade, situado na Fazenda Dois Irmãos, região do Sarampo, município de Canavieiras/BA; (b) que a área afetada abrange 9,11 hectares, com destaque para danos ambientais pretéritos (7,69 ha) e posteriores à aquisição (1,72 ha), envolvendo vegetação secundária de Mata Atlântica; (c) que o embargo inviabiliza a continuidade do uso da área e a manutenção de aproximadamente 3.500 mudas de café; (d) que parte do suposto dano ambiental ocorreu entre 04/08/2017 e 02/03/2018, antes da aquisição da propriedade, formalizada em 17/01/2019 (ID 1605611360), enquanto a porção restante (1,72 ha) teria sido afetada em 02/03/2019, já sob sua responsabilidade.
+
+Com base nesses fatos, requereu medida liminar para autorizar o uso da área embargada e, ao final, a concessão definitiva da segurança, para tornar insubsistente o embargo ambiental.
+
+Foi proferida decisão liminar (ID 1720041491) determinando a suspensão do embargo sobre a área de 9,11 hectares, até decisão final no processo administrativo ambiental (ID 1605611351).
+
+O IBAMA apresentou manifestação/parecer técnico (ID 1775476579) sobre: (a) a ausência de regularização ambiental quanto ao CAR, à reposição florestal e à licença ambiental para atividade pecuária intensiva; (b) a confirmação da existência do embargo, com base em auto de infração nº 41ZB9N3V e Termo de Embargo nº PP41FWW6; (c) recomendação pelo indeferimento do pedido de desembargo, o que foi acolhido administrativamente.
+
+O IBAMA, por meio de seu procurador, requereu o ingresso no feito na qualidade de parte demandada formal (ID 1725680081).
+
+A autoridade coatora foi notificada (ID 1725667060) em 24/07/2023, com certificação do recebimento (ID 1732226563) e comprovação por e-mail (ID 1732226566).
+
+O IBAMA informou o cumprimento da decisão liminar (ID 1734081555) e posteriormente comunicou a interposição de agravo de instrumento contra a referida decisão (ID 1750257580), juntando cópia do recurso (ID 1750257588). Sustentou: (a) ausência de prova pré-constituída quanto ao direito líquido e certo; (b) inaplicabilidade da prescrição intercorrente administrativa à medida de embargo; (c) inexistência de licença ambiental válida; (d) necessidade de preservação da área embargada, por envolver vegetação de Mata Atlântica.
+
+Em 11/08/2023, o IBAMA requereu que fosse promovida a notificação pessoal da autoridade coatora para prestar informações (ID 1756629093).
+
+Em 23/08/2023, foi noticiado o indeferimento do pedido administrativo de desembargo da área (ID 1775476578), com juntada da manifestação técnica respectiva (ID 1775476579), que concluiu pela manutenção do embargo ambiental, devido à ausência de regularização do CAR, falta de pagamento da reposição florestal e carência de licença ambiental adequada.
+
+Em 17/11/2023, o IBAMA apresentou suas informações no mandado de segurança (ID 1917810677), sustentando: (a) a incompetência territorial da SSJ de Ilhéus, sob argumento de que o ato teria sido praticado por servidor lotado em Salvador/BA; (b) decadência do direito de impetração; (c) ilegitimidade da autoridade apontada como coatora; (d) a legalidade do embargo, inclusive por envolver dano a vegetação protegida da Mata Atlântica, com necessidade de reparação ambiental; (e) que a decisão administrativa observou os princípios do contraditório e ampla defesa.
+
+O Ministério Público Federal foi intimado (ID 2124459865) e apresentou parecer (ID 2128219703), no qual opinou: (a) pela inexistência de direito líquido e certo do impetrante; (b) pela denegação da segurança, considerando a pendência de regularização ambiental (CAR em análise, ausência de pagamento da reposição florestal e falta de licença para pecuária intensiva); (c) pela necessidade de extração de cópia dos autos para apuração de eventual infração ambiental.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório. Passo a decidir.
+
+FUNDAMENTAÇÃO
+
+As questões em debate neste mandado de segurança envolvem alegação de ilegalidade no embargo administrativo ambiental imposto pelo IBAMA sobre parte de imóvel rural de propriedade do impetrante, situado na Fazenda Dois Irmãos, município de Canavieiras/BA.
+
+O impetrante alega, em síntese, que o embargo recaiu sobre área cuja supressão de vegetação (7,69 ha) teria ocorrido anteriormente à aquisição do imóvel, efetivada em 17/01/2019 (ID 1605611360), e que o embargo impossibilita o uso produtivo da área, onde há aproximadamente 3.500 mudas de café cultivadas.
+
+Todavia, a pretensão mandamental não pode ser acolhida. Explico.
+
+Nos termos do art. 5º, inciso LXIX, da Constituição Federal e do art. 1º da Lei nº 12.016/2009, o mandado de segurança destina-se à proteção de direito líquido e certo, desde que demonstrado de plano, mediante prova pré-constituída. Trata-se de ação de rito célere e documental, que não admite dilação probatória.
+
+No presente caso, o impetrante não logrou êxito em comprovar, de forma inconteste, que tem direito líquido e certo ao uso da área embargada. O embargo foi efetivado por meio do Auto de Infração nº 41ZB9N3V e do Termo de Embargo nº PP41FWW6 (ID 1605611346), tendo por fundamento a supressão de 9,11 hectares de vegetação secundária da Mata Atlântica em estágio inicial de regeneração, em área rural situada na região do Sarampo.
+
+Conforme já reconhecido em jurisprudência reiterada do STJ e do TRF da 1ª Região, a obrigação de reparar o dano ambiental é de natureza propter rem, vinculando o atual proprietário ao cumprimento das obrigações legais, independentemente de ter sido o causador direto do dano (REsp nº 948.921, citado pela própria parte).
+
+Assim, mesmo que os danos ambientais sobre parte da área embargada tenham ocorrido em momento anterior à aquisição da posse pelo impetrante, a obrigação de recuperação e regularização permanece vigente em relação ao atual titular do domínio ou da posse.
+
+Nos termos da prova dos autos, verifica-se que a regularização ambiental da propriedade encontra-se pendente. Consta da Manifestação Técnica nº 14/2023-Nufis-SE/Ditec-SE/Supes-SE (ID 1775476579) que:
+
+o Cadastro Ambiental Rural (CAR) encontra-se em “análise”, não tendo sido finalizado até o momento da manifestação;
+
+inexiste comprovante de pagamento ou parcelamento da reposição florestal referente ao auto de infração lavrado;
+
+há ausência de licença para a atividade de pecuária intensiva, mencionada na apuração administrativa;
+
+e que o embargo foi mantido justamente diante dessas pendências, com base no art. 15-B do Decreto nº 6.514/2008.
+
+A jurisprudência reforça que a exigência de prova pré-constituída é essencial em mandado de segurança:
+
+No caso, os documentos juntados aos autos (ID 1605611359, ID 1605611353, entre outros) demonstram apenas a intenção do impetrante de regularizar a situação ambiental, não havendo comprovação de efetiva conclusão do CAR, pagamento da multa ou obtenção da licença ambiental. Tampouco se comprova que o IBAMA tenha descumprido normas legais ou extrapolado sua competência ao manter o embargo como medida cautelar de proteção ambiental.
+
+Além disso, tenho como demonstrada a legalidade do embargo como medida precautória.
+
+Nos termos do art. 101, §1º, do Decreto nº 6.514/2008, o embargo é medida cautelar ambiental com a função de impedir a continuidade ou o agravamento de dano ambiental, sendo aplicável mesmo que pendente o julgamento final da infração administrativa.
+
+A decisão administrativa de indeferimento do desembargo (ID 1775476579) foi devidamente motivada, com análise técnica da situação da área, apontando irregularidades ambientais e ausência de documentação essencial.
+
+E mesmo se assim não fosse, recordo que, pela forma como aduzida a causa de pedir, este MS não se presta a rever o ato administrativo, dotado de presunção de legalidade.
+
+O MPF ressaltou, ainda:
+
+“O embargo não é medida punitiva, mas cautelar. A ausência de regularização ambiental inviabiliza qualquer pretensão de reconhecimento de direito líquido e certo à utilização da área.” (ID 2128219703)
+
+Assim, não se verifica qualquer ilegalidade ou abusividade no ato da autoridade coatora que justificasse a concessão da segurança.
+
+O impetrante não apresentou prova pré-constituída de regularização ambiental plena da área embargada, tampouco demonstrou que o embargo administrativo foi ilegal ou desproporcional. Ao contrário, os documentos indicam a existência de dano ambiental relevante, com pendências formais perante o órgão ambiental competente.
+
+Portanto, inexiste direito líquido e certo a ser tutelado na via mandamental, impondo-se a denegação da segurança.
+
+DISPOSITIVO
+
+Diante do exposto, com fundamento no art. 487, I, do Código de Processo Civil, DENEGO a segurança pleiteada por Jaudenir Post Filippe, nos termos da fundamentação acima.
+
+Com a presente decisão, fica revogada a liminar anteriormente concedida, devendo a autoridade impetrada ser oficiada para ciência imediata da revogação da medida e reestabelecimento das restrições ambientais impostas no Termo de Embargo nº PP41FWW6.
+
+Sem condenação em custas ou honorários, nos termos do art. 25 da Lei nº 12.016/2009.
+
+Intimem-se.
+
+Ilhéus (BA), data da assinatura eletrônica.
+
+LUÍSA MILITÃO VICENTE BARROSO
+
+Juíza Federal Substituta
+
+Assinado eletronicamente por: LUISA MILITAO VICENTE BARROSO - 26/05/2025

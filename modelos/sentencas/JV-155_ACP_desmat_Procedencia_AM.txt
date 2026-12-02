@@ -1,0 +1,134 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-155
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000831-05.2019.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Revelia; Inversão do ônus da prova; Cadastro Ambiental Rural (CAR); Terra pública e Terra Legal; Obrigação propter rem
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000831-05.2019.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:KATIA KYLENE CANDIDO
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de Katia Kylene Candido, visando à responsabilização civil por dano ambiental decorrente de desmatamento ilegal no Município de Lábrea, Estado do Amazonas. A parte autora sustenta que houve a supressão não autorizada de 317,67 hectares de floresta primária da Amazônia Legal, entre agosto de 2016 e julho de 2017, em imóvel vinculado à requerida, conforme indicam as coordenadas geográficas do polígono identificado e os registros fundiários públicos.
+
+O desmatamento foi detectado por meio de sensoriamento remoto, utilizando imagens de satélite do Projeto PRODES, gerenciado pelo INPE, com base na tecnologia de corte raso. A área total desmatada alcança 319,56 hectares, sendo que 317,67 hectares foram diretamente imputados à ré, mediante sobreposição entre o polígono de desmatamento e os dados cadastrais da propriedade vinculada ao seu nome nos sistemas do CAR, Terra Legal, SIGEF e SNCI.
+
+A inicial fundamenta-se na responsabilidade civil objetiva por dano ambiental, na forma do art. 14, §1º, da Lei nº 6.938/81, bem como na natureza propter rem da obrigação ambiental, tendo a reparação integral do dano como seu objeto central. Requer-se, ainda, a inversão do ônus da prova com fulcro no art. 373, §1º do CPC/2015 e nos princípios da precaução e do in dubio pro natura, além da proibição de uso econômico da área degradada até sua efetiva recuperação.
+
+C o n s t a d o s a u t o s o R e l a t ó r i o T é c n i c o d e n o m i n a d o “Relatório_Amazônia_Protege_Prodes_156982”, elaborado por IBAMA e MPF, que serviu de base probatória para a propositura da ação. O documento detalha a metodologia utilizada, baseada no cruzamento de imagens de satélite com dados fundiários georreferenciados, validando a atribuição da área desmatada à ré. O laudo afirma a robustez da prova produzida, destacando sua confiabilidade e precisão superior às vistorias de campo, dada sua capacidade de medir com exatidão a área suprimida e identificar, com rigor técnico, a titularidade fundiária envolvida.
+
+Citada regularmente, conforme certidão de id 1177034269, a ré permaneceu inerte, razão pela qual foi decretada sua revelia, conforme despacho registrado sob o id 1316849282. Na sequência, os autos foram encaminhados à Defensoria Pública da União – DPU (id 1554042383), que se manifestou no sentido da inexistência de hipótese legal para sua atuação (id 1925307663), considerando que a ré não se encontrava presa, não foi citada fictamente, tampouco requereu os benefícios da justiça gratuita. Diante disso, o juízo determinou a exclusão da DPU do polo passivo do sistema PJe.
+
+Em decisão interlocutória proferida posteriormente, foi determinada a intimação das partes, iniciando-se pela ré, para que, no prazo de 15 dias, se manifestassem quanto à necessidade de produção de provas, especificando seu objeto e finalidade. Alternativamente, poderiam apresentar razões finais, nos termos do art. 346, §2º, do CPC. Foi ordenada, ainda, a publicação oficial dos atos, iniciando o prazo da ré revel, e determinada a exclusão definitiva da DPU do polo processual.
+
+No mesmo decisum, o juízo reconheceu a aplicabilidade da inversão do ônus da prova nas demandas ambientais, com base no art. 6º, inciso VIII, do Código de Defesa do Consumidor, combinado com o art. 21 da Lei nº 7.347/85, e fundamentado nos princípios da precaução, poluidor-pagador e in dubio pro natura. A decisão reafirmou a responsabilidade civil ambiental objetiva, sob a teoria do risco integral, ressaltando que mesmo sem inversão formal, o ônus técnico de demonstrar a licitude das atividades e a regularidade ambiental recai sobre o requerido.
+
+Sob a inspiração do breve, eis o relatório.
+
+Passo a fundamentar e decidir, com base no artigo 93, inciso IX, da Constituição da República Federativa do Brasil (CRFB) e nos artigos 11 e 489, §1º, ambos do Código de Processo Civil (CPC).
+
+Promovo o julgamento antecipado do mérito, na forma do artigo 355, inciso I, do Código de Processo Civil, uma vez que, compulsando os autos, constata-se que a matéria versada é estritamente de direito e a dilação probatória é desnecessária para a solução da lide (artigos 370 e 371 do Código de Processo Civil - CPC), haja vista que os documentos carreados aos autos são bastantes para a formação do convencimento do juízo (artigo 434 do CPC). Ademais, o julgamento antecipado do mérito se revela como poder-dever imposto ao magistrado em observância à garantia constitucional da razoável duração do processo (artigo 5º, LXXVIII, da CRFB e artigo 139, inciso II, do CPC).
+
+Constata-se dos autos que a ré, Katia Kylene Candido, foi devidamente citada para apresentar resposta à presente Ação Civil Pública, conforme certificado no
+
+documento de id 1177034269. Todavia, decorrido o prazo legal, não houve manifestação por parte da demandada, o que levou à decretação de sua revelia, nos termos da decisão registrada sob o id 1316849282.
+
+Nos termos do art. 344 do Código de Processo Civil, a ausência de contestação autoriza o juízo a presumir verdadeiros os fatos articulados na petição inicial, ressalvadas as hipóteses em que a própria prova constante dos autos conduza a conclusão diversa. No presente caso, todavia, não se verificam elementos que infirmem a narrativa fática apresentada pelos autores; ao contrário, os autos estão instruídos com documentação técnica produzida por entes públicos especializados e amparada em metodologia científica consolidada.
+
+É certo que, em matéria ambiental, a revelia deve ser interpretada com parcimônia, em razão do interesse difuso subjacente à causa. No entanto, quando somada a provas técnicas idôneas e consistentes, como se observa neste feito, os efeitos materiais da revelia reforçam a convicção judicial quanto à veracidade e à plausibilidade dos fatos alegados.
+
+O Ministério Público Federal e o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA – pleitearam a inversão do ônus da prova, amparando-se nos princípios da precaução, do poluidor-pagador e do in dubio pro natura, além do fundamento normativo constante do art. 373, §1º, do CPC. A pretensão merece acolhida.
+
+A jurisprudência do Superior Tribunal de Justiça reconhece, de forma inequívoca, a aplicabilidade da inversão do ônus probatório nas ações ambientais. Tal entendimento foi cristalizado na Súmula 618 do STJ, que dispõe literalmente:
+
+“A inversão do ônus da prova aplica-se às ações de degradação ambiental.” (STJ. Corte Especial. Aprovada em 24/10/2018, DJe 30/10/2018)
+
+Ainda que a parte ré tenha permanecido silente, a própria lógica da responsabilidade ambiental, fundada na teoria do risco integral, impõe ao titular da área afetada o dever de demonstrar, de maneira inequívoca, que sua conduta não concorreu para a degradação ambiental. A inércia da requerida, nesse contexto, não apenas autoriza, como confirma a pertinência da redistribuição do ônus da prova, nos termos do art. 373, §1º, c/c art. 344 do CPC.
+
+Trata-se, ademais, de ação em que se busca a responsabilização por danos causados a bem de natureza difusa e de titularidade coletiva, razão pela qual os ônus probatórios não podem ser interpretados de forma restritiva ou em desfavor do interesse público.
+
+O regime jurídico da responsabilidade civil por danos ao meio ambiente é, conforme estabelecido pelo art. 14, §1º, da Lei nº 6.938/1981, de caráter objetivo, prescindindo de demonstração de culpa ou dolo. Para sua configuração, basta a existência de (i) conduta comissiva ou omissiva, (ii) dano ambiental efetivo, e (iii) nexo de causalidade.
+
+No caso em exame, a responsabilidade civil da requerida decorre da
+
+titularidade da área atingida, a qual foi identificada por meio de sobreposição geoespacial entre os polígonos de desmatamento (mapeados pelo Projeto PRODES/INPE) e os registros fundiários constantes do Cadastro Ambiental Rural (CAR), Terra Legal, SIGEF e SNCI, todos de acesso público e utilizados como base oficial de identificação fundiária. A área atribuída à ré é de 317,67 hectares, conforme detalhado no processo administrativo nº 56421.002012/2011-33.
+
+A obrigação de reparar o dano não decorre, portanto, da prática direta da infração, mas do vínculo jurídico entre a ré e o imóvel sobre o qual recaiu o ilícito ambiental. Trata-se de obrigação propter rem, cuja transmissibilidade acompanha a titularidade do bem, independentemente de dolo, culpa ou mesmo da ciência do atual proprietário sobre o fato gerador da obrigação. A esse respeito, aplica-se a Súmula 623 do Superior Tribunal de Justiça, nos seguintes termos:
+
+“As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.” (STJ. Corte Especial. Aprovada em 24/10/2018, DJe 30/10/2018)
+
+Esse entendimento reflete a orientação consolidada de que o dever de reparar o meio ambiente danificado não pode ser frustrado por operações de transferência de propriedade ou mudanças na posse do bem afetado, sob pena de esvaziamento das normas de proteção ambiental.
+
+O desmatamento em questão foi identificado com base em imagens de satélite geradas pelo Projeto PRODES, sob responsabilidade do INPE, e processadas no âmbito do programa “Amazônia Protege”, que constitui esforço conjunto entre o MPF e o IBAMA para responsabilização de grandes desmatamentos na Amazônia Legal. O relatório técnico dos autos – “Amazônia Protege – Prodes_156982” – delimita com exatidão a área suprimida de vegetação e a correlaciona com os dados fundiários, permitindo a imputação individualizada da responsabilidade.
+
+A confiabilidade da metodologia empregada é amplamente reconhecida no meio técnico e jurídico, sendo certo que o sensoriamento remoto possui acurácia superior à vistoria in loco em grandes áreas de cobertura florestal contínua. O laudo apresentado demonstra que não houve autorização do órgão ambiental competente para o uso alternativo do solo, o que caracteriza violação ao art. 26 da Lei nº 12.651/2012, segundo o qual a supressão de vegetação nativa depende de prévia autorização do órgão estadual integrante do SISNAMA. A ausência de qualquer documentação nesse sentido nos autos comprova a irregularidade do ato.
+
+Trata-se, assim, de supressão de vegetação sem respaldo legal, em área de floresta primária, o que configura infração administrativa e ilícito civil passível de reparação integral.
+
+A conjugação dos elementos constantes dos autos revela, com clareza, a presença de todos os pressupostos para a responsabilização da ré: a existência de dano ambiental quantificável; a identificação técnica da área afetada; o nexo objetivo com a titularidade fundiária da requerida; a ausência de autorização ambiental; e a inexistência de qualquer excludente de responsabilidade.
+
+Ante o exposto, julgo PROCEDENTE o pedido inicial, com fundamento no art. 487, inciso I, do Código de Processo Civil, extinguindo o processo com resolução do mérito, para condenar a ré KATIA KYLENE CANDIDO ao cumprimento das seguintes obrigações:
+
+Obrigação de pagar quantia certa, a título de indenização por dano material ambiental, no valor de R$ 3.412.411,14 (três milhões, quatrocentos e doze mil, quatrocentos e onze reais e quatorze centavos), com correção monetária pelo IPCA-E desde o evento danoso (julho de 2017) e incidência de juros de mora de 1% ao mês a partir da citação;
+
+Obrigação de pagar quantia certa, a título de indenização por dano moral coletivo ambiental, no valor de R$ 1.706.205,57 (um milhão, setecentos e seis mil, duzentos e cinco reais e cinquenta e sete centavos), também corrigido monetariamente pelo IPCA-E desde o evento danoso, com juros moratórios a partir da citação;
+
+Obrigação de fazer, consistente em:
+
+a) recompor a área degradada de 317,67 hectares, mediante sua não utilização econômica e preservação integral, propiciando a regeneração natural da vegetação nativa, vedada qualquer intervenção até sua recuperação efetiva;
+
+b) apresentar Plano de Recuperação de Área Degradada (PRAD) perante o órgão ambiental competente, no prazo de 90 (noventa) dias contados do trânsito em julgado, elaborado por profissional habilitado, em conformidade com as diretrizes técnicas estabelecidas pelo SISNAMA;
+
+Determino a perda ou suspensão da participação da ré em linhas de financiamento concedidas por estabelecimentos oficiais de crédito, bem como a perda ou restrição de acesso a incentivos e benefícios fiscais oferecidos pelo Poder Público, devendo esta sentença ser comunicada ao Banco Central do Brasil (BACEN) e às autoridades competentes para fins de registro, bloqueio e execução das medidas de restrição ora determinadas;
+
+Como efeito automático desta sentença, determino a averbação das obrigações e restrições ora impostas no Cadastro Ambiental Rural (CAR) da área correspondente ao imóvel vinculado à ré, identificado pela interseção georreferenciada com as coordenadas de centróide aproximadas Latitude - 9,12836676149 | Longitude -65,3902161047, devendo constar, no mínimo, os seguintes elementos:
+
+a) o número deste processo judicial (1000831-05.2019.4.01.3200);
+
+b) o valor da indenização por dano material ambiental fixado nesta sentença (R$ 3.412.411,14);
+
+c) o valor da indenização por dano moral coletivo fixado nesta sentença (R$ 1.706.205,57);
+
+d) que a área encontra-se sob restrição de acesso a incentivos e benefícios fiscais; e) que a área está suspensa de participação em linhas de financiamento junto a instituições oficiais de crédito;
+
+f) que tais restrições permanecerão válidas até o adimplemento integral das obrigações reparatórias e a regularização ambiental da área perante o órgão competente.
+
+Determino, ainda, que os valores decorrentes da condenação revertam em favor do IBAMA e do ICMBIO, órgãos federais com atuação na fiscalização ambiental na região afetada, conforme o princípio da máxima efetividade na proteção ao meio ambiente (art. 225 da CF), cabendo ao juízo da execução a definição da destinação proporcional conforme a atuação de cada entidade.
+
+Autorizo expressamente os órgãos de fiscalização e controle ambiental competentes a procederem, de imediato, à apreensão, retirada ou destruição de quaisquer bens móveis ou imóveis existentes na área degradada , que porventura estejam obstando a regeneração natural da floresta, assegurado o contraditório em caso de alegação de titularidade de boa-fé por terceiros, nos termos da legislação aplicável.
+
+Determino a juntada aos autos de eventuais informações supervenientes que venham a ser obtidas por órgãos ambientais ou de controle, que apontem a existência de outros responsáveis diretos ou indiretos pela degradação ou exploração econômica da área, para eventual inclusão no polo passivo da presente demanda, tendo em vista a natureza propter rem da obrigação ambiental fixada nesta sentença.
+
+Dispenso a parte autora do pagamento de custas processuais e demais encargos, conforme expressamente previsto no art. 18 da Lei nº 7.347/85.
+
+Condeno a parte ré, ainda, ao pagamento de honorários advocatícios, calculados na forma do art. 85, § 3º, do CPC, sobre o valor da condenação.
+
+Publique-se. Registre-se. Intimem-se pessoalmente as partes.
+
+Brasília, 03 de março de 2025.
+
+ATHOS ALEXANDRE CAMARA ATTIÊ - Juiz Federal Substituto.
+
+Assinado eletronicamente por: ATHOS ALEXANDRE CAMARA ATTIE - 03/04/2025

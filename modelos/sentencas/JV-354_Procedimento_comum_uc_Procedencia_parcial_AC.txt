@@ -1,0 +1,166 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-354
+Procedimento comum (anulatória e outras) · Unidades de conservação · Procedência parcial
+Processo: 1009279-43.2023.4.01.3000
+Juízo: 3ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Procedência parcial
+Temas: Unidades de conservação; Auto de infração, multa e embargo; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Valor por hectare (Nota Técnica IBAMA)
+Municípios citados: Colméia, Colmeia
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+3ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1009279-43.2023.4.01.3000
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: LUIZ DA SILVA CAMPOS
+
+POLO PASSIVO:INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE
+
+SENTENÇA
+
+1) RELATÓRIO
+
+Trata-se de ação anulatória c/c pedido de tutela de urgência, ajuizada por Luiz da Silva Campos, agricultor residente em zona rural de Rio Branco/AC, em face do Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio. O autor busca a anulação do Auto de Infração nº 029623-B e do respectivo termo de embargo, lavrados sob alegação de desmatamento irregular de 58,15 hectares de floresta nativa na Resex Chico Mendes, ocorrida em 2018, com imposição de multa de R$ 590.000,00. Requer em pleito subsidiário redução pra R$ 50,00 por hectare ou a conversão da pena de multa em ser viços de preservação.
+
+Alega que apenas 22 hectares foram efetivamente desmatados, e que o fez para fins exclusivos de subsistência, sem uso de maquinário ou finalidade comercial. Sustenta a desproporcionalidade da sanção imposta e a necessidade de se reconhecer o estado de necessidade, pleiteando alternativamente a redução da multa ou sua conversão em serviços ambientais.
+
+Foi requerido e deferido o benefício da justiça gratuita. A tutela de urgência foi indeferida sob fundamento de que o autor não demonstrou perigo de dano imediato.
+
+O ICMBio apresentou contestação, arguindo preliminarmente a ausência de comprovação da hipossuficiência econômica do autor e sustentando, no mérito, a legalidade e legitimidade do auto de infração, com base em vistoria técnica e imagens de satélite. Defende a impossibilidade de revisão judicial do valor da multa, por se tratar de multa de valor fixado normativamente (Decreto 6.514/08, art. 50), e sustenta a inadequação da conversão da multa sem projeto específico. Na mesma peça, o ICMBio apresentou reconvenção, com pedido de reparação integral do dano ambiental supostamente causado, no valor correspondente à área desmatada. A parte autora, por meio da DPU, manifestou-se pela inépcia da reconvenção, alegando ausência de conexão com a lide principal, divergência de fundamentos e sujeitos processuais, e impossibilidade de cumulação de interesse individual (anulação do auto) com pretensão de natureza difusa (reparação ambiental coletiva).
+
+A decisão interlocutória acolheu os argumentos da parte autora, extinguiu a reconvenção sem julgamento de mérito, com base no art. 485, I, do CPC, e manteve a concessão da justiça gratuita, por ausência de provas capazes de infirmar a presunção de hipossuficiência.
+
+O ICMBio interpôs agravo de instrumento contra essa decisão, reiterando os fundamentos da reconvenção e renovando o pedido de reconsideração no juízo de origem.
+
+Foi realizada audiência de instrução com colheita de uma única prova oral (testemunha José Geraldo da Costa Monte).
+
+Após a instrução, ambas as partes apresentaram alegações finais. A parte autora reiterou que a sanção administrativa é desproporcional frente ao contexto de sobrevivência, ausência de dolo ou intuito de lucro, defendendo a nulidade do auto por violação à proporcionalidade e ao direito à vida. O ICMBio, por sua vez, reforçou a presunção de legitimidade do auto, a impossibilidade de revisão judicial do mérito do ato administrativo, e pugnou pela total improcedência da demanda.
+
+É o relatório.
+
+2) FUNDAMENTAÇÃO
+
+A controvérsia dos autos gira em torno da legalidade e proporcionalidade das sanções administrativas impostas ao autor, notadamente o Auto de Infração nº 029623-B e o correspondente termo de embargo, lavrados pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, em razão de suposto desmatamento irregular de 58,15 hectares de floresta nativa, dentro dos limites da Reserva Extrativista Chico Mendes, no Estado do Acre.
+
+I. Da legalidade do auto de infração e da presunção de legitimidade do ato administrativo
+
+Os autos administrativos que culminaram na lavratura do auto de infração ambiental foram instruídos com documentos técnicos, notadamente o Relatório de Fiscalização e os registros cartográficos por sensoriamento remoto, que indicam a supressão de vegetação nativa em área de 58,15 hectares, localizada em unidade de
+
+conservação federal.
+
+O auto de infração foi regularmente motivado, conforme exigência do art. 50, inciso II, da Lei nº 9.784/1999, contendo descrição do fato, tipificação legal da infração e aplicação da penalidade, além da indicação do prazo para apresentação de defesa. A parte autora, inclusive, teve oportunidade de se manifestar no âmbito do processo administrativo.
+
+Os atos administrativos gozam de presunção relativa de legitimidade e veracidade, incumbindo à parte interessada o ônus de elidir tal presunção mediante prova robusta. No presente caso, o autor não trouxe aos autos elementos técnicos que contradissessem de forma eficaz os dados constantes no auto de infração, limitando-se a alegações genéricas sobre a real extensão do desmatamento.
+
+Assim, não há elementos capazes de infirmar a validade formal do ato administrativo sancionador. A mera condição de hipossuficiência econômica, por si só, não exclui a responsabilidade objetiva por infrações ambientais, tampouco afasta a eficácia do ato administrativo regularmente praticado.
+
+II. Da dosimetria da multa ambiental – aplicação dos princípios da razoabilidade, proporcionalidade e individualização da sanção
+
+O ICMBio sustenta que a multa foi fixada com base em critério objetivo, de R$ 5.000,00 por hectare, nos termos do art. 50 do Decreto nº 6.514/2008, tratando-se de multa “fechada”, sem margem para discricionariedade administrativa. No entanto, tal entendimento não afasta a incidência dos princípios constitucionais e legais que regem a imposição de sanções administrativas.
+
+Nos termos do art. 6º da Lei nº 9.605/1998, a fixação da penalidade deve considerar, além da gravidade objetiva da infração, os motivos, as consequências, os antecedentes e a situação econômica do infrator.
+
+A jurisprudência do Tribunal Regional Federal da 1ª Região é pacífica no sentido de que, mesmo nas hipóteses de multa fechada, é cabível a reavaliação judicial do valor fixado, quando não observadas as circunstâncias atenuantes, conforme decidido em:
+
+TRIBUTÁRIO E AMBIENTAL. DANO AMBIENTAL. EXECUÇÃO FISCAL.
+
+DESMATAMENTO DE VEGETAÇÃO NATIVA . REGULARIDADE DO PROCESSO
+
+ADMINISTRATIVO. MOTIVAÇÃO DO AUTO DE INFRAÇÃO. DESNECESSIDADE DE
+
+APLICAÇÃO PRÉVIA DA PENA DE ADVERTÊNCIA. VALOR DA MULTA
+
+AMBIENTAL . ART. 6º DA LEI N. 9.605/1998 E ART . 4º DO DECRETO N.
+
+6.514/2008. AGRICULTURA DE SUBSISTÊNCIA . HIPOSSUFIÊNCIA DO
+
+AUTUADO. ATENUANTES. MULTA FECHADA. POSSIBILIDADE DE REDUÇÃO .
+
+PROPORCIONALIDADE E RAZOABILIDADE. APELAÇÃO PARCIALMENTE
+
+PROVIDA. 1. Trata-se de apelação interposta pelo autor em face da sentença proferida pela 5ª Vara Federal da Seção Judiciária do Estado do Tocantins, na Ação Anulatória n . 1000379-56.2020.4.01 .4300 movida contra o IBAMA, que julgou improcedente o pedido de que fosse declarada a nulidade do auto de infração contra ele lavrado pela prática de infração ambiental, que consistiu no desmatamento de vegetação nativa. 2. Contra o autor foi lavrado o Auto de Infração n. 9086295/E, por "desmatar a corte raso, 14,8668 hectares de vegetação nativa do tipo cerrado, sem
+
+autorização da autoridade ambiental competente", no Município de Colméia/TO, instaurado o Processo Administrativo n . 02029.000772/2014-52 pelo IBAMA, e ajuizada, posteriormente, a respectiva Execução Fiscal (CDA n. 163414), não se verificando qualquer irregularidade, sendo respeitado o devido processo legal, tendo o autuado exercido plenamente sua defesa por meio da Defensoria Pública da União. 3 . Nos termos do art. 50, inciso II, da Lei n. 9.784/1999, os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando imponham ou agravem deveres, encargos ou sanções . Na espécie, o auto de infração lavrado contra o autor foi devidamente motivado, descrevendo a infração imputada ao autuado, os dispositivos que tipificam a infração ambiental, a penalidade aplicada e a informação do prazo para interposição de defesa. 4. Inexiste previsão legal de que, qualquer que seja a infração, deva o agente fiscalizador aplicar primeiramente a advertência, para só depois, em uma eventual reincidência, aplicar as demais sanções previstas no art. 72 da Lei n . 9.605/1998, visto que o próprio dispositivo estabelece, no seu § 2º, que "a advertência será aplicada pela inobservância das disposições desta Lei e da legislação em vigor, ou de preceitos regulamentares, sem prejuízo das demais sanções previstas neste artigo". 5. De acordo com o art . 6º da Lei n. 9.605/1998 e com o art. 4º do Decreto n . 6.514/2008, na dosimetria da multa aplicada, a autoridade ambiental deve observar a gravidade do fato, os motivos da infração e suas consequências, a situação econômica do infrator e seus antecedentes, entre outros. 6. O IBAMA, em regulamentação ao processo administrativo para apuração de infrações ao meio ambiente, vem conceituando as duas espécies de multa aplicáveis, à época, vigente a IN n . 10/2012, e, mais recentemente, a IN n. 19/2023, definindo, como multa fechada, a sanção pecuniária cujo valor está previamente fixado em lei ou regulamento, e, como multa aberta, aquela cuja definição deve observar os limites mínimo e máximo previstos na lei ou no regulamento (incisos IV e V do art. 6º da IN 19/2023). 7 . Na hipótese, foi aplicada multa em desfavor do autor, classificada como fechada, prevista no art. 52 do Decreto n. 6.514/2008, pois prevê um valor fixo, de R$ 1 .000,00 (mil reais) por cada hectare ou fração degradada, não se afastando, assim, da regra geral, prevista nos arts. 74 e 75 da Lei n. 9.605/1998, no sentido de que a multa terá por base a unidade, hectare, metro cúbico, quilograma ou outra medida pertinente, de acordo com o objeto jurídico lesado, e seu valor será fixado no regulamento dessa lei . 8. No caso concreto, verifica-se no Relatório de Fiscalização que foram detectadas duas atenuantes, "baixa escolaridade" e "colaboração com a fiscalização", e uma circunstância majorante, "para vantagem pecuniária", as quais, contudo, não foram levadas em consideração na decisão administrativa que homologou o auto de infração, em virtude de se tratar de multa do tipo fechada. 9. Em que pese a regulamentação prever, especificamente, a possibilidade de gradação da multa aberta, não há qualquer norma proibindo a gradação também na denominada multa fechada, respeitando-se a limitação imposta no art . 75 da Lei n. 9.605/1998 e no art. 9º do Decreto n . 6.514/2008, ou seja, o mínimo de R$ 50,00 (cinquenta reais) e o máximo de R$ 50.000.000,00 (cinquenta milhões de reais) . 10. Deve-se levar em conta, na fixação do valor da multa, a condição de hipossuficiente do autor, eis que é beneficiário da justiça gratuita, representado nos autos pela Defensoria Pública da União, bem como o fato de praticar agricultura de subsistência, não havendo notícia de que é reincidente, e, ainda, a área objeto da autuação ser inferior a um módulo rural (que no Município de Colmeia/TO é de 80 ha). 11. Pela aplicação dos princípios da razoabilidade e da proporcionalidade, e considerando-se tratar de agricultura de subsistência, entendo ser excessiva a multa fixada na sentença pela autoridade ambiental, em R$ 15 .000,00 (quinze mil reais), atualizada, em dezembro de 2017, para mais de R$ 28.000,00 (vinte e oito mil reais), por isso que, apurado o desmatamento de 14,8668 hectares, fixo o valor da multa em R$ 500,00 (quinhentos reais) por hectare, o que resulta em um total de R$ 7.433,40, em consonância com o art. 75 da Lei n . 9.605/1998. 12. Apelação do autor parcialmente provida, para reduzir o valor da multa. (TRF-1 - (AC):
+
+10003795620204014300, Relator.: DESEMBARGADOR FEDERAL JAMIL ROSA DE JESUS OLIVEIRA, Data de Julgamento: 27/05/2024, DÉCIMA-TERCEIRA TURMA,
+
+Data de Publicação: PJe 27/05/2024 PAG PJe 27/05/2024 PAG)
+
+No presente caso, verifica-se que o autor é beneficiário da justiça gratuita, tendo sido representado pela Defensoria Pública da União, não possui antecedentes ambientais, não demonstrou intuito de lucro, bem como possui baixa escolaridade e condição econômica precária.
+
+A autoridade administrativa não considerou essas circunstâncias no momento da fixação da multa, aplicando o valor padrão previsto para a infração, sem qualquer gradação ou menção a atenuantes.
+
+Dessa forma, impõe-se a redução judicial da penalidade administrativa com base nos princípios da razoabilidade e proporcionalidade, fixando-se o valor da multa em R$ 50,00 por hectare, para a área de 58,15 hectares que se mostrou mais coerente com os elementos dos autos, totalizando R$ 2.907,50.
+
+A sanção revista permanece suficiente para fins pedagógicos e punitivos, sem inviabilizar a subsistência do autuado ou se afastar dos limites estabelecidos nos arts. 74 e 75 da Lei nº 9.605/1998.
+
+III. Da impossibilidade de conversão da multa em serviços ambientais
+
+Quanto à conversão de multa em prestação de serviços prevista no art. 72, §4º da Lei 9.605/98, trata-se de medida discricionária, ou seja, depende da avaliação da própria autarquia. Isso não configura um direito subjetivo do autuado, cabendo à Administração a decisão com base no interesse público e no benefício ambiental gerado. Nesse sentido:
+
+APELAÇÃO. CONSTITUCIONAL, ADMINISTRATIVO E AMBIENTAL. AUTO DE
+
+INFRAÇÃO. NULIDADE. TER EM CATIVEIRO OU DEPÓSITO FAUNA SILVESTRE.
+
+PÁSSAROS CURIÓ. CONVERSÃO DA PENALIDADE DE MULTA EM PRESTAÇÃO
+
+DE SERVIÇOS AMBIENTAIS. DISCRICIONARIEDADE DA ADMINISTRAÇÃO
+
+PÚBLICA. ILEGALIDADE NÃO DEMONSTRADA. APELAÇÃO PROVIDA. RECURSO
+
+ADESIVO DESPROVIDO. 1. A preservação do meio ambiente ecologicamente equilibrado é uma preocupação do ordenamento jurídico contemporâneo. A Constituição Federal, em seu art. 225, reconhece o meio ambiente como um direito fundamental e estabelece obrigações ao Estado e à sociedade de preservá-lo para as presentes e futuras gerações. 2. Tal reconhecimento reforça a importância da máxima efetividade das normas de direito ambiental e conduz à necessidade de implementação de medidas administrativas e judiciais voltadas para a prevenção e recuperação ambiental. 3. A jurisprudência deste Tribunal entende que a legislação ambiental não exclui a responsabilidade do infrator por sua conduta não ter representado efetiva lesão ao meio ambiente, por desconhecimento da ilicitude ou insignificância. 4. Caracterizada a conduta do autor, é dever da Administração a imposição da penalidade administrativa adequada, conforme prevista nas normas disciplinadoras, como ocorreu no caso dos autos. Não se denota ilegalidade do auto que enseja a anulação pretendida. 5. Nos termos da jurisprudência firmada no âmbito do Superior Tribunal de Justiça, a substituição da pena de multa por medidas alternativas se encontra no âmbito da discricionariedade do órgão ambiental, cabendo ao Poder Judiciário exercer tão somente o controle de legalidade do ato administrativo. 6. Na hipótese concreta dos autos, não ficou demonstrada a ilegalidade no juízo discricionário da autoridade ambiental. 7. Apelação do IBAMA provida para julgar improcedente o pedido do autor. Recurso adesivo desprovido (AC 1000180-88.2019.4.01.3000, JUIZ FEDERAL EMMANUEL MASCENA DE
+
+MEDEIROS, TRF1 - DÉCIMA-PRIMEIRA TURMA, PJe 08/07/2024).
+
+IV. Da manutenção do embargo
+
+O embargo ambiental possui natureza cautelar e protetiva, com fundamento no art. 16 do Decreto nº 6.514/2008 e no art. 72, inciso VII, da Lei nº 9.605/1998, voltado a evitar a continuidade ou agravamento do dano ambiental.
+
+Nos termos do art. 33 da Instrução Normativa IBAMA nº 10/2012, para que a exceção ao embargo seja aplicável, é imprescindível que a atividade realizada no imóvel rural se qualifique como “atividade de subsistência familiar”, nos termos legais. Isso exige a verificação de que a propriedade é explorada mediante o trabalho pessoal do autor e de sua família, com renda bruta proveniente em, no mínimo, 80% de atividades agrícolas, pecuárias, silviculturais ou de extrativismo rural, devendo também respeitar o limite de área inferior ao módulo fiscal da região.
+
+Ademais, o §3º do mesmo dispositivo estabelece que essa exceção não se aplica nas hipóteses de invasão irregular de unidades de conservação após sua criação, o que se verifica no presente caso. A área objeto da autuação está situada dentro dos limites da Resex Chico Mendes, unidade de conservação federal criada anteriormente à ocupação narrada pelo autor, o que, por si só, já inviabiliza o levantamento da medida de embargo com base nessa norma.
+
+Nesse contexto, o levantamento do embargo depende da comprovação de regularização ambiental da área ou de que a atividade realizada está em conformidade com a legislação vigente, o que, repita-se, não foi demonstrado nos autos. Assim, ausente qualquer elemento técnico ou jurídico que autorize o afastamento da medida, impõe-se a sua manutenção, a fim de garantir a efetividade da tutela ambiental, nos termos dos princípios da prevenção e precaução que regem o direito ambiental.
+
+V. Dos honorários advocatícios
+
+A Defensoria Pública da União atuou nos autos como representante judicial do autor, parte vencedora parcial da demanda.
+
+Nos termos da tese fixada pelo Supremo Tribunal Federal no Tema 1002 da Repercussão Geral (RE 1.140.005), é devido o pagamento de honorários sucumbenciais à Defensoria Pública, quando esta representa parte vencedora, mesmo contra a Fazenda Pública da qual faz parte.
+
+Os honorários devem ser destinados exclusivamente ao aparelhamento institucional, sendo vedado o seu repasse aos membros da instituição.
+
+3) DISPOSITIVO
+
+Ante o exposto, com fulcro no inciso I do art. 487 do Código de Processo Civil, julgo parcialmente procedente o pedido feito na ação anulatória, para Reduzir a multa ambiental imposta no Auto de Infração nº 029623-B para o valor de R$ 2.907,50
+
+(dois mil, novecentos e sete reais e cinquenta centavos), correspondente a R$ 50,00 por hectare, sobre área de 58,15 hectares, nos termos do art. 6º da Lei nº 9.605/1998;
+
+Tendo em vista a sucumbência recíproca, determinando que cada parte arque com os honorários advocatícios da parte contrária, na proporção de 10% sobre o correspondente a 50% do valor da causa, nos termos do art. 86, caput, do CPC/2015, observada a suspensão da exigibilidade em relação ao autor, em razão da gratuidade de justiça concedida, conforme dispõe o art. 98, §3º, do CPC/2015.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

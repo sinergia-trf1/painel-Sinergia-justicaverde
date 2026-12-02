@@ -1,0 +1,94 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-474
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1000125-05.2018.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Decisão · Data: 07/04/2025
+Resultado: Decisão interlocutória
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Obrigação propter rem; Imagens de satélite (PRODES/DETER); Ilegitimidade passiva
+Municípios citados: Santa Cruz do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000125-05.2018.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:AGROCOM COMERCIO, INDUSTRIA, IMPORTACAO E EXPORTACAO AGRICOLA E PECUARIA
+
+LTDA - ME
+
+REPRESENTANTES POLO PASSIVO: KARLA BARTIRA RODRIGUES - GO50502
+
+DECISÃO
+
+O Ministério Público Federal ajuizou ação civil pública ambiental em face de AGROCOM COMÉRCIO, INDÚSTRIA, IMPORTAÇÃO E EXPORTAÇÃO AGRÍCOLA E PECUÁRIA LTDA.
+
+O autor alega, em resumo, a ocorrência de desmatamento ilícito de 341,43 hectares de floresta primária localizada no município de Santa Cruz do Xingu/MT, na região amazônica. A supressão atingiu área de alta relevância ambiental, com impactos diretos à integridade do ecossistema local. Ressaltou-se a ausência de licenciamento ambiental que autorizasse a supressão da vegetação nativa. O dano foi detectado por meio de tecnologia geoespacial (imagens do PRODES/INPE), com cruzamento de dados de bases públicas como CAR, SNCI, Terra Legal, SIGEF/INCRA.
+
+Com base nesses fatos, o MPF requer a responsabilização civil objetiva da ré, com a reparação integral dos danos ambientais. Requer, ainda, a inversão do ônus da prova, em razão da prova técnica já apresentada, bem como a condenação em indenização pelos danos materiais, no valor de R$ 3.667.641,06, e danos morais coletivos, no valor de R$ 1.833.820,53. Requereram, por fim, o cumprimento das obrigações de fazer e não fazer necessárias à recuperação ambiental da área degradada.
+
+Foi proferida decisão (ID 36532019) determinando a inversão do ônus da prova, atribuindo à requerida o ônus de demonstrar a inexistência do dano ou sua não vinculação à área em litígio.
+
+A parte requerida foi citada e apresentou contestação (ID 2136554512), na qual alegou, em preliminar, a ausência de interesse processual, por suposta irregularidade na condução do inquérito civil, em descompasso com a Resolução nº 87/2010 do MPF. Sustentou, ainda, a ilegitimidade passiva, ao afirmar que não detém a posse do imóvel desde 2012, tendo este sido arrematado em leilão público após disputa possessória. Impugnou o valor da causa, requerendo sua redução para R$ 1.000,00 ou, subsidiariamente, R$ 85.357,50, com base na ferramenta "Amazônia Protege". No mérito, defendeu a inexistência de nexo causal entre sua conduta e o dano ambiental, invocando responsabilidade subjetiva e atribuindo eventual dano a terceiros (invasores ou esbulhadores), sustentando a impossibilidade de responsabilização com base apenas no registro formal de propriedade.
+
+O autor apresentou réplica (ID 2145121231), refutando os argumentos da contestação. Destacou que os dados PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+técnicos utilizados para a identificação da área degradada são suficientes para indicar a responsabilidade objetiva da ré, conforme art. 14, §1º, da Lei nº 6.938/81. Rejeitou a alegação de ilegitimidade passiva, argumentando que a propriedade do imóvel confere legitimidade à luz da teoria da responsabilidade objetiva e da obrigação propter rem. Afirmou que não há obrigatoriedade de esgotamento de diligências no inquérito civil para que se configure o interesse de agir do MPF. Quanto ao valor da causa, defendeu que a fixação observou os critérios legais do art. 292 do CPC, respaldado por nota técnica do IBAMA (NOT. TEC. 02001.000483/2016-33 DBFLO/IBAMA).
+
+A ré apresentou nova manifestação (ID 2179001028), reafirmando os argumentos anteriormente expostos e requerendo a produção de prova testemunhal e pericial, com vistas à aferição precisa da extensão e natureza dos danos ambientais e da ausência de posse da área desde 2012. Requereu, ainda, a designação de audiência de instrução e julgamento. Pediu o reconhecimento de que a ausência de posse inviabiliza sua responsabilização pelos fatos narrados na inicial.
+
+Passo à análise das questões preliminares.
+
+No tocante à alegação de ausência de interesse de agir, cumpre inicialmente assinalar que a atuação do Parquet, como legitimado à propositura de ações civis públicas, não está condicionada ao exaurimento da fase investigativa extrajudicial, tampouco à formalização de relatório conclusivo no bojo do inquérito civil.
+
+O interesse processual se configura a partir da conjugação de três requisitos: a necessidade da tutela jurisdicional, a utilidade do provimento e a adequação da via eleita. No presente caso, tais elementos estão presentes.
+
+A necessidade decorre do próprio caráter de tutela coletiva da ação, que visa proteger bem jurídico indisponível – o meio ambiente –, cuja degradação restou evidenciada por documentação técnica idônea.
+
+A utilidade está expressa na possibilidade de condenação da parte requerida à reparação do dano ambiental causado.
+
+A adequação se verifica na escolha da ação civil pública como instrumento processual apropriado para tutela de direitos difusos, nos termos da Lei nº 7.347/85.
+
+Ademais, o inquérito civil constitui apenas instrumento facultativo de investigação preliminar, não se tratando de pressuposto obrigatório para o ajuizamento da demanda.
+
+Com efeito, eventuais irregularidades no procedimento investigativo extrajudicial não contaminam, por si sós, a ação judicial subsequente, especialmente quando a petição inicial está acompanhada de elementos mínimos de prova, como ocorre nos presentes autos.
+
+No caso concreto, a petição inicial encontra-se devidamente instruída com laudo técnico produzido a partir de imagens de satélite de reconhecimento oficial (PRODES/INPE), sobrepostas a dados dos registros fundiários disponíveis em plataformas públicas, além da menção à existência de autos de infração ambiental lavrados pelo IBAMA. Tais elementos demonstram a presença de prova mínima de materialidade e autoria do dano, permitindo o exercício da jurisdição de forma válida e legítima.
+
+Portanto, não se vislumbra qualquer ausência de interesse processual. A ação foi proposta com base em informações técnicas suficientes, mediante motivação adequada e com finalidade legítima, não sendo exigível a conclusão formal do inquérito civil como condição de procedibilidade da demanda.
+
+No que se refere à alegada ilegitimidade passiva, também não merece acolhimento.
+
+A jurisprudência pátria reconhece que as obrigações ambientais possuem natureza propter rem, isto é,
+
+vinculam-se à coisa (propriedade ou posse) e não necessariamente à pessoa que causou diretamente o dano. Dessa forma, ainda que se alegue ausência de posse ou autoria do desmatamento, a responsabilidade pela reparação ambiental pode ser imputada ao atual ou antigo proprietário ou possuidor da área degradada.
+
+Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa. Consigne-se que a matéria já foi pacificada pelo Superior Tribunal de Justiça, na Súmula n. 623: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O Tribunal Regional Federal da 1ª Região, em recente decisão (AC 1005976-24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior: “A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+Diante do exposto, rejeito todas as preliminares suscitadas pela parte requerida.
+
+Quanto as demais questões suscitadas, verifica-se que se confundem com o mérito, de forma que serão analisadas em cognição exauriente no momento oportuno.
+
+INTIMEM-SE as partes, iniciando-se pelo requerido, para manifestarem-se acerca da produção das provas, no prazo de 15 (quinze) dias, especificando, fundamentadamente, a sua finalidade e necessidade, com a qualificação de eventuais testemunhas arroladas, sob pena de indeferimento.
+
+Intimem-se.
+
+Brasília – DF, data da assinatura digital.
+
+GABRIEL VINÍCIUS SOUSA DA SILVA
+
+Juiz Federal Substituto Em Auxílio
+
+Assinado eletronicamente por: GABRIEL VINICIUS SOUSA DA SILVA - 07/04/2025

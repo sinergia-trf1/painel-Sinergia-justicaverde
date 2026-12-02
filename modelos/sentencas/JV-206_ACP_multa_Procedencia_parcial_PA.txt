@@ -1,0 +1,300 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-206
+Ação civil pública · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1001690-89.2023.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Dano moral coletivo; Cadastro Ambiental Rural (CAR); Nexo causal; Indisponibilidade de bens; Ilegitimidade passiva; Responsabilidade objetiva e risco integral; Obrigação propter rem
+Municípios citados: Trairão
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001690-89.2023.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ELIEL NAITZK LOPES e outros
+
+REPRESENTANTES POLO PASSIVO: HELIO ANTONIO MACHADO - PA5395-B e EVALDO TAVARES DOS SANTOS - PA012806
+
+SENTENÇA
+
+I. RELATÓRIO
+
+O Ministério Público Federal ajuizou Ação Civil Pública em face de Eliel Naitzk Lopes, Fabiana de Fátima Sonsin e Josuel Ferreira Magalhães. A petição inicial narra, em síntese, que houve desmatamento ilegal de 581,706 hectares de vegetação nativa do bioma amazônico na Fazenda Vidas Verdes, localizada na Gleba Leite, no Município de Trairão/PA, cujas coordenadas geográficas são 4°47'28,8"S / 55°50'21,2"W. A área, de natureza rural, era recoberta por floresta nativa e foi desmatada com o uso de motosserras, visando à implantação de pecuária e à construção de edificações rurais, sem a devida licença ambiental. O fato ensejou a lavratura do Auto de Infração nº WD2PIQ64 pelo IBAMA, acompanhado de embargo da área e imposição de multa administrativa no valor de R$ 2.910.000,00. O dano ambiental é considerado de larga escala e relevante impacto ecossistêmico, conforme apontado em relatório de fiscalização e demais documentos técnicos acostados.
+
+Diante desses elementos, o MPF requereu, em sede de tutela de evidência, com fundamento no art. 311, II e IV, do Código de Processo Civil, a imposição imediata aos réus da obrigação de apresentar e executar, junto ao IBAMA, Plano de Recuperação de Áreas Degradadas (PRAD), devendo as atividades na área embargada permanecerem suspensas até a aprovação do referido plano. Requereu, ainda, a decretação da indisponibilidade de bens dos réus até o valor de R$ 9.373.028,78, para garantir a futura recomposição do dano ambiental e o pagamento de indenizações. No mérito, pediu a
+
+condenação dos requeridos à reparação integral da área degradada, ao pagamento de danos materiais e morais coletivos, bem como à obrigação de não realizar novas intervenções ilegais na área.
+
+Foi proferido despacho judicial em 01/08/2023 (ID 1738568558), no qual o Juízo reconheceu a regularidade formal da inicial e deferiu seu processamento. Também concedeu a gratuidade da justiça e determinou a citação dos réus, com expedição de mandados e cartas precatórias, inclusive para os estados de São Paulo e Mato Grosso do Sul, considerando os endereços indicados. A apreciação dos pedidos de tutela de evidência e da indisponibilidade de bens foi expressamente postergada para momento posterior à apresentação das contestações.
+
+Devidamente citada Fabiana de Fátima Sonsin alegou ilegitimidade passiva, sustentando que havia alienado a posse do imóvel a Eliel Naitzk Lopes em 10/09/2019, antes do período em que teria ocorrido o desmatamento, e que não participou da degradação ambiental apontada. Apresentou contrato de posse que comprovaria a transferência da área. Requereu, assim, sua exclusão do polo passivo. Impugnou, também, o pedido de inversão do ônus da prova, sustentando que deve ser observada a regra do art. 373, I, do CPC. Contestou a tutela de evidência e a decretação de indisponibilidade de bens, alegando ausência de auto de infração em seu nome, risco à sua subsistência e desproporcionalidade da medida.
+
+Josuel Ferreira Magalhães apresentou contestação em 25/07/2024, alegando, também, ilegitimidade passiva, ausência de nexo causal e inexistência de posse ou participação nos fatos narrados na petição inicial. Informou ter firmado contrato de arrendamento temporário apenas para uso de área já formada com pastagem, durante período em que realizava tratamento de saúde. Requereu o reconhecimento da inépcia da petição inicial em relação à sua pessoa, a improcedência da ação e a exclusão do polo passivo. Argumentou que não há prova de sua participação nos fatos, tampouco auto de infração em seu nome. Informou que foi absolvido na ação penal correlata, com sentença transitada em julgado.
+
+Eliel Naitzk Lopes apresentou contestação em 29/08/2024, reconhecendo que houve desmatamento, mas alegando que parte da área já estava aberta à época da aquisição do imóvel, em 10/09/2019. Sustentou que parte das intervenções descritas na inicial refere-se à limpeza de pasto, não à supressão de vegetação primária. Defendeu a adoção da regeneração natural como medida adequada e suficiente à reparação ambiental, e a impossibilidade de impor a obrigação de elaborar PRAD em sede de tutela provisória, por seu caráter irreversível. Impugnou a indisponibilidade de bens por ausência de dilapidação patrimonial ou risco ao resultado útil do processo. Também contestou os valores atribuídos aos danos materiais e morais coletivos, considerando-os desproporcionais e dissociados do valor real da propriedade.
+
+O Ministério Público Federal apresentou réplica em 12/11/2024, reiterando os termos da inicial e reconhecendo expressamente a ilegitimidade passiva de Fabiana de Fátima Sonsin e Josuel Ferreira Magalhães, requerendo a exclusão de ambos do polo passivo. Informou que também requereu a absolvição penal de ambos na ação penal correlata, por ausência de prova da autoria dos ilícitos ambientais. Quanto à defesa de Eliel Naitzk Lopes, refutou as preliminares e alegações, ressaltando que os documentos
+
+juntados são suficientes para demonstrar o nexo de causalidade e a responsabilidade pelo desmatamento, prescindindo de nova produção probatória.
+
+Em 04/02/2025, Eliel Naitzk Lopes e Fabiana de Fátima Sonsin apresentaram manifestação sobre provas, requerendo a produção de prova testemunhal para esclarecer a real extensão da área desmatada, demonstrar a existência de áreas já abertas e comprovar a regeneração natural. Eliel arrolou três testemunhas: Vagno de Sousa Guimarães, Gilson Castro da Rosa e Roque Sanfelice, todos residentes na Gleba Leite. Fabiana reiterou os fundamentos constantes na manifestação do MPF, reforçando seu pedido de exclusão do polo passivo.
+
+Josuel Ferreira Magalhães também apresentou manifestação sobre provas em 06/02/2025, arrolando as testemunhas Iranilson Queiroz Lima e José Félix Ferreira de Almeida. Informou que essas testemunhas podem confirmar que ele não era possuidor da área e não praticou o desmatamento apontado. Reforçou o pedido de sua exclusão do polo passivo, com base na concordância do autor e na sentença penal absolutória.
+
+Os autos foram encaminhados à conclusão após a fase de especificação de provas, conforme determinado no despacho judicial de ID 2167196574.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+Considerando o conjunto probatório já constante dos autos, entende-se que não subsiste necessidade de produção de prova oral, sendo o caso de julgamento antecipado da lide.
+
+Nos termos do art. 355, inciso I, do Código de Processo Civil, o juiz proferirá julgamento antecipado do mérito quando não houver necessidade de produção de outras provas.
+
+Na hipótese dos autos, os elementos técnicos e documentais produzidos pelo Ministério Público Federal — especialmente o Relatório de Fiscalização do IBAMA nº ZGPKJS3, vinculado ao Auto de Infração nº WD2PIQ64 — são suficientes para a formação do convencimento judicial quanto à existência e autoria da supressão de vegetação nativa.
+
+Referido relatório apresenta análise multitemporal de imagens de satélite com georreferenciamento preciso, que delimita o período exato do desmatamento entre setembro de 2020 e setembro de 2021, evidenciando a materialidade e autoria do dano. Tais elementos, confirmados por imagens orbitais, vistorias in loco e registros administrativos oficiais, possuem natureza objetiva e técnica.
+
+Neste cenário, a prova testemunhal pretendida pelas partes rés não se revela idônea nem eficaz para afastar a robustez da prova técnica constante nos autos. Isso porque a prova oral possui caráter eminentemente subjetivo e não tem o condão de infirmar dados técnicos produzidos por fiscalização especializada, com base em imagens
+
+de satélite e registros públicos oficiais.
+
+Nos termos do art. 370, parágrafo único, do CPC, “o juiz é o destinatário da prova”, cabendo-lhe indeferir as diligências inúteis ou meramente protelatórias. A produção de prova oral neste momento processual implicaria apenas em delonga indevida da prestação jurisdicional, sem acréscimo relevante ao acervo probatório já consolidado.
+
+Assim, indefere-se a produção da prova testemunhal requerida por Eliel Naitzk Lopes e Josuel Ferreira Magalhães, por ser impertinente, irrelevante e desnecessária, determinando-se o julgamento antecipado do mérito.
+
+II.1. Preliminares
+
+a) legitimidade passiva
+
+As preliminares de ilegitimidade passiva arguidas por Fabiana de Fátima Sonsin e Josuel Ferreira Magalhães não merecem acolhimento nesta fase processual.
+
+Conforme a teoria da asserção, amplamente adotada pela jurisprudência pátria e pela doutrina processual civil, a verificação das condições da ação (como a legitimidade das partes) deve ser realizada com base nas afirmações feitas pelo autor na petição inicial, e não com base na prova eventualmente produzida ao longo do processo.
+
+Dessa forma, se dos fatos narrados na exordial decorre, em tese, a legitimidade dos demandados para figurar no polo passivo, a análise sobre sua efetiva responsabilidade deve ser feita no mérito da demanda, e não como questão preliminar.
+
+No presente caso, o Ministério Público Federal atribui aos réus a prática de condutas diretamente relacionadas ao desmatamento de 581,706 hectares de vegetação nativa, descrevendo, inclusive, vínculos contratuais e administrativos entre os corréus, o que justifica, em tese, a sua inclusão na relação processual.
+
+A alegação de que os réus não participaram dos atos danosos ou que já haviam se desvinculado da área à época dos fatos, como sustentado por Fabiana e Josuel, não descaracteriza a legitimidade passiva ad causam, mas constitui tese de defesa de mérito, a ser devidamente apreciada no julgamento da causa, com base no conjunto probatório.
+
+Assim, com base na teoria da asserção, afastam-se as preliminares de ilegitimidade passiva, e determina-se que as alegações relacionadas à ausência de responsabilidade individual sejam analisadas no mérito, no momento oportuno.
+
+b) Suposta Ausência de Interesse Processual do Ministério Público Federal
+
+A alegação de ausência de interesse processual — sob o argumento de que
+
+o MPF teria proposto a ação antes da conclusão do procedimento administrativo ambiental — não encontra respaldo jurídico.
+
+O ordenamento jurídico brasileiro consagra o princípio da independência entre as esferas administrativa, civil e penal, nos termos do art. 225, §3º, da Constituição Federal. Não há exigência legal de que o Ministério Público aguarde o desfecho do processo administrativo para propor ação civil pública visando à responsabilização por danos ambientais.
+
+O interesse de agir decorre da existência de uma lesão ou ameaça a direito difuso tutelado pela Constituição e pela legislação ambiental, sendo suficiente a presença de indícios sérios e concretos da prática de dano ambiental, como ocorre no presente caso, com base nos autos de infração, relatório técnico, imagens de satélite e demais documentos.
+
+Logo, afasta-se a preliminar de ausência de interesse processual, porquanto presentes os requisitos de necessidade e adequação da via eleita, nos moldes do art. 17 do CPC.
+
+c) Inépcia da Petição Inicial
+
+A inicial preenche os requisitos dos arts. 319 e 320 do CPC, apresentando:
+
+A exposição clara dos fatos e dos fundamentos jurídicos do pedido;
+
+A identificação das partes e a causa de pedir;
+
+A especificação dos pedidos formulados, com indicação precisa do dano, das medidas reparatórias e dos valores pretendidos a título de indenização;
+
+A devida instrução com documentos técnicos e administrativos que amparam a narrativa fática.
+
+A alegação de que a exordial seria genérica ou careceria de documentos indispensáveis não se sustenta. O Ministério Público Federal juntou laudo técnico, auto de infração, termo de embargo, imagens de satélite e elementos administrativos que embasam a narrativa e justificam o processamento da demanda.
+
+A jurisprudência é pacífica no sentido de que a petição inicial não precisa comprovar exaustivamente o direito alegado, sendo suficiente a apresentação de elementos mínimos de convicção e a exposição lógica da demanda.
+
+Portanto, afasta-se a preliminar de inépcia da inicial, com o regular prosseguimento do feito.
+
+Com isso, ficam afastadas todas as preliminares suscitadas pelos réus, e a ação deve seguir para julgamento antecipado do mérito, nos termos já fundamentados anteriormente.
+
+A presente demanda visa à reparação civil de danos ambientais decorrentes do desmatamento de 581,706 hectares de floresta nativa amazônica, situado em imóvel rural identificado como “Fazenda Vidas Verdes”, localizado no município de Trairão/PA, com incidência da área sobre a Gleba Leite, bem de domínio da União.
+
+II.2. Responsabilidade Objetiva pelo Dano Ambiental
+
+O art. 225, § 3º, da Constituição Federal, em conjunto com o art. 14, § 1º, da Lei n.º 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+É inaplicável, ainda, o princípio da insignificância, porquanto não se questiona a ocorrência de impacto ambiental do desmatamento ilegal ocorrido no bioma amazônico.
+
+II.3. Natureza propter rem e solidária das Obrigações Ambientais
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, mesmo que o réu alegue não ser o causador direto dos danos, a responsabilidade por sua reparação deve ser mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.
+
+A orientação do STJ é firme no sentido de que o proprietário/possuidor do bem tem ampla responsabilidade pela recomposição do dano ambiental, ainda que não seja o seu causador. A sua responsabilidade resulta da função social da propriedade e dos deveres a ela inerentes, de forma que o não exercício da posse direta do bem não o isenta do dever de reparação, sendo certo que eventual inércia do titular, seja qual for a
+
+origem da degradação, é caracterizada, segundo o STJ, como omissão ilícita.
+
+II.4. Fundamentação para Condenação – Responsabilidade Civil por Desmatamento Ambiental
+
+a) Eliel Naitzk Lopes – Responsabilidade Evidenciada
+
+A análise do conjunto probatório constante dos autos conduz, de forma segura, à responsabilização civil de Eliel Naitzk Lopes pelo desmatamento de 581,706 hectares de floresta nativa, situado na Gleba Leite, em área de domínio da União, no município de Trairão/PA. A materialidade do dano e a autoria recaem de maneira objetiva sobre o réu, com respaldo técnico-administrativo amplamente documentado.
+
+O Relatório de Fiscalização do IBAMA (nº ZGPKJS3), elaborado a partir de vistoria em campo e imagens de satélite com georreferenciamento preciso, indica que a supressão da vegetação nativa ocorreu entre setembro de 2020 e setembro de 2021, atingindo extensa área de floresta amazônica por meio de corte raso, com substituição por pastagem. O Auto de Infração nº WD2PIQ64 foi lavrado nominalmente em face de Eliel, que figura também como responsável no Cadastro Ambiental Rural (CAR) da propriedade. Além disso, foram apreendidas no local motosserras não registradas e observadas benfeitorias erguidas com madeira de origem ilegal, o que reforça o caráter doloso e direcionado da intervenção (ID: 1730338580).
+
+Comprovadamente, insumos destinados à atividade de desmate foram adquiridos em nome do próprio Eliel, mediante nota fiscal, pouco antes da constatação da supressão. Testemunhos colhidos pela fiscalização confirmam que trabalhadores residentes na fazenda identificavam-no como proprietário de fato e responsável pela condução da atividade agropecuária.
+
+Diante desse cenário, não se sustenta a alegação defensiva de que a intervenção teria se limitado à limpeza de áreas já antropizadas, tampouco a tentativa de relativizar o dano com base em eventual regeneração natural. A prova técnica é objetiva, suficiente e fundamentada, e não foi infirmada por nenhum outro elemento de igual grau de precisão ou confiabilidade.
+
+A conduta de Eliel Naitzk Lopes amolda-se aos pressupostos da responsabilidade civil objetiva ambiental, nos termos do art. 14, §1º, da Lei nº 6.938/81, devendo ser responsabilizado integralmente pelos danos causados, tanto na dimensão da reparação in natura quanto na esfera indenizatória, como requerido pelo Ministério Público Federal.
+
+Diante disso, encontram-se presentes todos os requisitos para a responsabilização civil ambiental do requerido:
+
+Conduta lesiva (desmatamento sem licença)
+
+Nexo de causalidade (vínculo direto com o dano apurado)
+
+Dano ambiental efetivo e persistente
+
+Responsabilidade objetiva do agente
+
+A condenação deve incluir a obrigação de recompor a vegetação nativa da área degradada, 581,706 hectares, além do pagamento de indenização por dano moral coletivo, dada a violação difusa e intergeracional ao direito fundamental ao meio ambiente ecologicamente equilibrado.
+
+Diante da comprovação da degradação ambiental, resta clara a necessidade de reparação in integrum da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+b) Fabiana de Fátima Sonsin – Ausência de Nexo Causal
+
+Embora inicialmente incluída no polo passivo, a própria prova documental juntada pelo MPF demonstra que Fabiana alienou a posse da área em 10/09/2019, por meio de instrumento particular, reconhecido em cartório, transferindo a totalidade do imóvel a Eliel.
+
+A fiscalização identificou que o desmatamento ocorreu entre setembro de 2020 e setembro de 2021, mais de um ano após a alienação. Não há indícios de que Fabiana tenha retornado à área, exercido domínio ou se beneficiado do uso da terra após a transferência.
+
+Além disso, o próprio MPF reconheceu expressamente sua ilegitimidade passiva, requerendo sua exclusão da lide, tanto nesta ACP quanto em ação penal correlata, na qual houve requerimento de absolvição e subsequente arquivamento.
+
+Dessa forma, ausente o nexo de causalidade e qualquer conduta comissiva ou omissiva imputável à demandada, impõe-se sua absolvição e exclusão do polo passivo da presente ação, conforme entendimento pacificado do STJ.
+
+c) Josuel Ferreira Magalhães – Ausência de Responsabilidade
+
+A situação de Josuel é análoga: não há prova de posse, propriedade ou gestão sobre o imóvel rural. As únicas referências à sua atuação derivam de fichas sanitárias da ADEPARÁ, indicando movimentação de gado, as quais não têm força jurídica para imputar-lhe participação no desmatamento.
+
+O próprio MPF reconhece a ausência de conduta lesiva, tendo inclusive requerido sua absolvição na esfera penal e pleiteado sua exclusão da presente ação. Tal manifestação do autor, somada à ausência de autuação ambiental, reforça que não se configura responsabilidade objetiva, tampouco propter rem.
+
+Portanto, impõe-se, igualmente, a exclusão de Josuel do polo passivo e improcedência do pedido em seu desfavor.
+
+II.4. Reparação e Indenização por Danos Materiais e Morais
+
+Para fins de reparação ambiental, a simples degradação da área já é suficiente para ensejar o dever de indenizar, especialmente quando não há comprovação da pronta recuperação por parte do infrator.
+
+O Superior Tribunal de Justiça, apesar de admitir a possibilidade de cumulação de obrigações de fazer, de não fazer e de indenizar em decorrência de dano ambiental, tal como registra o enunciado da Súmula 629, também reconhece que tal acúmulo não é obrigatório e relaciona-se com a impossibilidade de recuperação total da área degradada (AgInt no AREsp n. 1.539.863/SC, relator Ministro Gurgel de Faria, Primeira Turma, julgado em 8/2/2021, DJe de 17/2/2021). Nesse sentido:
+
+(...) Em relação à responsabilidade civil por dano ambiental, há entendimento sumulado do STJ no sentido de que é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar (Súmula 629, STJ), sem que se configure dupla incidência. 9. Deve o réu ser condenado na obrigação de fazer, consistente na recuperação da área degradada e, no caso de impossibilidade ou descumprimento por parte do réu, fica a obrigação convertida em perdas e danos, a ser apurada em liquidação de sentença, utilizando-se o critério do valor presumido ou tecnicamente demonstrado do custo para recuperação de cada hectare da área a ser recuperada (AC 1000010-60.2018.4.01.3903, Desembargadora Federal DANIELE MARANHÃO COSTA, TRF1 - Quinta Turma, PJe 25/06/2020). 10. Na fixação do montante indenizatório para os danos morais coletivos, com base na razoabilidade e na proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais apontados na peça inicial. 11. Remessa necessária parcialmente provida (REO 0000875-85.2018.4.01.3908, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN,
+
+TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 09/08/2024).
+
+No caso, baseado na NOT. TEC. 02001.000483/2016-33 DBFLO/IBAMA, além do pleito de reparação, o MPF requereu indenização por dano material no
+
+valor de R$ 6.248.685,85. Não se trata de dano interino, e sim dano para recuperação da área, o qual somente deve ser adimplido pela parte ré em caso de impossibilidade de recuperação in natura.
+
+Desse modo, sob pena de bis in idem, deve ser afastada, a condenação por dano material, sem prejuízo de, em caso de descumprimento, eventual conversão da obrigação de reparar em perdas e danos, inclusive na fase de cumprimento de sentença.
+
+Por fim, conforme o entendimento firmado pelo STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+De fato, a jurisprudência pátria reconhece que o dano moral coletivo ambiental decorre da ofensa a valores fundamentais da coletividade, como o equilíbrio ecológico e o direito ao meio ambiente ecologicamente equilibrado, sendo desnecessária a demonstração de sofrimento individual ou de abalo psíquico mensurável.
+
+No presente caso, o desmatamento ilegal de 581,706 hectares de floresta amazônica, em área de proteção federal, afeta diretamente o patrimônio ambiental difuso e compromete o bem-estar das presentes e futuras gerações, configurando lesão relevante à esfera extrapatrimonial da coletividade. A gravidade do ilícito, sua extensão e o contexto de recorrência de desmatamentos na região são suficientes para justificar a reparação moral coletiva, conforme precedentes do STJ e entendimento doutrinário consolidado.
+
+O valor da indenização será fixado com base em 5% do valor dos danos materiais, conforme parâmetros jurisprudenciais. Veja-se:
+
+AMBIENTAL. APELAÇÃO. AÇÃO CIVIL PÚBLICA. PROJETO AMAZÔNIA
+
+PROTEGE. DESMATAMENTO OCORRIDO NA FLORESTA AMAZÔNICA. DANOS
+
+MORAIS COLETIVOS. POSSIBILIDADE. REPARAÇÃO INTEGRAL. SÚMULA 629
+
+DO STJ. DESNECESSIDADE DE COMPROVAÇÃO DE DOR OU DOS EFEITOS DA
+
+DEGRADAÇÃO AMBIENTAL. ARTIGO 18 DA LEI 7.347/1985. HONORÁRIOS
+
+ADVOCATÍCIOS. NÃO CABIMENTO. RECURSO PROVIDO. 1. A questão em análise é quanto ao cabimento de indenização por danos morais coletivos nos casos de desmatamento na Floresta Amazônica. 2. No sistema jurídico brasileiro é consagrado o princípio da reparação integral do dano ambiental. Isso significa que os responsáveis devem arcar com todas as consequências decorrentes de suas ações prejudiciais ao meio ambiente. Nesse sentido, o Superior Tribunal de Justiça firmou o seguinte entendimento na Súmula 629: "Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar". 3. A reparação por dano moral coletivo decorrente de danos ambientais é um instituto que deve ser empregado como resposta a qualquer violação do direito a um meio ambiente equilibrado e, para que seja estabelecido, não é necessário que seja: a) demonstrada a extensão econômica da degradação causada e b)
+
+apresentadas evidências de sofrimento ou prejuízo, principalmente quando se trata de desmatamento no bioma amazônico. Precedentes do STJ e deste Tribunal. 4. No caso em análise, a parte apelada foi condenada pelo desmatamento de 84,52 hectares em área de floresta amazônica. 5. "Na fixação do quantum indenizatório para os danos morais coletivos, com base na razoabilidade e na
+
+proporcionalidade, deve ser levada em consideração a gravidade do dano ambiental. À míngua de critério legal, arbitra-se tal indenização no montante de 5% (cinco por cento) do valor dos danos materiais." (AC 0025802- 23.2010.4.01.3900, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, TRF 1 - SEXTA TURMA, PJe 10/04/2023). In casu, danos morais coletivos fixados em R$ 45.395,69 (quarenta e cinco mil, trezentos e noventa e cinco reais e sessenta e nove centavos). 6. O STJ afirmou que "em favor da simetria, a previsão do art. 18 da Lei 7.347/1985 deve ser interpretada também em favor do requerido em ação civil pública. Assim, a impossibilidade de condenação do Ministério Público ou da União em honorários advocatícios - salvo comprovada má-fé - impede serem beneficiados quando vencedores na ação civil pública" (STJ, AgInt no AREsp 996.192/SP, Rel. Ministro Benedito Gonçalves, Primeira Turma, DJe 30/8/2017). No mesmo sentido: AgInt no REsp 1.531.504/CE, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 21/9/2016; AgInt no REsp 1.127.319/SC, Rel. Ministro Sérgio Kukina, Primeira Turma, DJe 18/8/2017; AgInt no REsp 1.435.350/RJ, Rel. Ministro Humberto Martins, Segunda Turma, DJe 31/8/2016; REsp 1.374.541/RJ, Rel. Ministro Gurgel de Faria, Primeira Turma, DJe 16/8/2017. Sendo assim, como no presente caso não houve má-fé da parte apelada, não deve existir a condenação em honorários advocatícios em favor do IBAMA.
+
+(AC 1007577-65.2020.4.01.4100, JUIZ FEDERAL WILTON SOBRINHO DA SILVA, TRF1 - DÉCIMA-PRIMEIRA TURMA, PJe 17/03/2025 PAG.)
+
+O valor pleiteado na inicial, de R$ 10.742,00 por hectare desmatado, foi estabelecido com base na Nota Técnica nº 02001.000483/2016-33 – DBFLO/IBAMA, que apresenta metodologia objetiva e fundamentada para a valoração do dano ambiental, considerando os custos reais de restauração, fiscalização, repressão e o prejuízo à coletividade. Trata-se de parâmetro técnico adotado uniformemente em ações similares, inclusive reconhecido pelo Poder Judiciário em diversos precedentes (AC 1000211-06.2019.4.01.4101, DESEMBARGADORA FEDERAL ROSANA NOYA ALVES
+
+WEIBEL KAUFMANN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 28/02/2025), o que confere segurança jurídica e isonomia no tratamento de casos análogos. Ademais, o requerido não apresentou elementos técnicos ou laudo alternativo que demonstrem excesso no valor estimado.
+
+Assim, não há qualquer violação aos princípios da razoabilidade e da proporcionalidade, devendo o montante indicado a título de dano material interino na inicial servir de base para o cálculo do dano moral.
+
+II. 5 Suspensão de financiamento, incentivos e benefícios fiscais
+
+Segundo o disposto no inciso V, art. 8º, da Lei nº. 6.938/1981, é da competência do CONAMA determinar, mediante representação do IBAMA, a perda ou restrição de benefícios fiscais concedidos pelo Poder Público, em caráter geral ou condicional, e a perda ou suspensão de participação em linhas de financiamento em estabelecimentos oficiais de crédito. Nesse sentido:
+
+AÇÃO CIVIL PÚBLICA AMBIENTAL – DANOS COMPROVADOS EM ÁREA DE
+
+RESERVA LEGAL – OBRIGAÇÃO DE FAZER E NÃO FAZER IMPOSTAS EM
+
+SENTENÇA – IMPEDIMENTO RELATIVO AO NÃO RECEBIMENTO DE
+
+BENEFÍCIOS E INCENTIVOS FISCAIS – IMPOSSIBILIDADE – MULTA DIÁRIA JÁ
+
+FIXADA EM LIMINAR E MANTIDA EM SENTENÇA – MAJORAÇÃO –
+
+IMPERTINÊNCIA – RECURSO NÃO PROVIDO. I- Não podem as restrições ao recebimento de benefícios e incentivos fiscais e à participação em linhas de financiamento e licitações ser determinados pelo Juízo, pois constitui atribuição da autoridade administrativa ou financeira que concedeu os benefícios, nos termos do art. 14, § 3º, da nº 6.938/81, além de representar óbice ao próprio cumprimento da sentença. Ademais, prevê o art. 78-A do novo Código Florestal que, após cinco anos da data de sua publicação, as instituições financeiras só concederão crédito agrícola, em qualquer das suas modalidades, para proprietários de imóveis rurais que estejam inscritos no CAR e que comprovem a sua regularidade nos termos da sobredita Lei; II- Tendo sido concedida liminar, com aplicação de multa diária de R$1.000,00 em caso de descumprimento das medidas impostas, liminar esta que foi mantida em sentença, não há que se falar, pois, em nova aplicação de astreintes. Além disso, inexistindo motivos, neste momento processual, para majoração da multa diária imposta, de rigor a rejeição do pedido (TJ-SP 00000361120138260059 SP 0000036- 11.2013.8.26.0059, Relator: Paulo Ayrosa, Data de Julgamento: 26/04/2018, 2ª Câmara Reservada ao Meio Ambiente, Data de Publicação: 02/05/2018).
+
+II.6. Das medidas cautelares
+
+Estão presentes os requisitos do art. 294 do Código de Processo Civil para o deferimento parcial das medidas cautelares requeridas pelo Ministério Público Federal.
+
+A existência do dano ambiental encontra-se tecnicamente comprovada, conforme acima demonstrado.
+
+Defiro, portanto, a indisponibilidade de bens do réu Eliel Naitzk Lopes até o montante de R$ 6.561.120,14, valor correspondente à soma do dano material (R$ 6.248.685,85) com o valor estimado a título de dano moral coletivo, fixado em 5% sobre aquele montante (R$ 312.434,29). A medida é necessária para assegurar a efetividade da tutela jurisdicional e prevenir o esvaziamento patrimonial, observando-se a proporcionalidade entre o valor bloqueado e o montante mínimo necessário à futura reparação integral do dano.
+
+Também defiro o pedido de suspensão do Cadastro Ambiental Rural (CAR) da propriedade até que seja regularizada a situação da área degradada por meio da apresentação e aprovação do Plano de Recuperação da Área Degradada (PRAD) perante o órgão ambiental competente. A manutenção ativa do CAR, enquanto perdurar a situação de irregularidade, contraria a função ambiental e registral do cadastro e pode incentivar o uso indevido de áreas embargadas.
+
+Por outro lado, indefiro o pedido de imposição de obrigação de não-fazer consistente em abster-se de realizar novos desmatamentos, por se tratar de vedação já prevista em normas legais de eficácia plena e aplicabilidade imediata, como a Lei nº 12.651/2012 e o Decreto nº 6.514/2008. A reiteração da proibição em decisão judicial específica é desnecessária, uma vez que o desmatamento sem licença ambiental válida constitui infração ambiental autônoma, já passível de responsabilização nas esferas administrativa, cível e penal.
+
+III - DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTES OS PEDIDOS feitos na presente ação civil pública, para, na forma do inciso I do art. 487 do CPC, condenar o réu ELIEL NAITZK LOPES a:
+
+a) cumprir a obrigação de proceder ao reflorestamento da área desmatada de 581,706 hectares de floresta nativa amazônica, situado na Gleba Leite, em área de domínio da União, localizada no município de Trairão/PA, mediante apresentação, em até 90 dias, de Projeto de Recuperação de Área Degradada (PRAD) perante o IBAMA, sob pena de multa diária de R$ 5.000,00;
+
+b) pagar indenização por danos morais coletivos, no valor de R$ 312.434,29, correspondente a 5% do montante apontado na inicial como sendo dano material (R$ 6.248.685,85), com incidência de juros e correção monetária na forma do Manual de Cálculos da Justiça Federal.
+
+À luz dos fundamentos retromencionados, DEFIRO as seguintes medidas cautelares:
+
+a) indisponibilidade de bens do réu Eliel Naitzk Lopes até o limite de R$ 6.561.120,14, a fim de assegurar a reparação dos danos ambientais causados;
+
+b) suspensão do Cadastro Ambiental Rural (CAR) do imóvel vinculado à Fazenda Vidas Verdes, até a efetiva regularização da área degradada com a aprovação do PRAD e cumprimento das obrigações de recuperação ambiental.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, § 3º, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Publique-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+NEYMENSON ARÃ DOS SANTOS
+
+JUIZ FEDERAL SUBSTITUTO
+
+Em auxílio à Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+Assinado eletronicamente por: NEYMENSON ARA DOS SANTOS - 03/04/2025

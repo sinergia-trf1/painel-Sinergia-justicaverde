@@ -1,0 +1,201 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-289
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1004394-15.2022.4.01.4101
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO (Ji-Paraná/RO)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Dano ambiental e responsabilidade civil; Desmatamento, flora e madeira
+Pontos enfrentados: Prescrição; Embargo da área
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ji-Paraná-RO
+
+2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1004394-15.2022.4.01.4101
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: ABEL RAMOS
+
+REPRESENTANTES POLO ATIVO: WELINTON DE LIMA FREITAS - RO11716 e EDUARDO HENRIQUE DE OLIVEIRA - RO11524
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS -
+
+IBAMA
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação anulatória proposta por ABEL RAMOS em face do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E RECURSOS NATURAIS RENOVÁVEIS - IBAMA, visando a declaração de nulidade do Auto de Infração nº 556375-D e do Termo de Embargo nº 564631, lavrados sob a acusação de supressão vegetal sem autorização ambiental.
+
+A parte autora alega que não houve desmatamento na área de sua propriedade, sendo que a supressão de vegetação nativa, de aproximadamente 49,10 hectares, teria ocorrido em lotes vizinhos, bem como a existência de vícios formais e materiais no auto de infração, como: i) ausência de formação de figura geométrica válida pelas coordenadas fornecidas no auto; ii) inexistência de ordem de fiscalização nos autos do processo administrativo; iii) a lavratura do auto por apenas um agente ambiental, em desconformidade com a Portaria IBAMA nº 11/2009; iv) notificação por edital sem esgotamento das tentativas de intimação pessoal, o que configuraria cerceamento de defesa; v) prescrição intercorrente no âmbito administrativo, nos termos do art. 21, §2º, do Decreto nº 6.514/2008, sustentando que houve inércia da Administração por mais de três anos entre 2009 e 2013; vi) ausência de motivação adequada no auto de infração.
+
+A parte autora requereu, em caráter liminar, a suspensão dos efeitos do auto de infração, do termo de embargo e de qualquer Ação Civil Pública de Reparação de Dano Ambiental, notadamente para evitar a inscrição de seu nome no CADIN e eventual constrição patrimonial. No mérito, pleiteia a procedência da ação para declaração de nulidade dos atos administrativos impugnados; bem como a declaração da prescrição administrativa intercorrente de três anos,tendo em vista que o processo administrativo nº 02502. 001046/2008-
+
+86ter ficado paralisado junto aos setores do IBAMA por mais de três anos e, subsidiariamente, a conversão da penalidade em advertência ou a redução do valor da multa para R$ 50,00.
+
+A tutela de urgência foi deferida parcialmente (id 1525127869), tendo o juízo determinado a suspensão da exigibilidade da multa e de eventuais efeitos patrimoniais, como forma de evitar prejuízos irreversíveis à parte autora antes da formação do contraditório. Por outro lado, foram indeferidos os pedidos de suspensão da ação civil pública conexa (nº 0000304-11.2016.8.22.0012) e de anulação liminar do auto de infração, por entender-se necessária a instrução probatória para melhor aferição dos fatos alegados, em especial no que se refere à localização da área efetivamente desmatada.
+
+Pedido de reconsideração da decisão de tutela antecipada, bem como retificação do número do processo citado em incial (Id 1527603930).
+
+Informação de interposição de agravo de instrumento (Id 1532600880).
+
+A parte ré apresentou contestação acompanhada de reconvenção (Id 1532596376). Na peça defensiva, sustenta a regularidade do processo administrativo, a validade do auto de infração e da notificação por edital, bem como a inexistência de prescrição intercorrente, afirmando que houve movimentação processual válida no período apontado pela parte autora. Defende que a autuação foi baseada em vistoria in loco, imagens de satélite e demais documentos oficiais, que identificaram com segurança a ocorrência do desmatamento no Lote 30. Quanto à reconvenção, o réu pleiteia a declaração judicial da obrigação do autor de promover a regularização ambiental do imóvel rural objeto do embargo, além da confirmação da validade do termo de embargo e do próprio auto de infração.
+
+A parte autora apresentou réplica (id 1685579486), reiterando as alegações iniciais e destacando a ocorrência de prescrição intercorrente, a inexistência de autoria e materialidade da infração e a nulidade da notificação por edital.
+
+Em impugnação à reconvenção (id 1685579487), sustentou a existência de litispendência com a ação civil pública ajuizada pelo Ministério Público do Estado de Rondônia, que trata dos mesmos fatos e partes, além da inépcia da reconvenção por ausência de laudo pericial que comprove a infração ambiental. No mérito, reafirmou a inexistência de dano ambiental no Lote 30, bem como o erro na lavratura do auto, tendo em vista a imprecisão das coordenadas geográficas utilizadas pelo órgão autuante.
+
+Não foram requeridas novas provas.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+II.1–Da prescrição intercorrente
+
+Tratando-se de demanda que pode ser resolvida a partir da prova documental juntada, passo ao julgamento, na forma do art. 355, I, do CPC.
+
+Ao examinar o caso, verifico que há questão prejudicial, referente à prescrição intercorrente da multa ambiental, que deve ser acolhida e impõe a procedência da pretensão autoral.Nos termos do art. 1º, § 1º, da Lei nº 9.873/1999, incide a prescrição intercorrente nos procedimentos administrativos sancionadores paralisados por mais de três anos, pendentes de julgamento ou despacho relevante, desde que não ocorra causa interruptiva, nos seguintes termos:
+
+Art. 1o Prescreve em cinco anos a ação punitiva da Administração Pública Federal, direta e indireta, no exercício do poder de polícia, objetivando apurar infração à legislação em vigor, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.
+
+§ 1o Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso.
+
+No mesmo sentido é disposto no art. 21, § 2º, do Decreto nº 6.514/2008, que assim dispõe:
+
+Art. 21 (...). § 2o Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação.
+
+O Superior Tribunal de Justiça, por sua vez, ao julgar o Tema Repetitivo 328(REsp n.
+
+1.115.078/RS, relator Ministro Castro Meira, Primeira Seção, julgado em 24/3/2010, DJe de 6/4/2010), firmou a tese de que é de três anos o prazo para a conclusão do processo administrativo instaurado para apurar infração ambiental, sob pena de prescrição intercorrente, confirmando a aplicabilidade da Lei nº 9.873/1999 nos processos sancionadores conduzidos por órgãos da Administração Pública Federal direta ou indireta.
+
+A jurisprudência do Tribunal Regional Federal da 1ª Região tem entendimento consolidado no sentido de que o prazo da prescrição administrativa não se interrompe por atos meramente burocráticos, como despachos de encaminhamento, certificações ou movimentações formais do processo. Somente são considerados hábeis a interromper a contagem prescricional os atos que demonstrem, de forma clara, a efetiva apuração da infração, o desenvolvimento concreto da instrução processual ou a ciência real do autuado sobre os atos do processo. Esse posicionamento, ademais, encontra respaldo no disposto no art. 22 do Decreto nº 6.514/2008, que limita os efeitos interruptivos da prescrição à prática de atos efetivos da autoridade administrativa no curso do processo sancionador.
+
+Assim, está assentado na jurisprudência que a paralisação injustificada do processo administrativo por período superior a três anos, por negligência da autoridade competente, configura hipótese inequívoca de prescrição intercorrente, extinguindo a pretensão punitiva da Administração e comprometendo, de modo irreversível, a validade dos atos administrativos subsequentes.
+
+Veja-se que, no caso, não é possível aplicar a lógica da imprescritibilidade do dano ambiental (Temas da Repercussão Geral nº 999, 1194 e 1268), haja vista que o caso versa sobre multa – com caráter punitivo – e não sobre o dano moral em sentido estrito.
+
+No caso concreto, verifica-se que houve dois períodos longos em que o processo ficou paralisado, sem qualquer prática de ato administrativo capaz de interromper o curso do prazo prescricional. Tais lapsos temporais ultrapassam o limite de três anos estabelecido no artigo 22 do Decreto nº 6.514/2008, caracterizando hipóteses típicas de prescrição intercorrente, nos termos do artigo 21, §2º, do referido decreto. A seguir, detalham-se as duas ordens cronológicas que evidenciam a inércia da Administração e, consequentemente, o esgotamento do prazo prescricional no âmbito do processo administrativo sancionador.
+
+a) A primeira ordem cronológica que evidencia a ocorrência de prescrição intercorrente no presente processo administrativo sancionador, vide Id 1302665754, tem início com a lavratura do Auto de Infração nº 556375-D e do Termo de Embargo nº 564631 (fl. 4 a 6), ambos datados de 08 de julho de 2008. A última movimentação administrativa registrada ocorreu em 31 de agosto de 2009 (fl. 53). Após esse marco, constata-se a paralisação do feito por período superior a três anos, sem qualquer ato interruptivo, até a
+
+retomada do curso processual em 16 de maio de 2013, quando foi certificada a abertura de prazo para alegações finais (Id 1302665754 – fl. 56).
+
+Tal inércia administrativa configura causa suficiente para o reconhecimento da prescrição intercorrente, conforme preconiza o artigo 21, §2º, do Decreto nº 6.514/2008, tendo em vista que o decurso temporal excede o limite de três anos previsto no artigo 22 do mesmo diploma legal.
+
+b) A segunda ordem cronológica relevante para a análise da prescrição intercorrente inicia-se com a publicação do Edital de Notificação nº 008/2013 – NUIP/IBAMA/RO, ocorrido em 20 de maio de 2013 (Id 1302665754 – fl. 60). A decisão de homologação do auto de infração somente foi proferida em 17 de novembro de 2015 (Id 1302665754 – fl. 74), quando, posteriormente, o autuado apresentou recurso administrativo em 17 de dezembro de 2015 (Id 1302665754 – fls. 86 a 106). O processo foi encaminhado à autoridade julgadora em 21 de julho de 2016 (fl. 142), porém o julgamento do recurso administrativo, correspondente à decisão de segunda instância, ocorreu apenas em 24 de dezembro de 2019 (Id 1302665755).
+
+Também neste intervalo verifica-se a ocorrência de lapso superior a três anos sem qualquer movimentação processual eficaz por parte da Administração, caracterizando nova hipótese de prescrição intercorrente, nos termos do artigo 21, §2º, do Decreto nº 6.514/2008, combinado com o artigo 22 do mesmo decreto.
+
+Em ambas as linhas temporais, constata-se que a Administração permaneceu inerte por período superior ao limite legalmente estabelecido, sem a prática de ato apto a interromper o curso prescricional, circunstância que impõe o reconhecimento da prescrição intercorrente no presente feito administrativo.
+
+Em sua contestação, o próprio IBAMA não apresentou manifestação contrária devidamente fundamentada quanto à ocorrência da paralisação relevante. Limitou-se a alegações genéricas de que o processo teria tramitado regularmente, sustentando que “qualquer 'despacho' lançado nos autos, movimentando-o, é capaz de interromper a prescrição intercorrente”, bem como sustenta que “quaisquer despachos daAdministração, e não somente aqueles que importem apuração do fato, são capazes de interromper a prescrição intercorrente”. Contundo,tal interpretação não se coaduna com o entendimento consolidado pelo Superior Tribunal de Justiça e pelo Tribunal Regional Federal da 1ª Região.
+
+A jurisprudência do Tribunal Regional Federal da 1ª Região tem entendimento consolidado no sentido de que o prazo da prescrição administrativa não se interrompe por atos meramente burocráticos ou de rotina, como despachos de encaminhamento, certificações internas ou simples movimentações formais nos autos. Apenas são considerados hábeis a interromper a contagem prescricional aqueles atos que demonstrem, de forma clara e concreta, o prosseguimento efetivo da instrução, a apuração do fato infracional ou a ciência real do autuado acerca do conteúdo processual.
+
+Nesse sentido;
+
+ADMINISTRATIVO. AMBIENTAL. APELAÇÕES SIMULTÂNEAS. AÇÃO ORDINÁRIA. INFRAÇÃO AMBIENTAL.
+
+AUTO DE INFRAÇÃO. PROCESSO ADMINISTRATIVO PARALISADO POR PRAZO SUPERIOR A TRÊS
+
+ANOS. PRESCRIÇÃO INTERCORRENTE (§ 1º DO ART. 1º DA LEI 9.873/1999). AUSÊNCIA DE CAUSA INTERRUPTIVA. RECONVENÇÃO OPOSTA PELO IBAMA. NATUREZA DE AÇÃO CIVIL PÚBLICA.
+
+INCOMPATIBILIDADE PROCEDIMENTAL. HONORÁRIOS ADVOCATÍCIOS. ACOLHIMENTO DO PEDIDO
+
+PRINCIPAL. SUCUMBÊNCIA EXCLUSIVA DO IBAMA. DESCABIMENTO DE FIXAÇÃO DE HONORÁRIOS
+
+ADVOCATÍCIOS EM SEDE DE RECONVENÇÃO. AUSENTE A DEMONSTRAÇÃO DE MÁ-FÉ (ART. 18 DA LEI
+
+Nº 7.347/1985). RECURSO DO IBAMA DESPROVIDO. RECURSO DA PARTE AUTORA PROVIDO.
+
+HONORÁRIOS ADVOCATÍCIOS MAJORADOS (ART. 85, §11, CPC). 1. Trata-se de apelações simultâneas interpostas em face de sentença que julgou parcialmente procedente o pedido autoral para anular o auto de
+
+infração e pronunciar a prescrição intercorrente em processo administrativo conduzido pelo IBAMA, bem como extinguiu a reconvenção apresentada pela autarquia ambiental, sem resolução de mérito. 2. Nos termos do art. 1º, § 1º da Lei nº 9.873/1999, a paralisação do procedimento administrativo, pendente de julgamento ou despacho, por mais de três anos, implica na prescrição intercorrente da pretensão punitiva. 3. Na hipótese dos autos, verifica-se a ocorrência da prescrição intercorrente, nos termos do art. 1, §1º, da Lei 9.873/99, tendo em vista que após apresentação do pedido de parcelamento da multa pelo autuado, em 23.03.2011, e a decisão homologatória de primeira instância, em 13.08.2014, transcorreu um lapso temporal de três anos sem a ocorrência de qualquer causa interruptiva de prescrição. 4. Conforme pacificado na jurisprudência, não é qualquer despacho que interrompe a prescrição intercorrente, mas sim os atos e decisões de apuração de infração, de instrução do processo e os atos de comunicação ao infrator. Isto é, despachos de mero encaminhamento ou de certificação do estado do processo administrativo não obstam o curso do prazo prescricional. 5. Em análise à reconvenção interposta pelo IBAMA, observa-se que há incompatibilidade de ritos, tendo em vista que a ação principal é regida pelo procedimento ordinário previsto no CPC, já a reconvenção, pelo procedimento previsto na Lei nº 7.347/85, razão pela qual merece ser extinta, sem resolução de mérito, nos termos do artigo 485, VI, CPC. 6. No caso em exame, houve o acolhimento do pedido principal formulado pelo demandante (reconhecimento da prescrição intercorrente), o qual, inclusive, apresenta um grau de satisfatividade muito próximo com os demais pedidos formulados (reconhecimento da validade dos documentos de origem florestal e nulidade do processo administrativo por cerceamento de defesa), visto que o acolhimento de qualquer um deles importaria na ausência de responsabilização do autuado, de modo que o IBAMA suportar integralmente os ônus sucumbenciais da ação principal. Assim, havendo acolhimento do pedido principal formulado pelo requerente, deve o IBAMA suportar integralmente os ônus sucumbenciais. 7. Considerando que a reconvenção apresentada pelo IBAMA é regida pelo procedimento previsto na Lei nº 7.347/85, a orientação jurisprudencial do Superior Tribunal de Justiça é firmada no sentido de que, ausente a comprovação de má-fé, não cabe a condenação em honorários advocatícios da parte requerida em ação civil pública, por força da aplicação do art. 18 da Lei n. 7.347/1985. (REsp n. 1.335.291/PE, relator Ministro Afrânio Vilela, Segunda Turma, julgado em 14/3/2024, DJe de 21/3/2024). 8. Recurso do IBAMA desprovido. 9. Recurso da parte autora provido para condenar o IBAMA ao pagamento integral dos ônus sucumbenciais no âmbito da ação principal. Os honorários advocatícios fixados na sentença em 10% sobre o valor da causa (R$ 52.296,61) deverão ser acrescidos de 2%, na forma do art. 85, §11, do CPC.
+
+(AC 1010620-10.2020.4.01.4100, DESEMBARGADOR FEDERAL EDUARDO MARTINS, TRF1 - QUINTA
+
+TURMA, PJe 23/03/2025 PAG.)(sem grifos no original).
+
+Esse entendimento, ademais, alinha-se ao disposto no art. 22 do Decreto nº 6.514/2008, segundo o qual os efeitos interruptivos da prescrição se limitam aos atos expressos e substanciais da autoridade administrativa no curso do processo sancionador, não bastando movimentações formais ou irrelevantes do ponto de vista instrutório.
+
+Portanto, demonstrado o lapso superior a três anos sem prática de ato interruptivo válido, impõe-se reconhecer a prescrição intercorrente da pretensão punitiva administrativa, nos termos do art. 1º, §1º da Lei nº 9.873/1999 e da jurisprudência predominante no STJ (Tema 328) e TRF da 1ª Região, sendo nulos os atos administrativos posteriores.
+
+Reconhecida a prescrição intercorrente, ficam prejudicadas as demais teses autorais quanto à nulidade dos atos administrativos.
+
+II.2 – Sobre o pedido de suspensão dos efeitos de eventual Ação Civil Pública
+
+No tocante ao pedido formulado na inicial, que visa à suspensão dos efeitos de eventual Ação Civil Pública de Reparação de Dano Ambiental, cumpre reconhecer que tal requerimento desborda dos limites objetivos da presente ação anulatória, cuja finalidade específica é a desconstituição de auto de infração ambiental e respectivo termo de embargo, ambos de natureza administrativa.
+
+Conforme destacado pelo próprio autor nos autos, tramita paralelamente a Ação Civil Pública nº 0000304-11.2013.8.22.0016, proposta pelo Ministério Público do Estado de Rondônia, a qual possui objeto
+
+próprio, rito especial e fundamento legal diverso, estando submetida ao regime jurídico da Lei nº 7.347/85, que disciplina a ação civil pública voltada à tutela de interesses difusos e coletivos relacionados ao meio ambiente.
+
+A pretensão de suspender, por via incidental e em processo individual, os efeitos de ação civil pública em curso perante juízo distinto configura evidente incompatibilidade procedimental. Tal interferência extrapola os limites da competência funcional deste juízo no presente feito e viola a autonomia e a independência da ação coletiva, que deve seguir seu curso regular perante o juízo competente, nos moldes do ordenamento jurídico vigente.
+
+Assim, o pedido de suspensão dos efeitos da referida ação civil pública não comporta acolhimento nesta via e deve ser, desde logo, não conhecido.
+
+II.3 – Da Reconvenção
+
+O IBAMA apresentou reconvenção com fundamento no art. 343 do CPC, pleiteando: a) a proibição do reconvindo de explorar de qualquer modo a área desmatada; b) decretação dasuspensão de incentivos ou benefícios fiscais, bem como de acessos àlinha de crédito concedidos pelo Poder Público; c) a decretação da indisponibilidade de bens móveis e imóveis do requerido, independentemente do desfecho da ação anulatória.
+
+Entretanto, verifica-se a existência de vício procedimental que compromete a admissibilidade da reconvenção. Nos termos do art. 343 do CPC, é requisito indispensável para sua proposição a existência de conexão com a causa principal ou com os fundamentos da defesa.
+
+Em análise à reconvenção interposta pelo IBAMA, constata-se a existência de incompatibilidade de ritos processuais. Enquanto a ação anulatória tramita sob o procedimento comum previsto no Código de Processo Civil,visando a desconstituição de auto de infração ambiental por vícios formais e reconhecimento de prescrição administrativa, a reconvenção, voltada à tutela de interesses difusos e coletivos relacionados ao meio ambiente, está submetida ao regime jurídico da Lei nº 7.347/85, que disciplina a ação civil pública.
+
+Tal conclusão, inclusive, está em conformidade com o entendimento consolidado do Superior Tribunal de Justiça, vejamos:
+
+PROCESSUAL CIVIL. AÇÃO ANULATÓRIA DE AUTO DE INFRAÇÃO. REALIZAÇÃO DE PESCA COM REDES
+
+DE ARRASTO. RECONVENÇÃO POR DANO AMBIENTAL EXTINTA SEM JULGAMENTO DE MÉRITO.
+
+ACÓRDÃO RECORRIDO QUE AFIRMA NÃO SEREM O PEDIDO E A CAUSA DE PEDIR DA RECONVENÇÃO
+
+CONEXOS COM A AÇÃO PRINCIPAL, NEM COM O FUNDAMENTO DA DEFESA. REVISÃO. SÚMULA 7/STJ.
+
+HISTÓRICO DA DEMANDA. Trata-se, na origem, de Ação Anulatória do Auto de Infração 498384, no importe de R$ 10.000,00 (dez mil reais), lavrado pelo Instituto Brasileiro do Meio Ambiente e Recurso Naturais Renováveis - IBAMA, sob o fundamento de que foi realizada pesca com redes de arrasto de fundo na Laguna dos Patos, no dia 27/3/2009, com infração aos arts. 70, da Lei 9.605/1998, 3º, II e IV, e 35, parágrafo único, II, do Decreto 6.514/2008. O Ibama apresentou reconvenção pleiteando a reparação integral do dano ambiental causado pelo autor. A sentença julgou improcedente o pedido do autor, nos termos do art. 269, I, do CPC/1973, e extinta a reconvenção, nos termos do art. 267, IV, do CPC/1973, por incompatibilidade procedimental e ausência de conexão do pedido principal ou matéria de defesa. O acórdão negou provimento às Apelações, mantendo integralmente a sentença recorrida. INCIDÊNCIA DA SÚMULA 7/STJ Ao decidir a controvérsia, o Tribunal a quo consignou (fls. 407-410): "Outrossim, penso que não merece trânsito a reconvenção formulada pelo IBAMA, requerendo a reparação integral do dano ambiental decorrente da pesca objeto da autuação, diante da incompatibilidade de procedimentos. Ora, não há conexão entre a ação que visa anular o auto de infração que aplicou penalidade administrativa com eventual ação de indenização por danos causados ao meio ambiente, diante da autonomia das instâncias. (...) . Como a questão foi apreciada com precisão pelo Juiz Federal Gessiel Pinheiro de Paiva, mantenho a sentença na íntegra, por seus próprios fundamentos:' (...) Também não se trata o pedido de indenização por dano ambiental de matéria de defesa. A reconvenção não pode inaugurar no
+
+processo uma lide totalmente distinta do processo inicialmente ajuizado, como está ocorrendo no caso dos autos, no qual através de reconvenção o IBAMA quer comprovar a ocorrência de dano ambiental por conduta que não está sendo aqui discutida, pois o objeto da inicial é o descumprimento de regras procedimentais formais para aplicação da multa administrativa. Há, portanto, manifesta distinção e ausência de conexão entre a causa de pedir da ação original (nulidade do ato administrativo que aplicou a multa, por descumprimento de requisitos formais e legais) e seu pedido (anulação do auto de infração) com a causa de pedir da reconvenção (suposto dano ambiental) e seu pedido (indenização por danos ambientais). Também é manifesta a distinção e ausência de conexão entre a matéria de defesa (legalidade do ato administrativo que aplicou a multa) e a causa de pedir e o pedido veiculado na reconvenção (suposto dano ambiental e indenização por danos causados ao meio ambiente)'" 6. Portanto, é inviável analisar a tese, defendida no Recurso Especial, de que a reconvenção é conexa com a ação principal e com o fundamento da defesa, pois inarredável a revisão do conjunto probatório dos autos para afastar as premissas fáticas estabelecidas pelo acórdão recorrido em sentido contrário ao defendido pelo recorrente. Aplica-se, portanto, o óbice da Súmula 7/STJ. CONCLUSÃO Recurso Especial não conhecido. (REsp n. 1.762.455/RS, relator Ministro Herman Benjamin, Segunda Turma, julgado em 21/11/2019, DJe de 12/5/2020.) (sem grifos no original).
+
+Além disso, conforme argumentado pelo autor em sua impugnação à reconvenção, tramita paralelamente a Ação Civil Pública nº 0000304-11.2013.8.22.0016, proposta pelo Ministério Público do Estado de Rondônia, com mesma causa de pedir e pedidos semelhantes aos constantes da reconvenção. Tal circunstância reforça o argumento de incompatibilidade procedimental e de inadequação do instrumento reconvencional para alcançar os objetivos pretendidos.
+
+Tal disparidade inviabiliza o processamento conjunto das demandas, por comprometer a coerência procedimental e o regular exercício do contraditório e da ampla defesa. Assim, diante da manifesta incompatibilidade entre os ritos aplicáveis, impõe-se a extinção da reconvenção, sem resolução de mérito, com fundamento no artigo 485, inciso IV, do CPC.
+
+III – DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão autoral, na forma do art.
+
+487, I, do CPC, para reconhecer a prescrição intercorrente do processo administrativo que culminou na imposição do Auto de Infração nº 556375-D e do Termo de Embargo nº 564631, o que atinge diretamente a validade dos respectivos atos, devendo a ré se abster de promover qualquer cobrança judicial ou extrajudicial quanto ao auto de infração acima referenciado.
+
+Ainda, JULGO EXTINTA A RECONVENÇÃO SEM RESOLUÇÃO DO MÉRITO, com fundamento no art. 485, inciso IV, CPC.
+
+Condeno a parte ré ao pagamento de honorários advocatícios, que fixo em 10% do valor do proveito econômico obtido (art. 85 do CPC), com correção na forma do Manual de Cálculos da Justiça Federal, considerando a sucumbência mínima da parte autora.
+
+Custas na forma da lei.
+
+Interposta apelação, intime-se a parte contrária para contrarrazões. Após, remetam-se os autos ao TRF da 1ª Região.
+
+Não havendo interposição de recurso, arquivem-se os autos, após a certificação do trânsito em julgado.
+
+Registre-se. Intimem-se.
+
+Brasília, data da assinatura eletrônica.
+
+Verônica Aparecida da Costa
+
+Juíza Federal Substituta em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: VERONICA APARECIDA DA COSTA - 07/04/2025

@@ -1,0 +1,142 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-197
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1001507-35.2020.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Recuperação da área e PRAD; Inversão do ônus da prova; Dano moral coletivo
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1001507-35.2020.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS
+
+RENOVAVEIS - IBAMA, MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: MARIA DE LOURDES SALES LIMA
+
+Advogado do(a) REU: JOSE DIOGO DE OLIVEIRA LIMA - PA016448
+
+SENTENÇA EM MUTIRÃO
+
+(PORTARIA COGER 15/2025)
+
+Tipo A - Resolução CJF 535/2006
+
+I – RELATÓRIO
+
+Trata-se de ação civil pública ambiental proposta pelo Ministério Público Federal (ID 233476376) e pelo IBAMA em face de Maria de Lourdes Sales Lima, com fundamento na ocorrência de desmatamento ilegal na Amazônia Legal, em área localizada no Município de São Félix do Xingu/PA.
+
+Conforme relatado na inicial (ID 233476376), a conduta danosa teria se verificado entre agosto de 2017 e julho de 2018, por meio de corte raso de vegetação nativa em 38,39 hectares,
+
+detectado via sensoriamento remoto do Projeto PRODES/INPE (ID 233476379), e vinculado ao Cadastro Ambiental Rural. Sustentam os autores que tal atividade foi realizada sem autorização dos órgãos competentes.
+
+Embora a área total desmatada identificada seja de 38,39 hectares, os documentos juntados aos autos (ID 1650410453) delimitam a responsabilidade da ré Maria de Lourdes Sales Lima a apenas 6 hectares, correspondentes à sobreposição entre o desmatamento detectado e os dados de seu Cadastro Ambiental Rural (CAR).
+
+O MPF e o IBAMA requerem (i) elaboração e execução de PRAD; (ii) indenização por danos materiais; (iii) indenização por danos morais coletivos; e (iv) inversão do ônus da prova, com base no art. 373, §1º, do CPC.
+
+Em sua contestação (ID 1035514248), a ré apresentou, em preliminar, alegações de incompetência da Justiça Federal, inépcia da petição inicial e ilegitimidade passiva ad causam. No mérito, sustentou (a) ausência de individualização de conduta, (b) inexistência de nexo causal, (c) validade duvidosa das provas técnicas apresentadas, (d) possibilidade de anistia pelo Novo Código Florestal, (e) suficiência da elaboração do PRAD como forma exclusiva de reparação, (f) descabimento do pedido de declaração da área como patrimônio público, (g) ausência de fundamento para o pedido de dano moral coletivo, (h) inviabilidade da inversão do ônus da prova, (i) necessidade de considerar sua atividade rural de pequeno porte, (j) proporcionalidade e razoabilidade na fixação das penas, (k) inexistência de reserva legal no CAR.
+
+A ré apresentou ainda pedido de produção de prova pericial (ID 2132602711), o qual será apreciado na fundamentação.
+
+Vieram os autos conclusos.
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+Da competência da Justiça Federal
+
+A preliminar de incompetência da Justiça Federal deve ser rejeitada. A presença do IBAMA e do MPF no polo ativo e o interesse direto da União na tutela do meio ambiente nacional,
+
+particularmente da Amazônia Legal, atraem a competência federal nos termos do art. 109, I, da CF/88. O STJ e o TRF1 têm entendimento consolidado no sentido de que o interesse federal em questões ambientais, aliado à atuação de órgãos federais, justifica a atuação da Justiça Federal.
+
+AGRAVO DE INSTRUMENTO. PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA.
+
+"AMAZÔNIA PROTEGE" . COMPETÊNCIA. JUSTIÇA FEDERAL.
+
+LEGITIMIDADE ATIVA. COMPETÊNCIA CONCORRENTE . IBAMA. AGRAVO
+
+DE INSTRUMENTO PROVIDO. 1. Conforme entendimento do Supremo Tribunal Federal, "a simples circunstância de se tratar de ação civil pública proposta pelo Ministério Público Federal é suficiente para fixar a competência da Justiça Federal" (STF: ARE nº 859 .405 AgR Relator Ministro Teori Zavascki DJe de 10.08.2016). 2 . A orientação do Superior Tribunal de Justiça é no sentido de que, "por se tratar de órgão da União, o ajuizamento da ação pelo Ministério Público Federal é suficiente para determinar a competência da Justiça Federal (art. 109, I, da Constituição), o que não afasta a necessidade de verificação, pelo juiz, da legitimidade ad causam" (REsp nº 1.060.759 Relator Ministro Herman Benjamin DJe de 31 .08.2009). 3. O Superior Tribunal de Justiça, ao analisar a problemática relacionada à legitimidade de atuação do IBAMA, consignou que, em se tratando de proteção ambiental, inexiste competência exclusiva de um ente da federação para promover medidas de salvaguarda, impondo-se um amplo aparato de fiscalização, independentemente do local onde a ameaça ou o dano estejam ocorrendo, do que decorre que a atividade fiscalizatória de condutas nocivas ao meio ambiente confere ao IBAMA interesse jurídico suficiente para exercer seu poder-dever de polícia administrativa (AREsp n . 1.423.613/RJ, relator Ministro Francisco Falcão, Segunda Turma, julgado em 12/9/2023, DJe de 15/9/2023).
+
+4 . É importante destacar a iniciativa do MPF, do IBAMA e do ICMBio ao instituir o "Projeto Amazônia Protege", porque reflete a preocupação quanto à necessidade de adoção de medidas que visem a preservar esse bioma que vem sendo alvo de constantes degradações, sendo medida inarredável se pretendemos um futuro sadio para a humanidade. 5. Agravo de instrumento provido.
+
+(TRF-1 - (AG): 10245314120184010000, Relator.: DESEMBARGADOR FEDERAL NEWTON RAMOS, Data de Julgamento: 10/06/2024, DÉCIMA- PRIMEIRA TURMA, Data de Publicação: PJe 10/06/2024 PAG PJe 10/06/2024 PAG)
+
+Da regularidade da petição inicial
+
+A alegação de inépcia da inicial também não prospera. A exordial (ID 233476376) atende aos requisitos do art. 319 do CPC, descrevendo os fatos, o período, a localização e a extensão do dano ambiental, bem como a vinculação da ré ao imóvel desmatado por meio do CAR. A inicial delimita com clareza os pedidos e permite à parte adversa exercer plenamente o contraditório e a ampla defesa.
+
+Da responsabilidade civil objetiva
+
+A preliminar de ilegitimidade passiva ad causam, baseada na suposta necessidade de comprovação de culpa, é incompatível com a responsabilidade civil ambiental, que é objetiva (art. 14, §1º, da Lei 6.938/81) e propter rem. O simples fato de a ré figurar como possuidora ou proprietária da área desmatada já a vincula à obrigação de reparar o dano ambiental, nos termos da jurisprudência consolidada do STJ.
+
+Da inversão do ônus da prova
+
+Rejeita-se a tese de que a inversão do ônus da prova seria indevida por inexistir relação consumerista. A inversão foi determinada com base no art. 373, §1º, do CPC, ante a dificuldade probatória dos autores e a aplicação do princípio da precaução, largamente aceito em matéria ambiental.
+
+Da suficiência da prova
+
+A impugnação genérica à prova documental não se sustenta. Os documentos juntados pelos autores, em especial os dados do Projeto PRODES (ID 233476379), o Parecer Técnico 885/2017 - SEAP/PGR e a Nota Técnica IBAMA nº 02001.000483/2016-33, têm origem em órgãos públicos reconhecidos, com metodologia auditável e reprodutível. A ausência de ART ou metadados, por si só, não invalida a idoneidade dos documentos. A prova pericial requerida (ID 2132602711) é genérica e não impugna tecnicamente os elementos constantes dos autos, não se justificando sua produção.
+
+Da anistia e das demais teses defensivas
+
+A tese de anistia pelo Novo Código Florestal não encontra amparo nos autos, pois não foi demonstrado que o desmatamento se insere nas hipóteses legais de regularização ambiental retroativa. A jurisprudência majoritária é no sentido de que a responsabilidade civil independe da administrativa e da penal.
+
+A alegada suficiência da elaboração do PRAD não exclui o dever de indenizar. A reparação in natura é prioritária, mas não afasta o ressarcimento pecuniário dos danos materiais e morais causados.
+
+Não prospera a alegação de que seria descabida a pretensão de dano moral coletivo por genericidade. Trata-se de dano presumido diante da ofensa a bem difuso de valor constitucional, sendo desnecessária a demonstração de prejuízo concreto.
+
+Por fim, as alegações relativas à ausência de reserva legal no CAR, à atividade rural de pequeno porte e à proporcionalidade da pena foram devidamente ponderadas na delimitação da área imputada à ré (6 hectares) e na dosimetria da condenação, assegurando-se o princípio da razoabilidade.
+
+Da reparação ambiental e das indenizações
+
+Comprovada a degradação ambiental nos termos acima expostos, impõe-se a condenação da ré à obrigação de fazer e ao pagamento de indenizações por danos materiais e morais coletivos, conforme jurisprudência do TRF1 e os princípios da responsabilidade ambiental.
+
+III – DISPOSITIVO
+
+Diante do exposto, com fundamento no art. 487, I, do CPC, JULGO PROCEDENTE o pedido inicial para:
+
+Condenar a ré ao pagamento de indenização por danos materiais no valor de R$ 64.452,00 (referente a 6 hectares à razão de R$ 10.742,00 por hectare), a ser atualizado monetariamente conforme o Manual de Cálculos da Justiça Federal da 1ª Região, desde o evento danoso (2018), com juros de mora a partir da citação, valores a serem depositados no fundo previsto no art. 13 da Lei nº 7.347/85;
+
+Condenar a ré ao pagamento de indenização por danos morais coletivos no valor de R$ 3.222,26 (5% do valor do dano material), com correção monetária nos termos do mesmo Manual de Cálculos, a partir da data desta sentença (Súmula 362/STJ), e juros de mora desde o evento danoso, também com depósito no fundo legal;
+
+Determinar à ré a apresentação, em até 1 (um) ano, de Projeto de Recuperação de Área Degradada (PRAD), referente aos 6 hectares identificados, a ser aprovado pelo órgão ambiental e executado às suas custas;
+
+Determinar que a ré apresente laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+Autorizar a averbação da condenação na matrícula do imóvel, se existente, bem como a suspensão do Cadastro Ambiental Rural (CAR) até a completa recuperação da área;
+
+Autorizar os órgãos ambientais à remoção e destruição de bens que impeçam a regeneração da floresta suprimida;
+
+Manter o embargo da área degradada, proibindo qualquer atividade produtiva até a efetiva regeneração da vegetação nativa;
+
+Fixar multa diária de R$ 10.000,00 em caso de descumprimento, revertida ao fundo público ambiental competente.
+
+Sentença não sujeita a reexame necessário (art. 496, § 3º, I, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Publique-se. Registre-se. Intimem-se. Após o trânsito em julgado, promova-se o imediato cumprimento da presente decisão.
+
+Redenção/PA, datado e assinado eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 07/04/2025

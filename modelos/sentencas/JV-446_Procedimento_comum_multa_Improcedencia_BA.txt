@@ -1,0 +1,142 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-446
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1054533-46.2022.4.01.3300
+Juízo: 16ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Prescrição
+Municípios citados: São Paulo
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+16ª Vara Federal Cível da SJBA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1054533-46.2022.4.01.3300
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: FUJIBAG - INDUSTRIA, COMERCIO, ACABAMENTO LTDA - ME
+
+REPRESENTANTES POLO ATIVO: DANIEL VILA NOVA DE ARAUJO BARBOSA - BA46830, GUSTAVO DE GOIS SOUSA - BA35074 e JOELINE ARAUJO SOUZA - BA32743 POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação anulatória ajuizada por FUJIBAG – Indústria, Comércio, Acabamento Ltda. em face do IBAMA, visando à nulidade da cobrança da Taxa de Controle e Fiscalização Ambiental – TCFA relativa aos exercícios de 2012 a 2016, formalizada na CDA nº 273436, no valor de R$ 18.358,08.
+
+A autora alega não se enquadrar como sujeito passivo da TCFA, sustentando que realiza apenas costura e dobradura de materiais prontos para confecção de big-bags, sem qualquer beneficiamento de fibras têxteis. Aponta que sua atividade está enquadrada como exceção no Código 11-2 da Ficha Técnica do IBAMA. Alega também decadência e prescrição dos créditos.
+
+O pedido de tutela de urgência foi indeferido, sob fundamento de que os documentos não permitiam aferição da prescrição e decadência. Embargos de declaração foram opostos, mas rejeitados por ausência dos vícios do art. 1.022 do CPC.
+
+O IBAMA contestou, sustentando que a autora está enquadrada no Anexo VIII da Lei nº 6.938/81 (código 11), e que não houve decadência nem prescrição, pois o lançamento ocorreu em 20/09/2017 e a CDA foi emitida em 03/08/2020, tendo a execução fiscal sido ajuizada em agosto de 2020.
+
+Na réplica, a autora reafirmou seus argumentos e apresentou notas fiscais para demonstrar a ausência de atividade poluidora. Requereu a produção de prova testemunhal, pericial e inspeção judicial. O Juízo intimou as partes para especificação de provas.
+
+A autora confirmou interesse na produção de prova oral, assim como, da realização da prova pericial e inspeção judicial. O IBAMA, em manifestação, informou não ter provas adicionais a produzir e reiterou o pedido de improcedência.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+1. Do enquadramento da TCFA como tributo vinculado ao poder de polícia ambiental
+
+Os autos se encontram aptos a um julgamento antecipado do mérito, visto que não há necessidade de produção de outras provas, ensejando, portanto, a hipótese do art. 355, I, do CPC.
+
+A Taxa de Controle e Fiscalização Ambiental – TCFA foi instituída pela Lei nº 6.938/1981, com as alterações introduzidas pela Lei nº 10.165/2000, cuja constitucionalidade restou reconhecida pelo Supremo Tribunal Federal, por ocasião do julgamento do Recurso Extraordinário nº 416.601/DF.
+
+Na hipótese dos autos, a controvérsia restringe-se a verificar se a parte autora ostenta, ou não, a condição de sujeito passivo da referida exação, à luz dos fundamentos por ela articulados.
+
+A TCFA, trata-se de taxa instituída em razão do exercício do poder de polícia ambiental, exercido pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. A matéria, foi enfrentada reiteradas vezes pelo Supremo Tribunal Federal reconhecendo a constitucionalidade da TCFA, como também afirmou a competência do IBAMA para sua exigência, uma vez que o fato gerador do tributo reside no exercício do poder de polícia ambiental conferido à entidade (e.g.: RE 401.071- AgR/SC, Rel. Min. Carlos Britto, 1ª Turma, DJ 23.6.2006; RE 452.408-AgR/MG, Rel. Min. Eros Grau, 2ª Turma, DJe 29.6.2007; RE 603.513-AgR/MG, Rel. Min. Dias Toffoli, 1ª Turma, DJe 12.9.2012).
+
+Ademais, é pacífico no Supremo Tribunal Federal o entendimento de que a exigência da TCFA prescinde da efetiva fiscalização in loco no estabelecimento do contribuinte. Mostra-se suficiente, para a validade da cobrança, a existência e manutenção do aparato estatal apto ao exercício do poder de polícia ambiental, conforme jurisprudência consolidada da Corte Suprema:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. AGRAVO INTERNO NA RECLAMAÇÃO.
+
+TAXA DE FISCALIZAÇÃO DE ANÚNCIO – TFA. EFETIVO EXERCÍCIO DO PODER
+
+DE POLÍCIA. NECESSIDADE DE COMPROVAÇÃO. TEMA 217 DA REPERCUSSÃO
+
+GERAL. INDEVIDA APLICAÇÃO DA TESE AO CASO CONCRETO. RECLAMAÇÃO
+
+JULGADA PROCEDENTE. RECURSO DE AGRAVO A QUE SE NEGA
+
+PROVIMENTO. 1. No caso sob exame, o juízo reclamado inverteu a lógica assentada no Tema 217, ao considerar a comprovação de fiscalização como condição sine qua non para o pleno exercício do poder de polícia. 2. Não se pode desconsiderar, quanto a específica situação do Município de São Paulo, o inerente aparato administrativo que atua em favor do pleno exercício do poder de polícia, conforme reconhecido por esta CORTE na ocasião do julgamento do RE 222.252-AgR, segundo o qual “a cobrança da taxa de localização e funcionamento, pelo Município de São Paulo, prescinde da efetiva comprovação da atividade fiscalizadora, diante da notoriedade do exercício do poder de polícia pelo aparato administrativo dessa municipalidade. Precedentes. - Agravo regimental a que se nega provimento” (RE 222.252-AgR, Rel. Min. ELLEN GRACIE, Primeira Turma, DJ 18/5/2001). 3. Recurso de agravo a que se nega provimento. (STF, Rcl 30326 AgR, Primeira Turma, Relator Ministro Alexandre de Moraes, julgado em 10/02/2015, publicadoem 06/03/2015).
+
+A sujeição passiva à Taxa de Controle e Fiscalização Ambiental – TCFA decorre do exercício, pelo contribuinte, das atividades econômicas previstas na legislação instituidora do tributo. Nos termos do art. 17-C da Lei nº 6.938/1981, considera-se sujeito passivo da exação todo aquele que desenvolve quaisquer das atividades listadas no Anexo VIII do referido diploma legal.
+
+Merece destaque o rol de atividades enquadradas sob o código 11 da classificação normativa, correspondente à categoria "Indústria Têxtil, de Vestuário, Calçados e Artefatos de Tecidos", cujas descrições são as seguintes:
+
+beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; fabricação e acabamento de fios e tecidos; tingimento, estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação de calçados e componentes para calçados
+
+No caso em exame, verifica-se, a partir do ato constitutivo da parte autora, que um de seus objetivos sociais é “Exploração dos negócios de fabricação (...), de prestação de serviços de corte, costura, acabamento e outros (...) (id 1288927770). Sendo que na inscrição de pessoa jurídica no CFT/APP, consta que a parte autora desenvolve atividade de “fabricação e acabamento de fios e tecidos” (id 1288927772).
+
+Contudo, para fins de definição da base de cálculo da TCFA, não possui relevância jurídica a distinção entre atividade principal e atividade secundária realizada pelo contribuinte. O critério legalmente previsto leva em consideração, precipuamente, o potencial poluidor da atividade exercida e a receita bruta auferida pela pessoa jurídica, conforme estabelece a legislação de regência.
+
+Dessa forma, é possível concluir que a atividade desempenhada pela autora – fabricação e acabamento de fios e tecidos – enquadra-se nas hipóteses legais de incidência da Taxa de Controle e Fiscalização Ambiental.
+
+Sobre o tema, convém mencionar o seguinte julgado:
+
+E M E N T A APELAÇÃO. TRIBUTÁRIO. AMBIENTAL. TCFA . ATIVIDADE
+
+POTENCIALMENTE POLUIDORA OU UTILIZADORA DE RECURSOS NATURAIS.
+
+ITEM 11 DO ANEXO VIII. LEI FEDERAL Nº 6.938/81 . RECURSO IMPROVIDO. I - Trata-se de ato judicial publicado antes de 18 de março de 2016, sujeito, portanto, ao regime recursal previsto no Código de Processo Civil de 1973. II - A perícia é o meio de prova reservado para hipóteses nas quais a avaliação depende de conhecimento técnico ou científico (art. 145 do CPC/73) . A apelante argumenta com a não realização de atividades objeto da tributação, para tanto vale-se de uma particular interpretação do dispositivo que serviu de fundamento para a cobrança da taxa. III - A cobrança realizada, assim como a sentença impugnada, no entanto, consideraram as atividades constantes no contrato social da empresa, sobre as quais não há controvérsia. A questão, dessa forma, é meramente de direito, razão pela qual não se cogita de cerceamento de defesa, notadamente quando a documentação anexada é suficiente para o julgamento da lide. IV - O art . 17-B da Lei 6.938/81, com a redação da Lei 10.165/00, institui a Taxa de Controle e Fiscalização Ambiental (TCFA), cujo fato gerador é o exercício regular do poder de polícia conferido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) para controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais. O Supremo Tribunal Federal concluiu pela constitucionalidade da TCFA . V - O art. 17-C, por sua vez, define que é sujeito passivo da TCFA todo aquele que exerça as atividades constantes do Anexo VIII da mesma lei. O item 11 do Anexo VIII, incluído pela Lei 10.165/00, prevê a seguinte hipótese de incidência: Indústria Têxtil, de Vestuário, Calçados e Artefatos de Tecidos . Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; fabricação e acabamento de fios e tecidos; tingimento, estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação de calçados e componentes para calçados. Consta no contrato social da empresa apelantes "fabricação de tecidos por conta de terceiros e por conta própria”. VI - A atividade da apelante está prevista no Anexo VIII da Lei Federal nº 6.938/81 que dispõe sobre as "atividades potencialmente poluidoras e utilizadoras de recursos ambientais" . Não se sustenta a argumentação da apelante que defende a tese de que só incidiria a taxa na hipótese de exercício cumulativo de todas as atividades elencadas no item 11 do Anexo VIII. A cobrança da Taxa de Controle e Fiscalização Ambiental - TCFA, portanto, é regular. VII - Apelação improvida. (TRF-3 - ApCiv: 00152754120134036134 SP, Relator.: Desembargador Federal VALDECI DOS SANTOS, Data de Julgamento: 30/07/2024, 6ª Turma, Data de Publicação: Intimação via sistema DATA: 07/08/2024)
+
+Como se observa, não subsiste controvérsia quanto à sujeição passiva de atividades incluídas na cadeia industrial têxtil e de embalagens industriais, como é o caso da autora, em relação à TCFA, em razão da responsabilidade compartilhada pelo ciclo de vida do produto, notadamente no que tange à destinação de resíduos industriais gerados em seus processos.
+
+A produção de big-bags, ainda que consista apenas em etapas de costura e dobradura de materiais previamente confeccionados, insere-se em processo fabril que, por sua própria natureza, envolve resíduos sólidos que demandam gerenciamento ambiental específico, não estando sujeitos à coleta ordinária pelo Poder Público.
+
+Assim, inexistindo irregularidade no enquadramento realizado pelo IBAMA, revela-se legítima a exigência fiscal, sendo irrelevante, para esse fim, a alegação de ausência de potencial poluidor direto ou de manipulação química do material, já que o critério legal é mais amplo e considera a inserção da atividade no ciclo produtivo com
+
+impacto ambiental indireto, inclusive sob o aspecto da responsabilidade pós-consumo e destinação de resíduos industriais.
+
+2. Da decadência e prescrição
+
+Quanto à alegação de decadência e prescrição, verifica-se que não há elementos nos autos que amparem o reconhecimento dessas causas extintivas da pretensão da Fazenda Pública.
+
+A TCFA é um tributo sujeito ao lançamento por homologação. Nas situações em que o contribuinte não realiza qualquer declaração, ou quando a declaração não é acompanhada de pagamento, o prazo decadencial para o lançamento de ofício tem início conforme disposto no art. 173, inciso I, do Código Tributário Nacional.
+
+Nos termos do art. 173, I, do CTN, o prazo decadencial para constituição do crédito tributário mediante lançamento de ofício é de cinco anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado. Dessa forma, não se aplica ao caso o prazo previsto no art. 150, §4º, do CTN, destinado a tributos sujeitos a lançamento por homologação com pagamento antecipado, o que não ocorre com a TCFA.
+
+No caso dos autos, o lançamento referente aos exercícios de 2012 a 2016 foi realizado pelo IBAMA em 20/09/2017, e a correspondente Certidão de Dívida Ativa foi emitida em 03/08/2020. Considerando que os fatos geradores ocorreram até o final de 2016, o prazo decadencial teve início em 01/01/2017, encerrando-se em 01/01/2022. Assim, o lançamento foi realizado dentro do prazo legal de cinco anos, não se configurando decadência.
+
+Quanto à prescrição da pretensão de cobrança, nos termos do art. 174 do CTN, o prazo de cinco anos tem início a partir da constituição definitiva do crédito, que se dá com o esgotamento do prazo para impugnação administrativa ou com a notificação da decisão final na esfera administrativa, iniciando-se o prazo para pagamento voluntário.
+
+No caso concreto, não consta nos autos impugnação administrativa nem elementos que infirmem a regularidade do procedimento. Considerando-se a data do lançamento em 20/09/2017, e a execução fiscal ajuizada em 17/08/2020 (id 1645535846), constata-se que a inscrição em dívida ativa foi promovida dentro do prazo prescricional, bem como a execução fiscal, foi propositura, também dentro do quinquênio legal.
+
+Assim, tanto a constituição do crédito quanto o ajuizamento da cobrança judicial ocorreram dentro dos prazos legais, não havendo que se falar em decadência ou prescrição.
+
+III – DISPOSITIVO
+
+Ante o exposto, resolvo o mérito, na forma do art. 487, inciso I, do Código de Processo Civil, e JULGO IMPROCEDENTES os pedidos.
+
+CONDENO a parte autora ao pagamento dos honorários advocatícios, que fixo em 10% sobre o valor da causa, a ser atualizado, nos termos do art. 85, §§ 2º e 3º, do
+
+Código de Processo Civil, bem como ao pagamento das custas processuais.
+
+Caso interposto recurso de apelação, oportunize-se o contraditório. Após, remetam-se os autos ao egrégio Tribunal Regional Federal da 1ª Região.
+
+Transitada em julgado, intimem-se as partes para requererem o que entenderem de direito. Nada sendo requerido, arquivem-se os autos, após as anotações de praxe.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

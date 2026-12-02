@@ -1,0 +1,107 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-312
+Ação civil pública · Desmatamento, flora e madeira · Extinção sem resolução do mérito
+Processo: 1005947-71.2020.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Extinção sem resolução do mérito
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Projeto Amazônia Protege
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1005947-71.2020.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:ADILSON GONCALVES FERREIRA e outros REPRESENTANTES POLO PASSIVO: DENIS AUGUSTO MONTEIRO LOPES - RO2433,
+
+MAIELE ROGO MASCARO NOBRE - RO5122, NATIANE CARVALHO DE BONFIM - RO6933,
+
+SERGIO FERNANDO CESAR - RO7449, MATHEUS HENRIQUE DALTILBA ZIRONDI -
+
+RO10639, CATIELI COSTA BATISTI - RO5145, FERNANDO DE OLIVEIRA RODRIGUES -
+
+RO8731, ADEMIR DIAS DOS SANTOS - RO3774, ALBANISA PEREIRA PEDRACA - RO3201 e VERA LUCIA TAVARES ROCHA DA SILVA - RO8847
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - RELATÓRIO
+
+Trata-se de ação civil pública proposta pelo Ministério Público Federal, no âmbito do Programa Amazônia Protege, em face dos réus acima qualificados, objetivando a responsabilização civil por danos ambientais decorrentes de alegado desmatamento ilegal em área de proteção ambiental situada na Floresta Amazônica, Estado de Rondônia.
+
+Segundo a exordial, houve desmatamento em uma área de 506,95 hectares (ID 236570938, p. 07), durante o período compreendido entre 13 de junho de 2016 e 1º de setembro de 2018. Para comprovar suas alegações, o autor instruiu a inicial com documentação técnica (ID 236570939, p. 03), incluindo laudo ambiental, imagens de satélite Sentinel e coordenadas geográficas, visando demonstrar a materialidade do dano ambiental e o nexo causal com as condutas imputadas aos réus.
+
+Devidamente citados, os demandados apresentaram contestação, na qual arguiram preliminarmente ilegitimidade passiva, sustentando ausência de vínculo jurídico com a área PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+indicada. No mérito, apontaram inconsistências quanto à delimitação temporal e espacial dos fatos descritos na petição inicial, bem como ausência de provas suficientes da autoria e extensão dos danos ambientais alegados.
+
+É o relatório. Passo a decidir.
+
+II - FUNDAMENTAÇÃO
+
+A Constituição Federal, em seu art. 225, estabelece o direito fundamental ao meio ambiente ecologicamente equilibrado, impondo ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações. Nesse contexto, o desmatamento ilegal na Floresta Amazônica constitui grave violação à ordem jurídica, ensejando a responsabilidade civil objetiva, nos termos do art. 14, § 1º, da Lei nº 6.938/1981.
+
+No entanto, para que se possa atribuir essa responsabilidade, é imprescindível a demonstração inequívoca do dano ambiental e do nexo causal com a conduta dos supostos infratores, respeitando-se o contraditório e a ampla defesa, garantias constitucionais inafastáveis em qualquer procedimento judicial.
+
+No caso em exame, após minuciosa análise do conjunto probatório constante dos autos, verifico a existência de inconsistências técnicas e jurídicas insanáveis que comprometem o regular prosseguimento do feito.
+
+Da imprecisão temporal
+
+O primeiro vício significativo diz respeito à delimitação temporal dos fatos narrados na petição inicial. O período indicado pelo Ministério Público Federal — entre 13/06/2016 e 01/09/2018 (ID 236570939, p. 03) — revela-se excessivamente amplo, compreendendo cerca de 26 meses, o que compromete a segurança jurídica necessária à adequada formação do convencimento judicial e prejudica substancialmente o exercício do direito de defesa dos réus.
+
+Mediante verificação técnica realizada através de consulta ao acervo público de imagens de satélite Sentinel (https://browser.dataspace.copernicus.eu), constatei que o desmatamento correspondente às coordenadas geográficas indicadas na inicial ocorreu em intervalo temporal substancialmente menor, especificamente entre 20/06/2018 e 13/07/2018. Esta constatação diverge significativamente do período alegado, e especificamente neste caso concreto, ante a presença de múltiplos réus, torna imprecisa as informações apresentadas pelo autor e dificulta a imputação racional das responsabilidades.
+
+Da incongruência quanto à extensão da área degradada
+
+Outro vício insanável identificado consiste na discrepância entre a área de degradação ambiental informada na petição inicial (506,95 hectares – ID 236570938, p. 07) e aquela efetivamente descrita no laudo técnico que fundamenta o pedido (75,0 hectares – ID 236570939, p. 03).
+
+Esta contradição, de magnitude expressiva (diferença de 431,95 hectares), não foi esclarecida ou retificada pelo autor, gerando evidente incerteza quanto ao real objeto da
+
+demanda. Tal inconsistência impossibilita a adequada individualização da responsabilidade civil pleiteada e viola o princípio da congruência processual.
+
+O Código de Processo Civil, em seu art. 319, determina que a petição inicial deve conter a exposição dos fatos de forma clara e precisa, requisito não observado no caso em tela, dada a significativa divergência técnica identificada.
+
+Da insuficiência probatória quanto à individualização da conduta dos réus
+
+Por fim, verifico que as dimensões individualizadas das áreas degradadas imputadas a cada um dos réus não guardam coerência com a dimensão total indicada no laudo técnico que fundamenta o pedido (75 hectares).
+
+A documentação apresentada pelo Ministério Público Federal revela-se genérica e insuficiente para demonstrar, com o grau de certeza necessário, a participação específica de cada um dos réus nos atos indicados como lesivos ao meio ambiente. Esta deficiência compromete o exercício pleno do contraditório e da ampla defesa, garantias fundamentais insculpidas no art. 5º, LV, da Constituição Federal.
+
+Ressalto que o Programa Amazônia Protege, embora constituindo importante iniciativa para a proteção do bioma amazônico, é tributário dos princípios do devido processo legal e da segurança jurídica, sob pena de comprometer a legitimidade e efetividade das ações de tutela ambiental.
+
+Estes vícios, em seu conjunto, comprometem irremediavelmente a cognição judicial adequada, em conformidade com o art. 489, § 1º, do CPC, caracterizando a inépcia da petição inicial e a ausência de pressupostos necessários à constituição e desenvolvimento válido do processo.
+
+O Poder Judiciário, ainda que ciente das peculiaridades técnicas inerentes ao Programa Amazônia Protege, tem o dever de garantir o equilíbrio e as ponderações necessárias entre os valores constitucionais em aparente conflito: de um lado, a proteção ao meio ambiente ecologicamente equilibrado (art. 225, CF); de outro, as garantias fundamentais do contraditório, da ampla defesa e do devido processo legal (art. 5º, LIV e LV, CF).
+
+Nesse contexto, impõe-se a extinção do processo sem resolução do mérito, nos termos do art. 485, incisos I e VI, do Código de Processo Civil.
+
+Ressalto que esta decisão não impede a repropositura da ação, desde que devidamente ajustados os elementos narrativos e probatórios necessários à garantia da ampla defesa, do contraditório e da racionalidade na prestação jurisdicional.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 485, incisos I e VI, do Código de Processo Civil, JULGO EXTINTO O PROCESSO SEM RESOLUÇÃO DO MÉRITO.
+
+Sem custas, nos termos do art. 18 da Lei nº 7.347/85.
+
+Publique-se. Registre-se. Intimem-se.
+
+Porto Velho/RO, datado e assinado eletronicamente.
+
+20.06.2018
+
+13.07.2018
+
+01.09.2018
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

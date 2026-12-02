@@ -1,0 +1,111 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-329
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência
+Processo: 1007341-76.2024.4.01.3000
+Juízo: 2ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Nulidade do auto de infração
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+2ª Vara Federal Cível e Criminal da SJAC
+
+PROCESSO: 1007341-76.2024.4.01.3000
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: ANTONIO DE SOUZA FARIAS
+
+POLO PASSIVO:INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação anulatória proposta por ANTONIO DE SOUZA FARIAS em face do INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE – ICMBIO, com o objetivo de obter a declaração de nulidade do Auto de Infração nº 033855-A, lavrado em razão da suposta prática de infração ambiental, consistente na caça e transporte de espécimes da fauna silvestre sem a devida autorização legal.
+
+A parte autora alega vícios formais e materiais no auto de infração, como: i) cumulação indevida de infrações no mesmo documento; ii) ausência de especificação das espécies ameaçadas de extinção; iii) erro no cálculo da multa; iv) prescrição intercorrente no âmbito administrativo; v) ocorrência de estado de necessidade, ante a alegada hipossuficiência econômica; vi) desproporcionalidade da multa aplicada; vii) negativa injustificada à conversão da multa em prestação de serviços ambientais.
+
+Alega que, à época da autuação, encontrava-se em situação de extrema vulnerabilidade econômica, tendo realizado a caça para fins de subsistência, o que atrairia excludente de ilicitude. Pugna, ainda, pelo reconhecimento da nulidade do auto de infração ou, subsidiariamente, pela conversão da multa em medida alternativa.
+
+A parte ré apresentou contestação (ID 2142925891), sustentando a legalidade do auto de infração e a inexistência de vícios formais ou materiais. Defende a regularidade do enquadramento jurídico e da dosimetria da multa, bem como a ausência de prescrição intercorrente. Ressalta que a conversão da multa em prestação de serviços ambientais é medida de natureza discricionária, cuja negativa foi devidamente fundamentada. Afirma, ainda, que não restou demonstrada a alegada situação de estado de necessidade.
+
+A parte autora apresentou réplica (ID 2149325979), na qual reitera os argumentos expendidos na petição inicial, insistindo na existência de nulidades no auto de infração, na configuração da
+
+prescrição intercorrente e na excludente de ilicitude por estado de necessidade. Refuta os argumentos da autarquia quanto à presunção de legitimidade dos atos administrativos, bem como sustenta que a negativa da conversão da multa não observou os princípios da razoabilidade e da proporcionalidade.
+
+Não foram requeridas novas provas.
+
+Tratando-se de demanda que pode ser resolvida a partir da prova documental juntada, passo ao julgamento, na forma do art. 355, I, do CPC.
+
+II – FUNDAMENTAÇÃO
+
+Ao examinar o caso, verifico que há questão prejudicial, referente à prescrição intercorrente da multa ambiental, que deve ser acolhida e impõe a procedência da pretensão autoral.
+
+Nos termos do art. 1º, § 1º, da Lei nº 9.873/1999, incide a prescrição intercorrente nos procedimentos administrativos sancionadores paralisados por mais de três anos, pendentes de julgamento ou despacho relevante, desde que não ocorra causa interruptiva.
+
+O Superior Tribunal de Justiça, por sua vez, ao julgar o Tema Repetitivo 328, firmou a tese de que é de três anos o prazo para a conclusão do processo administrativo instaurado para apurar infração ambiental, sob pena de prescrição intercorrente, confirmando a aplicabilidade da Lei nº 9.873/1999 nos processos sancionadores conduzidos por órgãos da Administração Pública Federal direta ou indireta.
+
+A jurisprudência do Tribunal Regional Federal da 1ª Região é firme no sentido de que não são aptos a interromper o prazo prescricional despachos meramente ordinatórios, de encaminhamento ou certificação. Apenas atos inequívocos de apuração da infração, de instrução processual ou de comunicação efetiva ao autuado possuem força interruptiva, conforme também prevê o art. 22 do Decreto nº 6.514/2008.
+
+Assim, consolidou-se o entendimento de que a inércia da Administração Pública por mais de três anos no curso do processo administrativo ambiental enseja a extinção da pretensão punitiva estatal, caracterizando a prescrição intercorrente, com consequente nulidade dos atos posteriores.
+
+Veja-se que, no caso, não é possível aplicar a lógica da imprescritibilidade do dano ambiental (Temas da Repercussão Geral nº 999, 1194 e 1268), haja vista que o caso versa sobre multa – com caráter punitivo – e não sobre o dano material em sentido estrito.
+
+No caso em apreço, o processo administrativo teve início com a lavratura do Auto de Infração, em 17/08/2011 (ID , p. 45).
+
+Em seguida, a defesa administrativa foi apresentada pela parte autora, por intermédio da Defensoria Pública da União, em 13/09/2011 (ID 2140407177, pgs. 75-79).
+
+Após isso, apenas em 18/01/2013 houve despacho da autoridade administrativa reconhecendo indícios de vícios no auto de infração e determinando o encaminhamento à Procuradoria Federal junto ao ICMBio, para manifestação consultiva (ID 2140407177. P. 99).
+
+A Procuradoria opinou pela nulidade do auto. Todavia, após esse parecer, o processo permaneceu inerte por mais dois anos, visto que o próximo despacho relevante data apenas de 2015, mas sem conteúdo decisório ou impulso instrutório concreto (ID 2140407177, p. 133).
+
+O julgamento em primeira instância administrativa apenas ocorreu em 13/01/2017 (ID
+
+2140407177, p. 146), evidenciando-se, assim, um lapso temporal superior a três anos entre atos de instrução ou decisão, sem causa válida de interrupção da prescrição.
+
+Dessa forma, caracteriza-se a prescrição intercorrente da pretensão punitiva, nos termos do art. 1º, § 1º, da Lei nº 9.873/1999, e do entendimento consolidado pelo TRF da 1ª Região e pelo STJ (Tema 328). Os atos administrativos posteriores ao prazo prescricional devem ser considerados nulos, por ausência de fundamento legal para a continuidade do processo sancionador.
+
+Ainda que a autarquia ambiental sustente que qualquer despacho administrativo seria suficiente para interromper o curso do prazo prescricional intercorrente, tal interpretação não se coaduna com o entendimento consolidado pelo Superior Tribunal de Justiça e pelo Tribunal Regional Federal da 1ª Região, segundo o qual não é qualquer movimentação processual que possui eficácia interruptiva da prescrição, mas apenas aqueles atos administrativos que expressem impulso instrutório relevante, de apuração da infração, de efetiva instrução do feito ou de comunicação válida ao autuado.
+
+No caso concreto, entre a apresentação da defesa administrativa em 13/09/2011 e o julgamento da autuação em primeira instância administrativa, em 13/01/2017, não houve a prática de atos efetivos de instrução ou decisão. Os atos praticados nesse período, como o despacho de remessa à PGF e o parecer da Procuradoria Federal não se revestem de conteúdo decisório ou instrutório substancial, tratando-se de providências internas que não resultaram em andamento concreto do processo, tampouco foram comunicadas ao administrado.
+
+Com efeito, conforme assente no TRF1, despachos de mero encaminhamento ou certificações internas não têm o condão de interromper a prescrição intercorrente (AC 1010620- 10.2020.4.01.4100, DESEMBARGADOR FEDERAL EDUARDO MARTINS, TRF1 - QUINTA
+
+TURMA, PJe 23/03/2025 PAG.)).
+
+Portanto, demonstrado o lapso superior a três anos sem prática de ato interruptivo válido, impõe-se reconhecer a prescrição intercorrente da pretensão punitiva administrativa, nos termos do art. 1º, §1º da Lei nº 9.873/1999 e da jurisprudência predominante no STJ e TRFs, sendo nulos os atos administrativos posteriores.
+
+Reconhecida a prescrição intercorrente, ficam prejudicadas as demais teses autorais.
+
+III – DISPOSITIVO
+
+Ante o exposto, JULGO PROCEDENTE a pretensão autoral, na forma do art. 487, I, do CPC, para reconhecer a prescrição intercorrente do processo administrativo que culminou na imposição do auto de infração n. 33855-A, e a consequente nulidade do auto de infração, devendo a ré se abster de promover qualquer cobrança judicial ou extrajudicial quanto ao auto de infração acima referenciado.
+
+Condeno a parte ré ao pagamento de honorários advocatícios, que fixo em 10% do valor atualizado da causa (art. 85 do CPC). Correção na forma do Manual de Cálculos da Justiça Federal.
+
+Custas na forma da lei. Sem remessa necessária.
+
+Interposta apelação, intime-se a parte contrária para contrarrazões. Após, remetam-se os autos ao TRF da 1ª Região.
+
+Não havendo interposição de recurso, arquivem-se os autos, após a certificação do trânsito em julgado.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília/DF, data da assinatura.
+
+PAULO VITOR AVELINO SILVA BARROS
+
+Juiz Federal Substituto
+
+Em regime de auxílio junto à SJAC
+
+Assinado eletronicamente por: PAULO VITOR AVELINO SILVA BARROS - 02/04/2025

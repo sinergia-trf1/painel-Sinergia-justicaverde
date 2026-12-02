@@ -1,0 +1,118 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-465
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1000025-56.2018.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Decisão · Data: 04/04/2025
+Resultado: Decisão interlocutória
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Terra pública e Terra Legal; Imagens de satélite (PRODES/DETER); Recuperação da área e PRAD
+Municípios citados: Nova Monte Verde
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1000025-56.2018.4.01.3603
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros
+
+POLO PASSIVO:BENJAMIM JOSE FILHO e outros
+
+REPRESENTANTES POLO PASSIVO: JOSE ANTONIO GUIMARAES FRAGA - MG104980 e HUGO LEON SILVEIRA - PR61700
+
+DECISÃO
+
+I. RELATÓRIO
+
+Trata-se de Ação Civil Pública Ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de Benjamim José Filho, Juarez Batista Fagundes e Valmor Ribas. Os autores alegam que os réus são responsáveis por desmatamento ilícito de 196,5 hectares de floresta primária localizada no Município de Nova Monte Verde, Estado de Mato Grosso, região integrante da Amazônia Legal. Sustentam que a supressão da vegetação ocorreu sem a devida autorização do órgão ambiental competente, configurando corte raso de vegetação nativa. A conduta foi identificada por meio de monitoramento remoto, com base em dados do sistema PRODES/INPE, referentes ao ano de 2016. A responsabilização individual dos réus se deu com base no cruzamento de informações do Cadastro Ambiental Rural (CAR), autos de infração ambiental, Termos de Embargo e mapeamento georreferenciado.
+
+De acordo com a petição inicial, a área desmatada foi assim atribuída: 146,12 hectares a Juarez Batista Fagundes, 145,6 hectares a Benjamim José Filho e 85,23 hectares a Valmor Ribas. Com base nessas premissas, os autores requereram a condenação dos réus à recomposição ambiental das áreas degradadas, mediante apresentação e execução de Plano de Recuperação de Área Degradada (PRAD), além da condenação ao pagamento de indenização por danos materiais e morais coletivos, com os valores calculados conforme metodologia constante da Nota Técnica 02001.000483/2016-33, do IBAMA. Requereram também a inversão do ônus da prova, com fundamento no princípio da precaução, bem como a responsabilização solidária ou proporcional, a depender da comprovação da conduta de cada requerido.
+
+Em sua contestação (ID 842680567), Valmor Ribas sustentou, preliminarmente, a ausência de interesse processual, afirmando que seu imóvel encontra-se devidamente inscrito no CAR e que aderiu ao Programa de Regularização Ambiental (PRA) do Estado do Mato Grosso, cujo processo estaria em análise pela SEMA/MT. No mérito, alegou tratar-se de pequeno produtor rural, exercendo atividade de subsistência, com renda exclusiva da produção familiar em propriedade de apenas um módulo fiscal. Nesse contexto, afirmou ser financeiramente inviável cumprir as PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+obrigações postuladas, inclusive no que se refere ao PRAD e aos valores das indenizações fixadas na inicial, as quais considerou excessivas e confiscatórias. Requereu, subsidiariamente, que eventual condenação seja limitada a até 10 salários mínimos. Defendeu ainda a impossibilidade de cumulação entre obrigação de recompor e indenização por danos materiais, sob pena de bis in idem.
+
+O Ministério Público Federal apresentou réplica à contestação de Valmor Ribas (ID 842680567), rejeitando a alegação de ausência de interesse processual, ao afirmar que a inscrição no CAR e a adesão ao PRA não afastam a responsabilidade civil por dano ambiental já consumado. Ressaltou que a regularização administrativa não exime a obrigação de reparar o meio ambiente, nos termos da legislação vigente. O MPF refutou também a alegação de bis in idem, afirmando ser admissível a cumulação entre recomposição e indenização por danos materiais e morais, de acordo com a jurisprudência consolidada do STJ. Quanto à alegação de hipossuficiência econômica, sustentou que mesmo em situação de pobreza, o responsável pela posse da área degradada responde objetivamente pelos danos ambientais causados.
+
+Benjamim José Filho e Juarez Batista Fagundes, por sua vez, apresentaram contestação conjunta (ID 1104161270), na qual alegaram não haver qualquer prova nos autos acerca da propriedade ou posse das áreas objeto da demanda, bem como ausência de elementos que comprovem a autoria direta do desmatamento imputado a cada um. Sustentaram que a responsabilização estaria baseada em presunções e achismos, sem suporte técnico ou documental suficiente, e criticaram o ajuizamento da ação com base em justificativas genéricas relacionadas à suposta desmoralização do poder de polícia dos órgãos ambientais.
+
+O Ministério Público Federal respondeu por meio de réplica (ID 1540136881), defendendo que os elementos constantes dos autos – especialmente o laudo técnico, os dados do PRODES/INPE, os registros do CAR e os autos de infração e Termos de Embargo – permitem a individualização das áreas degradadas e apontam com clareza a responsabilidade de cada réu. Reforçou o caráter objetivo da responsabilidade ambiental, conforme preceitua o art. 14, §1º, da Lei nº 6.938/1981, e sustentou a legalidade e proporcionalidade dos valores indenizatórios requeridos, calculados com base em critérios técnicos. Afirmou ainda que os réus não comprovaram de forma satisfatória as alegadas condições de subsistência.
+
+Em igual sentido, o IBAMA também apresentou manifestação (ID 1540140891), reiterando a robustez da prova técnica produzida no âmbito do Projeto Amazônia Protege, composta por imagens de satélite, dados do CAR, SIGEF, SNCI, Terra Legal e registros do INCRA. Destacou que a responsabilidade ambiental é objetiva e propter rem, e que a comprovação de nexo causal decorre da posse ou domínio da área, independentemente da demonstração de culpa. Defendeu a possibilidade de cumulação entre recomposição e indenização, citando a Súmula 629 do STJ e diversos precedentes da Corte. Os valores foram fundamentados na Nota Técnica 02001.000483/2016-33, que estimou em R$ 10.742,00 o custo médio por hectare desmatado. Requereu, por fim, o julgamento antecipado da lide, ante a suposta inexistência de controvérsia relevante sobre os fatos.
+
+Posteriormente, foi proferida decisão interlocutória (ID 2142905779), na qual o juízo determinou a intimação dos autores para que justificassem a formação do litisconsórcio passivo facultativo, nos termos do art. 113 do CPC. A decisão considerou que a mera vizinhança entre as áreas desmatadas não constitui, por si só, causa jurídica suficiente para a formação de litisconsórcio entre os réus, e advertiu que, em caso de ausência de justificativa plausível, o processo poderia ser desmembrado, conforme precedentes da própria vara, a exemplo da ACP nº 1001243- 85.2019.4.01.3603.
+
+Em resposta (ID 2143318532), o Ministério Público Federal defendeu a manutenção do litisconsórcio passivo, com base na identidade da causa de pedir e na afinidade de fato e de
+
+direito entre os pedidos. Alegou que o dano ambiental é único, ainda que territorialmente distribuído entre os réus, e que a instrução probatória seria mais eficaz e uniforme se realizada em processo único. Citou doutrina de Nelson Nery Jr. e jurisprudência do STJ, como o REsp 884.150/MT, para justificar a legalidade do litisconsórcio em ações civis públicas com coobrigados solidários.
+
+Por sua vez, Benjamim José Filho e Juarez Batista Fagundes apresentaram manifestação (ID 2143362295), reiterando os termos da contestação anterior (ID 1104161270) e alegando que não houve individualização clara da conduta de cada réu na inicial. Sustentaram, por esse motivo, que o desmembramento do feito seria medida adequada e coerente com decisões anteriormente proferidas pelo mesmo juízo.
+
+Por fim, os autos vieram.
+
+É o relatório.
+
+II. DESMEMBRAMENTO
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, no âmbito do Projeto Amazônia Protege, em face de Benjamim José Filho, Juarez Batista Fagundes e Valmor Ribas, visando à responsabilização por desmatamento ilegal na Amazônia Legal, no município de Nova Monte Verde/MT, com base em cruzamento de dados oriundos do sistema PRODES/INPE, CAR e outros registros públicos.
+
+A presente demanda foi distribuída com formação de litisconsórcio passivo facultativo entre os três réus, sob a alegação de que os danos ambientais ocorreram em áreas contíguas ou próximas. Entretanto, a formação do litisconsórcio não se sustenta à luz dos requisitos legais dispostos no art. 113, incisos I a III, do Código de Processo Civil, tampouco encontra amparo na jurisprudência consolidada sobre a matéria. Consoante já assentado por este juízo em diversas oportunidades, a mera vizinhança territorial entre imóveis rurais não é suficiente para legitimar a tramitação conjunta de ações cuja causa de pedir e pedidos, embora semelhantes, guardam relação com condutas e áreas distintas, atribuídas a proprietários ou ocupantes específicos.
+
+Ademais, o prosseguimento conjunto de demandas com peculiaridades próprias tem gerado entraves à marcha processual regular, retardando a colheita de provas e a própria prestação jurisdicional, contrariando os princípios da celeridade, eficiência e duração razoável do processo. A correta delimitação da responsabilidade ambiental, sobretudo em hipóteses de desmatamento georreferenciado, exige análise individualizada da conduta, da área atingida e da documentação fundiária de cada requerido. A manutenção da presente tramitação coletiva compromete a adequada instrução probatória, além de dificultar eventual conciliação ou fixação de obrigações personalizadas.
+
+III. EMENDA DA INICIAL
+
+No que se refere à individualização das áreas supostamente desmatadas, cumpre registrar que a petição inicial apenas aponta, de forma global, a extensão do dano (196,5 ha) e o percentual atribuído a cada réu, sem, contudo, apresentar, para todos os demandados, documentos mínimos que permitam a vinculação precisa entre o dano ambiental e a respectiva propriedade.
+
+No caso do requerido Valmor Ribas, verifica-se que a própria contestação (Num. 784234451 - Pág. 1) trouxe aos autos cópia do Cadastro Ambiental Rural – CAR, documento suficiente, neste momento processual, para caracterizar a individualização da área e conferir regularidade formal à petição inicial quanto à sua posição no polo passivo. Dessa forma, não se vislumbra
+
+G
+
+G
+
+G
+
+óbice para que a ação prossiga em relação a ele no presente feito.
+
+Diversamente, quanto aos requeridos Benjamim José Filho e Juarez Batista Fagundes, não consta nos autos qualquer documento que demonstre o vínculo entre a área desmatada e imóvel específico de sua propriedade ou posse. O único elemento constante nos autos é o demonstrativo de alteração da cobertura vegetal, documento técnico que, embora relevante para a identificação do dano ambiental em si, não é apto, por si só, para comprovar o nexo espacial entre a conduta e o domínio ou posse de imóvel rural. Ressalta-se, inclusive, a inexistência de matrícula imobiliária, documentos instrutivos do CAR, dados do Terra Legal ou qualquer outro elemento que permita a identificação mínima das propriedades rurais envolvidas. Em diversos casos, observa-se que a inicial menciona apenas as coordenadas geográficas da área degradada, o que não supre o requisito legal de delimitação objetiva e individualizada da área de responsabilidade de cada demandado.
+
+Diante disso, impõe-se o desmembramento da ação em relação aos réus que não possuem a documentação mínima nos autos.
+
+IV. DISPOSITIVO
+
+Diante do exposto:
+
+a) Determino o desmembramento da presente ação civil pública ambiental, de forma que permanecerá como demandado na presente ação apenas o requerido Valmor Ribas.
+
+Deve a Secretaria da Vara extrair cópia integral dos autos e distribuir, por prevenção (art. 59 do CPC), outras duas ações da mesma natureza, figurando no polo passivo, individualmente, os requeridos Benjamim José Filho e Juarez Batista Fagundes.
+
+Para evitar maiores transtornos processuais e procedimentais, o desmembramento acima determinado deve ser efetivado somente após a intimação das partes e o decurso do prazo recursal. Caso haja a interposição de recurso, retornem os autos imediatamente conclusos, postergando-se o desmembramento para momento posterior ao pronunciamento judicial.
+
+b) Após o efetivo desmembramento do feito (nos autos das respectivas ações desmembradas), proceda-se à intimação do Ministério Público Federal para que, no prazo de 60 (sessenta) dias, apresente emenda à petição inicial, completando-a, especialmente para:
+
+identificar adequadamente cada uma das propriedades rurais em que ocorreu o suposto dano ambiental (v.g. matrícula imobiliária, documentos que instruem o CAR, registros do programa Terra Legal, entre outros);
+
+apresentar as coordenadas geográficas que delimitem os contornos das propriedades e da área degradada;
+
+informar se o suposto dano ambiental ocorreu em área de reserva legal, área de preservação permanente, área de uso restrito ou em perímetro passível de conversão para uso alternativo do solo, nos termos da Lei nº 12.651/2012 e do art. 321 do Código de Processo Civil.
+
+O prazo em quádruplo justifica-se diante da complexidade da tarefa e da reconhecida necessidade de o autor coletivo recorrer a informações de órgãos técnicos para a colheita dos elementos exigidos.
+
+Intimem-se as partes.
+
+Por fim, retornem os autos conclusos.
+
+Rick Leal Frazão
+
+Juiz Federal Substituto
+
+Em auxílio à 2ª Vara Federal de Sinop/MT
+
+Assinado eletronicamente por: RICK LEAL FRAZAO - 04/04/2025

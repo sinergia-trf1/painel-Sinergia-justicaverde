@@ -1,0 +1,215 @@
+==================== JV-294 · Ação penal · Competência em crime ambiental · Condenação ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-294
+Ação penal · Competência em crime ambiental · Condenação
+Processo: 1004964-45.2019.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Sentença tipo D · Data: 01/04/2025
+Resultado: Condenação
+Temas: Competência em crime ambiental
+Pontos enfrentados: Dosimetria da pena; Suspensão condicional e acordo (ANPP, transação)
+Municípios citados: Sorriso
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1004964-45.2019.4.01.3603
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:OTAVIO FERREIRA FRANCA
+
+REPRESENTANTES POLO PASSIVO: JOSE FRANCISCO DE AZEVEDO PONTES - MT8502/O
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se denúncia oferecida pelo Ministério Público Federal em face de Otávio Ferreira Franca, imputando-lhe a prática do crime previsto no art. 54, §2º, II, da Lei 9.605/98, consistente em causar poluição atmosférica com dano direto à saúde humana.
+
+Narra a denúncia que, em 13/10/2014, no Lote 177 do Projeto de Assentamento Jonas Pinheiro, localizado na zona rural do Município de Sorriso/MT, o denunciado teria ateado fogo em aproximadamente 15 hectares de vegetação, o que gerou densa fumaça, que se propagou para propriedades vizinhas, causando desconforto à população local.
+
+A inicial acusatória foi instruída com o Auto de Infração nº 034/2014, relatório técnico ambiental, decisão administrativa.
+
+Ainda, houve pedido de reparação mínima do dano ambiental no montante de R$ 10.500,00.
+
+Em 23/04/2020, foi recebida a denúncia (ID 205010375), determinando a citação do réu para apresentar resposta à acusação e deferindo o pedido ministerial para juntada de certidões criminais.
+
+Em decisão de ID 279052848, o feito foi suspenso para eventual proposta de Acordo de Não Persecução Penal (ANPP).
+
+O Ministério Público Federal manifestou-se ao ID 303406882, recusando a proposta, nos termos do art. 28-A, III, do Código de Processo Penal, sob o argumento de que o acusado havia sido anteriormente beneficiado com sursis processual no ano de 2017.
+
+O Juízo acolheu a manifestação ministerial e determinou o prosseguimento do feito (ID 325945894).
+
+O acusado, Otávio Ferreira Franca, apresentou resposta à acusação ao ID 577565370, ocasião em que negou a prática do delito, afirmando que o incêndio teria sido acidental, provocado por faíscas originadas de fogo aceso para cozinhar em um tacho, e que ele próprio tentou conter as chamas utilizando um trator. Alegou ainda
+
+a ausência de dolo. Não arrolou testemunhas e nem especificou as provas que pretende produzir.
+
+Ao ID 1338760763, o Juízo proferiu decisão, na qual rejeitou o pedido de absolvição sumária, reconheceu, em sede preliminar, a competência da Justiça Federal e determinou a intimação do Ministério Público Federal para juntar documentação comprobatória da titularidade pública do imóvel e certidões justificadoras da negativa do ANPP.
+
+O Ministério Público Federal, ao ID 1355212288, apresentou manifestação defendendo a competência da Justiça Federal, sob o fundamento de que o Lote 177 está inserido em projeto de assentamento rural vinculado ao INCRA. 00
+
+Com base na documentação apresentada, especialmente a de ID 131633886, o Juízo proferiu a decisão de ID 2018649191, reconhecendo a competência da Justiça Federal para processamento e julgamento da causa e designando a audiência de instrução.
+
+A audiência de instrução foi realizada na data designada (ID 2126538914), ocasião em que foi ouvida a testemunha de acusação Reinaldo Ferreira Nunes e realizado o interrogatório do réu. As partes não requereram diligências complementares.
+
+O Ministério Público Federal apresentou alegações finais (ID 2127598010), oportunidade em que requereu a emendatio libelli para o art. 250, §1º, II, “h”, do Código Penal. Subsidiariamente, pleiteou a condenação nos termos da denúncia. Requereu, ainda, a fixação de indenização por dano ambiental no valor de R$ 10.500,00, devidamente corrigido.
+
+A defesa apresentou alegações finais ao ID 2128249395, requerendo a absolvição do acusado com base nos incisos V e VII do art. 386 do CPP, sustentando que o incêndio teve origem acidental, sem qualquer dolo ou prejuízo concreto a terceiros. Alternativamente, pleiteou: (a) A desclassificação da conduta para o art. 54, §1º, da Lei 9.605/98, correspondente à forma culposa; (b) A rejeição da emenda para o art. 250 do CP; (c) A aplicação da pena no mínimo legal, com regime inicial aberto; (d) O reconhecimento da atenuante da confissão espontânea.
+
+É o relatório. Decido.
+
+2. FUNDAMENTAÇÃO
+
+Reconheço presentes os pressupostos processuais e as condições da ação penal, razão pela qual passo ao exame do mérito.
+
+O Ministério Público Federal, em sua exordial, imputou ao acusado a prática do delito tipificado no art. 54, §2º, II, da Lei n. 9.605/98, reproduzido a seguir:
+
+Art. 54. Causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana, ou que provoquem a mortandade de animais ou a destruição significativa da flora:
+
+§ 2º Se o crime:
+
+(...)
+
+II - causar poluição atmosférica que provoque a retirada, ainda que momentânea, dos habitantes das áreas afetadas, ou que cause danos diretos à saúde da população;
+
+(...)
+
+Pena - reclusão, de um a cinco anos.
+
+Narrou a denúncia que, em 13/10/2014, no Lote 177 do Projeto de Assentamento Jonas Pinheiro, localizado na zona rural do Município de Sorriso/MT, o denunciado teria ateado fogo em aproximadamente 15 hectares de vegetação, o que gerou densa fumaça, que se propagou para propriedades vizinhas, causando desconforto à população local.
+
+Todavia, em alegações finais, o MPF requereu a emendatio libelli para o art. 250, §1º, II, “h”, do Código Penal:
+
+Incêndio
+
+Art. 250 - Causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:
+
+Pena - reclusão, de três a seis anos, e multa.
+
+Aumento de pena
+
+§ 1º - As penas aumentam-se de um terço:
+
+(...)
+
+II - se o incêndio é:
+
+(...)
+
+h) em lavoura, pastagem, mata ou floresta.
+
+Alegou o MPF em suas alegações finais que “os fatos constantes na denúncia e comprovados durante a investigação e a instrução, por meio dos elementos informativos (documentos da Secretaria de Meio Ambiente do Município de Sorriso/MT) e da testemunha ouvida, demonstram que o réu Otávio Ferreira Franca causou um incêndio que expôs a perigo os imóveis vizinhos (patrimônio de outrem), que tiveram a pastagem incendiada)”.
+
+Em que pese a alegação ministerial, tem-se que a narrativa da denúncia aponta para as elementares do delito do art. 54, §2º, II, da Lei n. 9.605/98, notadamente no tocante à poluição atmosférica, pois se aduz na exordial que “No dia 13/10/2014, às 11 horas, no lote 177 do Projeto de Assentamento Jonas Pinheiro, no Município de Sorriso/MT, OTÁVIO FERREIRA FRANCA causou poluição atmosférica que provocou danos diretos à saúde da população, ao atear fogo em uma área de 15 hectares, que alastrou-se às propriedades vizinhas (...). Na oportunidade, agentes ambientais presenciaram o denunciado OTÁVIO FERREIRA FRANCA ateando fogo em leiras de pastagem seca e vegetação de recomposição numa área de 15 hectares. O fogo alastrou-se a propriedades vizinhas, gerando excessivo volume de fumaça e, por consequência, desconforto e mal estar à população do entorno da área afetada.”
+
+A tipificação contida no art. 250 do CP, por sua vez, exige como elemento normativo do tipo a ocorrência de incêndio com perigo concreto à vida, integridade física ou patrimônio de outrem, e não mera repercussão ambiental.
+
+A moldura fática descrita na denúncia não aponta que o foco do incêndio tenha colocado bens juridicamente protegidos – como residências ou instalações humanas – em risco efetivo de destruição ou deterioração, o que é imprescindível para a configuração do delito do art. 250 do CP.
+
+Ademais, apenas ad argumentandum tantum, eventual acolhimento do pleito ministerial implicaria na necessidade de produção de prova pericial, uma vez que, conforme preleciona Cezar Roberto Bitencourt, “O laudo técnico sobre o incêndio é indispensável para a comprovação da materialidade do crime de incêndio, porque, como determina o referido dispositivo legal, com a perícia verifica-se o motivo e o local em que iniciou o fogo, o perigo que possa ter ocorrido para a vida e para o patrimônio alheios, bem como a extensão do dano e seu valor, além de outras circunstâncias que possam interessar ao esclarecimento dos fatos”. Já em relação ao
+
+crime do art. 54, §2º, II, da Lei n. 9.605/98, não há necessidade de prova pericial, consoante a jurisprudência do STJ, como bem apontado nas alegações finais da acusação.
+
+Assim, mantém-se a capitulação penal conforme originariamente formulada na denúncia, rejeitando-se a readequação para o tipo penal do art. 250, §1º, II, “h”, do Código Penal.
+
+A materialidade está evidenciada pelo Auto de Infração nº 034/2014, relatório técnico ambiental e prova testemunhal. Comprovou-se a ocorrência do incêndio em área de 15 hectares, com propagação de fumaça e efeitos adversos à saúde da população local.
+
+Assim, consta no Auto de Infração de Num. 131633883 - Pág. 10:
+
+Confira-se ainda o Relatório Técnico de Num. 131633886 - Pág. 12:
+
+O referido relatório técnico também aponta que a fumaça densa proveniente do incêndio propagou-se para áreas vizinhas, gerando desconforto e potencial risco à saúde da população local.
+
+A documentação administrativa foi corroborada pela oitiva da testemunha Reinaldo Ferreira Nunes, servidor responsável pela fiscalização, que confirmou em juízo a existência do incêndio, sua origem e os danos decorrentes da propagação da fumaça.
+
+A prova técnica e testemunhal, portanto, comprova a ocorrência de poluição atmosférica relevante, decorrente da queima de vegetação em larga escala, com repercussão sobre a saúde humana, preenchendo os elementos objetivos do tipo penal descrito no art. 54, §2º, II, da Lei 9.605/98.
+
+A materialidade do delito está, assim, plenamente evidenciada nos autos.
+
+A autoria do fato delituoso também restou suficientemente demonstrada ao longo da instrução.
+
+O acusado Otávio Ferreira Franca, em seu interrogatório judicial, admitiu que o fogo teve início em sua propriedade e que fora aceso para cozinhar alimento em um tacho. Reconheceu ainda que, ao perceber a propagação das chamas, tentou contê-las com o uso de trator.
+
+Tal declaração, ainda que com o intuito de afastar a responsabilidade penal, acaba por confirmar sua vinculação direta com o início do incêndio, demonstrando que foi ele quem deu causa à ignição do material combustível presente na área.
+
+A versão apresentada pelo réu, de que o incêndio teria sido acidental, não encontra respaldo nas demais provas dos autos.
+
+A testemunha Reinaldo Ferreira Nunes, responsável pela fiscalização ambiental, afirmou em juízo que o fogo atingiu vasta extensão de vegetação e se alastrou de forma intensa, gerando considerável volume de fumaça, com repercussões para propriedades vizinhas. Nesse sentido, aos 07:53 do arquivo da audiência (ID
+
+2126549004) a testemunha diz que “nós dimensionamos a área fingida em 15 ha e uma área desse tamanho gera, muita fumaça, muita fumaça mesmo” e aos 09:02 afirma que quando o chegou no local o autor estava colocando fogo.
+
+A extensão da área atingida e as circunstâncias narradas afastam a hipótese de um mero acidente doméstico de pequena monta.
+
+O conjunto probatório aponta que o réu, no mínimo, agiu com dolo eventual, assumindo o risco de produzir poluição atmosférica nociva à saúde humana ao atear fogo em leiras para realizar a limpeza da área.
+
+Portanto, está suficientemente comprovada a autoria delitiva por parte de Otávio Ferreira Franca, bem como o dolo na sua conduta, nos termos exigidos pelo art. 54, §2º, II, da Lei 9.605/98, rejeitando-se, no ponto, o pleito defensivo de desclassificação para a modalidade culposa.
+
+3. DISPOSITIVO
+
+Ante o exposto, julgo procedente a pretensão punitiva articulada na denúncia para CONDENAR o acusado OTÁVIO FERREIRA FRANCA nas penas do delito tipificado no artigo 54, §2º, II, da Lei 9.605/98.
+
+Passo à dosimetria.
+
+A pena-base será fixada atendendo-se ao critério do art. 59 do Código Penal. Em seguida serão consideradas as circunstâncias atenuantes e agravantes e, por último, as causas de diminuição e de aumento (art. 68 do Código Penal).
+
+A culpabilidade é a normal à espécie, nada tendo a se valorar. O réu não possui antecedentes criminais. Nada há de relevante no que concerne à sua conduta social e à sua personalidade, razão pela qual também deixo de valorá-las em seu desfavor. Os motivos e as circunstâncias revelam o desvalor que já são próprios em delitos de tal natureza, nada se tendo a acrescentar negativamente. Descabe cogitar, na espécie, o comportamento da vítima para a prática delitiva.
+
+Tendo em vista o acima exposto quanto às circunstâncias judiciais, fixo a pena base em 1 ano de reclusão. Destaque-se que o preceito secundário da forma qualificada do §2º do art. 54 da Lei 9.605/98 não prevê a pena de multa, mas apenas a de reclusão, de um a cinco anos.
+
+Na segunda fase, não há agravantes. Dado que a pena-base já foi fixada no mínimo legal, deixo de aplicar as atenuantes eventualmente existentes, haja vista o óbice contido na Súmula 231 do STJ.
+
+Ausentes quaisquer causas de diminuição ou aumento de pena, torno definitiva a pena anteriormente dosada.
+
+Inaplicável a detração, considerando que não houve prisão cautelar.
+
+O regime inicial de cumprimento de pena é o aberto, nos termos do artigo 33, §2º, c, do CP.
+
+Considerando que a pena restou fixada abaixo de quatro anos, não sendo o réu reincidente em crime doloso nos cinco anos anteriores ao fato apurado nestes autos, e não havendo circunstâncias judiciais desfavoráveis, nos termos do art. 44 do CP, substituo a pena privativa de liberdade por uma pena restritiva de direitos, consistente na prestação pecuniária, que fixo no valor de 2 salários mínimos, vigentes a época dos fatos, devidamente atualizados.
+
+O réu respondeu ao processo em liberdade. Além disso, não há indícios de que, solto, voltaria a delinquir. Por fim, não há sentido em se pretender a prisão do réu quando a própria sentença fixa como regime inicial para cumprimento de pena o aberto.
+
+Nos termos do art. 387, IV, do Código de Processo Penal, deve o juiz fixar, por ocasião da sentença, o valor
+
+mínimo para reparação dos danos causados pela infração, considerando os prejuízos sofridos pelo ofendido.
+
+No caso, o MPF requereu “seja utilizado como referência o montante de R$ 10.500,00, aplicado a título de multa pela Secretaria Municipal de Meio Ambiente de Sorriso/MT em face do denunciado”.
+
+Contudo, entendo que o valor da multa, que tem caráter de punição administrativa, não se mostra pertinente para mensuração do valor mínimo adequado para reparação dos danos causados pela infração.
+
+No caso, deveria a acusação ter produzido prova específica a esse respeito, o que não foi observado.
+
+Assim, à míngua de critério objetivo para fixação do valor mínimo para reparação dos danos, deixo de fazê-lo.
+
+Após o trânsito em julgado da presente sentença, determino:
+
+a) a inclusão do nome do réu no rol dos culpados (art. 393, II, do Código de Processo Penal);
+
+b) a expedição de boletim de decisão judicial, bem como a expedição de ofício ao Tribunal Regional Eleitoral do Estado do Mato Grosso (TRE/MT), para os fins do art. 15, III, da Constituição Federal da República;
+
+c) baixa na distribuição, remetendo-se os autos ao Setor competente para autuar o feito como Execução Penal.
+
+Eventuais custas processuais devidas pelo réu, a serem calculadas em conformidade com o Manual de Orientação de Procedimentos para os Cálculos na Justiça Federal (Resolução n.º 242/01 do Conselho da Justiça Federal).
+
+Publique-se. Registre-se. Intime-se. Cumpra-se.
+
+Brasília, data da assinatura digital.
+
+assinado digitalmente
+
+RENATO MOURA DUETI SILVA
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: RENATO MOURA DUETI SILVA - 01/04/2025

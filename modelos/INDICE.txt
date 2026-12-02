@@ -5,3 +5,7 @@ Julgado citado dentro de um modelo é pista: só cite depois de conferir na base
 
 1. Ação civil pública · desmatamento em terra pública federal (Apuí/AM) · procedência
 https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/modelos/ACP_desmatamento_terra_publica_Apui_AM.txt
+
+SENTENÇAS DO PROJETO JUSTIÇA VERDE
+627 sentenças, decisões e despachos em texto integral, como publicados no PJe, com índice por classe, tema, resultado e local:
+https://sinergia-trf1.github.io/painel-Sinergia-justicaverde/modelos/INDICE_SENTENCAS.txt

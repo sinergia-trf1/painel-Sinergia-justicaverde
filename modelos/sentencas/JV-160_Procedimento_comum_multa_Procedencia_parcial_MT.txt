@@ -1,0 +1,211 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-160
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1000938-33.2021.4.01.3603
+Juízo: 2ª Vara Federal Cível da SJMT (Sinop/MT)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Prescrição; Embargo da área; Tutela de urgência na sentença
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Mato Grosso
+
+2ª Vara Federal Cível da SJMT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000938-33.2021.4.01.3603
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: ARLINDO RAMOS DE SOUZA
+
+REPRESENTANTES POLO ATIVO: KAMILLA PAVAN BALEN - RS66874
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+SENTENÇA
+
+I – Relatório
+
+Trata-se de ação anulatória de ato administrativo com pedido de tutela de urgência ajuizada por Arlindo Ramos de Souza em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, objetivando a declaração de nulidade do Auto de Infração nº 9088527-E e do Termo de Embargo nº 622346-E, lavrados em 03/03/2015. A parte autora fundamenta o pedido na ocorrência de prescrição da pretensão punitiva, bem como prescrição intercorrente no processo administrativo que se originou dos referidos atos, tramitado sob o nº 02054.000051/2015- 26.
+
+Alega o autor que, embora tenha apresentado defesa administrativa em 23/03/2015, o processo ficou paralisado por mais de três anos, sem qualquer ato instrutório relevante, e que os atos subsequentes, como manifestação instrutória e despachos administrativos, não configurariam interrupção válida da prescrição.
+
+Argumenta, ainda, que exerce atividade rural em regime de subsistência em área de assentamento da reforma agrária, sendo pequeno produtor com área inferior a um módulo fiscal. Defende que o embargo lavrado possui efeito sancionatório e que a sanção administrativa está sujeita à prescrição quinquenal, nos termos da Lei nº 9.873/1999 e do Decreto nº 6.514/2008. Ao final, requereu a suspensão imediata dos efeitos do auto de infração e do termo de embargo, além da concessão do benefício da justiça gratuita.
+
+A tutela de urgência foi deferida em decisão proferida em 19/05/2021, que reconheceu, em cognição sumária, a ocorrência da prescrição da pretensão punitiva.
+
+O IBAMA apresentou contestação, na qual impugnou a justiça gratuita, apontou preliminar de incompetência territorial e alegou ausência de interesse de agir. No mérito, defendeu a inexistência de prescrição, afirmando que atos administrativos constantes do PAD, como a manifestação instrutória e a notificação para alegações finais, seriam suficientes para interromper o curso do prazo prescricional. Alegou ainda que o embargo ambiental tem natureza cautelar e não prescreve, sustentando que sua revogação somente se daria mediante comprovação de recuperação ambiental ou regularização fundiária. Por fim, afirmou que não há provas de que o autor exerça atividade de subsistência, sendo incabível o afastamento do embargo com base nessa alegação.
+
+Comprovação de interposição de agravo de instrumento no id 570818920.
+
+Em seguida, o autor apresentou impugnação à contestação, reafirmando a inércia administrativa por mais de cinco anos e a ausência de atos eficazes para a interrupção do prazo prescricional. Reiterou que os atos administrativos realizados foram meramente procedimentais e sem conteúdo decisório. Sustentou que o embargo tem efeitos punitivos e, portanto, está sujeito à prescrição. Reforçou os argumentos quanto à condição de pequeno agricultor familiar, vinculado a projeto de assentamento com reserva legal coletiva, e defendeu a ilegalidade do embargo ambiental sobre a área explorada para subsistência.
+
+Após o declínio de competência para a 2ª Vara Federal Cível da SJ de Mato Grosso, as partes foram intimadas para especificação de provas e não se manifestaram. O juízo, em decisão proferida em 03/09/2024, rejeitou a impugnação à gratuidade de justiça, reconhecendo a presunção legal de veracidade da declaração de hipossuficiência e declarou saneado o feito.
+
+É o relatório.
+
+II - Fundamentação
+
+As preliminares suscitadas pelo IBAMA em sede contestação já foram devidamente analisadas por meio das decisões prolatadas no id 1754911574 e id 2134424319, razão pela qual passo à apreciação do mérito dos pedidos.
+
+Como relatado, o demandante sustenta a consolidação da prescrição pretensão punitiva e da prescrição intercorrente no curso do processo administrativo nº 02054.000051/2015-26, instaurado perante o IBAMA para apuração da conduta de " destruir 21,4 hectares de floresta nativa, objeto de especial preservação, sem autorização
+
+ou licença da autoridade ambiental competente, consumado mediante uso de fogo.", conforme Auto de Infração n. 9088527.
+
+A questão relativa à configuração da prescrição foi devidamente analisada pelo magistrado que apreciou o pedido de tutela de urgência. Assim, considerando a inexistência de inovação substancial no contexto fático e jurídico relacionado à presente demanda desde a prolação da referida decisão, transcreve-se excerto da fundamentação encampada naquela oportunidade, o qual servirá como fundamento deste provimento judicial no tocante à matéria relativa ao decurso do prazo prescricional. Confira-se:
+
+Analiso o pedido de tutela provisória quanto à suspensão da exigibilidade da multa pela ocorrência de prescrição da pretensão punitiva.
+
+A Lei n.º 9.873/99, que estabelece prazo de prescrição para o exercício de ação punitiva pela Administração Pública Federal, direta e indireta, preceitua o seguinte:
+
+Art. 1o Prescreve em cinco anos a ação punitiva da Administração Pública Federal, direta e indireta, no exercício do poder de polícia, objetivando apurar infração à legislação em vigor, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.
+
+§ 1o Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso.
+
+§ 2o Quando o fato objeto da ação punitiva da Administração também constituir crime, a prescrição reger-se-á pelo prazo previsto na lei penal.
+
+Redação similar contém o artigo 21 do Decreto Federal n.º 6.514/08, o qual estabelece que “prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado”. O § 3º do referido artigo dispõe, igualmente, que nos casos em que a infração também configurar crime, o prazo prescricional será o previsto na lei penal. Senão, veja-se:
+
+Art. 21. Prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra o meio ambiente, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado.
+
+§ 1o Considera-se iniciada a ação de apuração de infração ambiental pela administração com a lavratura do auto de infração.
+
+§ 2o Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação. (Redação dada pelo Decreto nº 6.686, de 2008).
+
+§ 3o Quando o fato objeto da infração também constituir crime, a prescrição de que trata o caput reger-se-á pelo prazo previsto na lei penal.
+
+§ 4o A prescrição da pretensão punitiva da administração não elide a obrigação de reparar o dano ambiental. (sem grifos no original)
+
+(...)
+
+Quanto às causas interruptivas da prescrição, o artigo 2º da Lei n.º 9873/99 preceitua que a prescrição da ação punitiva da Administração Pública interrompe-se: “I – pela notificação ou citação do indiciado ou acusado, inclusive por meio de edital; II - por qualquer ato inequívoco, que importe apuração do fato; III - pela decisão condenatória recorrível. IV – por qualquer ato inequívoco que importe em manifestação expressa de tentativa de solução conciliatória no âmbito interno da administração pública federal”.
+
+No mesmo sentido o artigo 22 do Decreto Federal n.º 6.514/08, quando estabeleceu que o prazo prescricional em destaque é interrompido: “I - pelo recebimento do auto de infração ou pela cientificação do infrator por qualquer outro meio, inclusive por edital; II - por qualquer ato inequívoco da administração que importe apuração do fato; e III - pela decisão condenatória recorrível.”
+
+Especial atenção merece o inciso que diz que a prescrição da ação punitiva da Administração Pública será interrompida por qualquer ato inequívoco da administração que importe apuração do fato. Veja-se que não é qualquer ato praticado no curso do processo que terá o condão de provocar a dita interrupção. É diferente, portanto, da interrupção da prescrição intercorrente no processo administrativo de apuração da infração, pois esta se dá até quando proferido simples despacho nos autos, desde que efetivamente impulsione o procedimento para o seu julgamento final.
+
+Para configurar-se a interrupção da prescrição da ação punitiva estabelecida no caput do artigo 1º da Lei n.º 9.873/99 e no artigo 21 do Decreto Federal n.º 6.514/08, é preciso que o ato levado a efeito nos autos do processo administrativo tenha conteúdo relacionado à apuração do fato, ou seja, o ato processual deve implicar instrução do processo para cessar o prazo prescricional, segundo o artigo 22, inciso II do Decreto Federal n.º 6.514/08.
+
+Quanto ao parecer jurídico, a Coordenação-Geral de Cobrança e Recuperação de Créditos da Procuradoria Geral Federal-CGCOB adota o entendimento de que não é qualquer parecer jurídico que tem o condão de interromper o prazo prescricional. Com efeito, pela leitura do artigo 121 do Decreto 6.514/2008 – “o órgão da Procuradoria-Geral Federal, quando houver controvérsia jurídica, emitirá parecer fundamentado para a motivação da decisão da autoridade julgadora” –, o parecer jurídico é destinado a solucionar questões jurídicas aventadas no curso do processo, o que, via de regra, não importa necessariamente a apuração fática exigida para a interrupção do prazo prescricional com base no inciso II do artigo 2º da Lei n.º 9873/99 (“por qualquer ato inequívoco, que importe apuração do fato”).
+
+Vale citar, no ponto, um excerto da Orientação Jurídica Normativa n.º 06/2009/PFE/IBAMA (revista, alterada e ampliada em janeiro de 2014), que dá conta do entendimento acima, adotado pela CGCOB, da qual a Procuradoria Especializada do IBAMA é vinculada:
+
+Dentre os atos (em espécie) que se enquadram na hipótese do artigo 2º, inciso II, da Lei n.º 9.873 de 1999, a Procuradoria Federal Especializada junto ao Ibama – PFE/Ibama sempre incluiu o parecer jurídico. Mesmo com a nova sistemática inaugurada pela Instrução Normativa IBAMA n.º 10 de 2012, o entendimento se manteve o mesmo. Isso, porque, na IN IBAMA n.º 10 de 2012, a Procuradoria Federal só será chamada a emitir manifestação quando exista dúvida jurídica, cujo esclarecimento seja indispensável para decisão da Autoridade Julgadora, quer em primeiro grau, quer em instância recursal (artigos 8º, § 2º, 79, 100, § 2º, da IN IBAMA n.º 10 de 2012). Embora o parecer jurídico, nesse novo cenário, não tenha o condão de analisar e valorar provas, ele conterá esclarecimento acerca de aspectos jurídicos envolvendo a autuação, sem o qual a Autoridade Julgadora não terá condições de decidir.
+
+Ocorre, contudo, que esse não é o entendimento da CGCOB, fato que torna obrigatória uma relativização do entendimento até então defendido no âmbito da Procuradoria Especializada. Explica-se: a CGCOB não nega a possibilidade de o parecer jurídico interromper o prazo prescricional, mas considera que, depois do advento da IN IBAMA n.º 10 de 2012, a regra geral será a não interrupção do interstício temporal pela elaboração da manifestação jurídica. Em função da importância do tema, transcreve-se, ipsis litteris, o posicionamento jurídico da multirreferida Coordenação-Geral da PGF:
+
+Nesse contexto (da IN IBAMA n.º 10 de 2012 e do artigo 121 do Decreto n.º 6.514 de 2008), os pareceres jurídicos da PFE/IBAMA não denotam qualquer medida apuratória de fato, eis que se prestam para solucionar dúvidas jurídicas, questões de direito controvertidas, sendo certo que da simples circunstâncias de a autoridade competente não ter condições de julgar sem a emissão do parecer jurídico não decorre, ipso facto, a existência de aspectos de apuração do fato aptos a ensejar a interrupção da prescrição da pretensão punitiva, conquanto seja causa suficiente para a interrupção da prescrição intercorrente.
+
+Impende elucidar que, pelo próprio propósito de revisão da Orientação Jurídica Normativa PFE/Ibama n.º 06/2009, resta inviabilizada a formulação de orientação por esta Coordenação-Geral que abarque todas as situações fáticas existentes no âmbito da autarquia ambiental. Com isso objetiva-se deixar claro que, a rigor, somente o contexto fático poderá demonstrar a existência de medidas apuratórias de fato, o que teria a aptidão para interromper a prescrição da pretensão punitiva.
+
+Assim, em razão do próprio regramento trazido pela IN IBAMA n.º 10/2012, o parecer jurídico – por não se tratar propriamente de ato que importe apuração do fato – não tem, regra geral, aptidão para interromper a prescrição da pretensão punitiva. Contudo, não se exclui a possibilidade de existir situações nas quais o parecer jurídico realmente importe apuração do fato – o que deve ser verificado a partir do caso concreto –, com o que se admitiria, em tese, a interrupção da prescrição
+
+com fulcro no próprio art. 2º, inc. II, da Lei n.º 9.873/99, e art. 22, inc. II, do Decreto n.º 6.514/08. Acentue-se que a presente análise se dá à luz da IN IBAMA n.º 10/2012, o que parece ser o propósito da própria consulente.
+
+Por fim, cabe pontuar que, embora o exercício de atividade ilegal possa se enquadrar no conceito de infração permanente, a lavratura do auto de infração e do termo de embargo pode ser entendida como um marco interruptivo do fato delimitado na autuação, inaugurando o transcurso do prazo prescricional para que a administração exerça sua pretensão sancionadora. Eventual verificação, em futura fiscalização, do exercício de atividade sem licença no mesmo local configura uma nova infração sujeita à imposição de nova multa, também sujeita a novo prazo de prescrição, não representando a continuidade da infração anterior para o fim de análise prescricional.
+
+No caso vertente, a conduta da parte autora amolda-se ao crime previsto no artigo 50 da Lei n.º 9.605/98, cuja pena privativa de liberdade máxima é de um ano. O prazo prescricional na lei penal é de quatro anos (artigo 109, inciso V, do Código Penal), de modo que se aplica o prazo da lei administrativa: cinco anos.
+
+O auto de infração foi lavrado em 03/03/2015 e o autuado foi notificado no mesmo ato.
+
+Até a obtenção de cópia do processo em 28/01/2021, não havia sido proferida decisão de 1º grau.
+
+Saliente-se que o parecer instrutório proferido em 19/06/2017 não importou em efetiva apuração do fato, tratando de relatar os principais pontos da autuação e da tramitação do processo (foi apresentada defesa, não houve pagamento da multa etc.) e, ao final, remeter o processo para alegações finais.
+
+Os demais atos administrativos praticados entre os marcos interruptivos acima não foram capazes de influenciar no curso do prazo prescricional, tendo em vista que não se enquadram nas hipóteses previstas no artigo 2º da Lei n.º 9873/99 e no artigo 22 do Decreto Federal n.º 6.514/08.
+
+Como se vê, entre a data da notificação do autuado em 03/03/2015 até a última cópia atualizado do processo, obtida em 28/01/2021, transcorreram mais de quatro anos, pelo que está configurada a prescrição da pretensão punitiva.
+
+Impositivo, desta feita, o reconhecimento da prescrição da pretensão punitiva no processo administrativo em apreço, nos moldes do previsto nos arts. 1º da Lei n. 9.873/99 e do art. 21 do Decreto n. 6.514/2008, tornando inexigível a multa dele decorrente.
+
+Por outro lado, o autor pretende a anulação não apenas da multa imposta, mas também do termo de embargo, argumentando que o reconhecimento da prescrição deveria acarretar a nulidade de todas as sanções impostas pelo IBAMA.
+
+No entanto, é importante distinguir a natureza das penalidades aplicadas. Enquanto a multa é uma sanção pecuniária de natureza punitiva, o embargo é uma
+
+medida de caráter preventivo, destinada a impedir a continuidade do dano ambiental até que a área degradada seja devidamente regularizada. Trata-se portanto de institutos diferentes e independentes, razão pela qual a nulidade de um não acarreta de imediato a nulidade do outro, já que ostentam finalidades e fundamentos diferenciados.
+
+Nesse passo, o embargo, conforme disposto no Decreto 6.514/2008, art. 15, é uma medida acautelatória que visa interromper ou impedir atividades que causem ou possam causar degradação ambiental. Nesse condição, não está sujeito à prescrição, pois tem como objetivo a proteção do meio ambiente, um bem de uso comum do povo, cuja defesa é um direito difuso de caráter constitucional, previsto no art. 225 da Constituição Federal. A jurisprudência pátria, especialmente no âmbito dos tribunais superiores, reconhece a imprescritibilidade das obrigações de fazer relacionadas à reparação do dano ambiental, conforme sedimentado pelo Superior Tribunal de Justiça (STJ, REsp 1.318.051).
+
+No âmbito do TRF1, foi aprovado o Enunciado n. 30, da I Jornada de Justiça Climática e Transformação Ecológica, com a seguinte redação: "O termo de embargo ambiental é imprescritível, em razão de sua natureza precaucional e reparatória, vinculada à cessação da atividade lesiva e à mitigação dos impactos ao meio ambiente."
+
+Nos mesmos termos a jurisprudência do TRF1:
+
+DIREITO ADMINISTRATIVO. APELAÇÃO CÍVEL. PROCESSO ADMINISTRATIVO AMBIENTAL. AUTO DE INFRAÇÃO. TERMO DE EMBARGO. PRESCRIÇÃO INTERCORRENTE DA MULTA. IMPRESCRITIBILIDADE DO TERMO DE EMBARGO. RECURSO PARCIALMENTE PROVIDO. 1. O simples despacho de remessa do processo para instrução, sem conteúdo decisório ou instrutório, não tem o condão de interromper o prazo prescricional. 2. No caso concreto, houve a consumação da prescrição intercorrente em relação à multa, visto que o processo administrativo ficou paralisado por mais de três anos sem movimentação apta a interromper o prazo prescricional. 3. O termo de embargo ambiental é imprescritível, diante da sua natureza precaucional e reparatória, vinculada à cessação da atividade lesiva ao meio ambiente e à regularização ambiental. 4. Recurso e remessa necessária parcialmente providos para reconhecer a imprescritibilidade do termo de embargo ambiental. Sucumbência recíproca com divisão dos honorários advocatícios
+
+(AC 0004916-79.2014.4.01.3603, DESEMBARGADOR FEDERAL FLAVIO JAIME DE MORAES JARDIM, TRF1 - SEXTA TURMA, PJe 26/09/2024) (g.n.)
+
+DIREITO ADMINISTRATIVO. MEIO AMBIENTE. INFRAÇÃO ADMINISTRATIVA. PRESCRIÇÃO DA PRETENSÃO PUNITIVA. IMPRESCRITIBILIDADE DO TERMO DE EMBARGO. APELAÇÃO PARCIALMENTE PROVIDA. 1. O caso envolve recurso interposto pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA contra sentença que anulou auto de infração e termo de embargo, reconhecendo a prescrição da pretensão punitiva administrativa. 2. As questões em discussão são duas: se está prescrita a pretensão punitiva contra o autuado e se o termo de embargo pode ser levantado pela simples inércia administrativa na conclusão do processo. 3. Prescrição da pretensão punitiva reconhecida com base na Lei nº 9.873/99 e no Decreto Federal nº 6.514/08, por ausência de atos administrativos capazes de interromper o prazo prescricional. A contagem do prazo de três anos da prescrição, por força da aplicação da lei penal (art. 109 do Código Penal), foi excedida sem a devida notificação ao autuado, que ocorreu mais de oito anos depois da lavratura do auto de infração. 4. Quanto ao termo de embargo, a
+
+jurisprudência do TRF da 1ª Região tem entendido que a mera inércia ou demora injustificada na conclusão do processo administrativo não autoriza o seu levantamento, uma vez que este é medida de cautela destinada a fazer cessar a atividade danosa ao meio ambiente, cuja obrigação de recomposição é imprescritível. 5. A sentença de primeiro grau foi reformada parcialmente para manter o termo de embargo até que seja regularizada a situação ambiental junto ao órgão competente. Tese de julgamento: "1. O reconhecimento da prescrição punitiva administrativa não se aplica ao termo de embargo ambiental, que possui natureza cautelar e visa a garantir a cessação de atividades ambientalmente lesivas.
+
+(AC 1000400-57.2018.4.01.3603, DESEMBARGADOR FEDERAL FLAVIO JAIME DE MORAES JARDIM, TRF1 - SEXTA TURMA, PJe 02/09/2024) (g.n.)
+
+AMBIENTAL. ADMINISTRATIVO. PROCESSUAL CIVIL. APELAÇÃO CÍVEL. REMESSA
+
+NECESSÁRIA. AÇÃO ORDINÁRIA. DIREITO SUBJETIVO AO EFEITO SUSPENSIVO DE
+
+RECURSO ADMINISTRATIVO AMBIENTAL. AUSÊNCIA DE PREVISÃO LEGAL. JUSTO
+
+RECEIO DE PREJUÍZO DE DIFÍCIL OU INCERTA REPARAÇÃO. NÃO DEMONSTRADO.
+
+OFENSA AO DEVIDO PROCESSO LEGAL, À AMPLA DEFESA E AO CONTRADITÓRIO. NÃO OCORRÊNCIA. PUBLICIDADE DO TERMO DE EMBARGO. LEGALIDADE. APLICAÇÃO A
+
+FATOS ANTERIORES À PREVISÃO NORMATIVA. NÃO OCORRÊNCIA. BIS IN IDEM.
+
+INAPLICABILIDADE AO EMBARGO. FIXAÇÃO DE PRAZO PARA CONCLUSÃO DO
+
+PROCESSO ADMINISTRATIVO. POSSIBILIDADE. RECURSO E REMESSA NECESSÁRIA
+
+DESPROVIDOS. 1. Trata-se de recurso de apelação contra sentença proferida nos autos de ação ordinária com pedido de atribuição de efeito suspensivo a recurso administrativo ambiental, com acolhimento parcial do pedido apenas para determinar a conclusão do processo administrativo em 10 dias. 2. Em regra, não há efeito suspensivo para os recursos administrativos. Inteligência do art. 61 da Lei n. 9.784/99. Excepcionalmente, há faculdade da autoridade para conceder efeito suspensivo em caso de receio de prejuízo de difícil ou incerta reparação. Art. 61, parágrafo único da Lei n. 9.784/99 e art. 128, § 1º do Decreto n. 6.514/2008. O efeito suspensivo automático na esfera ambiental se limita à multa (art. 128, § 2º do Decreto n. 6.514/2008). 3. No caso concreto, o recorrente não demonstra a presença de justo receio de dano de difícil ou incerta reparação. Também não se demonstrou a ocorrência de violações ao devido processo legal, ao contraditório e à ampla defesa, notadamente pela previsão legal das medidas impostas, pela ciência ao apelante dos termos da autuação e por sua atividade defensiva no processo administrativo. 4. A publicidade do termo de embargo tem previsão no art. 4º, III da Lei n. 10.650/2003, como expressão do direito à informação na seara ambiental. A norma é anterior aos fatos, não podendo se falar em retroatividade. 5. Eventual ocorrência de bis in idem na aplicação de outra penalidade em razão da degradação ambiental não importa em impossibilidade de imposição do embargo de atividade. O embargo tem natureza dúplice, sendo, além de penalidade, medida administrativa para resguardar a recuperação do meio ambiente, perfeitamente cabível enquanto não atingida tal finalidade. 6. É possível a fixação de prazo para a Administração concluir a análise de processo administrativo, com fundamento no direito fundamental à razoável duração do processo (CF, art. 5º, LXXVIII) e por analogia do art. 49 da Lei n. 9.784/99. 7. Recurso e remessa necessária desprovidos. Manutenção da sucumbência. (AC 0016264- 16.2008.4.01.3600, Rel. Juiz Federal Shamyl Cipriano, data da publicação: 10/10/2024) (g.n.)
+
+Assim, a medida de embargo deve ser mantida até que a recuperação ambiental da área autuada seja devidamente comprovada. A manutenção do embargo é uma extensão do dever de reparar o meio ambiente degradado, independentemente da discussão sobre a prescrição das sanções pecuniárias. Logo, o termo de embargo é
+
+válido e eficaz, devendo ser mantido até o cumprimento das obrigações de regularização ambiental.
+
+Ademais, quanto às alegações de que o autor seria pequeno produtor rural voltado à agricultura de subsistência, assim tangenciou o magistrado que apreciou o pedido de tutela de urgência: "Consigne-se, desde logo, que essa questão é controvertida e, portanto, sujeita à produção de prova na fase respectiva, pois a certidão do INCRA para o lote em questão está em nome de outra pessoa. É verdade que a parte trouxe o CAR do imóvel em seu nome e documento de “desistência do lote em seu favor”, mas não há nenhuma chancela do INCRA sobre o documento."
+
+Por outro lado, nada foi querido na fase probatória para esclarecimento da controvérsia, razão pela qual não merece acolhida o pedido de anulação e levantamento dos embargos incidentes sobre a área da infração.
+
+III - Dispositivo
+
+Diante do exposto:
+
+1. REVOGO EM PARTE A TUTELA PROVISÓRIA id 544320383, tornando-a sem efeito somente na parte em que determinou a suspensão do Termo de Embargo n. 622346-E, e CONFIRMANDO-A na parte em que suspendeu os efeitos do AI n. 9088527- E;
+
+2. JULGO PARCIALMENTE PROCEDENTES OS PEDIDOS FORMULADOS
+
+para reconhecer a prescrição da pretensão punitiva nos autos do processo administrativo nº 02054.000051/2015-26, a qual se limita o AI n. 9088527-E e seus efeitos legais;
+
+3. Havendo sucumbência recíproca, cada parte arcará com honorários em favor do advogado da parte contrária, fixados no montante de 10% (dez por cento) do proveito econômico da demanda (o valor da multa prescrita de R$165.000,00), na forma do art. 85, §3º, I, do CPC;
+
+4. A cobrança dos honorários devidos pelo autor restará suspensa enquanto perdurar seu estado de hipossuficiência, até a data da prescrição legal;
+
+5. Honorários devidos pelo IBAMA sujeitos à atualização monetária na forma do Manual de Cálculos da Justiça federal;
+
+6. Cada parte arcará com 50% do valor das custas, ressaltando-se que o IBAMA se encontra isento por disposição legal (art. 4º, I, da Lei n. 9.289/96) e o autor litiga sob o palio da gratuidade judicial;
+
+Sentença não sujeita ao reexame necessário (Art. 496, §3º, I, do CPC);
+
+Registre-se. Publique-se.
+
+Oficie-se ao Desembargador Federal JOSÉ AMILCAR MACHADO, relator do AG 1019393-88.2021.4.01.0000, 7ª Turma, noticiando-lhe a prolação da presente sentença, com cópia da mesma.
+
+Cuiabá/MT, na data de assinatura do documento.
+
+assinatura eletrônica
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal em Auxílio
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

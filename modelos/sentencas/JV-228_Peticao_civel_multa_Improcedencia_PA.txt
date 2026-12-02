@@ -1,0 +1,116 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-228
+Petição cível · Auto de infração, multa e embargo · Improcedência
+Processo: 1002189-73.2023.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 01/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Embargo da área; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER)
+Municípios citados: Altamira
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1002189-73.2023.4.01.3908
+
+CLASSE: PETIÇÃO CÍVEL (241)
+
+POLO ATIVO: CLESIO ANTONIO SOUSA CARVALHO FILHO
+
+REPRESENTANTES POLO ATIVO: BRUNA REGINA DE BARROS FOGACA RAMIRES DOS SANTOS - MT24772/O POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+S E N T E N Ç A
+
+Trata-se de ação declaratória de nulidade de auto de infração e termo de embargo, com pedido de tutela de urgência, ajuizada por Clésio Antônio Sousa Carvalho Filho em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), objetivando a anulação dos autos de infração nº 9054181-E e nº 9092447-E, bem como do termo de embargo nº 10103-E, lavrados no curso dos processos administrativos nº 02018.002097/2016-05 e nº 02018.002096/2016- 52, respectivamente (ID 1816627650).
+
+Relata o autor que exerce a posse, junto a seu pai, da Fazenda Pixaxá, com área total de 6.200,9240 hectares, situada no município de Altamira/PA, conforme registro no CAR. Alega que a propriedade mantém 94,5% da vegetação nativa preservada, sendo a área consolidada de 373,71 hectares. Segundo ele, o réu impôs penalidade no valor de R$ 15.430.000,00 por suposto dano ambiental decorrente de exploração madeireira intensiva de 3.085,89 ha de floresta nativa, sem autorização ou licença da autoridade ambiental competente. Narra, ainda, que o IBAMA aplicou multa de R$ 120.000,00, com base no descumprimento de embargo constante no TEI nº 637603-E, lavrado anteriormente sobre a área de 2.120,06 hectares, com base no art. 3º c/c art. 50 do mesmo Decreto. A referida autuação deu origem ao Termo de Embargo nº 10103-E.
+
+O autor sustenta, na inicial, três teses principais: a) inexistência da infração administrativa: alega que não houve a conduta imputada, que a área embargada não coincide com a sua área de posse, e que o suposto dano ambiental decorre de fenômeno
+
+natural (vendaval), e não de ação humana; b) erro de tipificação da conduta: afirma que o art. 50 do Decreto nº 6.514/2008 refere-se exclusivamente a áreas de especial preservação, e que a área da Fazenda Pixaxá não é Unidade de Conservação, tampouco possui regime jurídico de proteção especial; c) prescrição administrativa: alega a ocorrência de prescrição intercorrente pela paralisação dos processos por mais de três anos, e de prescrição da pretensão punitiva, em razão da ausência de decisão de segunda instância por mais de cinco anos. Anexa à petição inicial laudo técnico particular, que atesta a regularidade da vegetação.
+
+O IBAMA, em contestação, sustenta a regularidade da autuação administrativa. Argumenta que a autoria está demonstrada por contrato de posse firmado em 01/07/2010, e que a materialidade foi verificada por imagens de satélite, relatórios geoespaciais e redução da cobertura vegetal de 5.981,476 ha para 3.821,672 ha, conforme relatórios anexados ao processo. Refuta o argumento de sobreposição de área e sustenta que a Floresta Amazônica, conforme art. 225, § 4º da CF, é considerada patrimônio nacional, independentemente de sua qualificação como Unidade de Conservação. Rechaça, ainda, a alegação de prescrição, alegando atos administrativos regulares e que afastam a inércia (ID 2005429152).
+
+A parte autora apresentou réplica, reafirmando suas teses iniciais. Requer a produção de prova pericial e o deferimento de tutela de urgência para suspensão dos efeitos dos autos e do embargo.
+
+É o relatório. Fundamento e decido.
+
+Inicialmente, anoto ser desnecessária a produção de prova pericial no presente caso, o que somente atrasaria o andamento processual e não contribuiria em nada para a análise dos fatos. Segundo o Protocolo para Julgamento de Ações Ambientais, aprovado pelo Conselho Nacional de Justiça, “todo e qualquer pedido de realização de perícia em complemento aos elementos que embasam a propositura da ação ambiental (cível ou criminal) deverá demonstrar concretamente a necessidade da medida”, o que não foi cumprido pelo autor no caso. Indefiro, pois, o requerimento de produção de prova pericial.
+
+Ademais, antes de passar à análise do mérito propriamente dito, necessário se faz analisar a alegação de prescrição intercorrente feita pelo autor. Segundo ele, o processo administrativo teria ficado paralisado por mais de três anos, o que atrairia a aplicação do art. 1º, §1º, da Lei 9.873/99. Sem razão, contudo. Ao contrário do que alega o requerente, o processo não ficou parado desde 15.09.2020, uma vez que houve efetiva movimentação em 24.02.2021 (ID 1816654656, pág. 21). Logo, não há que se falar em prescrição intercorrente. A pretensão punitiva tampouco fora fulminada pela prescrição, tendo em vista que, durante o processo administrativo, ela permanece suspensa.
+
+Passo à análise do mérito.
+
+São atributos dos atos administrativos, dentre os quais se incluem os autos de infração lavrados por servidores competentes para tanto, a presunção de legitimidade, ou seja, assume-se que foram editados de acordo com as normas legais aplicáveis à espécie, assim como a presunção de veracidade, o que significa que as informações
+
+neles contida são tidas como verdadeiras, salvo prova em sentido contrário.
+
+Feitos esses esclarecimentos, ressalto que a autoria da infração encontra respaldo em elementos documentais firmes, notadamente o contrato de compra e venda de direitos possessórios firmado em 01/07/2010 entre o autor e Aniba Severino Barbosa, envolvendo área rural de 6.776 hectares, localizada no km 935 da BR-163, município de Altamira/PA (ID 1816654650, págs. 9/11). Tal posse, inclusive, é admitida pelo próprio autor e registrada no Cadastro Ambiental Rural (CAR – PA-1500602-5138 – ID 1816627682).
+
+A materialidade da infração administrativa foi confirmada por meio de análise técnica empreendida pelo IBAMA, com base em imagens de satélite Landsat-8 e Sentinel- 2A, processadas via QGIS, que evidenciaram redução significativa da cobertura vegetal entre os anos de 2012 e 2016. Conforme apontado no Relatório Técnico de Fiscalização (21/07/2016 – ID 1816654650, pág. 3), “houve exploração seletiva intensa de madeira entre os anos de 2014 e 2015, com fins comerciais, de uma área de 3.085,89 hectares”.
+
+Além disso, foi verificado um “descumprimento de embargo de uma área de 2.120,06 hectares, através da atividade de exploração seletiva de madeira”. Os fatos foram comprovados, como exposto acima, por meio de imagens de satélite (vide PA, ID 1816654650), o que é admitido pelo Protocolo para Julgamento de Ações Ambientais, aprovado pelo Conselho Nacional de Justiça.
+
+Por outro lado, a alegação da parte autora de que a degradação seria decorrente de “vendaval natural” não encontra suporte técnico mínimo nos autos. O laudo particular anexado pelo autor (ID 1816679647) carece de elementos objetivos e não traz metodologia científica apta a contrapor o laudo oficial elaborado por corpo técnico do IBAMA. Destarte, foi plenamente demonstrado, nos autos, tanto o nexo de imputação subjetiva, quanto a ocorrência do fato infracional ambiental, nos termos do art. 70 da Lei nº 9.605/1998.
+
+Esclareço, ainda, que a rejeição do pedido feito no âmbito da ação Civil Pública nº. 0003288-57.2016.4.01.3903 não interfere no julgamento da presente demanda. Isso porque aquela outra ação fora julgada improcedente por falta de provas, como se verifica na cópia que acompanha a inicial (ID 1816654659). Além do mais, o art. 504 do CPC estabelece que não fazem coisa julgada os motivos e a verdade dos fatos, estabelecida como fundamento da sentença.
+
+O autor questiona, ainda, a tipificação da conduta, feita com base no art. 50 do Decreto nº 6.514/2008, que assim dispõe:
+
+“Destruir ou danificar florestas ou demais formas de vegetação natural, em área considerada de preservação permanente, de reserva legal ou de uso restrito, sem autorização do órgão competente.”
+
+A parte autora sustenta que essa norma só se aplicaria a áreas formalmente declaradas como Unidades de Conservação, por ato específico do Poder Público.
+
+Contudo, esse argumento não merece acolhida. A Floresta Amazônica é qualificada constitucionalmente como patrimônio nacional, sujeita a regime jurídico especial de proteção, nos termos do art. 225, § 4º da Constituição Federal, in verbis:
+
+“A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato- Grossense e a Zona Costeira são patrimônio nacional (...).”
+
+Nesse contexto, a jurisprudência vem reconhecendo que a proteção conferida à Amazônia Legal decorre de comando constitucional direto, e não se subordina à necessidade de declaração por ato infralegal. A vegetação primária da Amazônia possui, por sua natureza e função ecológica, especial regime de proteção. Nesse sentido, cito recente decisão do e. TRF-1, de lavra da desembargadora Ana Carolina Roman (destaques meus):
+
+CONSTITUCIONAL E ADMINISTRATIVO. MEIO AMBIENTE. APELAÇÃO CÍVEL. AÇÃO ANULATÓRIA DE AUTO DE INFRAÇÃO AMBIENTAL. INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS RENOVÁVEIS IBAMA. LEI N. 9.605/1998. DECRETO N. 6.514/08. ART 50. DECRETO 3.179/99. DESMATAMENTO DE FLORESTA NATIVA OBJETO DE ESPECIAL PROTEÇÃO. FLORESTA AMAZÔNICA. AMAZÔNIA LEGAL. INVALIDAÇÃO DO AUTO DE INFRAÇÃO SOB A TESE DE INEXISTÊNCIA DE REGIME JURÍDICO PRÓPRIO. NÃO CABIMENTO. CONSTITUIÇÃO FEDERAL. ART. 225, § 4º. PATRIMÔNIO NACIONAL. EVOLUÇÃO DA LEGISLAÇÃO INTERNA PARA INTENSIFICAÇÃO DA PROTEÇÃO À FLORESTA AMAZÔNICA. INTERPRETAÇÃO SISTEMÁTICA DA ESTRUTURA NORMATIVA AMBIENTAL VIGENTE. ORDENAMENTO JURÍDICO QUE GARANTE ESPECIAL PROTEÇÃO À
+
+FLORESTA AMAZÔNICA. 1. Na origem, o auto de infração ambiental lavrado pelo IBAMA foi mantido sob o entendimento de que a Floresta Amazônica deve ser considerada área de especial proteção ambiental, mesmo diante da ausência de legislação específica em observância ao art. 225, § 4º da Constituição Federal. 2. A evolução histórica da legislação pátria evidencia crescente preocupação do Estado brasileiro com a proteção do bioma da Amazônia, até que, por força da Constituição Federal (art. 225, § 4º), a Floresta Amazônica foi erigida a patrimônio nacional, cuja utilização deve se dar na forma da lei, "dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais". 3. A utilização da Floresta Amazônica brasileira "na forma da lei" deve ser assimilada a partir de interpretação sistemática da estrutura normativa ambiental vigente, em especial a Política Nacional do Meio Ambiente PNMA (Lei n. 6.938/1981) e a Política Nacional sobre Mudança Climática PNMC (Lei n. 12.187/2009). 4. As normas legais e infralegais editadas já no período democrático, para cumprimento do referido comando constitucional, vieram intensificar a proteção conferida à Floresta Amazônica, inclusive por meio da criação do Plano de Ação para a Prevenção e Controle do Desmatamento na Amazônia Legal PPCDAm (art. 3º, I, do Decreto n. 7.390/2010), tendo como meta a redução de oitenta por cento dos índices anuais de desmatamento na Amazônia Legal em relação à média verificada entre os anos de 1996 a 2005 (art. 6º, § 1º, I). 5. No plano internacional, o Estado brasileiro assumiu, por meio de tratados e acordos internacionais, com status de lei ordinária, compromissos perante a comunidade internacional dos quais se extraí o dever de proteção e preservação da Floresta Amazônica. 6. Reconhece-se, atualmente, uma gama de princípios e regras ambientais, especificamente colocados para a proteção da Amazônia, que devem ser compreendidos como um sistema próprio, unitário, ou, em outras palavras, um regime jurídico especial. A leitura do mandamento constitucional contido no parágrafo quarto do art. 225 da Constituição Federal reclama uma compreensão conjugada com seu caput, segundo o qual impõe-se ao Poder Público a defesa e preservação do meio ambiente ecologicamente equilibrado para as presentes e futuras gerações. Defesa e preservação do meio ambiente que, inevitavelmente, precisam ser exercidas em conformidade com todo o alicerce jurídico e normativo que orientam a proteção da Floresta Amazônica. 7. "O retrato contemporâneo do quadro normativo e fático da Amazônia Legal, informado por retrocessos na conservação e desenvolvimento da Amazônia, com efeito, não responde aos deveres de tutela assumidos pelo Estado constitucional brasileiro, expressamente desenhado no art. 225 da Constituição e na arquitetura legislativa, como prescreve a Lei nº 12.187/2009, que instituiu a Política Nacional sobre Mudança do Clima PNMC e as consequentes metas de redução de emissão de gases de efeito estufa" (STF, ADO 59, Rel. Min. Rosa Weber, DJe 16-8-2023). 8. Não se permite supor, após décadas de evolução e aprimoramento da
+
+legislação interna quanto à necessidade de especial proteção da Floresta Amazônica e da contínua e reiterada atuação do Estado brasileiro em prol dessa proteção, pelos mais diversos instrumentos jurídicos e administrativos, e, finalmente, depois de todos os compromissos internacionais assumidos, que a Floresta Amazônica não gozaria de especial preservação, sobretudo quanto aos deveres do Poder Público de fiscalização e repressão do desmatamento de sua vegetação nativa, que é, aliás, a maior ameaça a esse bioma. 9. "Deve ser repelida qualquer interpretação no sentido de que a utilização na forma da lei da Floresta Amazônica brasileira (CRFB, art. 225, § 4º) ainda demandaria a edição de qualquer ato legislativo ou normativo especialíssimo além de todo o plexo de leis, decretos, atos infralegais, todos consonantes com a Constituição Federal e a ordem jurídica internacional para fins de fiscalização ambiental e combate ao desmatamento, em especial o disposto no art. 50, caput e § 2º, do Decreto n. 6.514/2008" (AC 0004765-45.2015.4.01.3000, rel. Des. Federal ANA CAROLINA ROMAN, Décima Segunda Turma, PJe 06.12.2023). 10. No caso dos autos, a aplicação da multa se deu pelo desmatamento de mata nativa em área da amazônia legal, descrita pelos agentes do IBAMA como área objeto de especial preservação. No entanto, em que pese as alegações do apelante, este não trouxe aos autos nenhuma prova que pudesse afastar as conclusões indicadas pelos agentes ambientais no momento da autuação. Portanto, com base na legitimidade dos atos da administração pública, bem como em observância ao princípio ambiental da precaução que visa ampliar a proteção ao meio ambiente, deve ser mantido o auto de infração. 11. Apelação não provida, sentença mantida. (TRF-1, AC 0000672-96.2008.4.01.3901, Rel. DESEMBARGADORA FEDERAL ANA CAROLINA ALVES ARAUJO ROMAN, 12ª turma, 19.12.2024)
+
+Portanto, correta está a tipificação realizada pelo réu.
+
+Ademais, no que se refere à alegação de sobreposição, pontuo que o Auto de Infração nº 9092447-E decorre do descumprimento do Termo de Embargo nº 637603-E, que recaía sobre área de 2.120,06 ha, por exploração madeireira verificada durante o período de embargo. A alegação de que o embargo incidiria sobre área pertencente a terceiro (Sr. Antônio Junqueira Vilela Filho) foi infirmada pelo mapeamento geoespacial produzido pelo IBAMA. Aliás, como bem expôs o réu em sua contestação, “há localização precisa das áreas afetadas, tendo em vista que junto ao Demonstrativo de Alteração da Cobertura Vegetal consta a tabela de vértices com as coordenadas geográficas que delimitam as áreas de embargo (ID 1816654656, págs. 18/20)”.
+
+A argumentação de eventual sobreposição territorial tampouco se sustenta, considerando o reconhecimento do vínculo possessório pelo autor e os dados georreferenciados constantes do CAR e do relatório técnico. Logo, também não há nulidade a ser reconhecida quanto ao Auto nº 9092447-E ou ao Termo de Embargo nº 10103-E.
+
+Portanto, não verifico nenhum vício na conduta do IBAMA, tampouco as nulidades alegadas pelo autor, uma vez que as infrações ambientais foram comprovadas, friso, por meio de sistemas de sensoriamento remoto.
+
+Ante o exposto, julgo improcedentes os pedidos.
+
+Condeno o autor ao pagamento das custas e de honorários advocatícios. Tendo em vista que o proveito econômico obtido pelo réu foi de R$ 26.106.017,00 (ID 1816654664), bem como o comando contido no art. 85, §§3º e 5º, do CPC, que determina a aplicação de faixas no cálculo dos honorários quando a Fazenda Pública for parte no processo, estes serão fixados da seguinte forma:
+
+10% sobre o proveito econômico obtido até 200 salários-mínimos (ou R$ 303.600,00), totalizando R$ 30.360,00;
+
+8% sobre o proveito econômico obtido entre 200 e 2.000 salários-mínimos, excluindo-se desse montante o valor de R$ 264.000,00, já computado acima (ou seja, R$ 2.640.000,00 – R$ 303.600,00 = R$ 2.732.400,00), que totaliza R$ 218.592,00;
+
+5% sobre o proveito econômico obtido entre 2.000 e 20.000 salários-mínimos, excluindo-se desse montante o valor de R$ 2.732.400,00, já computado acima (ou seja, R$ 26.106.017,00 – R$ 2.732.400,00 = R$ 23.373.617,00), que totaliza R$ 1.168.680,85.
+
+Portanto, condeno o autor ao pagamento de honorários advocatícios no importe de R$ 1.417.632,85.
+
+Havendo recurso de apelação, à parte recorrida para contrarrazões. Apresentadas preliminares nas contrarrazões, vista ao apelante. Tudo cumprido, remetam-se os autos ao TRF-1. Não sendo impugnada a presente sentença, certifique-se o trânsito em julgado e, oportunamente, arquivem-se os autos, com baixa no registro processual.
+
+Publique-se. Registre-se. Intimem-se.
+
+Itaituba/PA, 1 de abril de 2025.
+
+ENEAS DORNELLAS
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: ENEAS DORNELLAS - 01/04/2025

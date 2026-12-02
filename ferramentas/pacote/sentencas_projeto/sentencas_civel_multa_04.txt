@@ -1,0 +1,776 @@
+==================== JV-431 · Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-431
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1037968-97.2024.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Obrigação de fazer e recuperação da área; Desmatamento, flora e madeira
+Pontos enfrentados: Prescrição; Recuperação da área e PRAD; Embargo da área
+Municípios citados: São Raimundo das Mangabeiras
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1037968-97.2024.4.01.3700
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: AGRO PECUARIA E INDUSTRIAL SERRA GRANDE LTDA.
+
+REPRESENTANTES POLO ATIVO: SALVIO DINO DE CASTRO E COSTA JUNIOR - MA5227
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Agro Serra Industrial Ltda. (anteriormente Agropecuária e Industrial Serra Grande Ltda.) ajuizou ação ordinária com pedido de tutela de urgência em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. O autor alega, em resumo, o seguinte:
+
+(a) que o Auto de Infração Ambiental nº 487547 (série D) e o Termo de Embargo nº 466690 (série C), lavrados em 17/07/2012, seriam nulos por estarem fulminados pela prescrição intercorrente no processo administrativo ambiental n.º 02051.000097/2012-22;
+
+(b) que os fatos referem-se a impedimento de regeneração natural de 56,0459 ha de vegetação nativa do bioma cerrado, em Área de Preservação Permanente (APP), localizada na Fazenda São José, no Município de São Raimundo das Mangabeiras/MA;
+
+(c) que há sobreposição parcial da área embargada com área objeto de recuperação ambiental pactuada com a SEMA/MA desde 2009, por meio de PRAD e, mais recentemente, formalizada em Termo de Compromisso Ambiental (TCA nº 002/2024);
+
+(d) que o intervalo de mais de três anos entre atos instrutórios relevantes no processo administrativo caracterizaria a inércia da Administração, ensejando a decadência do poder sancionador do IBAMA.
+
+Com base nesses fatos, requereu:
+
+(a) em sede de tutela de urgência, a suspensão imediata dos efeitos do Auto de Infração e do Termo de Embargo;
+
+(b) a declaração de prescrição intercorrente no processo administrativo n.º 02051.000097/2012-22; (c) a nulidade do Auto de Infração nº 487547 e do Termo de Embargo nº 466690;
+
+(d) o reconhecimento do direito ao desembargo da área, com base no TCA e na Instrução Normativa IBAMA nº 8/2024;
+
+(e) a suspensão das restrições em cadastros ambientais e acesso a crédito;
+
+(f) a condenação do IBAMA ao pagamento de custas e honorários advocatícios.
+
+Foi proferida decisão liminar em 17/07/2024 (ID 2137140453), determinando:
+
+(a) a suspensão imediata dos efeitos do Auto de Infração nº 487547/D;
+
+(b) a suspensão do Termo de Embargo nº 466690/C;
+
+(c) a intimação das partes e a citação do réu para contestar, facultando às partes indicação de provas e documentos nos termos do art. 337 do CPC.
+
+O IBAMA apresentou contestação em 06/08/2024 (ID 2141506112), argumentando:
+
+(a) inexistência de prescrição intercorrente, pois teria havido diversos atos instrutórios no processo administrativo entre 2012 e 2024, incluindo relatórios de fiscalização, pareceres técnicos e despachos; (b) regularidade do auto de infração e legalidade do embargo ambiental, inclusive com fundamento no art. 101 do Decreto nº 6.514/2008;
+
+(c) que o TCA nº 002/2024 não suspende automaticamente as sanções aplicadas, uma vez que o desembargo depende de requerimento formal ao IBAMA e comprovação técnica pela SEMA;
+
+(d) que a área objeto da infração não se enquadra como área rural consolidada, sendo inaplicável o regime protetivo do novo Código Florestal;
+
+(e) que mesmo havendo prescrição da multa, a obrigação de recuperar área degradada é imprescritível.
+
+A parte autora apresentou réplica em 26/08/2024 (ID 2145133670), refutando os argumentos da contestação e destacando:
+
+(a) a existência de lapso de 3 anos e 56 dias entre o último ato instrutório válido (vistoria de 14/01/2016) e o parecer técnico subsequente (11/03/2019), período esse em que não houve impulso instrutório apto a interromper a prescrição;
+
+(b) que a Instrução Normativa IBAMA nº 8/2024, combinada com o TCA firmado com a SEMA/MA, ampara o pedido de desembargo e reconhece a regularidade ambiental da área;
+
+(c) que os atos de embargo e restrições administrativas derivam de auto de infração já atingido pela prescrição intercorrente, razão pela qual devem ser tidos por nulos.
+
+A parte autora juntou aos autos documentos que atestam a regularidade ambiental da área e a execução de medidas de recuperação, consistindo em:
+
+(a) Cadastro Ambiental Rural (CAR), atualizado em 16/03/2022, com área total de 72.912,3797 ha, dos quais 9.959,9250 ha são de APP e 17.702,1457 ha configuram área rural consolidada;
+
+(b) Licença de Operação nº 1179003/2021, válida até 29/09/2025, para atividade de fabricação de etanol e açúcar, com condicionantes de monitoramento e controle ambiental;
+
+(c) Termo de Compromisso Ambiental nº 002/2024, firmado com a SEMA/MA em 27/02/2024, com prazo de execução de 10 anos, abrangendo inclusive a área embargada no processo administrativo federal; (d) documentos de regularidade junto ao CTF/APP e CIPERFO, com previsão de certificação pela SEMA da efetiva recuperação das áreas degradadas.
+
+Os autos vieram conclusos para sentença em 07/04/2025.
+
+É o relatório. Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+As questões postas para apreciação judicial envolvem a análise, em primeiro plano, da alegação de prescrição intercorrente da pretensão punitiva administrativa, com base na Lei nº 9.873/1999, e, em segundo plano, a discussão acerca da subsistência ou não do embargo ambiental imposto pelo IBAMA, mesmo após o reconhecimento da prescrição da sanção pecuniária. A análise demanda exame técnico-jurídico
+
+G
+
+G
+
+rigoroso sobre a natureza e os limites do poder sancionador e do poder cautelar da Administração Pública Ambiental.
+
+1. Da prescrição intercorrente no processo administrativo ambiental
+
+A autora sustenta que o processo administrativo federal nº 02051.000097/2012-22, instaurado pelo IBAMA, permaneceu paralisado por mais de três anos sem a prática de ato instrutório válido, o que configuraria a prescrição intercorrente, nos termos do art. 1º, §1º, da Lei nº 9.873/1999, que dispõe:
+
+“Prescreve em 5 (cinco) anos a ação punitiva da Administração Pública Federal, direta e indireta, no exercício do poder de polícia, objetivando apurar infrações à legislação em vigor, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.” “§ 1º A prescrição ocorre quando, no curso do processo administrativo, o mesmo permanecer paralisado por mais de 3 (três) anos, pendente de julgamento ou despacho, por motivo atribuível à Administração Pública.”
+
+No caso dos autos, constata-se que:
+
+Em 14/01/2016, foi realizado Laudo de Vistoria Técnica In Loco, configurando o último ato instrutório relevante (fls. 1/7 do Id 2126567405);
+
+Somente em 11/03/2019, foi produzido novo ato técnico substancial, qual seja, o Parecer Técnico nº 1/2019-NUIN-MA/DITEC-MA/SUPES-MA (fls. 31/35 do Id 2126567866), com lapso superior a três anos.
+
+Entre esses marcos, o IBAMA invoca, como causa interruptiva, um despacho datado de 28/06/2017, que consistiu em solicitação de análise técnica conclusiva (fl. 5 do Id 2126567470). Ocorre que tal manifestação interna — sem caráter instrutório, decisório ou de comunicação ao autuado — não tem o condão de interromper o curso da prescrição intercorrente, conforme a orientação firmada no âmbito do Tribunal Regional Federal da 1ª Região:
+
+“6. Conforme pacificado na jurisprudência, não é qualquer despacho que interrompe a prescrição intercorrente, mas sim os atos e decisões de apuração de infração, de instrução do processo e os atos de comunicação ao infrator. Isto é, despachos de mero encaminhamento ou de certificação do estado do processo administrativo não obstam o curso do prazo prescricional.” (TRF1, AC nº 1003909-72.2023.4.01.4200, Rel. Des. Federal Eduardo Filipe Alves Martins, Quinta Turma, j. 23.03.2025).
+
+Dessa forma, transcorrido o prazo superior a três anos sem atos válidos da Administração, restou consumada a prescrição intercorrente da pretensão punitiva estatal, com fulcro no §1º do art. 1º da Lei nº 9.873/1999. Trata-se de instituto voltado a conferir efetividade ao princípio da segurança jurídica e da eficiência administrativa, coibindo a perpetuação indefinida de processos administrativos sancionadores.
+
+2. Da natureza jurídica do embargo ambiental e sua imprescritibilidade
+
+A questão seguinte reside em verificar se a prescrição da sanção administrativa implica a insubsistência automática da medida de embargo ambiental imposta com fundamento no art. 101 do Decreto nº 6.514/2008.
+
+O embargo, diferentemente da multa ou das penalidades de suspensão, possui natureza jurídica
+
+precaucional, sendo medida administrativa com finalidade distinta: impedir a continuidade do dano ambiental e viabilizar a regeneração e recomposição da área degradada, conforme define o art. 108 do Decreto nº 6.514/2008:
+
+Art. 108. O embargo de obra ou atividade e suas respectivas áreas tem por objetivo impedir a continuidade do dano ambiental, propiciar a regeneração do meio ambiente e dar viabilidade à recuperação da área degradada, devendo restringir-se exclusivamente ao local onde verificou-se a prática do ilícito.”
+
+Trata-se, portanto, de providência administrativa não sancionatória, mas voltada à cessação dos efeitos danosos da conduta infracional, alinhada aos princípios constitucionais da prevenção e da precaução ambiental.
+
+É nesse contexto que se insere a orientação consolidada no âmbito da Justiça Federal:
+
+Enunciado nº 30 da I Jornada de Justiça Climática e Transformação Ecológica:
+
+“O termo de embargo ambiental é imprescritível, em razão de sua natureza precaucional e reparatória, vinculada à cessação da atividade lesiva e à mitigação dos impactos ao meio ambiente.” (Aprovado por maioria)
+
+Essa posição foi reafirmada em decisão recente da Corte:
+
+“O embargo imposto pelos órgãos ambientais tem natureza essencialmente preventiva. O objetivo é que o particular não continue o desmatamento na área já desmatada e que não pratique novos danos ambientais na área preservada do seu imóvel.
+
+(...)
+
+Sendo assim, o embargo não se encerra com a simples prescrição intercorrente administrativa, pois sua natureza não é punitiva.”
+
+(TRF1, Decisão Monocrática, EDCiv nº 0005933-19.2015.4.01.3603, Rel. Des.
+
+Federal Flávio Jardim, j. 19.06.2024):
+
+Em consonância com esse raciocínio, a Instrução Normativa IBAMA nº 14/2024, em seu art. 71, §3º, estabelece expressamente:
+
+“Art. 71, §3º – Após homologação da conclusão do PRAD, o processo será encaminhado à área competente para análise da revogação da medida de embargo, salvo motivo outro para sua permanência.”
+
+Tal interpretação está, ainda, em consonância com a jurisprudência do Supremo Tribunal Federal no Tema 999 da Repercussão Geral (RE 654.833), que firmou o caráter imprescritível da reparação civil por danos ao meio ambiente, e com a hermenêutica protetiva do meio ambiente consagrada no princípio in
+
+dubio pro natura.
+
+Assim, não basta a mera proposição do PRAD ou a assinatura de Termo de Compromisso Ambiental, sendo necessária a conclusão efetiva e sua homologação pelo órgão competente.
+
+Portanto, a manutenção do embargo enquanto não comprovada a efetiva recuperação da área degradada encontra respaldo legal, doutrinário e jurisprudencial robusto.
+
+3. Da insuficiência do termo de compromisso como causa automática de desembargo
+
+O Termo de Compromisso Ambiental nº 002/2024, firmado entre a autora e a SEMA/MA, prevê, em sua Cláusula Segunda, obrigações de recuperação ambiental abrangendo expressamente a área embargada no processo federal:
+
+Cláusula 2.2: “A COMPROMITENTE compromete-se à recuperação total das condições naturais da área do PRAD sob referência, incluindo todas as poligonais discriminadas no processo administrativo federal nº 02051.000097/2012-22, que são objeto de embargo perante o IBAMA [...]”.
+
+Contudo, a mesma cláusula estabelece que o efetivo desembargo dependerá de requerimento da parte à autoridade ambiental federal, nos seguintes termos:
+
+Cláusula 2.4: “O presente compromisso, no que se refere à área descrita no processo administrativo federal nº 02051.000097/2012-22, fica condicionado ao efetivo desembargo por parte do IBAMA a ser postulado pela COMPROMITENTE.”
+
+Além disso, a própria norma interna do IBAMA, a IN nº 14/2024, impõe como requisito para análise do levantamento do embargo a homologação da conclusão do PRAD, nos termos do art. 71, §3º:
+
+“Art. 71, §3º – Após homologação da conclusão do PRAD, o processo será encaminhado à área competente para análise da revogação da medida de embargo, salvo motivo outro para sua permanência.”
+
+No presente caso, inexiste qualquer comprovação nos autos de que o PRAD pactuado com a SEMA/MA tenha sido executado, concluído e homologado. A simples celebração do termo de compromisso não autoriza, por si, o desembargo, sob pena de fragilizar o caráter cautelar e reparatório da medida.
+
+III – DISPOSITIVO
+
+Ante o exposto, e com fundamento no art. 487, inciso I, do Código de Processo Civil, julgo parcialmente procedentes os pedidos formulados por Agro Serra Industrial Ltda. na presente ação ordinária, para:
+
+1.
+
+2.
+
+3.
+
+4.
+
+Declarar a ocorrência da prescrição intercorrente da pretensão punitiva administrativa, nos termos do art. 1º, §1º, da Lei nº 9.873/1999, no bojo do processo administrativo federal nº 02051.000097/2012- 22, extinguindo a o Auto de Infração Ambiental nº 487547-D;
+
+Rejeitar o pedido de levantamento do Termo de Embargo nº 466690-C, mantida sua eficácia como medida administrativa de natureza cautelar e precaucional, com fundamento na imprescritibilidade da reparação ambiental;
+
+Determinar a expedição de ofício à Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão – SEMA/MA, informando que a presente decisão mantém o embargo federal sobre a área objeto do Termo de Compromisso Ambiental nº 002/2024, até que haja comprovação de execução e homologação do PRAD pactuado;
+
+Determinar ao IBAMA que promova o acompanhamento da execução do PRAD, diretamente ou mediante articulação com a SEMA/MA, a fim de que, uma vez comprovada a recuperação ambiental integral da área e homologado o plano de recuperação, delibere motivadamente sobre o eventual levantamento do embargo.
+
+Em razão da sucumbência recíproca, condeno ambas as partes ao pagamento proporcional das custas processuais, na forma do art. 86, caput, do CPC. Os honorários advocatícios de sucumbência serão fixados em 10% sobre o valor atualizado da causa, a serem divididos na proporção de 50% para cada parte.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, na data da assinatura eletrônica.
+
+LUCIANE BENEDITA DUARTE PIVETTA
+
+Juíza Federal Substituta em auxílio à 8ª Vara SJMA
+
+Assinado eletronicamente por: LUCIANE BENEDITA DUARTE PIVETTA - 07/04/2025
+
+==================== JV-432 · Mandado de segurança · Auto de infração, multa e embargo · Outro resultado ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-432
+Mandado de segurança · Auto de infração, multa e embargo · Outro resultado
+Processo: 1037984-51.2024.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Outro resultado
+Temas: Auto de infração, multa e embargo
+Pontos enfrentados: Embargo da área
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1037984-51.2024.4.01.3700
+
+CLASSE: MANDADO DE SEGURANÇA CÍVEL (120)
+
+POLO ATIVO: GUTEMBERG MORAIS BEZERRA
+
+REPRESENTANTES POLO ATIVO: ADAIAS MACEDO ROCHA - MA11740
+
+POLO PASSIVO:COORDENADOR REGIONAL DO INSTITUTO CHICO MENDES DE BIODIVERSIDADE ICMBIO e outros
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de mandado de segurança impetrado por GUTEMBERG MORAIS BEZERRA contra ato do Coordenador Regional do ICMBio – GR1/Norte, consistente na lavratura de auto de infração ambiental e no correspondente termo de embargo ambiental sobre área que incluiu parte da Fazenda Boa Esperança, de titularidade do impetrante. Alega que referida fazenda se encontra fora dos limites da REBIO do Gurupi e não mantém qualquer relação jurídica com a Fazenda Pé da Mata, onde supostamente teria ocorrido a infração ambiental. Sustenta ausência de prova de autoria, ilegalidade do embargo sobre área regular e desvio de finalidade do ato administrativo.
+
+A autoridade coatora prestou informações (ID 2136232060).
+
+O Ministério Público Federal manifestou-se como fiscal da ordem jurídica (ID 2152108491).
+
+Foi deferida parcialmente a medida liminar no dia 22/08/2024, para determinar a exclusão da Fazenda Boa Esperança do polígono embargado, com atualização dos dados nos sistemas públicos.
+
+Na mesma ocasião, foi indeferida a inicial quanto ao pedido geral de nulidade do embargo materializado pelo ICMBio, com fundamento na necessidade de dilação probatória incompatível com a via do mandado de segurança (ID 2143997564).
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+O presente mandado de segurança foi impetrado com o objetivo de obter a anulação do auto de infração e do termo de embargo lavrados pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, sob alegação de que teriam atingido imóvel de titularidade do impetrante (Fazenda Boa Esperança), situado fora dos limites da Reserva Biológica do Gurupi, e sem qualquer vínculo com a área em que teria ocorrido a infração ambiental.
+
+Em sede liminar, foi deferido parcialmente o pedido, com a determinação de retificação da base geoespacial pública, a fim de excluir a Fazenda Boa Esperança do polígono embargado, mantendo-se a restrição apenas sobre a Fazenda Pé da Mata, imóvel diverso, que, segundo os elementos dos autos, concentra a área degradada.
+
+A pretensão principal do impetrante, consubstanciada na anulação integral do auto de infração e do termo de embargo, encontra óbice no regime jurídico do mandado de segurança, que exige prova pré-constituída e não admite dilação probatória.
+
+Conforme assentado na decisão liminar, a análise da existência de vínculo jurídico-fático entre o impetrante e a Fazenda Pé da Mata, bem como eventual responsabilidade pela suposta infração ambiental ali ocorrida, demanda produção de provas, inclusive testemunhal e pericial, incompatíveis com o rito mandamental. Com base nesse fundamento, foi corretamente indeferida a inicial nessa parte, nos termos do art. 330, III c/c art. 485, I do Código de Processo Civil.
+
+No que se refere ao pedido subsidiário, voltado à exclusão da Fazenda Boa Esperança do termo de embargo, o mandado de segurança mostra-se cabível.
+
+A documentação constante dos autos é suficiente para demonstrar, de plano, a presença de direito líquido e certo do impetrante à retificação do polígono embargado, pois restou incontroverso que o referido imóvel não possui vínculo direto com a área de 346,99 hectares onde foi identificada suposta atividade pecuária em desacordo com a legislação ambiental.
+
+Sobre esse ponto, conforme já indicado na decisão liminar, os imóveis “Fazenda Boa Esperança” e “Fazenda Pé da Mata”, embora estejam localizados lado a lado e sejam destinados a atividades semelhantes, possuem limites territoriais próprios e independentes (conforme o mapa de ID 2126532184). Além disso, a partir da análise do mapa de sobreposição e das imagens constantes no relatório de fiscalização (ID 2126532283 e pág. 05 do ID 2126562152), verifica-se que a área com degradação ambiental encontra-se exclusivamente dentro dos limites da Fazenda Pé da Mata, o que reforça que as coordenadas da área afetada devem se restringir a esse imóvel.
+
+A decisão liminar proferida nestes autos determinou expressamente que a retificação administrativa se refletisse também na esfera pública, com a atualização dos dados no sistema geoespacial do ICMBio, no portal do IBAMA e no SICAFI, a fim de evitar que a restrição indevida continuasse a gerar efeitos prejudiciais ao impetrante.
+
+As determinações liminares foram cumpridas, conforme os documentos juntados posteriormente, que atestam a publicação do novo polígono, a exclusão da área da Fazenda Boa Esperança da lista de imóveis embargados e a emissão de certidão negativa de embargo pelo IBAMA em favor do impetrante.
+
+Em que pese o cumprimento voluntário pela autoridade coatora, revela-se necessário conferir força definitiva à tutela concedida, consolidando a proteção ao direito líquido e certo do impetrante quanto à delimitação precisa e restrita da área embargada, limitando-a exclusivamente ao imóvel rural Fazenda Pé da Mata. Tal providência é compatível com a segurança jurídica e com os princípios da boa administração pública, nos termos do art. 37 da Constituição Federal, além de se apoiar nos fundamentos do art. 7º, §3º da Lei nº 12.016/2009 e art. 300 do CPC.
+
+Assim, deve ser acolhido parcialmente o pedido, nos exatos termos da liminar deferida, com a consequente ratificação da determinação de atualização pública do embargo, de forma a refletir fielmente a realidade geográfica e fundiária apurada.
+
+III – DISPOSITIVO
+
+Ante o exposto, acolho parcialmente o pedido formulado no presente mandado de segurança, ratificando a decisão liminar proferida, e determino à autoridade coatora que mantenha atualizados, de forma permanente, os dados constantes dos sistemas públicos de controle ambiental (inclusive geoespacial), nos termos do Despacho Decisório nº 4/2024 – GR1/GR-1/GABIN/ICMBio, referente ao Termo de Embargo S2VEWSG7-NLGIHJ7, com a devida inserção das coordenadas geográficas delimitadoras da área degradada, e menção exclusiva ao imóvel rural Fazenda Pé da Mata como área objeto da sanção administrativa.
+
+Custas pagas.
+
+Sem condenação em honorários (art. 25, da Lei n. 12.016/2009).
+
+Intimem-se.
+
+Transitada em julgada a presente sentença, arquivem-se os autos.
+
+Brasília/DF, data da assinatura digital.
+
+GABRIEL VINÍCIUS SOUSA DA SILVA
+
+Juiz Federal Substituto Em Auxílio
+
+Assinado eletronicamente por: GABRIEL VINICIUS SOUSA DA SILVA - 03/04/2025
+
+==================== JV-446 · Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-446
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1054533-46.2022.4.01.3300
+Juízo: 16ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Prescrição
+Municípios citados: São Paulo
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+16ª Vara Federal Cível da SJBA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1054533-46.2022.4.01.3300
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: FUJIBAG - INDUSTRIA, COMERCIO, ACABAMENTO LTDA - ME
+
+REPRESENTANTES POLO ATIVO: DANIEL VILA NOVA DE ARAUJO BARBOSA - BA46830, GUSTAVO DE GOIS SOUSA - BA35074 e JOELINE ARAUJO SOUZA - BA32743 POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação anulatória ajuizada por FUJIBAG – Indústria, Comércio, Acabamento Ltda. em face do IBAMA, visando à nulidade da cobrança da Taxa de Controle e Fiscalização Ambiental – TCFA relativa aos exercícios de 2012 a 2016, formalizada na CDA nº 273436, no valor de R$ 18.358,08.
+
+A autora alega não se enquadrar como sujeito passivo da TCFA, sustentando que realiza apenas costura e dobradura de materiais prontos para confecção de big-bags, sem qualquer beneficiamento de fibras têxteis. Aponta que sua atividade está enquadrada como exceção no Código 11-2 da Ficha Técnica do IBAMA. Alega também decadência e prescrição dos créditos.
+
+O pedido de tutela de urgência foi indeferido, sob fundamento de que os documentos não permitiam aferição da prescrição e decadência. Embargos de declaração foram opostos, mas rejeitados por ausência dos vícios do art. 1.022 do CPC.
+
+O IBAMA contestou, sustentando que a autora está enquadrada no Anexo VIII da Lei nº 6.938/81 (código 11), e que não houve decadência nem prescrição, pois o lançamento ocorreu em 20/09/2017 e a CDA foi emitida em 03/08/2020, tendo a execução fiscal sido ajuizada em agosto de 2020.
+
+Na réplica, a autora reafirmou seus argumentos e apresentou notas fiscais para demonstrar a ausência de atividade poluidora. Requereu a produção de prova testemunhal, pericial e inspeção judicial. O Juízo intimou as partes para especificação de provas.
+
+A autora confirmou interesse na produção de prova oral, assim como, da realização da prova pericial e inspeção judicial. O IBAMA, em manifestação, informou não ter provas adicionais a produzir e reiterou o pedido de improcedência.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+1. Do enquadramento da TCFA como tributo vinculado ao poder de polícia ambiental
+
+Os autos se encontram aptos a um julgamento antecipado do mérito, visto que não há necessidade de produção de outras provas, ensejando, portanto, a hipótese do art. 355, I, do CPC.
+
+A Taxa de Controle e Fiscalização Ambiental – TCFA foi instituída pela Lei nº 6.938/1981, com as alterações introduzidas pela Lei nº 10.165/2000, cuja constitucionalidade restou reconhecida pelo Supremo Tribunal Federal, por ocasião do julgamento do Recurso Extraordinário nº 416.601/DF.
+
+Na hipótese dos autos, a controvérsia restringe-se a verificar se a parte autora ostenta, ou não, a condição de sujeito passivo da referida exação, à luz dos fundamentos por ela articulados.
+
+A TCFA, trata-se de taxa instituída em razão do exercício do poder de polícia ambiental, exercido pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. A matéria, foi enfrentada reiteradas vezes pelo Supremo Tribunal Federal reconhecendo a constitucionalidade da TCFA, como também afirmou a competência do IBAMA para sua exigência, uma vez que o fato gerador do tributo reside no exercício do poder de polícia ambiental conferido à entidade (e.g.: RE 401.071- AgR/SC, Rel. Min. Carlos Britto, 1ª Turma, DJ 23.6.2006; RE 452.408-AgR/MG, Rel. Min. Eros Grau, 2ª Turma, DJe 29.6.2007; RE 603.513-AgR/MG, Rel. Min. Dias Toffoli, 1ª Turma, DJe 12.9.2012).
+
+Ademais, é pacífico no Supremo Tribunal Federal o entendimento de que a exigência da TCFA prescinde da efetiva fiscalização in loco no estabelecimento do contribuinte. Mostra-se suficiente, para a validade da cobrança, a existência e manutenção do aparato estatal apto ao exercício do poder de polícia ambiental, conforme jurisprudência consolidada da Corte Suprema:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. AGRAVO INTERNO NA RECLAMAÇÃO.
+
+TAXA DE FISCALIZAÇÃO DE ANÚNCIO – TFA. EFETIVO EXERCÍCIO DO PODER
+
+DE POLÍCIA. NECESSIDADE DE COMPROVAÇÃO. TEMA 217 DA REPERCUSSÃO
+
+GERAL. INDEVIDA APLICAÇÃO DA TESE AO CASO CONCRETO. RECLAMAÇÃO
+
+JULGADA PROCEDENTE. RECURSO DE AGRAVO A QUE SE NEGA
+
+PROVIMENTO. 1. No caso sob exame, o juízo reclamado inverteu a lógica assentada no Tema 217, ao considerar a comprovação de fiscalização como condição sine qua non para o pleno exercício do poder de polícia. 2. Não se pode desconsiderar, quanto a específica situação do Município de São Paulo, o inerente aparato administrativo que atua em favor do pleno exercício do poder de polícia, conforme reconhecido por esta CORTE na ocasião do julgamento do RE 222.252-AgR, segundo o qual “a cobrança da taxa de localização e funcionamento, pelo Município de São Paulo, prescinde da efetiva comprovação da atividade fiscalizadora, diante da notoriedade do exercício do poder de polícia pelo aparato administrativo dessa municipalidade. Precedentes. - Agravo regimental a que se nega provimento” (RE 222.252-AgR, Rel. Min. ELLEN GRACIE, Primeira Turma, DJ 18/5/2001). 3. Recurso de agravo a que se nega provimento. (STF, Rcl 30326 AgR, Primeira Turma, Relator Ministro Alexandre de Moraes, julgado em 10/02/2015, publicadoem 06/03/2015).
+
+A sujeição passiva à Taxa de Controle e Fiscalização Ambiental – TCFA decorre do exercício, pelo contribuinte, das atividades econômicas previstas na legislação instituidora do tributo. Nos termos do art. 17-C da Lei nº 6.938/1981, considera-se sujeito passivo da exação todo aquele que desenvolve quaisquer das atividades listadas no Anexo VIII do referido diploma legal.
+
+Merece destaque o rol de atividades enquadradas sob o código 11 da classificação normativa, correspondente à categoria "Indústria Têxtil, de Vestuário, Calçados e Artefatos de Tecidos", cujas descrições são as seguintes:
+
+beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; fabricação e acabamento de fios e tecidos; tingimento, estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação de calçados e componentes para calçados
+
+No caso em exame, verifica-se, a partir do ato constitutivo da parte autora, que um de seus objetivos sociais é “Exploração dos negócios de fabricação (...), de prestação de serviços de corte, costura, acabamento e outros (...) (id 1288927770). Sendo que na inscrição de pessoa jurídica no CFT/APP, consta que a parte autora desenvolve atividade de “fabricação e acabamento de fios e tecidos” (id 1288927772).
+
+Contudo, para fins de definição da base de cálculo da TCFA, não possui relevância jurídica a distinção entre atividade principal e atividade secundária realizada pelo contribuinte. O critério legalmente previsto leva em consideração, precipuamente, o potencial poluidor da atividade exercida e a receita bruta auferida pela pessoa jurídica, conforme estabelece a legislação de regência.
+
+Dessa forma, é possível concluir que a atividade desempenhada pela autora – fabricação e acabamento de fios e tecidos – enquadra-se nas hipóteses legais de incidência da Taxa de Controle e Fiscalização Ambiental.
+
+Sobre o tema, convém mencionar o seguinte julgado:
+
+E M E N T A APELAÇÃO. TRIBUTÁRIO. AMBIENTAL. TCFA . ATIVIDADE
+
+POTENCIALMENTE POLUIDORA OU UTILIZADORA DE RECURSOS NATURAIS.
+
+ITEM 11 DO ANEXO VIII. LEI FEDERAL Nº 6.938/81 . RECURSO IMPROVIDO. I - Trata-se de ato judicial publicado antes de 18 de março de 2016, sujeito, portanto, ao regime recursal previsto no Código de Processo Civil de 1973. II - A perícia é o meio de prova reservado para hipóteses nas quais a avaliação depende de conhecimento técnico ou científico (art. 145 do CPC/73) . A apelante argumenta com a não realização de atividades objeto da tributação, para tanto vale-se de uma particular interpretação do dispositivo que serviu de fundamento para a cobrança da taxa. III - A cobrança realizada, assim como a sentença impugnada, no entanto, consideraram as atividades constantes no contrato social da empresa, sobre as quais não há controvérsia. A questão, dessa forma, é meramente de direito, razão pela qual não se cogita de cerceamento de defesa, notadamente quando a documentação anexada é suficiente para o julgamento da lide. IV - O art . 17-B da Lei 6.938/81, com a redação da Lei 10.165/00, institui a Taxa de Controle e Fiscalização Ambiental (TCFA), cujo fato gerador é o exercício regular do poder de polícia conferido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) para controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais. O Supremo Tribunal Federal concluiu pela constitucionalidade da TCFA . V - O art. 17-C, por sua vez, define que é sujeito passivo da TCFA todo aquele que exerça as atividades constantes do Anexo VIII da mesma lei. O item 11 do Anexo VIII, incluído pela Lei 10.165/00, prevê a seguinte hipótese de incidência: Indústria Têxtil, de Vestuário, Calçados e Artefatos de Tecidos . Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; fabricação e acabamento de fios e tecidos; tingimento, estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação de calçados e componentes para calçados. Consta no contrato social da empresa apelantes "fabricação de tecidos por conta de terceiros e por conta própria”. VI - A atividade da apelante está prevista no Anexo VIII da Lei Federal nº 6.938/81 que dispõe sobre as "atividades potencialmente poluidoras e utilizadoras de recursos ambientais" . Não se sustenta a argumentação da apelante que defende a tese de que só incidiria a taxa na hipótese de exercício cumulativo de todas as atividades elencadas no item 11 do Anexo VIII. A cobrança da Taxa de Controle e Fiscalização Ambiental - TCFA, portanto, é regular. VII - Apelação improvida. (TRF-3 - ApCiv: 00152754120134036134 SP, Relator.: Desembargador Federal VALDECI DOS SANTOS, Data de Julgamento: 30/07/2024, 6ª Turma, Data de Publicação: Intimação via sistema DATA: 07/08/2024)
+
+Como se observa, não subsiste controvérsia quanto à sujeição passiva de atividades incluídas na cadeia industrial têxtil e de embalagens industriais, como é o caso da autora, em relação à TCFA, em razão da responsabilidade compartilhada pelo ciclo de vida do produto, notadamente no que tange à destinação de resíduos industriais gerados em seus processos.
+
+A produção de big-bags, ainda que consista apenas em etapas de costura e dobradura de materiais previamente confeccionados, insere-se em processo fabril que, por sua própria natureza, envolve resíduos sólidos que demandam gerenciamento ambiental específico, não estando sujeitos à coleta ordinária pelo Poder Público.
+
+Assim, inexistindo irregularidade no enquadramento realizado pelo IBAMA, revela-se legítima a exigência fiscal, sendo irrelevante, para esse fim, a alegação de ausência de potencial poluidor direto ou de manipulação química do material, já que o critério legal é mais amplo e considera a inserção da atividade no ciclo produtivo com
+
+impacto ambiental indireto, inclusive sob o aspecto da responsabilidade pós-consumo e destinação de resíduos industriais.
+
+2. Da decadência e prescrição
+
+Quanto à alegação de decadência e prescrição, verifica-se que não há elementos nos autos que amparem o reconhecimento dessas causas extintivas da pretensão da Fazenda Pública.
+
+A TCFA é um tributo sujeito ao lançamento por homologação. Nas situações em que o contribuinte não realiza qualquer declaração, ou quando a declaração não é acompanhada de pagamento, o prazo decadencial para o lançamento de ofício tem início conforme disposto no art. 173, inciso I, do Código Tributário Nacional.
+
+Nos termos do art. 173, I, do CTN, o prazo decadencial para constituição do crédito tributário mediante lançamento de ofício é de cinco anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado. Dessa forma, não se aplica ao caso o prazo previsto no art. 150, §4º, do CTN, destinado a tributos sujeitos a lançamento por homologação com pagamento antecipado, o que não ocorre com a TCFA.
+
+No caso dos autos, o lançamento referente aos exercícios de 2012 a 2016 foi realizado pelo IBAMA em 20/09/2017, e a correspondente Certidão de Dívida Ativa foi emitida em 03/08/2020. Considerando que os fatos geradores ocorreram até o final de 2016, o prazo decadencial teve início em 01/01/2017, encerrando-se em 01/01/2022. Assim, o lançamento foi realizado dentro do prazo legal de cinco anos, não se configurando decadência.
+
+Quanto à prescrição da pretensão de cobrança, nos termos do art. 174 do CTN, o prazo de cinco anos tem início a partir da constituição definitiva do crédito, que se dá com o esgotamento do prazo para impugnação administrativa ou com a notificação da decisão final na esfera administrativa, iniciando-se o prazo para pagamento voluntário.
+
+No caso concreto, não consta nos autos impugnação administrativa nem elementos que infirmem a regularidade do procedimento. Considerando-se a data do lançamento em 20/09/2017, e a execução fiscal ajuizada em 17/08/2020 (id 1645535846), constata-se que a inscrição em dívida ativa foi promovida dentro do prazo prescricional, bem como a execução fiscal, foi propositura, também dentro do quinquênio legal.
+
+Assim, tanto a constituição do crédito quanto o ajuizamento da cobrança judicial ocorreram dentro dos prazos legais, não havendo que se falar em decadência ou prescrição.
+
+III – DISPOSITIVO
+
+Ante o exposto, resolvo o mérito, na forma do art. 487, inciso I, do Código de Processo Civil, e JULGO IMPROCEDENTES os pedidos.
+
+CONDENO a parte autora ao pagamento dos honorários advocatícios, que fixo em 10% sobre o valor da causa, a ser atualizado, nos termos do art. 85, §§ 2º e 3º, do
+
+Código de Processo Civil, bem como ao pagamento das custas processuais.
+
+Caso interposto recurso de apelação, oportunize-se o contraditório. Após, remetam-se os autos ao egrégio Tribunal Regional Federal da 1ª Região.
+
+Transitada em julgado, intimem-se as partes para requererem o que entenderem de direito. Nada sendo requerido, arquivem-se os autos, após as anotações de praxe.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025
+
+==================== JV-448 · Ação civil pública · Auto de infração, multa e embargo · Procedência parcial ====================
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-448
+Ação civil pública · Auto de infração, multa e embargo · Procedência parcial
+Processo: 1058212-18.2022.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência parcial
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Dano moral coletivo; Imagens de satélite (PRODES/DETER); Cadastro Ambiental Rural (CAR); Prescrição; Obrigação propter rem; Embargo da área
+Municípios citados: Santa Filomena do Maranhão, Santa Filomena do Maranhão MA
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1058212-18.2022.4.01.3700
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REPRESENTANTES POLO ATIVO: PATRICK COELHO ROCHA - RJ168258
+
+POLO PASSIVO:RENATO PAPINI UCHOA DA ROSA OITICICA e outros REPRESENTANTES POLO PASSIVO: EFREM JOSE LYRA DE ALMEIDA JUNIOR - AL9639
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de Ação Civil Pública ajuizada pelo INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS (IBAMA) contra RENATO PAPINI UCHÔA DA ROSA OITICICA e CARINA PAPINI OITICICA JATOBÁ ACHÔA, com o objetivo de obter a reparação por danos ambientais. O IBAMA alega que os réus realizaram o desmatamento de 338,46 hectares de vegetação nativa do cerrado, no Município de Santa Filomena do Maranhão/MA, sem autorização ambiental. O pedido fundamenta-se no Auto de Infração nº 9171637-E, no Relatório de Análise Instrutória n. 9715352/2021-GNI/DICON/CNPSA/SAI e em Relatório de Fiscalização, que apontam o desmatamento como parte de exploração florestal irregular.
+
+O IBAMA pleiteia a condenação dos réus à recuperação da área desmatada e ao pagamento de indenizações por danos morais no valor de R$2.731.456,82 (dois milhões, setecentos e trinta e um mil, quatrocentos e cinquenta e seis reais e oitenta e Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+dois centavos), e danos materiais a serem apurados em liquidação de sentença. A antecipação de tutela foi deferida parcialmente para determinar o embargo sobre a área, sob pena de multa diária de R$ 1.000,00, ensejando a interposição de agravo de instrumento pela autarquia autora.
+
+Os requeridos contestaram a ação por meio do id1483103869, argumentando que são detentores da Licença Única Ambiental de Regularização (LUAR) nº 3037434/2019 concedida pela SEMA/MA, a qual autoriza a utilização de 1.804,7608 hectares, resguardando-se áreas de preservação permanente e reserva legal, bem como de autorização para uso e ocupação do solo fornecida pela autoridade municipal. Sustentaram que não houve ato de desmatamento, mas sim limpezas e abertura de aceiros para combate de incêndios naturais, encontrando-se a área já em plena regeneração, sendo desnecessário o embargo determinado nos autos. A área de reserva legal se encontra delimitada e protegida, os demandados possuem licença ambiental para sua atividade agropastoril e o imóvel se encontra inscrito no CAR. Asseveraram que a área objeto de autuação não é de mata nativa, APP ou reserva legal, mas área rural consolidada, atraindo a incidência do §2º do art. 16 do decreto n. 6.514/2008, além de haver erro grosseiro nos dados de georreferenciamento da área. Suscitaram ainda vício de competência do agente autuante, a necessidade de prévia advertência antes da aplicação de multa simples, Ao final, rechaçaram os pedidos formulados, pugnando pela revogação de decisão liminar e a improcedência dos pedidos.
+
+Réplica apresentada pelo IBAMA no id 1570166371, na qual a autarquia rechaçou na íntegra os fundamentos suscitados na contestação e requereu a procedência dos pedidos.
+
+O MPF, por seu turno, manifestou-se pela procedência do pedido, nos termos do id 1861983649.
+
+Determinada a conclusão do feito para sentença, compareceram os demandados aos autos por meio dos embargos de declaração id 2125849778, requerendo a abertura de fase instrutória para a produção de provas periciais e testemunhais, além da designação de audiência para tentativa de composição nos termos do art. 5º da Lei n. 7.347/85.
+
+O IBAMA apresentou contrarrazões aos embargos (id 2143013532).
+
+Manifestação do MPF no id . 2143330046.
+
+Por fim, os demandados ratificaram o pedido de designação de audiência (id 2146420284), ressaltando que se encontra em andamento no IBAMA proposta de adesão à programa de preservação e melhoria da qualidade do meio ambiente.
+
+É o relatório.
+
+II – Fundamentação
+
+II.1 Dos Embargos declaratórios
+
+Inicialmente conheço dos embargos declaratórios id 2125849778, no bojo dos quais houve a alegação de omissão do juízo pela não abertura de fase instrutória e
+
+apreciação dos pedidos de produção de provas.
+
+Nos termos da decisão embargada, o magistrado presidente do feito houve por bem dispensar a produção de outras provas por entender que os elementos probatórios juntados ao processo se afiguram suficientes à solução da lide. Confira-se:
+
+Conclua-se para sentença, com observância da ordem cronológica de julgamento, eis que o convencimento (motivado) do órgão jurisdicional poderá ser formado a partir da prova documental produzida.”
+
+Nesse passo, ainda que sucinta, houve manifestação suficiente da autoridade judicial sobre a desnecessidade de produção das provas requeridas pelos demandados.
+
+Todavia, para que não se alegue futuramente nulidade decorrente de cerceamento de defesa, passo à apreciação dos pedidos de produção de prova pericial e testemunhal, bem como de audiência para tentativa de composição.
+
+Na hipótese dos autos, a perícia não é necessária para identificação do dano, visto que por meio dos documentos que acompanham a inicial é possível verificar a sua existência, localização, dimensão e o período em que ocorreram. Incide aqui, a hipótese do art. 464, §1º, inciso II, do CPC, o qual estabelece que "O juiz indeferirá a perícia quando: II - for desnecessária em vista de outras provas produzidas;"
+
+Alias, tal entendimento encontra consonância nos recentes julgados do Tribunal Regional Federal da 1ª Região (AC 1000400-93.2019.4.01.3903. Relatora: Desembargadora Federal Ana Carolina Roman, 12ª Turma. PJe: 27/03/2024) sobre o tema: “É sabido que a condenação em pagamento de indenização por danos materiais, decorrentes dos danos ambientais perpetrados, prescinde de perícia prévia, dada a existência de parâmetros que podem orientar a aferição dos danos ambientais e o corresponde valor indenizável.”
+
+Ademais, quanto à alegação de existência de erro grosseiro quanto ao lançamento das coordenadas geográficas que identificam a poligonal da área desmatada, trata-se de mero equívoco material que em nada vicia o auto de infração lavrado pelo IBAMA. Registre-se que no processo administrativo constam mapas detalhados que propiciam a correta identificação da área, ao contrário do afirmado pelos demandados. Destarte, não se vislumbrando qualquer prejuízo para a defesa, advindo do referido erro, não se faz necessária a produção da prova pericial.
+
+Nesses termos, indefiro a produção de prova pericial requerida.
+
+Quanto à produção da prova testemunhal, tampouco deve ser aceita.
+
+Observe-se que os requeridos não lograram justificar a sua produção de forma objetiva, demonstrando nos autos qual a sua finalidade e quais os fatos que pretendiam comprovar por meio da oitiva de testemunhas. Nesse sentido, aplicável à espécie o parágrafo único do art. 370 do CPC, o qual reza que "O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente protelatórias"
+
+Trago ainda à colação o comando do art. 77 do CPC, o qual estabelece como deveres das partes e de seus procuradores: III - não produzir provas e não praticar atos
+
+inúteis ou desnecessários à declaração ou à defesa do direito; bem como manifestação do TRF da 1ª Região no sentido de que não há "cerceamento de defesa, pois o magistrado de primeira instância avaliou que o conjunto probatório era suficiente para formar seu convencimento, sendo desnecessária a produção de novas provas." (AC 0000700- 28.2017.4.01.3908; Relator(a) DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN; Origem TRF - PRIMEIRA REGIÃO; Órgão julgador DÉCIMA-SEGUNDA TURMA; Fonte da publicação PJe 17/12/2024)
+
+Quanto ao pedido de designação de audiência de composição nos termos do art. 5º da Lei n. 7.347/85, registro que o termo de ajustamento de conduta referido no §6º do citado artigo não demanda, para sua firmação, a designação de audiência perante este juízo, cabendo à parte interessada buscar na via administrativa, junto ao MPF e ao IBAMA, a celebração de TAC, ou outra forma de composição. Assim, firmado acordo, conciliação ou TAC, na via administrativa, caberá somente a sua homologação nesta via judicial.
+
+Por tais fundamentos, conheço dos embargos declaratórios id 2125849778 para, concedendo-lhe efeitos infringentes, indeferir os pedidos de produção de prova e de designação de audiência para composição entre as partes.
+
+No mais, considerando que o processo encontra-se em condições de ser sentenciado, uma vez que, apesar de se tratar de questão de direito e de fato, não decorre da instrução dos autos a necessidade de produção de prova adicionais, passo ao julgamento antecipado da lide na forma do art. 355, do CPC.
+
+II.2. Mérito
+
+II.2.1. O meio ambiente e sua proteção. Dever de recomposição da área degradada (obrigação de fazer ou não fazer)
+
+A Constituição Federal preceitua, no art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+O meio ambiente equilibrado é um bem difuso, inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta.
+
+Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas
+
+lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados;
+
+Note-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa.
+
+A matéria já foi pacificada pelo Superior Tribunal de Justiça, na Súmula n. 623: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O Tribunal Regional Federal da 1ª Região, em recente decisão (AC 1005976- 24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior: “A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+No caso em análise, em relação ao dano ambiental, o IBAMA apresentou o Auto de Infração n.º 9171637-E, com as seguintes informações:
+
+Descrição da infração: Desmatar a corte raso 338,46 hectares de vegetação nativa típica do cerrado na Fazenda Buritirana - Município de Santa Filomena do Maranhão MA sem autorização do órgão ambiental competente ID 2018DCD000003437". Enquadramento: Art 70 inc. 1º com Art 72, incisos II e VII Lei 9605/98Art 3º, II, VII com Art 52 Decreto 6.514/08. Sanção: multa simples e embargo Valor (R$): 339.000,00 (trezentos e trinta e nove mil reais) Fundamentação: Decreto 6.514/2008 (artigo 52).
+
+Referida autuação se encontra acompanhado de imagens de satélite, relatório de fiscalização e fotografias que comprovam o desmatamento da área.
+
+Do Relatório de Fiscalização extraio o seguinte trecho:
+
+A ação fiscalizatória se deu com o objetivo de realizar fiscalização em cumprimento ao Planejamento do PNAPA, em polígonos de desmatamento detectados por meio do sistema- DETER, de imagem de satélites SENTINEL e através de vistoria in loco com a finalidade de identificar e qualificar o (s) responsável (eis) por danos ambientais no bioma Cerrado/Amazônia Legal com vistas a uma intervenção do Instituto Brasileiro de Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA. (...) Ao chegar no local denominado Brejo da baixa Grande - Fazenda Buritirana, Município de Santa Filomena do Maranhão - MA foi localizado o desmatamento e identificado o responsável pelo dano ambiental Sr. Renato Papini Uchoa da Rosa Oiticica, CPF 074.129.314-58. (...) A equipe fez o registro fotográfico da área e confirmou com GPS as coordenadas geográficas da área desmatada que estão incluídas na carta imagem produzida pela equipe de GEO. A área total do ID 2018DCD000003447 de 338,46 hectares relacionada ao AI 9171637-E, foi a junção dos IDs 2018DCD000003437 (261,11 hectares) e 2018DCD000003438 ( 77,35 hectares). (...) O Administrado atendeu à Notificação na data estabelecida (28/06/2019). Na ocasião foram lavrados o Auto de Infração 9171637-E e o Termo
+
+de Embargo 796768-E da área desmatada. Foi Lavrado o Termo de Embargo 796768-E "Embargo de uma área de 338,46 hectares na Fazenda Buritirana por ter sido desmatada sem autorização da autoridade competente conforme coordenadas geográficas constantes da carta imagem anexa. O presente embargo tem como objetivo propiciar a regeneração da área desmatada e impedir a realização de quaisquer obras ou atividades na mesma até a apresentação da licença de regularização.
+
+Como provas adicionais, constam ainda dos autos o Relatório fotográfico Fazenda Buritirana ID 2018DCD000003447 de 338,46 (id 1366489267), com vários registros fotográfico da área desmatada, bem como as imagens de satélite acostadas às fls. 12 do id 1366489255, de 2019.
+
+A existência da infração administrativa, com repercussão na esfera da reparação cível, encontra-se, portanto, fartamente comprovada documentalmente.
+
+II.2.2. Das Alegações da Defesa
+
+Analisadas as provas da conduta danosa, passo a apreciar as alegações dos requeridos voltadas à desconstituição da ilicitude da conduta e a ausência de validade da autuação.
+
+Inicialmente, observo que os demandados negam a retirada da vegetação, mas apenas atribui o fato à práticas de manejo voltadas à controle de incêndios na área.
+
+Todavia, tal argumento não se sustenta diante do conjunto de imagens captadas via satélite, as quais demonstram que no ano de 2016 havia de fato cicatriz de fogo na área, mas havia também vegetação nativa que foi posteriormente retirada para abertura de pasto. Nesse sentido, as considerações do Relatório de Análise Instrutória (P1369art24) nº 9715352/2021-GN-I/DICON/CNPSA/SIAM, id 1366489255, fls. 14/15:
+
+Observa-se nas imagens de satélite 5388062 a imagem do ano de junho de 2016 com cicatriz de fogo e a existência de vegetação nativa. Já na imagem de maio de 2019 mostra claramente que a vegetação foi retirada. Ainda sobre esse enfoque observa-se nas fotos (5388262) a existência de pasto e gado na área ficando evidente o corte raso da vegetação. A existência de algumas árvores não descaracteriza a ação de corte raso. Todos os elementos indicam que o autuado desmatou a área após o uso de fogo, sendo este voluntário ou não. Considerando que o desmatamento ocorreu entre 2016 e 2019, a área não pode ser considerada como área consolidada nos termos do inciso IV do art.3º da Lei nº.12.651/2012.
+
+Por idênticos fundamentos, deve igualmente ser rechaçada as alegações de que a área seria há muito antropizada e considerada área rural consolidada nos termos do novo código florestal. Consoante já ao norte exposto, a utilização da área objeto do feito para atividades agropastoris iniciou-se entre os anos de 2016 e 2019, data em que teria ocorrido o corte raso da vegetação para abertura de pasto, o que se encontra em desacordo com o conceito de área consolidada veiculado pelo inciso IV do art. 3º da Lei n. 12.651/2012: "IV - área rural consolidada: área de imóvel rural com ocupação antrópica preexistente a 22 de julho de 2008, com edificações, benfeitorias ou atividades agrossilvipastoris, admitida, neste último caso, a adoção do regime de pousio;"
+
+Merece igualmente ser rechaçada a alegação de vício na peça vestibular,
+
+uma vez que a área não estaria inserida no bioma amazônico. Observe-se que da exordial que esta ACP é resultante da Força-Tarefa em Defesa da Amazônia, a qual tem por objeto a defesa de políticas públicas ambientais nos Estados que compõem a Amazônia Legal e não apenas de áreas de bioma amazônico.
+
+Ora, a definição da chamada Amazônia Legal é encontrada no art. 3º da Lei n. 12.651/2012 (Código Florestal), inciso I, com a seguinte redação: Art. 3º Para os efeitos desta Lei, entende-se por: I - Amazônia Legal: os Estados do Acre, Pará, Amazonas, Roraima, Rondônia, Amapá e Mato Grosso e as regiões situadas ao norte do paralelo 13º S, dos Estados de Tocantins e Goiás, e ao oeste do meridiano de 44º W, do Estado do Maranhão;" Tal definição abarca, a área objeto de autuação, conforme imagens de satélite id 1366473293, de onde pode se inferir que o ilícito ocorreu entre as coordenadas de longitude 44°3945W e 44°4115W. Não há, portanto, qualquer vício a macular a petição inicial, nesse particular. mormente quando o auto de infração se referiu à vegetação típica de cerrado.
+
+Tampouco enseja a anulação do auto de infração, ou do termo de embargo, as alegações de vícios formais relativas à não participação da operação de fiscalização do agente que lavrou o auto de infração, e de ausência de isenção da servidora do IBAMA que subscreveu o termo de embargo na qualidade de testemunha. Ora, além de tais questões serem de cunho meramente formais, as quais não ensejaram quaisquer prejuízos aos autuados, observa-se que os elementos principais da autuação, quais sejam, a descrição da conduta e o enquadramento legal da infração foram devidamente atendidos. Nesse sentido, o seguinte julgado:
+
+ADMINISTRATIVO. IBAMA. AUTO DE INFRAÇÃO. QUEIMADA EM VEGETAÇÃO NATIVA.
+
+IMPOSIÇÃO DE MULTA. ÓRGÃOSAMBIENTAISDO SISTEMA NACIONAL DO MEIO
+
+AMBIENTE- SISNAMA. COMPETÊNCIA.FISCALIZAÇAO. LEGALIDADE.DESIGNAÇÃO EM
+
+ATO PRÓPRIOPARA A ATIVIDADE DE FISCALIZAÇÃO. ALEGAÇÃO DE ILEGITIMIDADE. AUSÊNCIA DE DEMONSTRAÇÃO. ÔNUS DA PROVA.. COMPETENCIA DO IBAMA PARA
+
+APLICAÇÃO DE MULTA ADMINISTRATIVA. LEGALIDADE. 1. Autuação por queimada em vegetação nativa e questionamento da validade do auto de infração, alegando vícios formais e ilegitimidade. 2. As evidências dos autos comprovam que o agente que promoveu a atuação é competente (Lei 10.410/2002) e foram atendidos os ditames de validade do processo administrativo, vez que a demora não foi excessiva dada a complexidade da autuação e não houve prejuízo. 3. Ausência de prova nos autos de que a área pertenceria a terceiros, pois a simples justificação contemporânea aos fatos não elide as provas apresentadas nos laudos de constatação acerca da posse. 4. Competência do IBAMA para aplicação da multa administrativa, sem prejuízo da competência judicial. 5. Apelação desprovida. Custas e honorários mantidos. (AC 0003924-29.2007.4.01.4100, 4014100; Relator(a) JUIZ FEDERAL MARCIO SA ARAUJO; Relator convocado JUIZ FEDERAL HILTON SAVIO GONCALO PIRES; TRF - PRIMEIRA REGIÃO; Órgão julgador SEXTA TURMA; Fonte da publicação PJe 18/12/2024)
+
+Ademais, a questão relativa à incompetência foi devidamente enfrentada pelo IBAMA no Relatório de Análise Instrutória (P1369art24) nº 9715352/2021-GN- I/DICON/CNPSA/SIAM (id 1366489255), o qual afastou a alegação de incompetência do agente autuante, nos seguintes termos:
+
+Por fim, no que se refere a alegação de incompetência do Agente Autuante, registra-se que a alegação já foi objeto de manifestação por parte da Procuradoria Federal Especializada que pacificou o entendimento por meio da Orientação Jurídica Normativa Nº.08/2010/PFE/IBAMA. Em síntese a referida OJN concluiu que: “A Lei Federal nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, prevê que os servidores integrantes do SISNAMA devidamente designados são autoridades competentes para lavrar auto de infração. O fato de a Lei Federal nº 10.410/2002, que trata do regime jurídico e das atribuições de servidor público da carreira de especialista em meio ambiente, afirmar que uma das atribuições do analista ambiental é a fiscalização, não significa que apenas o ocupante deste cargo possa exercer Poder de Polícia ambiental. Atualmente o parágrafo único do art. 6° da Lei n° 10.410/2002 dispõe expressamente que o exercício das atividades de fiscalização pelos titulares dos cargos de Técnico Ambiental deverá ser precedido de ato de designação próprio da autoridade ambiental à qual estejam vinculados e dar-se-á na forma de norma a ser baixada pelo IBAMA.” Desta forma, considerando que o referido servidor possui portaria designando-o para a atividade de fiscalização, não há razão ao autuado nas suas alegações.
+
+Quanto à necessidade de notificação prévia para aplicação de multa de natureza simples, deve-se ressaltar que a questão já se encontra pacificada pelo STJ, o qual, por meio do Tema Repetitivo 1159, firmou a seguinte tese: "A validade das multas administrativas por infração ambiental, previstas na Lei n. 9.605/1998, independe da prévia aplicação da penalidade de advertência." Não há, portanto, qualquer vício procedimental por parte da fiscalização a macular a autuação.
+
+Da mesma forma, não socorre aos requeridos a alegação de serem detentores de licença ambiental para atividades agropastoris, bem como de que a área de reserva legal está devidamente preservada, conforme termos da citada licença.
+
+A concessão de licença ambiental não se constitui em salvo conduto para que o licenciado deixe de observar as obrigações impostas pela legislação ambiental quanto à necessidade de prévia autorização para supressão de vegetação, ainda que fora de área de preservação permanente e de reserva legal. Nesse sentido, é a exigência do art. 26 da Lei n. 12.651/2012:
+
+Art. 26. A supressão de vegetação nativa para uso alternativo do solo, tanto de domínio público como de domínio privado, dependerá do cadastramento do imóvel no CAR, de que trata o art. 29, e de prévia autorização do órgão estadual competente do Sisnama."
+
+Quanto à inscrição no CAR, é cediço não enseja a automática conclusão de que o imóvel rural esteja regular do ponto de vista ambiental, haja vista a natureza declaratória do referido cadastro, conforme o art. 6º do Decreto 7.830/2012: "A inscrição no CAR, obrigatória para todas as propriedades e posses rurais, tem natureza declaratória e permanente, e conterá informações sobre o imóvel rural."
+
+Sobre a questão, vale a transcrição da análise realizada pelo IBAMA sobre a situação do imóvel rural, no Despacho nº 8214925/2020-NUBIO-MA/DITEC-MA/SUPES- MA (id 1366489263, fls. 40):
+
+Com base no arquivo digital que contém a delimitação da Área de Reserva Legal foi possível
+
+inserir esse perímetro sobre uma imagem de satélite obtida recentemente, em 17/08/2020. Essa análise indica que parte da Reserva Legal do imóvel foi delimitada sobre áreas sem vegetação nativa, em locais aonde o uso e cobertura do solo indicado pela imagem de satélite tem o padrão de uso agropecuário. Ou seja, depois de desmatar 338,46 hectares de vegetação nativa sem autorização, o interessado regularizou o imóvel com um percentual de Reserva Legal delimitado sobre áreas que já sofreram a conversão da vegetação nativa para a implantação da agropecuária. A Reserva Legal do imóvel não é contínua. A mesma é formada por 3 polígonos delimitados em regiões distintas do imóvel. Em 2 polígonos da RL foi observado essa situação, aonde um percentual da Reserva foi delimitado sobre áreas que possuem outro tipo de uso e cobertura do solo.
+
+Por fim, cumpre rechaçar a alegação de prescrição da pretensão punitiva do IBAMA, uma vez que tal questão em nada prejudica o direito vindicado na presente ação, a qual versa sobre a reparação de danos civis ambientais e não se sujeita à prescrição, nos termos da tese fixada pelo STF no Tema 999: “é imprescritível a pretensão de reparação civil de dano ambiental”
+
+Diante disso, afastadas as alegações de defesa, conclui-se que restam comprovadas nos autos a autoria e a materialidade do ilícito ambiental cometido pelos requeridos, qual seja o desmatamento de vegetação nativa sem a devida autorização do órgão competente, cabendo aos demandados a elaboração de projeto de recuperação da área desmatada, conforme coordenadas geográficas indicadas no processo administrativo.
+
+Cumpre realçar que não há nos autos elementos que demonstrem que a restauração in natura da área (art. 2º, XIV, Lei nº 9.985/00) não seja viável.
+
+II.2.3. Responsabilidade civil pelo dano material causado ao meio ambiente
+
+O tema central da controvérsia envolve a responsabilidade dos réus pelos danos ambientais decorrentes de corte raso de vegetação nativa típica do cerrado em área de 338,46 hectares, na Fazenda Buritirana - Município de Santa Filomena do Maranhão MA, sem autorização do órgão ambiental competente
+
+Os elementos da responsabilidade civil ambiental podem ser extraídos do art. 14, §1º da Lei da Política Nacional do Meio Ambiente (Lei nº 6.938/1981), de maneira que o responsável pelo ilícito ambiental, por meio das atividades consideradas lesivas ao meio ambiente, pessoa física ou jurídica, fica sujeito à obrigação de reparar os danos causados, independentemente da existência de culpa ou dolo.
+
+Superior Tribunal de Justiça já teve oportunidade de assentar em sede de Recurso Especial Repetitivo, no Tema n. 707, segundo o qual a responsabilidade por dano ambiental é objetiva e em sua modalidade mais rigorosa, ou seja, pelo risco integral, sendo, portanto, incabível a oposição de excludente de ilicitude:
+
+“a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar; b) em decorrência do acidente, a empresa deve recompor os danos materiais e morais causados e c)
+
+na fixação da indenização por danos morais, recomendável que o arbitramento seja feito caso a caso e com moderação, proporcionalmente ao grau de culpa, ao nível socioeconômico do autor, e, ainda, ao porte da empresa, orientando-se o juiz pelos critérios sugeridos pela doutrina e jurisprudência, com razoabilidade, valendo-se de sua experiência e bom senso, atento à realidade da vida e às peculiaridades de cada caso, de modo que, de um lado, não haja enriquecimento sem causa de quem recebe a indenização e, de outro, haja efetiva compensação pelos danos morais experimentados por aquele que fora lesado.” (STJ- Segunda Seção- Recurso Especial 1374284 / Mg Ministro Relator Luis Felipe Salomão, julgado em 27/08/2014, DJe 05/09/2014)
+
+Por outro turno, a responsabilidade civil solidária caracteriza-se pelo fato de que a sanção civil da indenização pode ser imputada, em pé de igualdade e de forma integral, a todos aqueles que, de qualquer forma, tenham contribuído para a consumação do dano ambiental, pouco importando, aqui, a maior ou a menor participação do poluidor para o ato lesivo, bem como a maior ou menor instrução do poluidor a respeito de sua atividade predatória do meio ambiente. Enfim, estando comprovada a autoria da lesão ao meio ambiente, quem quer que seja o poluidor, sempre, tem o dever legal e constitucional de arcar com a responsabilidade civil ambiental em sua inteireza.
+
+A responsabilidade ambiental, consoante previsto no art. 14, §1º, da Lei de Política Nacional de Meio Ambiente, tem a obrigação de reparar o poluidor direto e indireto, isto é, todos aqueles que de alguma forma contribuíram para a existência danosa da conduta são responsáveis pela reparação.
+
+Conforme se verifica do auto de infração e do relatório de fiscalização, os réus desmataram área de vegetação nativa sem a devida autorização. Portanto, é evidente o dano ambiental decorrente da ilegal supressão de vegetação nativa e o nexo de causalidade entre a conduta dos requeridos e o dano perpetrado.
+
+Ante à fundamentação, comprovados todos os elementos da responsabilidade civil (conduta, dano e nexo), resta incontroversa que a imputação de responsabilidade deve recair sobre os réus, cumprindo-lhes, além do dever de recomposição da área desmatada, a obrigação de reparação do dano ambiental, por meio do pagamento de indenização pelos danos morais e materiais que provocaram.
+
+II.2.4. Extensão/fixação da indenização
+
+São lícitos os pedidos aduzidos pelo autor de recomposição da lesão ao meio ambiente concomitante à indenização pecuniária, não sendo esta medida substitutiva, necessariamente, da obrigação de reparação in natura do dano, sob o argumento de configuração de bis in idem.
+
+A jurisprudência do Superior Tribunal de Justiça há muito reconhece a existência do dano ambiental em suas variadas dimensões, admitindo a cumulação da obrigação de fazer ou não fazer com a obrigação de pagar. O entendimento foi objeto da Súmula n. 629: “Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar.”
+
+No mesmo sentido decisão do Tribunal Regional Federal da 1ª Região, ao assentar que “Em matéria de danos ambientais, para os quais os requeridos não fizeram
+
+prova de pronta recuperação ou reparação, tem-se como cabível a cumulação dos deveres de reparar e de indenizar.” (TRF - PRIMEIRA REGIÃO - DÉCIMA-SEGUNDA TURMA - APELAÇÃO CIVEL (AC) 0000955-35.2016.4.01.3903 - DESEMBARGADORA
+
+FEDERAL RELATORA ANA CAROLINA ALVES ARAUJO ROMAN- PJe 05/07/2024)
+
+Com efeito, é cabível a cumulação da obrigação de fazer (reparação da área desmatada) com as obrigações de dar (dano material e moral), não se configurando a dupla punição pelo mesmo fato.
+
+A Constituição Federal, em seu art. 225, §3º, bem como a Lei n. 6938/81, em seu art. 4º, VII, e art. 14, § 1º, são claros quanto à necessidade de reparação integral do dano ambiental, de modo que se afigura legal a cumulação da obrigação de recuperação in natura do meio ambiente degradado com a compensação indenizatória em espécie.
+
+A possibilidade técnica, no futuro (prestação jurisdicional prospectiva), de restauração in natura nem sempre se mostra suficiente para reverter ou recompor integralmente, no terreno da responsabilidade civil, as várias dimensões do dano ambiental causado; por isso não exaure os deveres associados aos princípios do poluidor-pagador e da reparação integral.
+
+A recusa de aplicação ou aplicação parcial dos princípios do poluidor-pagador e da reparação integral arrisca projetar, moral e socialmente, a nociva impressão de que o ilícito ambiental compensa. Daí a resposta administrativa e judicial não passar de aceitável e gerenciável "risco ou custo do negócio", acarretando o enfraquecimento do caráter dissuasório da proteção legal, verdadeiro estímulo para que outros, inspirados no exemplo de impunidade de fato, mesmo que não de direito, do infrator premiado, imitem ou repitam seu comportamento deletério.
+
+A responsabilidade civil ambiental deve ser compreendida o mais amplamente possível, de modo que a condenação a recuperar a área prejudicada não exclua o dever de indenizar - juízos retrospectivo e prospectivo.
+
+A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização, em vez de considerar lesão específica já ecologicamente restaurada ou a ser restaurada, põe o foco em parcela do dano que, embora causada pelo mesmo comportamento pretérito do agente, apresenta efeitos deletérios de cunho futuro, irreparável ou intangível.
+
+Ademais, também deve ser reembolsado ao patrimônio público e à coletividade o proveito econômico do agente com a atividade ou empreendimento degradador (p. ex., madeira ou minério retirados irregularmente da área degradada ou benefício com seu uso ilegal para fim agrossilvopastoril, turístico, comercial).
+
+Nesse sentido, a jurisprudência do Superior Tribunal de Justiça (REsp 1180078/MG, Rel. Ministro Herman Benjamin, Segunda Turma, Julgado em 02/12/2010, Dje 28/02/2012): “A cumulação de obrigação de fazer, não fazer e pagar não configura bis in idem, porquanto a indenização não é para o dano especificamente já reparado, mas para os seus efeitos remanescentes, reflexos ou transitórios, com destaque para a privação temporária da fruição do bem de uso comum do povo, até sua efetiva e completa recomposição, assim como o retorno ao patrimônio público dos benefícios econômicos
+
+ilegalmente auferidos.”
+
+Assim, além da obrigação de recuperação ativa da área (elaboração de Plano de Recuperação de Áreas Degradadas - PRAD, cercamento da área, monitoramento, dentre outras medidas que compõem a pretensão de condenação em obrigação de fazer), deve o requerido interromper uso da área (obrigação de não fazer), inclusive com autorização para que as autoridades de fiscalização ambiental promovam a remoção de qualquer empecilho à regeneração natural (recuperação passiva).
+
+Quanto ao pedido de indenização por danos ambientais materiais, adoto os parâmetros indicados na Nota Técnica nº40/2019/COREC/CGBIO/DBFLO para recuperação de área alternativa do solo (acostado id 1366489247), que apresenta metodologia de cálculo que toma por referência o custo de recuperação da área, custo de cercamento, custo de plantio de mudas/semeadura direta, custo de manutenção e monitoramento, limitado aos valores requeridos na inicial.
+
+O estudo realizado na referida nota técnica fixou R$ 16.140,50 (dezesseis mil cento e quarenta reais e cinquenta centavos) como custo mínimo por hectare para recuperação ambiental do bioma cerrado (id 1366489247, fls. 11), parâmetro que ora adoto para fixar como o valor indenizável para cada hectare desmatado na área objeto do feito.
+
+No caso em tela, o valor da indenização pleiteada resulta da multiplicação da área desmatada (338,46 hectares) por esse montante, perfazendo o total de R$ 5.462.913,63 (cinco milhões quatrocentos e sessenta dois mil reais novecentos e treze reais e sessenta e três centavos).
+
+Nas hipóteses de descumprimento de obrigação de fazer de recuperação da área degradada é possível converter esta obrigação de fazer em seu equivalente pecuniário (art. 499 do Código de Processo Civil), que deve coincidir com os cálculos apresentados na referida nota técnica.
+
+Para a adequada recomposição da área, no caso de mora, devem os requeridos ser condenados a não usar a área desmatada ilegalmente, com a recuperação passiva da área (regeneração que ocorre pelas dinâmicas próprias da natureza e sem intervenção humana).
+
+II.2.5. Reparação pelos Danos Morais Coletivos
+
+De outra parte, também é efeito do dano ambiental, consubstanciado na destruição de 338,46 hectares de vegetação nativa, a violação injustificada do direito fundamental à sadia qualidade de vida pertencente à coletividade.
+
+No tocante ao dano moral difuso, no caso dos autos, o valor indenizatório deve reparar a significativa perda de nutrientes e do próprio solo como reflexos do dano ambiental, os reflexos na população local, a perda de capital natural, incremento de dióxido de carbono na atmosfera, diminuição da disponibilidade hídrica.
+
+Desse modo, o valor da indenização por danos morais coletivos deve ser fixado com base na gravidade do dano, no grau de culpa do ofensor e no porte
+
+socioeconômico do causador do dano, de modo a ser suficiente para reprovar a conduta ilícita. Nos termos da jurisprudência do STJ: “1. Os danos morais coletivos são presumidos. É inviável a exigência de elementos materiais específicos e pontuais para sua configuração. 2. A configuração dessa espécie de dano depende da verificação de aspectos objetivos da causa. Trata-se de operação lógica em que os fatos conhecidos permitem ao julgador concluir pela ocorrência de fatos desconhecidos (STJ - REsp: 1940030 SP 2021/0038297-6, Data de Julgamento: 16/08/2022, T2 - SEGUNDA TURMA, Data de Publicação: DJe 06/09/2022).
+
+Desta forma, considerando as particularidades do caso em comento, em especial a extensão e as consequências do dano, e o entendimento firmado pela Décima- Segunda Turma do TRF1, fixo a indenização por danos morais coletivos a serem pagos pelos demandados no patamar de 5% do valor da condenação dos danos materiais (AC 00121804220084013900 Desembargadora Federal Rosana Noya Alves Weibel Kaufmann PJe 05/07/2024)
+
+III. Dispositivo
+
+Diante do exposto, ACOLHO os embargos declaratórios id 2125849778 para, conferindo-lhes efeitos infringentes, indeferir os pedidos de produção de provas e designação de audiência de composição, CONFIRMO a medida liminar concedida e JULGO PARCIALMENTE PROCEDENTES os pedidos, nos termos do art. 487, inciso I, do Código de Processo Civil, para condenar RENATO PAPINI UCHÔA DA ROSA OITICICA e CARINA PAPINI OITICICA JATOBÁ ACHÔA a:
+
+i) na obrigação específica de fazer, consistente na recomposição e restauração (art. 2º, XIV, Lei nº 9.985/00) da área desmatada de 338,46 hectares, indicada no auto de infração e embargo ambientais apresentados na inicial;
+
+ii) referida obrigação será cumprida mediante a tomada das seguintes medidas:
+
+a) a elaboração e a apresentação de projeto de recuperação ao IBAMA, realizado por profissional habilitado, no prazo de 180 (cento e oitenta) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 2 (dois) anos - para a recuperação ambiental, a fim de que o IBAMA verifique o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá sob pena de multa diária de R$ 500,00 (quinhentos reais), em caso de descumprimento das obrigações acima enumeradas pelo requerido;
+
+c) o IBAMA terá o prazo de 90 (noventa) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência;
+
+iii) na hipótese que os réus já não mais sejam proprietários da área desmatada, condeno-os ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição ou restauração florestal (art. 2º, XIV, Lei nº 9.985/00) de área desmatada equivalente a 338,46 hectares, em local a ser indicado pelo IBAMA, devendo ser cumprido nos mesmos prazos e forma indicadas no item ii), sendo
+
+admissível a recuperação ambiental (art. 2º, XIII, Lei nº 9.985/00) alternativa dessa mesma área, caso a restauração seja impossível;
+
+iv) ao pagamento de indenização por danos materiais pelo ilícito ambiental, a qual fixo desde logo no valor de R$ 5.462.913,63 (cinco milhões quatrocentos e sessenta dois mil reais novecentos e treze reais e sessenta e três centavos), a ser atualizado, nos termos do Manual de Cálculos da Justiça Federal, desde a data de expedição da Nota Técnica nº40/2019/COREC/CGBIO/DBFLO, com juros desde o evento danoso, mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública); Considero como a data do evento danoso (infração ambiental) para fins de atualização da indenização objeto da presente condenação, a data do Auto de Infração;
+
+v) ao pagamento de danos morais coletivos, na proporção de 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal, mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+Como efeito automático desta sentença, determino a averbação de tais d e t e r m i n a ç õ e s
+
+n o
+
+C A R
+
+M A - 2 1 0 9 7 5 9 -
+
+B9CD.C740.238C.48F9.8304.6999.AFF1.E759, devendo constar:
+
+1. número deste processo;
+
+2. valor dos danos ambientais devidos pela área;
+
+3. valor do dano moral coletivo devido pela área;
+
+4. que essas medidas perduram até a comprovação do pagamento integral, recuperação do dano ambiental e integral regulamentação ambiental da área.
+
+Sem condenação em honorários e custas (STJ, EAREsp 962.250/SP, Rel.
+
+Ministro OG FERNANDES, CORTE ESPECIAL, julgado em 15/08/2018, DJe 21/08/2018).
+
+Cadastre-se nos autos o corpo de advogados constante no instrumento id 1483103873, conforme requerido na peça id 2125849778.
+
+Oficie-se à Desembargadora Federal DANIELE MARANHÃO COSTA, relatora do Agravo de Instrumento n. 1042663-10.2022.4.01.0000, noticiando-lhe a prolação da presente sentença, com cópia da mesma.
+
+Registre-se. Intimem-se.
+
+São Luiz/MA, na data da assinatura digital
+
+assinatura eletrônica
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal em Auxílio
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

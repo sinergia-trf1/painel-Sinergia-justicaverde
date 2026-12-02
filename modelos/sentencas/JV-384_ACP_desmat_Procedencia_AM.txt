@@ -1,0 +1,158 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-384
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1013564-95.2022.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 11/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Responsabilidade objetiva e risco integral; Inversão do ônus da prova
+Municípios citados: Canutama
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1013564-95.2022.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:SELENIA ANITELI CLAUDINO
+
+REPRESENTANTES POLO PASSIVO: TANIA BORGES DA COSTA - RO9380
+
+SENTENÇA
+
+1. RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal em desfavor de Selenia Aniteli Claudino, por meio da qual pretende a reparação pelo desmatamento de 51,9294 hectares de floresta nativa da região amazônica, no município de Canutama/AM.
+
+A parte autora requereu, além da inversão do ônus da prova, a condenação da requerida ao cumprimento de obrigação de não fazer, consistente em cessar imediatamente o desmatamento na área, ao cumprimento de obrigação de fazer, correspondente à recuperação da área degradada, mediante a aprovação de PRAD em até 60 (sessenta dias), ao pagamento de indenização pelos danos materiais (intermediários e residuais) no valor mínimo de R$ 557.724,64 (quinhentos e cinquenta e sete mil, setecentos e vinte e quatro reais e sessenta e quatro reais).
+
+A requerida apresentou contestação (Id 1561560920).
+
+O MPF apresentou réplica (Id 1704671572).
+
+A decisão de saneamento rejeitou a preliminar de ilegitimidade passiva, por corresponder a matéria de mérito, e deferiu o pedido de inversão do ônus da prova (Id 207431983).
+
+O MPF não requereu a produção de outras provas (Id 2078140149).
+
+Transcorreu o prazo sem manifestação da requerida.
+
+O MPF, em suas razões finais, requereu a procedência dos pedidos formulados na petição inicial (Id 2151153631).
+
+A parte ré não apresentou razões finais.
+
+É o relatório. Passo a decidir.
+
+2. FUNDAMENTAÇÃO
+
+A causa está apta ao imediato julgamento (CPC, art. 355, I).
+
+A conservação da Floresta Amazônica possui importância singular para a promoção do direito fundamental ao meio ambiente ecologicamente sadio e equilibrado, razão pela qual foi constitucionalmente declarada patrimônio nacional, cuja “utilização far-se-á, na forma da lei, dentro das condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais” (§4° do art. 225 da CRFB).
+
+É imperativo constitucional a proteção de integridade ecossistêmica da floresta, com vistas a preservar sua rica biodiversidade, manter seus ciclos hidrológicos e demais relevantes serviços ambientais, bem como para evitar que o avanço do desmatamento ilegal e degradação florestal possam comprometer os mecanismos biológicos, químicos e físicos que caracterizam a Amazônia como maior floresta tropical e úmida do planeta.
+
+As atividades consideradas lesivas ao meio ambiente sujeitam o infrator a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados, consoante o § 3º do citado artigo 225 da CF/88 e art. 14, §1° da Lei 6.938/1981. Logo, todo aquele que causa dano ao meio ambiente, direta ou indiretamente, fica sujeito à tríplice responsabilidade.
+
+Acrescente-se que o art. 26 da Lei n°12.651/2012 (Código Florestal) prevê a necessidade prévia de autorização do órgão ambiental competente para a prática de desmatamento.
+
+A lide versa sobre danos ambientais ocasionados pelo desmatamento da Floresta Amazônica, sem autorização da autoridade competente, no município de Canutama/AM , no patamar de 51,9294 hectares, atribuído à requerida Selenia Aniteli Claudino.
+
+2.1. Estão comprovados o desmatamento ilegal e não autorizado da área, bem como o respectivo dano ambiental, consistente no desmatamento de 51,9294 hectares de Floresta Amazônica, sem autorização da autoridade competente, no
+
+município de Canutama/AM. Neste sentido, fazem prova do desmatamento ilegal e danos à floresta Amazônica o Relatório de Fiscalização e a Carta Imagem Comparativa de Cobertura Vegetal (Id 1178477255, págs. 18/25).
+
+A área desmatada foi visualizada a partir de imagens obtidas pelo projeto PRODES/INPE, mediante o monitoramento por satélite do desmatamento por corte raso na Amazônia Legal, com utilização de “tecnologia geoespacial em que se pode identificar com precisão cirúrgica a área desmatada e sua extensão”.
+
+Quanto aos danos ambientais, o desmatamento ilícito afetou o equilíbrio do ecossistema amazônico, com perda de biodiversidade, com riscos ao ciclo hidrológico, além da possibilidade de alteração drástica e irreversível do clima do planeta.
+
+Logo, ficou demonstrado nos autos que houve o desmatamento não autorizado de Floresta Amazônica (infração ao disposto no art. 26 do Código Florestal), com danos ao meio ambiente ecologicamente sadio e equilibrado, sem autorização da autoridade competente.
+
+2.2. Quanto ao nexo causal, a parte autora instruiu a petição inicial com o Termo de Embargo UV201614 e pelo Auto de Infração nº E43A0100 (Id 1178477255, págs. 26/27). Destaque-se que a responsabilidade civil do causador do dano ambiental é objetiva, regida pela teoria do risco integral, a dispensar aferição de culpa, sendo suficiente demonstrar nexo de causalidade entre a conduta (omissiva ou comissiva) e o evento danoso. Nesse sentido é o posicionamento do STJ:
+
+AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DIREITO CIVIL E
+
+DIREITO AMBIENTAL. USINA HIDRELÉTRICA. CONSTRUÇÃO. PRODUÇÃO
+
+PESQUEIRA. REDUÇÃO. RESPONSABILIDADE OBJETIVA. DANO INCONTESTE. NEXO
+
+CAUSAL. PRINCÍPIO DA PRECAUÇÃO. INVERSÃO DO ÔNUS DA PROVA. CABIMENTO. PRECEDENTES. INOVAÇÃO EM RECURSO ESPECIAL. NÃO OCORRÊNCIA. 1. A Lei nº 6.938/1981 adotou a sistemática da responsabilidade objetiva, que foi integralmente recepcionada pela ordem jurídica atual, de sorte que é irrelevante, na espécie, a discussão da conduta do agente (culpa ou dolo) para atribuição do dever de reparação do dano causado, que, no caso, é inconteste. 2. [...]. 3. [...]. 4. [...]. (STJ, AgRg no AREsp 183.202/SP, 3ª Turma, Rel. Min. Ricardo Villas Bôas Cueva, DJe 13/11/2015) (g.n.).
+
+Ademais, “[a]s obrigações ambientais possuem natureza 'propter rem', sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente.” (Tema Repetitivo 1204)
+
+No caso, a requerida Selenia Aniteli Claudino foi a declarante do CAR da Fazenda Onça Parda e, ainda, confirmou ser proprietária do imóvel, alegando, no entanto, que alienou a fazenda ao senhor João Carlos em 3/9/2020, com quem não manteve mais contato (Id 1561560920). Todavia, a ré não se desincumbiu do ônus de comprovar a referida alienação (CPC, art. 373, III), e, ainda que assim não fosse, as imagens de satélite revelaram que os danos ambientais na área ocorreram entre os anos de 2019 e 2021 (Id 1178477255, pág. 24), período em grande parte coincidente com o domínio do bem reconhecido pela própria ré, não restando, portanto, de sua legitimidade passiva ad causam.
+
+Assim, presentes as premissas para responsabilidade civil por dano ambiental, impõe-se a condenação da requerida Selenia Aniteli Claudino em obrigações que possam, de forma eficaz, atender ao imperativo de manutenção da integridade da Floresta Amazônica.
+
+2.3. A parte autora pretende, em síntese, a condenação da requerida em diversas obrigações, para fins de reparação do danos ambientais, a saber: (a) obrigação de não fazer, consistente em cessar imediatamente o desmatamento na área; (b) obrigação de fazer, correspondente à recuperação da área degradada, mediante a aprovação de PRAD em até 60 (sessenta dias); e (c) ao pagamento de indenização pelos danos materiais (intermediários e residuais) no valor mínimo de R$ 557.724,64 (quinhentos e cinquenta e sete mil, setecentos e vinte e quatro reais e sessenta e quatro reais).
+
+O ordenamento jurídico admite cumular obrigações voltadas à reparação do dano ambiental (STJ, súmula 629), com vistas a tornar efetivo o primado da reparação integral (restitutio in integrum), inclusive com a admissão de condenação em indenização por dano moral coletivo (vide STJ, Resp n°1198727/MG e REsp n°1145083/MG). Ademais, deve ser dada primazia à recuperação in natura, como medida necessária à restituição da qualidade, atributos e funcionalidades do ecossistema afetado pelo desmatamento ilegal.
+
+Para tanto, além da obrigação de recuperação ativa da área (elaboração de PRAD, cercamento da área, monitoramento, dentre outras medidas que compõem a pretensão em condenação em obrigação de fazer), a parte autora pede que a requerida se abstenha de fazer uso da área (obrigação de não fazer), consistente na recuperação passiva, pretensões que devem ser acolhidas e cujo cumprimento e observância podem ser atribuídos à requerida.
+
+Por fim, quanto ao pedido de indenização por danos materiais (intermediário e residuais), deve-se avaliar se a área se encontra em recuperação ou não, o quantitativo de desmatamento e o custo de recuperação in natura. Tudo isso para que o valor tenha equivalência com a extensão dos danos verificados.
+
+A condenação na obrigação de pagamento indenizatório é medida prevista no art. 225, § 3º da Constituição da República (As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados ), com relação aos danos intermediários (pendentes entre a ocorrência da degradação e a reparação do meio ambiente) e residuais (impassíveis de recuperação), verbas que deverão integrar o total indenizatório.
+
+Da mesma forma, possui previsão no art. 3º da Lei n°7.347/85 (Lei de Ação Civil Pública) “A ação civil poderá ter por objeto a condenação em dinheiro ou o cumprimento de obrigação de fazer ou não fazer.”. Nesse sentido é o posicionamento do Colendo Superior Tribunal de Justiça: REsp 1198727/MG, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 14/08/2012, DJe 09/05/2013.
+
+Estas obrigações (fazer, não fazer e indenizar) devem ser acumuladas,
+
+mesmo na hipótese de se convolar a obrigação de fazer em seu correspondente pecuniário, com vistas à integral recomposição ambiental (restitutio in integrum) – inteligência da súmula 629 do STJ.
+
+Assim, para mensurar do valor indenizatório, deve-se considerar o fato de a conduta ilícita ter afetado o equilíbrio do ecossistema amazônico (afetando a preservação de sua biodiversidade), com riscos aos recursos hídricos e ao ciclo hidrológico, além da possibilidade de alteração drástica e irreversível do clima do planeta. Ademais, não consta dos autos elementos aptos a confirmar se a área degradada foi recuperada, o que contribui para o contínuo agravamento do dano ambiental.
+
+Para chegar-se ao quantum indenizatório, convém mais uma vez utilizar os parâmetros adotados na NOTA TÉCNICA n. 2001.000483/2016-33 DBFLO/IBAMA, que, como já destacado, quantificou o valor de R$ 10.742,00 (dez mil setecentos e quarenta e dois reais) como parâmetro para a indenização de cada hectare desmatado na Amazônia (v.g., TRF1, AC 1000211-06.2019.4.01.4101, 12ª Turma, Rel(a). Des(a). Fed(a). Rosana Noya Alves Weibel Kaufman, Data da Publicação: 28/2/2025).
+
+Dessa forma, cabível a condenação do requerido ao pagamento de indenização, por danos materiais, pelo desmatamento de 51,9294 hectares de floresta nativa do Bioma Amazônico, correspondente a R$ 557.724,64 (quinhentos e cinquenta e sete mil, setecentos e vinte e quatro reais e sessenta e quatro reais).
+
+3. DISPOSITIVO
+
+Ante o exposto, JULGO PROCEDENTES OS PEDIDOS contidos na inicial, para, resolvendo o mérito na forma do art. 487, I, do CPC, CONDENAR a ré Selenia Aniteli Claudino:
+
+3.1. À obrigação de CESSAR imediatamente os danos ambientais na área individualizada na inicial, sob pena de imposição de multa diária, pelo descumprimento da obrigação de não fazer, no valor de R$ 500,00 (quinhentos reais), nos termos do art. 537 do CPC;
+
+3.2. À obrigação de RECUPERAR 51,9294 hectares da área individualizada na exordial, conforme Plano de Recuperação de Área Degradada – PRAD, assinado por profissional habilitado, com anotação de responsabilidade técnica (ART), a ser apresentado ao IBAMA/AM, cabendo ao órgão ambiental avaliar e aprovar o PRAD, bem como acompanhar a sua execução. Prazo de 90 (noventa) dias, a contar do trânsito em julgado da sentença, sob pena de multa mensal de R$ 1.000,00 (mil reais), até atingir o valor de R$ 50.000,00 (cinquenta mil reais), em caso de desobediência, nos termos do art. 537 do CPC;
+
+Durante a execução do PRAD, a área em apreço não poderá ser utilizada pelos requeridos, permitindo-se a adequada recuperação ambiental.
+
+Com relação à obrigação de fazer, nelas incluídas a recuperação do meio ambiente degradado e a realização de medidas compensatórias, em caso de mora por parte do(s) condenado(s), ficam o(s) requerente(s), desde logo, autorizados a realizar as intervenções necessárias à melhor recomposição e compensação do bem ambiental,
+
+podendo se valer da colaboração de entidades públicas e privadas, atentando-se ao disposto nos artigos 249 e parágrafo único do Código Civil e 536 do Código de Processo Civil, com a conversão da obrigação de fazer em obrigação de pagar, pelo(s) executado(s), o valor total despendido nessa finalidade.
+
+3.3. Ao pagamento de indenização pelos danos materiais (intermediários e residuais), no valor de R$ 557.724,64 (quinhentos e cinquenta e sete mil, setecentos e vinte e quatro reais e sessenta e quatro reais), a serem atualizados (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (Art. 398, do Código Civil e Súmulas n. 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei nº 7.347/85.
+
+Considero como a data do evento danoso (infração ambiental) para fins de atualização da indenização objeto da presente condenação, a data mais antiga do demonstrativo ou imagem de satélite que comprova o dano, ou seja, 14 /8/2019.
+
+Como efeito automático desta sentença, determino a averbação de tais determinações no CAR da área, devendo constar:
+
+1. número deste processo;
+
+2. valor dos danos ambientais devidos pela área degradada;
+
+3. que essas medidas perduram até a comprovação do pagamento integral, recuperação do dano ambiental e integral regulamentação ambiental da área.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7.347/1985, aplicável por simetria - AgInt no REsp 1.531.578).
+
+Interposto recurso de apelação, intime-se a parte adversa para que, querendo, apresente as contrarrazões no prazo legal (CPC, art. 1.010, § 3º). Após, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intimem-se.
+
+Manaus/AM, data da assinatura eletrônica.
+
+LUIZ IZIDRO DA SILVA NETO
+
+Juiz Federal Substituto em auxílio
+
+Assinado eletronicamente por: LUIZ IZIDRO DA SILVA NETO - 11/04/2025

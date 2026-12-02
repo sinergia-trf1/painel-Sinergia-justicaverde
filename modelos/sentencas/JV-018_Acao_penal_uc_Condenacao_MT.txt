@@ -1,0 +1,215 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-018
+Ação penal · Unidades de conservação · Condenação
+Processo: 0000258-30.2019.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 06/04/2025
+Resultado: Condenação
+Temas: Unidades de conservação; Desmatamento, flora e madeira; APP e reserva legal
+Pontos enfrentados: Art. 38 a 50-A da Lei 9.605 (flora); Imagens de satélite (PRODES/DETER); Dosimetria da pena
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 0000258-30.2019.4.01.3605
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: JOAO SILVERIO DO PRADO
+
+Advogado do(a) REU: KEVEN JHONES RODRIGUES MARQUES - MT26189/O
+
+SENTENÇA
+
+I. Relatório
+
+O MINISTÉRIO PÚBLICO FEDERAL ofereceu denúncia em face de JOÃO SILVÉRIO DO PRADO, devidamente qualificado nos autos, imputando-lhe a prática do crime tipificado no art. 40, caput, da Lei nº 9.605/1998 (Lei de Crimes Ambientais), duas vezes, em concurso material, por ter supostamente causado dano direto à Unidade de Conservação APA Meandros do Araguaia, ao: (i) desmatar 17,24 hectares de vegetação nativa fora da área de preservação permanente e (ii) destruir 5,44 hectares de vegetação nativa em área de preservação permanente, sem autorização do órgão ambiental competente, nos meandros do Rio Araguaia, nas cidades de Cocalinho/MT e Nova Crixás/GO.
+
+Segundo a denúncia, durante operação de fiscalização realizada pelo Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) no período de 01/11/2017 a 08/11/2017, foram encontradas as áreas desmatadas no interior da APA Meandros do Araguaia, sendo lavrados os Autos de Infração nº 032309-B e nº 031685-B em desfavor do acusado.
+
+Na ocasião, o denunciado teria admitido aos agentes públicos que ocupou e desmatou a área sem licença ambiental, sendo informado que residia no local há aproximadamente oito anos.
+
+A denúncia foi recebida por este Juízo em decisão fundamentada em 03/03/2022 (id 953043658).
+
+Regularmente citado, o acusado permaneceu inerte, razão pela qual foi nomeado defensor dativo, Dr. Keven
+
+Jhones Rodrigues Marques (OAB/MT 26.189), que apresentou resposta à acusação, pleiteando preliminarmente a concessão de acordo de não persecução penal, e, quanto ao mérito, reservou-se para análise em sede de alegações finais.
+
+Na decisão de ID 953043658, este Juízo indeferiu o pedido de acordo de não persecução penal, sob o fundamento de que não seria possível sua aplicação retroativa após o recebimento da denúncia, conforme entendimento do Superior Tribunal de Justiça, ressalvando, no entanto, a possibilidade de novo pedido em caso de fixação de tese favorável pelo Supremo Tribunal Federal no HC 185.913/DF.
+
+Na audiência de instrução (ID 2065566649), foi inquirida a testemunha Moises Dias da Costa (servidor público federal lotado no ICMBio) e realizado o interrogatório do réu. Na fase do art. 402 do Código de Processo Penal, o MPF requereu a expedição de ofício ao ICMBio para apresentação de documentos (imagens de satélite) que comprovassem quando ocorreu o desmatamento que foi objeto do auto de infração, pedido deferido por este Juízo.
+
+Em resposta, o ICMBio apresentou a Informação Técnica nº 3/2024-NGI Meandros do Araguaia/GR- 3/GABIN/ICMBio (ID 2079554185), na qual concluiu que "o desmatamento da área objeto do Auto de Infração 031685-B ocorreu no período compreendido entre 8 de setembro de 2011 e 19 de novembro de 2011", baseando-se em análise multitemporal de imagens de satélite da série Landsat, Resourcesat-1, Google Earth Pro e Spot, que evidenciaram a supressão da vegetação nativa.
+
+Em alegações finais (ID 2084977674), o Ministério Público Federal pugnou pela condenação do réu nas penas do art. 40, caput, da Lei nº 9.605/98, duas vezes, em concurso material, sustentando estarem comprovadas a materialidade e a autoria delitivas.
+
+A defesa, por sua vez, apresentou alegações finais (ID 2094129147) requerendo a absolvição do réu, argumentando, em síntese: (i) ausência de materialidade, alegando que o crime previsto no art. 40 da Lei de Crimes Ambientais é de natureza material, exigindo para sua comprovação a realização de exame pericial direto, não sendo suficientes as imagens de satélite; (ii) subsidiariamente, a absorção do crime do art. 40 pelo crime do art. 64 da Lei de Crimes Ambientais (construir em solo não edificável); e (iii) caso condenado, a aplicação das atenuantes previstas no art. 14, I e IV, da Lei de Crimes Ambientais.
+
+É o relatório. DECIDO.
+
+II. Fundamentação
+
+II.1. Preliminares
+
+II.1.1. Da necessidade de perícia técnica para comprovação da materialidade
+
+Inicialmente, cumpre analisar a preliminar suscitada pela defesa, que alega ser imprescindível a realização de perícia técnica direta no local para a comprovação da materialidade do crime previsto no art. 40 da Lei 9.605/98, não sendo suficientes os autos de infração e relatórios de fiscalização, tampouco a análise de imagens de satélite.
+
+De fato, o art. 158 do Código de Processo Penal estabelece que "quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado".
+
+Contudo, o próprio Código de Processo Penal prevê exceção a essa regra no art. 167, segundo o qual "não sendo possível o exame de corpo de delito, por haverem desaparecido os vestígios, a prova testemunhal poderá suprir-lhe a falta".
+
+No caso em apreço, a fiscalização que gerou a lavratura dos autos de infração ocorreu em novembro de 2017, enquanto o desmatamento, conforme apurado pelo ICMBio, ocorreu entre setembro e novembro de 2011, ou
+
+1.
+
+2.
+
+3.
+
+seja, aproximadamente seis anos antes.
+
+Considerando esse significativo lapso temporal, mostra-se razoável a impossibilidade de realização de perícia técnica direta que pudesse atestar, com precisão, a data do desmatamento e a existência prévia de vegetação nativa no local.
+
+Nesse cenário, a análise multitemporal de imagens de satélite constitui método técnico-científico adequado e proporcional para a verificação das alterações na cobertura vegetal ao longo do tempo, especialmente quando realizado por órgão técnico especializado, como é o caso do ICMBio.
+
+A Informação Técnica nº 3/2024-NGI Meandros do Araguaia (ID 2079554185) foi elaborada com base em imagens de satélite de várias fontes (Landsat, Resourcesat-1, Google Earth Pro e Spot), utilizando metodologia científica de interpretação multitemporal, que permitiu concluir, com elevado grau de certeza, que a área estava coberta por vegetação nativa em setembro de 2011 e apresentava solo exposto em novembro do mesmo ano, com posterior utilização de fogo para limpeza em 2013 e conversão para pastagem.
+
+Esse documento, elaborado por profissional habilitado e com expertise na análise de dados geoespaciais, constitui meio de prova técnica que, nas circunstâncias específicas do caso, supre a exigência de perícia direta, especialmente quando corroborado por outros elementos de prova, como os autos de infração, relatórios de fiscalização e prova testemunhal.
+
+Rejeito, portanto, a preliminar suscitada pela defesa.
+
+II.2. Mérito
+
+II.2.1. Da tipificação e materialidade
+
+O art. 40, caput, da Lei nº 9.605/98 tipifica como crime a conduta de "causar dano direto ou indireto às Unidades de Conservação e às áreas de que trata o art. 27 do Decreto nº 99.274, de 6 de junho de 1990, independentemente de sua localização", cominando pena de reclusão de um a cinco anos.
+
+De acordo com o art. 2º, I, da Lei nº 9.985/2000 (Lei do Sistema Nacional de Unidades de Conservação), entende-se por unidade de conservação o "espaço territorial e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo Poder Público, com objetivos de conservação e limites definidos, sob regime especial de administração, ao qual se aplicam garantias adequadas de proteção".
+
+A materialidade do delito em análise está demonstrada pelos seguintes elementos de prova:
+
+Auto de Infração nº 032309-B (ID 362147941, fl. 9), lavrado em 06/11/2017, que registrou o desmatamento de 17,24 hectares no interior da APA Meandros do Araguaia, fora de área de preservação permanente;
+
+Auto de Infração nº 031685-B (ID 362147941, fl. 31), lavrado em 06/11/2017, que registrou o desmatamento de 5,44 hectares em área de preservação permanente no interior da APA Meandros do Araguaia;
+
+Informação Técnica nº 3/2024-NGI Meandros do Araguaia/GR-3/GABIN/ICMBio (ID 2079554185), que, através de análise multitemporal de imagens de satélite, concluiu que: a) "As imagens Spot de 2008 indicam a presença da vegetação nativa na APP do lago, mas não apresentaram resolução suficiente para indicar ou descartar a presença humana no local" (item 5); b) "A imagem do satélite Landsat 5 de 8 de setembro de 2011 indica que a área objeto do Auto de Infração 031685-B ainda estava coberta por vegetação nativa, mas com sinais de degradação em sua porção norte, possivelmente decorrente de queimadas" (item 6); c) "A imagem do satélite Landsat 7 de 19 de novembro de 2011 indica a presença
+
+4.
+
+de solo exposto decorrente de desmatamento da área em questão" (item 7); d) "No ano de 2013 foi utilizado fogo para limpar a área para a formação de pastagem, com pode ser observado na imagem do Google Earth Pro de 01 de outubro de 2012 (Figura 3) e do satélite Resourcesat de 18 de outubro de 2012 (Figura 4)" (item 8); e) "Atualmente a APP objeto do Auto de Infração 031685-B encontra-se coberta por pastagem, conforme imagem do Google Earth de 25 de julho de 2023 (Figura 5)" (item 9); f) "Diante do exposto, informo que o desmatamento da área objeto do Auto de Infração 031685-B ocorreu no período compreendido entre 8 de setembro de 2011 e 19 de novembro de 2011. Dessa forma, não pode ser considerada área consolidada conforme definição da Lei n° 12.651, de 25 de maio de 2012, devendo ser recuperada" (item 10).
+
+Depoimento da testemunha Moises Dias da Costa, servidor do ICMBio, que confirmou em juízo a realização da fiscalização e a constatação do desmatamento.
+
+Tais elementos, analisados em conjunto, comprovam de forma robusta a materialidade do delito, demonstrando que houve efetivo desmatamento de vegetação nativa no interior da Área de Proteção Ambiental Meandros do Araguaia, parte em área de preservação permanente, parte fora dela, no período compreendido entre setembro e novembro de 2011, sem autorização do órgão ambiental competente.
+
+II.2.2. Da autoria
+
+Quanto à autoria, o conjunto probatório aponta de forma conclusiva para a responsabilidade do réu JOÃO SILVÉRIO DO PRADO.
+
+A testemunha Moises Dias da Costa, servidor do ICMBio, afirmou em juízo que, durante a fiscalização realizada em novembro de 2017, encontrou o réu no local, o qual informou estar na posse do imóvel há aproximadamente oito anos, tendo construído um rancho à margem do lago e desmatado a área sem a devida licença ambiental.
+
+Em seu interrogatório judicial, o réu apresentou versões contraditórias. Inicialmente, admitiu ter construído um rancho no local sem a devida autorização e realizado um "pequeno desmatamento" para criação de porcos e galinhas. Posteriormente, alegou que a área em questão teria sido invadida por grileiros para plantação de melancias, versão que se mostra incompatível com os registros fotográficos obtidos durante a fiscalização, que demonstram o local desmatado para formação de pastagem, sem qualquer indício de cultivo de melancias.
+
+Além disso, a informação prestada pelo próprio réu aos fiscais, de que estaria na posse do imóvel há cerca de oito anos (ou seja, desde aproximadamente 2009), aliada ao fato de que o desmatamento ocorreu entre setembro e novembro de 2011, reforça a conclusão de que foi ele o responsável pela conduta ilícita.
+
+A alegação defensiva de que o réu não seria o autor do desmatamento não encontra respaldo nas provas dos autos, sendo mero álibi destituído de suporte probatório, enquanto a versão acusatória está amparada em elementos concretos, como a presença do réu no local, sua admissão parcial dos fatos e a convergência temporal entre sua posse sobre a área e o período em que ocorreu o desmatamento.
+
+Assim, tenho por comprovada a autoria do delito.
+
+II.2.3. Da tese defensiva de absorção do crime do art. 40 pelo crime do art. 64 da Lei 9.605/98
+
+A defesa sustenta, subsidiariamente, que o crime do art. 40 da Lei 9.605/98 (dano a unidade de conservação) deveria ser absorvido pelo crime do art. 64 do mesmo diploma legal (construir em solo não edificável por seu valor ecológico), invocando precedente do Superior Tribunal de Justiça (REsp nº 1.925.717/SC).
+
+O art. 64 da Lei 9.605/98 tipifica a conduta de "promover construção em solo não edificável, ou no seu entorno, assim considerado em razão de seu valor paisagístico, ecológico, artístico, turístico, histórico, cultural, religioso, arqueológico, etnográfico ou monumental, sem autorização da autoridade competente ou em desacordo com a
+
+concedida".
+
+No caso concreto, não há elementos suficientes para caracterizar a conduta principal do réu como "promover construção em solo não edificável". Pelo contrário, as provas demonstram que a conduta preponderante foi o desmatamento de extensa área (mais de 22 hectares no total) para fins de formação de pastagem, sendo a construção de um rancho apenas aspecto secundário e incidental.
+
+Além disso, o precedente invocado pela defesa (REsp nº 1.925.717/SC) trata de situação distinta, na qual a ação principal do agente foi a construção irregular em unidade de conservação, enquanto no presente caso a ação principal foi o desmatamento para formação de pastagem.
+
+A aplicação do princípio da consunção pressupõe que o crime absorvido (no caso, dano a unidade de conservação) seja meio necessário ou fase normal de preparação ou execução do crime principal (no caso, construir em solo não edificável). No entanto, na situação em análise, observa-se o inverso: a eventual construção é que seria acessória ao desmatamento, e não o contrário.
+
+Rejeito, portanto, a tese defensiva de absorção.
+
+II.2.4. Do concurso de crimes
+
+O Ministério Público Federal imputou ao réu a prática de dois crimes em concurso material: (i) desmatar 17,24 hectares de vegetação nativa fora da área de preservação permanente e (ii) destruir 5,44 hectares de vegetação nativa em área de preservação permanente, ambos no interior da APA Meandros do Araguaia.
+
+Embora tenham sido lavrados dois autos de infração distintos (um para o desmatamento fora de APP e outro para o desmatamento em APP), entendo que, do ponto de vista penal, trata-se de crime único, consistente em causar dano à Unidade de Conservação APA Meandros do Araguaia por meio do desmatamento de vegetação nativa.
+
+O tipo penal do art. 40 da Lei 9.605/98 criminaliza o dano à unidade de conservação como um todo, não fazendo distinção entre danos causados em diferentes áreas dentro da mesma unidade. A diferenciação entre área de preservação permanente e área comum, embora relevante para fins administrativos e para valoração da conduta na dosimetria da pena, não configura, por si só, pluralidade de crimes quando as condutas foram praticadas no mesmo contexto fático e com unidade de desígnios.
+
+Aplicando a teoria da unidade natural da ação, constata-se que os desmatamentos em área de APP e fora dela, realizados na mesma época e no mesmo contexto, constituem uma só conduta para fins penais, incidindo o tipo penal do art. 40 da Lei 9.605/98 uma única vez, sem concurso de crimes.
+
+II.3. Conclusão
+
+Ante o exposto, comprovadas a materialidade e a autoria do crime previsto no art. 40, caput, da Lei nº 9.605/98, e afastadas as teses defensivas, a condenação do réu é medida que se impõe.
+
+III. DISPOSITIVO
+
+Ante o exposto, JULGO PROCEDENTE a pretensão punitiva estatal para CONDENAR o réu JOÃO SILVÉRIO DO PRADO como incurso nas penas do art. 40, caput, da Lei nº 9.605/98, passando à dosimetria da pena:
+
+III.1. Dosimetria da pena
+
+Na primeira fase, analiso as circunstâncias judiciais do art. 59 do Código Penal:
+
+a) Culpabilidade: o grau de reprovabilidade da conduta não excede o normal ao tipo penal, não merecendo maior censurabilidade por este vetor;
+
+b) Antecedentes: não há registro de condenações com trânsito em julgado anterior aos fatos, sendo o réu primário;
+
+c) Conduta social e personalidade: não existem elementos nos autos que permitam valoração segura desses vetores;
+
+d) Motivos do crime: comuns à espécie delitiva, visando à exploração econômica da área mediante conversão em pastagem;
+
+e) Circunstâncias do crime: desfavoráveis, considerando a grande extensão da área desmatada (mais de 22 hectares no total) e o fato de parte do desmatamento ter ocorrido em área de preservação permanente, intensificando a reprovabilidade da conduta;
+
+f) Consequências do crime: graves, considerando o dano ambiental causado e a dificuldade de recuperação da área, conforme apontado pelo ICMBio na Informação Técnica nº 3/2024, que concluiu que a área "deve ser recuperada";
+
+g) Comportamento da vítima: inaplicável, por se tratar de crime contra bem jurídico difuso.
+
+Considerando a valoração negativa das circunstâncias e consequências do crime, fixo a pena-base em 1 (um) ano e 6 (seis) meses de reclusão.
+
+Na segunda fase, reconheço a atenuante prevista no art. 14, inciso I, da Lei 9.605/98 (baixo grau de instrução ou escolaridade do agente), inferido pelo contexto dos autos e pela atividade de subsistência realizada pelo réu, reduzindo a pena em 3 (três) meses, resultando em 1 (um) ano e 3 (três) meses de reclusão.
+
+Na terceira fase, não há causas de aumento ou diminuição de pena a serem consideradas, tornando definitiva a pena de 1 (um) ano e 3 (três) meses de reclusão.
+
+III.2. Regime de cumprimento e substituição da pena
+
+Fixo o regime inicial aberto para cumprimento da pena privativa de liberdade, nos termos do art. 33, § 2º, alínea "c", do Código Penal.
+
+Presentes os requisitos do art. 44 do Código Penal, substituo a pena privativa de liberdade por duas restritivas de direitos, consistentes em:
+
+a) Prestação de serviços à comunidade, a ser cumprida em entidade ambiental a ser designada pelo Juízo da Execução, à razão de uma hora de tarefa por dia de condenação;
+
+b) Prestação pecuniária no valor de 5 (cinco) salários mínimos, a ser destinada a entidade ambiental a ser indicada pelo Juízo da Execução.
+
+III.3. Providências finais
+
+Condeno o réu ao pagamento das custas processuais, suspendendo a exigibilidade pelo prazo de 5 anos, nos termos do art. 98, § 3º, do Código de Processo Civil, c/c art. 3º do Código de Processo Penal, tendo em vista a condição econômica do réu e sua representação por defensor dativo.
+
+Após o trânsito em julgado:
+
+a) Lance-se o nome do réu no rol dos culpados;
+
+b) Comunique-se ao Instituto Nacional de Identificação para fins de registro;
+
+c) Comunique-se à Justiça Eleitoral para os fins do art. 15, III, da Constituição Federal;
+
+d) Expeça-se guia de execução penal ao Juízo competente.
+
+Publique-se. Registre-se. Intimem-se.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 06/04/2025

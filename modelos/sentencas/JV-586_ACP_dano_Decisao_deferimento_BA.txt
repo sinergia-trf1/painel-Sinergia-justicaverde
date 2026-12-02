@@ -1,0 +1,89 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-586
+Decisão · Ação civil pública · Dano ambiental e responsabilidade civil
+Processo: 1081290-14.2021.4.01.3300
+Juízo: 1ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Decisão · Data: 17/04/2025
+Resultado: Decisão: deferimento
+Temas: Dano ambiental e responsabilidade civil
+Pontos enfrentados: Tutela de urgência na sentença
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1081290-14.2021.4.01.3300
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:AWS ENGENHARIA, CONSULTORIA, INSPECAO E CERTIFICACAO LTDA - ME e outros
+
+DECISÃO
+
+I - RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal, em face de OOS INTERNATIONAL DO BRASIL SERVIÇOS MARÍTIMOS LTDA, SEAAX COMÉRCIO E
+
+SERVIÇOS TÉCNICOS LTDA, AWS ENGENHARIA, CONSULTORIA, INSPEÇÃO E
+
+CERTIFICAÇÃO LTDA, e MOSCHEN & OLIVEIRA SOLUÇÕES AMBIENTAIS LTDA, objetivando a responsabilização civil das referidas empresas por danos ambientais decorrentes da introdução e proliferação da espécie exótica Coral-Sol (Tubastraea spp) na Baía de Todos os Santos, sem a devida autorização ambiental.
+
+A ação foi fundamentada nos elementos apurados no Inquérito Civil nº 1.14.000.002489/2019- 21, instaurado pelo Ministério Público Federal após o recebimento de cópias dos Autos de Infração expedidos pelo IBAMA. Alega o Parquet que as rés teriam apresentado informações enganosas ao IBAMA com o fim de obter a declaração de “Nada a Opor” para o fundeio da plataforma flutuante OOS GRETHA no local conhecido como Ancoradouro de Salvador, localizado na referida baía.
+
+Segundo a narrativa inicial (ID 780266487), a limpeza do casco da plataforma foi realizada de forma deficiente, o que resultou na permanência de organismos incrustantes, notadamente espécimes do coral-sol, que teriam sido introduzidos no ambiente marinho da baía, contribuindo para o agravamento de um processo de bioinvasão já em curso. Argumenta o MPF que a responsabilidade pelas consequências ambientais é solidária entre todas as empresas envolvidas, uma vez que estas atuaram de forma concertada no fornecimento de documentos e declarações falsos ao órgão ambiental competente.
+
+Na inicial, requer-se a concessão de tutela de urgência para imposição de medidas emergenciais de contenção e limpeza, além da condenação das demandadas à reparação dos danos ambientais causados, mediante apresentação de plano definitivo de remediação ambiental, indenização pecuniária e implementação de ações compensatórias.
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+1ª Vara Federal Cível da SJBA
+
+O valor da causa foi fixado em R$ 900.000,00 (novecentos mil reais) (ID 780266487).
+
+Em 01/11/2023, foi proferido despacho (ID 1893004649), diante do lapso temporal decorrido desde a propositura da ação, para que o Ministério Público Federal esclarecesse, em quinze dias, se ainda possui interesse no prosseguimento do feito, considerando a possível perda de objeto.
+
+Em resposta, o MPF apresentou manifestação (ID 1901582664) na qual reitera, com base em pareceres técnicos e evidências científicas constantes nos autos, que subsiste o interesse processual, uma vez que não houve qualquer ação reparadora ou mitigatória por parte das empresas. Destaca-se na referida manifestação o conteúdo do Laudo Técnico nº 212/2021 – ANPMA/CNP, que atestou a ineficácia do procedimento de limpeza da embarcação, evidenciando que menos de 50% da superfície foi efetivamente tratada, além da existência de risco de agravamento da degradação ambiental em razão do aumento da diversidade genética das colônias invasoras.
+
+O MPF enfatiza que o Coral-Sol, enquanto espécie exótica invasora, possui características de alta fecundidade, crescimento acelerado e resistência ecológica, fatores que tornam sua presença especialmente danosa aos ecossistemas costeiros brasileiros. Sustenta ainda que, mesmo na ausência de comprovação do nexo causal direto e quantificável, o risco potencial de dano ambiental configura fundamento suficiente para a responsabilização das empresas demandadas, à luz da teoria do risco integral adotada na jurisprudência pátria para casos de dano ambiental.
+
+Ao final, pugna o Ministério Público Federal pela continuidade do feito, com a citação das demandadas para apresentação de defesa.
+
+É o relatório. Decido.
+
+Cuida-se de ação civil pública ajuizada pelo Ministério Público Federal em face das empresas acima nominadas, com pedido de tutela de urgência, em razão de condutas que teriam resultado na introdução e proliferação da espécie exótica invasora Coral-Sol (Tubastraea spp) na Baía de Todos os Santos, em decorrência da apresentação de documentos com informações enganosas ao IBAMA, visando obter licença para fundeio da plataforma flutuante OOS GRETHA.
+
+A parte autora sustenta que a limpeza realizada no casco da embarcação foi deficiente, o que possibilitou a fixação de organismos invasores, fato comprovado por documentos técnicos e laudos ambientais constantes dos autos, em especial o Laudo Técnico nº 212/2021 – ANPMA/CNP, que aponta a permanência de colônias exóticas e os riscos de agravamento do dano ambiental decorrentes da presença do coral-sol.
+
+É sabido que o meio ambiente equilibrado constitui direito fundamental (CF, art. 225) e que a tutela jurisdicional preventiva e reparatória do dano ambiental é de natureza pública, coletiva e indisponível, legitimando, inclusive, a concessão de medidas de urgência para evitar agravamento da degradação já verificada.
+
+Nos termos do art. 300 do CPC, a tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo. Presentes tais requisitos, passo à análise do pedido liminar.
+
+A documentação que acompanha a exordial revela que, além de indícios suficientes da ocorrência de conduta ilícita ambiental por parte das empresas rés, há ainda risco de progressão do dano causado pela proliferação da espécie exótica, cuja contenção, segundo os elementos técnicos constantes dos autos, exige ação imediata.
+
+Assim, visando preservar a integridade do ecossistema local, evitar agravamento do quadro de bioinvasão e assegurar a efetividade da tutela jurisdicional final, DEFIRO, com base no art. 300
+
+do CPC e art. 12 da Lei nº 7.347/85, o pedido de tutela de urgência, para determinar que as rés:
+
+I – Apresentem, no prazo de 60 (sessenta) dias, plano emergencial de contenção da espécie exótica Coral-Sol, com cronograma de execução, métodos técnicos a serem utilizados e acompanhamento por profissional habilitado em biologia marinha ou oceanografia, submetido à aprovação do IBAMA ou outro órgão ambiental competente.
+
+II – Realizem a execução do plano emergencial imediatamente após sua aprovação, com posterior comprovação documental das medidas implementadas, no prazo de 15 (quinze) dias após o término da execução.
+
+III – Apresentem, no prazo de 60 (sessenta) dias, relatório circunstanciado sobre eventuais ações já adotadas para mitigação ou contenção do dano ambiental em questão, com anexação de documentos comprobatórios, fotografias e laudos técnicos.
+
+IV – Ficam sujeitas ao pagamento de multa diária no valor de R$ 1.000,00 (mil reais) por descumprimento de quaisquer das obrigações liminarmente impostas, limitada no primeiro momento a R$ 100.000,00, sem prejuízo de nova cominação e de responsabilização por crime de desobediência (art. 536, §1º, CPC).
+
+Citem-se as rés para contestarem a ação no prazo legal, sem prejuízo do imediato cumprimento da presente decisão.
+
+Publique-se. Registre-se. Intime-se.
+
+Brasília – DF, data da assinatura digital.
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 17/04/2025

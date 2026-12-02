@@ -1,0 +1,254 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-360
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1010390-26.2024.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 11/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Dano moral coletivo
+Pontos enfrentados: Dano moral coletivo; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Recuperação da área e PRAD; Obrigação propter rem; Nexo causal; Inversão do ônus da prova; Embargo da área
+Municípios citados: Guajará-Mirim, Brasil Novo
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1010390-26.2024.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ROGERIO LAMARTINE RODRIGUES PINHEIRO
+
+REPRESENTANTES POLO PASSIVO: THAYSA LAZZARIN PEREIRA - RO12555 e WELINTON DE LIMA FREITAS - RO11716
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação civil pública por dano ambiental proposta pelo MINISTÉRIO PÚBLICO FEDERAL contra ROGERIO LAMARTINE RODRIGUES PINHEIRO, objetivando a condenação do réu em obrigação de fazer, consistente em recuperar a área degradada, bem como obrigação de pagar quantia certa correspondente ao dano material derivado do desmatamento e ao dano moral coletivo.
+
+O autor alega que, entre maio de 2020 e abril de 2024, em imóvel situado na zona rural do município de Guajará-Mirim/RO, na Gleba Federal Dois de Maio, com coordenadas geográficas de latitude 11° 44' 12,314"S e de longitude 64° 53' 33,933"W, a parte requerida desmatou o equivalente a 146,81 hectares de floresta nativa em terras de domínio público, sem autorização do órgão competente.
+
+Por tais fatos, aduz que o autor deve responder integralmente pelo dano constatado.
+
+Em razão da operação, houve a lavratura do Auto de Infração n.º 1ZXRXQCL e do Termo de Embargo n.º WOTT4JOI.
+
+Inicial instruída com documentos.
+
+Foi deferida a inversão do ônus da prova e concedida, em parte, a tutela provisória, para determinar ao Requerido a retirada de todo o rebanho bovino da área objeto desta ação, no prazo de 30 (trinta) dias (ID 2140877090).
+
+Houve a expedição de carta precatória para citação (ID 2142834049).
+
+Devidamente citado, o réu apresentou contestação (ID 2160954505), alegando, preliminarmente: inépcia da inicial por cumulação indevida de pedidos; inadequação do pedido de danos morais coletivos; ausência de interesse processual. No mérito, defende: que não há dano moral coletivo; que o valor da indenização é exorbitante; que é impossível a restituição integral ao status quo ante; que são indevidos os danos intermediário e residual; e que o custo social do ilícito ambiental carece de embasamento jurídico e técnico.
+
+O MPF apresentou réplica (ID 2161696472).
+
+O réu propôs acordo (ID 2162358382), mas foi rejeitado pelo MPF (ID 2162682214).
+
+O juízo rejeitou as preliminares da contestação e indeferiu o pedido de justiça gratuita do réu (ID 2165590531).
+
+O réu propôs novamente acordo (ID 2171193191), mas foi rejeitado pelo MPF (ID 2171545888).
+
+Intimadas, as partes não requereram provas a serem produzidas.
+
+Os autos foram conclusos para julgamento.
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+II. 1 - Pedido de reparação in natura
+
+As preliminares já foram devidamente enfrentadas (ID 2165590531).
+
+Não havendo mais provas a serem produzidas, passo ao julgamento antecipado, nos termos do art. 355, inciso I, do CPC.
+
+Em se tratando de reparação por dano ambiental, a responsabilidade é objetiva, ou seja, independe da existência de dolo ou culpa por parte do agente causador. Basta que exista uma ação ou omissão que resulte em dano ao meio ambiente, provando-se apenas o nexo de causalidade entre a conduta e o resultado. É o que preconizam os arts. 4°, inciso VII, e 14, § 1°, da Lei n. 6.938/1981, em consonância com o art. 225, §3º, da Constituição:
+
+Art 4º - A Política Nacional do Meio Ambiente visará:
+
+(…)
+
+VII - à imposição, ao poluidor e ao predador, da obrigação de recuperar e/ou indenizar os danos causados e, ao usuário, da contribuição pela utilização de recursos ambientais com fins econômicos.
+
+Art 14 - Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental sujeitará os transgressores: (...)
+
+§ 1º - Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade. O Ministério Público da União e dos Estados
+
+terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente.
+
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+(…)
+
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+No que concerne a desmatamento irregular, “a obrigação de regenerar a área adere à coisa, por sua natureza propter rem, sendo desinfluente perquirir se o possuidor/proprietário foi o responsável pelo desmatamento, haja vista a impossibilidade de se permitir que o dano se perpetue e a necessidade de regularizar o passivo florestal” (TRF1, AC 1000010-60.2018.4.01.3903, j. 17/06/2020).
+
+Como as obrigações ambientais possuem natureza propter rem, é possível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor. (Súmula 623, Primeira Seção, DJe 17/12/2018).
+
+Nesse sentido é o Tema Repetitivo 1204 do Superior Tribunal de Justiça, firmado no REsp 1953359/SP, no qual se fixou a seguinte tese jurídica: “As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente”.
+
+Esse regime de responsabilização do proprietário ou possuidor do bem degradado, independentemente de ter sido o autor do ato lesivo ao ambiente, foi positivado pela Lei n. 12.651/2012, conforme se observa em seus arts. 2°, § 2°, 7°, § 2°, e 66, § 1°. O regramento exposto tem como objetivo assegurar a efetiva proteção do bem jurídico tutelado.
+
+Assim, o reconhecimento da responsabilidade civil por desmatamento irregular depende da demonstração de dois requisitos: que (i) ocorreu o dano ambiental e (ii) o réu é proprietário/possuidor da área degradada, foi proprietário/possuidor ao tempo da degradação ou praticou os atos de degradação.
+
+Com relação ao primeiro requisito, o dano ambiental foi comprovado por meio do Auto de Infração nº. 1ZXRXQCL e do Termo de Embargo nº. WOTT4JOI, lavrados em virtude de o réu ter destruído 146,81 hectares de floresta nativa de Bioma Amazônico, objeto de especial preservação, sem autorização da autoridade ambiental competente.
+
+Segundo o Relatório de Fiscalização do IBAMA:
+
+“(...)
+
+Materialização das Infrações
+
+Com base na análise multitemporal de imagens de satélite Sentinel-2, entre os períodos de 28/05/2020 e 22/06/2023, apresentada na carta-imagem ID 11316018, anexada a este Relatório, foi detectada a destruição de vegetação nativa em áreas que totalizam 146,81 hectares no imóvel rural declarado no Cadastro Ambiental Rural Federal, denominado Lotes 39, 41 e 43 - Gleba 02 de Maio (CAR: RO-1100106-BCD361830E1B4208ABAAE0A8DB330AC0), localizado no município de Guajará-Mirim, Estado de Rondônia.
+
+Consta no CAR que o imóvel denominado Lotes 39, 41 e 43 - Gleba 02 de Maio é de titularidade/posse de Rogério Lamartine Rodrigues Pinheiro, CPF nº 677.991.406-15. Consta o registro de que o próprio Sr. Rogério Lamartine R. Pinheiro foi o declarante das informações constantes no SICAR, não havendo, desta forma, incertezas ou eventual desconfiança sobre os dados ali registrados. (...)
+
+As imagens obtidas por meio de controle remoto demonstram, com clareza, a alteração da cobertura vegetal no local da autuação.
+
+A utilização de imagens de satélite como subsídio para identificação de áreas ilicitamente desmatadas constitui meio de prova idôneo, à disposição de ambas as partes. Nesse sentido:
+
+PROCESSUAL CIVIL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DESMATAMENTO NA
+
+AMAZÔNIA. ESTADO DO PARÁ. RESPONSABILIDADE CIVIL PELA DEGRADAÇÃO
+
+AMBIENTAL. ILEGITIMIDADE PASSIVA AD CAUSAM. EXISTÊNCIA DO DANO.
+
+IMPOSSIBILIDADE DE REVISÃO DE DOCUMENTOS PÚBLICOS. MAPAS E IMAGENS DE
+
+SATÉLITE. ART. 405 DO CÓDIGO DE PROCESSO CIVIL DE 2015. SÚMULA 7 DO STJ. (…)
+
+[C]onsoante o art. 405 do CPC/2015, laudo, vistoria, relatório técnico, auto de infração, certidão, fotografia, vídeo, mapa, imagem de satélite, declaração e outros atos elaborados por agentes de qualquer órgão do Estado possuem presunção (relativa) de legalidade, legitimidade e veracidade, por se enquadrarem no conceito geral de documento público. Tal qualidade jurídica inverte o ônus da prova, sem impedir, por óbvio, a mais ampla sindicância judicial. (...). 5. Em época de grandes avanços tecnológicos, configuraria despropósito ou formalismo supérfluo negar validade plena a imagens de satélite e mapas elaborados a partir delas. Ou, em casos de desmatamento apontados por essas ferramentas altamente confiáveis, exigir a realização de prova testemunhal ou pericial para corroborar a degradação ambiental. (…) (STJ, REsp 1778729/PA, Relator: Ministro Herman Benjamin, Segunda Turma, data de julgamento: 10/09/2019, publicação: DJe 11/09/2020).
+
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. PROJETO AMAZÔNIA PROTEGE.
+
+INDEFERIMENTO DA PETIÇÃO INICIAL. AUSÊNCIA DE DOCUMENTOS INDISPENSÁVEIS À
+
+PROPOSITURA DA AÇÃO. INOCORRÊNCIA. SENTENÇA REFORMADA. (...) 3. As imagens de satélite são documentos que comprovam a materialidade do dano com precisão inquestionável, e viabilizam o impulso do Estado Juiz na busca da verdade material; quando possível o direcionamento da pretensão a determinado infrator. (…) (TRF1, AC:
+
+10001261420194014200, Relatora: Desembargadora Federal Daniele Maranhão Costa, Quinta Turma, data de julgamento: 14/04/2021, publicação: PJe 28/04/2021).
+
+O Laudo de Perícia Criminal Federal (LAUDO N° 0353/2024 - SETEC/SR/PF/RO) aponta as conclusões a seguir:
+
+“(...)
+
+III. 3 – Resultados do exame por meio de geoprocessamento Com as imagens orbitais foi possível verificar as diferenças na radiação eletromagnética refletida pela superfície terrestre na área objeto deste laudo. A delimitação da área autuada foi estabelecida por meio da morfologia dos danos observados no decorrer do tempo e dos dados
+
+constantes do Auto de Infração nº 1ZXRXQCL/IBAMA de 15/08/2023 e documentos anexos, certificando que a autuação é condizente com a realidade constatada. O histórico do desmatamento e do impedimento de regeneração foram organizados e dispostos na Tabela 2 (Figuras 04 a 11).
+
+Tabela 2 - Progressão do desmatamento na área autuada, por meio de interpretação de imagens do satélite Planet Scope, período de Maio de 2020 a Abril de 2024.
+
+Data Desmate total (ha) Incremento em relação ao período anterior (ha) Mai/2020 0,00 0,00 Ago/2020 28,46 28,46 Out/2020 56,34 27,88 Jul/2021 105,68 49,34 Ago/2021 119,00 13,32 Ago/2022 146,81 27,81 Set/2023 146,81 0,00 Abr/2024 146,81 0,00
+
+(...)
+
+IV – RESPOSTAS AOS QUESITOS
+
+Em face dos exames realizados e por tudo o quanto pôde ser constatado, o signatário passa a responder aos quesitos formulados, da forma como segue:
+
+1) Qual a descrição e caracterização da área em questão?
+
+Trata-se de área situada a cerca de 120 quilômetros, em linha reta, ao sul de Guajará-Mirim/RO, na região do distrito de Surpresa, localizada na Gleba Federal Dois de Maio (Figura 2), sob responsabilidade do INCRA, tendo como ponto de referência as coordenadas geodésicas: Latitude 11° 44' 12,314" Sul, Longitude 64° 53' 33,933" Oeste (datum horizontal SIRGAS 2000), descritas no Auto de Infração n° 1ZXRXQCL (fl. 7), lavrado pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em 15/08/2023, o qual originou o Termo de Embargo nº WOTT4JOI, de 15/08/2023 (fl. 8) tendo como autuado ROGÉRIO LAMARTINE RODRIGUES PINHEIRO, CPF 677.991.406-15, RG 196376 SESDEC/RO. O local caracteriza-se como bioma Amazônico, fitofisionomia Floresta Ombrófila e sua fauna silvestre associada.
+
+(...)”
+
+Além disso, as imagens de satélite, presentes no referido Laudo de Perícia Criminal, mostram claramente o desmatamento na área da autuação.
+
+Quanto ao segundo requisito, os mesmos documentos já mencionado apontam sobreposição do polígono desmatado com áreas inscritas no Cadastro Ambiental Rural – CAR e no Sistema Nacional de Certificação Imóveis (SNCI/INCRA) em nome de Rogerio Lamartine Rodrigues Pinheiro, CPF 677.991.406-15, com Registro no CAR: RO-1100106-BCD3.6183.0E1B.4208.ABAA.E0A8.DB33.0AC0.
+
+O CAR é “registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento” (art. 29 da Lei n. 12.651/2012). A inscrição é incumbência dos proprietários e possuidores dos
+
+imóveis, conforme dispõe o § 4° do dispositivo retrocitado.
+
+Por se tratar de registro público, incide a presunção relativa de que o indivíduo em nome do qual a área se encontra inscrita é o responsável pela ação danosa. Cabe ao réu, portanto, o ônus da prova com vistas a demonstrar a inveracidade dos dados ou o rompimento do nexo causal. Nesse sentido é a jurisprudência do Tribunal Regional Federal da 1ª Região:
+
+CONSTITUCIONAL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. PROJETO AMAZÔNIA PROTEGE.
+
+DANO AMBIENTAL. AMAZÔNIA LEGAL. DESMATAMENTO. IMAGEM DE SATÉLITE.
+
+PROGES/2016. AUTORIA. BANCO DE DADOS PÚBLICOS. REGENERAÇÃO DA ÁREA
+
+DEGRADADA. OBRIGAÇÃO PROPTER REM. INDENIZAÇÃO POR DANOS MATERIAIS E
+
+MORAIS DIFUSOS. CABIMENTO. RESPONSABILIDADE OBJETIVA. SENTENÇA
+
+REFORMADA, EM PARTE. 1. Embora seja admissível a inversão do ônus da prova em controvérsias que abordem danos ao meio ambiente, o enquadramento da questão limita-se à regra geral disciplinada no artigo 373, II, do Código de Processo Civil, que estabelece ser ônus do requerido comprovar o fato impeditivo, modificativo ou extintivo do direito do autor, estando o desmatamento comprovado em imagens de satélite, que demonstram a materialidade do dano, enquanto a autoria foi aferida por constar inserido o nome do requerido em banco de dados públicos como o detentor da posse/propriedade da área. 3. A existência de cadastro da área em nome dos requeridos constitui-se presunção juris tantum acerca das suas responsabilidades pelos desmatamentos concretizados no imóvel. 4. A condenação em obrigação de fazer consistente em regenerar a área degradada evidencia-se de natureza proptem rem, a qual adere à coisa, consoante Súmula 623 do Superior Tribunal de Justiça, sendo desinfluente perquirir sobre o responsável pelo desmatamento, haja vista a impossibilidade de se permitir que o dano se perpetue e a necessidade de regularizar o passivo florestal. (…) (TRF1, AC 1000010-60.2018.4.01.3903, Rel. Desembargadora Federal Daniele Maranhão, Quinta Turma, julgado em 17/06/2020).
+
+Cabe destacar, ainda, que, houve a inversão do ônus da prova (ID 2140877090), mas o réu não trouxe nenhuma prova de que não é possuidor da área ou de que o desmatamento não ocorreu no imóvel do qual tem a posse.
+
+Assim, não tendo o demandado apresentado quaisquer elementos hábeis a afastar a sua responsabilidade pelo dano ambiental, deve promover, às suas expensas, a integral recuperação da área degradada, conforme dispõe o ordenamento jurídico e a jurisprudência pacificada.
+
+II. 2 - Pedido de indenização por danos materiais.
+
+No tocante ao pedido de condenação em obrigação de pagar quantia certa, correspondente ao dano material derivado do desmatamento, é relevante a análise do enunciado n. 629 da súmula do STJ, segundo o qual, em se tratando de dano ao meio ambiente, “é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar”.
+
+A interpretação do enunciado deve ser feita em consonância com os precedentes subjacentes. Assim, examinando os julgados que culminaram na sua edição, é possível concluir que a condenação pecuniária pelo dano material não é obrigatória e relaciona-se com a impossibilidade de recuperação total da área degradada. Trata-se, portanto, de medida subsidiária, a ser adotada quando as peculiaridades do caso concreto assim recomendem.
+
+No caso em apreço, não há elementos de prova que indiquem a existência de outros danos materiais gerados senão o próprio desmatamento da área indicada na petição inicial. Assim, a reparação in natura revela-se medida suficiente para a recomposição do dano patrimonial. Nada impede, contudo, futura conversão da obrigação de fazer em perdas e danos, caso se constate, na fase de cumprimento de sentença, a impossibilidade de recuperação integral da área.
+
+II. 3 - Pedido de indenização por danos morais coletivos
+
+Segundo a jurisprudência do Superior Tribunal de Justiça, o dano moral coletivo é aferível in re ipsa, sendo dispensada a demonstração de prejuízos concretos e de aspectos de ordem subjetiva, seja do ponto de vista individual ou coletivo. O dano extrapatrimonial decorre, assim, do próprio fato apontado como violador dos direitos coletivos e difusos, cuja natureza é por essência extrapatrimonial, sendo o fato, por isso mesmo, passível de avaliação objetiva quanto a ter ou não aptidão para caracterizar o prejuízo moral coletivo, desde que evidente a reprovabilidade moral do fato gerador desse dano (nesse sentido: STJ, REsp 1.989.778/MT, Relatora: Ministra Assusete Magalhães, Segunda Turma, julgado em 19/09/2023).
+
+No caso em apreço, comprovado que a coletividade teve uma área de vegetação nativa de Floresta Amazônica desmatada pelo réu ou em relação à área que possua, cabe reparação por danos morais coletivos. Resta, então, identificar o quantum adequado à hipótese.
+
+Não há parâmetro legal definido para o arbitramento da indenização, a qual deve ser quantificada segundo os critérios de proporcionalidade, moderação e razoabilidade, submetidos ao prudente arbítrio judicial, com observância das peculiaridades inerentes aos fatos e circunstâncias que envolvem o caso concreto, bem assim em consonância com a função sancionatória e pedagógica da reparação (TRF1, AC: 10014209420194013200, Quinta Turma, publicação: PJe 17/05/2021).
+
+A jurisprudência tem destacado a relevância da tutela jurisdicional do meio ambiente, estabelecendo que o valor da indenização deve ser proporcional à ofensa, com observância dos critérios da exemplariedade e da solidariedade. Nesse contexto, convém mencionar os seguintes precedentes:
+
+(…) Considerando a extensão do dano provocado (287 hectares), bem como a ausência de provas quanto a eventual hipossuficiência do apelante, não se mostra desarrazoado o montante fixado na sentença a título de danos morais coletivos, que é de R$ 100.000,00 (cem mil reais). (TRF1, AC: 00007745220074013902, Relator: Desembargador Federal Souza Prudente, Quinta Turma, data de julgamento: 30/01/2019, publicação: 08/02/2019)
+
+(…) Sendo certo o evento danoso (desmatamento de área de 188 hectares de floresta nativa, da região da Amazônia Brasileira, sem a autorização da autoridade ambiental); o dano dele decorrente, inclusive quanto à perda de biodiversidade de flora e fauna, comprometimento do microclima da área e perda de importantes serviços ambientais prestados pela floresta amazônica (circunstância que, por si, justifica a incidência do princípio do poluidor/usuário pagador, para fins de ressarcimento por danos ambientais); e o nexo de causalidade entre estes (desmatamento contemporâneo à posse do apelado no polígono da autuação); ficam evidenciados os pressupostos do dever de indenizar. (…) Caracterizada, pois, a ocorrência de dano moral coletivo, na hipótese dos autos, impõe-se o seu ressarcimento. Relativamente à sua quantificação, inexiste parâmetro legal preordenado ao seu arbitramento, devendo ser quantificado segundo os critérios de proporcionalidade, moderação e razoabilidade, com observância das peculiaridades inerentes aos fatos e circunstâncias que envolvem o caso
+
+concreto, bem assim em consonância com a função sancionatória e pedagógica da reparação. Dessa forma, dado o desmatamento de 188 hectares, que teria como finalidade a exploração de atividade agropecuária, com fins lucrativos, fixo o dano moral coletivo em R$100.000,00 (cem mil de reais). (TRF1, AC: 00010726520124013903, Relator: Desembargador Federal Souza Prudente, Quinta Turma, data de julgamento: 30/01/2019, publicação: 08/02/2019)
+
+(…) Na hipótese, cabível a condenação do requerido à regeneração da área degradada, correspondente a 294,922 ha (duzentos e noventa e quatro hectares novecentos e vinte e dois centiares), mediante a apresentação de PRAD devidamente aprovado pelo IBAMA, cuja conclusão deverá se dar em um prazo de 1 (um) ano, contado a partir da aprovação do PRAD pelo órgão ambiental, cujo prazo para apresentação fixo em 90 (noventa) dias. (…) Porque a atitude do requerido lesa o direito transindividual ao meio ambiente equilibrado, condeno-o, ainda, em danos morais coletivos, que fixo em R$ 100.000,00 (cem mil reais), tendo por parâmetro a grande extensão do dano, a repercussão da infração (que prejudicou toda a biota do local), a reprobabilidade da conduta, a condição do requerido e a necessidade de atender à função sancionatória e pedagógica da penalidade. (TRF1, REO: 00004283320094013902, Relatora: Desembargadora Federal Daniele Maranhão Costa, Quinta Turma, data de julgamento: 23/10/2019, publicação: 19/11/2019)
+
+(…) Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal que pretende a recuperação de danos causados ao meio ambiente pelo requerido. O Auto de Infração n. 585210-D noticia o desmatamento de 26,025 hectares de floresta nativa, objeto de especial preservação no Município de Brasil Novo – PA, em área federal localizada no Polígono de Desapropriação de Altamira, sem autorização do órgão ambiental competente. (…) Na hipótese, restou comprovado o dano moral coletivo em razão do grave dano ambiental causado pelo desmatamento de área florestal nativa, o que impõe o seu ressarcimento. Registra-se não haver parâmetro definido para o arbitramento, o que deve ser pautado pelos critérios da razoabilidade e da proporcionalidade que, no caso, enseja a condenação em R$ 50.000,00 (cinquenta mil reais). (TRF1, AC: 00078933120114013900, Relator: Desembargador Federal Carlos Augusto Pires Brandão, Quinta Turma, data de julgamento: 16/12/2021, publicação: PJe 16/12/2021)
+
+Como se pode observar, ainda não há um critério claro e proporcional definido pela jurisprudência para o cálculo da indenização por danos morais derivados de desmatamento ilegal.
+
+Nos precedentes citados, observa-se que as quantias arbitradas variam de R$ 339,07/ha a R$1.921,22/ha, bem como que desmates maiores podem sofrer sanções proporcionalmente menores, o que não se mostra recomendável advindo do Poder Judiciário, que sempre deve buscar equilibrar os valores de Justiça e Segurança. O dano moral sofrido pela coletividade é maior quando a área desmatada é maior, devendo o juiz fixá-lo em importe tão mais gravoso quando mais gravosa for a agressão à Floresta Amazônica.
+
+Assim, considerando-se a extensão do dano objeto desta demanda (146,81 hectares de floresta nativa) e a reprovabilidade da condutas do réu Rogerio Lamartine Rodrigues Pinheiro (destruição de vegetação nativa da Floresta Amazônica, considerada patrimônio nacional – art. 225, § 4°, da Constituição), entendo adequado fixar a indenização por danos morais coletivos em R$ 78.000,00 (setenta e oito mil reais).
+
+III – DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTES os pedidos, resolvendo o mérito na forma do art. 487, inciso I, do Código de Processo Civil, para:
+
+a) CONDENAR o réu ROGERIO LAMARTINE RODRIGUES PINHEIRO a recompor a área degradada de 146,81 hectares, mediante sua não utilização, para que seja propiciada a regeneração natural, bem como apresentação de Projeto de Recuperação de Área Degradada – PRAD no prazo de 90 (noventa) dias, a ser submetido à aprovação e à supervisão do órgão ambiental competente e do MPF. Após aprovação pela entidade ambiental, o Projeto deverá ser implementado pelo requerido em até 120 (cento e vinte) dias;
+
+b) CONDENAR o réu ROGERIO LAMARTINE RODRIGUES PINHEIRO em obrigação de pagar quantia certa, correspondente ao dano moral coletivo, no montante de R$ 78.000,00 (setenta e oito mil reais);
+
+Na hipótese de não ser possível a completa recuperação do meio ambiente degradado, com a restituição ao status quo ante, caberá a obtenção da tutela pelo resultado prático equivalente, consistente na implementação de medidas compensatórias adequadas e suficientes, a serem indicadas pela autoridade administrativa competente e submetidas à prévia apreciação deste juízo.
+
+Comprovada a impossibilidade da tutela específica ou a obtenção do resultado prático equivalente, a obrigação será convertida em perdas e danos, nos termos dos arts. 499 e 500 do CPC, a serem determinados em liquidação de sentença, para que seja possível obter o valor mais justo, considerando-se os danos e reflexos ambientais oriundos da prática do desmatamento e despesas relativas às providências para a recuperação. Os valores serão destinados na forma do art. 13 da Lei n. 7.347/1985.
+
+Confirmo os termos da tutela provisória deferida.
+
+Sem condenação em custas e honorários advocatícios (art. 18 da Lei n. 7.347/1985).
+
+Caso interposto recurso de apelação, oportunize-se o contraditório. Após, remetam-se os autos ao egrégio Tribunal Regional Federal da 1ª Região.
+
+Transitada em julgado, intimem-se as partes para os fins dos arts. 536 e seguintes do CPC.
+
+Brasília/DF, 11 de abril de 2025.
+
+(Assinado eletronicamente)
+
+RENATA PINTO ANDRADE
+
+Juíza Federal Substituta em auxílio na 5ª Vara Federal Ambiental e Agrária da SJRO
+
+Assinado eletronicamente por: RENATA PINTO ANDRADE - 11/04/2025

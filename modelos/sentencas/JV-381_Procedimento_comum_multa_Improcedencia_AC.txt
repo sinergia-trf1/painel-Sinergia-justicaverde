@@ -1,0 +1,186 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-381
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1012389-50.2023.4.01.3000
+Juízo: 1ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 29/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Responsabilidade objetiva e risco integral
+Municípios citados: Feijó
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1012389-50.2023.4.01.3000
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: MANOEL JOCILEY DA SILVA MENDES
+
+REPRESENTANTES POLO ATIVO: HELEN DE FREITAS CAVALCANTE - AC3082 e RAQUEL DE FREITAS CAVALCANTE - AC6657
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS
+
+NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação anulatória de sanção administrativa ajuizada por MANOEL JOCILEY DA SILVA MENDES em face do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA. O autor busca anular auto de infração ambiental (id. 1926165176) que impôs multa no valor de R$ 455.100,00 por desmatamento de 91,02 hectares de floresta nativa em área de especial proteção.
+
+O autor alega ausência de contraditório e ampla defesa no procedimento administrativo e afirma que a autuação baseou-se em interpretação equivocada do Decreto nº 6.514/98, pois considera toda a Amazônia Legal como área de proteção especial. Argumenta que a fiscalização ocorreu remotamente, por imagens de satélite, e que teve ciência da autuação somente em 25/11/2023.
+
+A tutela de urgência foi indeferida, sob o fundamento de que não restou demonstrado o perigo de dano e que o eventual erro na tipificação do auto de infração é sanável.
+
+Foi deferido o pedido de gratuidade de justiça.
+
+Na contestação, o IBAMA sustenta a regularidade da autuação, fundamentada na Lei nº 9.605/98, defendendo a proteção da Amazônia Legal como compatível com os dispositivos legais e a legitimidade do uso de sensoriamento remoto na fiscalização ambiental.
+
+É o relatório.
+
+II. FUNDAMENTAÇÃO
+
+a) Da responsabilidade civil e administrativa
+
+O art. 225, § 3º da Constituição Federal, em conjunto com o art. 14, § 1º da Lei n. 6.938/81, impõe a responsabilidade objetiva aos causadores de danos ambientais. Trata-se da aplicação da teoria do risco integral, que, conforme entendimento pacificado pelo Superior Tribunal de Justiça no julgamento do Tema 707, prescinde da demonstração de culpa ou dolo. Basta a demonstração do nexo causal entre a conduta e o dano ambiental.
+
+A jurisprudência do STJ, consolidada no Tema 1.204 e na Súmula 623, estabelece que as obrigações ambientais possuem caráter propter rem, ou seja, aderem à propriedade. Nesse sentido, mesmo que o réu alegasse não ser o causador direto dos danos, a responsabilidade por sua reparação seria mantida, uma vez que ele é o atual proprietário ou possuidor da área. A responsabilidade, portanto, recai sobre o proprietário ou possuidor, independentemente de quem tenha sido o autor do dano ambiental, desde que o direito real sobre a área degradada esteja sob sua titularidade.
+
+Todavia, o Superior Tribunal de Justiça, no julgamento do EREsp 1.318.051/51 (relator ministro Mauro Campbell Marques, DJe de 12/6/2019) passou a entender que a aplicação de penalidades administrativas não obedece à lógica da responsabilidade objetiva da esfera cível (para reparação dos danos causados), devendo obedecer à sistemática da teoria da culpabilidade, ou seja, a conduta deve ser cometida, pelo alegado transgressor, com demonstração do elemento subjetivo, e com demonstração do nexo causal entre a conduta e o dano (AgInt no AREsp 2.292.437/ES, relatora ministra Assusete Magalhães, Segunda Turma, DJe de 20/12/2023).
+
+b) Da prova por imagem de satélite
+
+O TRF da 1ª Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar. Além disso, a AC 1000400-93.2019.4.01.3903 (TRF1) reforça que não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova
+
+testemunhal. Nesse sentido, a jurisprudência do TRF da 1ª Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO
+
+DE MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CARREGADEIRA. CERCEAMENTO DE DEFESA INEXISTENTE.
+
+INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO COMPROVADO POR
+
+DOCUMENTO. JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE
+
+OFENSA AO PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA
+
+UTILIZAÇÃO DO BEM NO ILÍCITO AMBIENTAL. INOCORRÊNCIA.
+
+IDENTIDADE PARCIAL DOS INTEGRANTES DO QUADRO SOCIETÁRIO DA
+
+PROPRIETÁRIA DO BEM APREENDIDO E DA EMPRESA AUTUADA.
+
+APELAÇÃO DESPROVIDA. HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão nº GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO nº 02, de 29 de janeiro de 2020, art. 15, parágrafo único, IIII). 4. O exercício do direito de propriedade não é absoluto, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084.396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449-66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO
+
+FERREIRA, TRF1 - SEXTA TURMA, PJe 23/06/2024).
+
+No caso dos autos, alega a parte autora que foi autuada pelo IBAMA por suposto desmatamento de 91,02 hectares de floresta nativa, considerada área de especial proteção, o
+
+que ensejou a imposição de multa administrativa no valor de R$ 455.100,00 e a emissão de Auto de Infração nº X3X708JC e Termo de Embargo nº KVCQWCOF. A fiscalização teria sido realizada de forma remota, com base em imagens de satélite, e o autor somente tomou conhecimento da restrição ao tentar realizar um financiamento agrícola em 25/11/2023. O autor contesta a validade da autuação sob o argumento de que o auto de infração não especifica a data da ocorrência nem o polígono da área desmatada.
+
+Contudo, segundo Relatório de Fiscalização do IBAMA: Com base na análise multitemporal de imagens de satélite Sentinel 2, entre os períodos de 13/08/2018 e 44835, apresentada na carta-imagem anexada a este Relatório, foi detectada a destruição de vegetação nativa em áreas que totalizam 91,02 hectares no imóvel rural declarado no Cadastro Ambiental R u r a l
+
+F e d e r a l ,
+
+C o l ô n i a
+
+E s c o n d i d o
+
+( C A R :
+
+A C - 1 2 0 0 3 0 2 -
+
+C172932D22AE448786BCA9332C86D7C2), localizado no município de Feijó/AC. Consta no CAR que o imóvel Colônia Escondido é de titularidade/posse de Manoel Jociely da Silva Mendes, CPF/CNPJ 009.217.032-36. Tendo o ato administrativo se embasado nessas informações, os motivos estão devidamente expostos, mesmo que não constem todos os dados no bojo do AI.
+
+c) Da regularidade da autuação
+
+No caso, de acordo com o Relatório do IBAMA (id. 1926192690, fl. 10) o motivo do Auto de Infração X3X7O8JC refere-se à conduta praticada pelo autor de destruir 91,02 hectares de floresta nativa do bioma Amazônico, objeto de especial preservação, sem autorização da autoridade ambiental competente. De acordo com o réu, diante da constatação, pela equipe de fiscalização do IBAMA, de destruição de vegetação nativa situada na Floresta Amazônica, a infração foi etiquetada no art. 50 do Decreto 6514/2008.
+
+De fato, conforme tese da parte autora, nem toda área situada na região Amazônica (mais ampla do que a Floresta) é automaticamente objeto de especial preservação. Porém, o relatório de fiscalização é bem claro ao afirmar que a área desmatada encontra-se dentro da Floresta Amazônica e o autor não se desincumbiu do ônus de comprovar que a propriedade indicada no CAR (id. 1926165174) está fora do local considerado pelo IBAMA.
+
+Conforme jurisprudência, a Floresta Amazônica constitui área de especial proteção nos termos do art. 225, §4º da Constituição Federal, sendo correta sua tipificação no art. 50 do Decreto 6.514/2008, não cabendo a desclassificação para o art. 53 do mesmo decreto (AC 1003213-41.2020.4.01.4200, DESEMBARGADOR FEDERAL EDUARDO FILIPE ALVES MARTINS, TRF1 - QUINTA TURMA, PJe 05/02/2025). Também nesse sentido, colaciono julgado bastante esclarecedor sobre o acerto do IBAMA em considerar que Floresta Amazônica é bioma especial de preservação e proteção ambiental:
+
+CONSTITUCIONAL E ADMINISTRATIVO. MEIO AMBIENTE. APELAÇÃO
+
+CÍVEL. AÇÃO ANULATÓRIA DE AUTO DE INFRAÇÃO AMBIENTAL.
+
+INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS
+
+RENOVÁVEIS – IBAMA. LEI N. 9.605/1998. DECRETO N. 6.514/08. ART 50.
+
+DESMATAMENTO DE FLORESTA OBJETO DE ESPECIAL PROTEÇÃO.
+
+FLORESTA AMAZÔNICA. INVALIDAÇÃO DO AUTO DE INFRAÇÃO SOB A
+
+TESE DE INEXISTÊNCIA DE REGIME JURÍDICO PRÓPRIO E ESPECIAL DA
+
+FLORESTA AMAZÔNICA. NÃO CABIMENTO. CONSTITUIÇÃO FEDERAL.
+
+ART. 225, § 4º. PATRIMÔNIO NACIONAL. EVOLUÇÃO DA LEGISLAÇÃO
+
+INTERNA PARA INTENSIFICAÇÃO DA PROTEÇÃO À FLORESTA
+
+AMAZÔNICA. NORMAS DE DIREITO INTERNACIONAL. STATUS DE LEI
+
+ORDINÁRIA. COMPROMISSO INTERNACIONAL COM A PRESERVAÇÃO
+
+DA FLORESTA AMAZÔNICA. INTERPRETAÇÃO SISTEMÁTICA DA
+
+ESTRUTURA NORMATIVA AMBIENTAL VIGENTE. ORDENAMENTO
+
+JURÍDICO QUE GARANTE ESPECIAL PROTEÇÃO À FLORESTA
+
+AMAZÔNICA. REVISÃO DO VALOR DA MULTA. RAZOABILIDADE.
+
+POSSIBILIDADE. EMBARGO DE ÁREA. ADEQUAÇÃO E NECESSIDADE.
+
+IMPORTÂNCIA DAS FLORESTAS E VEGETAÇÃO NATIVA NA
+
+SUSTENTABILIDADE. LEI N. 12.651/2012. 1. Na origem, o auto de infração ambiental lavrado pelo IBAMA foi afastado sob o entendimento de que a área degradada, ainda que localizada em região da Floresta Amazônica, não seria de especial proteção para os fins de aplicação do art. 50, caput e § 2º, do Decreto n. 6.514/2008, ante a inexistência de um regime jurídico próprio e especial de preservação. 2. A evolução histórica da legislação pátria evidencia crescente preocupação do Estado brasileiro com a proteção do bioma da Amazônia, até que, por força da Constituição Federal (art. 225, § 4º), a Floresta Amazônica foi erigida a patrimônio nacional, cuja utilização deve se dar na forma da lei, "dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais". 3. A utilização da Floresta Amazônica brasileira “na forma da lei” deve ser assimilada a partir de interpretação sistemática da estrutura normativa ambiental vigente, em especial a Política Nacional do Meio Ambiente – PNMA (Lei n. 6.938/1981) e a Política Nacional sobre Mudança Climática – PNMC (Lei n. 12.187/2009). 4. As normas legais e infralegais editadas já no período democrático, para cumprimento do referido comando constitucional, vieram intensificar a proteção conferida à Floresta Amazônica, inclusive por meio da criação do Plano de Ação para a Prevenção e Controle do Desmatamento na Amazônia Legal – PPCDAm (art. 3º, I, do Decreto n. 7.390/2010), tendo como meta a redução de oitenta por cento dos índices anuais de desmatamento na Amazônia Legal em relação à média verificada entre os anos de 1996 a 2005 (art. 6º, § 1º, I). 5. No plano internacional, o Estado brasileiro assumiu, por meio de tratados e acordos internacionais, com status de lei ordinária, compromissos perante a comunidade internacional dos quais se extraí o dever de proteção e preservação da Floresta Amazônica. 6. Reconhece-se, atualmente, uma gama de princípios e regras ambientais, especificamente colocados para a proteção da Amazônia, que devem ser compreendidos como um sistema próprio, unitário, ou, em outras palavras, um regime jurídico especial. A leitura do mandamento constitucional contido no parágrafo quarto do art. 225 da Constituição Federal reclama uma compreensão conjugada com seu caput, segundo o qual impõe-se ao Poder Público a defesa e preservação do meio ambiente ecologicamente equilibrado para as presentes e futuras gerações. Defesa e preservação do meio ambiente que, inevitavelmente, precisam ser exercidas em conformidade com todo o alicerce jurídico e normativo que orientam a proteção da Floresta Amazônica. 7. "O retrato contemporâneo do quadro normativo e fático da Amazônia Legal, informado por retrocessos na conservação e desenvolvimento da Amazônia, com efeito, não responde aos deveres de tutela assumidos pelo Estado constitucional brasileiro, expressamente desenhado no art. 225 da Constituição e na arquitetura legislativa, como prescreve a Lei nº 12.187/2009, que instituiu a Política Nacional sobre Mudança do Clima – PNMC – e as consequentes metas de redução de emissão de gases de efeito estufa" (STF, ADO 59, Rel. Min. Rosa
+
+Weber, DJe 16-8-2023). 8. Não se permite supor, após décadas de evolução e aprimoramento da legislação interna quanto à necessidade de especial proteção da Floresta Amazônica e da contínua e reiterada atuação do Estado brasileiro em prol dessa proteção, pelos mais diversos instrumentos jurídicos e administrativos, e, finalmente, depois de todos os compromissos internacionais assumidos, que a Floresta Amazônica não gozaria de especial preservação, sobretudo quanto aos deveres do Poder Público de fiscalização e repressão do desmatamento de sua vegetação nativa, que é, aliás, a maior ameaça a esse bioma. 9. Deve ser repelida qualquer interpretação no sentido de que a utilização na forma da lei da Floresta Amazônica brasileira (CRFB, art. 225, § 4º) ainda demandaria a edição de qualquer ato legislativo ou normativo especialíssimo – além de todo o plexo de leis, decretos, atos infralegais, todos consonantes com a Constituição Federal e a ordem jurídica internacional – para fins de fiscalização ambiental e combate ao desmatamento, em especial o disposto no art. 50, caput e § 2º, do Decreto n. 6.514/2008. 10. Constatada a infração à legislação ambiental, a atuação administrativa do agente sancionador deve se ater aos princípios da legalidade, com observância dos critérios previstos no art. 6º da Lei n. 9.605/1998 e no Decreto n.º 6.514/2008. Na definição dos valores da multa a ser aplicada, a análise das circunstâncias fáticas do caso concreto deve ser orientada pelas regras de proporcionalidade e razoabilidade. 11. No caso concreto, o valor da multa originalmente fixada pelo órgão ambiental ultrapassa as condições econômicas do infrator autuado, haja vista as condições socioeconômicas comprovadas nos autos. É razoável a redução da multa nos termos em que se deu na primeira instância, na linha dos precedentes deste Tribunal. 12. Embargo da área determinado dentro das balizas legais. Medida administrativa que guarda relação com os princípios da prevenção e precaução, além do princípio da reafirmação da importância da função estratégica da atividade agropecuária e do papel das florestas e demais formas de vegetação nativa na sustentabilidade, no crescimento econômico e na melhoria da qualidade de vida da população (art. 1º-A, parágrafo único, II, da Lei n. 12.651/2012). 13. Apelação parcialmente provida, para reformar a sentença proferida, afastando a nulidade do auto de infração e do embargo de área hostilizados na ação anulatória, procedendo, contudo, à readequação da multa aplicada para o patamar de R$ 800,00 (oitocentos reais). (AC 0004765- 45.2015.4.01.3000, DESEMBARGADORA FEDERAL ANA CAROLINA
+
+ROMAN, TRF1 - Décima Segunda Turma, DJ 06/12/2023).
+
+Portanto, a improcedência do pedido autoral é medida que se impõe.
+
+III. DISPOSITIVO
+
+Ante o exposto, com fulcro no inciso I do art. 487 do Código de Processo Civil, julgo improcedentes os pedidos feitos na ação anulatória.
+
+Condeno o autor ao pagamento de 10% a título de honorários advocatícios sob o valor atualizado da causa, com base no art. 85, § 2, CPC, cuja exigibilidade fica suspensa em razão da AJG.
+
+Custas incabíveis (artigo 4°, II da Lei n. 9.289/1996)
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte adversa para ciência da sentença, se ainda
+
+não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Sentença registrada eletronicamente.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 29/04/2025

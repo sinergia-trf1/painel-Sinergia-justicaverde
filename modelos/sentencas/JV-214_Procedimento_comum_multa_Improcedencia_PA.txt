@@ -1,0 +1,148 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-214
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1001871-77.2024.4.01.3901
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Marabá-PA (Marabá/PA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite
+Pontos enfrentados: Tutela de urgência na sentença; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Embargo da área; Art. 29 a 37 da Lei 9.605 (fauna)
+Municípios citados: Bom Jesus do Tocantins
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Marabá-PA
+
+2ª Vara Federal Cível e Criminal da SSJ de Marabá-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001871-77.2024.4.01.3901
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: NEARIA RIOS ZORTEA
+
+REPRESENTANTES POLO ATIVO: SILVIA LAIS CORDEIRO QUEIROZ - PA017499
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – Relatório
+
+Trata-se de ação anulatória com pedido de tutela de urgência em caráter antecipado ajuizada por Neária Rios Zortea em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, objetivando a anulação do Auto de Infração nº 54RI4E4R e do Termo de Embargo nº VJZZIWYV, lavrados após fiscalização ambiental realizada na Fazenda Várzea Grande, localizada no município de Bom Jesus do Tocantins/PA, com área de 178,226 hectares, inserida no bioma da Floresta Amazônica.
+
+A autora alega possuir regularidade ambiental da propriedade rural, apresentando documentos como CAR, LAR, PRADA, inscrição no CTF do IBAMA, adesão ao PRA e a Nota Técnica nº 34637/DIGEO/SAGRA/2022. Sustenta ainda que os atos administrativos impugnados seriam ilegais, diante da inércia do IBAMA em responder ao pedido administrativo de desembargo formulado em 06/03/2023, além de acarretarem prejuízos econômicos imediatos, como a impossibilidade de comercializar gado oriundo inclusive de outras propriedades, dificuldades no acesso a crédito rural e execução judicial em trâmite por inadimplemento.
+
+Requereu, em sede de tutela de urgência, a suspensão dos efeitos dos atos administrativos e a Justiça Verde – Projeto de Priorização da Jurisdição Ambiental
+
+exclusão do imóvel da lista de áreas embargadas do IBAMA, com fundamento no art. 300 do CPC, na Recomendação nº 145 do CNJ e no art. 34 da Instrução Normativa Conjunta MMA/IBAMA/ICMBio nº 01/2021.
+
+Em decisão interlocutória id. 2120096677, o juízo indeferiu o pedido de tutela antecipada, sob o fundamento de que não foi comprovado de modo suficiente o periculum in mora, considerando as alegações da autora genéricas e sem documentos que demonstrassem extensão patrimonial ou risco iminente concreto. Foi oportunizado à autora prazo para esclarecer e comprovar sua situação econômica.
+
+Na sequência, foi apresentada petição intercorrente id. 2127758074, com reiteração e complementação do pedido de tutela de urgência, acompanhada de novos documentos, entre eles: ata notarial com recusa de frigorífico à compra de gado, declarações de imposto de renda, extrato do SCR do Banco Central, demonstrando endividamento superior a R$ 9 milhões, e informação de existência de execução judicial em curso (proc. nº 0816777-73.2023.8.14.0028, movida pelo Banco da Amazônia).
+
+Na contestação id. 2133185118, o IBAMA defende a legalidade da autuação e do embargo, alegando que a fiscalização, ocorrida em 25 e 26/06/2020, identificou exploração seletiva de floresta nativa com indícios de conversão para pastagem, sem autorização ambiental prévia. Foram apontadas evidências físicas (tocos serrados, galhadas, clareiras, rastros de tratores) e analisadas imagens de satélite multitemporais que evidenciaram a degradação da vegetação. Argumenta que a regularização posterior não afasta a ilicitude do fato à época, e que o embargo tem natureza cautelar, justificando-se pela necessidade de contenção do dano ambiental.
+
+Pleiteia, ainda, a autarquia ré em sede de reconvenção, a obrigação de fazer consistente em recuperar a área degradada, com eventual conversão de obrigação de pagar quantia certa.
+
+Requereu o indeferimento da tutela de urgência, a improcedência da ação e a condenação da autora em custas e honorários.
+
+É o relatório.
+
+II – Fundamentação
+
+As questões em debate nos autos exigem análise da legalidade dos atos administrativos de fiscalização ambiental promovidos pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, especificamente o Auto de Infração nº 54RI4E4R e o Termo de Embargo nº VJZZIWYV, ambos lavrados em 26/06/2020, em desfavor da autora, proprietária da Fazenda Várzea Grande, situada no Município de Bom Jesus do Tocantins/PA, área inserida no Bioma Amazônico e protegida constitucionalmente como patrimônio nacional (art. 225, §4º, da Constituição Federal).
+
+Da legalidade dos atos administrativos ambientais
+
+A autora propõe ação anulatória com pedido de tutela antecipada visando à suspensão e posterior nulidade dos atos administrativos mencionados, sob a alegação de que teria promovido a regularização ambiental do imóvel rural, tendo apresentado documentos como: Licença de Atividade Rural – LAR nº 030/2023; Projeto de Recuperação de Áreas Degradadas – PRADA nº 1413/2023; inscrição no Cadastro Ambiental Rural – CAR; adesão ao Programa de Regularização Ambiental – PRA; inscrição no Cadastro Técnico Federal (CTF); e documentos de propriedade da área.
+
+É firme a compreensão de que a regularização posterior à prática da infração não possui efeito retroativo capaz de afastar a ilicitude da conduta originária. A tese sustentada pela autora, segundo a qual o conjunto de documentos ambientais obtidos posteriormente à fiscalização tornaria nulo o auto de infração, esbarra na exigência legal de autorização prévia para uso alternativo do solo e supressão de vegetação nativa, conforme estabelecido no art. 26 da Lei nº 12.651/2012:
+
+"A supressão de vegetação nativa para uso alternativo do solo dependerá de autorização do órgão competente do Sisnama."
+
+Essa autorização deve existir e estar válida no momento anterior à intervenção na vegetação nativa. A inscrição no CAR, a adesão ao PRA, a apresentação de PRADA ou a obtenção de LAR, quando posteriores ao fato gerador da infração, não têm o condão de retroagir para legitimar o desmatamento ou exploração seletiva realizados ilicitamente.
+
+Ademais, a inscrição no CAR (art. 29 da Lei nº 12.651/2012) é condição para o acesso à regularização ambiental e ao crédito agrícola, mas não se confunde com licença ambiental de supressão de vegetação, nem tem natureza autorizativa. Assim, a tese de que o imóvel encontrava-se regular por força do CAR ou do PRADA confunde os efeitos jurídicos de documentos distintos e desconsidera o momento da infração.
+
+Em complementação, a tese autoral não se sustenta diante da robustez das provas administrativas e técnicas que instruem os autos. Conforme consta do Relatório de Fiscalização Ambiental nº AALBPJ9, elaborado por agente ambiental federal durante a operação Rebote I MAB, o IBAMA identificou no imóvel rural a ocorrência de exploração seletiva não autorizada de vegetação nativa e supressão total de cobertura florestal em 404,396 hectares e 178,226 hectares de floresta nativa objeto de extração seletiva de madeira., com indícios físicos materiais (tocos de árvores serrados, galhadas, trilhas de tratores, clareiras, curral, presença de gado) e análise comparativa de imagens de satélite, abrangendo o período de 2018 a 2020.
+
+O art. 70 da Lei nº 9.605/1998 (Lei de Crimes Ambientais) define infração administrativa ambiental como toda ação ou omissão que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente. O §1º do mesmo artigo legitima a Administração a instaurar procedimento próprio para apuração e aplicação das sanções administrativas cabíveis, inclusive embargo e multa, nos moldes dos arts. 50 e 51 do Decreto nº 6.514/2008.
+
+O IBAMA agiu, portanto, dentro dos limites legais, respaldado por procedimento técnico-ambiental, com fundamentação descritiva adequada, sem qualquer indício de desvio de finalidade, excesso de poder ou violação ao devido processo legal.
+
+Da validade do embargo como medida de precaução ambiental
+
+O embargo ambiental é medida de precaução administrativa, com fundamento no princípio da prevenção e no poder de polícia ambiental. Sua finalidade é interromper o uso contínuo de área degradada ou explorada de forma ilícita, como instrumento de contenção e não de punição.
+
+A validade do embargo no presente caso decorre da constatação técnica de que a área havia sido degradada e vinha sendo utilizada com finalidade agropecuária. A alegação de que há regularização ambiental posterior não descaracteriza a legitimidade da medida, mas pode ensejar a sua revisão administrativa, nos termos do art. 34 da Instrução Normativa Conjunta MMA/IBAMA/ICMBio nº 01/2021, que dispõe:
+
+“Art. 34. O embargo será revogado mediante comprovação da regularidade ambiental ou adoção de medidas efetivas quanto à regularização, assim consideradas pela autoridade competente em decisão fundamentada, observados os requisitos estabelecidos em lei ou ato normativo próprio.
+
+Tal revogação, contudo, é ato vinculado à instância administrativa, não podendo ser antecipado ou substituído por decisão judicial quando presentes elementos que indiquem a continuidade do interesse público ambiental na manutenção do embargo.
+
+Da inexistência de vícios formais, excesso de poder ou desvio de finalidade
+
+A autora não demonstrou qualquer nulidade formal no auto de infração ou no termo de embargo. Os documentos foram lavrados por autoridade ambiental competente, com descrição suficiente da conduta infracional, indicação da base legal aplicável, assinatura do fiscal, ciência da parte autuada e abertura de prazo para defesa administrativa.
+
+Não se vislumbra nos autos qualquer desvio de finalidade, desproporcionalidade ou ausência de motivação nos atos impugnados. Ao contrário, a atuação do IBAMA se pauta nos princípios da legalidade, razoabilidade, proporcionalidade e eficiência, consagrados no art. 37 da Constituição Federal.
+
+Da insuficiência do periculum in mora para fins de tutela de urgência
+
+A parte autora alegou na inicial e reiterou em petições posteriores a existência de danos econômicos decorrentes do embargo, como dificuldades para venda de gado, acesso a crédito agrícola e risco de penhora de bens. Todavia, a análise técnica do juízo já concluiu, em decisão interlocutória anterior, que as provas apresentadas não evidenciam de forma clara, direta e imediata um perigo concreto e atual, conforme exige o art. 300, caput e §1º, do CPC.
+
+Apenas foram juntadas declarações de imposto de renda, extratos de endividamento (SCR), uma execução em curso (proc. nº 0816777-73.2023.8.14.0028) e ata notarial com diálogo com frigorífico. Tais documentos não estabelecem nexo de causalidade direto e exclusivo entre o embargo ambiental e o risco iminente de colapso econômico. Tampouco foi apresentada garantia suficiente à reversibilidade da medida, como prevê o art. 300, §1º, do CPC.
+
+Logo, não há base jurídica para suspender os efeitos do embargo via tutela judicial antecipada, devendo a parte autora utilizar os mecanismos administrativos próprios para postular eventual revisão da medida.
+
+Do uso de imagens de satélite como prova e a Recomendação nº 145 do CNJ
+
+A fiscalização ambiental contemporânea incorpora o uso de imagens de satélite como ferramenta central na constatação de infrações, sobretudo em biomas de difícil acesso, como a Floresta Amazônica. A Recomendação nº 145 do CNJ estabelece parâmetros para o uso válido dessa prova técnica, exigindo nitidez, datação, escala e vinculação espacial inequívoca.
+
+O relatório técnico do IBAMA (AALBPJ9) atende a esses critérios: foram utilizadas imagens multitemporais (anos de 2018, 2019 e 2020), com comparações objetivas entre os períodos, demonstração de perda de cobertura vegetal e sobreposição com coordenadas precisas do imóvel. Não há qualquer impugnação técnica idônea pela parte autora quanto à veracidade ou confiabilidade das imagens.
+
+Portanto, os elementos técnicos que fundamentam o auto de infração e o embargo são válidos,
+
+consistentes e estão em conformidade com as boas práticas da fiscalização ambiental.
+
+Por fim, cumpre destacar que a alegação de inércia ou demora excessiva da Administração Pública na análise de pedido administrativo de desembargo, formulado pela autora em 06/03/2023 e ainda pendente de deliberação no momento do ajuizamento da presente demanda, não tem o condão de gerar, por si só, a nulidade do auto de infração ou do termo de embargo.
+
+A eventual morosidade administrativa no trato de pedidos pode ensejar responsabilização interna ou provocar a incidência do princípio da eficiência (art. 37, caput, da CF), e até mesmo ser objeto de controle judicial para determinação de apreciação em prazo razoável, mas não autoriza a anulação de atos administrativos válidos e regularmente constituídos com base em prova técnica idônea, tampouco justifica o levantamento automático de medidas cautelares de proteção ambiental.
+
+A demora administrativa, não descaracteriza a legalidade e a presunção de legitimidade que revestem os atos administrativos fundados em poder de polícia ambiental.
+
+Reconvenção
+
+No que tange a jurisprudência do Egrégio TRF1 é uníssona ao afirmar o descabimento de reconvenção apresentada pelo IBAMA nos moldes ora analisados, por incompatibilidade de ritos. Confira-se:
+
+PROCESSO CIVIL. AGRAVO DE INSTRUMENTO. SENTENÇA PROFERIDA PELO JUÍZO A
+
+QUO. PERDA DO OBJETO. AGRAVO INTERNO. AÇÃO ANULATÓRIA DE MULTA
+
+AMBIENTAL. PEDIDO DE RECONVENÇÃO OPOSTA PELO IBAMA. INADMISSIBILIDADE.
+
+INCOMPATIBILIDADE PROCEDIMENTAL. RECURSO DESPROVIDO. AGRAVO INTERNO
+
+PREJUDICADO. 1. Trata-se de Agravo de Instrumento interposto pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA contra decisão que indeferiu o pedido de reconvenção pleiteado pelo instituto. 2. A reconvenção pleiteada tem natureza de ação civil pública que versa sobre matéria autônoma, não se confundindo com o mérito da demanda anulatória. Assim, permanece o questionamento acerca da legitimidade da autarquia ambiental para o oferecimento de reconvenção nos autos da ação ordinária principal, independentemente da prolação de sentença pelo juízo a quo. 3. Em análise à reconvenção interposta pelo IBAMA, observa-se que há incompatibilidade de ritos, tendo em vista que a ação principal é regida pelo procedimento comum previsto no Código de Processo Civil, já a reconvenção pelo procedimento previsto na Lei nº 7.347/85. 4. O IBAMA busca através da reconvenção, a inauguração de uma lide totalmente distinta, uma vez que o objeto da reconvenção é a comprovação de dano ambiental, que, para tanto, será exigida ampla dilação probatória, mostrando assim ausência de conexão com a ação principal. 5. Agravo de Instrumento desprovido. Agravo Interno prejudicado.
+
+Nesse caso, a extinção sem julgamento do mérito é medida cabível ao pedido.
+
+III - DISPOSITIVO
+
+Ante todo o exposto na fundamentação precedente, JULGO IMPROCEDENTES os pedidos deduzidos na ação anulatória, ao passo que EXTINGO, sem julgamento de mérito, a reconvenção proposta pelo IBAMA para, extinguindo o feito com resolução do mérito, no primeiro caso (art. 487, I do CPC), e sem resolução de mérito no segundo caso, nos termos do art. 485, inciso I, do CPC.
+
+Custas pelo autor, que condeno ao pagamento de honorários advocatícios em 10% do valor da causa. Sem custas e honorários no que toca à reconvenção (art. 14, Lei 7.347/1985).
+
+Intimem-se. Cumpra-se.
+
+HIRAM ARMENIO XAVIER PEREIRA
+
+Juiz Federal
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 08/04/2025

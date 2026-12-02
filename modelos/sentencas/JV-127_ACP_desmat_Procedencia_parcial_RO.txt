@@ -1,0 +1,118 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-127
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000507-31.2019.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Dano moral coletivo; Projeto Amazônia Protege; Terra pública e Terra Legal
+Municípios citados: Porto Velho
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000507-31.2019.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ROBERTO CAMARGO ROSA
+
+REPRESENTANTES POLO PASSIVO: JULIANA BASTOS NOGUEIRA SOARES - BA17457
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de ação civil pública ambiental proposta pelo Ministério Público Federal e pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio em face de Roberto Camargo Rosa. A demanda tem por objeto a responsabilização do réu pela prática de desmatamento ilegal de 68,79 hectares de floresta amazônica, sendo 3,15 hectares atribuídos diretamente ao requerido, em área localizada no Município de Porto Velho/RO, a qual incide sobre gleba federal cadastrada no SIGEF/INCRA (código do imóvel 9501654187730) e sobreposta à unidade de conservação FLOREX Rio Preto- Jacundá. A supressão da vegetação teria ocorrido sem autorização do órgão ambiental competente, em afronta à legislação ambiental vigente, e causaria lesão a fauna e flora ameaçadas de extinção. A apuração técnica do dano decorre de sensoriamento remoto por meio do sistema PRODES/INPE, no âmbito do Projeto Amazônia Protege, parceria entre MPF, IBAMA e ICMBio.
+
+Diante disso, os autores requereram a condenação do réu à reparação integral do dano ambiental referente aos 3,15 hectares desmatados, a imposição de obrigação de fazer consistente na apresentação e execução de Projeto de Recuperação de Área Degradada (PRAD) e o pagamento de indenização por danos materiais, no valor de R$ 33.837,30, e danos morais coletivos, no valor de R$ 16.918,65, com fundamento na responsabilidade objetiva e na obrigação propter rem.
+
+O réu foi citado e apresentou contestação (ID 1181662253) por intermédio da Defensoria Pública da União, em que nega ter realizado o desmatamento apontado. Alega que, à época dos fatos, a área se encontrava invadida por terceiros, o que teria
+
+motivado seu abandono do local por razões de segurança. Sustenta não possuir condições logísticas ou financeiras para efetuar desmate da magnitude mencionada, impugna a vinculação de seu nome à posse ou propriedade da área e afirma que o nome da verdadeira ocupante da terra, à época dos fatos, seria Maria da Conceição Pinheiro dos Santos. No aspecto probatório, a defesa questiona a validade das imagens de satélite (PRODES/2017), alegando desatualização e ausência de inspeção in loco, bem como impugna a cumulação de pedidos de indenização material e moral, defendendo a prevalência da reparação in natura. Requer, ainda, a produção de prova pericial ambiental para apurar a existência de regeneração natural e eventual extinção do objeto da demanda.
+
+O Ministério Público Federal apresentou réplica (ID 1335677248), refutando as preliminares suscitadas e reiterando os fundamentos da inicial. Sustenta a legitimidade da inversão do ônus da prova, com base no art. 6º, VIII, do Código de Defesa do Consumidor, no art. 21 da Lei nº 7.347/85 e na Súmula nº 618 do Superior Tribunal de Justiça, argumentando que, nas ações ambientais, a hipossuficiência relevante é a da coletividade, e não da parte autora. Defende, ainda, que a responsabilização civil ambiental prescinde de processo administrativo prévio, e que o contraditório e a ampla defesa vêm sendo observados no curso da presente demanda judicial.
+
+Audiência de instrução realizada (ID 2160500321).
+
+Em alegações finais apresentadas na forma de memoriais (ID 2168708907), a parte ré reitera os argumentos de ausência de conduta direta, ausência de nexo causal, possível regeneração da área e inviabilidade da indenização por danos materiais e morais. Pleiteia, assim, a improcedência da ação ou, subsidiariamente, a redução dos valores eventualmente fixados, considerando sua capacidade contributiva. Por fim, requer a fixação de honorários sucumbenciais em favor do Fundo de Aparelhamento da DPU, na hipótese de procedência parcial da demanda.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II – Fundamentação
+
+As questões em debate neste caso envolvem uma série de aspectos legais e fáticos, especialmente a caracterização da responsabilidade civil ambiental por desmatamento ilegal em área da Amazônia Legal, com sobreposição a unidade de conservação federal e a imóvel público cadastrado no SIGEF/INCRA. Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio contra Roberto Camargo Rosa, imputando-lhe a supressão não autorizada de 3,15 hectares de floresta nativa, conforme dados do sistema PRODES/INPE, vinculados ao Projeto Amazônia Protege.
+
+Da responsabilidade civil objetiva
+
+Nos termos do art. 225, § 3º, da Constituição Federal e do art. 14, §1º, da Lei
+
+nº 6.938/1981, a responsabilidade por danos ambientais é objetiva, solidária e propter rem. A comprovação da posse, domínio ou uso do imóvel em que se verificou o desmatamento é suficiente para a responsabilização, conforme reiterada jurisprudência do STJ, notadamente nos precedentes: REsp 1.090.968/SP, REsp 263383/PR e REsp 343741/PR.
+
+As imagens do PRODES/INPE (ID 32850554), utilizadas no Projeto Amazônia Protege, indicam desmatamento de 68,79 hectares, com atribuição de 3,15 hectares à área vinculada ao cadastro do réu no programa Terra Legal (código do imóvel 9501654187730), sobrepondo-se à FLOREX Rio Preto-Jacundá. A precisão cartográfica, atestada como “cirúrgica” pelos órgãos técnicos, somada ao vínculo cadastral, é suficiente para configurar a imputação do dano.
+
+Não há prova de que o réu não tinha qualquer relação com a área no período do desmatamento, tampouco de que os supostos ocupantes terceiros foram devidamente identificados e responsabilizados. A alegação de que a área estava “invadida” e de que o réu teria abandonado o local por ameaças não está minimamente corroborada por prova documental ou testemunhal suficiente. Ademais, na audiência de instrução e julgamento o réu, durante o seu interrogatório, não trouxe qualquer elemento fático capaz de afastar a sua responsabilidade.
+
+Afasta-se, portanto, a tese de ausência de nexo causal.
+
+Do dever de reparação ambiental (obrigação de fazer)
+
+Comprovado o desmatamento de 3,15 hectares em área da União e em sobreposição a unidade de conservação federal, impõe-se a reparação integral do dano, nos termos do art. 225, § 3º, da CF/88 e do art. 14, § 1º, da Lei nº 6.938/81. O restabelecimento do status quo ante deve ocorrer, preferencialmente, por meio da recomposição natural da área degradada.
+
+Assim, é procedente o pedido de obrigação de fazer, com determinação de apresentação e execução de Plano de Recuperação da Área Degradada (PRAD), sob supervisão do ICMBio.
+
+Do dano material
+
+É igualmente devida a indenização por dano material, no valor correspondente ao custo estimado da recomposição ambiental da área desmatada, fixado em R$ 33.837,30, conforme parâmetros do Projeto Amazônia Protege e critérios técnicos do IBAMA.
+
+Embora a defesa sustente que a reparação pecuniária não é compatível com a natureza do dano ambiental, a jurisprudência admite cumulação de obrigação de fazer com indenização pecuniária, especialmente quando esta representa instrumento adicional de compensação ou reforço pedagógico. O art. 4º, VII, da Lei nº 6.938/81, prevê tanto a
+
+responsabilidade pela recomposição quanto pela indenização.
+
+Ademais, inexiste elementos nos autos que justifiquem o afastamento da metodologia de cálculo utilizada pelo corpo técnico do IBAMA quando da obtenção do valor a ser objeto da indenização por dano material, de modo que adoto integralmente os parâmetros utilizados pelo IBAMA.
+
+Do dano moral coletivo
+
+Reconheço, com restrição, a existência de dano moral coletivo. O desmatamento de floresta amazônica primária em área pública, especialmente em unidade de conservação, configura ofensa relevante à coletividade e aos valores ambientais tutelados constitucionalmente. No entanto, considerando o pequeno porte da área diretamente imputada ao réu (3,15 ha), a ausência de reiteração de condutas e o tempo decorrido sem prova de agravamento do dano, fixo a indenização por dano moral coletivo em valor equivalente a 5% do dano material, conforme o entendimento pacífico do TRF1, resultando em R$ 1.691,86.
+
+A medida atende ao critério de proporcionalidade e à função compensatória e pedagógica da indenização, sem configurar enriquecimento sem causa.
+
+III – Dispositivo
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE o pedido formulado pelo Ministério Público Federal e pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, com fundamento no art. 487, I, do Código de Processo Civil, para:
+
+Condenar Roberto Camargo Rosa à obrigação de reparar o dano ambiental decorrente do desmatamento de 3,15 hectares de floresta nativa, mediante a apresentação e execução de Plano de Recuperação da Área Degradada (PRAD), a ser elaborado no prazo de 90 (noventa) dias a contar do trânsito em julgado, sob a supervisão do ICMBio;
+
+Condenar o réu ao pagamento de indenização por dano material ambiental no valor de R$ 33.837,30 (trinta e três mil, oitocentos e trinta e sete reais e trinta centavos), atualizados pelo IPCA-E desde a data do fato (2017) e acrescidos de juros de mora de 1% ao mês a partir da citação até 07/12/2021. A partir de 08/12/2021, deve incidir apenas a SELIC;
+
+Condenar o réu ao pagamento de indenização por dano moral coletivo
+
+no valor de R$ 1.691,86 (mil seiscentos e noventa e um reais e oitenta e seis centavos), correspondente a 5% do valor do dano material, também atualizados pelo IPCA-E desde a data do fato e acrescidos de juros de mora a partir da citação até 07/12/2021. A partir de 08/12/2021, deve incidir apenas a SELIC;
+
+Rejeitar as demais preliminares e teses defensivas suscitadas na contestação e nas alegações finais.
+
+Custas ex lege. Sem condenação em honorários (artigo 18 da LACP).
+
+Interposta a apelação, intime-se a parte contrária para apresentar contrarrazões. Após, remeta-se ao Tribunal. Não interposto recurso, certifique-se o trânsito em julgado.
+
+Intimem-se.
+
+Pedro Lucas Leite Lôbo Siebra
+
+Juiz Federal Substituto em auxílio à 5ª Vara da SJRO
+
+Assinado eletronicamente por: PEDRO LUCAS LEITE LOBO SIEBRA - 03/04/2025

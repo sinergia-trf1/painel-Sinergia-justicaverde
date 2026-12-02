@@ -1,0 +1,150 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-387
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Outro resultado
+Processo: 1014164-98.2023.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Outro resultado
+Temas: Dano ambiental e responsabilidade civil
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1014164-98.2023.4.01.4100
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: BINGOOL MOTOS E NAUTICA LTDA
+
+REPRESENTANTES POLO ATIVO: BRENO DIAS DE PAULA - RO399-B
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS -
+
+IBAMA
+
+SENTENÇA
+
+RELATÓRIO
+
+Trata-se de demanda proposta por BINGOOL MOTOS E NÁUTICA LTDA em desfavor do INSTITUTO BRASILEITO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA -, objetivando, em sede de tutela cautelar antecedente, de forma liminar, que o débito fiscal da Taxa de Controle e Fiscalização Ambiental (TCFA) não impeça a emissão de Certidão Negativa ou Positiva com Efeito Negativo em seu nome até o início da Execução Fiscal pela autarquia.
+
+Custas recolhidas conforme id 1761673053.
+
+O pedido de tutela cautelar em caráter antecedente foi indeferido e determinado o aditamento da inicial (id 1781959560).
+
+A parte autora aditou a inicial (id 1822678655) em que alega a inexigibilidade da TCFA em face da violação do princípio da referibilidade, ilegalidade face à Lei 6.938/81 (arts. 17-B e D) e violação à isonomia e proporcionalidade (CF/88, art. 5º, caput e LIV). Com isso, requer a anulação do lançamento fiscal da taxa de controle e fiscalização ambiental (TCFA).
+
+O IBAMA apresentou contestação em que alega preliminarmente a existência de litispendência em relação à ação coletiva n. 1005825-58.2019.4.01.3400 ou a suspensão do feito. No mérito, requer a improcedência do pedido (id 2059139669).
+
+A parte autora apresentou réplica (id 2091468694).
+
+Foi determinada a intimação do IBAMA para apresentar cópia da inicial da ação que aponta existir litispendência (id 2135629048), o que foi atendido pelo réu (id 2138675058).
+
+Intimada, a parte autora destacou que não se vincula à atividade de comercialização de óleo ou outras substâncias sujeitas à fiscalização do IBAMA e requereu a produção de prova pericial contábil (id 2141130638).
+
+A decisão de id 2158141143 indeferiu o pedido de produção de provas e determinou o julgamento antecipado da lide.
+
+A parte autora apresentou pedido de reconsideração no id 2162515611.
+
+Vieram os autos conclusos para julgamento.
+
+FUNDAMENTAÇÃO
+
+1. PRODUÇÃO DE PROVA
+
+O pedido de reconsideração não merece ser acolhido, conforme já decidido, pois a realização de prova pericial é irrelevante para a solução da controvérsia. Os elementos trazidos nos autos pelas partes perfazem substrato que permite a elaboração de um juízo de valor motivado sobre o cabimento ou não do pleito deduzido pela autora.
+
+2. LITISPENDÊNCIA E PEDIDO DE SUSPENSÃO
+
+Cabe pontuar que a existência de coletiva não induz litispendência em relação à ação individual. O direito processual brasileiro admite a coexistência de ação coletiva e ação individual que postulem o reconhecimento de um mesmo direito (nesse sentido TRF da 4ª Região em AG 5006637-87.2024.4.04.0000, rel. MARCELO DE NARDI, j. 2.4.2024). Ao propor a ação individual o postulante renuncia tacitamente aos efeitos da ação coletiva.
+
+Destarte, como a existência de ação coletiva não impõe restrição à propositura de ação individual e, como não há requerimento da parte autora para que a ação seja suspensa (art. 104 do CDC), tampouco determinação de instância superior, não há falar em suspensão do processo.
+
+Logo, rejeito as preliminares.
+
+3. MÉRITO
+
+A TCFA - Taxa de Controle e Fiscalização Ambiental é cobrada em decorrência do poder de polícia do IBAMA. Tem por fato gerador o serviço efetivamente prestado, consistente no controle e fiscalização das atividades potencialmente poluidoras e fiscalizadoras de recursos naturais. A constitucionalidade desse tributo já foi reconhecida pelo STF, como se extrai da ementa abaixo:
+
+Agravo regimental em recurso extraordinário. Direito tributário e ambiental. Taxa de Controle e Fiscalização Ambiental (TCFA). IBAMA. Proteção do meio ambiente. Competência comum a todos os entes da federação. Acórdão em sintonia com a jurisprudência. Precedentes. 1. O Supremo Tribunal Federal já assentou a constitucionalidade da Taxa de Controle e Fiscalização Ambiental (TCFA) ante a competência comum das unidades federadas quanto à proteção do meio ambiente. Não destoa dessa orientação a compreensão do Tribunal de Origem de que, tendo o IBAMA, à luz da LC n º 140/11, competência supletiva para fiscalizar atividade que, embora licenciada por órgão estadual, gere risco de dano ambiental, é válida a cobrança da taxa em questão. 2. Agravo regimental ao qual se nega provimento, com imposição de multa de 1% (um por cento) do valor atualizado da causa (art. 1.021, § 4º, do CPC). 3. É inaplicável a majoração dos honorários prevista no art. 85, § 11, do novo Código de Processo Civil, uma vez que não houve o arbitramento de honorários sucumbenciais pela Corte de Origem.(RE 1.397.536, rel. DIAS TOFFOLI, p. 28.11.2022)
+
+Instituída pela Lei n. 6.938/81, ela recai sobre qualquer pessoa, física ou jurídica, que exerça atividade constante do Anexo VIII da referida lei. Assim, o sujeito que desenvolve quaisquer das atividades arroladas no referido anexo se qualifica como contribuinte do tributo (art. 17—C da Lei 6.938/81, com redação dada pela Lei 10.165/2000):
+
+Art. 17-B. Fica instituída a Taxa de Controle e Fiscalização Ambiental – TCFA, cujo fato gerador é o exercício regular do poder de polícia conferido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA para controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais.
+
+Art. 17-C. É sujeito passivo da TCFA todo aquele que exerça as atividades constantes do Anexo VIII desta Lei.
+
+Por sua vez, o Anexo VIII, estabelece as atividades potencialmente poluidoras e utilizadoras de recursos ambientais, sendo válido transcrever, dada a correlação com o caso sob exame, o disposto no código 18:
+
+Não obstante a autora seja Concessionária Oficial Yamaha, sendo a sua atividade principal a compra e venda de veículos e motocicletas da marca Yamaha, ela exerce como atividade acessória a prestação de serviços de manutenção, entre as quais, inclui-se a troca de óleo lubrificante. Lê-se, a propósito, em seu contrato social (id 1760602638):
+
+Clausula Quarta: A sociedade terá os seguintes objetivos sociais: Comércio a varejo de motocicletas e motonetas; Comércio a varejo de peças e acessórios para motocicletas e motonetas; representantes comerciais e agentes do comércio de peças e acessórios para motocicletas e motonetas; manutenção e reparos de motocicletas e motonetas; comércio a varejo de automóveis, camioneta e utilitários novos; comércio a varejo de automóveis, camionetas e utilitários usados; representantes comerciais e agentes do comércio de veículos automotores; serviços de manutenção e reparação de automóveis; comércio a varejo de pegas € acessórios novos para veículos automotores; comércio a varejo de pneumáticos e câmaras de ar; representantes comerciais e
+
+agentes do comércio de pegas e acessórios novos e usados para veículos automotores; comércio a varejo de peças e acessórios usados para veículos automotores; administração de consórcio.
+
+Logo, as atividades desenvolvidas pela autora estão inseridas no código 18 do anexo VIII, da citada Lei. A cobrança da taxa independe ser a atividade da empresa principal ou secundária.
+
+Para o exercício da atividade relacionada à “troca de óleo lubrificante”, é presumível que a concessionária deverá adquirir o produto, mantê-lo em depósito e, posteriormente, após o uso, armazenar o óleo usado/contaminado (OLUC), resíduo considerado altamente tóxico, até o seu destino final. Desse modo, apesar de acessória, esta atividade está incluída nas hipóteses de incidência da TCFA devido ao seu potencial poluidor. Nesse sentido estão os julgados abaixo:
+
+TRIBUTÁRIO. TCFA. CONSTITUCIONALIDADE. FATO GERADOR. EXERCÍCIO DE
+
+ATIVIDADE POTENCIALMENTE POLUIDORA OU UTILIZADORA DE RECURSOS
+
+NATURAIS. CONCESSIONÁRIA. TROCA DE ÓLEO LUBRIFICANTE. INSCRIÇÃO
+
+NO CADASTRO TÉCNICO FEDERAL. CABIMENTO. EXIGIBILIDADE DA TAXA.
+
+1. Conforme o entendimento consolidado do Supremo Tribunal Federal, é constitucional a Taxa de Controle e Fiscalização Ambiental - TCFA instituída pelo art.
+
+17-B da Lei nº 6.938/81, na redação conferida pela Lei 10.165/2000 2. A imposição de 18
+
+Transporte,
+
+T e r m i n a i s ,
+
+Depósitos e
+
+Comércio
+
+- transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos;
+
+terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos.
+
+Alto
+
+registro no Cadastro Técnico Federal e pagamento da TCFA pelas concessionárias de veículos automotores que, em suas dependências, possuam em depósito e realizem a comercialização e substituição de óleos lubrificantes decorre da própria Lei nº 6.938/81, pois configurada a atividade descrita no código 18 do Anexo VIII, ainda que não se trate de sua atividade principal. (TRF da 4ª Região nos autos 5007876-36.2019.4.04.7200, rel. ALEXANDRE ROSSATO, j. em 18.10.2021 – negritou-se)
+
+Trata-se de pedido de efeito suspensivo interposto em face de sentença que julgou parcialmente procedente o pedido formulado na inicial, para declarar a inexistência de relação jurídica que obrigue as pessoas jurídicas revendedoras de veículos vinculadas às autoras a recolher a TCFA em favor do réu, bem como para determinar ao réu que se abstenha de exigi-la das beneficiárias dessa ação. Sustenta o IBAMA que se trata de taxa cobrada em decorrência do poder de polícia e que a TCFA tem por fato gerador o serviço efetivamente prestado, consistente no controle e fiscalização das atividades potencialmente poluidoras e fiscalizadoras de recursos naturais (art. 17-B), e tem como sujeito passivo quem exerce as atividades constantes de seu Anexo VIII (art. 17-C). Argumenta que no 'Anexo VIII' da lei nº 10.165/2000 estão explicitadas todas as empresas que exploram atividades consideradas potencialmente poluidores e que o armazenamento dos produtos como óleos lubrificantes sujeitam as requeridas aos recolhimento da TCFA. É o relatório. Decido. Inicialmente, não há dúvidas de que a troca de óleo é atividade que não foi afastada daquelas realizadas pelas recorrentes.
+
+Na condição de concessionárias de veículos, a troca de óleo é inerente ao serviço de oficina e assistência veicular que presta as requeridas. Demais, o Supremo Tribunal Federal, ao analisar violação ao art. 150, I, da Constituição (princípio da reserva legal tributária), consignou "ser constitucional a Taxa de Controle e Fiscalização Ambiental"
+
+(AI 860067 AgR/MG, Rel. Min. Rosa Weber, Primeira Turma, DJe 5/3/2015). A requerente alega que as requeridas estão inseridas no anexo VIII, da Lei 10.165/2000, verbis: 18 Transporte, Terminais, Depósitos e Comércio - transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos; terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos. Com efeito, conforme se verifica da legislação de regência, a atividade desenvolvida pelas concessionárias de veículos na troca de óleo lubrificantes está inserida nas hipóteses legais de incidência da Taxa de Controle e Fiscalização Ambiental. Ante o exposto, defiro o pedido de efeito suspensivo à apelação. Intimem-se vis sistema. Após, remetam-se os autos ao arquivo. (TRF da 1ª Região em PEDCONESUS 1017661-09.2020.4.01.0000, rel. AMILCAR MACHADO, pub. 5.10.2020)
+
+DISPOSITIVO
+
+Ante exposto, resolvo o mérito do processo, nos termos do art. 487, I, CPC, para julgar IMPROCEDENTE o pedido inicial.
+
+Condeno a parte autora no pagamento de custas processuais e honorários de advogado, estes que fixo em 10% (dez por cento) sobre o valor da causa, nos termos do art. 85, § 2º, do CPC.
+
+Sentença não sujeita à remessa necessária.
+
+Sentença registrada em meio eletrônico. Havendo interposição de recurso, intime-se a parte contrária para a apresentação de contrarrazões. Sobrevindo sua oferta ou decorrido o prazo para tanto, remeter os autos ao juízo ad quem.
+
+Oportunamente, arquivem-se os autos.
+
+PORTO VELHO, 8 de abril de 2025.
+
+PRISCILA GOULART GARRASTAZU XAVIER
+
+Juíza Federal
+
+Assinado eletronicamente por: PRISCILA GOULART GARRASTAZU XAVIER - 08/04/2025

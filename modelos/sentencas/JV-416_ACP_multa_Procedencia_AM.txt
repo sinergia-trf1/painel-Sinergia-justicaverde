@@ -1,0 +1,228 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-416
+Ação civil pública · Auto de infração, multa e embargo · Procedência
+Processo: 1022918-81.2021.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença tipo A · Data: 04/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Desmatamento, flora e madeira
+Pontos enfrentados: Inversão do ônus da prova; Embargo da área; Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Obrigação propter rem; Nexo causal
+Municípios citados: Apuí
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1022918-81.2021.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ANA MARLENE DA SILVA TOLEDO GONCALVES
+
+SENTENÇA
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal contra Ana Marlene da Silva Toledo Gonçalves, por meio da qual pretende o reconhecimento da responsabilidade civil e a condenação na recuperação de dano ambiental, bem como a condenação em indenização por danos materiais, em razão do desmatamento ilícito de 62 hectares de Floresta Amazônica, localizada no município de Apuí/AM.
+
+O autor requereu a condenação da requerida em indenização por danos materiais ao meio ambiente, incluindo os danos intermediários e residuais, no valor mínimo de R$ 666.004,00; e obrigação de fazer, consistente em recompor a área degradada mediante sua não utilização, para que seja propiciada a regeneração natural, além de apresentação de PRAD perante a autoridade administrativa competente na área de 62 hectares. Também requereu a inversão do ônus da prova, e seja autorizado a todo órgão de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área, que estejam impedindo a regeneração natural da floresta ilegalmente desmatada.
+
+A inicial foi instruída com parecer técnico no 470/2021 — GCAP do IPAAM informando consulta positiva de cadastro de imóvel rural em nome da requerida (id. 733596462); ofícios no 77088/2020/SR(15)AM-F3/SR(15)AM- (id. 733596463) e no 521/2020/SUPES/AM (id.
+
+733596466) atestando estar inserida a área em Gleba Federal; cópias dos processos administrativos no IBAMA no 02001.024622/2018-86 e 02001.025165/2018-47 (id. 733596464 e 733596465); dentre outros documentos.
+
+A audiência de conciliação restou frustrada (id. 1060666304).
+
+A requerida apresentou contestação (id.1150555291), oportunidade na qual impugnou o valor da causa. No mérito, alegou a impossibilidade da inversão do ônus da prova. Narrou, em suma, que "adquiriu a posse da área afetada (Fazenda Ouro Verde) no ano de 2014, por meio de contrato de compra e venda, conforme documento anexo. A área já estava desmatada no momento da aquisição, não havendo conhecimento de quem teria promovido seu desmatamento. Embora não mais exerça a posse sobre a área, a requerida anteriormente a explorou apenas para subsistência, com a plantação de mandioca e banana, bem como a criação de gado para consumo próprio". Impugnou os valores cobrados a título de indenização. Requereu o benefício da justiça gratuita. Juntou documentos. O MPF apresentou réplica (id. 1319483247), pugnando pela rejeição da preliminar arguida. Na oportunidade, requereu seja declarada de forma expressa a inversão do ônus da prova.
+
+Foi proferida decisão saneadora rejeitando a impugnação do valor da causa. Este Juízo reconheceu a inversão do ônus da prova, atribuindo à ré a responsabilidade de comprovar que sua conduta não causou o dano ambiental, ou que sua atividade estava devidamente regularizada. Também foi concedido o benefício da justiça gratuita e determinada a intimação das partes para especificar provas (id. 1631634363)•
+
+A ré requereu a produção de prova pericial, dada à necessidade de demonstração efetiva ocorrência do dano e o nexo de causalidade entre qualquer conduta da ré, bem como pela necessidade de demonstração de que eventual dano apurado tenha decorrido do exercício de atividade agrícola de subsistência (id. 1765873576).
+
+O MPF não requereu a produção de provas.
+
+Decisão indeferiu o pedido de prova pericial (id. 2126293250).
+
+Nas alegações finais, o MPF reiterou os pedidos da inicial, e requereu seja esta ação civil pública julgada procedente (id. 2135428665). A requerida, representada pela DPU, apresentou alegações finais requerendo a improcedência da ação e, subsidiariamente, o reconhecimento da impossibilidade de cumulação de reparação in natura e em dinheiro e a apreciação equitativa do valor da indenização.
+
+É o relatório.
+
+FUNDAMENTAÇÃO
+
+As questões em debate neste caso envolvem responsabilidade civil ambiental por supressão de vegetação nativa em área da Floresta Amazônica, sem autorização, em gleba pública federal, com posterior uso da área embargada para atividade agropecuária, mesmo após a lavratura de autos de infração e imposição de embargo administrativo.
+
+1. INVERSÃO DO ÔNUS DA PROVA
+
+A inversão do ônus da prova foi corretamente determinada na fase de saneamento, nos termos do art. 373, SIO, do CPC, e com fundamento nos princípios da precaução, da prevenção, do poluidor-pagador e do in dubio pro natura. Em matéria ambiental, admite-se a atribuição do dever de provar fato extintivo, modificativo ou impeditivo do direito invocado ao réu, especialmente quando o autor se vale de base técnica pública de alta precisão, como o laudo PRODES. A robustez da prova técnica apresentada
+
+— com cruzamento entre
+
+coordenadas geográficas, embargos, CAR e imagens de satélite — é suficiente para inverter o ônus da prova, exigindo-se dos réu a demonstração cabal de que não detinham a posse, o domínio útil, ou que não concorreram para o dano, direta ou indiretamente. Não foi produzida prova eficaz nesse sentido.
+
+Nas ações que versam sobre a tutela do meio ambiente, aquele que cria ou assume o risco do dano ambiental tem o dever de repará-los e, nesse contexto, transfere-se a ele todo o encargo de provar que sua conduta não foi lesiva. A razão da inversão, em matéria ambiental, se sustenta no princípio da precaução, que estabelece o benefício da dúvida em prol do meio ambiente, de maneira que a doutrina e a jurisprudência sustentam a possibilidade de redistribuição do ônus da prova, carreando ao réu a obrigação de provar que: a) não concorreu para a prática de um ilícito; b) não concorreu para a ocorrência de um dano ambiental; ou c) mesmo que existente um dano advindo de atividade poluidora, este estaria adstrito aos limites legalmente admitidos. Ademais, a inversão do ônus da prova ocorre em benefício da coletividade (art. 60, VIII do CDC c/c o art. 21 da Lei n. 7-347/85), razão pela qual a matéria encontra-se pacificada no Superior Tribunal de Justiça, ao enfatizar que "o princípio da precaução pressupõe a inversão do ônus probatório, competindo a quem supostamente promoveu o dano ambiental comprovar que não o causou ou que a substância lançada ao meio ambiente não lhe é potencialmente lesiva" (Resp 1.060.753/SP, Rel. Min. Eliana Calmon, Segunda Turma, julgado em 01/12/2009, DJe 14/12/2009).
+
+Este tem sido o posicionamento recente do Superior Tribunal de Justiça: RESP 1237893/SP, Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 24/09/2013, DJe 01/10/2013, AgRg no AREsp 206.748/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2013, DJe 27/02/2013.
+
+A interpretação do art. 60, VIII da Lei n. 8.078/1990 c/c o art. 21 da Lei n. 7-347/1985, conjugado ao princípio da precaução, autoriza a inversão do ônus da prova, transferindo para o empreendedor da atividade potencialmente perigosa, ou a quem tenha contribuído para a degradação ambiental, o ônus de demonstrar a regularidade e segurança do empreendimento ou a sua mínima ofensividade.
+
+Destaque-se que as pessoas físicas e jurídicas devem assumir o ônus técnico de demonstrar a licitude, regularidade e conformidade legal de suas atividades potencialmente poluidoras, ônus que lhe são próprios e que não requer inversão.
+
+A petição inicial narrou que a requerida teriam provocado danos ambientais em razão de desmatamento, sem autorização do órgão competente, com base em imagens de satélite.
+
+A possível atividade exercida pela requerida (desmatamento) possui, em tese, finalidade lucrativa, bem como está sujeita à autorização ambiental, razão pela qual deverão arcar com os eventuais custos de provar que suas atividades desenvolveram-se com respeito às diretrizes normativas, com o impacto mínimo ao meio ambiente, ou demonstrar não ter contribuído para o dano ambiental. Pelas razões acima expostas, compete à requerida demonstrar a conformidade legal dos seus atos, ou demonstrar ausência de dano, nexo causal e outras circunstâncias capazes de eximi-los, ou minorá-los, de responsabilidade. 2. RESPONSABILIDADE CIVIL AMBIENTAL
+
+OBJETIVO E PROPTER REM
+
+FUNDAMENTO
+
+A responsabilidade civil ambiental, nos termos do art. 225, S30, da Constituição Federal e do art. 14, SIO, da Lei no 6.938/81, é objetiva e se funda no risco integral. Dispensa-se a comprovação de dolo ou culpa, sendo suficiente a demonstração do nexo entre a conduta (comissiva ou omissiva) e o dano ambiental.
+
+A natureza propter rem da obrigação decorre do vínculo do réu com o bem ambiental degradado, o que se materializa por meio de cadastros públicos (CAR e embargos do IBAMA) que associam os nome do réus às áreas desmatadas. Essa vinculação gera presunção relativa de responsabilidade, a qual não foi elidida pela prova produzida.
+
+A titularidade do Cadastro Ambiental Rural (CAR) — AM-1300144- 5BFC.15Fo.F9CE.4D59.B239.DFDA.CA46.ADA4 - por ANA MARLENE DA SILVA TOLEDO GONÇALVES, corrobora sua condição de possuidor e, assim, responsável pela preservação e integridade da área.
+
+Os fatos foram apurados no procedimento extrajudicial em epígrafe, instaurado em razão do recebimento dos Autos de Infração no 9109651-E e no 99082525-E, lavrados pelo IBAMA nos dias 15/08/2018 e 13/08/2018, em desfavor de ANA MARLENE DA SILVA TOLEDO GONÇALVES , devido ao descumprimento do Termo de Embargo no 419613-C, impedindo a regeneração natural da área embargada.
+
+Os elementos probatórios constantes dos autos evidenciam de forma clara o impedimento à regeneração natural de 62,00 hectares de floresta nativa, em área embargada pelo IBAMA, no imóvel rural "Fazenda Ouro Verde", no Município de Apuí/AM (coordenadas 07023'03"S e 060022'53"W - ID 219604533) O dano ambiental está amplamente demonstrado pelos Autos de Infração no 9109651-E e no 99082525-E, lavrados pelo IBAMA nos dias 15/08/2018 e 13/08/2018, em desfavor de ANA MARLENE DA SILVA TOLEDO GONÇALVES , devido ao descumprimento do Termo de Embargo no 419613-C, impedindo a regeneração natural da área embargada. O Parecer Técnico no 470/2021 também reforça os argumentos.
+
+No caso dos autos, a parte autora demonstrou, de maneira suficiente, a ocorrência de desmatamento de 62 hectares de floresta nativa na Gleba Federal "Pombas", localizada no Município de Apuí/AM, conforme os seguintes elementos: Imagens de satélite (Landsat) analisadas de 2008 a 2016, constantes dos autos de infração do IBAMA (no 9109651-E e no 99082525-E), comprovam a supressão da vegetação.
+
+A área embargada foi formalmente identificada no Termo de Embargo no 419613-C, lavrado pelo IBAMA em agosto de 2018.
+
+A inscrição no Cadastro Ambiental Rural (CAR no AM-1300144- 5BFC.15Fo.F9CE.4D59.B239.DFDA.CA46.ADA4) da área degradada encontra-se em nome da ré, conforme admitido na própria contestação.
+
+A parte ré não produziu provas suficientes para afastar a presunção de responsabilidade que pesa contra si, especialmente diante da inversão do ônus da prova já determinada nos autos. Ao contrário, reconheceu que exerceu posse na área a partir de 2014, período em que ainda havia desmatamento ativo na região, segundo os registros do IBAMA. Ainda que alegue ter adquirido a área já desmatada, não há prova de que a ocupação tenha sido posterior à degradação ou de que não tenha contribuído para a manutenção do dano.
+
+Além disso, a utilização da área embargada para pecuária, conforme as análises remotas, configura descumprimento de embargo administrativo ambiental, o que caracteriza agravamento do dano e impedimento à regeneração natural da vegetação nativa.
+
+Diante do conjunto probatório, o vínculo do réu com a área e a materialidade do dano são incontroversos. Ainda que o réu alegue não ter praticado pessoalmente o desmatamento, sua responsabilidade decorre da posição jurídica de possuidor e gestor da propriedade rural, segundo o princípio da responsabilidade ambiental propter rem.
+
+3. DA PROVA.
+
+A utilização de imagens de satélite, aliada à sobreposição com o Cadastro Ambiental Rural (CAR) do réu e aos documentos técnicos produzidos pelo IBAMA constituem prova robusta e suficiente para demonstrar o desmatamento da área.
+
+Outrossim, o TRF da 1a Região, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar.
+
+Como se não bastasse, o CNJ editou a Recomendação CNJ n.
+
+143/2023 que prevê a adoção do Protocolo para Julgamento das Ações Ambientais. O Protocolo para Julgamento de Ações Ambientais poderá ser adotado no âmbito de todos os órgãos do Poder Judiciário brasileiro com competência para o processo e julgamento da matéria ambiental.
+
+Art. 11 da Resolução CNJ n. 433/2021. Os magistrados poderão considerar as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório das ações judiciais ambientais.
+
+O teor do art. 11 da Resolução 433/21 reforçou a autorização às magistradas e aos magistrados quanto à possibilidade de se considerarem as provas produzidas exclusivamente por sensoriamento remoto ou obtidas por satélite no acervo probatório de ações judiciais ambientais.
+
+Outrossim, o TRF 1 e o STJ foram enfáticos em suas decisões em atribuir maior precisão e confiabilidade às provas obtidas por meio do uso de bancos de dados públicos e de imagens de satélite para identificar desmatamentos ilegais, bem como chancelar a validade da dispensa de vistoria no local do dano nesses casos.
+
+O protocolo reforça que a atuação dos órgãos de meio ambiente, sejam da administração federal, dos estados ou municípios, goza de presunção de veracidade e legitimidade do ato administrativo, prevista no art. 405 do CPC, exigindo-se a prova da falsidade (CPC, art. 427). Nessa atuação, incluem-se as imagens utilizadas pelas autoridades administrativas para subsidiar a lavratura de autos de infração, laudos e posteriores procedimentos correlatas.
+
+Consequentemente, o protocolo considera que todo e qualquer pedido de realização de perícia em complemento aos elementos que embasam a propositura
+
+da ação ambiental (cível ou criminal) deverá demonstrar concretamente a necessidade da medida. A parte que requerer o complemento de prova pericial sobre área, cuja materialidade está identificada pelo uso de imagens, deverá indicar a imprescindibilidade da providência ao deslinde do caso, vedando-se a limitação de formulas genérica.
+
+Destaca-se, ainda, ser desnecessária a oitiva do servidor que lavrou o auto de infração ambiental quando as circunstâncias já foram relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. Seria necessário, então, a parte requerente apresentar impugnação específica e devidamente fundamentada quando aos procedimentos adotados na lavratura do ato para justificar a pertinência e relevância da prova testemunhal. Nesse sentido, a jurisprudência do TRF da 1a Região:
+
+AMBIENTAL E ADMINISTRATIVO. ATIVIDADE DE SERRARIA E DESDOBRO
+
+DE MADEIRA. AUSÊNCIA DE LICENÇA AMBIENTAL. APREENSÃO DE PÁ
+
+CARREGADEIRA. CERCEAMENTO DE DEFESA INEXISTENTE.
+
+INDEFERIMENTO DE PROVA TESTEMUNHAL. FATO COMPROVADO POR
+
+DOCUMENTO. JULGAMENTO ANTECIPADO DA LIDE. AUSÊNCIA DE OFENSA
+
+AO PRINCÍPIO DA NÃO SURPRESA. DESCONHECIMENTO DA UTILIZAÇÃO DO
+
+BEM NO ILÍCITO AMBIENTAL. INOCORRÊNCIA. IDENTIDADE PARCIAL DOS
+
+INTEGRANTES DO QUADRO SOCIETÁRIO DA PROPRIETÁRIA DO BEM
+
+APREENDIDO E DA EMPRESA AUTUADA. APELAÇÃO DESPROVIDA.
+
+HONORÁRIOS RECURSAIS. 1. Apelação interposta contra sentença pela qual o juízo a quo julgou improcedente o pedido de declaração de nulidade do Termo de Apreensão no GFKH2AD3, com a liberação do veículo então apreendido. 2. Não ocorrência de nulidade da sentença em razão do julgamento antecipado da lide. Desnecessidade de oitiva do analista ambiental do IBAMA para esclarecimento das circunstâncias nas quais ocorreu apreensão do veículo usado na prática de ilícito ambiental. Circunstâncias já relatadas no Relatório de Fiscalização constante do processo administrativo ambiental em causa. 3. Ausência de vício material ou formal no auto de apreensão que omite a informação sobre o bem apreendido ter sido ou não fabricado ou alterado em suas características para a prática da infração ambiental. A descrição de dados adicionais tais como os mencionados objetivam tão somente justificar a impossibilidade legal de destinação do bem apreendido ao agente da infração ambiental (Instrução Normativa Conjunta IBAMA/ICMBIO no 02, de 29 de janeiro de 2020, art. 15, submetido que está aos interesses da coletividade (função social), entre os quais o direito de desfrutar do meio ambiente ecologicamente equilibrado, razão pela qual deve sofrer mitigação quando em confronto com os princípios dirigentes do direito ambiental. 5. Em direito ambiental é aplicável o princípio da solidariedade, resultando patente a responsabilidade civil, criminal e administrativa de todos os que concorreram para a infração. 6. Hipótese em que caberá ao proprietário do instrumento da infração, em procedimento administrativo ambiental no qual lhe seja franqueado o devido processo legal, demonstrar que pelas circunstâncias do caso concreto e apesar de ter tomado as precauções necessárias, não tinha como prever a utilização do bem no ilícito ambiental (STJ, AREsp n. 1.084-396/RO). 7. Constatação, pela prova documental produzida, de que um dos sócios da empresa autora, a proprietária do bem apreendido, era procurador do sócio da empresa autuada, inclusive com poderes para atuar em nome deste perante o IBAMA. Igual demonstração de que o sócio da empresa autuada também integrava (como
+
+representante legal) o quadro societário da primeira autora, tudo isso a afastar a possibilidade de desconhecimento, pelos integrantes da pessoa jurídica proprietária da pá carregadeira, da utilização desse bem no ilícito ambiental. 8. Sentença confirmada. 9. Apelação desprovida. 10. Honorários majorados em dois pontos percentuais sobre o valor fixado pelo juízo de origem (10% sobre o valor declarado do veículo - R$ 120.000,00) (AC 1000449-66.2021.4.01.3903, DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO FERREIRA,
+
+TRFI - SEXTA TURMA, PJe 23/06/2024).
+
+Por imperativo da presunção da legitimidade, não se pode simplesmente ignorar a prova produzida por agentes públicos ou qualquer medição oficial feita por órgão do Estado ou conveniado a este, sem que se apresentem elementos jurídicos ou técnicos que minimamente justifiquem a realização da prova pericial e/ou se argumente indicando quais prejuízos concretos teriam com a não realização desta prova.
+
+Pelo exposto acima, entendo comprovado o dano ambiental e o nexo de causalidade.
+
+4. DANO MATERIAL AMBIENTAL
+
+O valor de R$ 666.004,00 resulta da multiplicação dos 62 hectares degradados pelo valor técnico de R$10.742,oo/ha, previsto na Nota Técnica no 02001.000483/2016-33 do IBAMA, documento que, embora não vinculante, goza de presunção de legitimidade e reflete estudo técnico oficial de órgão federal especializado.
+
+Não há nos autos laudo pericial técnico contraditório ou qualquer parecer capaz de infirmar a correção do valor indicado pelo MPF. A alegação de desproporcionalidade, por si só, não é suficiente para afastar o critério técnico utilizado, especialmente diante da gravidade do dano ambiental causado à Floresta Amazônica, patrimônio natural da humanidade, nos termos do art. 225, S40 da Constituição.
+
+5. DA IMPOSSIBILIDADE DE CONDENAÇÃO POR DANOS
+
+AMBIENTAIS INTERMEDIÁRIOS E RESIDUAIS NO CASO CONCRETO
+
+Embora o Ministério Público Federal tenha requerido a condenação ao pagamento de indenização adicional por danos ambientais intermediários e residuais„ tal pretensão não encontra amparo suficiente no conjunto fático-probatório dos autos, razão pela qual será afastada.
+
+Com efeito, a jurisprudência do STJ admite, em tese, a cumulação entre a obrigação de fazer (reparação ambiental in natura) e indenização pecuniária complementar, especialmente nos casos de perda definitiva de serviços ecossistêmicos ou de recomposição técnica limitada.
+
+Contudo, tais hipóteses exigem demonstração concreta da impossibilidade ou da insuficiência da recuperação integral da área, o que não se verifica no caso presente. Não houve, nos autos, laudo técnico conclusivo que atestasse a existência de dano ambiental residual irreversível ou de perda permanente da funcionalidade ecológica da área afetada. Tampouco foi demonstrado que a execução adequada do PRAD seja incapaz de restituir o equilíbrio ambiental da região impactada.
+
+Dessa forma, não se configura o pressuposto fático-jurídico necessário para a imposição de indenização autônoma por danos ambientais complementares, de modo que o pedido deve ser rejeitado parcialmente nesse ponto, com base na ausência de comprovação robusta de dano residual.
+
+6. DO PEDIDO DE TUTELA ESPECÍFICA: PRAD
+
+A apresentação e execução do PRAD, no prazo de 60 dias, com assinatura de profissional legalmente habilitado, com ART, e submissão à aprovação do IPAAM, é medida razoável e proporcional à gravidade do dano. Tal obrigação decorre do próprio art. 14, SIO da Lei no 6.938/81 e dos princípios da reparação integral e da restauração ecológica, que regem a política nacional do meio ambiente.
+
+DISPOSITIVO
+
+Ante o exposto, julgo procedente o pedido, com fundamento no art. 487, I, do Código de Processo Civil, para condenar a ré Ana Marlene da Silva Toledo Gonçalves às seguintes obrigações:
+
+1. Obrigação de Fazer (Reparação Ambiental)
+
+a)Apresentar, no prazo de 60 (sessenta) dias, Plano de Recuperação de Área Degradada (PRAD), referente à área de 62 hectares de floresta nativa degradada localizada na Gleba Federal "Pombas", Fazenda Ouro Verde, Município de Apuí/AM (coordenadas 07023'03"S e 060022'53"W), observando os seguintes critérios: assinatura por profissional habilitado, com respectiva Anotação de Responsabilidade Técnica — ART; Submissão à aprovação do Instituto de Proteção
+
+Ambiental do Amazonas —
+
+IPAAM; Execução integral do plano, nos moldes aprovados, sob pena de multa diária a ser fixada na fase de cumprimento de sentença.
+
+2. Indenização por Dano Material
+
+a) Condeno a ré ao pagamento de R$ 666.004,00 (seiscentos e sessenta e seis mil e quatro reais)„ correspondente ao custo de recuperação da área degradada (62 ha x R$ 10.742,00/ha). Juros e correção monetária conforme Manual de Cálculos da Justiça Federal.
+
+b) Rejeitar o pedido de indenização por danos ambientais intermediários e residuais, por ausência de prova técnica conclusiva quanto à irreversibilidade ou à insuficiência da recomposição in natura.
+
+3. Destino dos Recursos
+
+Determino que os valores pagos a título de indenização deverão ser revertidos ao IBAMA e ao ICMBio, em conformidade com o art. 13 da Lei no 7-347/85, preferencialmente aplicados em projetos de recomposição ambiental no Estado do Amazonas.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7-347/1985, aplicável por simetria - Aglnt no RESP 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, 30, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1a Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado:
+
+Inclua-se os nome da ré no Cadastro de Devedores Ambientais (CDA); Proceda-se à comunicação ao IBAMA e ao MPF para fins de execução ambiental;
+
+Certifiquem-se os prazos para elaboração do plano de recuperação ambiental (PRA) e adotem-se as medidas executivas cabíveis, conforme item 2.
+
+Marcelo Fidalgo Neves
+
+Juiz Federal Substituto
+
+MANAUS, 4 de abril de 2025.
+
+ID do documento:
+
+IMPRIMIR
+
+2504041210228330000C
+
+GERAR PDF

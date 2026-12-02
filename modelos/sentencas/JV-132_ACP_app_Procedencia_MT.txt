@@ -1,0 +1,194 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-132
+Ação civil pública · APP e reserva legal · Procedência
+Processo: 1000565-25.2023.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência
+Temas: APP e reserva legal; Dano ambiental e responsabilidade civil; Dano moral coletivo; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Dano moral coletivo; Responsabilidade objetiva e risco integral; Recuperação da área e PRAD; Obrigação propter rem; Nexo causal
+Municípios citados: Araguaiana
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000565-25.2023.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:NILTON ARAO GOMES
+
+REPRESENTANTES POLO PASSIVO: BRUNO SOUSA SETUBA MILHOMEM - GO45732
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal em face de Nilton Arão Gomes, visando à responsabilização por danos ambientais decorrentes de ocupação irregular em Área de Preservação Permanente (APP), situada às margens do Rio Araguaia, no município de Araguaiana/MT, especificamente no lote 6-A do Projeto de Assentamento Volta Grande. A petição inicial relata a existência de uma edificação de alvenaria com área construída de 116,40 m², além de calçadas, gramado, solo exposto, queima de vegetação e depósito de entulhos, totalizando área degradada de 3.601,00 m², sem qualquer autorização dos órgãos ambientais competentes.
+
+O autor sustenta, em sua petição inicial (ID 1543892894), que a ocupação configura intervenção ilícita em APP, com supressão de vegetação nativa e obstrução da regeneração natural, em violação ao Código Florestal. Afirma ainda a inexistência de licenciamento ambiental, de inscrição no CAR individual, de adesão ao Programa de Regularização Ambiental (PRA) ou assinatura de Termo de Compromisso (TC), suscitando a responsabilidade objetiva por danos ambientais.
+
+Requer a demolição da edificação, a recomposição da área degradada, mediante apresentação e execução de PRAD, além do pagamento de indenização por danos ambientais e danos morais coletivos, atribuindo à causa o valor de R$ 10.000,00. A inicial foi instruída com Relatório de Fiscalização emitido pelo IBAMA, Relatório de Vistoria nº 15/2020, auto de infração e termo de embargo..
+
+O réu apresentou contestação (ID 1904720181), alegando, preliminarmente, ilegitimidade ativa do MPF com sede em Cáceres/MT, sustentando que outras ações semelhantes na região teriam sido propostas pela unidade de Barra do Garças/MT. Também invoca nulidade por ausência de intimação válida e pela não apreciação de recurso administrativo protocolado em 07/07/2022. No mérito, defende a inexistência de dano ambiental, afirmando que a edificação não está inserida em APP e que há arborização voluntária com espécies nativas, além de argumentar a desproporcionalidade das medidas pleiteadas pelo MPF.
+
+Em impugnação à contestação (ID 2025196690), o Ministério Público Federal reafirma sua legitimidade ativa, com base no princípio da unidade institucional e em portaria interna que permite atuação estadualizada. Ressalta que a inexistência de intimação administrativa ou de resposta ao recurso não compromete a ação civil pública, diante da independência das esferas. Reitera a ocorrência de dano ambiental com base nos documentos técnicos juntados, os quais, segundo o órgão autor, não foram infirmados por provas idôneas.
+
+Por fim, o réu manifestou-se sobre as provas que pretende produzir (ID 2144526881), indicando testemunha que teria conhecimento sobre os limites da construção e o processo de assoreamento natural do rio ao longo dos anos. Requereu, ainda, a expedição de mandado para realização de Auto de Constatação in loco e a designação de audiência de conciliação.
+
+É o relatório.
+
+Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+As questões em debate envolvem a responsabilização civil por intervenção irregular em Área de Preservação Permanente (APP) localizada às margens do Rio Araguaia, no âmbito de assentamento rural situado no Município de Araguaiana/MT.
+
+1. Preliminares processuais
+
+1.1. Da alegada ilegitimidade ativa do Ministério Público Federal de Cáceres/MT
+
+O requerido sustenta a preliminar de ilegitimidade ativa do Ministério Público Federal de Cáceres/MT para a propositura da ação. Tal argumento não merece prosperar.
+
+A atuação do Ministério Público Federal obedece ao princípio da unidade institucional, conforme disposto no artigo 127, parágrafo único, da Constituição Federal, segundo o qual “o Ministério Público é uno e indivisível”.
+
+Trata-se de órgão com legitimidade constitucional para a tutela de direitos transindividuais, inclusive os de natureza difusa, como é o caso do meio ambiente, nos termos do
+
+art. 129, inciso III, da Constituição Federal, e do art. 5º, caput, da Lei nº 7.347/85. O local do dano situa-se em margem de rio federal (Rio Araguaia), o que reforça a atribuição da instância federal do Parquet, possuindo a unidade de Cáceres plena atribuição para atuar no caso.
+
+Não há, portanto, qualquer vício de ilegitimidade a macular o feito.
+
+1.2. Da alegada ausência de intimação administrativa e não apreciação de recurso
+
+Também não procede a alegação de nulidade por ausência de prévio esgotamento do procedimento administrativo. A jurisprudência e a doutrina dominantes reconhecem a independência entre as instâncias administrativa, civil e penal, não sendo necessário que a esfera administrativa esteja esgotada para a propositura de ação civil pública.
+
+Ainda que houvesse eventual falha de comunicação no processo administrativo – hipótese que não se comprova cabalmente nos autos –, tal fato não impede o ajuizamento da presente ação. Não há prejuízo ao contraditório e à ampla defesa, os quais foram plenamente exercidos no âmbito judicial. Eventual vício existente em processo administrativo não impede a propositura de ação civil pública.
+
+Rejeito, portanto, as preliminares suscitadas pelo requerido e passo à análise do mérito.
+
+2. Mérito
+
+O processo se encontra suficientemente instruído, com documentos e provas técnicas idôneas e robustas, especialmente os laudos emitidos por órgão ambiental federal competente (IBAMA), o que permite o julgamento da lide nos termos do art. 355, inciso I, do Código de Processo Civil. Não se vislumbra, na presente hipótese, controvérsia relevante de fato que justifique a abertura de fase instrutória, sendo certo que a produção de prova testemunhal ou diligência de constatação solicitadas pelo réu não têm aptidão para infirmar os elementos já constantes dos autos.
+
+Assim, é cabível e adequada a técnica do julgamento antecipado do mérito, assegurando-se a razoável duração do processo (art. 5º, LXXVIII, da CF) e a efetividade da tutela jurisdicional ambiental.
+
+2.1. Da construção em Área de Preservação Permanente (APP)
+
+A prova técnica constante nos autos, em especial o Relatório de Vistoria nº 15/2020 do IBAMA (Id 1543926850 – pág. 8), comprova que a edificação de alvenaria com área de 116,40 m² foi erguida dentro da faixa de 200 metros, contados a partir da borda da calha do leito regular do Rio Araguaia, cuja largura ultrapassa 200 metros, caracterizando-se, portanto, como Área de Preservação Permanente, nos termos do art. 4º, inciso I, da Lei nº 12.651/2012 (Código Florestal).
+
+A alegação da defesa de que a área construída não se encontra na APP não se sustenta diante da generalidade da alegação, que esbarra no princípio da presunção de legitimidade dos atos administrativos. Inexiste nos autos prova idônea apresentada pela parte ré que contrarie de forma inequívoca a constatação do órgão ambiental.
+
+Destaca-se que a simples variação sazonal do nível das águas do rio não descaracteriza o conceito legal de “leito regular”, para fins de fixação de APP, uma vez que se refere à calha natural do curso d’água em condições normais, e não ao seu comportamento esporádico em cheias.
+
+Desse modo, restou inequívoca a presença de construção em APP, em imóvel de propriedade do requerido, de modo a atrair sua responsabilização quanto aos danos ambientais gerados.
+
+2.2 Da responsabilidade por danos ambientais
+
+A Constituição Federal preceitua, em seu art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+Trata-se de bem difuso, inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta. (Amado, Frederico. Direito Ambiental. JusPodivm. BA. 2020)
+
+Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados; vejamos:
+
+Art. 225. (...)
+
+§ 4º - A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato- Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+
+Nota-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor
+
+condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa.
+
+A matéria já foi pacificada pelo SUPERIOR TRIBUNAL DE JUSTIÇA, na Súmula n. 623: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+O TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recente decisão (AC 1005976-24.2020.4.01.4100 - PJe 16/07/2024) seguiu o entendimento da Corte Superior: “A responsabilidade ambiental é objetiva e propter rem, vinculando-se ao imóvel independentemente de quem tenha praticado o ato danoso. A obrigação de reparar o dano acompanha a propriedade, conforme disposto no art. 2º, § 2º, da Lei n. 12.651/2012, e na Súmula 623 do STJ.”
+
+No presente caso, o réu sustenta a ausência de nexo de causalidade entre qualquer conduta sua e o dano ambiental. Ocorre que o mero fato de a construção estar localizada em terreno de sua propriedade é suficiente para atrair o regime de responsabilidade civil, regido pela teoria do risco integral.
+
+Além disso, de maneira contraditório com o argumento abordado no parágrafo anterior, o requerido também aduz, na tentativa de mitigar sua responsabilidade, que a construção consiste em residência de uso próprio e que mantém a área arborizada com espécies nativas. Tais afirmações, contudo, em nada diminuem o dever de reparar os danos ambientais, fruto de intervenção ilícita em APP.
+
+Constatada a existência de construção irregular em área de preservação ambiental, sua demolição é medida adequada e necessária para fazer cessar os danos causados. A permanência da estrutura em APP é incompatível com a proteção legal dessa área, especialmente diante da ausência de licenciamento.
+
+Ademais, impõe-se ao réu a obrigação de elaborar um Plano de Recuperação de Áreas Degradadas (PRAD), com o objetivo de restaurar as características ambientais originais da área impactada, assim como requer a parte autora. Esse plano deverá ser submetido à aprovação do órgão ambiental competente, assegurando que a recuperação se dê de forma eficiente e ambientalmente segura.
+
+2.3 Danos morais coletivos
+
+No caso dos autos, o MPF requerer, adicionalmente às obrigações de fazer e de não fazer, a indenização por danos morais coletivos. Conforme o entendimento firmado pelo E. STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. Trata-se de dano aferível “in re ipsa”, sendo dispensada a demonstração de prejuízos concretos e de aspectos de ordem subjetiva, bastando a constatação da degradação ambiental.
+
+Conforme vêm decidindo as Cortes do país, a quantificação dos danos coletivos deve considerar o tempo durante o qual a degradação persistirá, bem como o grau de proteção
+
+jurídica atribuído ao bem ambiental lesado, sempre à luz dos princípios da razoabilidade e da proporcionalidade.
+
+No presente caso, a ausência de quantificação dos danos ambientais materiais exige a fixação dos danos morais coletivos com base nos parâmetros acima mencionado. Nesse sentido:
+
+ADMINISTRATIVO. AÇÃO CIVIL PÚBLICA. REMESSA NECESSÁRIA. DANO
+
+AMBIENTAL . DEGRADAÇÃO DE ÁREA DE PRESERVAÇÃO PERMANENTE.
+
+EXTRAÇÃO IRREGULAR DE AREIA PARA EXTRAÇÃO MINERAL.
+
+RESPONSABILIDADE OBJETIVA. TEORIA DO RISCO INTEGRAL . OBRIGAÇÃO
+
+DE REPARAR O DANO PELO ENTE MUNICIPAL. INDENIZAÇÃO POR DANOS
+
+MORAIS COLETIVOS. CRITÉRIOS DE FIXAÇÃO. ALTERAÇÃO DO VALOR
+
+FIXADO EM SENTENÇA,A TÍTULO DE DANO MORAL . CRITÉRIOS DE
+
+PROPORCIONALIDADE E RAZOABILIDADE. REMESSA OFICIAL
+
+PARCIALMENTE PROVIDA. 1. Remessa oficial em face de sentença que julgou procedentes os pedidos do autor da ação civil pública, o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA, para condenar o réu a dar cumprimento ao Projeto Técnico de Recomposição de Área de Preservação Permanente e pagar o valor de R$ 100 .000,00 (cem mil reais) a título de ressarcimento de danos morais coletivos, devidamente corrigido. 2. O Município réu foi autuado pela extração ilegal de areia em área de preservação permanente, e tendo quitado a multa, deixou de promover a recuperação da área degradada, descumprindo termo de compromisso firmado entre o autor e o réu. Ajuizada a ação civil pública, o réu deixou transcorrer em branco o prazo para adoção das medidas necessárias à realização da perícia por ele requerida . Neste caminho, foram reputados como legítimos os laudos do processo administrativo do IBAMA, que gozam de presunção de legitimidade e de idoneidade. 3. Na hipótese, a sentença condenou o réu a dar cumprimento ao Projeto Técnico de recomposição da área degradada e em indenização de ressarcimento dos danos morais coletivos no valor de R$ 100.000,00 (cem mil reais), devidamente corrigida . 4. "O Ibama tem legitimidade para propor Ação Civil Pública que busca reparar danos ao meio ambiente, sobretudo quando afetem bem da União. A legitimação ativa resulta do disposto no art. 5º, IV, da Lei 7 .347/1985, com redação dada pela Lei 11.448/2007, que conferiu, expressamente, às autarquias, empresas públicas, fundações e sociedades de economia mista atribuição jurídica para ajuizar Ação Civil Pública"(REsp n. 1.793 .931/CE, relator Ministro Herman Benjamin, Segunda Turma, julgado em 9/2/2021, DJe de 17/12/2021.). 5. O STJ, em julgamento submetido ao rito do recurso repetitivo - Tema Repetitivo 707 -, firmou entendimento no sentido de que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela parte responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar . 6. A responsabilidade objetiva pelo dano ambiental tem previsão no art. 14, § 1º, da Lei n. 6 .938/1981, recepcionado pelo art. 225, §§ 2º e 3º, da Constituição Federal, impondo ao empreendedor a obrigação de prevenir os riscos à saúde e ao meio ambiente (princípio da precaução) e à recuperação integral das condições ambientais do local degradado (princípios do poluidor-pagador e da reparação in integrum). Precedentes deste tribunal. 7 . Como assentado na sentença, foi comprovada a exploração irregular de recursos minerais pelo município
+
+réu, sendo correta a condenação em cumprir a recomposição da área degradada, repise-se, conforme acordado na via administrativa, em face de descumprimento dessa medida. 8. Em relação à imposição de indenização por danos morais coletivos, a responsabilidade objetiva ambientall justificadora do dever de indenizar encontra-se pautada em três requisitos essenciais, quais sejam, a ação/omissão, o nexo causal e o dano. Observa-se, neste caso, a presença de tais requisitos a embasar a fixação da referida indenização . 9. Para quantificação do dano moral coletivo, inexistindo parâmetro legal, vez que não há dados sobre o montante necessário para recompor a área, devem ser consideradas critérios de proporcionalidade e a razoabilidade, levando-se em conta que os danos ambientais em questão decorreram de conduta ilícita da parte ré, pela prática de supressão de vegetação de área de 2000 m2 (dois mil metros quadrados) com o propósito de extração ilegal de areia. 10. No caso concreto, revela-se desproporcional e não razoável a fixação de indenização por danos morais coletivos no valor de R$ 100 .000,00 (cem mil reais), tendo em vista o tamanho da área atingida pelo ato lesivo e a possibilidade de recomposição integral da área degradada. 11. Este Tribunal Reional tem fixado o valor da indenização por danos morais em percentual referente ao valor estimado dos danos materiais (AC 0000192-29.2005 .4.01.3900, DESEMBARGADOR FEDERAL JAMIL ROSA DE JESUS OLIVEIRA, TRF1 - SEXTA
+
+TURMA, PJe 01/03/2023 PAG.) . No caso em tela, não houve a quantificação dos danos materiais, impedindo-se a utilização de tal critério para fixação da indenização em comento. 12. Dessa forma, reputa-se razoável, na espécie, a fixação do valor da indenização por danos morais coletivos no montante de R$ 20.000,00 (vinte mil reais), a ser destinado conforme estabelecido na sentença . 13. Remessa Oficial parcialmente provida.
+
+(TRF-1 - (REO): 00239196720164013500, Relatora: DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN, Data de Julgamento:
+
+02/08/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 02/08/2024 PAG PJe 02/08/2024 PAG)
+
+Na hipótese dos autos, considerando se tratar de dano em APP, com área total de 3.601,00 m², fixo os danos morais coletivos em R$ 10.000,00 (dez mil reais), a serem destinados ao Fundo de Defesa dos Direitos Difusos, como determina o art. 13 da Lei nº 7.347/1985.
+
+III. DISPOSITIVO
+
+Com base da fundamentação exposta, julgo PROCEDENTES os pedidos da parte autora, na forma do art. 487, inc. I, do Código de Processo Civil, para:
+
+a) condenar Nilton Arão Gomes a demolir as edificações apontadas no Relatório de Vistoria nº 15/2020 do IBAMA (Id 1543926850 – pág. 8), bem como a retirar os materiais e entulhos delas decorrentes, no prazo de 30 (trinta) dias, contados da intimação desta sentença;
+
+b) condenar NiltonArão Gomes a promover a recuperação integral da área degradada, observando as seguintes medidas:
+
+i. Elaboração e apresentação de Programa de Regularização Ambiental – PRA ao IBAMA ou ICMBio, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+ii. O programa de regularização deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que o IBAMA e/ou ICMBio e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença. O IBAMA terá o prazo de 60 (sessenta) dias para aprovar o referido PRA, desde que de acordo com as normas ambientais; e
+
+iii. O requerido deve comunicar, por escrito, o Ministério Público Federal (MPF), com atribuição na área, da submissão do projeto de recuperação da área desmatada ao IBAMA, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+c) condenar Nilton Arão Gomes ao pagamento de indenização, a título de danos morais coletivos, no valor de R$ 10.000,00 (dez mil reais), destinado ao Fundo de Defesa dos Direitos Difusos, no prazo de 30 (trinta) dias, contados da intimação desta sentença.
+
+O descumprimento e o atraso injustificado no cumprimento das obrigações acima dispostas serão penalizados com multa diária de R$ 500,00 (quinhentos reais).
+
+Condeno a parte requerida em custas processuais, nos termos do art. 82 do Código de Processo Civil. Deixo de condená-la em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ - RESP 201202166746, RESP 201101142055).
+
+Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Brasília/DF, na data da assinatura.
+
+Letícia Alves Bueno Pereira
+
+Juíza Federal Substituta em auxílio
+
+Assinado eletronicamente por: LETICIA ALVES BUENO PEREIRA - 08/04/2025

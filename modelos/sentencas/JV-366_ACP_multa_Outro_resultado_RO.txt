@@ -1,0 +1,84 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-366
+Ação civil pública · Auto de infração, multa e embargo · Outro resultado
+Processo: 1011234-15.2020.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo B · Data: 03/04/2025
+Resultado: Outro resultado
+Temas: Auto de infração, multa e embargo
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "B"
+
+PROCESSO: 1011234-15.2020.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ESTADO DE RONDONIA
+
+REPRESENTANTES POLO PASSIVO: APARICIO PAIXAO RIBEIRO JUNIOR - RO1313
+
+SENTENÇA
+
+Trata-se de Ação Civil Pública com pedido de liminar ajuizada pelo Ministério Público Federal em face do Estado de Rondônia, tendo como objeto a suposta omissão administrativa da Secretaria de Estado do Desenvolvimento Ambiental de Rondônia – SEDAM/RO quanto à divulgação de informações ambientais públicas, em violação ao direito coletivo de acesso à informação e à Lei nº 12.527/2011 (Lei de Acesso à Informação – LAI).
+
+A demanda aponta a inobservância da Recomendação nº 19/2018, expedida no âmbito da 4ª Câmara de Meio Ambiente e Patrimônio Cultural do MPF, que visava à adequação dos canais de transparência ativa e passiva da administração estadual ambiental.
+
+Segundo o autor, a ausência ou deficiência na disponibilização eletrônica de dados como licenças ambientais, cadastros, pareceres técnicos, autos de infração e outros instrumentos de controle ambiental compromete o controle social sobre a política pública de proteção ao meio ambiente.
+
+Na petição inicial, o MPF pleiteou, liminarmente, que o Estado de Rondônia fosse compelido a apresentar, no prazo de 30 dias, cronograma para adequação do portal eletrônico de transparência ambiental, com implementação em até 120 dias, bem como a regularização da transparência passiva, sob pena de imposição de multa diária.
+
+No mérito, requereu a confirmação da liminar, com a condenação do réu à obrigação de fazer, consistente na adequação dos canais de divulgação institucional da SEDAM/RO, com fornecimento dos dados em formatos abertos, auditáveis e atualizados, em conformidade com os ditames legais.
+
+Foi proferida decisão(ID 373129440), indeferindo a tutela de urgência requerida.
+
+O Estado de Rondônia apresentou contestação (ID 526146388), na qual suscitou, preliminarmente, a ausência de interesse de agir, argumentando que já vinha implementando melhorias nos
+
+canais de transparência, inclusive com a criação do Portal da Transparência Ambiental ( https://transparencia.sedam.ro.gov.br), e que o Inquérito Civil antecedente fora arquivado pela própria Procuradoria da República, diante do alegado cumprimento substancial da Recomendação nº 19/2018. No mérito, alegou que a SEDAM/RO já atendia, total ou parcialmente, os 12 itens apontados pelo MPF, destacando a existência de sistemas públicos de consulta a processos ambientais, autos de infração, DOF e licenças, além de justificativas técnicas e legais para a eventual não publicação de certos dados, em especial aqueles protegidos por sigilo legal, sigilo técnico-comercial, ou pela Lei Geral de Proteção de Dados (LGPD).
+
+Foi realizada audiência de conciliação em 01/09/2022, por videoconferência. As partes acordaram em sobrestar o feito por 120 dias, com o objetivo de buscar uma composição consensual. Ficou estabelecido que a SEDAM encaminharia proposta e documentação comprobatória ao MPF no prazo de 90 dias, e que o MPF teria mais 30 dias para se manifestar. A homologação do acordo parcial foi formalizada por despacho judicial, mantendo-se a suspensão processual.
+
+Em cumprimento ao acordo, o Estado de Rondônia protocolou, em 26/11/2024, petição intercorrente (ID 2160250625), informando a disponibilização, no Portal da Transparência, de dados como arrecadação de multas, Estudos de Impacto Ambiental (EIA), Relatórios de Audiência Pública, Relatórios de Impacto Ambiental (RIMA), Termos de Referência e sistema de consulta de licenças. Juntou-se à petição um documento técnico-administrativo (ID 2160250818), contendo tabela detalhada com a situação de cada item previsto no acordo, as respectivas justificativas, e manifestações das coordenadorias da SEDAM (COGEO, COLMAM, COAI, CODEF, COPAF, COPAM, COREH), além de esclarecimentos sobre limitações técnicas, jurídicas e operacionais que impedem a publicação de determinados dados.
+
+No referido documento, apontou-se que a plena digitalização do acervo físico da SEDAM demandaria três anos, a aquisição e operação de servidores levaria dois anos, a adequação integral à LGPD exigiria quatro anos e a disponibilização de autos de infração e áreas embargadas poderia ser concluída em um ano, considerando-se o início de uma força-tarefa específica.
+
+O Ministério Público Federal, por sua vez, apresentou manifestação em 17/02/2025 (ID 2172278019), reconhecendo que o Estado de Rondônia admitiu o não cumprimento integral da LAI, mas apresentou cronograma temático viável para regularização. O MPF dividiu as obrigações em quatro grupos: (i) informações dependentes da digitalização do acervo físico, com prazo até 26/11/2027; (ii) dados sujeitos à LGPD, com prazo até 26/11/2028; (iii) informações que já deveriam estar disponíveis, por não dependerem de digitalização nem da LGPD, e (iv) dados já publicados, cuja manutenção e atualização periódica seriam imprescindíveis. Assim, requereu a homologação do acordo, com base no art. 487, III, do Código de Processo Civil, para fins de resolução de mérito da demanda.
+
+Em 24/02/2025, o Estado de Rondônia apresentou nova manifestação (ID 2173683191), na qual expressamente ratificou o pedido de homologação judicial do acordo celebrado com o MPF, reiterando o requerimento de extinção do processo com resolução de mérito, nos termos do art. 487, III, "b", do CPC.
+
+É o relatório. Decido.
+
+No caso em apreço, o acordo entabulado entre as partes se encontra nas manifestações de IDs 2160250625, 2160250818, 2172278019 e 2173683191, sendo especialmente condensado e explicado na manifestação ministerial de ID 2172278019, com a qual a ré manifestou ciência e anuência (ID 2173683191), sendo por ambas as partes requerida a homologação do acordo e extinção do feito.
+
+Ante o exposto, homologo, para que produza seus efeitos jurídicos, o acordo celebrado entre as partes, nos termos da manifestação de ID 2172278019. Julgo extinto o processo com resolução do mérito, com
+
+fulcro no art. 487, III, “b”, do CPC.
+
+Sem custas, nem honorários advocatícios, por força do art. 18 da Lei n. 7.347/85.
+
+Intimem-se.
+
+Com o trânsito em julgado, nada sendo requerido no prazo de 15 (quinze) dias, arquivem-se.
+
+Cumpra-se.
+
+Brasília, data da assinatura digital.
+
+assinado digitalmente
+
+RENATO MOURA DUETI SILVA
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: RENATO MOURA DUETI SILVA - 03/04/2025

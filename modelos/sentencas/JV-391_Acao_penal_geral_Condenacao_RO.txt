@@ -1,0 +1,133 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-391
+Ação penal · Outros temas · Condenação
+Processo: 1014851-46.2021.4.01.4100
+Juízo: 7ª Vara Federal Criminal da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo D · Data: 23/04/2025
+Resultado: Condenação
+Temas: Outros temas
+Pontos enfrentados: Dosimetria da pena
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+7ª Vara Federal Criminal da SJRO
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1014851-46.2021.4.01.4100
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:ELSON DA SILVA PASSOS
+
+REPRESENTANTES POLO PASSIVO: SILVIO MACHADO - RO3355
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+O Ministério Público Federal imputou a Elson da Silva Passos, na data de 24/03/2021, a prática do crime previsto no artigo 299 do Código Penal, consistente na inserção de informações falsas no sistema DOF, simulando a existência de madeira que não existia no pátio da empresa R. Soares da Silva.
+
+Relatório. O inquérito policial nº 2021.0058133 trouxe os seguintes elementos de prova: relatório de fiscalização do IBAMA, auto de infração, termos de suspensão e depoimentos dos fiscais. A denúncia foi recebida em 07/02/2023, com citação regular do acusado.
+
+Interrogatório. Realizado com observância às garantias processuais. O acusado apresentou negativa parcial dos fatos e tentou transferir a responsabilidade à empresa Biavati.
+
+Memoriais. O Ministério Público reiterou os termos da denúncia. A defesa sustentou ausência de autoria e atipicidade da conduta, requerendo absolvição.
+
+É o relatório. Decido.
+
+II - Fundamentação.
+
+2.1. Tipificação penal
+
+O Ministério Público Federal imputa ao réu a prática do delito previsto no art. 299, caput, do Código Penal, que assim dispõe:
+
+Falsidade ideológica
+
+Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:
+
+Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis, se o documento é particular. (Vide Lei nº 7.209, de 1984)
+
+2.1. Análise da materialidade e da autoria
+
+2.1.1. Materialidade
+
+A materialidade do delito encontra-se demonstrada pelos seguintes elementos dos autos:
+
+- Relatório de fiscalização do IBAMA (ID 744566969), que relata divergência entre os créditos constantes no sistema DOF e a ausência de madeira correspondente no pátio da empresa;
+
+- Auto de Infração nº VQ18NECV e Termo de Suspensão nº BSUZLNJA, lavrados em 24/03/2021;
+
+- Documento de Origem Florestal (DOF) analisado pelos fiscais;
+
+- Depoimentos consistentes dos servidores do IBAMA Rodrigo Praes Fernandes e Flávio Queiroz Machado, que relataram que a inserção de crédito florestal ocorreu apenas no dia seguinte à fiscalização, o que contraria as exigências legais do sistema.
+
+A inserção posterior de crédito florestal no sistema, com tentativa de simular cadeia de custódia inexistente à época da fiscalização, configura a falsidade ideológica imputada, satisfazendo plenamente o elemento da materialidade.
+
+2.1.2. Autoria
+
+A autoria também está suficientemente evidenciada. Embora o acusado negue ter inserido diretamente os dados no sistema, reconheceu que atuava como responsável fático da empresa, tendo acesso ao certificado digital. A contadora da empresa e os fiscais do IBAMA confirmaram que ele era o interlocutor nas operações da madeireira, inclusive na movimentação do DOF.
+
+Importante destacar que o sistema DOF exige senha e certificado digital para autenticação, de modo que o acesso não autorizado pela empresa certificadora reforça a responsabilidade direta de quem o utilizou.
+
+A tentativa de transferir a responsabilidade à empresa Biavati mostrou-se inverossímil, ante a ausência de qualquer comprovação documental nos autos de vínculo direto dessa empresa com os créditos
+
+florestais discutidos.
+
+III - Dispositivo.
+
+Ante o exposto, JULGO PROCEDENTE o pedido formulado na denúncia para CONDENAR o réu ELSON DA SILVA PASSOS pela prática do delito previsto no art. do artigo 299 do Código Penal.
+
+Passo à dosimetria da pena na forma do artigo 59 do Código Penal.
+
+Na primeira fase da dosimetria, analisando os vetores do art. 59 do Código Penal, verifica-se que todas as circunstâncias judiciais são favoráveis ou neutras ao réu. A culpabilidade, os motivos, as circunstâncias e as consequências do crime são típicas da espécie. Não há registros de condenações penais transitadas em julgado nos autos, razão pela qual o réu deve ser considerado tecnicamente primário, com bons antecedentes. Os dados constantes do interrogatório não constituem prova suficiente para agravar esse vetor. A conduta social e a personalidade são desconhecidas. O comportamento da vítima é inaplicável, pois trata-se de lesão a bem jurídico difuso (meio ambiente e fé pública administrativa).
+
+Dessa forma, fixo a pena-base no mínimo legal, em 1 (um) ano de reclusão e 10 (dez) dias-multa, à razão unitária de 1/30 do salário mínimo vigente à época dos fatos.
+
+Na segunda fase, não reconheço circunstâncias agravantes nem atenuantes legais.
+
+Na terceira fase, inexistem causas de aumento ou de diminuição de pena.
+
+Assim, fixo a pena definitiva para o crime do art. 299 do Código Penal em 1 (um) ano de reclusão e 10 (dez) dias-multa.
+
+Nos termos do art. 33, §2º, alínea “c”, do Código Penal, o regime inicial de cumprimento da pena privativa de liberdade será o aberto, por se tratar de réu primário e pena inferior a 4 (quatro) anos.
+
+Substituição das penas privativas de liberdade
+
+Preenchidos os requisitos objetivos e subjetivos (art. 44, I, II e III, CP), não ultrapassado o patamar de quatro anos, o art. 44, § 2º, do Código Penal, autorizo a substituição da pena privativa de liberdade por duas penas restritiva de direito:
+
+(a) PRESTAÇÃO PECUNIÁRIA no valor equivalente a R$ 2.000,00 (dois mil reais), a ser depositado na conta-corrente da Caixa Econômica Federal vinculada a este Juízo;
+
+(b) PRESTAÇÃO DE SERVIÇOS À COMUNIDADE; a qual deverá ser cumprida à razão de 01 (uma) hora de tarefa por dia de condenação (art. 46, § 3º, CP), pelo total da pena aplicada, devendo a entidade beneficiária ser estabelecida oportunamente em sede executiva.
+
+O réu deverá ser advertido de que o descumprimento injustificado das penas restritivas de direito ora impostas ensejará a conversão desta em pena privativa de liberdade (art. 44, § 4º, CP).
+
+Providências finais
+
+Custas pelo condenado.
+
+Havendo interposição tempestiva de recurso, intime-se a parte contrária para apresentação das contrarrazões. Após, proceda-se à remessa dos autos ao E. Tribunal Regional Federal da 1ª região, com as homenagens de estilo.
+
+Mantida esta decisão, após o trânsito em julgado, adicione a Secretaria a condição de culpados nas informações criminais dos condenados, lançando o nome dos sentenciado no rol de culpados.
+
+Sentença publicada e registrada eletronicamente, em atenção ao art. 387, VI, do CPP.
+
+INTIMEM-SE, sucessivamente, o Ministério Público Federal, a defesa técnica e os sentenciados, pessoalmente.
+
+CUMPRA-SE.
+
+PORTO VELHO-RO, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 23/04/2025

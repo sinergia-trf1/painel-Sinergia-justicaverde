@@ -1,0 +1,254 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-083
+Ação penal · Unidades de conservação · Condenação parcial
+Processo: 1000030-04.2020.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo D · Data: 03/04/2025
+Resultado: Condenação parcial
+Temas: Unidades de conservação; Fauna e pesca; Prescrição e extinção da punibilidade
+Pontos enfrentados: Art. 29 a 37 da Lei 9.605 (fauna); Prescrição; Dosimetria da pena
+Municípios citados: Cocalinho
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1000030-04.2020.4.01.3605
+
+CLASSE: CRIMES AMBIENTAIS (293)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JOSIAS COSTA OLIVEIRA
+
+REPRESENTANTES POLO PASSIVO: VERONICA ABUD PARANHOS MORAES SENA - MT27919/O
+
+SENTENÇA
+
+1. Relatório.
+
+Trata-se de ação penal movida pelo MINISTÉRIO PÚBLICO FEDERAL em desfavor de JOSIAS COSTA OLIVEIRA, pela prática das condutas descritas no artigo 29, § 4º, I e V, art. 34, parágrafo único, II e art. 32 da Lei n. 9.605/98 em concurso material, nos termos do art. 69 do CP.
+
+Descreve a inicial acusatória que, no dia 20/07/2017, uma equipe do ICMBio se deslocou até um rancho rústico conhecido como ponto de apoio para pescadores, caçadores e criadores de gado, localizado às margens do Lado _da Piranha (limítrofe ao Lago do Varal), no interior da APA Meandros do Araguaia, município de Cocalinho/MT. Teriam encontrado no telhado do rancho uma pata de onça pintada, em ótimo estado de conservação e com fraco odor de putrefação. Mais adiante, 50 metros do rancho, localizado 1 (um) fragmento de pele de onça pintada; 6 (seis) munições calibre 38; 1 (uma) munição calibre 38 deflagrada; 24 (vinte quatro) munições calibre 22; e 1 (uma) motosserra Stihl sem número.
+
+Encontradas ainda 3 (três) caixas de isopor 60 litros; 3 (três) redes de pesca malha 11; 1 (uma) tarrafa malha 1; 8 (oito) redes de pesca malha 28; 21 (vinte e uma) bóias para pesca; e 1 (um) arpão. Indica que lavrados vários autos de infrações contra o acusado pelo ICMBio. O denunciado teria apontado que tudo pertenceria a frequentadores do rancho.
+
+A denúncia veio acompanhada do IPL n. 0123/2017-4 – DPF/BRG/MT
+
+Em decisão proferida em 09/01/2020, a denúncia foi recebida e determinada a citação do acusado para apresentar resposta à acusação (Num. 151018348 - Pág. 58/60).
+
+O acusado apresentou resposta à acusação juntada Num. 274572927. A defesa reservou-se no direito de se manifestar sobre o mérito da ação em momento apropriado.
+
+Em id Num. 276911359, foi confirmado o recebimento da denúncia e determinado o prosseguimento do feito. Além disso, avocada a ação penal n° 188959- 92.2017.8.09.0143 da Comarca de São Miguel do Araguaia-GO.
+
+Com a vinda dos autos da justiça estadual (ação penal n° 188959- 92.2017.8.09.0143), o MPF ratificou os termos da denúncia oferecida pelo Ministério Público do Estado e aditou a denúncia para inclusão de pedido de condenação pela prática da conduta descrita no art. 12 da Lei n. 10.826/2003 (Num. 955149151 - Pág. 1/3).
+
+Determinada a continuidade da instrução (Num. 1136158288 - Pág. ½).
+
+O réu Josias Costa Oliveira não foi encontrando no seu em São Miguel do Araguaia/GO endereço, sendo indicado que estaria no Mato Grosso (Num. 1636417918 - Pág. 5).
+
+Decretada a revelia do acusado (Num. 1818933169 - Pág. 1).
+
+Audiência para oitiva das testemunhas arroladas (Num. 1949063172).
+
+Alegações finais pelo MPF em que se manifestou pela CONDENAÇÃO do réu pela prática do crime tipificado nos artigos 34, parágrafo único, II da Lei 9.605/98 e no art. 12 da Lei 10.826/2003. Postulou ainda pela extinção de punibilidade do acusado em relação aos crimes tipificados no artigo 29, §4, I e V e no artigo 52, ambos da Lei 9.605/98, por força da prescrição, nos termos dos artigos 107, IV, c/c os artigos 109, V, 117, inciso I e 119, todos do Código Penal (Num. 1960576218).
+
+Alegações finais apresentadas pelo Núcleo de Práticas Jurídicas da UFMT em que também se manifestou pela prescrição dos crimes tipificados no artigo 29, §4, I e V e no artigo 52, ambos da Lei 9.605/98 e pela absolvição quanto à prática dos demais (Num. 2137934092).
+
+É o relatório. Decido.
+
+2. Fundamentação.
+
+Fato 01
+
+Recai sobre o autor do fato JOSIAS COSTA OLIVEIRA a prática do crime previsto no artigo 29, § 4º, I e V, da Lei n. 9.605/98, que assim dispõe:
+
+“Art. 29. Matar, perseguir, caçar, apanhar, utilizar espécimes da fauna silvestre, nativos ou em rota migratória, sem a devida permissão, licença ou autorização da autoridade competente, ou em desacordo com a obtida:
+
+Pena - detenção de seis meses a um ano, e multa.
+
+......
+
+§ 4º A pena é aumentada de metade, se o crime é praticado:
+
+I - contra espécie rara ou considerada ameaçada de extinção, ainda que somente no local da infração;
+
+(...)
+
+V - em unidade de conservação; (...)”
+
+Fato 02
+
+Ainda apontado na denúncia a prática do crime previsto no artigo 52 da Lei n. 9.605/98, que assim dispõe:
+
+“Art. 52. Penetrar em Unidades de Conservação conduzindo substâncias ou instrumentos próprios para caça ou para exploração de produtos ou subprodutos florestais, sem licença da autoridade competente:
+
+Pena - detenção, de seis meses a um ano, e multa.”
+
+A pena máxima em abstrato para o crime previsto no artigo 29, §4°, I e V, da Lei 9.605/98 é de 1 ano e 6 meses, enquanto para o crime do art. 52 da Lei 9.605/98 é de 1 ano, de modo que ambas prescrevem em 4 anos, na forma do artigo 109, V, do Código Penal. A denúncia, marco interruptivo a ser considerado, foi recebida em 04/12/2019, tendo decorrido mais de 4 anos até a presente data, impondo-se a pronúncia da prescrição da pretensão punitiva, nos termos do artigo 117, inciso I e artigo 119 do Código Penal.
+
+Fato 03
+
+Ainda responde o acusado pela prática do crime previsto no art. 34, parágrafo único, II, da Lei n. 9.605/98:
+
+“Art. 34. Pescar em período no qual a pesca seja proibida ou em lugares interditados por órgão competente:
+
+Pena - detenção de um ano a três anos ou multa, ou ambas as penas cumulativamente.
+
+Parágrafo único. Incorre nas mesmas penas quem:
+
+(...)
+
+II - pesca quantidades superiores às permitidas, ou mediante a utilização de aparelhos, petrechos, técnicas e métodos não permitidos;
+
+(...)”
+
+Ressalte-se,entretanto, que não comprovada a conduta de “Pescar”. O auto de infração n. 032.290 lavrado pelo ICMBIo (Num. 151029849 - Pág. 60) não indica que houve apreensão de qualquer espécie de peixe.
+
+A grande verdade é que, conforme Relatório da Fiscalização (Num.
+
+151029849 - Pág. 65), foram apreendidos:
+
+- 3 (três) caixas de isopor 60 litros;
+
+- 3 (três) redes de pesca malha 11;
+
+- 1 (uma) tarrafa malha 1;
+
+- 8 (oito) redes de pesca malha 28;
+
+- 21 (vinte e uma) bóias para pesca;
+
+- 1 (um) arpão
+
+Essa conduta de ter consigo esses petrechos, quando muito, configuram meros atos preparatórios do tipo penal previsto no art. 34, parágrafo único, II, da Lei n. 9.605/98, não havendo que se falar em tipicidade formal.
+
+Fato 04
+
+Ainda estaria, segundo a acusação, incurso nas penas do art.12 do Estatuto do Desarmamento:
+
+Posse irregular de arma de fogo de uso permitido
+
+Art. 12. Possuir ou manter sob sua guarda arma de fogo, acessório ou munição, de uso permitido, em desacordo com determinação legal ou regulamentar, no interior de sua residência ou dependência desta, ou, ainda no seu local de trabalho, desde que seja o titular ou o responsável legal do estabelecimento ou empresa:
+
+Pena – detenção, de 1 (um) a 3 (três) anos, e multa.
+
+A materialidade está comprovada pelo Termo de Apreensão n. 0222.229-B (Num. 151029849 - Pág. 4) , Relatório e fotografias (Num. 151029849 - Pág. 21/23) e Laudo Pericial (Num. 701062494 - Pág. 14/23):
+
+Foi constatado que:
+
+“DA ARMA
+
+Tratava-se de uma arma de fogo longa, de porte, classificada como CARABINA, (FOTO 01), a qual possuía as seguintes características:
+
+Marca: Sem Marca aparente.
+
+Fabricação: Indeterminada.
+
+Número de Série 01547, gravado na parte inferior da caixa do mecanismo, próximo da guarnição. (FOTO 02)
+
+Calibre nominal: 38 (trinta e oito).
+
+Mecanismo de percussão intrínseca, cão aparente e pino percussor não inserido ao cão (percussão indireta).
+
+O Carregador Tubular com carregamento por janela lateral.
+
+Empunhadura guarnecida de coronha e guarnição de madeira.
+
+Tipo de Cano: dotada de um cano com 06 (seis) raias, dextrógiras, com alça e massa de mira presentes.
+
+Acabamento oxidado com desgastes.
+
+Media 510 mm de comprimento de cano.
+
+DAS MUNIÇÕES
+
+Tratava-se de 06 (seis) munições intactas e uma deflagrada, Marca CBC,
+
+constituídas de metal dourado, de calibre nominal 38 (trinta e oito) SPL. (FOTO 03)
+
+24 munições intactas, Marca CBC, constituídas de metal dourado, de calibre nominal 22 e percussão radial. (FOTO 04)”
+
+A arma de fogo e as munições foram encontradas a 50 metros do rancho, escondidos embaixo de um tronco e envoltas em uma lona. O acusado disse que pertenciam a terceiros que frequentavam o rancho, mas não soube informar o nome de ninguém. Ora, o réu foi encontrado sozinho no rancho que era de sua propriedade. Não soube informar o nome de ninguém, sendo sua tese pouco crível.
+
+Em seu depoimento, Jesse Rodrigo Rosa, servidor do IBAMA e, à época dos fatos, agente de fiscalização do ICMBio, relatou que participou da operação denominada Veraneio, ocorrida no ano de 2017, na Área de Proteção Ambiental Meandros do Araguaia, no município de Cocalinho/MT. Ele afirmou que a operação tinha como objetivo combater práticas ilegais de pesca e caça na região e, ao chegar a um rancho situado à margem de um lago conhecido, encontraram o senhor Josias Costa Oliveira no local.
+
+Jesse descreveu que o rancho era bastante rústico, típico da região, composto por cobertura de lona e palha, sem paredes, utilizado de forma transitória. No interior do rancho, a equipe localizou uma pata e um pedaço de couro de onça-pintada, ambos em estado fresco. A pata, segundo ele, estava sobre uma lona no telhado do rancho e apresentava sinais de recente abatimento, pois ainda estava bem conservada.
+
+Além disso, foram encontrados uma espingarda, munições intactas e deflagradas, material de pesca predatória (como redes e caixas de isopor) e uma motosserra sem licença. Questionado sobre tais objetos, o réu teria afirmado desconhecê-los e negado qualquer envolvimento com a caça ou pesca no local. Jesse destacou que o réu não assumiu a autoria de nenhuma das condutas e alegou que a área era de sua família, usada por ele e seus irmãos, e que possuía gado naquela região. Teria ainda mencionado que outra pessoa poderia ter deixado os restos da onça ali, embora sem fornecer detalhes concretos.
+
+Sobre a localização do abate, Jesse esclareceu que não foi possível identificar o local exato em que a onça foi morta. Afirmou que, embora a APA Meandros do Araguaia não tenha placas de sinalização em todos os seus limites, é de conhecimento público que se trata de uma área de proteção ambiental.
+
+Quando questionado sobre a condição pessoal do réu, Jesse o descreveu como uma pessoa simples, com aparência de trabalhador rural típico da região do Araguaia, e reafirmou que todas essas informações constam registradas no relatório oficial da operação.
+
+Por sua vez, Sandro Flávio de Carvalho, também servidor federal vinculado ao ICMBio, confirmou sua participação na mesma ação fiscalizatória. Declarou que a equipe chegou ao local por via fluvial e, ao abordar o rancho, encontraram o réu sozinho. Assim como Jesse, mencionou ter encontrado uma pata de onça-pintada e um pedaço de
+
+couro, todos em bom estado de conservação, o que indicava abate recente.
+
+Sandro afirmou que a equipe também localizou uma carabina calibre 38 com munições deflagradas e intactas, material de pesca (redes e boias) e uma motosserra. A arma e munições estavam próximas à rede onde o réu dormia, guardadas em uma bolsa de pano, denominada capanga. O réu, segundo relatado, teria justificado o abate do animal sob o argumento de que a onça havia predado algum animal de criação pertencente a ele. Apesar disso, negou ser proprietário do material de pesca e da motosserra.
+
+A testemunha também indicou que, no local, havia mantimentos compatíveis com a permanência de uma única pessoa, como arroz, carne seca, feijão e óleo. Foram encontrados ainda objetos relacionados à atividade pecuária, como selas. Embora nenhum gado estivesse presente no momento da fiscalização, Sandro afirmou que havia registros anteriores que indicavam a criação de animais na área.
+
+Por fim, Sandro reiterou que todas as informações foram devidamente registradas nos autos da fiscalização, reafirmando a veracidade das constatações realizadas no local.
+
+A autoria é inconteste, conforme demonstram os depoimentos dos agentes ambientais que o réu era a única pessoa e dita dona do rancho, local onde encontradas a arma e a munição. Não indicou o nome da pessoa supostamente dona do material ilícito, dando mostras de que, na realidade, mente sobre o fato e é verdadeiramente o senhor da arma e das munições.
+
+Em assim sendo, tenho por comprovada a conduta do réu, o resultado naturalístico e o nexo de causalidade entre ambos, elementos estes suficientes a atrair a incidência do tipo penal descrito na inicial.
+
+Não socorre ao acusado qualquer causa excludente de ilicitude.
+
+No âmbito da culpabilidade, o acusado é penalmente imputável e não existe nos autos qualquer prova de não ter capacidade psíquica para compreender o caráter ilícito do fato e de determinar-se de acordo com esse entendimento, sendo perfeitamente possível agir de forma diversa, o que caracteriza o juízo de censurabilidade que recai sobre a sua conduta típica e ilícita.
+
+Dispositivo.
+
+Posto isso, JULGO PROCEDENTE EM PARTE a denúncia para CONDENAR o acusado JOSIAS COSTA OLIVEIRA, pela prática do crime de posse ilegal de arma de fogo (art. 12, da Lei 10.826/03); quanto à acusação de cometimento do crime previsto no art. 34, parágrafo único, II, da Lei n. 9.605/98 absolvo o acusado em razão da atipicidade dos fatos, art. 386, III, do CPP. Declaro extinta a punibilidade do acusado quanto à acusação de cometimento do crime previsto no artigo 29, §4, I e V, da Lei 9.605/98 e do crime do art. 52 da Lei 9.605/98 em razão da prescrição da pretensão punitiva em abstrato, art. art. 109, V, e art. 107, IV, do CP.
+
+Passo à dosimetria da pena.
+
+A culpabilidade é normal à hipótese. Não possui maus antecedentes a não ser a reincidência que será avaliada na segunda fase. Nada há sobre sua conduta social. Não há dados acerca de sua personalidade, que permita ter como ponto negativo. Os motivos demonstram-se inerentes ao próprio tipo penal. As circunstâncias do crime não destoam do normal. As consequências foram normais ao tipo. O comportamento da vítima não deve ser avaliado nesse tipo de crime.
+
+Por estas razões, fixo-lhe a pena-base no mínimo de 1 ano de reclusão e 10 dias multa.
+
+Sem agravantes e sem atenuantes.
+
+Sem causas de aumento, nem de aumento.
+
+A pena final definitiva é mantida em 1 ano de reclusão e 10 dias multa.
+
+Cada dia-multa será equivalente ao valor de 1/30 do salário mínimo à época dos fatos (20217), considerando a sua situação econômica.
+
+O réu deverá iniciar o cumprimento da pena em regime aberto, conforme art. 33, §2º alínea “c” do CP, eis que favoráveis as circunstâncias judiciais e o patamar da pena abaixo de 4 anos . Irrelevante a detração do art. 387, §2º, do CPP para esses fins.
+
+Faz jus a substituição da pena privativa de liberdade por restritivas de direitos (art. 44, §2º, do CP), considerando que o condenado não possui circunstâncias judiciais desfavoráveis. Suficientes, para tanto, 360 horas de prestação de serviços comunitários.
+
+Poderá recorrer em liberdade.
+
+Encaminhem-se a arma, nos termos do art. 25 do da Lei 10.826/03.
+
+Condeno o réu ao pagamento das custas e fica com direitos políticos suspensos enquanto durarem os efeitos da condenação (art. 15, III da CF).
+
+Não havendo recurso do MPF, devem os autos vir conclusos para sentença para extinção da pretensão punitiva em razão da prescrição retroativa entre a presente e o recebimento da denúncia considerando o patamar de 01 ano da pena em concreto.
+
+Sem indenização mínima pela ausência de danos concretos (art. 387, inc. IV, do Código de Processo Penal).
+
+Transitada em julgado: 1. Fazer comunicações de praxe (INFODIP e PF); 2. Expedir carta guia de execução; 3. Cobrar custas e arquivar os autos.
+
+Publique-se edital para intimação do réu revel. Prazo de 15 dias. Intime-se pessoalmente o Núcleo de Práticas Jurídicas.
+
+Publique-se. Intimem-se.
+
+Brasília, na data da assinatura eletrônica.
+
+DIOGO HARUO DA SILVA TANAKA
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: DIOGO HARUO DA SILVA TANAKA - 03/04/2025

@@ -1,0 +1,124 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-369
+Mandado de segurança · Outros temas · Segurança denegada
+Processo: 1011568-91.2024.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Segurança denegada
+Temas: Outros temas
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1011568-91.2024.4.01.3200
+
+CLASSE: MANDADO DE SEGURANÇA CÍVEL (120)
+
+POLO ATIVO: DENYS ANTONIO ABDALA TUMA e outros REPRESENTANTES POLO ATIVO: LAIS CUNHA VIEIRA DE VASCONCELLOS DIAS - AM16132, LUCAS MELO DE FIGUEIREDO - AM16497 e FERNANDA DE ANDRADE REBOUCAS MACHADO - AM8450 POLO PASSIVO:SUPERINTENDENTE DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros
+
+REPRESENTANTES POLO PASSIVO: HENRIQUE GOUVEIA DE MELO GOULART - GO21512
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de Mandado de Segurança impetrado por DAT Comércio de Derivados de Petróleo Ltda. e Denys Antônio Abdala Tuma Ltda., apontando como autoridade coatora o Superintendente do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) e outros.
+
+As impetrantes alegam violação a direito líquido e certo diante da majoração indevida da Taxa de Controle e Fiscalização Ambiental (TCFA) em razão de interpretação modificada pela Portaria IBAMA n.º 260, de 20 de dezembro de 2023.
+
+Sustentam que a referida portaria, ao determinar que o porte da pessoa jurídica para fins de cálculo da TCFA seja apurado com base na soma da receita bruta anual de todos os seus estabelecimentos (matriz e filiais), afrontaria o art. 17-D da Lei n.º 6.938/1981, com redação da Lei n.º 10.165/2000, que estabeleceria a obrigação por estabelecimento.
+
+Aduzem que tal alteração violaria o princípio da legalidade, da capacidade contributiva, da isonomia e da vedação ao confisco. Requereram a concessão de liminar para suspensão da exigibilidade dos débitos de TCFA apurados conforme a Portaria IBAMA nº 260/2023 ou, subsidiariamente, a expedição de guias de recolhimento com base na legislação anterior.
+
+A medida liminar foi indeferida (ID 2131990205), e a autoridade coatora apresentou informações (ID 2126822955), nas quais alegou a legalidade do ato normativo, ressaltando tratar-se de mera interpretação da legislação vigente. O Ministério Público Federal manifestou-se pela inexistência de interesse público a justificar sua intervenção (ID 2132722697).
+
+As impetrantes informaram a interposição de agravo de instrumento contra a decisão que indeferiu a liminar (ID 2134208754), pleiteando retratação nos termos do art. 1.018, §1º, do CPC.
+
+É o relatório.
+
+II – FUNDAMENTAÇÃO
+
+A controvérsia instaurada nos presentes autos gira em torno da legalidade da nova interpretação adotada pelo IBAMA, por meio da Portaria nº 260/2023, a qual alterou a sistemática de apuração do porte da pessoa jurídica para fins de cálculo da TCFA.
+
+A Lei nº 6.938/1981, com a redação dada pela Lei nº 10.165/2000, dispõe expressamente:
+
+"Art. 17-D. A TCFA é devida por estabelecimento e os seus valores são os fixados no Anexo IX desta Lei.
+
+§ 1º Para os fins desta Lei, consideram-se:
+
+I – microempresa e empresa de pequeno porte, as pessoas jurídicas que se enquadrem, respectivamente, nas descrições dos incisos I e II do caput do art. 2º da Lei nº 9.841, de 5 de outubro de 1999;
+
+II – empresa de médio porte, a pessoa jurídica que tiver receita bruta anual superior a R$ 1.200.000,00 (um milhão e duzentos mil reais) e igual ou inferior a R$ 12.000.000,00 (doze milhões de reais);
+
+III – empresa de grande porte, a pessoa jurídica que tiver receita bruta anual superior a R$ 12.000.000,00 (doze milhões de reais)."
+
+A Portaria IBAMA nº 260/2023, ao disciplinar o procedimento de retificação de porte empresarial, estabeleceu que, a partir do exercício de 2024, o porte de cada
+
+estabelecimento deverá ser apurado com base na renda bruta total da pessoa jurídica, somando-se os valores da matriz e de todas as filiais. Eis o teor da norma:
+
+"Art. 13. Para fins do procedimento de retificação de porte declarado pelo contribuinte junto ao CTF/APP em cada ano-calendário, utilizar-se-ão os seguintes parâmetros: I - quando se tratar de pessoa jurídica composta por um único estabelecimento, o porte será determinado pela renda bruta anual do estabelecimento; e II - quando se tratar de pessoa jurídica composta por matriz e filiais, a identificação do porte de cada estabelecimento se dará da seguinte forma:
+
+a) para os exercícios compreendidos entre 2001 a 2023, será utilizada a renda bruta anual do estabelecimento, de forma individualizada; e b) a partir do exercício de 2024, será utilizada a renda bruta anual da pessoa jurídica como um todo, ou seja, o somatório da renda bruta anual de todos os seus estabelecimentos (matriz e filiais)."
+
+A tese sustentada pelas impetrantes é de que essa nova sistemática ofende o art. 17-D da Lei nº 6.938/1981, que estabelece que a TCFA é devida por estabelecimento, de modo que o porte de cada unidade deveria ser definido com base no faturamento individual da matriz ou da filial respectiva, e não pela soma global da receita bruta da pessoa jurídica.
+
+Para as impetrantes, ao impor que o faturamento consolidado de matriz e filiais seja utilizado para classificar o porte de cada unidade, a portaria teria violado o princípio da legalidade, ao criar critério novo para quantificação do tributo sem respaldo em lei, além de afrontar os princípios da capacidade contributiva e da isonomia.
+
+Contudo, o Superior Tribunal de Justiça já teve oportunidade de se manifestar sobre a forma de apuração do porte empresarial para fins de incidência da TCFA, e consolidou entendimento no sentido de que a receita bruta da pessoa jurídica como um todo deve ser utilizada para definir se ela se enquadra como micro, pequena, média ou grande empresa. Veja-se:
+
+“Cinge-se a controvérsia dos autos à forma como deve ser calculado o valor cobrado a título de Taxa de Controle e Fiscalização Ambiental (TCFA), se com base na receita bruta anual de todos os estabelecimentos da empresa que aqui figura como recorrida, ou então com base na receita bruta anual somente da unidade comercial que requerera a licença para o exercício de determinada atividade considerada como poluidora (importação de motocicletas).Em caso idêntico, a Segunda Turma manteve acórdão do Tribunal Regional Federal da 5ª Região que levara em conta o faturamento bruto anual da pessoa jurídica como um tudo (matriz e filiais), pois, ‘[c]onsoante o art. 17-D da Lei 6.938/1981, a TCFA é devida por estabelecimento, e os seus valores são os fixados no Anexo IX desta Lei, o qual, por sua vez, adota como critérios para definição do aspecto quantitativo o grau de poluição (pequeno, médio e alto) e o porte da pessoa jurídica (micro, pequena, média e grande empresa)’; e ‘[o] § 1° do referido art. 17-D traz, para efeitos dessa lei, os conceitos de microempresa e de empresas de pequeno, médio e grande porte, sem dar margem a dúvidas de que o parâmetro considerado é o da receita bruta da pessoa jurídica’” (REsp 1.795.772/PE, rel. Min. Mauro Campbell Marques, Segunda Turma, julgado em 06/10/2020, DJe 28/10/2020)
+
+Ainda:
+
+“Consoante o art. 17-D da Lei 6.938/1981, a TCFA é devida por estabelecimento, e os seus valores são os fixados no Anexo IX desta Lei, o qual, por sua vez, adota como critérios para definição do aspecto quantitativo o grau de poluição (pequeno, médio e alto) e o porte da
+
+pessoa jurídica (micro, pequena, média e grande empresa).
+
+O § 1° do referido art. 17-D traz, para efeitos dessa lei, os conceitos de microempresa e de empresas de pequeno, médio e grande porte, sem dar margem a dúvidas de que o parâmetro considerado é o da receita bruta da pessoa jurídica.”
+
+(REsp 1.661.547/PE, Rel. Min. Herman Benjamin, Segunda Turma, julgado em 06/06/2017, DJe 19/06/2017)
+
+Dessa forma, embora a TCFA seja devida por estabelecimento, o porte da empresa — critério que impacta diretamente no valor da exação — deve ser apurado com base na receita bruta global da pessoa jurídica, e não na de cada unidade isoladamente.
+
+A Portaria nº 260/2023, ao consolidar tal entendimento a partir de 2024, limitou-se a aplicar interpretação coerente com o texto legal e a jurisprudência superior, sem criar novo tributo ou majorar a base de cálculo de forma indevida.
+
+Tampouco se verifica violação à segurança jurídica ou à anterioridade, pois a nova diretriz passou a viger apenas no exercício seguinte à sua edição, conforme dispõe o art. 146 do CTN:
+
+“Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido posteriormente à sua introdução.”
+
+Dessa forma, não se configura ilegalidade ou abuso de poder passível de correção pela via mandamental.
+
+III – DISPOSITIVO
+
+Ante o exposto, DENEGO A SEGURANÇA, com fundamento no art. 487, I, do Código de Processo Civil, julgando extinto o processo com resolução de mérito.
+
+Condeno as impetrantes ao pagamento das custas processuais.
+
+Sentença sujeita ao reexame necessário (art. 14, § 1º, da Lei 12.016/2009).
+
+Interposto recurso voluntário, intime-se a parte recorrida para, no prazo legal, apresentar contrarrazões, remetendo-se imediatamente o feito para o E. TRF da 1ª Região, ao qual caberá o juízo de admissibilidade, nos termos do artigo 1.010, § 3º, do CPC.
+
+Registro efetuado eletronicamente. Publique-se. Intimem-se.
+
+Intimem-se as partes e o MPF.
+
+Brasília-DF, datado digitalmente.
+
+(assinado digitalmente)
+
+LAÍS DURVAL LEITE
+
+Juíza Federal
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

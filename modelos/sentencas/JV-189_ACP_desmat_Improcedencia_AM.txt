@@ -1,0 +1,146 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-189
+Ação civil pública · Desmatamento, flora e madeira · Improcedência
+Processo: 1001415-72.2019.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 02/04/2025
+Resultado: Improcedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Dano moral coletivo
+Pontos enfrentados: Imagens de satélite (PRODES/DETER); Responsabilidade objetiva e risco integral; Revelia; Obrigação propter rem; Nexo causal; Dano moral coletivo
+Municípios citados: Manicoré, Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+PROCESSO: 1001415-72.2019.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:APARECIDA FERMINO MARQUES e outros REPRESENTANTES POLO PASSIVO: PATRICIA VIEIRA DE MELO FERREIRA ROCHA - BA16827
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal, com assistência do IBAMA, em face de Aparecida Fermino Marques e Ernandes Torres de Paula, visando à reparação de danos ambientais decorrentes de desmatamento ilegal de 142,2 hectares de floresta primária no município de Manicoré/AM, área inserida na Amazônia Legal.
+
+A autoria foi atribuída com base em imagens de satélite (PRODES/INPE) e cruzamento de dados com registros públicos, sendo 24,27 ha atribuídos à primeira requerida e 47,62 ha ao segundo.
+
+O MPF requereu a condenação dos réus à recuperação in natura das áreas degradadas ou, subsidiariamente, ao pagamento de indenização por dano material no valor de R$ 10.742,00 por hectare, bem como por dano moral coletivo. Também postulou a inversão do ônus da prova e a destinação dos valores aos órgãos ambientais atuantes na região.
+
+A requerida Aparecida foi devidamente citada, mas permaneceu inerte, tendo sido decretada sua revelia. O requerido Ernandes foi citado por edital, e, após nomeação da Defensoria Pública da União como curadora especial, apresentou contestação genérica, arguindo inépcia da inicial, ausência de nexo causal e de processo administrativo prévio, além da impossibilidade de cumulação de pedidos e da desproporcionalidade dos valores pleiteados.
+
+O MPF apresentou réplica, defendendo a suficiência da prova técnica, a responsabilidade objetiva e propter rem, a validade da metodologia de cálculo dos danos e a possibilidade jurídica de cumulação de pedidos. Reforçou, ainda, a imprescritibilidade da reparação ambiental e a presunção do dano moral coletivo.
+
+Por decisão de saneamento, o juízo rejeitou as preliminares, reconheceu a inversão do ônus da prova, deferiu justiça gratuita ao requerido.
+
+Posteriormente, ambas as partes apresentaram alegações finais. O MPF reiterou os pedidos iniciais e a DPU, em defesa do réu Ernandes, reiterou as teses de mérito e subsidiariamente pleiteou a redução das indenizações e o afastamento do dano moral coletivo.
+
+Os autos vieram conclusos para sentença.
+
+É o relatório. Passo a decidir.
+
+II - FUNDAMENTAÇÃO
+
+A presente ação civil pública concentra-se na responsabilização civil por dano ambiental decorrente de desmatamento ilegal de floresta amazônica no município de Lábrea/AM, sem qualquer licenciamento ou autorização expedida por autoridade ambiental competente.
+
+O caso insere-se no escopo do Projeto Amazônia Protege, voltado à tutela judicial de polígonos de desmatamento detectados por sensoriamento remoto (PRODES/INPE), com extensão superior a 60 hectares, e que foram cruzados com dados fundiários públicos com o objetivo de identificar os responsáveis pelo ilícito ambiental.
+
+Sabe-se que a reparação por dano ambiental é regida pela responsabilidade objetiva, ou seja, independe da existência de dolo ou culpa por parte do agente causador. Basta que exista uma ação ou omissão que resulte em dano ao meio ambiente, provando-se apenas o nexo de causalidade entre a conduta e o resultado.
+
+É o que preconizam os arts. 4°, VII, e 14, § 1°, da Lei n. 6.938/1981, em consonância com o art. 225, §3º, da Constituição, que considerou imprescindível a obrigação de reparação dos danos causados ao meio ambiente.
+
+Na doutrina do Professor Paulo Affonso Leme Machado, a responsabilidade objetiva ambiental significa que quem danificar o ambiente tem o dever jurídico de repará-lo. Presente, pois, o binômio dano/reparação, não se pergunta a razão da degradação para que haja o dever de indenizar e/ou reparar (in Direito Ambiental Brasileiro, 15ª edição, Editora Malheiros, São Paulo, 2007, pág. 735).
+
+Atente-se que, no presente caso, a ocorrência do dano ambiental foi demonstrada por meio do documento intitulado “demonstrativo de alteração na cobertura vegetal” (ID 33150027), elaborado pelo IBAMA, o qual atesta a existência de desmatamento não autorizado de 142,2 hectares de floresta primária no município de Manicoré/AM, área inserida na Amazônia Legal.
+
+Registre-se que a utilização de imagens de satélite como subsídio para identificação de áreas ilicitamente desmatadas constitui meio de prova idôneo, à disposição de ambas as partes. Nesse sentido:
+
+Considerando as especificidades da região amazônica, onde as distâncias são óbice muitas vezes intransponível, o sensoriamento remoto utilizado na fiscalização, e mesmo na constatação de ocorrências de danos ambientais e a extensão ou grau de impacto, são ferramentas de fácil acesso, uma vez que tais serviços são disponibilizados tanto por instituições públicas e privadas como INPE, SIPAM, MAPBIOMAS etc.
+
+A jurisprudência dos nossos tribunais tem aceitado largamente a possibilidade do uso de imagens obtidas por sensoriamento remoto como meio de prova apto em processo judicial, tanto cíveis quanto criminais, em razão de sua confiabilidade e grau de precisão, inclusive,
+
+corroborando a possibilidade da validade da prova quando apresentada por quaisquer das partes, sujeita ao contraditório, sem a necessidade de elaboração de perícia judicial.
+
+(MENESES, C. R. S. Dano Ambiental: Constatação através de sistemas de imagens de satélite e validade destas como prova de ação judicial. Revista da Escola da Magistratura do Estado de Rondônia , Porto Velho/RO - Brasil, n. 29, 2021. Disponível em:
+
+https://periodicos.emeron.edu.br/index.php/emeron/article/view/1).
+
+Ainda, ressalte-se que o TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, em recentes decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar (AC 1000400-93.2019.4.01.3903; Relatora: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, 12ª Turma. PJe:
+
+27/03/2024).
+
+No presente caso, a ação civil pública teve por base levantamentos de fiscalização realizados no âmbito do Projeto Amazônia Protege, por meio da utilização de tecnologia de georreferenciamento e mapeamento por imagens de satélite, com capacidade para delimitar áreas e comprovar se houve supressão de vegetação nativa.
+
+Com a demonstração do efetivo desmatamento de floresta nativa, a questão controvertida centra-se na responsabilização civil dos demandados pelos danos ambientais causados pela supressão ilegal de cobertura vegetal em área de floresta amazônica, sem qualquer autorização válida, no ano de 2017.
+
+Nesse contexto, esclarece-se que o regime jurídico aplicável é o da responsabilidade objetiva ambiental por risco integral, previsto expressamente no art. 14, §1º, da Lei nº 6.938/81. Esse comando legal é reflexo da lógica de proteção integral ao meio ambiente prevista na Constituição Federal, art. 225, a qual estabelece como direito fundamental de todos “um meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida”.
+
+Soma-se a isso o fato de a responsabilização por danos ambientais, em razão do seu caráter difuso, preventivo e irreversível, não depender da demonstração de dolo ou culpa, sobretudo pela aplicação do princípio do poluidor pagador que reflete na existência dos conceitos de poluidor direto e indireto por danos ambientais.
+
+Ainda, é pacífica a orientação segundo a qual as obrigações ambientais possuem natureza propter rem, podendo ser exigidas do proprietário, possuidor ou detentor da área, independentemente de ter sido o autor material do ilícito.
+
+Esse entendimento é consolidado pela Súmula 623 do STJ: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor.”
+
+Ocorre que, quanto à autoria da degradação ambiental comprovada nos autos, não há elementos que permitam imputá-la aos demandados. Explico.
+
+Inicialmente, esclarece-se que, embora a ré Aparecida Fermino Marques figure como revel nos autos, a ausência de contestação não conduz, de forma automática, à procedência dos pedidos formulados na inicial.
+
+A revelia não implica, por si só, a presunção absoluta de veracidade dos fatos alegados, sendo indispensável a análise crítica do conjunto probatório produzido nos autos, nos termos do art.
+
+345, inciso II, do CPC/15.
+
+No caso dos autos, verifica-se que a parte autora não logrou êxito em demonstrar, de forma minimamente satisfatória, a ocorrência de conduta ilícita ambiental imputável aos requeridos. Com efeito, não foram juntados aos autos elementos probatórios que comprovem que o dano ambiental decorreu de ação ou omissão atribuível aos réus Aparecida Fermino Marques e Ernandes Torres de Paulo.
+
+De maneira específica, não foi demonstrado de que forma a parte autora alcançou a conclusão de que os referidos réus seriam responsáveis pelo desmatamento de 142,2 hectares de floresta primária no município de Manicoré/AM, sendo que, conforme a inicial, 24,27 hectares teriam sido desmatados por Aparecida Fermino Marques e 47,62 hectares por Ernandes Torres de Paulo.
+
+Ressalte-se, ainda, a falta de correspondência entre os números atribuídos individualmente aos requeridos e a área total de desmatamento indicada no relatório do Prodes/Inpe anexo aos autos.
+
+Isso porque, conforme consta da inicial, o demonstrativo aponta a supressão de 142,2 hectares de vegetação nativa, mas os valores atribuídos aos demandados somam apenas 71,89 hectares. Essa discrepância revela não apenas a inconsistência dos dados apresentados, como também evidencia a ausência de vínculo direto entre os réus e a totalidade do dano ambiental alegado.
+
+Como se vê, sequer há correlação entre a quantidade apontada como desmatada e aquela que supostamente teria sido causada individualmente pelos demandados, o que compromete a coerência da narrativa acusatória e fragiliza a imputação de responsabilidade civil ambiental.
+
+Em verdade, a única prova apresentada pelo autor foi esse demonstrativo de alteração da cobertura vegetal, oriundo do sistema Prodes/Inpe, no qual consta a detecção de desmatamento em uma área total de 142,2 hectares. Contudo, tal documento, por si só, é insuficiente para atribuir a responsabilidade pelo desmatamento aos demandados, uma vez que não estabelece qualquer vínculo entre estes e a área degradada.
+
+Observa-se, ademais, que o documento acostado sob o ID 33150027, juntado pelo Ministério Público Federal, carece de qualquer menção aos nomes dos requeridos, tampouco contém outros elementos que possibilitem a vinculação destes com aos fatos narrados na exordial.
+
+Ademais, cumpre salientar que foi oportunizada à parte autora a produção de provas em juízo. Não obstante, o Ministério Público Federal optou por requerer o julgamento antecipado da lide, sem ampliar a instrução probatória para demonstrar vinculação dos demandados à área em que ocorreu o ilícito ambiental.
+
+Dessa forma, ausente nos autos qualquer elemento concreto que comprove que o dano ambiental está associado a ação ou omissão imputáveis aos requeridos, não se pode lhes atribuir a responsabilidade civil por danos ambientais e todos os consectários legais daí advindos, tais como a reparação do dano, o dano material e o moral coletivo.
+
+Assim, diante da completa ausência de elementos probatórios que evidenciem a prática, por parte dos réus, das condutas ilícitas descritas na petição inicial — condutas estas que, conforme alegado, teriam culminado em supressão irregular de vegetação nativa —, bem como da inexistência de qualquer demonstração concreta e documental do nexo de causalidade entre eventual ação ou omissão imputável aos demandados e o dano ambiental apontado, revela-se inviável a imputação de responsabilidade civil a estes.
+
+Por fim, reitero que, em contexto de responsabilização por dano ambiental, sobretudo na modalidade objetiva, exige-se, ao menos, a demonstração da vinculação dos demandados à área degradada, o que, no presente caso, não foi comprovado. Por essas razões, entendo que inexiste
+
+substrato fático-jurídico suficiente que ampare a pretensão deduzida na presente ação civil pública face aos demandados.
+
+III - DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTES os pedidos, extinguindo o processo com o exame do mérito, nos termos do art. 487, I, do Código de Processo Civil.
+
+Deixo de condenar os sucumbentes (MPF e IBAMA) em custas processuais e honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ RESP 201202166746/RESP 201101142055).
+
+Com o trânsito em julgado, arquive-se.
+
+Sentença registrada eletronicamente.
+
+Sentença sujeita a reexame necessário (art. 19 da 4.171/65).
+
+Intimem-se. Cumpra-se.
+
+Brasília, data da assinatura eletrônica.
+
+PAULO VITOR AVELINO SILVA BARROS
+
+Juiz Federal Substituto
+
+Em auxílio junto à SJAM
+
+Assinado eletronicamente por: PAULO VITOR AVELINO SILVA BARROS - 02/04/2025

@@ -1,0 +1,138 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-119
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1000424-85.2018.4.01.3700
+Juízo: não identificado (São Luís/MA)
+Tipo: Sentença tipo A · Data: não identificada
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Prescrição na esfera cível
+Pontos enfrentados: Prescrição; Embargo da área; Imagens de satélite (PRODES/DETER)
+Municípios citados: Açailândia
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8a Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000424-85.2018.4.01.3700
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: FRANCIVALDO DA SILVA SOUSA 93805136315
+
+REPRESENTANTES POLO ATIVO: EDUARDO PINHO ALVES DE SOUZA - MA12147
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA e outros SENTENÇA
+
+TIPO A
+
+1. RELATÓRIO
+
+Trata-se de ação anulatória de ato administrativo c/c pedido de tutela provisória de urgência ajuizada por Francivaldo da Silva Sousa em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA e do Estado do Maranhão.
+
+O autor informa, em resumo, que exerce atividade agropecuária nas propriedades denominadas "Fazendas Igarashi I, II, III, IV e V", conhecida na sua totalidade como "Fazenda Abacaxi", localizadas no Município de Açailândia/MA, com área total de 745,9647 ha, das quais 316,443 ha foram objeto de autuação por suposto desmatamento irregular e que foi multado pelo IBAMA no valor de R$ 316.443,00 (Auto de Infração n. 9084480 'E'), tendo a área embargada (Termo de Embargo n. 663477).
+
+Aduz que a vegetação suprimida não era nativa ou primária, mas sim terciária (juquira e plantio de pimenta) e consolidada antes de 22/07/2008. Alega "ilegitimidade" da atuação do Ibama para atuar com poder de polícia em sobreposição ao órgão ambiental estadual. Ainda, defende que a multa administrativa se encontra prescrita por ter sido lavrada após cinco anos a contar do marco de consolidação da modificação da vegetação (22/07/2008). Lateralmente, em relação ao Estado do Maranhão, questiona a Ordem de Débito Florestal expedida pela Secretaria de Estado do Meio Ambiente e Recursos Naturais (SEMA/MA), sob o argumento de que a área consolidada já cumpre com consolidação ambiental, não podendo ser alvo de imposição de reposição florestal.
+
+Ao final, a parte autora requer a anulação do Auto de Infração e do Termo de Embargo Ambiental do IBAMA e os efeitos decorrentes (ou seja, exclusão dos débitos do sistema DOF e dos cadastros restritivos - CADIN, SPC, SERASA), além da desconstituição do débito de reposição florestal da SEMA/ MA. Alternativamente, requer a redução da multa do IBAMA para patamar razoável e proporcional.
+
+Decisão liminar indeferiu o pedido de tutela provisória de urgência.
+
+Em contestação, o Estado do Maranhão suscitou preliminar de incompetência absoluta da Justiça Federal. No mérito, sustentou que a obrigação de compensação florestal decorre da extração de matéria-prima vegetal, independentemente da consolidação da área, que a Licença Única Ambiental de Regularização (LUAR) não suprime a necessidade de autorização específica para supressão vegetal e que a obrigação ambiental possui natureza imprescritível.
+
+Decisão de saneamento declarou a incompetência da Justiça Federal para analisar o pedido relacionado à Ordem de Reposição Florestal e determinou a exclusão do Estado do Maranhão do polo passivo, bem como determinou a realização de perícia ambiental judicial.
+
+Contestação apresentada pelo IBAMA, juntamente com cópia do processo administrativo da multa questionada nos presentes autos. Laudo pericial apresentado, seguindo de laudo complementar.
+
+É o relatório.
+
+DECIDO.
+
+2. FUNDAMENTAÇÃO
+
+Pretende a parte autora a anulação de Auto de Infração e de Termo de Embargos Ambiental lavrados pelo IBAMA.
+
+Apreciadas as preliminares em decisão de saneamento, passo ao mérito, analisando os pontos controvertidos por ordem de prejudicialidade.
+
+Ressalte-se, ainda, que, decretada a revelia da autarquia ambiental, não será apreciada a contestação extemporaneamente apresentada. Aprecia-se, tão somente, o processo administrativo apresentado pelo IBAMA por determinação judicial.
+
+2.1. Da competência do IBAMA para exercer o poder de polícia ambiental Conforme alegação da parte autora, o IBAMA não teria competência para lavrar o auto de infração, uma vez que o licenciamento ambiental da Fazenda Abacaxi é realizado pela SEMA/MA.
+
+A competência para o licenciamento ambiental, nos termos da Lei Complementar n. 140/2011, não se confunde com a competência para fiscalizar. Ainda que determinado ente federativo detenha a atribuição originária para o licenciamento de uma atividade potencialmente poluidora, tal circunstância não afasta o poder-dever dos demais entes de exercerem a fiscalização ambiental. Trata-se de competência comum, conforme previsto no art. 23, VI e VII, da Constituição Federal.
+
+O 30 do art. 17 da LC 140/2011 dispõe que o auto de infração ambiental lavrado pelo órgão licenciador deve prevalecer sobre os demais. Contudo, essa regra não impede a atuação supletiva de outro ente da federação nos casos em que houver omissão ou insuficiência da fiscalização por parte do órgão originariamente competente.
+
+O Supremo Tribunal Federal, ao julgar a ADI 4-757/DF, firmou entendimento no sentido de que a prevalência do auto de infração lavrado pelo órgão licenciador não exclui a atuação fiscalizatória de outro ente federativo, desde que comprovada omissão ou falha na tutela ambiental. Nesses casos, é legítima a intervenção supletiva da União, por meio do IBAMA, ainda que o licenciamento tenha sido concedido por órgão estadual ou municipal. A jurisprudência do Superior Tribunal de Justiça também reconhece que o IBAMA possui o dever-poder de exercer poder de polícia ambiental diante de qualquer atividade que represente risco ao meio ambiente. Essa atribuição se mantém mesmo nos casos em que o licenciamento tenha sido realizado por outro ente público. (STJ, RESP 1.646.016/RN, Rel. Min. Herman Benjamin, DJe 28/06/2023; Aglnt no RESP 2.037-941/RN, Rel. Min. Regina Helena Costa, DJe 17/04/2023; Aglnt no AREsp 1.624-736/MS, Rel. Min. Sérgio Kukina, julgado em 02/12/2024).
+
+Portanto, constatada a omissão do ente originalmente competente, mostra-se legítima a atuação fiscalizatória supletiva do IBAMA, no exercício da competência comum para proteção do meio ambiente e da função administrativa de prevenir e reprimir danos ambientais.
+
+Na presente situação, o processo administrativo lavrado pelo IBAMA (ID. 46869480 - pág. 28, ss.) indica um possível esquema de fraude na obtenção de licenciamento ambiental para a Fazenda Abacaxi (também identificada como Fazenda Igarashi), de propriedade de Francivaldo Silva Sousa. Conforme apurado pelo Núcleo de Inteligência do IBAMA/ MA (NUINT/MA), a LUAR teria sido obtida com base em estudos ideologicamente falsos, com o objetivo de conferir aparência de legalidade ao desmatamento de áreas protegidas pela legislação ambiental, notadamente aquelas que deveriam integrar Reserva Legal, nos termos da Lei no 12.651/2012.
+
+A suposta fraude apontada consistiria na alegação, sem respaldo técnico idôneo, de que as áreas eram consolidadas antes de 22/07/2008, premissa utilizada para justificar, indevidamente, a compensação da Reserva Legal em áreas impróprias, como unidades de conservação e terras indígenas, notadamente na Reserva Biológica do Gurupi e na Terra Indígena Alto Turiaçu.
+
+O IBAMA, no processo administrativo, aponta inconsistências graves, como contratos de compra e venda com datas e assinaturas conflitantes, propriedades registradas em nome de terceiros e ausência de estudo florestal exigido para supressão de vegetação. Além disso, verificou-se a participação de João de Deus como procurador do proprietário e autor de estudos apresentados nos autos, os quais também foram utilizados em outros processos de licenciamento ambiental fraudulentos, configurando conduta reiterada. Consta que João de Deus teria elaborado estudos enganosos em diversos outros processos na SEMA/ MA para obtenção de LUAR por outras fazendas da região.
+
+Assim, havendo indícios de fraude no processo de obtenção de LUAR na SEMA/MA, constata-se omissão do órgão licenciador para verificar o desmatamento, de modo que está legitimado o exercício do poder de polícia ambiental do IBAMA.
+
+2.2. Do período de desmatamento (anterior ou posterior a 2008)
+
+Sustenta a parte autora que a supressão de vegetação na Fazenda Abacaxi é anterior a 22/07/2008, de modo que se trataria de área rural consolidada, não podendo ser lavrado Auto de Infração. Fundamenta a alegação em laudo técnico elaborado por Engenheiro Agrônomo que conclui que a antropização da área ocorreu entre 1990 e 2008.
+
+Com vistas a dirimir a questão, foi realizada perícia no local. Nos termos do art. 473 do Código de Processo Civil, o laudo pericial deve conter a exposição clara do objeto da perícia, a análise técnica ou científica realizada pelo perito, a indicação do método utilizado e, por fim, respostas conclusivas a todos os quesitos formulados. Trata-se de prova técnica realizada por profissional imparcial, nomeado pelo juízo, cuja atuação se subordina ao compromisso de bem e fielmente cumprir o encargo, de forma isenta e com base nos conhecimentos técnicos de sua especialidade.
+
+De acordo com os laudos, principal e complementar - elaborados com base em vistoria de campo, imagens de satélite, análises NDVI (Índice de Vegetação por Diferença Normalizada) e georreferenciamento das áreas -, a supressão de vegetação nativa nas áreas correspondentes às Fazendas Igarashi I, parte da II e III, IV e V ocorreu em período posterior a 22 /07/2008, notadamente após o mês de março de 2014.
+
+A perícia delimitou a área objeto da autuação do IBAMA, indicando que determinadas porções das Fazendas Igarashi II (Lote 121-C, matrícula no 7668) e III (parte do Lote 121-B, matrícula no 7669) sofreram supressão de vegetação antes do ano de 2008. Essas áreas, contudo, não foram incluídas na autuação, conforme evidenciado pelo confronto entre a poligonal do auto de infração e os registros temporais das imagens de satélite analisadas. Quanto às demais áreas das Fazendas Igarashi I, II, III, IV e V, foi constatado que a vegetação nativa ali existente permaneceu íntegra até, pelo menos, o primeiro semestre de 2014, quando então se iniciou sua remoção por corte raso, prática que resultou na atual presença de vegetação secundária em estágio inicial de regeneração, com predomínio de espécies pioneiras (Cecropia pachystachya, entre outras).
+
+Assim, concluiu-se que o desmatamento que fundamentou a lavratura do Auto de Infração n. 9084480/ E se deu, de fato, em período posterior a 22/07/2008 e atingiu áreas de vegetação nativa primária, não sendo objeto do auto as porções de vegetação suprimida anteriormente àquela data. Ressalte-se que, conforme diretrizes constantes do Protocolo para Julgamento de Ações Ambientais, instituído pelo Conselho Nacional de Justiça com base no art. 11 da Resolução CNJ n. 433/2021, é plenamente admissível o uso de imagens obtidas por satélite e dados de sensoriamento remoto como meios autônomos de prova em ações ambientais. Tais elementos, quando oriundos de sistemas confiáveis e tecnicamente reconhecidos — como P RODES, DETER- B, MapBiomas, SAD, entre outros
+
+, são aptos a demonstrar a materialidade do dano ambiental, desde que forneçam informações suficientes quanto à localização, extensão e natureza da intervenção antrópica na área afetada.
+
+Ainda, conforme dispõe o art. 477, 10, do CPC, após a juntada do laudo, as partes são intimadas para, querendo, manifestar-se no prazo comum de 15 (quinze) dias, podendo apresentar impugnações ou pareceres de seus respectivos assistentes técnicos.
+
+No caso dos autos, o laudo pericial apresentado atende aos requisitos legais, mostra-se claro, consistente e devidamente fundamentado, apresentando análise técnica compatível com o objeto da perícia, bem como respostas objetivas e esclarecedoras aos quesitos formulados. Ademais, a utilização de ferramentas tecnológicas, aliada à pesquisa de campo, é suficiente para as conclusões apresentadas.
+
+Ressalte-se que a parte autora não apresentou impugnação ao laudo, tampouco indicou outras provas capazes de infirmá-lo. Ausente divergência técnica ou vícios no conteúdo da perícia judicial, deve-se conferir à conclusão pericial presunção de veracidade e confiabilidade, razão pela qual será tomada como base para o deslinde da controvérsia.
+
+Dessa forma, verifica-se que o poder de polícia do IBAMA foi exercido sobre ação de desmatamento ocorrida especialmente em março de 2014. 2.3. Do prazo prescricional para lavrar o Auto de Infração e o Termo de Embargos Por fim, a parte autora alega prescrição da pretensão de agir do IBAMA para sancionar o desmatamento.
+
+Nos termos do art. 10 da Lei no 9.873/99, prescreve em cinco anos a ação punitiva da Administração Pública Federal, direta e indireta, no exercício do poder de polícia, objetivando apurar infrações à legislação em vigor, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.
+
+A ação em questão (desmatamento) é conduta de natureza instantânea, ainda que com efeitos permanentes, razão pela qual se aplica o prazo de prescrição quinquenal a partir da data do ilícito.
+
+No caso concreto, o auto de infração foi lavrado em 08/12/2015, e, conforme atestado no laudo pericial, o desmatamento que originou a autuação ocorreu no ano de 2014. Assim, considerando que entre a prática do ato (2014) e a lavratura do auto (2015) não transcorreu o prazo prescricional de cinco anos, não há falar em prescrição da pretensão punitiva da Administração Pública.
+
+Afasta-se, portanto, o argumento da parte autora, permanecendo hígidos o Auto de Infração e o Termo de Embargos do IBAMA.
+
+3. DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTES os pedidos da inicial e DECLARO a extinção do processo com resolução do mérito, nos termos art. 487, I, do CPC.
+
+Condeno a parte autora ao pagamento de custas e de honorários de sucumbência, fixados em 10% do valor da causa.
+
+Publique-se. Intimem-se. Registro automático.
+
+Remessa necessária dispensada, nos termos do art. 496, S30, I, do CPC.
+
+Em caso de interposição de apelação, intime-se a parte contrária para apresentar contrarrazões. Após, remetam-se os autos ao TRF/1a Região.
+
+Após o trânsito em julgado, arquivem-se os autos.
+
+Brasília, na data da assinatura.
+
+HANNA FERNANDES PORTO
+
+Juíza Federal Substituta, em auxílio à 8a Vara da SJMA ID do documento:
+
+IMPRIMIR
+
+25040414032625800000020388096
+
+GERAR PDF

@@ -1,0 +1,175 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-376
+Execução fiscal e embargos · Auto de infração, multa e embargo · Procedência
+Processo: 1012011-94.2023.4.01.3000
+Juízo: 1ª Vara Federal Cível e Criminal da SJAC (Rio Branco/AC)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Desmatamento, flora e madeira
+Pontos enfrentados: Prescrição
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1ª Vara Federal Cível e Criminal da SJAC
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1012011-94.2023.4.01.3000
+
+CLASSE: EMBARGOS À EXECUÇÃO FISCAL (1118)
+
+POLO ATIVO: WELIGTON BEKER DE OLIVEIRA
+
+REPRESENTANTES POLO ATIVO: FRANCIMARA ROSA DOS SANTOS - AC5902 e LUENA RIBEIRO DA CONCEICAO - AC4994
+
+POLO PASSIVO:INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE
+
+REPRESENTANTES POLO PASSIVO: BRUNO BENFICA MARINHO - GO9809
+
+SENTENÇA
+
+1. RELATÓRIO
+
+Trata-se de ação de Embargos à Execução Fiscal ajuizada por WELIGTON BEKER DE OLIVEIRA em face do INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE – ICMBio, em trâmite na 1ª Vara Federal Cível e Criminal da Seção Judiciária do Acre, registrada sob o número 1012011-94.2023.4.01.3000. A presente demanda tem como objeto a discussão da regularidade da execução fiscal promovida para cobrança de multa ambiental no valor atualizado de R$ 14.614,56, originária do Auto de Infração nº 014469-A, lavrado em 04/04/2013, com inscrição em dívida ativa em 24/01/2019 e ajuizamento da execução em 30/09/2021 (ID 1908886168).
+
+Na petição inicial, o embargante alega, em síntese, que se operou a prescrição quinquenal entre a data da autuação e a data da inscrição em dívida ativa, nos termos do art. 21 do Decreto nº 6.514/2008, bem como da Súmula 467 do Superior Tribunal de Justiça. Sustenta que a prescrição é matéria de ordem pública e que o prazo de cinco anos entre o fato gerador e o
+
+ajuizamento da execução exsurge como causa suficiente à extinção do processo. Invoca jurisprudência de Tribunais de Justiça estaduais e do STJ, além de requerer o reconhecimento da impenhorabilidade de bens constritos – uma motocicleta utilizada como meio de trabalho e uma televisão – com fundamento no art. 833, II e V, do Código de Processo Civil. Pleiteia, ainda, a concessão de justiça gratuita, o levantamento das penhoras realizadas e, de forma alternativa, o parcelamento da dívida em 30 parcelas de R$ 500,00, com condenação do embargado ao pagamento de honorários advocatícios (ID 1908886168).
+
+O embargado apresentou petição intercorrente com manifestação contrária aos pedidos iniciais (ID 2033186191). Alegou, de forma central, que não há como reconhecer a prescrição sem a juntada do processo administrativo ambiental. Defende que, nos termos do art. 3º da Lei nº 6.830/80, a Certidão de Dívida Ativa goza de presunção de certeza e liquidez, sendo ônus do devedor a apresentação de prova inequívoca da inexigibilidade do crédito. Sustenta, ainda, que a verificação de eventual prescrição exige a análise detalhada das espécies prescricionais aplicáveis ao caso (punitiva, intercorrente e executória), com apuração dos marcos suspensivos e interruptivos nos termos da Lei nº 9.873/1999. Para corroborar a tese, cita jurisprudência do Tribunal Regional Federal da 1ª Região, segundo a qual alegações genéricas não são suficientes para afastar a presunção legal de certeza do título executivo extrajudicial.
+
+Posteriormente, foi juntado aos autos o processo administrativo ambiental completo – ID 2139029843, com a íntegra dos atos instrutórios relacionados ao Auto de Infração nº 014469-A. O processo comprova que, em 04/04/2013, o embargante foi autuado pela prática de transporte ilegal de madeira da espécie Bertholletia excelsa (castanheira), no interior da Reserva Extrativista Chico Mendes, sem apresentação de documento de origem florestal (DOF). A madeira (10 m³) foi apreendida e posteriormente doada à comunidade local e à Polícia Militar, enquanto o caminhão de transporte foi recolhido ao depósito do ICMBio. O autuado foi identificado por documentos encontrados no interior do veículo, já que evadiu-se do local no momento da abordagem. A defesa administrativa foi protocolada em 12/04/2013, sendo reconhecida sua tempestividade e regularidade formal. O parecer instrutório manteve a multa no valor original de R$ 6.000,00, sem concessão de parcelamento ou conversão.
+
+O relatório de fiscalização, lavrado pela equipe do ICMBio e da Polícia Militar do Estado do Acre, apresenta fotografias e geolocalização exata do local da apreensão, reforçando a materialidade da infração. Consta, ainda, que o autuado não cooperou com a fiscalização e não produziu provas além da simples alegação de insuficiência financeira.
+
+Vieram os autos conclusos para julgamento.
+
+É o breve relatório. DECIDO.
+
+II. FUNDAMENTAÇÃO
+
+1. DA PRESCRIÇÃO QUINQUENAL E INTERCORRENTE
+
+A prescrição é matéria de ordem pública e visa assegurar a estabilidade das relações jurídicas, impedindo que a inércia do ente público perpetue situações de insegurança. No caso dos autos, a prescrição é analisada sob dois aspectos: a prescrição quinquenal para a aplicação de sanções administrativas e a prescrição intercorrente pela inatividade no curso do processo.
+
+No âmbito federal, o exercício da pretensão punitiva da Administração Pública está submetido ao prazo prescricional previsto na Lei n. 9.873/99, art. 1°, § 1°:
+
+§ 1° Incide a prescrição no procedimento administrativo paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação, se for o caso.
+
+No mesmo sentido, o Decreto nº 6.514/2008, no artigo 21, § 2:
+
+§ 2° Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação.
+
+Depreende-se da leitura dos dispositivos legais que a extinção da pretensão punitiva da Administração Pública, inclusive em matéria ambiental, se dá de 2 (duas) formas: em 5 (cinco) anos, contados da prática do ato, ou, durante o procedimento de apuração, se este ficar paralisado por 3 (três) anos ou mais (prescrição intercorrente).
+
+Os supracitados prazos podem ser suspensos ou interrompidos em casos de atos administrativos válidos e eficazes que demonstrem movimentação real do processo.
+
+Os casos de interrupção da prescrição estão definidos em lei, porém o mesmo não acontece com as hipóteses de interrupção da prescrição intercorrente, ou seja, a norma não conceitua o que caracterizaria a “paralisação” do procedimento administrativo.
+
+Debruçando-se sobre esse tema, o TRF1 possui entendimento sedimentado no sentido de que não é qualquer despacho que interrompe a contagem da prescrição intercorrente, mas somente aquele que efetivamente dá impulso ao procedimento, não servindo para fins de interrupção os despachos que não surtam tal efeito, como aqueles que apenas enviam os autos de um setor para outro, senão vejamos:
+
+CONSTITUCIONAL E ADMINISTRATIVO. APELAÇÃO DO INSTITUTO
+
+BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS
+
+RENOVÁVEIS (IBAMA). INFRAÇÃO AMBIENTAL. NULIDADE DO AUTO DE
+
+INFRAÇÃO. PRESCRIÇÃO INTERCORRENTE DO PROCEDIMENTO
+
+ADMINISTRATIVO. OCORRÊNCIA. RECONVENÇÃO NÃO ADMITIDA.
+
+SENTENÇA MANTIDA. RECURSO DESPROVIDO. 1. Trata-se de Apelação interposta pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA, em face de sentença que julgou procedente os pedidos da parte apelada para anular o Auto de Infração nº 505478-D, em decorrência da prescrição intercorrente do Processo Administrativo nº 02054.000710/2010-10 e inadmitiu a reconvenção proposta pela recorrente. 2. O processamento da reconvenção apresentada pelo IBAMA viola a economia e a eficiência do processo originário. A utilização desse instituto processual é afastada em lides que não tenham relação de conexão e em ocasiões que possam retardar a solução da pretensão inicial. Precedentes. 3. A jurisprudência deste Tribunal entende que "não é causa interruptiva do prazo prescricional o mero
+
+encaminhamento dos autos à equipe técnica, sem qualquer ato de conteúdo decisório ou de instrução, evidenciando subversão da regra legal que limita temporalmente a atuação da Administração para a prática do poder sancionatório, em evidente tentativa de afastar a prejudicial, não se caracterizando como ato inequívoco que importe em apuração do fato, em consonância com a interpretação autorizada das causas interruptivas elencadas pelo art. 2º, II, da Lei nº 9.873/99, a ensejar a prescrição da pretensão punitiva do Estado na esfera administrativa". (AC 1001323- 81.2017.4.01.4100, DESEMBARGADOR FEDERAL PAULO RICARDO DE
+
+SOUZA CRUZ, TRF1 - QUINTA TURMA, PJe 01/06/2022). 4. Na espécie, constata-se o intervalo de mais de três anos sem a prática de atos interruptivos entre a notificação do autuado, em 11 de novembro de 2010 e a Certificação Negativa de Agravamento e Manifestação Instrutória do IBAMA, ambas emitidas em 24 de dezembro de 2013. Entre essa última manifestação e a decisão administrativa de 1ª instância, proferida em 16 de fevereiro de 2017, observa-se também a paralisação do processo administrativo por mais de 3 (três) anos pendente de julgamento. 5. Prescrição intercorrente do procedimento administrativo reconhecida, nos termos do art. 1º, § 1º da Lei nº 9.873/1999. 6. Apelação não provida, para manter a sentença proferida pelo juízo a quo, que determinou a anulação do Auto de Infração lavrado pelo IBAMA.
+
+(TRF, AC 1000231-31.2022.4.01.3603, Relator Des. Fed. Alexandre Jorge Fontes Laranjeira, Décima Segunda Turma, PJe 27/08/2024 PAG.)
+
+Portanto, diferentemente do alegado pelo réu, no sentido de que “somente a efetiva paralisação por três anos, ou seja, sem qualquer despacho, configura inércia apta a gerar a prescrição da pretensão punitiva intercorrente”, despachos sem qualquer conteúdo decisório ou que não objetivam a apuração de fato que resolveria a lide não configuram atos de apuração, mas sim atos de mero expediente, permanecendo o processo efetivamente paralisado para efeito de contagem da prescrição intercorrente.
+
+Quanto ao §2° do Art. 1° da Lei n. 9.873/99 que, tal qual o § 3° do Art. 21 Decreto nº 6.514/2008, determina que “quando o fato objeto da ação punitiva da Administração também constituir crime, a prescrição reger-se-á pelo prazo previsto na lei penal”, é preciso esclarecer que a jurisprudência do STJ se firmou no sentido de que, “havendo previsão legal, a incidência dos prazos de prescrição previstos na legislação penal não está condicionada à apuração criminal do fato ilícito, notadamente em razão da independência entre as esferas criminal e administrativa. Precedentes da Primeira Seção” (STJ - REsp: 1871758 PR 2020/0095835-9, Data de Julgamento: 03/05/2022, T1 - PRIMEIRA TURMA, Data de Publicação: DJe 05/05/2022).
+
+Outrossim, a adoção do parâmetro prescricional do Código Penal visa conceder à Administração Pública tempo hábil para apurar condutas mais gravosas, que constituem crime, de modo que, em hipótese alguma, o prazo prescricional pode ser reduzido para menos de 5 (cinco) anos, sob pena de premiar o infrator que, além do ilícito administrativo, também tenha praticado conduta criminosa.
+
+Por fim, sendo “a prescrição matéria de ordem pública que pode ser suscitada a qualquer tempo perante as instâncias ordinárias e apreciada até mesmo de ofício pelo juiz ou tribunal, não se sujeitando à preclusão” (STJ - AgInt nos EDcl no REsp: 1452445
+
+PR 2014/0104849-0, Relator: Ministro Ricardo Villas Bôas Cueva, j. 02/02/2017, Terceira Turma, DJe 07/02/2017).
+
+Feitas essas considerações, passemos à análise do processo administrativo em questão (n° 02111.000009/2013-11).
+
+No caso em análise, a infração ambiental imputada ao embargante foi constatada em operação de fiscalização realizada em 04/04/2013, quando se identificou o transporte de 10 m³ de madeira da espécie Bertholletia excelsa (castanheira) sem Documento de Origem Florestal (DOF), no interior da Reserva Extrativista Chico Mendes. O Auto de Infração foi lavrado na mesma data, tendo a defesa sido apresentada em 12/04/2013, conforme consta do processo administrativo ambiental completo juntado aos autos sob ID 2139029843.
+
+O conjunto documental revela que, após a apresentação da defesa, houve parecer instrutório, em 28/05/2013, publicação de edital para apresentação de alegações finais, em 21/07/2016, julgamento em 1° Instância, julgando procedente o auto de infração, em 17/05/2017 e a parte foi intimada por edital (02/2017), em 29/08/2017. Não há registro de interposição de recursos, tendo ocorrido o trânsito em julgado na via administrativa, conforme certificado, em 16/01/2019.
+
+Conforme pacificado na jurisprudência, não é qualquer despacho que interrompe a prescrição intercorrente, mas sim os atos e decisões de apuração de infração, de instrução do processo e os atos de comunicação ao infrator. Isto é, despachos de mero encaminhamento ou de certificação do estado do processo administrativo não obstam o curso do prazo prescricional.
+
+Sobre o tema, confira-se o precedente desta Corte:
+
+ADMINISTRATIVO. PROCESSUAL CIVIL. AUTO DE INFRAÇÃO
+
+AMBIENTAL. PROCESSO ADMINISTRATIVO. MULTA. PRAZO
+
+PRESCRICIONAL PREVISTO NA LEI PENAL. PRESCRIÇÃO
+
+INTERCORRENTE. AUSÊNCIA DE CAUSA INTERRUPTIVA. LEVATAMENTO
+
+DO EMBARGO. POSSIBILIDADE. DEMORA EXCESSIVA NA CONCLUSÃO
+
+DO PROCESSO ADMINISTRATIVO. RECONVENÇÃO. DESCABIMENTO. 1.
+
+No processo administrativo para apuração das infrações contra o meio ambiente, somente incide a prescrição intercorrente, regulada pelo § 2º do art. 21 do Decreto n° 6.514/2008, quando interrompida a prescrição da pretensão punitiva pela notificação do autuado, seja o prazo quinquenal ou o previsto na lei penal para o correspondente crime ambiental, indicado no § 3º do art. 21 do Decreto n° 6.514/2008. 2. Não são causas interruptivas da prescrição intercorrente o mero encaminhamento dos autos à equipe técnica, a juntada de certidão de agravamento (positiva ou negativa) e despachos de simples expediente proferidos nos autos, sem conteúdo decisório ou de instrução, nos termos do entendimento firmado nesta Quinta Turma. 3.
+
+Na hipótese, entre a notificação do autuado (4-3-10) e a manifestação instrutória (1-8-13) transcorreu o prazo prescricional trienal, visto que os atos praticados (despachos e pareceres) visaram, meramente, à remessa para instrução. 4. O levantamento do termo de embargo se justifica, vez que a prescrição para o exercício da pretensão punitiva da administração abrange a
+
+infração como um todo, não se restringindo à multa. O autuado não pode ficar à mercê de decisão do poder público, sem definição de sua situação em prazo razoável para a conclusão do processo administrativo. 5. A reconvenção é instituto que tem por escopo a economia e a eficiência processual. Por ter condições de procedibilidade próprias, a sua utilização é inadequada em lides que não tenham relação de conexão e retardem a solução da ação originária, conforme dispõe o art. 343 do CPC. 5. Apelação desprovida. Honorários majorados em 2% (dois por cento) sobre o valor da causa, nos termos do § 11 do mesmo dispositivo, observado o critério de gradação estabelecido no § 5º do mesmo artigo. (AC 1004182-67.2021.4.01.3603, DESEMBARGADOR FEDERAL ALEXANDRE MACHADO VASCONCELOS, TRF1 - QUINTA
+
+TURMA, PJe 31/07/2024 PAG.) (grifo nosso)
+
+Assim, entre a data do último ato que interrompeu a prescrição (28/05/2013) e despacho instrutório determinando publicação de edital para apresentação de alegações finais (14/06/2016), bem como edital de notificação (21/07/2016) transcorreu lapso temporal superior a 3 (três) anos, configurando a prescrição intercorrente trienal.
+
+Portanto, observo que houve a consumação da prescrição, considerando tudo que foi exposto.
+
+Por fim, com o reconhecimento da prescrição da pretensão executória — que aqui se opera na modalidade de prescrição intercorrente, dado o transcurso de mais de cinco anos sem prática de atos administrativos ou judiciais aptos a interromper o prazo prescricional —, perde-se a própria exigibilidade do crédito fiscal executado, fulminando-se a sua pretensão de cobrança judicial.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 487, I, do Código de Processo Civil, JULGO PROCEDENTES os embargos à execução fiscal opostos por Weligton Beker de Oliveira para:
+
+1. Reconhecer a prescrição intercorrente da pretensão executória em relação ao crédito inscrito com base no Auto de Infração nº 014469-A, determinando, por consequência, a extinção da Execução Fiscal nº 1012011- 94.2023.4.01.3000, nos termos do art. 156, V, do Código Tributário Nacional;
+
+2. Determinar o levantamento imediato de todas as restrições incidentes sobre os bens constritos nos autos executivos, inclusive bloqueios ou averbações em sistemas de restrição patrimonial, em razão da perda da exigibilidade do crédito e da impenhorabilidade dos bens (motocicleta e televisão), com fundamento no art. 833, II e V, do CPC;
+
+3. Conceder o benefício da justiça gratuita à parte embargante, nos termos do art. 98 do CPC;
+
+4. Declarar prejudicado o pedido subsidiário de parcelamento, por perda superveniente do objeto, em razão do reconhecimento da prescrição;
+
+5. Condenar o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio ao pagamento de honorários advocatícios, que fixo em 10% (vinte por cento) sobre o valor atualizado da causa, nos termos do art. 85, §2º, do Código de Processo Civil.
+
+Custas incabíveis em razão da isenção legal (art. 7º da Lei n° 9.289/96).
+
+Traslade-se cópia da presente sentença para os autos da execução fiscal n. 1012011-94.2023.4.01.3000.
+
+Tendo em vista o disposto no artigo 1.010, § 3º, do Código de Processo Civil, em havendo interposição de recurso, intime-se a parte ex adversa para ciência da sentença, se ainda não o fez, bem como para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1ª Região, independentemente de novo despacho.
+
+Após o trânsito em julgado, arquivem-se os autos.
+
+Sentença registrada por ocasião da assinatura eletrônica.
+
+Intimem-se. Cumpra-se.
+
+Brasília/DF, data registrada no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

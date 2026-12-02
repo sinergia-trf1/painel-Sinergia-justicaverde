@@ -1,0 +1,160 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-030
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 0001555-46.2017.4.01.3604
+Juízo: Vara Federal Cível e Criminal da SSJ de Diamantino-MT (Diamantino/MT)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Dano moral coletivo
+Municípios citados: Nova Mutum
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Diamantino-MT
+
+Vara Federal Cível e Criminal da SSJ de Diamantino-MT
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 0001555-46.2017.4.01.3604
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA), INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+REU: AIRTON SCAIN, LUIS FRANCISCO MARTINELLO
+
+Advogado do(a) REU: TATHIANE DALLA VECCHIA - MT21377/O Advogados do(a) REU: CARLA SIMONE SCHLINDWEIN - RS85551, LEONARDO DE MATOS - MT14561/B
+
+SENTENÇA
+
+Tipo A - Resolução CJF 535/2006
+
+I - Relatório
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal e pelo IBAMA contra Airton Scain e Luis Francisco Martinello, visando à reparação por desmatamento ilegal de 95,1 hectares de vegetação nativa, ocorrido em Nova Mutum/MT, identificado por satélite no PRODES/2016, no âmbito do Projeto Amazônia Protege (ID 374976204).
+
+Luis Francisco Martinello apresentou contestação, arguindo ilegitimidade passiva e ausência de interesse processual, que foram rejeitadas após réplica do IBAMA (IDs 374976204).
+
+Airton Scain foi citado em 22/08/2022 (ID 1304715270), mas apresentou defesa fora do prazo. A revelia foi decretada sem efeitos, devido à pluralidade de réus (ID 1698471486).
+
+Airton Scain propôs acordo com base no modelo do MPF (ID 1884652149), cujo parecer favorável foi apresentado pelo Ministério Público (ID 1987129679). O IBAMA manifestou desinteresse em integrar o TAC, indicando restrições técnicas e jurídicas à destinação da verba indenizatória (ID 1996832180).
+
+Posteriormente, Airton Scain informou o cumprimento do pagamento e requereu a homologação do TAC e a extinção da ação em relação a si (ID 2138349664).
+
+II – Saneamento
+
+Produção de Provas
+
+A análise do pedido de condenação em pagamento de indenização por danos materiais ao meio ambiente prescinde da produção de prova pericial, quando presentes no processo, parâmetros que podem orientar a sua aferição e o respectivo valor indenizável.
+
+Na hipótese dos autos, a perícia não é necessária para identificação do dano, visto que por meio dos documentos que acompanham a inicial é possível verificar a sua existência, localização, dimensão e o período em que ocorreu.
+
+Considerando que o processo encontra-se em condições de ser sentenciado, uma vez que, apesar de se tratar de questão de direito e de fato, não decorre da instrução dos autos a necessidade de produção de prova em audiência, passo ao julgamento antecipado da lide na forma do art. 355, do CPC.
+
+III – Fundamentação
+
+1. Preliminares
+
+Não há preliminares ou prejudiciais de mérito pendentes de apreciação.
+
+2. Mérito
+
+As questões suscitadas nos autos dizem respeito à responsabilização civil ambiental por desmatamento ilegal ocorrido em área de vegetação nativa da Amazônia Legal, sem autorização do órgão competente, com fundamento no regime jurídico da Política Nacional do Meio Ambiente (Lei nº 6.938/81), nos princípios constitucionais ambientais (art. 225 da CF), e no sistema processual de tutela coletiva.
+
+A análise demanda a apreciação de três eixos fundamentais: (i) a existência do dano ambiental, (ii) o nexo de causalidade com o espólio réu e (iii) a extensão da responsabilidade civil, incluindo a cumulação de obrigações de fazer e de indenizar, além da validade da inversão do ônus da prova.
+
+2.1. Réu: Airton Scain
+
+O réu Airton Scain, após citação válida (ID 1304715270) e revelia (ID 1698471486), apresentou proposta de acordo extrajudicial nos moldes do Projeto Amazônia Protege, mediante pagamento de indenização e compromisso de regularização ambiental (ID 1884652149).
+
+O Ministério Público Federal manifestou-se favoravelmente à homologação (ID 1987129679), após comprovação do pagamento integral das obrigações assumidas (ID 2138349664), não havendo qualquer vício formal no instrumento.
+
+O IBAMA, embora tenha manifestado discordância quanto à destinação da verba indenizatória (ID 1996832180), declarou expressamente que não pretende integrar o acordo, reconhecendo sua validade no plano judicial.
+
+Assim, com fundamento no art. 487, III, “b”, do CPC, é cabível a homologação do TAC firmado entre o MPF e Airton Scain, com a consequente extinção parcial da ação quanto a esse réu.
+
+2.2. Réu: Luis Francisco Martinello
+
+A responsabilidade civil por danos ambientais é objetiva, nos termos do art. 14, §1º, da Lei n.º 6.938/1981 (Política Nacional do Meio Ambiente), sendo desnecessária a prova de dolo ou culpa, bastando a demonstração do nexo causal entre o ato ilícito e o dano ambiental.
+
+A controvérsia de fundo diz respeito à responsabilização do réu Luis Francisco Martinello por desmatamento ilegal de 81,91 hectares de vegetação nativa ocorrido em 2016, em imóvel situado no Município de Nova Mutum/MT, na região da Amazônia Legal.
+
+O dano ambiental foi demonstrado de forma técnica e objetiva, mediante imagens de satélite fornecidas pelo sistema PRODES/INPE, conforme laudo pericial constante dos autos (ID 374976204). A veracidade dos dados geoespaciais foi corroborada por registros em sistemas oficiais de gestão fundiária e ambiental, tais como o CAR, SIGEF e SNCI, os quais indicam a vinculação da área desmatada com a propriedade ou posse do réu.
+
+A tese defensiva de que o CAR é declaratório e não prova propriedade não afasta o reconhecimento do vínculo jurídico da parte com o imóvel. O contrato particular com cláusula de comodato reforça esse vínculo, tornando o réu, ao menos, usufrutuário do bem à época do dano.
+
+Conclui-se, portanto, pela procedência integral da pretensão em face de Luis Francisco Martinello, ante a demonstração do nexo entre a área degradada e a responsabilidade objetiva do réu, conforme previsto no art. 14, §1º, da Lei nº 6.938/81.
+
+3. Dever de Reparação e Indenização
+
+3.1. Da Possibilidade de Cumulação de Pedidos
+
+Admito a possibilidade de cumulação da obrigação de fazer (recuperação ambiental), com indenização por danos materiais e morais coletivos, conforme reconhecido no REsp 1198727/MG (Rel. Min. Herman Benjamin).
+
+A cumulação atende ao princípio da reparação integral do dano ecológico e reflete a natureza multifacetada da degradação ambiental: exige-se a recomposição, mas também a compensação pelo desequilíbrio causado e pela ofensa à coletividade e ao patrimônio comum.
+
+3.2. Recuperação da Área Degradada
+
+Diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. Os réus deverão promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+3.3. Indenização por Danos Materiais
+
+Foi requerida a indenização por danos materiais, pelo réu Luis Francisco Martinello no montante de R$ 879.877,22.
+
+Conforme explanado acima, o dano ambiental narrado na inicial encontra-se devidamente comprovado, não havendo dúvida da supressão florestal de 306 hectares de floresta nativa em terras de domínio público da União, sem autorização da autoridade ambiental competente, assim como não subsiste controvérsia acerca da responsabilidade pelo dano.
+
+No tocante a quantificação do dano material, a Nota Técnica 02001.000483/2016- 33 DBFLO/IBAMA dispõe para cada hectare de área desmatada o valor a ser indenizado é de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais). Sendo assim, considerar tal valor (81,91 ha x R$ 10.742,00 = R$ 879.877,22) é razoável para recuperação da área degradada. Importante frisar que, a despeito de o cálculo apresentado pelo Parquet ter sido produzido unilateralmente, pois confeccionado sem intervenção dos réus, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade dos demandados.
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010-60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206-64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+3.4. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 43.993,86 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802- 3.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+IV – Dispositivo
+
+Diante do exposto, com fundamento no art. 487, III, “b”, do CPC, homologo por sentença o Termo de Ajustamento de Conduta (TAC) celebrado entre o réu Airton Scain e o Ministério Público Federal
+
+(ID 1884652149) e julgo procedente o pedido formulado em relação ao réu LUIS FRANCISCO MARTINELLO, com fundamento no art. 487, I e III, “b”, do Código de Processo Civil, para:
+
+1. Condenar o réu ao pagamento de indenização por danos materiais no valor de R$ 879.877,22, a ser atualizado (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública);
+
+2. Condenar o réu ao pagamento de indenização por danos morais no valor de R$ 43.993,86, correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública);
+
+3. Condenar o réu à recomposição da área degradada indicada na inicial (306 ha). O réu deverão apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+4. Determinar que o réu apresentem laudo ambiental ao IBAMA a cada 06 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+5. Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+6. Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+7. Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+8. Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Sentença publicada e registrada eletronicamente.
+
+Intimem.
+
+Diamantino-MT, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 07/04/2025

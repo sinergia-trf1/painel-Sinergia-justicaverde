@@ -1,0 +1,247 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-077
+Ação civil pública · Licenciamento · Procedência parcial
+Processo: 0069519-30.2015.4.01.3700
+Juízo: 8ª Vara Federal Ambiental e Agrária da SJMA (São Luís/MA)
+Tipo: Sentença · Data: não identificada
+Resultado: Procedência parcial
+Temas: Licenciamento; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Responsabilidade objetiva e risco integral; Nexo causal; Tutela de urgência na sentença
+Texto integral como publicado no PJe. Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Maranhão
+
+8ª Vara Federal Ambiental e Agrária da SJMA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 0069519-30.2015.4.01.3700
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:INSTITUTO NACIONAL DE COLONIZACAO E REFORMA AGRARIA e outros REPRESENTANTES POLO PASSIVO: THAYNA GOMES FARIAS - MA9049, EXPEDITO ROMEL PEREIRA - RJ066178, DANIELA DA SILVA BOETA - RJ174535, FABIO OLIVEIRA MOREIRA - MA8707 e MARCELO CHAVES DA SILVA BATISTA - DF12289
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação civil pública ajuizada pelo Ministério Público Federal contra o Estado do Maranhão, o Instituto Nacional de Colonização e Reforma Agrária – INCRA e a empresa Florestas Brasileiras Indústria e Comércio de Produtos Agrícolas e Florestais S/A, em que se busca a condenação dos requeridos por danos ambientais percebidos em corpo hídrico situado em imóvel sob a posse do INCRA, em prejuízo da comunidade remanescente do quilombo Mata de São Benedito, na cidade de Itaperucu/MA.
+
+A parte autora alega, em sua petição inicial, que: a) há dano ambiental causado pelo lançamento contínuo de efluentes industriais líquidos e resíduos sólidos in natura no território tradicionalmente ocupado pela Comunidade Quilombola Mata de
+
+São
+
+Benedito,
+
+no
+
+município
+
+de
+
+Itapecuru-Mirim/MA;
+
+(b) a área afetada corresponde a imóvel rural desapropriado em 2011
+
+(aproximadamente 200 hectares) e sob posse do INCRA desde março de 2012; (c) os danos ambientais envolvem poluição hídrica e do solo, degradação da qualidade ambiental, contaminação da água usada pela comunidade e riscos à saúde
+
+e
+
+ao
+
+bem-estar
+
+da
+
+população;
+
+(d) o impacto ambiental perdura ao menos desde 2012, com efeitos socioambientais contínuos na área de uso tradicional da comunidade remanescente de quilombo, afetando recursos hídricos, solo, fauna aquática e paisagem local.
+
+Com
+
+base
+
+nesses
+
+fatos,
+
+requereu:
+
+(a) em sede de tutela de urgência, a imediata cessação do lançamento de efluentes não tratados e o armazenamento irregular de resíduos sólidos, bem como a implantação de sistemas de tratamento e drenagem (com prazos específicos), sob pena
+
+de
+
+multa
+
+diária
+
+e
+
+interdição
+
+das
+
+atividades;
+
+(b) a obrigação de fazer, consistente na recuperação integral da área degradada, sob
+
+supervisão
+
+do
+
+IBAMA;
+
+(c) a obrigação de fazer dirigida ao Estado do Maranhão para revisão do licenciamento ambiental, com exigência de novos estudos, vistorias, audiência pública
+
+e
+
+definição
+
+de
+
+condicionantes;
+
+(d) cominação de multa diária, suspensão da licença e interdição do empreendimento em caso de descumprimento.
+
+Foi concedida a tutela de urgência (fls. 273/280 dos autos físicos), determinando-se à empresa Florestas Brasileiras S/A que implantasse sistema de drenagem eficaz para cessar o lançamento de efluentes não tratados no prazo de 30 dias, bem como a
+
+implantação
+
+de
+
+sistema
+
+de
+
+tratamento
+
+de
+
+efluentes
+
+e
+
+a abstenção de armazenamento e descarte irregular de resíduos sólidos. O INCRA apresentou manifestação, requerendo a migração para o polo ativo do processo.
+
+IBAMA manifestou seu desinteresse em integrar a lide (ID 554941361 – pág. 388). O Estado do Maranhão, regularmente citado, permaneceu inerte. Foi, então, declarada sua revelia, com a incidência tão somente de seus efeitos processuais (fls. 534 dos autos físicos).
+
+Florestas Brasileiras Indústria e Comércio de Produtos Agrícolas e Florestais S/A apresentou contestação, sustentando que a ausência de dano ambiental, bem como de nexo de causalidade entre qualquer conduta sua e os fenômenos ambientais constatados. Alega, ainda, a regularidade do licenciamento ambiental (ID 554941361 – pág. 465).
+
+O Juízo indeferiu o pedido do INCRA e determinou a realização de perícia (fls. 548/553 dos autos físicos).
+
+O INCRA contestou (ID 554941361 - pág. 136), sustentando, em sede de preliminar, sua ilegitimidade passiva e, quanto ao mérito, a responsabilidade exclusiva da pessoa jurídica de direito privado.
+
+O laudo pericial foi anexado aos autos e posteriormente complementado (ID 2125850599, e 2154146501).
+
+As partes se manifestaram sobre as conclusões da N. Perita (ID 2128909171). É o relatório.
+
+Passo a decidir.
+
+II – FUNDAMENTAÇÃO
+
+II.I Questão preliminar de ilegitimidade passiva do INCRA A questão preliminar suscitada pelo INCRA há de ser analisada à luz da teoria da asserção. Nesse ponto, destaco que a narrativa apresentada pela parte autora indica de forma clara o embasamento fático para se vislumbrar a hipótese de responsabilidade da autarquia federal quanto a dano ambiental verificado em terreno sob sua administração.
+
+Além disso, o debate aprofundado acerca das medidas adotadas pelo Poder Público para prevenir e fazer cessar o dano ambiental confundem-se com o mérito do caso. Em se tratando de ação civil pública ambiental, o juízo da admissibilidade quanto à legitimidade passiva deve ser feito à luz da teoria da asserção, segundo a qual as condições da ação devem ser analisadas conforme os fatos narrados na inicial.
+
+Diante da presença de omissão relevante imputada ao INCRA, rejeito a questão preliminar.
+
+II.II Mérito
+
+O ponto central do presente caso envolve a verificação, ou não, de danos ambientais decorrentes da atividade empresarial desenvolvida pela requerida Florestas Brasileiras Indústria e Comércio de Produtos Agrícolas e Florestais S/A, bem como da omissão dos entes públicos em fiscalizar a implementação das condicionantes impostas quando do licenciamento ambiental.
+
+A responsabilidade civil por danos ambientais encontra fundamento no artigo 14, §1º, da Lei nº 6.938/1981 (Lei da Política Nacional do Meio Ambiente), que
+
+estabelece a responsabilização objetiva do poluidor — direto ou indireto — pela obrigação de reparar os danos causados ao meio ambiente, independentemente da comprovação de culpa. Trata-se, portanto, de responsabilidade objetiva, fundada na teoria do risco integral, que afasta a incidência de excludentes como caso fortuito ou força maior.
+
+No âmbito jurisprudencial, o E. Superior Tribunal de Justiça - STJ, ao julgar seu Tema Repetitivo nº 707, fixou entendimento no sentido de que a responsabilidade civil ambiental é objetiva, informada pela teoria do risco integral, sendo inadmissível a invocação de excludentes de responsabilidade para afastar a obrigação de indenizar. Eis a tese fixada:
+
+“a) a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela empresa responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar; b) em decorrência do acidente, a empresa deve recompor os danos materiais e morais causados; c) na fixação da indenização por danos morais, recomendável que o arbitramento seja feito caso a caso e com moderação, proporcionalmente ao grau de culpa, ao nível socioeconômico do autor, e, ainda, ao porte da empresa, orientando-se o juiz pelos critérios sugeridos pela doutrina e jurisprudência, com razoabilidade, valendo-se de sua experiência e bom senso, atento à realidade da vida e às peculiaridades de cada caso, de modo a que, de um lado, não haja enriquecimento sem causa de quem recebe a indenização e, de outro, haja efetiva compensação pelos danos morais experimentados por aquele que fora lesado.” (REsp 1.374.284/MG, Rel. Min. Luis Felipe Salomão, Segunda Seção, julgado em 27.08.2014).
+
+No caso em análise, a controvérsia reside na verificação da existência de dano ambiental causado pela empresa Florestas Brasileiras Indústria e Comércio de Produtos Florestais e Agrícolas Ltda, situado em área limítrofe à comunidade quilombola Mata de São Benedito, em Itapecuru-Mirim/MA, bem como na apuração de eventual responsabilidade do Estado do Maranhão e do INCRA por omissão em seu dever de fiscalização.
+
+Quanto à existência de dano ambiental, a perícia judicial (ID 2125850599) foi conclusiva ao apontar sua ocorrência no solo e nos corpos hídricos da região.
+
+Segundo a N. Perita: “O depósito de resíduos sólidos era realizado diretamente no solo da área interna da empresa Florestas Brasileiras, nos seus limites laterais” (ID 2125850599, p. 43).
+
+A perícia também demonstrou que os resíduos orgânicos passaram por decomposição descontrolada, gerando chorume, altamente poluidor, o qual contaminou o solo e o açude utilizado pela comunidade. Veja-se o que constatou a N. Perita:
+
+ID 2125850599 – pág. 16:
+
+“No estágio inicial da decomposição biológica da matéria orgânica, observa-se a formação de ácidos orgânicos, os quais alteram as características químicas da água e do solo, com a potencial contaminação do lençol freático pela percolação do chorume gerado”.
+
+As amostras coletadas demonstraram níveis acima dos permitidos para Demanda Bioquímica de Oxigênio (DBO5) e fósforo total, parâmetros que evidenciam a degradação da qualidade da água. Destaca-se:
+
+ID 2125850599
+
+“DBO5 apresentou resultado de 75 mg/O2, acima do valor estabelecido
+
+de
+
+5
+
+mgO2/L
+
+para
+
+água
+
+Classe
+
+II”
+
+“O valor de Fósforo Total na amostra foi de 2,10 mg/L, acima do limite de 1,4 mg/L”.
+
+Apesar de a perícia reconhecer que eventuais fatores naturais, como material orgânico proveniente da vegetação da Mata dos Cocais, também podem ter contribuído para a elevação da carga orgânica, tal circunstância não exclui o nexo de causalidade entre a conduta da empresa e o dano ambiental.
+
+Ademais, as fotografias e informações enviadas pela própria empresa demonstram que a remoção dos resíduos e a adoção de medidas de contenção só ocorreram após a diligência pericial de 2023, configurando omissão reiterada no cumprimento dos deveres ambientais.
+
+Comprovada a existência de dano ambiental, aliado ao nexo técnico entre a conduta da requerida e a degradação constatada, incide o dever de reparação, nos
+
+termos do art. 225, §3º, da Constituição Federal, e do art. 14, §1º, da Lei nº 6.938/1981.
+
+No que diz respeito à comunidade quilombola, impende salientar que os impactos não afetam apenas os bens materiais da coletividade, mas atingem frontalmente o modo de vida tradicional, protegido pelo art. 68 do Ato das Disposições Constitucionais Transitórias (ADCT) e pela Convenção 169 da OIT. A comunidade utiliza o açude para lazer, pesca e subsistência, atividades que integram sua identidade cultural.
+
+Quanto à responsabilidade do Estado do Maranhão, restou comprovado que a Secretaria Estadual de Meio Ambiente (SEMA) atuou de forma negligente no processo de licenciamento ambiental. A autoridade ambiental não apenas deixou de constatar declarações inverídicas da empresa — como a inexistência de corpos hídricos no entorno — como também não realizou vistorias in loco antes da emissão da Licença de Operação, o que compromete a validade do licenciamento. A perícia judicial constatou, com facilidade, a falsidade das declarações prestadas pela empresa no processo administrativo de licenciamento ambiental, fato que deveria ter sido igualmente constatado pelo Poder Público quando do exercício de seu poder de polícia. Vejamos:
+
+ID 2125850599 – p. 43:
+
+“A vistoria promovida pelo IBAMA confirmou a existência de reservatório utilizado pela comunidade a apenas 150 metros da planta industrial, o que contradiz a declaração da empresa”.
+
+Tal omissão viola o princípio da precaução ambiental, insculpido no art. 225 da CF, e atrai a responsabilidade objetiva do Estado, com base na teoria do risco administrativo, pela falha no dever de fiscalização.
+
+Por outro lado, o INCRA não pode ser responsabilizado. A perícia não atribui à autarquia qualquer conduta comissiva ou omissiva que guarde relação de causalidade com o dano ambiental. Sua atuação limitou-se à regularização fundiária da área quilombola, sem qualquer ingerência sobre a atividade poluidora: Sendo assim, a responsabilização da empresa Florestas Brasileiras Indústria e Comércio de Produtos Florestais e Agrícolas S.A. e do Estado do Maranhão é medida que se impõe, eis que comprovado o nexo de causalidade entre suas ações e omissões e o dano percebido, sendo descabida, no entanto, a condenação do INCRA no escopo deste processo.
+
+III – DISPOSITIVO
+
+Com base na fundamentação exposta, confirmo a tutela antecipada já concedida, rejeito a preliminar suscitada e, no mérito, julgo PARCIALMENTE PROCEDENTES os pedidos, na forma do art. 487, inc. I, do Código de Processo Civil, para: 1) condenar a requerida Florestas Brasileiras Indústria e Comércio de Produtos Florestais e Agrícolas S.A. à obrigação de não fazer consistente na abstenção de qualquer forma de armazenamento ou descarte de resíduos sólidos em desconformidade com as normas ambientais;
+
+2) condenar a requerida Florestas Brasileiras Indústria e Comércio de Produtos Florestais e Agrícolas S.A. à obrigação de fazer, consistente na implementação e manutenção de sistema de drenagem de efluentes, nos termos já determinados em decisão liminar;
+
+condenar a requerida Florestas Brasileiras Indústria e Comércio de Produtos Florestais e Agrícolas S.A. e o Estado do Maranhão à recuperação integral da área degradada, observando as seguintes medidas:
+
+i. Elaboração e apresentação de Programa de Regularização Ambiental – PRA ao IBAMA ou ICMBio, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+ii. O programa de regularização deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que o IBAMA e/ou ICMBio e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença. O IBAMA terá o prazo de 60 (sessenta) dias para aprovar o referido PRA, desde que de acordo com as normas ambientais; e
+
+iii. O requerido deve comunicar, por escrito, o Ministério Público Federal (MPF), com atribuição na área, da submissão do projeto de recuperação da área desmatada ao IBAMA, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+Julgo improcedentes os pedidos de condenação do Instituto Nacional de Colonização e Reforma Agrária – INCRA.
+
+O descumprimento e o atraso injustificado no cumprimento das obrigações acima dispostas serão penalizados com multa diária de R$ 1.000,00 (mil reais).
+
+Condeno a parte requerida em custas processuais, nos termos do art. 82 do Código de Processo Civil. Deixo de condená-la em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ - RESP 201202166746, RESP 201101142055). Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Brasília/DF, na data da assinatura.
+
+Letícia Alves Bueno Pereira
+
+Juíza Federal Substituta em auxílio

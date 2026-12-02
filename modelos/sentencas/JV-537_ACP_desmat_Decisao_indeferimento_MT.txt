@@ -1,0 +1,106 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-537
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1004672-21.2023.4.01.3603
+Juízo: 1ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Decisão · Data: 11/04/2025
+Resultado: Decisão: indeferimento
+Temas: Desmatamento, flora e madeira; Prescrição na esfera cível; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Prescrição; Nexo causal; Ilegitimidade passiva
+Municípios citados: Sinop-MT
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1004672-21.2023.4.01.3603
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:NOELI LOURES e outros
+
+REPRESENTANTES POLO PASSIVO: RANNIER FELIPE CAMILO - MT22135/B
+
+DECISÃO
+
+Cuida-se de ação civil pública ajuizada pelo MINISTÉRIO PÚBLICO FEDERAL em face de NOELI LOURES e AUGUSTO VARIANI, objetivando a condenação do réu na obrigação de pagar quantia correspondente à reparação de dano ao meio ambiente, consistente na exploração irregular de minério sem licença e autorização ambiental, na zona rural do município de Sinop-MT.
+
+Citados, os réus apresentaram contestação (id 2128258544) em que alegam, preliminarmente, a inépcia da inicial, a ilegitimidade passiva e a prescrição. No mérito, requereram a improcedência do pedido. Houve pedido de prova testemunhal, documental e pericial, com o fim de provar sobre a inexistência de nexo casual dos réus com o dano alegado, bem como provar se for o caso, a possibilidade ou não da recuperação da área de desmate, bem como o valor real de eventual recomposição da mesma para fins de eventual dano material.
+
+O MPF apresentou réplica (id 2141417779), requerendo o afastamento das preliminares, bem como a suficiência das provas produzidas para o julgamento do feito.
+
+Vieram os autos conclusos.
+
+DECIDO.
+
+1. Inépcia da inicial
+
+Os réus alegam que a petição inicial é inepta por apresentar pedidos incompatíveis entre si, sendo desconexa e inconsequente e que a exposição dos fatos não decorreu a conclusão lógica. Sustenta a falta de certeza da alegada infração, indicando que a inicial não apresenta elementos concretos que comprovem a ocorrência do dano ambiental imputado e da sua imputação aos réus.
+
+A alegação não prospera.
+
+A petição inicial atendeu aos requisitos legais previstos no art. 319 do Código de Processo Civil, expondo os fatos de forma lógica e concatenada com os documentos que a instruem. O Ministério Público Federal descreve minuciosamente a ocorrência do desmatamento em área de 40,17 PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+1ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+hectares de Floresta Amazônica, em lote de domínio público vinculado ao Projeto de Assentamento Wesley Manoel dos Santos, identificando os réus como beneficiários do lote no cadastro do INCRA, e vinculando a destruição da vegetação à ausência de autorização ambiental válida.
+
+A pretensão deduzida está lastreada em robusto conjunto probatório, que inclui: Auto de Infração OBB5TG01, Relatório de Fiscalização do IBAMA n.º VDLPY4B, laudo de georreferenciamento, dados do SIMCAR e informações oficiais do INCRA, os quais, tomados em conjunto, demonstram, com clareza e precisão, a narrativa fática e os fundamentos jurídicos da demanda.
+
+Assim, rejeita-se a preliminar de inépcia.
+
+2. Ilegitimidade Passiva
+
+Sustentam os réus sua ilegitimidade passiva, uma vez que entendem pela necessidade de nexo de causalidade entre o fato (ação ou omissão dos réus) e o dano, alegando que este nexo não existe no caso. Apontam também o arquivamento de um Inquérito Policial (n.º 1002277- 61.2020.4.01.3606) pelo Ministério Público Federal (MPF) que investigava o mesmo desmatamento por não ter sido possível identificar a autoria delitiva do desmatamento. Com base no arquivamento do inquérito por ausência de comprovação da autoria, a defesa argumenta que, se nem para a responsabilização penal houve comprovação do envolvimento dos réus, com muito mais razão não haveria legitimidade passiva para a ação civil de reparação de danos, que também exige nexo de causalidade entre a conduta e o dano.
+
+A ilegitimidade passiva arguida também não merece acolhimento.
+
+O ordenamento jurídico brasileiro adota a teoria objetiva da responsabilidade civil ambiental, conforme estabelece o art. 14, §1º, da Lei n.º 6.938/81, não sendo exigível a demonstração de dolo ou culpa para o reconhecimento do dever de reparação, o que difere da responsabilidade penal que é subjetiva.
+
+A obrigação tem natureza propter rem, recaindo sobre o proprietário ou possuidor da área degradada, independentemente da apuração da autoria direta do ilícito. Nesse sentido é o Enunciado 623 da Súmula do STJ: "As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor."
+
+O próprio cadastro no SIMCAR aponta a Sra. Noeli Loures como beneficiária do Lote 184, sendo o Sr. Augusto Variani identificado como cônjuge. Ambos residem na área e firmaram contrato de parceria para exploração econômica do local. Ainda que o desmatamento tenha sido executado por terceiros, como alegado, a responsabilidade pela reparação ambiental recai sobre os réus, pela simples relação jurídica com a terra objeto do dano.
+
+É pacífico o entendimento de que, para fins de responsabilização civil ambiental, não se exige a comprovação da autoria direta do dano, bastando o vínculo com o imóvel onde ele ocorreu.
+
+A preliminar, portanto, é rejeitada.
+
+3. Prescrição
+
+A alegação de prescrição da pretensão indenizatória, com fulcro na Lei 9.873/99, no Decreto
+
+6.514/2008 e no Código Penal, igualmente não subsiste.
+
+O Superior Tribunal de Justiça e o Supremo Tribunal Federal consolidaram entendimento segundo o qual a obrigação de reparar o dano ambiental é imprescritível, diante da natureza difusa do bem jurídico tutelado – o meio ambiente – e do dever constitucional de preservação intergeracional consagrado no art. 225 da Constituição Federal.
+
+Nesse sentido, é a tese fixada no Tema 999 do STF: "É imprescritível a pretensão de reparação civil de dano ambiental."
+
+Logo, afasta-se a preliminar de prescrição.
+
+4. Pedido de Provas
+
+Os réus requereram a produção de prova documental, testemunhal e pericial.
+
+A prova pericial não é necessária para afastar o nexo causal, uma vez que, conforme acima tratado, a responsabilidade se dá pela vinculação dos réus ao imóvel, da mesma forma em relação à ocorrência do dano e suas repercussões, visto que por meio dos documentos que acompanham a inicial é possível verificar a sua existência, localização, dimensão e o período em que ocorreu. Desse modo, conclui-se que a prova pericial pretendida é absolutamente prescindível. Isso porque ela se debruça sobre temas já provados, ou sobre temas incontroversos, ou mesmo sobre questões que necessitam/podem ser provadas por outro meio. Os autos já contam com elementos técnicos suficientes para a compreensão dos acontecimentos, sem prejuízo de que a própria parte interessada traga mais elementos que julgue pertinentes ou necessários (art. 472 do CPC).
+
+Quanto ao pedido de prova testemunhal, o depoimento em nada ou pouco aproveitaria ao esclarecimento dos fatos controvertidos, tendo vista que o intuito do requerido é comprovar a inexistência de nexo de causalidade, o que já restou analisado. Ademais, as questões debatidas dependem de conhecimento técnico, não se prestando a prova testemunhal a tal fim (art. 443, II do CPC).
+
+Assim, indefiro as provas requeridas pelos réus.
+
+5. Conclusão
+
+Ante o exposto, INDEFIRO as questões preliminares suscitadas e o requerimento de produção de provas.
+
+Considerando que o presente processo comporta julgamento antecipado da lide, CONCLUA-SE PARA SENTENÇA.
+
+SINOP, 11 de abril de 2025.
+
+PRISCILA GOULART GARRASTAZU XAVIER
+
+JUÍZA FEDERAL
+
+Assinado eletronicamente por: PRISCILA GOULART GARRASTAZU XAVIER - 11/04/2025

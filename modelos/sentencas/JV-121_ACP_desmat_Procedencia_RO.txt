@@ -1,0 +1,330 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-121
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000460-57.2019.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 04/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Obrigação propter rem; Cadastro Ambiental Rural (CAR); Nexo causal; Inversão do ônus da prova; Ilegitimidade passiva; Valor por hectare (Nota Técnica IBAMA)
+Municípios citados: Candeias do Jamari-RO, Candeias do Jamari
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000460-57.2019.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:RAFAELA SANTOS TEIXEIRA e outros REPRESENTANTES POLO PASSIVO: ANTONIO RERISON PIMENTA AGUIAR - RO5993, DALGOBERT
+
+MARTINEZ MACIEL - RO1358, ANDERSON LOPES MUNIZ - RO3102, OSVALDO NAZARENO SILVA
+
+BARBOSA - RO6944 e LUCIANO FILLA - RO1585
+
+SENTENÇA
+
+1. RELATÓRIO
+
+Trata-se de Ação Civil Pública Ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, em face de Alisson Paulo de Almeida Souza, Raul Sandes Cruz Raposo e Terezinha Santos (substituída posteriormente por seus herdeiros), além da inclusão posterior do litisconsorte Almilto Kuhnen, objetivando:
+
+“2. a condenação do(s) demandado(s) em obrigação de pagar quantia certa, correspondente ao dano material derivado do desmatamento da seguinte forma:
+
+- ALISSON PAULO DE ALMEIDA SOUZA no montante de R$ 630.662,82.
+
+- RAUL SANDES CRUZ RAPOSO no montante de R$ 220.211,00.
+
+- TEREZINHA SANTOS no montante de R$ 26.962,42.
+
+3. a condenação do(s) demandado(s) em obrigação de pagar quantia certa, correspondente ao dano moral difuso da seguinte forma:
+
+- ALISSON PAULO DE ALMEIDA SOUZA no montante de RS 315.331,41.
+
+- RAUL SANDES CRUZ RAPOSO no montante de RS 110.105,50.
+
+- TEREZINHA SANTOS no montante de RS 13.481,21.
+
+4. a condenação do(s) demandado(s) em obrigação de fazer, consistente em recompor a área degradada mediante sua não utilização para que seja propiciada a regeneração natural bem como apresentação de PRAD perante a autoridade administrativa
+
+competente na seguinte proporção:
+
+- ALISSON PAULO DE ALMEIDA SOUZA na área de 58,71 hectares.
+
+- RAUL SANDES CRUZ RAPOSO na área de 20,5 hectares.
+
+- TEREZINHA SANTOS na área de 2,51 hectares.”
+
+A demanda tem por objeto a responsabilização civil dos requeridos pelo alegado desmatamento ilegal de 62,44 hectares de floresta primária na Amazônia Legal, especificamente no município de Candeias do Jamari/RO, ocorrido no ano de 2017, sem autorização do órgão ambiental competente. A área encontra-se localizada em região de bioma amazônico, com coordenadas geográficas -8,59626121916 de latitude e -63,3583178363 de longitude.
+
+Os autores sustentam que o desmatamento configura atividade degradadora do meio ambiente, ensejando reparação integral do dano com fundamento na responsabilidade civil objetiva e na obrigação propter rem.
+
+Atribui-se a autoria aos réus com base em laudos periciais elaborados no âmbito do Projeto Amazônia Protege, os quais se fundamentam no cruzamento de dados do Cadastro Ambiental Rural – CAR, imagens de satélite do PRODES/INPE e registros fundiários do Terra Legal e SIGEF/INCRA.
+
+A petição inicial foi instruída com documentos técnicos, incluindo o laudo do IBAMA e do MPF com georreferenciamento das áreas afetadas e seus responsáveis, e a Nota Técnica nº 02001.000483/2016-33 do IBAMA, que estipula o custo estimado para recuperação da área degradada em R$ 10.742,00 por hectare. Ademais, foi anexado o Relatório Amazônia Protege_Prodes_682463-otimizado_1, em tese, confirmando o corte raso em área de floresta primária (ID 32888456).
+
+O réu Raul Sandes Cruz Raposo apresentou contestação ao ID 277432365, alegando nunca ter sido proprietário ou possuidor da área objeto da demanda, residindo em outro município (Pimenta Bueno/RO) e alegando não possuir capacidade financeira para aquisição de terras na época dos fatos.
+
+Argumentou, ainda, que se houve registro de CAR em seu nome, este teria sido realizado indevidamente, sem sua anuência, o que motivaria a necessidade de produção de perícia grafotécnica. Sustentou a inexistência de nexo causal, impugnou a confiabilidade da perícia técnica apresentada e apontou incongruências na metragem atribuída a cada réu.
+
+Ao final, requereu a improcedência da ação, a produção de provas pericial e testemunhal, além da condenação do autor em custas e honorários advocatícios.
+
+Em manifestação de ID 572456872, o MPF comunicou o óbito da ré Terezinha Santos, ocorrido em 31/07/2013, requerendo sua substituição processual pelos herdeiros identificados. Também apresentou novos endereços para tentativa de citação de Alisson Paulo de Almeida Souza.
+
+Na sequência, foi proferida decisão interlocutória (ID 943127670), indeferindo a substituição processual da falecida por seus herdeiros. Determinou-se, então, a emenda da petição inicial para regularização do polo passivo, com possibilidade de desmembramento do feito.
+
+Em atendimento à decisão judicial, o MPF apresentou petição intercorrente (ID 982907676), promovendo a exclusão de Terezinha Santos e a inclusão de seus herdeiros Rafaela Santos Teixeira, Romeu Santos, Maxwuel Santos Martins e Marcelo dos Santos. Na mesma oportunidade, apresentou réplica à contestação de Raul Sandes, refutando a preliminar de ilegitimidade passiva com base na teoria da asserção e reafirmando a aplicação da responsabilidade objetiva ambiental. Requereu também a inversão do ônus da prova e o prosseguimento do feito.
+
+O réu Alisson Paulo de Almeida Souza apresentou contestação (ID 1111376252), alegando ilegitimidade
+
+passiva, uma vez que a área em questão teria sido transferida por seu pai, Orlando Paulo de Souza, a Almilto Kuhnen em 15/02/2016, antes do período de monitoramento do PRODES. Sustentou que o desmatamento foi praticado por terceiros, juntando documentos que incluíam contrato de cessão de posse e autos de infração contra Almilto Kuhnen.
+
+Em despacho de ID 1281791271, o juízo deferiu a inclusão dos herdeiros de Terezinha Santos no polo passivo e determinou sua citação, além da abertura de prazo para manifestação do MPF quanto à contestação de Alisson.
+
+O MPF, por sua vez, apresentou nova petição (ID 1520705357), na qual reiterou a responsabilidade de Alisson com base na persistência do vínculo do CAR em seu nome, e requereu a inclusão de Almilto Kuhnen no polo passivo como litisconsorte, com base no art. 339, §2º, do CPC.
+
+Almilto Kuhnen apresentou contestação ao ID 1880926177, arguindo preliminar de ilegitimidade passiva sob o argumento de que adquiriu a posse da área já desmatada em 2016. Alegou que parte da terra estava ocupada por grileiros e que a posse foi transferida posteriormente a seu filho. Juntou croquis, imagens de satélite e documentos fundiários para comprovar que não realizou qualquer ato de desmatamento. Argumentou, ainda, pela ausência de nexo causal e pela impossibilidade de aplicação da inversão do ônus da prova.
+
+Rafaela Santos Teixeira e Romeu Santos apresentaram contestação (ID 1903429646), na qual sustentaram a ilegitimidade passiva dos herdeiros, destacando que Terezinha Santos jamais possuíra ou habitara a área objeto da demanda, e que seu falecimento ocorreu anos antes do desmatamento. Apontaram que a única referência à falecida decorre de um termo de declaração de terceiro e de um suposto CAR, cuja autenticidade é questionada.
+
+Foi proferido o despacho de ID 2036159159, decretando a revelia dos herdeiros Maxwuel Santos Martins e Marcelo dos Santos por ausência de manifestação. Concedeu vista ao MPF para manifestação sobre as contestações apresentadas.
+
+O MPF apresentou réplica à contestação dos herdeiros Rafaela e Romeu (ID 2042081689), reafirmando a responsabilidade ambiental objetiva e propter rem, vinculada ao bem e transmissível aos herdeiros.
+
+Na decisão de ID 2054625648, o juízo rejeitou todas as preliminares de ilegitimidade passiva suscitadas pelos réus e deferiu a inversão do ônus da prova. Determinou, ainda, a designação de audiência de instrução e julgamento.
+
+O MPF apresentou manifestação (ID 2128691003), reiterando não ter interesse na produção de prova oral e ratificando a suficiência do conjunto probatório constante dos autos.
+
+A audiência de instrução foi realizada em 26/11/2024 (ID 2160220577), por videoconferência. Foram ouvidas duas testemunhas, Cléber José da Silva e Eldemar Luiz Dahmer.
+
+Rafaela Santos Teixeira, Romeu Santos, Maxwell Santos Martins e Marcelo Dos Santos, apresentaram alegações finais (ID 2166291587), reiterando a ausência de qualquer vínculo da falecida com a área desmatada e impugnando o uso do CAR como única prova para imputação de responsabilidade. Requereram a absolvição, com exclusão do polo passivo, e, subsidiariamente, a imissão na posse da área, caso mantida a responsabilização.
+
+É o relatório. Decido.
+
+2. FUNDAMENTAÇÃO
+
+2.1. DA PRECLUSÃO QUANTO A LEGITIMIDADE PASSIVA E INVERSÃO DO ÔNUS DA PROVA
+
+Inicialmente, reitera-se que, como relatado, na decisão de ID 2054625648, as alegações de ilegitimidade passiva foram rejeitadas, bem como foi aplicada a inversão do ônus da prova, ao fundamento de que “O Superior Tribunal de Justiça, na vanguarda da interpretação mais adequada quanto à prova, em tema de direito ambiental, considerando que o encargo probatório pode representar um empecilho processual nas ações ambientais, tem pacífica jurisprudência no sentido de que tal ônus deve ser invertido, transferindo-o ao acusado, cabendo a este comprovar a inexistência do dano ambiental alegado pelo autor ou a ausência de nexo de causalidade”.
+
+Destaque-se que contra a decisão que inverte o ônus da prova cabe Agravo de Instrumento (art. 1.015, XI, do CPC), de modo que, não havendo notícia de interposição do recurso, a matéria está preclusa.
+
+2.2. RESPONSABILIDADE CIVIL AMBIENTAL. NATUREZA, FUNDAMENTOS E CARACTERÍSTICAS.
+
+PROVA DO DANO E NEXO DE CAUSALIDADE.
+
+Em se tratando de reparação por dano ambiental, a responsabilidade é objetiva, ou seja, independe da existência de dolo ou culpa por parte do agente causador. Basta que exista uma ação ou omissão que resulte em dano ao meio ambiente, provando-se apenas o nexo de causalidade entre a conduta e o resultado. É o que preconizam os arts. 4°, VII, e 14, § 1°, da Lei n. 6.938/1981, em consonância com o art. 225, §3º, da Constituição:
+
+Art 4º - A Política Nacional do Meio Ambiente visará:
+
+(…)
+
+VII - à imposição, ao poluidor e ao predador, da obrigação de recuperar e/ou indenizar os danos causados e, ao usuário, da contribuição pela utilização de recursos ambientais com fins econômicos.
+
+Art 14 - Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental sujeitará os transgressores:
+
+(...)
+
+§ 1º - Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade. O Ministério Público da União e dos Estados terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente.
+
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+(…)
+
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+No que concerne a desmatamento irregular, “a obrigação de regenerar a área adere à coisa, por sua natureza propter rem, sendo desinfluente perquirir se o possuidor/proprietário foi o responsável pelo desmatamento, haja vista a impossibilidade de se permitir que o dano se perpetue e a necessidade de regularizar o passivo florestal” (TRF1, AC 1000010-60.2018.4.01.3903, j. 17/06/2020).
+
+Nesse sentido é a jurisprudência do Superior Tribunal de Justiça:
+
+As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor. (Súmula 623, Primeira Seção, DJe 17/12/2018).
+
+AMBIENTAL. PROCESSUAL CIVIL. OMISSÃO INEXISTENTE. INSTITUIÇÃO DE
+
+ÁREA DE RESERVA LEGAL. OBRIGAÇÃO PROPTER REM E EX LEGE. SÚMULA
+
+83/STJ. APLICAÇÃO DO ART. 68 DO NOVO CÓDIGO FLORESTAL.
+
+IMPOSSIBILIDADE. DESRESPEITO AOS PERCENTUAIS EXIGIDOS PARA A ÁREA
+
+DE RESERVA LEGAL. VERIFICAÇÃO. IMPOSSIBILIDADE. SÚMULA 7/STJ. DEVER
+
+DE AVERBAÇÃO DA RESERVA LEGAL. IMPOSIÇÃO. PROVAS SUFICIENTES.
+
+DESNECESSIDADE DE REALIZAÇÃO DE PERÍCIA. CONJUNTO PROBATÓRIO.
+
+SÚMULA 7/STJ. PREJUDICADA A ANÁLISE DA DIVERGÊNCIA JURISPRUDENCIAL.
+
+AUSÊNCIA DE SIMILITUDE FÁTICA. (…) 2. A jurisprudência desta Corte está firmada no sentido de que os deveres associados às APPs e à Reserva Legal têm natureza de obrigação propter rem, isto é, aderem ao título de domínio ou posse, independente do fato de ter sido ou não o proprietário o autor da degradação ambiental. Casos em que não há falar em culpa ou nexo causal como determinantes do dever de recuperar a área de preservação permanente. (…) (STJ, AgRg no REsp 1367968/SP, Rel. Ministro Humberto Martins, Segunda Turma, julgado em 17/12/2013, DJe 12/03/2014).
+
+Esse regime de responsabilização do proprietário ou possuidor do bem degradado, independentemente de ter sido o autor do ato lesivo ao ambiente, foi positivado pela Lei n. 12.651/2012, conforme se observa em seus artigos 2°, § 2°, 7°, § 2°, e 66, § 1°. O regramento exposto tem como objetivo assegurar a efetiva proteção do bem jurídico tutelado.
+
+Assim, o reconhecimento da responsabilidade civil por desmatamento irregular depende da demonstração de dois requisitos: que (i) ocorreu o dano ambiental e (ii) o réu é proprietário/possuidor da área degradada, foi proprietário/possuidor ao tempo da degradação ou praticou os atos de degradação.
+
+Com relação ao primeiro requisito, o dano ambiental foi comprovado por meio do documento denominado “demonstrativo de alteração na cobertura vegetal”, elaborado pelo IBAMA com a utilização de tecnologia geoespacial, o qual atesta a existência de desmatamento não autorizado no ano de 2017 (ID 32888456).
+
+A utilização de imagens de satélite como subsídio para identificação de áreas ilicitamente desmatadas constitui meio de prova idôneo, à disposição de ambas as partes. Nesse sentido:
+
+PROCESSUAL CIVIL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DESMATAMENTO NA
+
+AMAZÔNIA. ESTADO DO PARÁ. RESPONSABILIDADE CIVIL PELA DEGRADAÇÃO
+
+AMBIENTAL. ILEGITIMIDADE PASSIVA AD CAUSAM. EXISTÊNCIA DO DANO.
+
+IMPOSSIBILIDADE DE REVISÃO DE DOCUMENTOS PÚBLICOS. MAPAS E
+
+IMAGENS DE SATÉLITE. ART. 405 DO CÓDIGO DE PROCESSO CIVIL DE 2015.
+
+SÚMULA 7 DO STJ. (…) [C]onsoante o art. 405 do CPC/2015, laudo, vistoria, relatório técnico, auto de infração, certidão, fotografia, vídeo, mapa, imagem de satélite, declaração e outros atos elaborados por agentes de qualquer órgão do Estado possuem presunção (relativa) de legalidade, legitimidade e veracidade, por se enquadrarem no conceito geral de documento público. Tal qualidade jurídica inverte o ônus da prova, sem impedir, por óbvio, a mais ampla sindicância judicial. (...). 5. Em época de grandes avanços tecnológicos, configuraria despropósito ou formalismo supérfluo negar validade plena a imagens de satélite e mapas elaborados a partir delas. Ou, em casos de desmatamento apontados por essas ferramentas altamente confiáveis, exigir a realização de prova testemunhal ou pericial para corroborar a degradação ambiental. (…) (STJ, REsp 1778729/PA, Relator: Ministro Herman Benjamin, Segunda Turma, data de julgamento: 10/09/2019, publicação: DJe 11/09/2020).
+
+PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. PROJETO AMAZÔNIA PROTEGE.
+
+INDEFERIMENTO DA PETIÇÃO INICIAL. AUSÊNCIA DE DOCUMENTOS
+
+INDISPENSÁVEIS À PROPOSITURA DA AÇÃO. INOCORRÊNCIA. SENTENÇA
+
+REFORMADA. (...) 3. As imagens de satélite são documentos que comprovam a materialidade do dano com precisão inquestionável, e viabilizam o impulso do Estado Juiz na busca da verdade material; quando possível o direcionamento da pretensão a determinado infrator. (…) (TRF1, AC: 10001261420194014200, Relatora:
+
+Desembargadora Federal Daniele Maranhão Costa, Quinta Turma, data de julgamento:
+
+14/04/2021, publicação: PJe 28/04/2021).
+
+Quanto ao segundo requisito, o mesmo documento (ID 32888456) aponta sobreposição do polígono desmatado com áreas cadastradas no CAR e SIGEF registrados em nome de ALISSON PAULO DE ALMEIDA SOUZA, RAUL SANDES CRUZ RAPOSO e TEREZINHA SANTOS.
+
+O CAR é “registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento” (art. 29 da Lei n. 12.651/2012). A inscrição é incumbência dos proprietários e possuidores dos imóveis, conforme dispõe o § 4° do dispositivo retrocitado.
+
+Por se tratar de registro público, incide a presunção relativa de que o indivíduo em nome do qual a área se encontra inscrita é o responsável pela ação danosa. Cabe ao réu, portanto, o ônus da prova com vistas a demonstrar a inveracidade dos dados ou o rompimento do nexo causal. Nesse sentido é a jurisprudência do Tribunal Regional Federal da 1ª Região:
+
+CONSTITUCIONAL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. PROJETO AMAZÔNIA
+
+PROTEGE. DANO AMBIENTAL. AMAZÔNIA LEGAL. DESMATAMENTO. IMAGEM DE
+
+SATÉLITE. PROGES/2016. AUTORIA. BANCO DE DADOS PÚBLICOS.
+
+REGENERAÇÃO DA ÁREA DEGRADADA. OBRIGAÇÃO PROPTER REM.
+
+INDENIZAÇÃO POR DANOS MATERIAIS E MORAIS DIFUSOS. CABIMENTO.
+
+RESPONSABILIDADE OBJETIVA. SENTENÇA REFORMADA, EM PARTE. 1. Embora
+
+seja admissível a inversão do ônus da prova em controvérsias que abordem danos ao meio ambiente, o enquadramento da questão limita-se à regra geral disciplinada no artigo 373, II, do Código de Processo Civil, que estabelece ser ônus do requerido comprovar o fato impeditivo, modificativo ou extintivo do direito do autor, estando o desmatamento comprovado em imagens de satélite, que demonstram a materialidade do dano, enquanto a autoria foi aferida por constar inserido o nome do requerido em banco de dados públicos como o detentor da posse/propriedade da área. 3. A existência de cadastro da área em nome dos requeridos constitui-se presunção juris tantum acerca das suas responsabilidades pelos desmatamentos concretizados no imóvel. 4. A condenação em obrigação de fazer consistente em regenerar a área degradada evidencia-se de natureza proptem rem, a qual adere à coisa, consoante Súmula 623 do Superior Tribunal de Justiça, sendo desinfluente perquirir sobre o responsável pelo desmatamento, haja vista a impossibilidade de se permitir que o dano se perpetue e a necessidade de regularizar o passivo florestal. (…) (TRF1, AC 1000010-60.2018.4.01.3903, Rel. Desembargadora Federal Daniele Maranhão, Quinta Turma, julgado em 17/06/2020).
+
+Ademais, na decisão ID 2054625648, foi aplicada a inversão do ônus da prova, “transferindo-o ao acusado, cabendo a este comprovar a inexistência do dano ambiental alegado pelo autor ou a ausência de nexo de causalidade”.
+
+Assim, o documento que instrui a peça exordial demonstra o fato constitutivo do direito alegado pela parte autora, na forma do art. 373, inciso I, do Código de Processo Civil. É passível, portanto, de contestação e eventual afastamento, caso a parte contrária prove sua incorreção ou impertinência para a solução da lide, o que não ocorreu na espécie.
+
+No caso, o réu Raul Sandes Cruz Raposo alegou nunca ter sido proprietário ou possuidor da área objeto da demanda, residindo em outro município (Pimenta Bueno/RO) e alegando não possuir capacidade financeira para aquisição de terras na época dos fatos.
+
+Contudo, nenhuma prova foi produzida a esse respeito, não bastando a mera alegação defensiva para fim de se desincumbir do ônus da prova. Destaque-se que embora a testemunha Eldemar tenha afirmado desconhecer o réu Raul, essa afirmação da testemunha também é insuficiente. Frise-se que a contestação do réu Raul veio acompanhada apenas com a procuração de ID 277432366. Sem qualquer documento comprobatório, portanto.
+
+O réu Alisson Paulo de Almeida Souza alegou que a área em questão teria sido transferida por seu pai, Orlando Paulo de Souza, a Almilto Kuhnen em 15/02/2016, antes do período de monitoramento do PRODES.
+
+Entretanto, foram ouvidas duas testemunhas, Cléber José da Silva e Eldemar Luiz Dahmer, indicadas por Almilto. Ambas confirmaram que a área adquirida por este já se encontrava desmatada à época da aquisição, e que era utilizada para formação de pastagem.
+
+Ou seja, a prova dos autos demonstra que o desmatamento era anterior à referida aquisição transferência da posse, o que atrai a aplicação da Súmula 623-STJ: “As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor”.
+
+Mantida, portanto, a responsabilização do réu Alisson.
+
+Já o réu Almilto Kuhnen sustentou que o desmatamento ocorreu anteriormente à sua posse do imóvel.
+
+Todavia, pela aplicação da mesma Súmula 623-STJ, a responsabilização civil pelo dano ambiental lhe alcança, dada natureza propter rem, sendo admissível cobrá-las também do proprietário ou possuidor atual.
+
+Quanto aos sucessores da senhora Terezinha Santos, em que pese a alegação de que a atribuição da responsabilidade esteja feita unicamente com base no CAR, como já fundamentado acima, ouve a inversão do ônus da prova, matéria processual preclusa, não tendo os réus Rafaela Santos Teixeira, Romeu Santos, Maxwell Santos Martins e Marcelo Dos Santos se desincumbido do ônus probatório imposto.
+
+Quanto ao pedido subsidiário de imissão na posse, não é cabível conhece-lo, tanto porque, tendo natureza de pleito reconvencional, foi apresentado apenas por ocasião das alegações finais, não constando na contestação, quanto porque tal pedido deve ser feito em face de quem supostamente esteja a ocupar o imóvel, que certamente não integram o presente feito.
+
+Assim, considerando-se que os demandados não apresentaram elementos hábeis a afastar sua responsabilidade pelas condutas que lhes foram imputadas, devem promover, às suas expensas, a integral recuperação da área degradada.
+
+2.3. DEVER DE RECUPERAÇÃO AMBIENTAL E INDENIZAÇÃO POR DANOS MATERIAIS E DANOS
+
+MORAIS COLETIVOS
+
+Configurado o dano ambiental e o nexo de responsabilidade dos réus, impõe-se a condenação à recuperação da área degradada, mediante apresentação e execução de Plano de Recuperação de Área Degradada – PRAD, a ser validado pelo órgão ambiental competente.
+
+Além da reparação in natura, é cabível a fixação de indenização por danos materiais, bem como por danos morais coletivos, diante da violação a um bem jurídico de natureza difusa, com repercussão negativa sobre o equilíbrio ecológico, o patrimônio ambiental nacional e os direitos das presentes e futuras gerações (CF, art. 225, caput).
+
+Em relação ao quantum da indenização por danos materiais, deve ser apurado com base no valor indenizável de R$ 10.742,00 por hectare desmatado, conforme Nota Técnica nº 02001.000483/2016-33 DBFLO/IBAMA (ID 32888453, pg. 58ss).
+
+No caso, o valor da indenização será a seguinte:
+
+- ALISSON PAULO DE ALMEIDA SOUZA e ALMILTO KUHNEN, solidariamente, pela a área de 58,71 hectares = R$ 630.662,82.
+
+- RAUL SANDES CRUZ RAPOSO, pela área de 20,5 hectares = R$ 220.211,00
+
+- RAFAELA SANTOS TEIXEIRA, ROMEU SANTOS, MAXWELL SANTOS MARTINS E
+
+MARCELO DOS SANTOS, pela área de 2,51 hectares = R$ 26.962,42.
+
+Quanto à indenização por danos morais coletivos, o montante de corresponder a 5% do valor do dano material, conforme entendimento jurisprudencial consolidado no âmbito da Justiça Federal da 1ª Região ((TRF-1 - (AC): 10000823720194013604, Relator.: DESEMBARGADOR FEDERAL ALEXANDRE LARANJEIRA, Data de Julgamento: 01/04/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 01/04/2024 PAG PJe 01/04/2024 PAG).
+
+Assim, têm-se os seguintes valores:
+
+- ALISSON PAULO DE ALMEIDA SOUZA e ALMILTO KUHNEN = R$ 31.533,14;
+
+- RAUL SANDES CRUZ RAPOSO = R$ 11.011,05;
+
+1.
+
+2.
+
+3.
+
+4.
+
+1.
+
+2.
+
+- RAFAELA SANTOS TEIXEIRA, ROMEU SANTOS, MAXWELL SANTOS MARTINS E
+
+MARCELO DOS SANTOS = R$ 1.348,12.
+
+2.4. MEDIDAS DE EFETIVIDADE E TUTELA JURISDICIONAL ADEQUADA
+
+A efetividade da tutela ambiental demanda a aplicação de medidas coercitivas, nos termos do art. 536, § 1º, do CPC. Assim, impõe-se a fixação de multa diária para hipótese de descumprimento da obrigação de fazer (execução do PRAD), bem como a decretação da indisponibilidade de bens dos réus, nos termos do art. 300 do CPC, a fim de assegurar o resultado útil do processo e a futura execução das obrigações de ressarcimento e recuperação.
+
+3. DISPOSITIVO
+
+Ante o exposto, JULGO PROCEDENTE O PEDIDO, com fulcro no art. 487, inciso I, do Código de Processo Civil, para:
+
+Reconhecer a responsabilidade: a) solidária dos réus ALISSON PAULO DE ALMEIDA SOUZA e ALMILTO KUHNEN pela degradação ambiental consistente no desmatamento de 58,71 hectares no Município de Candeias do Jamari-RO; b) do réu RAUL SANDES CRUZ RAPOSO pela degradação ambiental consistente no desmatamento de 20,5 hectares no Município de Candeias do Jamari-RO; c) solidária dos réus RAFAELA SANTOS TEIXEIRA, ROMEU SANTOS, MAXWELL SANTOS MARTINS E MARCELO DOS SANTOS pela degradação ambiental consistente no desmatamento de 2,51 hectares no Município de Candeias do Jamari-RO.
+
+Condenar os réus à obrigação de fazer consistente na recuperação integral da área degradada, mediante:
+
+2.1. Apresentação, no prazo de 90 (noventa) dias, de Plano de Recuperação de Área Degradada – PRAD, com cronograma de execução, conforme exigências dos órgãos ambientais competentes;
+
+2.2. Execução integral do PRAD, sob fiscalização e monitoramento do ente ambiental responsável, com suporte técnico adequado e reposição florística nativa.
+
+Condenar os réus ao pagamento de indenização por dano material ambiental, da seguinte forma: a) ALISSON PAULO DE ALMEIDA SOUZA e ALMILTO KUHNEN, solidariamente, no valor de R$ 630.662,82; b) RAUL SANDES CRUZ RAPOSO, no valor de R$ 220.211,00; c) RAFAELA SANTOS TEIXEIRA, ROMEU SANTOS, MAXWELL SANTOS MARTINS E MARCELO DOS SANTOS, no valor de R$ 26.962,42.
+
+Condenar os réus ao pagamento de indenização por danos morais coletivos da seguinte forma: a) ALISSON PAULO DE ALMEIDA SOUZA e ALMILTO KUHNEN no valor de R$ 31.533,14; b) RAUL SANDES CRUZ RAPOSO no valor de R$ 11.011,05; c) RAFAELA SANTOS TEIXEIRA, ROMEU SANTOS, MAXWELL SANTOS MARTINS E MARCELO DOS SANTOS no valor de R$ 1.348,12.
+
+Fixar multa diária no valor de R$ 5.000,00 (cinco mil reais) para o caso de descumprimento da obrigação de fazer (apresentação e/ou execução do PRAD), limitada inicialmente a 180 dias, sem prejuízo de futura reavaliação judicial conforme o grau de resistência ao cumprimento.
+
+Sem condenação em sucumbência e honorários (TRF-1 - APELAÇÃO CIVEL: 10024113420194013600, Relator.: DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, Data de Julgamento: 30/11/2023,
+
+DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 30/11/2023 PAG PJe 30/11/2023 PAG).
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado, dê-se imediato cumprimento à presente sentença, especialmente quanto à obrigação de fazer relativa à recuperação da área degradada.
+
+Brasília, data da assinatura digital.
+
+assinado digitalmente
+
+RENATO MOURA DUETI SILVA
+
+Juiz Federal Substituto
+
+Assinado eletronicamente por: RENATO MOURA DUETI SILVA - 04/04/2025

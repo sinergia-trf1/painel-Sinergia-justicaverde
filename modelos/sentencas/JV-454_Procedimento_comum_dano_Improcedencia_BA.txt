@@ -1,0 +1,166 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-454
+Procedimento comum (anulatória e outras) · Dano ambiental e responsabilidade civil · Improcedência
+Processo: 1085917-90.2023.4.01.3300
+Juízo: 16ª Vara Federal Cível da SJBA (Salvador/BA)
+Tipo: Sentença tipo A · Data: 10/04/2025
+Resultado: Improcedência
+Temas: Dano ambiental e responsabilidade civil
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária da Bahia
+
+16ª Vara Federal Cível da SJBA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1085917-90.2023.4.01.3300
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+POLO ATIVO: AUTO VIACAO CAMURUJIPE LTDA
+
+REPRESENTANTES POLO ATIVO: GILBERTO BERALDO - MG100218
+
+POLO PASSIVO:INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação declaratória cumulada com repetição de indébito, com pedido de tutela antecipada, ajuizada por AUTO VIAÇÃO CAMURUJIPE LTDA. em face do INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS – IBAMA, com o objetivo de declarar a inexistência de relação jurídico-tributária relativa à Taxa de Controle e Fiscalização Ambiental – TCFA, reconhecendo-se a nulidade dos lançamentos efetuados e determinando a restituição dos valores pagos nos cinco anos anteriores ao ajuizamento da demanda.
+
+A parte autora alega, em síntese, que exerce atividade de transporte coletivo urbano, sem exploração econômica de atividades classificadas como poluidoras ou utilizadoras de recursos naturais. Sustenta que o armazenamento de combustível e a manutenção de sua frota própria não constituem atividade-fim e não geram, por si, qualquer impacto ambiental relevante.
+
+Aduz ser indevida sua inscrição no Cadastro Técnico Federal – CTF e, por consequência, a exigência da TCFA, instituída pela Lei nº 6.938/81. Invoca a inconstitucionalidade da cobrança com base na ausência de fato gerador, na violação ao art. 145, II, e ao art. 167, IV, da Constituição Federal, e na incompatibilidade com o art. 77 do Código Tributário Nacional. Sustenta ainda a inadequação da base de cálculo e o erro de enquadramento como empresa de grande porte.
+
+Requereu tutela antecipada para suspender a exigibilidade da TCFA, bem como os parcelamentos em curso e eventuais restrições administrativas decorrentes de sua inscrição no CTF. O pedido liminar foi indeferido, sob o fundamento de ausência de demonstração do periculum in mora.
+
+Na contestação, o IBAMA defende a legalidade da TCFA e da exigência de inscrição no CTF, argumentando que a autora mantém tanques de combustível e realiza troca de óleo, atividades enquadráveis como potencialmente poluidoras. Fundamenta seu posicionamento no item 18 do Anexo VIII da Lei nº 6.938/81 e no item 18-5 da Instrução Normativa IBAMA nº 31/2009.
+
+Em réplica, a parte autora reafirma a inexistência de fato gerador, destacando jurisprudência do Tribunal Regional Federal da 4ª Região no sentido da não incidência da TCFA sobre empresas de transporte coletivo que abastecem frota própria.
+
+A autora postulou a realização de prova pericial, a qual foi indeferida pelo juízo sob o fundamento de que a demanda possui natureza eminentemente documental.
+
+Posteriormente, o IBAMA juntou novos documentos aos autos, tendo sido determinada a intimação da parte autora para manifestação, porém, quedou-se inerte.
+
+Vieram os autos conclusos para sentença.
+
+II – FUNDAMENTAÇÃO
+
+Trata-se de ação declaratória cumulada com repetição de indébito ajuizada por Auto Viação Camurujipe Ltda., em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, com o objetivo de afastar a exigência da Taxa de Controle e Fiscalização Ambiental – TCFA, declarando a inexistência de relação jurídico-tributária com o ente federal, com o consequente reconhecimento da nulidade dos lançamentos realizados e restituição dos valores recolhidos.
+
+A autora alega, em síntese, que atua no setor de transporte coletivo e que não exerce atividade poluidora nem utiliza recursos naturais de forma significativa, razão pela qual entende indevida sua inscrição no Cadastro Técnico Federal – CTF e, por consequência, a cobrança da TCFA.
+
+1. Do enquadramento da atividade e da obrigatoriedade de inscrição no Cadastro Técnico Federal
+
+A TCFA encontra respaldo na Lei nº 6.938/81, que institui a Política Nacional do Meio Ambiente, e destina-se a custear o exercício do poder de polícia ambiental do IBAMA sobre atividades potencialmente poluidoras ou utilizadoras de recursos naturais.
+
+Nos termos do art. 9º, inciso XII, da referida Lei, o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras constitui instrumento de controle ambiental obrigatório para pessoas físicas e jurídicas que se dediquem a tais atividades. Essa obrigação é reiterada pelo art. 17, inciso II, da mesma lei, e regulamentada pela Instrução Normativa IBAMA nº 31/2009.
+
+O TRF da 1ª Região, em precedente vinculante para esta instância, já firmou entendimento de que a inscrição no CTF é obrigatória mesmo para empresas que utilizem tanques próprios de combustível para abastecimento de frota, em razão da potencialidade poluidora da atividade. Transcreve-se a ementa:
+
+"ADMINISTRATIVO. APELAÇÃO EM MANDADO DE SEGURANÇA. INSCRIÇÃO NO
+
+CADASTRO TÉCNICO FEDERAL DE ATIVIDADES POTENCIALMENTE POLUIDORAS.
+
+ART. 9º, XII, DA LEI 6.938/81. INSTRUÇÃO NORMATIVA DO IBAMA 31/2009.
+
+SENTENÇA MANTIDA. APELAÇÃO DESPROVIDA.
+
+O cadastro técnico federal de atividades potencialmente poluidoras constitui-se em um dos instrumentos da política nacional do meio ambiente, instituído para o registro obrigatório de pessoas físicas ou jurídicas que se dedicam a atividades potencialmente poluidoras e/ou à extração, produção, transporte e comercialização de produtos potencialmente perigosos ao meio ambiente, assim como de produtos e subprodutos da fauna e flora (art. 9, XII c/c art. 17, II, da Lei 6.938/81).
+
+A definição das atividades potencialmente poluidoras é atividade de cunho técnico, sendo por essa razão desnecessária a sua subordinação ao princípio da reserva legal. São válidos, assim, os atos regulamentares que explicitam as atividades com potencial de agressão ao meio ambiente.
+
+A discussão relativa à necessidade de registro no cadastro técnico federal de atividades potencialmente poluidoras não se confunde com a obrigatoriedade de pagamento da Taxa de Controle e de Fiscalização Ambiental.
+
+O anexo VIII da Lei 6.938/81 e o anexo II da IN IBAMA n. 31/2009 contempla como categoria de atividade potencialmente poluidora ou utilizadora de recursos naturais o 'Transporte, Terminais, Depósitos e Comércio' e descrição 'depósitos de produtos químicos e produtos perigosos', nela se enquadrando a manutenção de tanque de combustível utilizado para o abastecimento de frota própria. Apelação desprovida."
+
+(TRF-1 – AMS: 00159848520124013800, Rel. Des. Fed. Daniele Maranhão Costa, 5ª Turma, j. 09/10/2019, publ. 22/10/2019)
+
+Aplicando-se esse entendimento ao caso concreto, observa-se que a manutenção de tanques de óleo diesel para abastecimento da frota própria configura, tecnicamente, atividade potencialmente poluidora, sendo legítima a inscrição da empresa no CTF, bem como a cobrança da TCFA correspondente.
+
+2. Da validade da exigência da TCFA e da sistemática de apuração do
+
+porte empresarial
+
+A controvérsia instaurada nos presentes autos gira, também, em torno da legalidade da nova interpretação adotada pelo IBAMA por meio da Portaria nº 260/2023, que alterou a sistemática de apuração do porte da pessoa jurídica para fins de cálculo da Taxa de Controle e Fiscalização Ambiental – TCFA.
+
+A Lei nº 6.938/1981, com a redação conferida pela Lei nº 10.165/2000, dispõe expressamente em seu art. 17-D que a TCFA é devida “por estabelecimento”, sendo seus valores definidos no Anexo IX da lei. Em seu §1º, o mesmo artigo estabelece os critérios de classificação do porte empresarial com base na receita bruta anual da pessoa jurídica, nos seguintes termos:
+
+“§1º Para os fins desta Lei, consideram-se:
+
+I – microempresa e empresa de pequeno porte, as pessoas jurídicas que se enquadrem, respectivamente, nas descrições dos incisos I e II do caput do art. 2º da Lei nº 9.841, de 5 de outubro de 1999;
+
+II – empresa de médio porte, a pessoa jurídica que tiver receita bruta anual superior a R$ 1.200.000,00 e igual ou inferior a R$ 12.000.000,00;
+
+III – empresa de grande porte, a pessoa jurídica que tiver receita bruta anual superior a R$ 12.000.000,00.”
+
+A Portaria IBAMA nº 260/2023, ao regulamentar o procedimento de retificação do porte empresarial, passou a prever, a partir do exercício de 2024, que o porte de cada estabelecimento será definido com base na receita bruta total da pessoa jurídica, somando-se os valores da matriz e de todas as filiais, conforme previsão expressa do art. 13, II, “b”, da norma:
+
+“Art. 13 (...)
+
+II - quando se tratar de pessoa jurídica composta por matriz e filiais, a identificação do porte de cada estabelecimento se dará da seguinte forma:
+
+b) a partir do exercício de 2024, será utilizada a renda bruta anual da pessoa jurídica como um todo, ou seja, o somatório da renda bruta anual de todos os seus estabelecimentos (matriz e filiais).”
+
+A parte autora sustenta que tal interpretação ofenderia o art. 17-D da Lei nº 6.938/81, porquanto o dispositivo afirma que a TCFA é devida por estabelecimento, de modo que, segundo a tese sustentada, o porte de cada unidade (matriz ou filial) deveria ser definido com base em seu faturamento individualizado, e não pelo somatório da receita bruta global da empresa.
+
+Todavia, essa interpretação não se sustenta diante do que já foi reiteradamente decidido pelo Superior Tribunal de Justiça. A Corte já se manifestou sobre essa exata controvérsia e firmou o entendimento de que, embora a TCFA seja devida por estabelecimento, a definição do porte da empresa para fins de cálculo do tributo deve considerar a receita bruta total da pessoa jurídica, e não de forma individualizada por unidade.
+
+A esse respeito, vale transcrever trecho da ementa do REsp 1.795.772/PE, rel. Min. Mauro Campbell Marques:
+
+“Consoante o art. 17-D da Lei 6.938/1981, a TCFA é devida por estabelecimento, e os seus
+
+valores são os fixados no Anexo IX desta Lei, o qual, por sua vez, adota como critérios para definição do aspecto quantitativo o grau de poluição (pequeno, médio e alto) e o porte da pessoa jurídica (micro, pequena, média e grande empresa); e o §1º do referido art. 17-D traz, para efeitos dessa lei, os conceitos de microempresa e de empresas de pequeno, médio e grande porte, sem dar margem a dúvidas de que o parâmetro considerado é o da receita bruta da pessoa jurídica.”
+
+(REsp 1.795.772/PE, Rel. Min. Mauro Campbell Marques, 2ª Turma, j. 06/10/2020, DJe 28/10/2020)
+
+Da mesma forma, já havia decidido o STJ no REsp 1.661.547/PE, relatado pelo Min. Herman Benjamin:
+
+“O § 1° do referido art. 17-D traz, para efeitos dessa lei, os conceitos de microempresa e de empresas de pequeno, médio e grande porte, sem dar margem a dúvidas de que o parâmetro considerado é o da receita bruta da pessoa jurídica.”
+
+(REsp 1.661.547/PE, Rel. Min. Herman Benjamin, 2ª Turma, j. 06/06/2017, DJe 19/06/2017)
+
+Esses precedentes deixam claro que não há violação ao princípio da legalidade ou criação de novo critério pela Portaria nº 260/2023, mas tão somente uma consolidação normativa administrativa de entendimento já pacificado pelas Cortes Superiores. O critério utilizado na portaria encontra respaldo direto no texto legal , e sua aplicação, a partir do exercício de 2024, assegura inclusive segurança jurídica e previsibilidade para os contribuintes.
+
+Por fim, quanto aos princípios da capacidade contributiva e da isonomia, também não se verifica ofensa. A sistemática adotada visa justamente refletir, com maior fidedignidade, o porte real da pessoa jurídica, especialmente em estruturas empresariais descentralizadas, evitando que empresas de grande faturamento se beneficiem de classificações artificiais de pequeno ou médio porte em estabelecimentos com faturamento individual reduzido.
+
+Portanto, a Portaria nº 260/2023 está em conformidade com o art. 17-D da Lei nº 6.938/81 e com a jurisprudência consolidada do STJ, sendo legítima a sua aplicação ao caso concreto, inclusive para apuração da TCFA a partir do exercício de 2024.
+
+3. Da ausência de vício no lançamento e da impossibilidade de repetição do indébito
+
+Ausente qualquer vício formal ou material nos lançamentos realizados pelo IBAMA, e legítima a exigência do tributo, não há fundamento jurídico para restituição dos valores recolhidos. A cobrança da TCFA foi feita em conformidade com a legislação de regência, e os atos administrativos gozam de presunção de legitimidade.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 487, I, do Código de Processo Civil, julgo improcedente o pedido inicial, reconhecendo a legalidade da exigência da Taxa de Controle e Fiscalização Ambiental – TCFA e da inscrição da parte autora no Cadastro Técnico Federal – CTF, nos termos da fundamentação supra.
+
+Condeno a parte autora ao pagamento das custas processuais e dos
+
+honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor atualizado da causa, com fundamento no art. 85, §§ 2º e 3º, do CPC.
+
+Sentença não sujeita a reexame necessário.
+
+Havendo recurso, intime-se a parte recorrida para, no prazo legal, ofertar contrarrazões, remetendo-se, em seguida, os autos ao Eg. TRF1, a quem cabe o juízo de admissibilidade recursal.
+
+Sentença registrada automaticamente. Publique-se. Intimem-se.
+
+Após o trânsito em julgado, arquivem-se os autos.
+
+Brasília/DF, datado digitalmente.
+
+(assinado eletronicamente)
+
+LAÍS DURVAL LEITE
+
+Juíza Federal
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 10/04/2025

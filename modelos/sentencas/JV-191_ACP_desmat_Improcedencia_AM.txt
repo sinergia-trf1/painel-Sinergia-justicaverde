@@ -1,0 +1,120 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-191
+Ação civil pública · Desmatamento, flora e madeira · Improcedência
+Processo: 1001417-42.2019.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença tipo A · Data: 09/04/2025
+Resultado: Improcedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Revelia; Inversão do ônus da prova; Imagens de satélite (PRODES/DETER)
+Municípios citados: Manicoré
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7a Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1001417-42.2019.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:MARCELO LUIZ MENDES DE CASTRO e outros SENTENÇA
+
+Ministério Público Federal e Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA ajuizaram Ação Civil Pública em face de Marcelo Luiz Mendes de Castro e Martins Pires dos Santos Neto. O autor alega, em resumo, o seguinte: (a) prática de desmatamento ilegal no Município de Manicoré/AM, com dano ambiental à floresta nativa; (b) foram identificados danos ambientais extensos e não autorizados em área de floresta pública não destinada; (c) o impacto ambiental possui caráter permanente e de difícil reversão, afetando a biodiversidade e os serviços ecossistêmicos da região.
+
+Com base nesses fatos, requereu: (a) a condenação dos réus à obrigação de fazer, consistente na recuperação integral da área degradada; (b) a condenação ao pagamento de indenização por danos materiais e morais coletivos. Foi proferida decisão interlocutória (ID 51222016) determinando: (a) o regular processamento da ação e o afastamento de eventual prevenção; (b) a dispensa da audiência de conciliação prevista no art. 334 do CPC; (c) a citação dos réus para contestar a demanda no prazo legal; (d) a postergação da análise do pedido de inversão do ônus da prova para após o contraditório.
+
+A Secretaria da Vara certificou (ID 51603516) a impossibilidade de cumprimento da citação devido à insuficiência de endereços dos réus. Em seguida, foi determinado ao MPF que indicasse endereços válidos para citação (ID
+
+51603522), sendo o Ministério Público intimado (ID 51603525) e tendo atendido à determinação por meio da petição (ID 55636062), indicando novos endereços. Diante do insucesso das diligências, o MPF apresentou petição com novos endereços para os réus e telefone de contato de Marcelo Luiz. Foi determinada a expedição de novas citações. A carta precatória de Martins foi cumprida com êxito (ID 1241127279), tendo o réu sido devidamente citado. A carta precatória foi cumprida positivamente, com a citação de Marcelo Luiz Mendes de Castro (ID 2151995021).
+
+Após a efetiva citação dos réus, foi certificado o decurso de prazo para contestação sem apresentação de defesa (ID 2161018683). O MPF requereu: (a) a decretação da revelia dos réus; (b) o julgamento antecipado da lide, com a procedência dos pedidos formulados na petição inicial.
+
+É o relatório.
+
+FUNDAMENTAÇÃO
+
+As questões em debate neste caso envolvem a análise da responsabilidade civil por dano ambiental decorrente de desmatamento ilegal em área situada no Município de Manicoré/AM, no bioma amazônico. A pretensão autoral visa a responsabilização dos réus, Marcelo Luiz Mendes de Castro e Martins Pires dos Santos Neto, pela degradação ambiental identificada, por meio de obrigação de fazer (recuperação da área), e, por indenização por danos materiais e morais coletivos.
+
+1. COMPETÊNCIA DA JUSTIÇA FEDERAL
+
+A Justiça Federal é competente para processar e julgar a presente ação, à luz do art. 109, I, da Constituição Federal, uma vez que há atuação do Ministério Público Federal, do IBAMA (autarquia federal), bem como envolvimento de bases fundiárias sob domínio da União, com sobreposição de registros públicos vinculados à gleba federal e impacto sobre políticas ambientais de responsabilidade internacional do Brasil.
+
+2. DA DECRETAÇÃO DA REVELIA
+
+Conforme consta nos autos, ambos os réus foram devidamente citados pessoalmente, não apresentando contestação no prazo legal, o que ensejou a certificação de decurso de prazo in albis. Em razão disso, foi requerida a decretação da revelia e o julgamento antecipado da lide.
+
+No caso, verifica-se que foram adotadas diversas diligências judiciais para localização e citação dos réus, inclusive com o esgotamento de tentativas por meio de cartas precatórias expedidas para distintos endereços e unidades da federação
+
+Assim, declaro a revelia dos réus, nos termos do art. 344 do CPC, presumindo-se verdadeiros os fatos afirmados na petição inicial, ressalvada a análise de direito, que permanece submetida ao juízo do magistrado, conforme pacífica jurisprudência.
+
+3. RESPONSABILIDADE CIVIL AMBIENTAL
+
+OBJETIVO E PROPTER REM
+
+FUNDAMENTO
+
+A responsabilidade civil ambiental, nos termos do art. 225, 930, da Constituição Federal e do art. 14, SIO, da Lei no 6.938/81, é objetiva e se funda no risco integral. Dispensa-se a comprovação de dolo ou culpa, sendo suficiente a demonstração do nexo entre a conduta (comissiva ou omissiva) e o dano ambiental.
+
+A natureza propter rem da obrigação decorre do vínculo dos réus com o bem ambiental degradado, o que se materializa por meio de cadastros públicos (CAR e embargos do IBAMA) que associam os nomes dos réus às áreas desmatadas. Essa vinculação gera presunção relativa de responsabilidade, a qual não foi elidida pela prova produzida.
+
+A petição inicial atribui aos réus Marcelo Luiz Mendes de Castro e Martins Pires dos Santos Neto a responsabilidade direta por suposto desmatamento de áreas que totalizam 121,61 hectares, fracionadas entre eles, e requer sua condenação à recuperação ambiental, bem como, subsidiariamente, ao pagamento de indenização por danos materiais e morais coletivos.
+
+Contudo, após detida análise dos autos, constata-se que não foram produzidas provas suficientes para estabelecer o vínculo fático ou jurídico entre os réus e os imóveis rurais onde ocorreu o desmatamento.
+
+Embora a ação esteja instruída com documentos de fiscalização do IBAMA, imagens de satélite e laudos de georreferenciamento, nenhum dos elementos comprova de forma inequívoca que os réus sejam proprietários,
+
+possuidores, detentores ou exploradores das áreas desmatadas. Também não se constatou qualquer ato administrativo ou contratual que os identifique como responsáveis diretos pelas áreas degradadas.
+
+A jurisprudência é consolidada no sentido de que, nas ações civis públicas ambientais, a responsabilidade civil objetiva exige a demonstração do nexo de causalidade entre a conduta do agente e o dano ambiental. Ainda que a obrigação de reparar o meio ambiente seja imprescritível e impessoal em muitos aspectos, é imprescindível que o réu tenha alguma forma de vínculo com o imóvel em que o dano ocorreu. A mera sobreposição entre a área do dano e dados espaciais genéricos não supre esse requisito mínimo de imputação. Não cabe ao Judiciário presumir responsabilidade com base em coincidência cartográfica isolada ou em informações fundadas apenas em endereços geográficos indicados em sistemas de controle, desprovidas de elementos que identifiquem com segurança a atuação dos demandados na área específica atingida. A simples menção de nomes em relatórios administrativos, sem documentação complementar, tampouco se presta a embasar condenação. Ressalte-se que os réus foram citados por meio de várias cartas precatórias, com êxito apenas após diligência na zona rural de difícil acesso, e deixaram de apresentar contestação. Contudo, conforme reiteradamente decidido pelos tribunais superiores, a revelia não supre a ausência de prova dos fatos constitutivos do direito do autor em ações de conteúdo condenatório e caráter indisponível, como é o caso da tutela ambiental.
+
+Assim, ausente prova mínima do vínculo entre os réus e os fatos imputados, a procedência dos pedidos não se sustenta à luz do art. 373, inciso I, do Código de Processo Civil, que impõe ao autor o ônus de demonstrar os fatos constitutivos de seu direito.
+
+Não se trata, portanto, de indeferimento por questão meramente formal, mas de improcedência por inexistência de suporte probatório suficiente a justificar a responsabilização civil ambiental pretendida, o que impõe o julgamento de improcedência da demanda, como será formalizado no dispositivo. 4. INVERSÃO DO ÔNUS DA PROVA
+
+A inversão do ônus da prova deve ser realizada, nos termos do art. 373, SIO, do CPC, e com fundamento nos princípios da precaução, da prevenção, do poluidor-pagador e do in dubio pro natura. Em matéria ambiental, admite-se a atribuição do dever de provar fato extintivo, modificativo ou impeditivo do direito invocado ao réu, especialmente quando o autor se vale de base técnica pública de alta precisão, como o laudo PRODES.
+
+A robustez da prova técnica apresentada
+
+— com cruzamento entre
+
+coordenadas geográficas, embargos, CAR e imagens de satélite — é suficiente para comprovar o desmatamento da área.
+
+No entanto, deveriam os autores terem comprovado o vínculo dos réus com a área. Inverter o ônus da prova, exigindo-se dos réus a demonstração cabal de que não detinham a posse, o domínio útil, neste caso em concreto, consistiria em prova diabólica.
+
+Desta forma, rejeito o pedido de inversão do ônus da prova.
+
+DISPOSITIVO
+
+Ante o exposto, julgo improcedentes os pedidos formulados na presente Ação Civil Pública proposta pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA, com fulcro no art. 487, inciso I, do Código de Processo Civil. A improcedência fundamenta-se na ausência de comprovação suficiente nos autos acerca da relação de posse, domínio, detenção ou qualquer outro vínculo jurídico ou fático entre os réus e a área ambientalmente degradada, objeto da demanda, o que inviabiliza a atribuição de responsabilidade civil objetiva nos moldes da jurisprudência consolidada sobre o tema.
+
+Sem a efetiva demonstração da conduta imputada aos demandados, ou da relação de causalidade entre suas ações e o desmatamento identificado, não há como acolher os pedidos de condenação à obrigação de fazer, à indenização por dano material, tampouco à reparação por dano moral coletivo.
+
+Sem condenação em custas e honorários (art. 18 da Lei n. 7-347/1985, aplicável por simetria - Aglnt no RESP 1.531.578).
+
+Tendo em vista o disposto no art. 1.010, 30, do CPC, em havendo interposição de recurso, intime-se a parte adversa para apresentar contrarrazões, caso queira, no prazo legal. Decorrido o referido prazo, com ou sem manifestação, remetam-se os autos ao Tribunal Regional Federal da 1a Região, independentemente de novo despacho.
+
+Publique-se. Registre-se. Intimem-se.
+
+Marcelo Fidalgo Neves
+
+Juiz Federal Substituto
+
+MANAUS, 9 de abril de 2025.
+
+09/04/2025 14:05:40
+
+ID do documento:
+
+IMPRIMIR
+
+2504091405404730000C
+
+GERAR PDF

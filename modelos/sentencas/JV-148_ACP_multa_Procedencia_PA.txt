@@ -1,0 +1,136 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-148
+Ação civil pública · Auto de infração, multa e embargo · Procedência
+Processo: 1000804-02.2023.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Desmatamento, flora e madeira
+Pontos enfrentados: Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Prescrição
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000804-02.2023.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:WELLINGTON CARDOSO SOARES
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de Ação Civil Pública por dano ambiental ajuizada pelo Ministério Público Federal em desfavor de Wellington Cardoso Soares, em razão de desmatamento irregular realizado no município de São Félix do Xingu/PA, sem autorização do órgão ambiental competente e com uso de motosserra e trator, em área pertencente ao Bioma Amazônico.
+
+Narra a inicial que o réu promoveu a supressão de vegetação nativa densa em área identificada como Fazenda Canto da Serra, localizada na zona rural, nas proximidades da Vila Corró, totalizando 18,6 hectares, dos quais 1,0 hectare está situado em Área de Preservação Permanente (APP), conforme constatado pela fiscalização do IBAMA.
+
+O fato ocorreu em 10 de março de 2022, tendo sido formalizado por meio do Auto de Infração nº XDT1J5SO, lavrado em 14/03/2022, às 09h35, sob a responsabilidade do IBAMA, no contexto da Operação GCDA P3 PA. O auto apresenta coordenadas geográficas exatas da infração (6°40'42" S / 52°11'45" W) e vincula a conduta diretamente ao réu, com base na admissão feita por seu genitor, José Lima Soares, durante diligência de campo, bem como nos documentos obtidos na ação fiscalizatória (termo de embargo, notificação e relatório técnico).
+
+A área atingida encontra-se registrada no Cadastro Ambiental Rural – CAR sob a inscrição PA-1507300- 3DB3.3C1F.BD8B.4E4D.BD5C.4EA0.8555.3978, em nome do próprio Wellington Cardoso Soares, com área total declarada de 234,1838 hectares. Consta no referido cadastro a existência de 14,5515 hectares de APP na propriedade, sendo confirmada a ausência de vegetação nativa remanescente no momento do cadastramento, o que corrobora a tese de regeneração da área atingida ao longo dos anos subsequentes.
+
+Segundo laudos técnicos e imagens satelitais juntadas aos autos, a vegetação suprimida apresentava características compatíveis com regeneração superior a seis anos, incluindo espécies de médio e grande porte, afastando a alegação de que a intervenção se limitava a uma “limpeza de pastagem” ou juquira. A área afetada incluía faixas marginais de cursos d’água, o que a torna tecnicamente classificada como APP, conforme art. 4º, I, da Lei nº 12.651/2012.
+
+O MPF fundamenta sua pretensão com base nos arts. 225, §3º e §4º, da Constituição Federal, no art. 14, §1º, da Lei nº 6.938/81, e no art. 26 da Lei nº 12.651/2012, que exige autorização prévia do órgão ambiental para qualquer supressão de vegetação nativa. Requer, ao final, a reparação integral do dano ambiental, mediante elaboração e execução de PRAD (Plano de Recuperação da Área Degradada), bem como a condenação à recomposição in natura, sob supervisão técnica.
+
+O IBAMA, em petição intercorrente (ID 2046154190), informou não ter interesse em ingressar no feito, ponderando que a ação foi bem elaborada pelo MPF, que o desmatamento envolvia área relativamente pequena (menos de 20 hectares) e que, em razão da limitação de recursos humanos, a autarquia priorizava sua atuação em casos de desmatamentos mais extensos ou situações em que o MPF não atuava. Fundamentou sua decisão no princípio da eficiência administrativa e em pareceres da AGU que orientam a atuação seletiva da PFE/IBAMA.
+
+Regularmente citado, o réu não apresentou manifestação no prazo legal, consoante certificado em 05/07/2024 (ID 2136111299).
+
+É o relatório.
+
+II - Fundamentação
+
+1. Questões preliminares
+
+1.1. Revelia
+
+Nos autos consta a Certidão de Decurso de Prazo, lavrada em 05/07/2024 (ID 2136111299), a qual atesta que o réu, Wellington Cardoso Soares, foi regularmente citado para apresentar manifestação ou contestação, mas permaneceu inerte, deixando transcorrer o prazo legal sem qualquer resposta.
+
+Diante disso, decreto a revelia do réu, com fundamento no art. 344 do Código de Processo Civil.
+
+Inexistem, nos autos, elementos técnicos, documentais ou testemunhais que infirmem a narrativa fática apresentada pelo Ministério Público Federal. Ao contrário, a robustez do acervo probatório coligido nos autos corrobora integralmente os fatos afirmados na petição inicial.
+
+Com isso, as alegações de fato são presumidas verdadeiras para todos os fins.
+
+2. Mérito
+
+2.1 Comprovação do Dano Ambiental
+
+O conjunto probatório colacionado aos autos demonstra, de forma precisa e documental, que o réu suprimiu, de forma ilegal, 18,6 hectares de vegetação nativa, com uso de motosserras, sem qualquer autorização dos órgãos ambientais competentes.
+
+A autuação foi realizada pelo IBAMA, no âmbito da Operação GCDA P3 PA, tendo sido lavrado o Auto de Infração nº XDT1J5SO, em 14/03/2022, com a identificação do local da infração nas seguintes coordenadas geográficas: 6°40'42" S / 52°11'45" W, área situada na Fazenda Canto da Serra, conforme expressamente indicado no auto.
+
+O próprio Termo de Embargo confirma que a atividade de desmatamento atingiu área rural de APP, às margens de curso d’água, e foi executada com a utilização de instrumentos de corte, em propriedade vinculada ao CPF do réu, o que também se confirma pelo Cadastro Ambiental Rural juntado, em que se identifica a área total de 234,1838 ha, com 14,5515 ha declarados como APP.
+
+G
+
+G
+
+G
+
+O CAR (Cadastro Ambiental Rural) do imóvel do réu, registrado sob o código PA-1507300-3DB3..., reforça o vínculo da área com o autor do dano. A própria inscrição declara ausência de vegetação remanescente, o que, confrontado com as imagens de satélite dos anos posteriores (2015 a 2022), comprova que a vegetação vinha em regeneração espontânea — com densidade compatível com formações secundárias consolidadas — cuja supressão exige, obrigatoriamente, autorização específica, nos termos do art. 26 da Lei nº 12.651/2012.
+
+A caracterização da área como APP, inclusive em razão da proximidade com cursos d’água, torna a intervenção ainda mais grave, pois se veda, em regra, qualquer forma de supressão, salvo por interesse social ou utilidade pública, hipóteses não aventadas ou comprovadas nos autos.
+
+2.2. Responsabilidade Civil Objetiva
+
+A reparação do dano ambiental, na ordem jurídica brasileira, está fundada na responsabilidade civil objetiva, nos termos do art. 14, §1º, da Lei n.º 6.938/81, que dispõe:
+
+“Sem obstar a aplicação das penalidades previstas neste artigo, o poluidor é obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente.”
+
+Com base nesse dispositivo, aliado ao art. 225, §3º e §4º da Constituição Federal, é certo que o réu responde civilmente pelos danos ambientais causados, independentemente de dolo ou culpa, bastando a demonstração:
+
+do ato lesivo (supressão não autorizada de vegetação nativa), do dano (perda de cobertura vegetal em APP),
+
+e do nexo com a área de sua posse e domínio.
+
+A responsabilidade se confirma inclusive em caráter propter rem, nos termos da jurisprudência consolidada do Superior Tribunal de Justiça (Tema 1.204 e Súmula 623).
+
+2.3. Dever de Reparação In Natura e Imprescritibilidade
+
+O Ministério Público Federal pleiteia a condenação do réu à reparação in natura, mediante apresentação e execução de PRAD – Plano de Recuperação da Área Degradada. Trata-se de pedido juridicamente viável e tecnicamente adequado, conforme as orientações do IBAMA e o previsto na legislação ambiental.
+
+Além disso, tal obrigação não se sujeita à prescrição, como já assentado pela jurisprudência do Supremo Tribunal Federal, no julgamento do Tema 999 de Repercussão Geral. A imprescritibilidade da reparação decorre da natureza difusa do direito ao meio ambiente equilibrado, cuja lesão projeta efeitos permanentes sobre o equilíbrio ecológico e a coletividade.
+
+Portanto, diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. O réu deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+III. Dispositivo
+
+Ante o exposto, JULGO PROCEDENTE o pedido formulado na inicial, com resolução do mérito, nos termos do art. 487, inciso I, do CPC, para:
+
+CONDENAR o réu Wellington Cardoso Soares à recomposição da área degradada indicada na inicial. O réu deverá apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será
+
+aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+Determinar que o réu apresente laudo ambiental ao IBAMA a cada 06 (seis) meses para comprovar o cumprimento da recuperação da área degradada, sob pena de aplicação de multa (art. 537 do CPC);
+
+Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado e cumpridas as formalidades legais, arquivem-se.
+
+Loca, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 03/04/2025

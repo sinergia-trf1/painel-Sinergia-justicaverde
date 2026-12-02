@@ -1,0 +1,272 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-572
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1012969-78.2023.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Decisão · Data: 10/04/2025
+Resultado: Decisão de saneamento
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil; Dano moral coletivo
+Pontos enfrentados: Inversão do ônus da prova; Cadastro Ambiental Rural (CAR); Nexo causal; Dano moral coletivo; Citação por edital; Obrigação propter rem; Responsabilidade objetiva e risco integral; Imagens de satélite (PRODES/DETER)
+Municípios citados: Vale do Anari
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+G
+
+G
+
+G
+
+G
+
+G
+
+PROCESSO: 1012969-78.2023.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:EDILENE FERREIRA DOS SANTOS e outros REPRESENTANTES POLO PASSIVO: RODRIGO REIS RIBEIRO - RO1659
+
+DECISÃO DE SANEAMENTO E ORGANIZAÇÃO DO PROCESSO
+
+(art. 357 do Código de Processo Civil)
+
+I – RELATÓRIO
+
+O Ministério Público Federal ajuizou ação civil pública ambiental em face de Edilene Ferreira dos Santos, Euclides Teixeira Duarte, Adriana de Lay Rodrigues Braga, Sergio Vasconcelos, Expedito Gonçalves da Silva, Marcio Alves Viana e Adegmar Marçal de Oliveira. O autor alega, em resumo, o seguinte: (a) que os requeridos promoveram desmatamento irregular de áreas de floresta nativa do bioma amazônico, situadas no Setor 02 do Projeto de Assentamento Rio Tarifa, localizado no Município de Vale do Anari/RO, em terras públicas federais sob responsabilidade do INCRA, e sem a devida autorização ou licença ambiental; (b) que as violações ambientais atribuídas individualmente são as seguintes:
+
+Edilene Ferreira dos Santos: desmatamento de 20,1700 hectares, correspondentes a 43,14% da área total do Lote 10 (48,0000 ha), localizado no Setor 02 do PA Rio Tarifa, nas coordenadas S 09°3945,6", W 61°5305,9” (Num. 1720736493 - Pág. 7);
+
+Euclides Teixeira Duarte: desmatamento de 29,5800 hectares, equivalentes a 25,94% da área do Lote 06 (114,0000 ha), localizado no Setor 02 do PA, com coordenadas S 09°3927,3", W 61°5255,7" (Num. 1720736493 - Pág. 8);
+
+Adriana de Lay Rodrigues Braga: desmatamento de 38,9700 hectares, representando 72,16% da área do Lote 26 (54,0000 ha), situado no Setor 02, com coordenadas S 09°3917,7”, W 61°5311,9” (Num. 1720736493 - Pág. 9);
+
+Sergio Vasconcelos: desmatamento de 32,7500 hectares, correspondente a 59,54% do Lote 05 (55,0000 ha), também no Setor 02, localizado em S 09°3924,5", W 61°5254,8” (Num. 1720736493 - Pág. 11);
+
+Expedito Gonçalves da Silva: desmatamento de 11,6100 hectares, o que representa 46,44% do Lote 11 (25,0000 ha), situado nas coordenadas S 09°3940,7”, W 61°53'09,5" (Num. 1720736493 - Pág. 12);
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+G
+
+G
+
+Marcio Alves Viana: desmatamento de 32,0000 hectares, o que corresponde a 59,25% da área somada dos Lotes 22 e 23 (total de 54,0000 ha), localizados em S 09°3924,4”, W 61°5316,1" (Num. 1720736493 - Pág. 14);
+
+Adegmar Marçal de Oliveira: desmatamento de 3,0000 hectares, equivalentes a 15,00% do Lote 17 (20,0000 ha), localizado em S 09°3936,7”, W 61°5315,8” (Num. 1720736493 - Pág. 15);
+
+(c) que todos os desmatamentos ocorreram sem autorização da autoridade ambiental competente e foram identificados durante vistoria técnica da SEDAM realizada entre 16 e 30 de março de 2017 (Num. 1720757485 - Pág. 1), com base em imagens de satélite e medições in loco; (d) que os danos ambientais causados são significativos, atingindo áreas de reserva legal dos lotes, com impacto negativo sobre o equilíbrio ecológico da região amazônica; (e) que a conduta dos réus configura infração ambiental, sendo necessária a responsabilização civil nas esferas reparatória e compensatória, considerando ainda o interesse coletivo e difuso na preservação do meio ambiente.
+
+A inicial veio acompanhada de manifestação técnica (ID 1720757485 e ID 1720757489) da Secretaria de Desenvolvimento Ambiental do Estado de Rondônia – SEDAM incluindo: (a) vistoria técnica realizada no Projeto de Assentamento Rio Tarifa, com constatação de desmatamento irregular pós-22/07/2008 em diversos lotes, inclusive os dos réus; (b) detalhamento das áreas desmatadas por réu e georreferenciamento das parcelas atingidas; (c) recomendação de necessidade de recuperação ambiental e georreferenciamento dos lotes, além de regularização fundiária pelo INCRA.
+
+Com base nesses fatos, requereu: (a) em sede de tutela provisória de urgência, a imediata cessação de quaisquer atividades danosas nos lotes ocupados pelos réus e a apresentação judicial de Plano de Recuperação de Área Degradada (PRAD), sob pena de multa diária de R$ 10.000,00; (b) a condenação dos demandados à obrigação de fazer consistente na apresentação, aprovação e execução de PRADs, a serem implantados sob fiscalização do órgão ambiental competente; (c) a condenação ao pagamento de indenização por danos morais coletivos no valor de R$ 10.000,00 por réu, totalizando R$ 70.000,00; (d) a cominação de multa periódica de R$ 5.000,00 por descumprimento das obrigações impostas em sentença; (e) o pagamento das custas processuais, honorários periciais e demais despesas; (f) a intimação do IBAMA para manifestação sobre eventual interesse na causa.
+
+A secretaria excluiu alguns documentos fora do padrão aceito pelo PJE e o Ministério Público Federal apresentou manifestação (ID 1745079589) requerendo a renovação da juntada de documentos excluídos por irregularidade técnica.
+
+Foi proferida decisão liminar (ID 1821117675) determinando: (a) que os réus se abstenham de praticar qualquer atividade danosa ao meio ambiente no interior do Projeto de Assentamento Rio Tarifa, sob pena de multa diária de R$ 10.000,00; (b) a inversão do ônus da prova, com base na Súmula 618 do STJ, ficando a cargo dos requeridos demonstrar a inexistência de dano ou de responsabilidade; (c) a citação e intimação de todos os requeridos, reconhecendo a presença dos requisitos da urgência e relevância para concessão da liminar, com base nos princípios da prevenção e precaução em matéria ambiental.
+
+Os requeridos foram devidamente citados de modo pessoal, exceto Adriana de Lay Rodrigues Braga e Edilene Ferreira dos Santos que foram citadas por edital e receberam curadoria especial da Defensoria Pública da União.
+
+Edilene Ferreira dos Santos e Adriana de Lay Rodrigues Braga apresentaram contestação (Num. 2155702422 - Pág. 1) sustentando: (a) que as rés foram citadas por edital e que não há
+
+provas suficientes de autoria ou de conduta diretamente atribuível a ambas; (b) que os dados do Cadastro Ambiental Rural (CAR) e as imagens de satélite utilizados pelo MPF não comprovam posse, propriedade ou ação individualizada das rés; (c) que não foram apresentadas provas mínimas de nexo de causalidade entre conduta e dano ambiental; (d) que a responsabilização objetiva exige a demonstração de dano e nexo, ainda que não se exija culpa ou dolo; (e) que o pedido de indenização por danos morais coletivos deve ser afastado, por ausência de comprovação de abalo à coletividade; (f) que não é aplicável a inversão do ônus da prova no caso concreto, tratando-se de pessoas hipossuficientes citadas por edital; (g) que a obrigação propter rem não se estende à reparação pecuniária por danos materiais ou morais sem prova de conduta; (h) que, caso não acolhidas as teses principais, seja determinada a produção de prova pericial ambiental para verificar a situação atual da área e eventual regeneração natural, o que poderia acarretar perda de objeto da ação.
+
+Euclides Teixeira Duarte foi citado pessoalmente (Num. 2013503178 - Pág. 3), mas não apresentou defesa.
+
+Sergio Vasconcelos apresentou contestação (Num. 1920375160 - Pág. 1) sustentando: (a) a concessão de justiça gratuita, com fundamento em sua condição de pequeno produtor familiar com renda inferior a três salários-mínimos; (b) a inépcia da petição inicial, pela ausência de delimitação precisa da autoria do dano ambiental, especialmente diante da inexistência de demarcação oficial dos lotes no PA Rio Tarifa, conforme reconhecido pela própria SEDAM/RO nos relatórios técnicos (IDs 1720757485/1720757489); (c) a falta de provas da autoria do desmatamento imputado, argumentando que o MPF agiu de forma genérica ao incluir todos os ocupantes da região como corresponsáveis, sem individualização fática; (d) que o réu reside na área há cerca de 12 anos, exercendo atividades agropecuárias de baixo impacto, e que as supostas queimadas ocorridas em 2015 foram sazonais e não diretamente relacionadas à sua área; (e) que já houve composição extrajudicial com o Ministério Público Estadual referente ao mesmo auto de infração ambiental (AIA nº 007833), com cumprimento integral das obrigações pactuadas; (f) que há omissões e falhas dos órgãos ambientais na identificação precisa das áreas degradadas e respectivas responsabilidades; (g) que, diante da ausência de prova da conduta e do nexo de causalidade, requer a improcedência da ação, com base no art. 337, IV do CPC; (h) que, subsidiariamente, seja deferida a produção de prova testemunhal e documental para apuração mais precisa dos fatos.
+
+Expedito Gonçalves da Silva apresentou contestação (Num. 2137839778 - Pág. 1) alegando: (a) a inexistência de prova da autoria do desmatamento, alegando que os dados do CAR são insuficientes para atribuir responsabilidade, por não comprovarem posse, propriedade ou conduta individualizada; (b) que não há auto de infração ou diligência in loco específica que vincule o réu à supressão de vegetação; (c) que a inicial carece de elementos mínimos de prova sobre conduta, dano e nexo de causalidade, inviabilizando a responsabilização civil, ainda que objetiva; (d) que não é possível aplicar responsabilidade propter rem para fins de indenização por danos morais ou materiais, sem demonstração de conduta direta do réu; (e) que a inversão do ônus da prova não se aplica ao caso, pois o MPF e o IBAMA não são hipossuficientes e pretendem impor ao réu prova impossível (fato negativo); (f) que não houve comprovação de dano moral coletivo, sendo as alegações genéricas e sem demonstração de como o dano afetou a coletividade; (g) que, na hipótese de eventual condenação, o valor da indenização deve observar os princípios da razoabilidade e proporcionalidade; (h) que, caso não acolhidas suas teses principais, requer perícia ambiental para verificar a atual situação da área e eventual regeneração natural, podendo haver perda de objeto da ação.
+
+Marcio Alves Viana apresentou contestação (Num. 2088281172 - Pág. 1) argumentando: (a) a inépcia da petição inicial, por ausência de individualização precisa da conduta e impossibilidade de atribuição de autoria do dano ambiental; (b) a inexistência de demarcação física dos lotes do Projeto de Assentamento Rio Tarifa, conforme reconhecido no relatório técnico da SEDAM, o que
+
+impediria a delimitação da área de responsabilidade de cada ocupante; (c) a ausência de prova de que tenha realizado desmatamento ou queimadas, apontando que as imagens e dados apresentados não são suficientes para responsabilizá-lo; (d) que exerce atividades agropecuárias de baixo impacto há mais de 12 anos na área, tratando-se de pequeno produtor rural; (e) que há ação criminal anterior com os mesmos fatos, sem responsabilização penal; (f) que deve ser concedido o benefício da justiça gratuita, por ser pessoa de baixa renda; (g) que, na hipótese de prosseguimento da ação, requer a produção de provas, especialmente testemunhal e documental.
+
+Adegmar Marçal de Oliveira apresentou contestação (Num. 2156351119 - Pág. 1) alegando: (a) a inexistência de prova da autoria do desmatamento, visto que o réu apenas passou a ocupar o imóvel após o período da alegada degradação (entre 2008 e 2016), tendo adquirido o lote somente em 2015; (b) que os dados do Cadastro Ambiental Rural (CAR) são meramente declaratórios e não comprovam posse nem responsabilidade ambiental pelo imóvel; (c) que a responsabilidade objetiva exige demonstração de conduta, dano e nexo de causalidade, o que não foi comprovado nos autos; (d) que o único documento técnico apresentado pelos autores é um laudo geral, sem individualização da conduta ou da área atribuída ao réu; (e) que a obrigação propter rem não autoriza a condenação por danos morais ou materiais sem comprovação de ato direto do réu; (f) que não é cabível a inversão do ônus da prova contra réu hipossuficiente, citado por edital e representado pela Defensoria, principalmente quando se exige prova de fato negativo (prova diabólica); (g) que não há comprovação de dano moral coletivo, sendo a petição inicial genérica e sem demonstração de abalo à coletividade; (h) que, caso não acolhidas as teses principais, seja realizada perícia ambiental atualizada, para verificar se houve regeneração natural da área e eventual perda de objeto da ação.
+
+O Ministério Público Federal apresentou réplica (2157587873 - Pág. 1) argumentando: (a) que todos os réus, exceto Euclides Teixeira Duarte, apresentaram contestação, sendo esta a oportunidade processual para impugnação das preliminares; (b) que a única preliminar relevante arguida foi a contestação à inversão do ônus da prova, a qual o MPF defende como plenamente cabível, com fundamento no princípio da precaução e na Súmula 618 do STJ, que prevê expressamente sua aplicação em ações de degradação ambiental; (c) que os demais pontos apresentados como “preliminares” (como a ausência de demarcação dos lotes ou suposta ilegitimidade passiva) são, na verdade, questões de mérito e devem ser analisadas na fase de instrução e julgamento final; (d) que a responsabilidade ambiental é objetiva, prescindindo de demonstração de dolo ou culpa, bastando a comprovação do dano e do nexo de causalidade; (e) que reitera todos os pedidos da petição inicial, inclusive quanto à reparação dos danos morais coletivos, à obrigação de apresentar e executar PRADs, bem como à apreensão de bens em áreas degradadas.
+
+Foi proferida decisão de saneamento e organização do processo (ID 2171185040) na qual o juízo: (a) Deferiu o pedido de justiça gratuita a todos os réus, reconhecendo a condição de hipossuficiência financeira, mas reservando-se quanto à extensão do benefício para custeio de perícia técnica; (b) Rejeitou a preliminar de inépcia da petição inicial, entendendo que a exordial expõe com clareza os fatos, fundamentos jurídicos, delimitação das áreas degradadas (ID 1720757489) e a responsabilidade dos réus com base na titularidade ou posse dos lotes; (c) Reconheceu a validade da inversão do ônus da prova, nos termos da Súmula 618 do STJ, afirmando que, em ações ambientais, cabe ao réu comprovar a inexistência do dano ou do nexo de causalidade com sua conduta; (d) Registrou que não houve requerimentos de provas específicos pelas partes, declarando preclusa a fase de especificação de provas; (e) Determinou a remessa dos autos conclusos para julgamento antecipado da lide, diante da maturidade da causa para decisão com base nos elementos constantes dos autos.
+
+Os autos vieram conclusos para sentença.
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+É o relatório.
+
+II – QUESTÕES PROCESSUAIS PENDENTES
+
+Registro que as preliminares processuais suscitadas pelas partes – inclusive quanto à legitimidade, à validade da petição inicial, à competência da Justiça Federal e à inversão do ônus da prova – foram integralmente enfrentadas e resolvidas na decisão saneadora anterior, não subsistindo qualquer ponto pendente de exame nessa esfera.
+
+Mantenho, portanto, as conclusões então adotadas.
+
+III – CONVERSÃO DO JULGAMENTO EM DILIGÊNCIA. CORREÇÃO DE ERRO MATERIAL
+
+Constata-se, com base nas contestações constantes dos autos, que houve requerimento expresso de produção de prova pelas partes rés, especialmente prova pericial ambiental, documental e testemunhal, com o objetivo de demonstrar a ausência de conduta, existência de regeneração natural e ausência de nexo de causalidade entre os réus e os danos imputados.
+
+Assim, a declaração de preclusão constante da decisão anterior configura erro material, passível de correção de ofício. A definição dos pontos controvertidos e a delimitação do objeto da prova constituem etapa necessária e prévia, sendo o direito de produzir prova insuscetível de preclusão automática antes da realização do saneamento propriamente dito, sob pena de caracterizar decisão surpresa, violadora do devido processo legal.
+
+Ressalte-se que no presente caso a inobservância do princípio da ampla defesa traz prejuízo intrínseco, tendo em vista a natureza da tutela pleiteada e o impacto socioeconômico imediato para os réus.
+
+Diante disso, revogo parcialmente a decisão anterior quanto ao julgamento antecipado da lide, convertendo o feito em diligência e promovendo a completa organização do processo.
+
+IV – PONTOS CONTROVERTIDOS (POR RÉU)
+
+1. Edilene Ferreira dos Santos
+
+Se a requerida realizou ou participou de desmatamento na área identificada no Lote 10, considerando que foi citada por edital e alega ausência de provas individualizadas de sua conduta.
+
+Se os dados do CAR e das imagens de satélite são suficientes para comprovar vínculo direto com a área degradada.
+
+Se a ré pode ser responsabilizada objetivamente por danos ambientais sem comprovação de conduta ativa ou omissiva.
+
+2. Adriana de Lay Rodrigues Braga
+
+Se há prova suficiente de que a ré foi a responsável pela degradação no Lote 26, em vista da ausência de citação pessoal e impugnação à ausência de autoria.
+
+Se a responsabilidade objetiva ambiental pode ser aplicada mesmo diante da alegação de ausência de comprovação do nexo causal.
+
+Se a inversão do ônus da prova deve ser relativizada diante da hipossuficiência e citação por edital.
+
+3. Sergio Vasconcelos
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+1.
+
+2.
+
+3.
+
+Se o desmatamento atribuído ao réu é de sua autoria, considerando as alegações de composição anterior com o Ministério Público Estadual e a alegação de inexistência de delimitação precisa dos lotes.
+
+Se o fato de exercer atividades agropecuárias de baixo impacto exclui a sua responsabilização.
+
+Se a incerteza técnica nos dados apresentados pela SEDAM compromete o fundamento da inicial.
+
+4. Expedito Gonçalves da Silva
+
+Se os elementos probatórios (CAR, imagens e laudo da SEDAM) são válidos e suficientes para comprovar a autoria da supressão de vegetação no Lote 11.
+
+Se o réu pode ser responsabilizado por danos morais coletivos diante da alegada ausência de conduta dolosa ou culposa.
+
+Se há necessidade de prova pericial para aferir a existência de regeneração da área.
+
+5. Marcio Alves Viana
+
+Se a ausência de demarcação oficial e individualização do dano inviabiliza a atribuição de responsabilidade no caso concreto.
+
+Se os documentos apresentados pelo MPF comprovam vínculo entre o réu e o desmatamento nos Lotes 22 e 23.
+
+Se é válida a cumulação entre obrigação de fazer (recuperação ambiental) e indenização pecuniária.
+
+6. Adegmar Marçal de Oliveira
+
+Se o réu pode ser responsabilizado por fato ocorrido em período anterior à sua ocupação do imóvel (aquisição em 2015).
+
+Se o CAR, de natureza declaratória, é suficiente para fins de responsabilização civil ambiental.
+
+Se a responsabilidade propter rem e a teoria do risco integral se aplicam ao caso concreto. Se há efetiva regeneração natural da área, capaz de afastar o dever de reparação.
+
+7. Euclides Teixeira Duarte
+
+Como o réu foi citado pessoalmente, mas permaneceu revel, os fatos alegados na inicial presumem-se verdadeiros (art. 344 do CPC), salvo se contrariarem prova dos autos.
+
+V – PONTOS INCONTROVERSOS
+
+Existência de desmatamento em áreas de floresta amazônica, conforme identificado pelos laudos técnicos da SEDAM/RO (IDs 1720757485 e 1720757489).
+
+Ocupação dos lotes pelos réus, conforme informações do CAR e dados fundiários constantes nos autos.
+
+Regular citação de todos os réus e apresentação de contestações, com exceção de Euclides Teixeira Duarte, que permaneceu revel.
+
+VI – INVERSÃO DO ÔNUS DA PROVA
+
+Mantém-se a inversão do ônus da prova, nos termos da decisão liminar anteriormente proferida,
+
+G
+
+G
+
+G
+
+1.
+
+1.
+
+1.
+
+com base no art. 373, §1º do CPC e na Súmula 618 do STJ, atribuindo-se aos réus a demonstração:
+
+Da inexistência de conduta causadora do dano;
+
+De autorização válida para o desmatamento;
+
+Ou da existência de regeneração natural suficiente a afastar a reparação ambiental.
+
+VII – DISPOSITIVO
+
+Ante o exposto:
+
+Converto o julgamento antecipado da lide em diligência, para viabilizar a adequada instrução do feito.
+
+Intimem-se as partes para, no prazo comum de 5 (cinco) dias, solicitarem esclarecimentos ou ajustes, sob pena de estabilização desta decisão, nos seus exatos termos.
+
+Intimem-se as partes para, no prazo comum de 15 (quinze) dias, especificarem as provas que pretendem produzir, justificando sua pertinência, inclusive quanto ao ponto controvertido específico, sob pena de indeferimento.
+
+Após, conclusos.
+
+Publique-se. Cumpra-se.
+
+Brasília/DF, data do sistema.
+
+Rick Leal Frazão
+
+Juiz Federal Substituto
+
+Em auxílio à 5ª Vara Federal Ambiental e Agrária da SJRO
+
+Assinado eletronicamente por: RICK LEAL FRAZAO - 10/04/2025

@@ -1,0 +1,82 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-558
+Decisão · Ação civil pública · Desmatamento, flora e madeira
+Processo: 1008636-72.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Decisão · Data: 29/04/2025
+Resultado: Decisão: deferimento
+Temas: Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER)
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1008636-72.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:Bruno Rodrigues Fernandes e outros REPRESENTANTES POLO PASSIVO: SELMA REGINA FERREIRA DE ALMEIDA - RO9685,
+
+ANDRE LUIS DE SA CARLOS PORTELA - PE29068 e ANTONIO SYLVIO NOVAES DOURADO JUNIOR - PE29343
+
+DECISÃO
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de Bruno Rodrigues Fernandes, Dorvalino Scapin, Sebastiana dos Reis, José Roberto Mota Gomes e Manasa Madeireira Nacional S/A, com pedido de condenação por dano ambiental e indenização por danos materiais e morais coletivos, em decorrência de desmatamento ilegal de 526 hectares, ocorrido no município de Lábrea/AM, sem autorização do órgão ambiental competente, conforme apontado por dados do Projeto Amazônia Protege/PRODES/2017.
+
+Em sede de contestação, Bruno Rodrigues Fernandes e Sebastiana dos Reis alegaram ilegitimidade passiva, sob o argumento de que as áreas sob sua responsabilidade foram alienadas em julho de 2018, antes da data da imagem de satélite que detectou o desmatamento (outubro de 2018), além de não terem sido autuados pelo IBAMA. Requereram a improcedência da ação, vedação da inversão do ônus da prova e produção de prova oral por carta precatória.
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+Já a empresa Manasa Madeireira Nacional S/A apresentou duas manifestações, alegando encerramento de suas atividades na Amazônia há mais de 20 anos, ausência de qualquer relação de causalidade com o desmatamento, e imprestabilidade do Cadastro Ambiental Rural (CAR) como base probatória. Arguiu ainda a incompetência da Justiça Federal, ilegitimidade do MPF e do IBAMA, e defendeu a exclusão do polo passivo da demanda. Apresentou farta fundamentação legal e doutrinária, além de jurisprudência sobre responsabilidade ambiental e a natureza jurídica do CAR. A empresa também sustentou que o dano teria sido causado por ocupantes de assentamento do INCRA, e pediu a produção de prova pericial.
+
+Em seguida, em réplica, o MPF rechaça todas as preliminares, afirmando que a análise das condições da ação deve seguir a teoria da asserção, sendo a legitimidade aferida conforme os elementos da inicial, reforçando que o CAR gera vínculo jurídico de responsabilidade e que sua utilização pelos próprios réus os vincula à área desmatada. Defende, ainda, a possibilidade de cumulação dos pedidos de reparação in natura e indenização, e pleiteia a inversão do ônus da prova, com base no princípio do In Dubio Pro Natura, nos arts. 6º, VIII do CDC e 21 da Lei nº 7.347/85.
+
+Conforme entendimento do Supremo Tribunal Federal, "a simples circunstância de se tratar de ação civil pública proposta pelo Ministério Público Federal é suficiente para fixar a competência da Justiça Federal" (STF: ARE nº 859 .405 AgR Relator Ministro Teori Zavascki DJe de 10.08.2016). Ademais, a orientação do Superior Tribunal de Justiça é no sentido de que, "por se tratar de órgão da União, o ajuizamento da ação pelo Ministério Público Federal é suficiente para determinar a competência da Justiça Federal (art. 109, I, da Constituição), o que não afasta a necessidade de verificação, pelo juiz, da legitimidade ad causam" (REsp nº 1.060.759 Relator Ministro Herman Benjamin DJe de 31 .08.2009).
+
+E ao analisar a problemática relacionada à legitimidade de atuação do IBAMA, o STJ consignou que, em se tratando de proteção ambiental, inexiste competência exclusiva de um ente da federação para promover medidas de salvaguarda, impondo-se um amplo aparato de fiscalização, independentemente do local onde a ameaça ou o dano estejam ocorrendo, do que decorre que a atividade fiscalizatória de condutas nocivas ao meio ambiente confere ao IBAMA interesse jurídico suficiente para exercer seu poder-dever de polícia administrativa (AREsp n . 1.423.613/RJ, relator Ministro Francisco Falcão, Segunda Turma, julgado em 12/9/2023, DJe de 15/9/2023).
+
+No caso, ainda, é importante destacar a iniciativa do MPF, do IBAMA e do ICMBio ao instituir o "Projeto Amazônia Protege", porque reflete a preocupação quanto à necessidade de adoção de medidas que visem a preservar esse bioma que vem sendo alvo de constantes degradações, sendo medida inarredável se pretendemos um futuro sadio para a humanidade (TRF-1 - (AG): 10245314120184010000, Relator.: DESEMBARGADOR FEDERAL NEWTON RAMOS, Data de Julgamento: 10/06/2024, DÉCIMA-PRIMEIRA TURMA, Data de Publicação: PJe 10/06/2024 PAG PJe 10/06/2024).
+
+Quanto às preliminares de ilegitimidade passiva levantadas pelos réus, trata-se de questão que se confunde com o mérito da presente ação, especialmente quando a sua indicação no polo ativo da ação se deu em decorrência de registro no CAR. Nesse sentido:
+
+(...) Identificada área desmatada ilegalmente em imóveis de titularidade
+
+supostamente dos réus mediante imagens de satélite por tecnologia geoespacial geradas pelo projeto PRODES e dados públicos do Cadastro Ambiental Rural (CAR), cadastro em que os proprietários ou possuidores rurais são obrigados a comprovar sua titularidade sobre o imóvel rural, verifica-se como suficiente para demonstrar, como início de prova, a autoria da responsabilidade civil ambiental. 4. Como a responsabilidade civil pelos danos ambientais é objetiva e adere à propriedade, como obrigação propter rem (Súmula nº 623 do STJ), identificados os proprietários ou possuidores do imóvel desmatado ilegalmente, conclui-se haver o nexo de causalidade e os requisitos mínimos para uma possível responsabilização pelos danos ambientais. Precedentes: AC 1000599-09 .2019.4.01.4100, Desembargadora Federal Ana Carolina Roman, TRF1 12ª Turma, PJe 19/12/2023 e AC 1002861-18 .2017.4.01.3900, Sexta Turma, Desembargador Federal Jamil Rosa de Jesus Oliveira, PJe 08/03/2023 PAG . 5. Segundo o entendimento do STJ (Súmula nº 618), é possível a inversão probatória a fim de que devem os supostos autores do dano possam afastar a responsabilidade ambiental a eles imputada. 6. Remessa necessária provida e apelação do Ministério Público Federal conhecida e provida para anular a sentença e determinar o retorno dos autos à origem para seu regular processamento, com o curso da instrução (TRF-1 - APELAÇÃO CIVEL: 10002456020184013601, Relator.:
+
+DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL
+
+KAUFMANN, Data de Julgamento: 30/04/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 30/04/2024 PAG PJe 30/04/2024 PAG).
+
+Sobre a necessidade de produção pericial, destaco que a utilização de imagens de satélite e os documentos produzidos pelo IBAMA e pelo Ministério Público Federal são provas suficientes para demonstrar o desmatamento da área. O TRF da 1ª Região, inclusive, em diversas decisões, tem reafirmado que, em áreas de difícil acesso, a utilização de tecnologias como imagens de satélite é adequada e suficiente para comprovar a ocorrência de danos ambientais, dispensando a necessidade de perícia judicial complementar. Não é necessária a realização de um procedimento administrativo prévio ou uma perícia judicial, uma vez que as provas já constantes dos autos são suficientes para demonstrar a materialidade do dano.
+
+Quanto ao pedido de produção de prova testemunhal, considerando contrato de compra e venda registrado em cartório de id. 421315399, defiro o pleito de produção de prova oral formulado por ambos os réus. E não há necessidade de expedição de carta precatória para realização do ato, pois a audiência não se resumirá ao formato presencial. Ressalto, ainda, a possibilidade de tomada de depoimento pessoal da parte ré ser decidida pelo juiz na própria audiência, de ofício, pois a parte contrária não pleiteou tal meio de prova.
+
+Friso, também, que a juntada de novos documentos independe de prévia e abstrata autorização do juízo, porquanto a matéria se sujeita à disciplina legal do art. 435 do CPC (sendo lícito às partes, em qualquer tempo, juntar aos autos documentos novos, quando destinados a fazer prova de fatos ocorridos depois dos articulados ou para contrapô-los aos que foram produzidos nos autos). Conforme o parágrafo único do art. 435, admite-se também a juntada posterior de documentos formados após a fase postulatória, bem como dos que se tornaram conhecidos, acessíveis ou disponíveis após aquela fase, cabendo à parte que os produzir comprovar o motivo que a impediu de juntá-los anteriormente e incumbindo ao juiz, em qualquer caso, avaliar a conduta da parte de acordo com o artigo 5°. Logo, havendo a necessidade de juntada de novos documentos, não há qualquer empecilho à parte que o faça, cabendo apenas ao magistrado analisar as razões que a impediram de juntá-los anteriormente, em atenção à boa-
+
+fé, estatuída no art. 5º do CPC. Desse modo, fica deferida a eventual e futura juntada de documentos novos, atendidos os requisitos legais.
+
+Por todo exposto, DEFIRO apenas os pedidos para produção de prova testemunhal, bem como eventual juntada de novos documentos, nos termos do art. 435 do CPC.
+
+INTIMEM-SE os requeridos do limite de três testemunhas por fato/ponto controvertido, de forma a que planeje as oitivas de forma a observar as limitações legais, quando da apresentação/ratificação de seu rol.
+
+A apresentação do rol e informações das testemunhas deverá se dar no prazo legal, sob pena de preclusão, ficando a ré advertida de que, nos termos do art. 455 do CPC, cabe ao advogado da parte informar ou intimar a testemunha por ele arrolada do dia, da hora e do local da audiência designada, dispensando-se a intimação do juízo. Inobservância destas regras, seguida de inércia da parte a quem aproveita o ato, acarretará preclusão.
+
+À SECVA para selecionar data e hora para a realização de audiência de instrução, INTIMANDO-SE as partes e instruindo sobre a forma de acesso ao meio virtual.
+
+Publique-se. Intimem-se.
+
+Brasília, data e hora registradas no sistema.
+
+Laís Durval Leite
+
+Juíza Federal em Auxílio
+
+[assinado eletronicamente]
+
+Assinado eletronicamente por: LAIS DURVAL LEITE - 29/04/2025

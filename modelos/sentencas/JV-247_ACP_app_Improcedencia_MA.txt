@@ -1,0 +1,132 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-247
+Ação civil pública · APP e reserva legal · Improcedência
+Processo: 1002850-93.2020.4.01.3702
+Juízo: Vara Federal Cível e Criminal da SSJ de Caxias-MA (Caxias/MA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Improcedência
+Temas: APP e reserva legal; Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite
+Pontos enfrentados: Ilegitimidade passiva; Terra pública e Terra Legal; Nexo causal
+Municípios citados: Governador Eugênio Barros
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1002850-93.2020.4.01.3702
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:JOAO BATISTA MONTEIRO DE SOUSA e outros REPRESENTANTES POLO PASSIVO: ANTONIO RAFAEL LIMA TORRES - PI16644
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação civil pública proposta pelo Ministério Público Federal, com a adesão do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de João Batista Monteiro de Sousa e Valdemar Nonato de Sousa. A demanda tem por objeto a responsabilização civil por danos ambientais decorrentes do desmatamento não autorizado de 105,43 hectares de vegetação nativa, situada no município de Governador Eugênio Barros, estado do Maranhão, área inserida na Amazônia Legal e que abriga espécies ameaçadas de extinção, além de estar vinculada a mosaico de unidades de conservação federais e terras indígenas.
+
+Segundo narrado na petição inicial, o desmatamento foi promovido sem a devida autorização do órgão ambiental competente e à margem de qualquer procedimento de licenciamento, o que configura afronta ao art. 26 da Lei n.º 12.651/2012 (Código Florestal), com impactos relevantes sobre a biodiversidade local, o equilíbrio climático, e possíveis vínculos com extração ilegal de madeira, grilagem de terras públicas, evasão tributária e risco de trabalho escravo. A conduta imputada aos réus foi delimitada pelo MPF com base na interseção entre os polígonos de desmatamento identificados por sensoriamento remoto e os registros fundiários associados às áreas ocupadas por cada um deles, limitando-se a 1 hectare para cada demandado.
+
+Com fundamento na responsabilidade civil objetiva e solidária, os autores requereram a PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Caxias-MA
+
+Vara Federal Cível e Criminal da SSJ de Caxias-MA Justiça Verde - Projeto de Priorização da Jurisdição Ambiental
+
+condenação dos réus à reparação in natura da área degradada, mediante apresentação e execução de Projeto de Recuperação de Área Degradada – PRAD, abrangendo 1 hectare por réu, além do pagamento de indenização por danos materiais no valor de R$ 10.742,00 cada, e por danos morais coletivos no valor de R$ 5.371,00 cada. Requereu-se ainda a inversão do ônus da prova, com fundamento no art. 373, §1º do CPC, e a dispensa de custas processuais nos termos do art. 18 da Lei 7.347/85. O MPF pleiteou, também, a reversão dos valores apurados em favor do IBAMA e do ICMBio, a apreensão e destruição de bens que impeçam a regeneração da área degradada, a possibilidade de inclusão posterior de novos responsáveis, conforme o regime da obrigação propter rem, e a declaração da área degradada como patrimônio público.
+
+Em despacho datado de 28 de maio de 2020 (ID Num. 240952898), o Juízo determinou a intimação dos autores para que emendassem a petição inicial no prazo de 30 dias, a fim de suprir a ausência de endereço completo dos réus, sob pena de indeferimento da inicial, nos termos do art. 321, parágrafo único, do Código de Processo Civil. Após o cumprimento da diligência, determinou-se a citação dos réus para apresentação de contestação no prazo legal de quinze dias, sob pena de revelia.
+
+O réu Valdemar Nonato de Sousa apresentou contestação em 3 de fevereiro de 2021 (ID Num. 434361931), arguindo, preliminarmente, a inépcia da petição inicial, sob o argumento de que esta não descreve de forma concreta e individualizada a sua conduta, nem estabelece o nexo causal entre seus atos e os danos ambientais apontados, o que violaria o art. 319 do CPC. Alegou, ainda, ilegitimidade passiva, por não ter contribuído para o desmatamento em larga escala (105,43 ha), afirmando que apenas desmatou 1 hectare de sua posse de 50 hectares, localizada no Povoado Ouro, para cultivo de subsistência, sem qualquer proveito econômico. Atribuiu os danos mais amplos a grandes produtores rurais da região e declarou nunca ter sido autuado por infração ambiental. No mérito, sustentou a regularidade de sua situação fundiária e a manutenção dos percentuais mínimos de Reserva Legal, com base no art. 12, I, b da Lei 12.651/2012. Requereu o reconhecimento da gratuidade da justiça, com fundamento no art. 98 do CPC, e a improcedência total da ação.
+
+Posteriormente, o Juízo verificou que um dos réus, embora devidamente citado, deixou de apresentar contestação, conforme registrado no despacho de 26 de novembro de 2021 (ID Num. 825356054), razão pela qual determinou a intimação do Ministério Público Federal para, no prazo de dez dias, especificar as provas que pretendia produzir, justificando sua pertinência.
+
+Em atenção ao referido despacho, o MPF apresentou réplica (ID Num. 867442547), na qual respondeu às preliminares suscitadas na contestação de Valdemar Nonato de Sousa. Rejeitou a alegação de inépcia da petição inicial, sustentando que esta observa os requisitos legais previstos no art. 330, §1º do CPC e que descreve de forma adequada os fatos e fundamentos jurídicos. Afirmou que a preliminar de ilegitimidade passiva se confunde com o mérito, devendo ser rejeitada à luz da teoria da asserção. Em relação à instrução probatória, o MPF declarou que não pretendia produzir novas provas, considerando suficientes os elementos técnicos e documentais já constantes dos autos para a formação do convencimento judicial. Na mesma manifestação, solicitou diligência para confirmação do cumprimento da carta precatória expedida ao juízo de São Domingos do Maranhão/MA, quanto ao réu João Batista Monteiro de Sousa.
+
+Em 6 de novembro de 2024, o Juiz Federal Luiz Régis Bomfim Filho proferiu decisão interlocutória (ID Num. 2126452134), na qual constatou, a partir de consulta ao sistema do Tribunal de Justiça do Maranhão, que a carta precatória foi devidamente cumprida em 23 de junho de 2023, tendo o prazo legal para apresentação de contestação decorrido em 1º de julho de 2023, sem qualquer manifestação do réu João Batista Monteiro de Sousa. Diante disso, foi declarada a revelia do referido réu, com aplicação do art. 346 do CPC, ressaltando-se, porém, que a presunção de veracidade dos fatos alegados pelo autor foi afastada, em razão da indisponibilidade do direito discutido, nos termos do art. 345, II do CPC.
+
+Intimadas as partes para manifestação complementar sobre a necessidade de produção de outras provas, o Ministério Público Federal reiterou, por petição protocolada em 19 de dezembro de 2024 (ID Num. 2164787806), que não há interesse na produção de novas provas, por reputar suficientemente instruída a causa com os documentos constantes dos autos. Reforçou o pedido de procedência integral da ação, com base no conjunto probatório já apresentado.
+
+Após o encerramento da fase de especificação de provas, os autos vieram conclusos para sentença.
+
+É o relatório.
+
+II.1 – Preliminares suscitadas na contestação
+
+II.1.1 – Inépcia da petição inicial
+
+A preliminar de inépcia da petição inicial deve ser rejeitada.
+
+A petição inicial preenche todos os requisitos previstos no art. 319 do Código de Processo Civil, descrevendo com clareza os fatos, os fundamentos jurídicos do pedido e a relação entre os réus e os danos ambientais apontados, ainda que a imputação da responsabilidade tenha sido delimitada em apenas 1 hectare por réu, conforme expressamente consignado pelo autor na narrativa introdutória: “o desmatamento total é diferente do desmatamento imputado ao réu em virtude de o MPF, com base no princípio da boa-fé, delimitar o pedido para cada réu dentro do espaço de interseção entre a propriedade privada de cada demandado e o desmatamento total”.
+
+É consabido que não se exige, para o ajuizamento da ação, prova acabada da responsabilidade civil do demandado, bastando a exposição circunstanciada dos fatos e a indicação do nexo entre a conduta atribuída e o dano ambiental. Na hipótese dos autos, foram juntados documentos técnicos — como laudo fundado em dados do sistema PRODES/INPE e Nota Técnica do IBAMA — que apontam desmatamento sem autorização ambiental em área sobre a qual recai posse do demandado, conforme cruzamento com bases fundiárias oficiais (SIGEF, SNCI, Terra Legal).
+
+Ademais, conforme reiteradamente decidido pelos tribunais superiores, as ações civis públicas ambientais não exigem individualização probatória exauriente na fase inicial, sobretudo quando amparadas em elementos técnicos consistentes e em metodologia reconhecida institucionalmente, como o Projeto Amazônia Protege.
+
+Assim, a petição inicial permite o exercício do contraditório e da ampla defesa, estando suficientemente instruída e articulada para o regular desenvolvimento do processo. Inexistindo qualquer dos vícios do art. 330, §1º, do CPC, afasto a alegação de inépcia.
+
+II.1.2 – Ilegitimidade passiva ad causam
+
+Também não prospera a preliminar de ilegitimidade passiva ad causam.
+
+Nos termos da teoria da asserção, a legitimidade das partes deve ser aferida com base nas afirmações constantes da petição inicial. Conforme exposto pelo Ministério Público Federal, os réus foram incluídos na lide por ocuparem e utilizarem áreas inseridas no perímetro desmatado, com base em sobreposição entre os polígonos de supressão vegetal (identificados por sensoriamento remoto) e os registros fundiários públicos.
+
+As alegações defensivas que buscam descaracterizar a autoria da infração — tais como a destinação à subsistência, a pequena extensão do desmatamento, ou a ausência de dolo — dizem respeito ao mérito da controvérsia e não têm o condão de afastar, desde logo, a legitimidade passiva do réu, ainda mais considerando a natureza objetiva da responsabilidade ambiental.
+
+Ressalte-se, ainda, que o art. 14, §1º, da Lei 6.938/81 prevê a responsabilidade objetiva do poluidor pelos danos causados ao meio ambiente, prescindindo de demonstração de culpa. A existência de posse ou domínio sobre a área impactada e a ausência de licenciamento são suficientes, em juízo de admissibilidade, para justificar a presença do requerido no polo passivo da demanda.
+
+Dessa forma, afasto a preliminar de ilegitimidade passiva suscitada pela defesa.
+
+II.2 – Do mérito
+
+Inobstante a argumentação tecida à inicial, nota-se que a extensão total do dano apontado pelos autores é de 105,43 hectares, dos quais apenas 1 ha foi desmatado – em tese – por cada um dos réus, retratando área relativamente inexpressiva.
+
+Por outro lado, pende significativa dúvida acerca da autoria, enquanto é sabido que o desmatamento menor em terras de terceiros é com frequência resultado da degradação nos imóveis vizinhos.
+
+A prova da inicial é exclusivamente baseada em bancos de dados públicos e imagens de satélite. Tais meios probatórios são idôneos e admissíveis para a comprovação de delitos ambientais, mas apresentam limitações em casos como o presente.
+
+Anote-se ainda que, no caso do requerido Valdemar Nonato de Souza, trata-se de pessoa humilde, analfabeta e que alega ter uma roça na localidade, o que é condizente com a porção de 1 ha, mas ainda assim não é possível afirmar que esteja dentro do polígono destacado na inicial como objeto de dano ambiental recente. Afinal, alega o réu estar na região há mais de 30 (trinta) anos, o que é compatível com sua idade.
+
+Confira-se no tema a jurisprudência do Egrégio TRF1:
+
+CONSTITUCIONAL E PROCESSUAL CIVIL. MEIO AMBIENTE. AÇÃO CIVIL PÚBLICA.
+
+MINISTÉRIO PÚBLICO FEDERAL - MPF. INSTITUTO BRASILEIRO DO MEIO AMBIENTE
+
+E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA. DEGRADAÇÃO AMBIENTAL.
+
+AMAZÔNIA PROTEGE. DANO AMBIENTAL. REPARAÇÃO DE ÁREAS DESMATADAS.
+
+IMPROCEDÊNCIA DO PEDIDO. MANUTENÇÃO DA SENTENÇA. REMESSA OFICIAL
+
+DESPROVIDA. 1. Remessa oficial em face de sentença que julgou improcedentes os pedidos dos autores de ação civil pública, Ministério Público Federal e IBAMA, para condenação em recuperação ambiental e pagamento de indenização por danos materiais e dano moral difuso, sob a alegação de que a área degradada é inferior a 60 hectares. 2. A fundamentação contida na r. sentença a quo não se sustenta, pois, em verdade, não há óbice legal ao ajuizamento de ação civil pública visando à responsabilização civil e à recuperação ambiental de área inferior a 60 hectares. 3. De qualquer sorte, as peculiaridades do presente caso não recomendam a continuidade da ação civil pública, pois a inicial foi proposta em face de dois réus, sendo que, contra o primeiro, a quem foi atribuída responsabilidade pelo dano em quase totalidade da área degradada (150,61 ha), foi extinta a ação em razão de óbito anterior à propositura ação, e, em relação ao segundo réu, a suposta responsabilidade pelo dano ambiental restringe-se à área de apenas 1,34
+
+hectares. 4. Desse contexto fático extrai-se relevante incerteza quanto à autoria do dano ambiental e ao nexo de causalidade, sendo inviável até mesmo a condenação com fundamento na responsabilidade propter rem. 5. Assim, em sede de remessa necessária, a sentença deve ser confirmada, pois insuficientes os elementos de prova quanto à autoria e ao nexo de causalidade, o que se reforça pela ausência de interposição de recurso e até mesmo pelo parecer do Ministério Público Federal, titular da ação civil pública, que, em parecer de segunda instância, manifestou-se pelo não provimento da remessa necessária. 6. Remessa oficial desprovida.
+
+(REO 1002428-70.2019.4.01.3600, DESEMBARGADORA FEDERAL ANA CAROLINA
+
+ALVES ARAUJO ROMAN, TRF1 - DÉCIMA-SEGUNDA TURMA, PJe 22/01/2024)
+
+Tudo isso considerado, tem-se o caso de improcedência total à demanda apresentada, em vista da incerteza da autoria do dano.
+
+III – Dispositivo
+
+Ante o exposto, com fundamento no art. 487, I, do Código de Processo Civil, JULGO IMPROCEDENTE a demanda apresentada em face de Valdemar Nonato de Souza e João Batista Monteiro de Sousa.
+
+Defiro o pedido de gratuidade de justiça formulado por Valdemar Nonato de Sousa (art. 98 do CPC), diante das alegações constantes na contestação e ausência de impugnação específica.
+
+Sem condenação em custas e honorários.
+
+Publique-se. Registre-se. Intimem-se.
+
+Caxias-MA, 1º de abril de 2025
+
+(Assinatura eletrônica)
+
+Hiram Armênio Xavier Pereira
+
+Juiz Federal
+
+Assinado eletronicamente por: HIRAM ARMENIO XAVIER PEREIRA - 03/04/2025

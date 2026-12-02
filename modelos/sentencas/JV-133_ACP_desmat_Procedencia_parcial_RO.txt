@@ -1,0 +1,166 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-133
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000590-47.2019.4.01.4100
+Juízo: 5ª Vara Federal Ambiental e Agrária da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 13/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Nexo causal; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Responsabilidade objetiva e risco integral; Recuperação da área e PRAD
+Municípios citados: Alto Paraíso, Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+5ª Vara Federal Ambiental e Agrária da SJRO
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000590-47.2019.4.01.4100
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:MARIA DA LUZ DA CRUZ e outros
+
+REPRESENTANTES POLO PASSIVO: VANESSA DOS SANTOS LIMA - RO5329
+
+SENTENÇA
+
+I - Relatório
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal e, inicialmente, também pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, em face de Maria da Luz da Cruz e Zildo Angelo Mazzorana, com pedido de condenação por danos ambientais decorrentes de desmatamento ilegal de floresta primária amazônica no município de Alto Paraíso/RO, conforme identificado pelo Projeto PRODES/INPE no período de agosto de 2016 a julho de 2017. A petição inicial foi protocolada em 11/02/2019, e o processo foi distribuído à 5ª Vara Federal Ambiental e Agrária da SJRO.
+
+A parte autora alegou que o desmatamento totalizou 69,15 hectares, sendo atribuídos 14,88 hectares a Maria da Luz da Cruz e 0,6 hectare a Zildo Angelo Mazzorana, com base em sobreposição da área degradada com os registros do Cadastro Ambiental Rural – CAR. A supressão da vegetação teria ocorrido sem a devida autorização do órgão ambiental competente. Com base nos princípios da responsabilidade objetiva e na natureza propter rem da obrigação ambiental, requereu a condenação dos réus ao pagamento de indenização por danos materiais e morais difusos, bem como à obrigação de fazer consistente na recuperação da área degradada.
+
+A petição inicial foi acompanhada de diversos documentos, incluindo relatório técnico do IBAMA (relatório Amazônia Protege/PRODES – Polígono 694148), nota técnica de cálculo de danos, imagens de satélite e dados públicos extraídos do CAR, SIGEF, SNCI e TERRA LEGAL. Foi fixado o valor da causa em R$ 249.429,00.
+
+Por despacho de ID 57653138, o Juízo determinou a exclusão do IBAMA do polo ativo e intimou o MPF para apresentar endereços atualizados dos réus. As tentativas de citação dos réus por carta precatória restaram infrutíferas, conforme certificado nos autos (ID 250925386), razão pela qual foi deferida a citação por
+
+edital de Zildo Angelo Mazzorana, sendo nomeada a Defensoria Pública da União como curadora especial, que apresentou contestação por negativa geral (ID 1860904663).
+
+Quanto a Maria da Luz da Cruz, foi constatado seu falecimento em 23/04/2019, tendo o MPF requerido a habilitação de seus herdeiros, o que foi deferido. Os herdeiros apresentaram contestação conjunta (ID 981737147), na qual alegaram, em preliminar, a ilegitimidade passiva, sustentando que, antes do falecimento, Maria da Luz da Cruz teria vendido o imóvel a Alcides José Alves Soares Júnior, o que, segundo os réus, extinguiria a responsabilidade de seus sucessores. Também arguiram a inépcia da inicial e requereram a denunciação da lide ao alegado comprador do imóvel. No mérito, alegaram ausência de responsabilidade, de posse, de nexo causal e de possibilidade de cumprimento da obrigação.
+
+O Ministério Público Federal apresentou impugnação às preliminares (ID 1243356260) e posteriormente requereu a inversão do ônus da prova. Por decisão de ID 1890444169, o juízo rejeitou as preliminares, indeferiu a denunciação da lide, deferiu a gratuidade da justiça e determinou a inversão do ônus da prova, além de intimar as partes para especificação de provas.
+
+Os herdeiros requereram a produção de prova testemunhal e pericial (ID 1939365687), ao passo que o MPF concordou apenas com a prova testemunhal, manifestando-se pela desnecessidade da perícia (ID 2020338687). Por decisão ID 2027818192, o juízo indeferiu a produção da prova testemunhal naquele momento e concedeu prazo para apresentação de documentos.
+
+Na sequência, foram apresentadas alegações finais pelo MPF (ID 2032035650) e pelos réus (ID 2060194165), sendo reiterada a tese de venda anterior do imóvel, ausência de desmatamento até 2014 e óbito anterior ao ajuizamento da ação, com pedido de extinção do feito.
+
+Em nova decisão (ID 2135810861), o juízo reconsiderou o indeferimento da prova testemunhal e determinou a realização de audiência de instrução, que foi realizada com a oitiva de uma testemunha (ID 2156083913). Os réus apresentaram alegações finais complementares (ID 2156652541).
+
+Os autos foram então conclusos para julgamento.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+As preliminares já foram analisadas na decisão de id 1890444169.
+
+A demanda em exame versa sobre a ocorrência de desmatamento não autorizado na região da Amazônia Legal, mais precisamente no município de Lábrea/AM. De acordo com os dados técnicos constantes nos autos, extraídos do Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite (PRODES/INPE), foi detectada a supressão de vegetação nativa em área correspondente a 69,15 hectares, no período compreendido entre agosto de 2016 e julho de 2017.
+
+O levantamento cartográfico e geoespacial apresentado pelo autor baseou-se na sobreposição dos polígonos de desmatamento detectados com os registros do Cadastro Ambiental Rural (CAR). Por meio dessa metodologia, foi possível estabelecer a correspondência entre os registros do CAR e os responsáveis vinculados à área objeto de degradação.
+
+No tocante ao réu Zildo Angelo Mazzorana, os dados indicam que este figura como responsável por parcela da área desmatada, equivalente a 0,6 hectares, conforme delimitação técnica juntada aos autos. A
+
+ligação entre a área desmatada e o imóvel rural vinculado ao réu encontra respaldo documental e técnico que não foi eficazmente elidido em sede de defesa.
+
+Importa destacar que não há registro de autorização expedida por órgão ambiental competente para a supressão da vegetação. A ausência de licença ou autorização para o desmate configura violação direta às normas do Código Florestal (Lei nº 12.651/12), sendo o bioma amazônico protegido por regras específicas que exigem rigoroso controle sobre a intervenção em áreas de floresta.
+
+A atividade de desmatamento, em qualquer extensão, impõe degradação direta ao meio ambiente, com impacto significativo na biodiversidade, na estabilidade climática e no equilíbrio ecológico, valores tutelados constitucionalmente (art. 225, CF/88). Ainda que a área identificada em nome de Zildo Angelo Mazzorana seja relativamente restrita, o dano configura afronta à ordem jurídica ambiental e ao regime de proteção das florestas públicas e privadas na Amazônia Legal.
+
+Conforme amplamente consolidado no Direito Ambiental brasileiro, a responsabilidade por dano ambiental é objetiva, nos termos do art. 14, §1º, da Lei nº 6.938/81, aplicando-se a teoria do risco integral. Assim, bastam a comprovação do dano e o nexo de causalidade entre a conduta e o resultado danoso, sendo irrelevante a demonstração de dolo ou culpa do agente.
+
+Dessa forma, restaram preenchidos os requisitos da responsabilidade civil ambiental objetiva:
+
+Conduta: desmatamento não autorizado em imóvel vinculado ao réu.
+
+Dano: supressão de vegetação nativa na floresta amazônica, com degradação de 0,6 hectares.
+
+Nexo de causalidade: vínculo entre a conduta e o dano, confirmado por dados técnicos oficiais (PRODES e CAR).
+
+Ademais, nos termos do art. 225 da Constituição Federal e dos princípios do Direito Ambiental, em especial os princípios da prevenção, da precaução e do poluidor-pagador, impõe-se a responsabilização do agente como forma de recomposição e de desestímulo à perpetuação de práticas lesivas ao meio ambiente.
+
+Assim, restou caracterizada a ocorrência do dano ambiental decorrente de supressão de vegetação nativa sem autorização, com delimitação precisa da área afetada e o réu Zildo Angelo Mazzorana, portanto, é civilmente responsável pelos danos causados, devendo responder por obrigação de fazer e indenizar os danos materiais e morais difusos decorrentes da degradação ambiental, conforme os pedidos formulados pelo Ministério Público Federal.
+
+Em relação aos sucessores de Maria da Luz, a sentença proferida na Ação Civil Pública n. 1000583-55.2019.4.01.4100, referente ao mesmo imóvel objeto destes autos (identificação do imóvel 15800240), reconheceu a ilegitimidade passiva dos sucessores de Maria da Luz da Cruz em relação ao desmatamento objeto daqueles autos, em razão da venda do imóvel ao Sr. Alcides José Alves Soares Júnior, conforme contrato de compra e venda juntado nestes autos (id 981792688), datado de 2014 e confirmado por prova testemunhal (id 2156152049), além de admitida a propriedade naqueles autos pelo próprio Alcides. Confira-se o seguinte excerto da sentença (id 2056030146):
+
+(...) Após detida análise das provas produzidas, não há dúvida do rompimento do nexo causal
+
+entre o dano ambiental e a conduta imputada a Maria da Luz da Cruz, sucedida por seu espólio, o qual sustentou a venda da área no ano de 2014, anteriormente ao dano causado.
+
+Como prova juntou o contrato de compra venda de terreno rural (id 985686648), datado de 28/04/2014, e firmado entre Maria da Luz da Cruz e outros, como vendedores, e Alcides José Alves Soares Júnior, como comprador.
+
+Feita a denunciação da lide, pelo espólio, a Alcides José Alves Soares Júnior, este apresentou resposta na qual confirma ser o proprietário do imóvel, conforme excertos da contestação (id 1759507484):
+
+Repisa-se que, o MPF identificou como infrator, a Requerida Maria da Luz da Cruz e o atual proprietário da área Sr. Alcides José Alves Soares Júnior por “suposto desmatamento ilegal de área de 7,93 hectares”, contudo DEIXOU de identificar o infrator/poluidor pelo desmatamento ilegal da área de 64,33 hectares!
+
+...
+
+A partir dos seguintes trechos da exordial é possível verificar que o objetivo do Órgão Ministerial é, ao fim e ao cabo, mover a ação e todo aparato judicial em desfavor da Ré Sra. Maria da Luz da Cruz ou o atual proprietário da área o Réu Alcides José Alves Soares Júnior ao qual alegam haver efetuado desmatamento ilegal de área de7,93 hectares, ao passo em que deveriam agir em desfavor dos responsáveis por polígonos iguais ou superiores a 60 (sessenta) hectares (grifei)
+
+Pois bem, anoto que a questão não se prende a formalidades, mas à efetiva autoria dos danos, considerados os requisitos para a responsabilidade objetiva: conduta, danos e nexo de causalidade. No caso, à luz do acervo probatório, restou provado que Maria da Luz da Cruz já havia saído da área anteriormente ao período de ocorrência dos danos.
+
+Afastado o nexo de causalidade entre a conduta e o dano, cuja autoria se atribuiu a Maria da Luz da Cruz, sucedida por seu espólio, não subsiste a imputação de responsabilidade civil ambiental ao espólio demandado pelos fatos narrados na inicial. (...)
+
+Como se verifica, não há motivos para se adotar posição divergente para situações idênticas. Ademais, não há como responsabilizar o anterior possuidor/proprietário, quando o dano se deu posteriormente à transferência do imóvel, e este não concorrer de forma direta ou indireta para sua ocorrência. Nesse sentido, o STJ fixou tese no Tema 1204: "as obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente".
+
+Diante da prova documental, testemunhal e da existência de decisão judicial nesse sentido, não subsiste fundamento jurídico para atribuir responsabilidade civil ambiental aos sucessores da Sra. Maria da Luz da Cruz, uma vez que demonstrada a ruptura do nexo causal, elemento essencial à configuração da responsabilidade objetiva ambiental.
+
+Assim, impõe-se a exclusão da responsabilidade dos sucessores, afastando-se o pedido de condenação quanto a essa parte do polo passivo.
+
+Análise dos danos ambientais: material e moral
+
+Conforme apurado nos autos, o demandado Zildo Angelo Mazzorana foi responsável por desmatamento ilegal correspondente à área de 0,6 hectares, sem a devida autorização do órgão ambiental competente. A supressão de vegetação nativa na Amazônia configura dano ambiental inequívoco, independentemente da extensão da área, por comprometer atributos ecológicos essenciais, tais como biodiversidade, regulação hídrica e estabilidade do clima regional e global.
+
+Para fins de quantificação do dano material ambiental, o Ministério Público Federal apresentou estudo técnico que fixa o valor indenizável do hectare de floresta amazônica degradada em R$ 10.742,00 (dez mil setecentos e quarenta e dois reais). Tal critério encontra respaldo na jurisprudência consolidada dos tribunais federais, que admitem a adoção de parâmetros técnicos objetivos quando ausente avaliação pericial judicial direta, desde que idôneos e compatíveis com a extensão do dano.
+
+Aplicando-se o referido valor à fração de 0,6 hectares atribuída ao réu, chega-se ao montante de R$ 6.445,20 (seis mil quatrocentos e quarenta e cinco reais e vinte centavos), quantia devida a título de indenização por dano material ambiental.
+
+No que se refere ao dano moral ambiental difuso, este é igualmente cabível, pois o ilícito ambiental não acarreta apenas prejuízo ecológico mensurável, mas também ofensa à esfera extrapatrimonial da coletividade. O dano moral ambiental é caracterizado pela afronta ao direito fundamental ao meio ambiente equilibrado, tutelado pelo art. 225 da Constituição Federal, e prescinde de demonstração de sofrimento concreto ou individualizado.
+
+Quanto à indenização por danos morais coletivos, o montante deve corresponder a 5% do valor do dano material, conforme entendimento jurisprudencial consolidado no âmbito da Justiça Federal da 1ª Região ((TRF-1 - (AC): 10000823720194013604, Relator.: DESEMBARGADOR FEDERAL ALEXANDRE LARANJEIRA, Data de Julgamento: 01/04/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 01/04/2024, PAG PJe 01/04/2024 PAG).
+
+Assim, fixa-se a indenização por dano moral ambiental no valor de R$ 322,26 (trezentos e vinte e dois reais e vinte e seis centavos), correspondente a 5% (cinco por cent0) sobre R$ 6.445,20.
+
+Deixo de acolher o pedido de autorização genérica para apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada, pois não foi demonstrada a presença de bens ou ocupação de qualquer natureza na área objeto da lide. Caso os órgãos de controle e fiscalização ambiental constatem futuramente circunstância diversa, poderão adotar as medidas cabíveis para a proteção do meio ambiente, no uso do seu poder de polícia administrativo – caracterizado pela autoexecutoriedade – ou mesmo acionar o Poder Judiciário, se necessário.
+
+III - DISPOSITIVO
+
+Ante o exposto, RESOLVO O MÉRITO (art. 487, I, do CPC) e JULGO PROCEDENTE EM PARTE os pedidos iniciais para:
+
+a) excluir a responsabilidade dos sucessores de MARIA DA LUZ DA CRUZ;
+
+b) CONDENAR o réu ZILDO ANGELO MAZZORANA:
+
+b.1) a RECUPERAR a área degradada identificada na inicial de 0,6ha, apresentando ao IBAMA, no prazo de 60 (sessenta) dias, Plano de Recuperação Ambiental - PRAD, que, após aprovação pela entidade ambiental, deverá ser implementado pelo requerido no prazo de até 120 (cento e vinte) dias.
+
+Na hipótese de não ser possível a completa recuperação do meio ambiente degradado, com a restituição ao status quo ante, caberá a obtenção da tutela pelo resultado prático equivalente, consistente na implementação de medidas compensatórias adequadas e suficientes, a serem indicadas pela autoridade administrativa competente e submetidas à prévia apreciação deste juízo. Comprovada a impossibilidade da tutela específica ou a obtenção do resultado prático equivalente, a obrigação será convertida em perdas e danos, nos termos dos artigos 499 e 500 do CPC, a serem determinados em liquidação de sentença, para que seja possível obter o valor mais justo, considerando-se os danos e reflexos ambientais oriundos da prática do desmatamento e despesas relativas às providências para a recuperação. Os valores serão destinados na forma do art. 13 da Lei n. 7.347/1985.
+
+b.2) a PAGAR danos materiais no valor de R$ 6.445,20 (seis mil quatrocentos e quarenta e cinco reais e vinte centavos);
+
+b.3) a PAGAR danos morais coletivos no valor de R$ 322,26 (trezentos e vinte e dois reais e vinte e seis centavos).
+
+Os valores serão destinados ao fundo previsto no art. 13 da Lei n. 7.347/1985.
+
+Sem condenação em custas e honorários advocatícios (STJ, Segunda Turma, AgInt no AREsp 873026/SP, DJe de 11/10/2016).
+
+Caso interposto recurso de apelação, oportunize-se o contraditório. Após, remetam-se os autos ao egrégio Tribunal Regional Federal da 1ª Região.
+
+Transitada em julgado, execute-se. Após, arquivem-se os autos com as necessárias anotações.
+
+Publique-se. Registre-se. Intimem-se.
+
+PORTO VELHO, data da assinatura digital.
+
+PRISCILA GOULART GARRASTAZU XAVIER
+
+Juíza Federal
+
+Assinado eletronicamente por: PRISCILA GOULART GARRASTAZU XAVIER - 13/04/2025

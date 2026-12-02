@@ -1,0 +1,99 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-224
+Outros procedimentos de jurisdição voluntária · APP e reserva legal · Extinção sem resolução do mérito
+Processo: 1002113-22.2022.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 24/04/2025
+Resultado: Extinção sem resolução do mérito
+Temas: APP e reserva legal
+Pontos enfrentados: Cadastro Ambiental Rural (CAR)
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "C"
+
+PROCESSO: 1002113-22.2022.4.01.3605
+
+CLASSE: OUTROS PROCEDIMENTOS DE JURISDIÇÃO VOLUNTÁRIA (1294)
+
+POLO ATIVO: MUGUIDJANA AGROPECUARIA LTDA.
+
+REPRESENTANTES POLO ATIVO: JULIANA DO VAL MENDES MARTINS - SP238751 e JORGE IBANEZ DE MENDONCA NETO - SP163506
+
+POLO PASSIVO:UNIAO FEDERAL (FAZENDA NACIONAL)
+
+SENTENÇA
+
+I – RELATÓRIO
+
+Trata-se de ação anulatória de lançamento fiscal ajuizada por MUGUIDJANA AGROPECUÁRIA LTDA. em face da UNIÃO (FAZENDA NACIONAL), com o objetivo de anular os lançamentos suplementares de ITR referentes aos exercícios de 2017 e 2018, formalizados nos PAFs nº 10183.741.545/2021-65 e 10183.741.546/2021-18, os quais, segundo a parte autora, desconsideraram a existência de áreas de reserva legal e de preservação permanente na Fazenda San Fernando (CIB nº 6.843.312-3).
+
+Alega a autora que, embora tenha apresentado CAR, ADA, laudo técnico com ART e documentação comprobatória, a fiscalização lançou o tributo com base em suposta improdutividade da terra, majorando a alíquota para 20%, e desconsiderando áreas protegidas como tributáveis. Sustenta que houve cerceamento de defesa, dado que o Fisco desconsiderou a documentação apresentada e não respondeu ao pedido de prorrogação de prazo. Requereu a anulação dos lançamentos fiscais e, em sede de tutela de urgência, a suspensão da exigibilidade do crédito tributário.
+
+A liminar foi indeferida (ID 1381374785), com fundamento na ausência de elementos suficientes para demonstrar risco de perecimento do direito antes da citação da parte adversa. A autora opôs embargos de declaração (ID 1391066791), alegando
+
+omissão quanto à apreciação dos documentos apresentados, os quais foram rejeitados (ID 1496970939). Na mesma decisão, foi indeferida em definitivo a tutela provisória, reiterando a necessidade de análise aprofundada das provas em cognição exauriente.
+
+Na sequência, a União apresentou contestação (ID 1577806862), sustentando a regularidade dos lançamentos, a ausência de apresentação tempestiva do ADA, CAR e laudos no procedimento administrativo, além da inadequação técnica dos documentos juntados em juízo. Alegou, ainda, a decadência do direito à revisão quanto ao exercício de 2017.
+
+A parte autora apresentou réplica (ID 1762793054), refutando as alegações da ré, sustentando a tempestividade do ajuizamento da ação em relação à data dos lançamentos, e reiterando a suficiência técnica dos documentos apresentados, inclusive o laudo elaborado segundo os critérios da NBR 14.653-3. Requereu produção de prova pericial, alternativamente à expedição de ofício ao SICAR/SEMA/MT.
+
+Posteriormente, a autora comunicou a ocorrência de fato novo relevante (ID 2057075172), noticiando que, por meio dos Despachos Decisórios ITR nº 012/2024 e nº 013/2024, a Receita Federal reconheceu administrativamente a nulidade integral dos lançamentos fiscais impugnados, após revisão técnica que confirmou a existência de APP e reserva legal na propriedade rural. Com isso, requereu o julgamento antecipado do mérito, sustentando a perda de objeto da demanda e reiterando a condenação da ré em honorários advocatícios.
+
+Instada a se manifestar, a União (ID 2133585778) reconheceu a perda superveniente parcial do objeto, afirmando que apenas parte dos lançamentos foi desconstituída administrativamente. No tocante aos ônus de sucumbência, sustentou que a autora deu causa à demanda, por não apresentar documentação adequada no momento oportuno da fase administrativa, e que a revisão ocorreu por iniciativa da Administração. Requereu, com base no art. 85, §10, do CPC, a condenação da autora em honorários, ou, subsidiariamente, a redução pela metade nos termos do art. 90, §4º, do mesmo diploma legal.
+
+É o relatório. Decido.
+
+II – FUNDAMENTAÇÃO
+
+A presente ação anulatória visa à desconstituição de lançamentos suplementares de ITR referentes aos exercícios de 2017 e 2018, sob o argumento de que os autos de infração desconsideraram a existência de áreas de reserva legal e de preservação permanente na Fazenda San Fernando, tributaram indevidamente tais áreas como improdutivas e majoraram a alíquota do imposto de forma excessiva.
+
+No curso do processo, após diversas manifestações técnicas da parte autora — que incluiu documentos como o CAR, ADA, laudos ambientais com ART, mapas e memoriais descritivos —, a Receita Federal do Brasil, por meio da Equipe Nacional Especializada em ITR, procedeu à revisão administrativa dos lançamentos impugnados, culminando na emissão dos Despachos Decisórios ITR nº 012/2024 e nº 013/2024, pelos quais se reconheceu expressamente a nulidade dos lançamentos objeto dos PAFs nº 10183.741.545/2021-65 e nº 10183.741.546/2021-18 (IDs 2057128648 e
+
+2057128649).
+
+Nos referidos despachos, a autoridade fiscal afirmou ter verificado, com base em análise técnica e consulta a órgãos ambientais competentes, a existência das áreas de proteção alegadas, concluindo pela correção da base de cálculo e pelo restabelecimento do grau de utilização da propriedade em 100%, conforme sustentado desde a petição inicial. Esse reconhecimento administrativo, consubstanciado em documento oficial e com eficácia erga omnes no âmbito do processo fiscal, torna incontroverso o direito material discutido nos autos. Com isso, os lançamentos fiscais foram retificados, resultando em expressiva redução dos valores devidos, com perda prática do objeto da ação.
+
+Diante desse reconhecimento administrativo, restou caracterizada a perda superveniente do objeto da demanda em relação aos pedidos principais de anulação dos débitos fiscais e reconhecimento das áreas ambientais.
+
+Assim, não há mais controvérsia quanto ao mérito tributário-ambiental, já que a pretensão da autora foi, na prática, acolhida pela própria administração pública.
+
+No entanto, a controvérsia remanescente restringe-se à distribuição dos ônus da sucumbência, especialmente diante da alegação da União de que a autora teria dado causa à propositura da demanda.
+
+Sobre esse ponto, embora seja verdade que a autora não tenha logrado êxito na obtenção de liminar, tampouco apresentado a tempo todos os documentos exigidos na esfera administrativa, é igualmente certo que o reconhecimento da nulidade dos lançamentos deu-se somente após o ajuizamento da ação judicial. Além disso, a decisão administrativa que anulou os lançamentos adotou, em essência, os mesmos fundamentos técnicos e jurídicos expostos na inicial.
+
+Portanto, aplica-se ao caso o entendimento jurisprudencial consolidado de que, ainda que o direito material tenha sido reconhecido administrativamente no curso da demanda, a parte autora faz jus à verba de sucumbência quando a propositura da ação foi necessária para obter a prestação jurisdicional ou provocar a atuação administrativa (v.g., STJ, AgRg no REsp 1378353/SC, rel. Min. Herman Benjamin, DJe 24/10/2013; AgRg no AREsp 525.559/RJ, Rel. Min. Humberto Martins, julgado em 12/08/2014 e EREsp 1.322.337/RJ, Rel. Min. Og Fernandes, Rel. p/ Acórdão Min. Luis Felipe Salomão, julgado em 19/04/2017).
+
+A alegação de culpa exclusiva da autora por não apresentar tempestivamente documentos no procedimento fiscal não afasta esse entendimento, sobretudo diante da própria confissão administrativa da nulidade dos lançamentos — que presume erro da autoridade tributária, e não simples omissão do contribuinte.
+
+Desse modo, é de rigor a condenação da União ao pagamento das custas e honorários advocatícios, os quais serão fixados conforme o dispositivo adiante.
+
+III – DISPOSITIVO
+
+Diante do exposto, com fulcro no art. 485, inciso VI, do Código de Processo
+
+Civil, julgo extinto o processo, sem resolução do mérito, em razão da perda superveniente de objeto, decorrente do reconhecimento administrativo, pela própria Receita Federal do Brasil, da nulidade dos lançamentos suplementares de ITR dos exercícios de 2017 e 2018, formalizados nos PAFs nº 10183.741.545/2021-65 e nº 10183.741.546/2021-18.
+
+Nos termos do art. 85, §10, do CPC, e considerando que a propositura da demanda foi necessária para provocar a revisão administrativa, condeno a União (Fazenda Nacional) ao pagamento das custas processuais e honorários advocatícios, que fixo em 10% (dez por cento) sobre o valor atualizado da causa, nos termos do art. 85, §§ 2º e 3º, do CPC.
+
+Interposto eventual recurso, caberá à Secretaria intimar a parte contrária para contrarrazões, e, na sequência, remeter os autos ao Tribunal Federal da 1ª Região.
+
+Com o trânsito em julgado, arquivem-se.
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília – DF, data da assinatura digital
+
+PAULO CÉSAR MOY ANAISSE
+
+Juiz Federal
+
+Assinado eletronicamente por: PAULO CESAR MOY ANAISSE - 24/04/2025

@@ -1,0 +1,150 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-093
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000105-50.2019.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Recuperação da área e PRAD; Imagens de satélite (PRODES/DETER); Dano moral coletivo; Cadastro Ambiental Rural (CAR); Projeto Amazônia Protege; Prescrição; Embargo da área
+Municípios citados: Cumaru do Norte
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000105-50.2019.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:ANTONIO PEREIRA DA SILVA e outros REPRESENTANTES POLO PASSIVO: TARLYS HENRIQUE CARNEIRO ASSUNCAO - TO4812 e MARINALDA CAVALCANTE RODRIGUES ASSUNCAO - PA19173
+
+SENTENÇA EM MUTIRÃO
+
+(PORTARIA COGER 15/2025)
+
+I – RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA em face de Antônio Pereira da Silva, Jonas Alves Silva e Raimunda Carla Marques Cabral, visando à responsabilização por desmatamento ilegal de área superior a 77 hectares de floresta nativa na região da Amazônia Legal, especificamente no município de Cumaru do Norte/PA.
+
+Os autores alegam que o desmatamento ocorreu sem autorização do órgão ambiental competente, identificado por meio do Projeto “Amazônia Protege”, com base em imagens de satélite do PRODES/INPE e cruzamento de dados de bases públicas como o CAR, SIGEF, SNCI, INCRA e Terra Legal. Sustentam que os danos ambientais ensejam responsabilização objetiva com fundamento na Constituição Federal e na legislação ambiental.
+
+Requereram: (a) condenação à recomposição florestal in natura; (b) indenização por danos materiais com base em R$ 10.742,00 por hectare; (c) indenização por danos morais
+
+coletivos; (d) inversão do ônus da prova.
+
+Em relação a Antônio Pereira da Silva, foi responsabilizado por 33,92 hectares; Raimunda Carla Marques Cabral, por 22,64 hectares; Jonas Alves Silva, por 17,09 hectares. Os réus apresentaram contestações (ID 368803393, 368787432 e 1814187146) com argumentos de conexão processual, prescrição, boa-fé e agricultura familiar, os quais serão analisados na fundamentação.
+
+II – FUNDAMENTAÇÃO
+
+Inicialmente, passo ao saneamento do processo.
+
+Consta dos autos que o marco temporal dos fatos imputados aos réus refere-se ao período posterior ao ano de 2014, conforme apurado por imagens de satélite do PRODES e documentação técnica apresentada pelo Ministério Público Federal e IBAMA (ID 49224456, pag. 02). Com base nestas informações fixo a data do evento danoso para os desta sentença na data de 19/07/2017.
+
+Diante disso, indefiro a produção de provas documentais requeridas pelos réus, especialmente aquelas referentes a processos administrativos e registros fundiários anteriores ao ano de 2014, pois tratam de fatos distintos e não contemporâneos aos danos ora discutidos, o que comprometeria a pertinência objetiva da prova.
+
+A responsabilidade por dano ambiental é objetiva, com base no art. 225, § 3º da CF/88 e art. 14, § 1º da Lei 6.938/81, não se exigindo demonstração de culpa, bastando o nexo de causalidade.
+
+A prova técnica apresentada é robusta, validada por órgãos especializados, demonstrando a extensão e localização dos danos ambientais, bem como a vinculação das áreas desmatadas aos registros no CAR dos réus. O e. TRF da 1ª Região possui entendimento em consonância com este entendimento:
+
+PROCESSO CIVIL. DANO AMBIENTAL. PROJETO AMAZÔNIA PROTEGE.
+
+DOCUMENTO INDISPENSÁVEL À PROPOSITURA DA AÇÃO. IMAGEM DE
+
+SATÉLITE INDICANDO DESMATAMENTO IRREGULAR. APELAÇÃO E REMESSA
+
+NECESSÁRIA PROVIDAS.
+
+Reexame necessário e apelação interposta em razão do indeferimento de petição
+
+inicial sob o fundamento de ausência de documento indispensável à propositura da ação . 2. Hipótese em que o MPF e IBAMA propuseram ação civil pública originária do Projeto Amazônia Protege, cuja inicial foi instruída com documento nominado demonstrativo de alteração de cobertura vegetal. 3. Documento extraído da base de dados do Centro Nacional e Monitoramento e Informações Ambientais (imagens obtidas via satélite) é hábil para comprovar, a princípio, a materialidade de dano ambiental (supressão vegetal) . Precedentes. 4. Sobre o tema, o STJ decidiu "em época de grandes avanços tecnológicos, configuraria despropósito ou formalismo supérfluo negar validade plena a imagens de satélite e mapas elaborados a partir delas. Ou, em casos de desmatamento apontados por essas ferramentas altamente confiáveis, exigir a realização de prova testemunhal ou pericial para corroborar a degradação ambiental" (STJ - 2ª Turma - REsp 1778729/PA, Relator Ministro Herman Benjamin, julgado em 10/09/2019) . 5. Apelação e remessa necessária providas, para anular a sentença e determinar o retorno dos autos ao juiz a quo para regular tramitação.
+
+(TRF-1 - AC: 10024628620174013900, Relator.: DESEMBARGADORA FEDERAL KATIA BALBINO DE CARVALHO FERREIRA, Data de Julgamento: 05/10/2023, 6ª Turma, Data de Publicação: PJe 05/10/2023 PAG PJe 05/10/2023 PAG)
+
+Com base no princípio da precaução, cabível a inversão do ônus da prova, sendo que os réus não trouxeram elementos suficientes para afastar sua responsabilização.
+
+Comprovado o desmatamento, impõe-se a obrigação de fazer consistente na recuperação ambiental in natura, nos termos da Lei 7.347/85.
+
+A indenização por danos materiais foi quantificada com base técnica, enquanto os danos morais coletivos foram fixados de forma proporcional, considerando o impacto ao meio ambiente. Ressalte-se que há entendimento consolidado no âmbito do Tribunal Regional Federal da 1ª Região no sentido de que os danos morais coletivos podem ser arbitrados em valor correspondente a 5% do dano material ambiental, como medida de reforço pedagógico e de efetivação da tutela difusa (TRF-1 - (AC): 10000823720194013604, Relator.: DESEMBARGADOR FEDERAL ALEXANDRE LARANJEIRA, Data de Julgamento: 01/04/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 01/04/2024 PAG PJe 01/04/2024 PAG) .
+
+As alegações de conexão e litispendência não prosperam, pois o processo indicado foi extinto sem julgamento do mérito.
+
+Quanto ao contexto social dos réus, este não foi suficientemente delineado nem comprovado. A responsabilidade ambiental é de todos, e não se admite, sob perspectiva racional
+
+e de proteção integral ao meio ambiente, a exclusão de responsabilidade com base unicamente na hipossuficiência.
+
+Os danos ambientais de natureza difusa são imprescritíveis. A pretensão de reparação ambiental é imprescritível, por envolver interesse difuso e bem público essencial (STJ - REsp: 2029870, Relator.: MARIA ISABEL GALLOTTI, Data de Publicação: 22/09/2023).
+
+III – DISPOSITIVO
+
+Diante do exposto, com fundamento no art. 487, I, do CPC, JULGO PROCEDENTE o pedido inicial para:
+
+1. Condenar Antônio Pereira da Silva:
+
+1.1. Ao pagamento de indenização por danos materiais no valor de R$ 364.368,64, a ser atualizado monetariamente conforme o Manual de Cálculos da Justiça Federal da 1ª Região, desde o evento danoso (2017), com juros de mora a partir da citação, valores a serem depositados no fundo previsto no art. 13 da Lei nº 7.347/85;
+
+1.2. Ao pagamento de indenização por danos morais coletivos no valor de R$ 18.218,43, com correção monetária a partir da data desta sentença (Súmula 362/STJ), e juros de mora desde o evento danoso, também com depósito no fundo legal;
+
+1.3. A apresentar, em até 1 (um) ano, Projeto de Recuperação de Área Degradada (PRAD), a ser aprovado pelo órgão ambiental e executado às suas custas;
+
+1.4. A apresentar laudo ambiental ao IBAMA a cada 6 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de multa (art. 537 do CPC);
+
+1.5. Autorizar a averbação da condenação na matrícula do imóvel, se existente, bem como a suspensão do CAR até a completa recuperação da área;
+
+1.6. Manter o embargo da área degradada;
+
+2. Condenar Raimunda Carla Marques Cabral:
+
+2.1. Ao pagamento de indenização por danos materiais no valor de R$ 243.198,88, com atualização desde o evento danoso e juros de mora desde a citação, valores a serem destinados ao fundo do art. 13 da Lei nº 7.347/85;
+
+2.2. Ao pagamento de indenização por danos morais coletivos no valor de R$ 12.159,94, com correção monetária a partir da sentença e juros de mora desde o evento danoso;
+
+2.3. A apresentar PRAD no prazo de 1 (um) ano, sob aprovação do órgão ambiental, e a arcar com os custos da execução;
+
+2.4. A apresentar laudo ambiental ao IBAMA a cada 6 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de multa (art. 537 do CPC);
+
+2.5. Averbação da condenação e suspensão do CAR;
+
+2.6. Manutenção do embargo da área degradada;
+
+3. Condenar Jonas Alves Silva:
+
+3.1. Ao pagamento de indenização por danos materiais no valor de R$ 183.580,78, com atualização desde o evento danoso e juros de mora desde a citação;
+
+3.2. Ao pagamento de R$ 9.179,04 por danos morais coletivos, com correção a partir da sentença e juros desde o evento danoso;
+
+3.3. A apresentar PRAD em 1 (um) ano, com execução fiscalizada pelo órgão ambiental e integralmente custeada por ele;
+
+3.4. A apresentar laudo ambiental ao IBAMA a cada 6 (seis) meses, para comprovar o cumprimento da recuperação da área degradada, sob pena de multa (art. 537 do CPC);
+
+3.5. Averbação da condenação na matrícula do imóvel e suspensão do CAR;
+
+3.6. Manutenção do embargo da área degradada;
+
+4. Disposições Comuns:
+
+4.1. Autorizar os órgãos ambientais competentes a procederem, se necessário, à remoção de obstáculos ou bens que impeçam a regeneração da vegetação nativa;
+
+4.2. Fixar multa diária de R$ 10.000,00 em caso de descumprimento, revertida ao fundo público ambiental competente.
+
+Sentença não sujeita a reexame necessário (art. 496, I, § 3º, do CPC).
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp
+
+962.250/SP).
+
+Publique-se. Registre-se. Intimem-se.
+
+Redenção/PA, datado e assinado eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 07/04/2025

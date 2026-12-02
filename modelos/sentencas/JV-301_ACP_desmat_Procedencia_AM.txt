@@ -1,0 +1,148 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-301
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1005207-97.2020.4.01.3200
+Juízo: 7ª Vara Federal Ambiental e Agrária da SJAM (Manaus/AM)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Revelia; Recuperação da área e PRAD; Inversão do ônus da prova
+Municípios citados: Lábrea
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7ª Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1005207-97.2020.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:VALDIR ANGELO CENCI
+
+SENTENÇA
+
+Trata-se de Ação Civil Pública por dano ambiental ajuizada pelo Ministério Público Federal em face de Valdir Ângelo Cenci, visando à responsabilização civil pelo desmatamento de 59,48 hectares de floresta primária, situado na Gleba Curuquetê, no município de Lábrea/AM, área de domínio da União Federal. A vegetação suprimida corresponde à Floresta Ombrófila Densa das Terras Baixas, integrante do bioma Amazônico. O desmatamento, realizado em corte raso fora da reserva legal e sem qualquer autorização ambiental válida, resultou na conversão da área em pastagem, conforme atestado no Demonstrativo de Alteração da Cobertura Vegetal (ID AWIFIS 2016AWS052250), com data de início registrada em 07/08/2018.
+
+A conduta foi identificada no âmbito da Operação “Onda Ponta do Abunã – 2018”, promovida pelo IBAMA, que lavrou o Auto de Infração nº 9133305-E, aplicando multa no valor de R$ 60.000,00, com base no art. 52 do Decreto nº 6.514/08. O requerido compareceu espontaneamente à base da fiscalização e assumiu a responsabilidade pela área, apresentando protocolo do Cadastro Ambiental Rural (CAR) do “Lote 452”. As imagens de satélite e os relatórios técnicos do IBAMA, acompanhados de registros fotográficos, confirmam a ausência de vegetação nativa remanescente e a consolidação do uso da área para fins agropecuários.
+
+O INCRA confirmou que a área integra gleba pública federal, em processo de regularização fundiária (Processo nº 56421.000464/2017-76). O IPAAM, por sua vez, reconheceu a posse da área pelo requerido em seus cadastros de imóveis rurais. Ressalta-se que a área desmatada ultrapassa os limites da área declarada no CAR, indicando indícios de ocupação irregular.
+
+O Ministério Público Federal requereu a condenação do réu à obrigação de
+
+fazer, consistente na recuperação integral da área degradada, mediante recomposição in natura da vegetação nativa. De forma subsidiária, pleiteou o pagamento de indenização por danos materiais e extrapatrimoniais ambientais, caso tecnicamente inviável a restauração. Fundamentou a cumulação dos pedidos no art. 3º da Lei 7.347/85. O valor da causa foi fixado em R$ 638.934,16, estimativa baseada no custo de recomposição florestal.
+
+O requerido foi pessoalmente citado (ID 1646095991), mas deixou de apresentar contestação no prazo legal. Em razão da inércia, foi decretada a revelia por meio da decisão interlocutória registrada no ID 2125138032. Na mesma decisão, o juízo determinou a inversão do ônus da prova, com base no art. 373 do CPC, no princípio da precaução e no art. 6º, VIII, do CDC c/c art. 21 da Lei 7.347/85, incumbindo ao réu comprovar a inexistência do dano ou a regularidade de sua conduta.
+
+Posteriormente, foi proferido despacho (ID 2142628881) reiterando os fundamentos da petição inicial e da decisão anterior, e determinando: (i) a intimação do réu para manifestação específica sobre os documentos juntados pelo autor (ID 2148150172); e (ii) a abertura de prazo sucessivo de 15 dias para apresentação de razões finais pelas partes, conforme art. 364, §2º do CPC.
+
+O Ministério Público Federal apresentou alegações finais em 21/01/2025, reafirmando os fundamentos iniciais, a materialidade do dano, a autoria confessada e a ausência de qualquer elemento de defesa por parte do réu. Requereu a procedência da ação, com condenação à reparação integral do dano ambiental e indenização subsidiária, caso inviável a recuperação in natura.
+
+Os autos vieram conclusos para sentença.
+
+Sob a inspiração do breve, eis o relatório.
+
+Passo a fundamentar e decidir, com base no artigo 93, inciso IX, da Constituição da República Federativa do Brasil (CRFB) e nos artigos 11 e 489, §1º, ambos do Código de Processo Civil (CPC).
+
+Promovo o julgamento antecipado do mérito, na forma do artigo 355, inciso I, do Código de Processo Civil, uma vez que, compulsando os autos, constata-se que a matéria versada é estritamente de direito e a dilação probatória é desnecessária para a solução da lide (artigos 370 e 371 do Código de Processo Civil - CPC), haja vista que os documentos carreados aos autos são bastantes para a formação do convencimento do juízo (artigo 434 do CPC). Ademais, o julgamento antecipado do mérito se revela como poder-dever imposto ao magistrado em observância à garantia constitucional da razoável duração do processo (artigo 5º, LXXVIII, da CRFB e artigo 139, inciso II, do CPC).
+
+Conforme se depreende dos autos, o réu foi devidamente citado (ID 1646095991), não tendo, contudo, apresentado contestação dentro do prazo legal. Em razão disso, foi declarada sua revelia por decisão interlocutória datada de 02/05/2024 (ID 2125138032). À luz do art. 344 do Código de Processo Civil, a ausência de impugnação específica aos fatos narrados na petição inicial conduz à presunção relativa de veracidade das alegações do autor.
+
+Ressalte-se que não há qualquer dúvida quanto à ciência inequívoca da ação por parte do réu. Consta nos autos certidão (ID 1314191288) demonstrando que, embora não tenha sido localizado inicialmente no endereço fornecido, o réu foi contatado via WhatsApp no número (69) 98495-0062, tendo ele mesmo confirmado, em 06/09/2022, estar na Vila Curequetê, no município de Lábrea/AM. Ato contínuo, cessou as comunicações com o oficial de justiça, comportamento este que revela, no mínimo, desinteresse deliberado em acompanhar o feito.
+
+Além disso, seu filho, Diego Diniz Cenci, ainda que formalmente não habilitado nos autos como procurador, manteve múltiplos acessos ao sistema processual entre os anos de 2020 e 2025, conforme registros constantes nos autos. Tal comportamento corrobora a tese de que o réu não apenas teve ciência da existência da demanda, como também acompanhava seu andamento, ainda que indiretamente, por intermédio de familiar próximo.
+
+Paralelamente, na mesma decisão que reconheceu a revelia, foi determinada, de forma expressamente fundamentada, a inversão do ônus da prova, com base no art. 373, §1º, do CPC, combinado com o art. 6º, VIII, do Código de Defesa do Consumidor e o art. 21 da Lei n. 7.347/85. A aplicação da inversão em casos de assimetria informacional, especialmente em demandas de natureza coletiva ou ambiental, é consentânea com os princípios da precaução e da prevenção, bem como com a jurisprudência consolidada do Superior Tribunal de Justiça em sede de recursos repetitivos (REsp 1.060.753/SP e REsp 1.237.893/SP), segundo a qual o encargo probatório deve ser alocado à parte que detenha melhores condições técnicas para demonstrar a regularidade de sua conduta.
+
+Nesse contexto, tanto a presunção de veracidade decorrente da revelia quanto a inversão do ônus probatório mostram-se legítimas e processualmente adequadas, não havendo qualquer mácula ou nulidade a ser reconhecida quanto à regularidade do contraditório ou à atribuição dos encargos processuais.
+
+Trata-se de ação civil pública proposta pelo Ministério Público Federal em face de Valdir Ângelo Cenci, com fundamento na prática de desmatamento em área de domínio da União, sem prévia autorização do órgão ambiental competente, em local inserido no bioma Amazônico e coberto por vegetação nativa classificada como Floresta Ombrófila Densa das Terras Baixas. Sustenta o autor que o requerido efetuou corte raso de 59,45 hectares de floresta primária, provocando conversão integral da área em pastagem, com perda significativa da biodiversidade local, alteração do equilíbrio ecológico e comprometimento dos serviços ambientais prestados por aquele ecossistema. A conduta descrita teria ocorrido sem qualquer tipo de licenciamento ambiental, em flagrante violação às normas protetivas do meio ambiente natural e em desrespeito ao regime jurídico especial aplicável às terras públicas federais. Os fatos foram constatados por agentes do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA, que lavraram auto de infração e instruíram processo administrativo específico, com demonstrações técnicas, fotográficas e cartográficas da área degradada, além de identificação do autor da conduta mediante declaração pessoal prestada durante a fiscalização.
+
+A conduta atribuída ao requerido — consistente no desmatamento em corte raso de 59,45 hectares de floresta ombrófila densa, inserida no bioma amazônico, sem
+
+qualquer autorização do órgão ambiental competente — caracteriza-se, sob a ótica jurídica, como evento gerador de responsabilidade civil ambiental objetiva, nos moldes do art. 14, §1º, da Lei nº 6.938/81. Tal dispositivo é categórico ao estabelecer que o poluidor, independentemente da existência de culpa, está obrigado a reparar ou indenizar os danos causados ao meio ambiente e a terceiros afetados por sua atividade.
+
+Esse regime de responsabilidade é orientado pela teoria do risco integral, que se dissocia completamente da apuração de dolo, culpa ou ilicitude formal da conduta, bastando a demonstração do dano ambiental e do nexo causal com a atividade desenvolvida para que surja o dever de indenizar. A jurisprudência do Superior Tribunal de Justiça, inclusive sob a sistemática dos recursos repetitivos, já pacificou essa orientação, como se extrai do REsp 1.374.284/MG, no qual restou assentado que “a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação de excludentes de responsabilidade civil para afastar sua obrigação de indenizar”.
+
+Por sua vez, a Constituição Federal de 1988 consagra, em seu art. 225, §3º, o princípio do poluidor-pagador, prevendo que condutas e atividades lesivas ao meio ambiente sujeitam seus autores à obrigação de reparar os danos causados, sem prejuízo das sanções penais e administrativas cabíveis. A conjugação desse dispositivo constitucional com o arcabouço infraconstitucional leva à conclusão de que, mesmo em hipóteses de ocupação irregular ou ausência de título fundiário, aquele que se beneficia economicamente de atividade causadora de degradação ambiental responde civilmente por seus efeitos.
+
+Além disso, o dano constatado se deu em área pública federal (Gleba Curuquetê), conforme confirmado pelo INCRA, sendo irrelevante, para fins de responsabilização, a regularidade dominial da ocupação. A jurisprudência, bem como a doutrina especializada, assentam que o dever de proteção ambiental incide igualmente sobre possuidores, ocupantes e quaisquer exploradores de fato, como forma de garantir a eficácia do art. 225 da Constituição.
+
+A inscrição da área no Cadastro Ambiental Rural (CAR) e a posterior confissão tácita do requerido, ao apresentar parte da documentação fundiária perante a equipe de fiscalização ambiental (ID 203640868), reforçam o vínculo jurídico-material entre ele e a área degradada, circunstância que afasta qualquer alegação de ilegitimidade passiva. Como bem leciona Édis Milaré, “o dano ambiental não se mede pela culpa do agente, mas pela gravidade de seus efeitos e pelo risco assumido por quem desencadeia uma atividade impactante”.
+
+Sob essa perspectiva, verifica-se presente não apenas a tipicidade ambiental da conduta — pela supressão de vegetação nativa sem licenciamento, conforme art. 50 da Lei 9.605/98 e art. 61 do Decreto 6.514/08 —, mas também a plena subsunção ao regime de reparação integral dos danos, seja por meio da recomposição in natura, seja mediante indenização compensatória.
+
+A quantificação do dano ambiental, ainda que desafiadora do ponto de vista técnico, foi suficientemente delineada nos autos por meio de estimativa de custo de
+
+recuperação florestal, conforme destacado na petição inicial. O valor indicado de R$ 638.934,16 corresponde ao montante necessário para restabelecer as condições ambientais anteriores ao desmatamento, abrangendo 59,45 hectares de floresta amazônica primária convertida integralmente em pastagem, conforme evidenciam os registros técnicos e fotográficos constantes do processo administrativo.
+
+Embora o meio ambiente não seja suscetível de valoração estritamente patrimonial, a adoção de parâmetros técnicos de cálculo para a restauração de vegetação nativa constitui prática aceita pela jurisprudência, especialmente diante da impossibilidade de reverter integralmente o dano sofrido. É nesse contexto que se impõe a aplicação do princípio da reparação integral, que orienta a resposta jurisdicional em demandas ambientais, inclusive nos termos do REsp 1.145.083/MG, segundo o qual é juridicamente admissível a cumulação de obrigação de fazer com a indenização pelos danos não reparáveis.
+
+A função compensatória da indenização decorre não apenas do custo da recomposição ambiental, mas também da perda de biodiversidade, dos serviços ecossistêmicos suprimidos e do impacto extrapatrimonial difuso imposto à coletividade. Como bem assinala a doutrina de Álvaro Luiz Mirra, a reparação do dano ao meio ambiente “deve ser integral, abrangendo o prejuízo ao bem afetado e toda a extensão dos danos produzidos em razão do fato danoso”, sendo juridicamente inadmissível a predeterminação de limites à responsabilização civil.
+
+Dessa forma, impõe-se reconhecer, neste caso concreto, a legitimidade da cumulação dos pedidos formulados na exordial, compreendendo: (a) a obrigação de fazer, consubstanciada na recuperação ambiental da área degradada; e (b) subsidiariamente, a indenização pelos danos ambientais materiais e extrapatrimoniais, na hipótese de inviabilidade técnica ou ecológica da recomposição integral do ecossistema degradado.
+
+Ante o exposto, julgo PROCEDENTE o pedido formulado na presente ação civil pública, com fundamento no art. 487, inciso I, do Código de Processo Civil, e, por consequência, extingo o feito com resolução do mérito, para:
+
+a) Condenar Valdir Ângelo Cenci à obrigação de não fazer, consistente em cessar de forma imediata toda e qualquer atividade de desmatamento, supressão de vegetação nativa ou intervenção antrópica sobre a área objeto da lide, correspondente a 59,45 hectares de floresta amazônica, localizada na Gleba Curuquetê, município de Lábrea/AM, sem prévio licenciamento ambiental expedido pelo órgão competente. Fica igualmente vedada qualquer nova forma de exploração da área sem autorização expressa da autoridade ambiental, sob pena de multa diária de R$ 5.000,00 (cinco mil reais), nos termos do art. 536, §1º, do CPC.
+
+b) Determinar que o requerido promova a recomposição ecológica da área degradada, mediante reflorestamento da totalidade dos 59,45 hectares afetados, conforme as diretrizes do art. 2º, inciso XIV, da Lei nº 9.985/2000. Para tanto, deverá ser apresentado, no prazo de 90 (noventa) dias contados da intimação da presente sentença, Projeto de Recuperação de Área Degradada – PRAD, elaborado por profissional legalmente habilitado, a ser submetido à aprovação do IBAMA ou do ICMBio
+
+.
+
+O PRAD deverá conter cronograma de execução anual, indicadores de monitoramento e plano de manutenção, sendo sua implementação acompanhada e fiscalizada por IBAMA, ICMBio e pelo Ministério Público Federal. O requerido deverá, ainda, comunicar formalmente à Procuradoria da República no Amazonas acerca do protocolo, andamento e cumprimento do PRAD.
+
+c) Em caso de descumprimento imotivado da obrigação de recuperação, fica o réu sujeito à multa diária de R$ 500,00 (quinhentos reais), limitada ao total de R$ 500.000,00 (quinhentos mil reais), sem prejuízo de outras sanções cabíveis. O IBAMA deverá examinar o projeto no prazo de 60 (sessenta) dias contados do protocolo, observadas as normas técnicas vigentes.
+
+d) Na hipótese de perda da posse ou da titularidade da área desmatada, o requerido deverá promover a restauração ambiental em área equivalente, a ser indicada pelo IBAMA ou pelo ICMBio, obedecendo aos mesmos prazos e exigências fixados nesta decisão. Na impossibilidade técnica ou ecológica de recuperação in loco, admite-se a recomposição alternativa, nos moldes do art. 2º, inciso XIII, da Lei nº 9.985/2000.
+
+e) Condenar o requerido ao pagamento de indenização por danos materiais causados ao meio ambiente, compreendendo não apenas os danos diretos, mas também os danos intermediários e residuais infligidos à Floresta Amazônica, no valor de R$ 638.934,16 (seiscentos e trinta e oito mil, novecentos e trinta e quatro reais e dezesseis centavos).
+
+O montante deverá ser atualizado monetariamente desde a data do evento danoso, com aplicação de juros moratórios desde a mesma data, consoante as Súmulas 43 e 54 do Superior Tribunal de Justiça, e utilizando-se os critérios definidos no Manual de Cálculos da Justiça Federal. A quantia indenizatória deverá ser integralmente revertida ao Fundo de Defesa dos Direitos Difusos (FDDD), conforme previsão do art. 13 da Lei nº 7.347/1985.
+
+f) Fica ressalvada a possibilidade de majoração do valor da indenização em sede de liquidação de sentença, caso venha a ser demonstrada, por meio técnico, extensão superior do dano, nos termos do art. 944, parágrafo único, do Código Civil.
+
+g) Como efeito direto da presente sentença, e nos termos do art. 11 da Lei nº 7.347/1985, determino a imposição das seguintes sanções administrativas e restritivas ao requerido, pelo prazo que perdurar o descumprimento das obrigações aqui impostas:
+
+i. Perda ou suspensão da participação em linhas de financiamento oferecidas por estabelecimentos oficiais de crédito, inclusive programas de fomento agrícola e rural;
+
+ii. Perda ou restrição de acesso a incentivos fiscais, tributários ou creditícios oferecidos pelo Poder Público, em todas as esferas federativas.
+
+Para fins de cumprimento, expeça-se ofício ao Banco Central do Brasil –
+
+BACEN, para ciência e providências junto ao Sistema Financeiro Nacional, inclusive para comunicação às instituições financeiras quanto à restrição de acesso a crédito.
+
+h) Como medida de transparência e eficácia ambiental, determino a averbação da presente sentença no Cadastro Ambiental Rural (CAR) da área atingida, com os seguintes dados obrigatórios:
+
+Número deste processo judicial (1005207-97.2020.4.01.3200);
+
+Valor dos danos ambientais devidos pela área (R$ 638.934,16);
+
+Valor do dano moral coletivo (a ser definido, se for o caso, em liquidação);
+
+Informação expressa de que a área está sob restrição de acesso a incentivos e benefícios fiscais;
+
+Informação de que a área está suspensa de participação em linhas de crédito junto a instituições oficiais;
+
+Alerta de que tais restrições permanecerão até a comprovação do pagamento integral das indenizações, da recuperação completa da área degradada e da regularização ambiental plena do imóvel.
+
+i) Reconheço, nos termos legais, a isenção do Ministério Público Federal do pagamento de custas processuais, emolumentos ou outros encargos, com base no art. 4º, inciso III, da Lei nº 9.289/1996, art. 18 da Lei nº 7.347/1985 e art. 87 do Código de Defesa do Consumidor.
+
+j) Condeno o requerido ao pagamento das custas processuais e de honorários advocatícios, na forma do art. 85, §3º, do CPC, sobre o valor da condenação. Os honorários deverão ser revertidos ao Fundo de Defesa dos Direitos Difusos (FDDD).
+
+Publique-se. Registre-se. Intimem-se.
+
+Brasília, 03 de Abril de 2025.
+
+ATHOS ALEXANDRE CAMARA ATTIÊ - Juiz Federal Substituto
+
+Assinado eletronicamente por: ATHOS ALEXANDRE CAMARA ATTIE - 03/04/2025

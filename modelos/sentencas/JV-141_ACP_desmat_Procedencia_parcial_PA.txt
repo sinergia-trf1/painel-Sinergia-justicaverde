@@ -1,0 +1,188 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-141
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000730-41.2020.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 03/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Dano moral coletivo
+Pontos enfrentados: Dano moral coletivo; Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Valor por hectare (Nota Técnica IBAMA); Obrigação propter rem; Inversão do ônus da prova
+Municípios citados: Novo Progresso
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000730-41.2020.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:JOAO CARVALHO DE CAMPOS e outros REPRESENTANTES POLO PASSIVO: AYSLAN CLAYTON MORAES - MT8377/O, REGINA
+
+MARIA DA SILVA MORAES - MT9956/O, JOAO PEDRO DA FONSECA ARAUJO - MT21408/O, NATAN CERQUEIRA PAULINO - PA19070, RUTHNEIA SOUZA TONELLI - PA12128 e GABRIELA PAVANELLI DE CARVALHO - GO52894
+
+SENTENÇA
+
+Trata-se de ação civil pública proposta pelo Ministério Público Federal e pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, em desfavor de JOÃO CARVALHO DE CAMPOS, JOÃO LEANDRO COSTA e OZIRIS ANTÔNIO PAPINI, já qualificados nos autos, cuja petição inicial narrou que os réus promoveram desmatamento ilegal de floresta primária na Floresta Amazônica, no total de 766,3 hectares, no município de Novo Progresso/PA, nas coordenadas de latitude -7.35563270379 e longitude -55.7127999024 no centróide da área desmatada.
+
+Requereu mediatamente a condenação dos demandados:
+
+- a obrigação de fazer consistente na recuperação da área desmatada e apresentação de Projeto de Recuperação de Áreas Degradadas (PRAD) à autoridade administrativa competente, na seguinte proporção: JOAO CARVALHO DE CAMPOS na área de 2 hectares, JOAO LEANDRO COSTA na área de 762 hectares, e, OZIRIS ANTONIO PAPINI na área de 2 hectares;
+
+- ao pagamento de indenização por dano moral ambiental, nos seguintes valores: JOAO CARVALHO DE CAMPOS no montante de R$ 10.742,00, JOAO LEANDRO COSTA no
+
+montante de R$ 4.092.702,00, e, OZIRIS ANTONIO PAPINI no montante de R$ 10.742,00; - ao pagamento de indenização por dano material decorrente do desmatamento, nos seguintes valores: JOAO CARVALHO DE CAMPOS no montante de R$ 21.484,00, JOAO LEANDRO COSTA no montante de R$ 8.185.404,00, e, OZIRIS ANTONIO PAPINI no montante de R$ 21.484,00.
+
+Instruiu a petição inicial (Id. 233818390) com documentos e valorou a causa. Determinada emenda à inicial (Id. 272763382).
+
+Petição inicial emendada (Id. 347228894).
+
+O IBAMA informou interesse na lide (Id. 678701983).
+
+Petição inicial recebida, com ordem de citação dos réus (Id. 788526951).
+
+Citado (Id. 917697150 e 917697182), o réu JOÃO CARVALHO DE CAMPOS respondeu em forma de contestação (Id. 952819670), na qual aduziu a necessidade de realização de audiência conciliatória; que vendeu a posse da área para o corréu JOÃO LEANDRO COSTA em 25-02-2015, não sendo mais seu possuidor, razão pela qual não teria legitimidade passiva; que realizou transação penal nos autos n. 0001810-28.2018.4.01.3908, no qual pagou prestação pecuniária a título de reparação do dano ambiental; que não é possível cumular a reparação do dano com o pagamento de indenização; que não é cabível a indenização por dano moral coletivo; que não é possível inverter o ônus da prova. Instruiu sua peça defensiva com documentos.
+
+Citado (Id. 1112988288), o réu OZIRIS ANTÔNIO PAPINI respondeu em forma de contestação (Id. 1151375256), na qual aduziu, preliminarmente, sua ilegitimidade passiva, sob a alegação de ter vendido sua posse para JORGE ZANDERLAN FERRONATO em 30-05-2015 e que as imagens do satélite PRODES são de 06-06-2017 e 04-09-2018; no mérito, aduziu a inexistência de procedimento administrativo ambiental; que não é o responsável pelo dano ambiental; que o caso não comporta a inversão do ônus da prova; que a imagem do satélite não substitui a vistoria in loco. Pediu gratuidade judiciária e anexou documentos a sua defesa. O Ministério Público Federal requereu a citação editalícia do réu JOÃO LEANDRO COSTA (Id. 1300912265), o que restou deferido no Id. 1332623760.
+
+Publicado edital no Id. 1339122791.
+
+O réu JOÃO LEANDRO COSTA compareceu em juízo e respondeu em forma de contestação (Id. 1374761752), na qual aduziu, como preliminar, a sua ilegitimidade passiva; que não há provas do dano ambiental. Não apresentou documentos.
+
+Réplica à contestação apresentada no Id. 1548784395 (IBAMA); o Ministério Público Federal requereu o julgamento antecipado da lide (Id. 1554724881).
+
+O réu JOÃO CARVALHO DE CAMPOS apresentou novo pedido de realização de audiência de conciliação (Id. 2086528188).
+
+É o relatório.
+
+Decido.
+
+Quanto ao pedido de designação de audiência conciliatória, trata-se de pedido meramente protelatório, pois a parte autora, desde o início, manifestou seu desinteresse na conciliação.
+
+Por isso, indefiro o pedido de realização de audiência conciliatória.
+
+Passo a julgar antecipadamente o feito (art. 355, inciso I, do CPC).
+
+Os réus aduziram, em preliminar, suas ilegitimidades passivas, em razão de terem vendido suas posses (JOÃO CARVALHO DE CAMPOS e OZIRIS ANTONIO PAPINI) e de não terem sido os autores da degradação ambiental (todos os réus).
+
+Sem razão.
+
+A legitimação para a demanda é a pertinência subjetiva para figurar em um dos polos da causa.
+
+No caso, observa-se da descrição constante da petição inicial que a peça imputa de forma clara e objetiva a responsabilidade sobre os réus, a qual deve ser tomada por verdadeira, mediante adoção da teoria da asserção.
+
+Segundo a teoria da asserção, a narrativa constante da petição inicial deve ser tomada por verdadeira, salvo quando evidentemente equivocada, o que não é o caso dos autos. Ademais, a responsabilidade civil por dano ambiental é solidária, na forma do Tema 1.204/STJ (“As obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente”), podendo cada um dos devedores ser demandado separadamente ou em conjunto, na forma do art. 275, parágrafo único, do Código Civil.
+
+Portanto, rejeito a preliminar aventada.
+
+Sem prejudiciais, passo ao mérito da causa.
+
+A Constituição Federal erigiu o meio ambiente à categoria de direito fundamental (art. 5°, inciso LXXIII), garantindo a todos o direito ao meio ambiente ecologicamente equilibrado, incumbindo ao Poder Público assegurar a efetividade desse direito (art. 225). O parágrafo 3º do mencionado artigo dispõe que "as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados", consagrando, assim, na esfera constitucional, a responsabilidade civil objetiva pelos danos causados ao meio ambiente, a qual é independente das esferas penal e administrativa. Vale dizer, a ocorrência de um ato danoso ambiental, de acordo com o art. 225, §
+
+3º, da Constituição Federal, implica na responsabilização simultânea nas searas civil, penal e administrativa.
+
+A Lei n. 6.938/1981, que dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e dá outras providências, estatui como princípios em seu art. 2º a proteção dos ecossistemas (inciso IV), a recuperação de áreas degradadas (inciso VIII) e a proteção de áreas ameaçadas de degradação (inciso IX).
+
+Em especial, a Lei n. 6.938/1981, no art. 14, § 1º, dispõe sobre a responsabilidade do infrator nos seguintes termos:
+
+"Art. 14 - Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental sujeitará os transgressores:
+
+(...)
+
+§ 1º - Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade. O Ministério Público da União e dos Estados terá legitimidade para propor ação de responsabilidade civil e criminal, por danos causados ao meio ambiente. "
+
+Destaco que se aplica, no âmbito das ações civis públicas ambientais, a Súmula 618 do STJ, segundo a qual, “A inversão do ônus da prova aplica-se às ações de degradação ambiental”.
+
+No âmbito da responsabilidade civil ambiental, responde pelo dano, em regra, aquele que o causou de maneira direta (teoria da causalidade adequada) ou indireta (princípio do poluidor pagador - art. 3º, inciso IV, da Lei n. 6.938/1981).
+
+Todavia, em casos de transmissão de imóvel rural, “excetuam-se à regra, dispensando-se a prova do nexo de causalidade, a responsabilidade de adquirente de imóvel já danificado porque, independentemente de ter sido ele ou o dono anterior o real causador dos estragos, reputa-se ao novo proprietário a responsabilidade pelos danos”. Precedentes do STJ - REsp. 1.056.540 de 25.08.2009.
+
+Assim, as obrigações de reparação dos danos possuem natureza real e são transmitidas ao sucessor, em caso de transferência da posse, independentemente de ter ou não praticado a supressão florestal (art. 2º, § 2º, da Lei n. 12.651/2012).
+
+Logo, a obrigação de reparar o dano ambiental é propter rem, ou seja, pode ser atribuída a todos os proprietários rurais, ainda que não sejam eles os responsáveis por eventuais desmatamentos anteriores, de forma solidária, à escolha do credor (Tema 1.204/STJ). No caso, a destruição imputada na petição inicial é de 766,3 hectares, no município
+
+de Novo Progresso/PA, nas coordenadas de latitude -7.35563270379 e longitude - 55.7127999024 no centróide da área desmatada, conforme imagens de satélite abaixo (Id. 233818392):
+
+De acordo com entendimento do Superior Tribunal de Justiça (AgInt no AREsp. 2.240.234/RO, Rel. Min. Herman Benjamin, Segunda Turma, j. 12-06-2023, DJe 27-06-2023), “Auto de infração ou prova técnica elaborados pelo órgão ambiental comprovando desmatamento
+
+ou degradação ambiental - inclusive com o uso de fotografias aéreas ou imagens de satélite - gozam de presunção relativa de veracidade, o que inverte o ônus da prova em juízo, cabendo ao réu desconstituí-los”.
+
+Nesse período, a área estava, de acordo com os dados existentes no Cadastro Ambiental Rural (CAR), em nome dos réus, conforme se verifica do laudo referente ao PRODES- 1246, antes reproduzido.
+
+Tais informações possuem presunção de veracidade, pois produzidas por órgãos oficiais, o que implica em inversão do ônus da prova em desfavor dos réus.
+
+Saliento que os réus, mesmo alegando que tinham vendido a posse (Ids.
+
+952819673 e 1151375271), não deixam de ser responsáveis pelos danos ambientais ocorridos, em razão da natureza propter rem da responsabilidade civil ambiental.
+
+Tal responsabilidade somente seria elidida se os réus comprovassem, de modo indubitável, não terem contribuído para a prática da atividade de devastação. Esse ônus probatório, diga-se de passagem, é dos requeridos, a teor do disposto na Súmula 618 do Superior Tribunal de Justiça.
+
+Em nenhum momento essa prova foi trazida.
+
+Chama a atenção, inclusive, o contrato do Id. 952819673, o qual somente foi levado a registro em 29-06-2016, ou seja, mais de 1 (um) ano de sua celebração, ocorrida em 26-02- 2015.
+
+Se houve a celebração do contrato de transferência de posse, necessariamente, a posse da área teria de ser transferida no Cadastro Ambiental Rural (CAR). Essa transferência não houve no presente caso, e, em nenhum momento, os réus justificaram o motivo pelo qual não se procedeu às alterações no CAR após a alegada transação.
+
+Há indicativo de que os contratos de compra e venda da posse não passa de mero simulacro, no sentido de esconder a verdadeira autoria do ilícito ambiental objeto de análise nos autos e possibilitar, de modo irregular, a exploração de atividade econômica na região de Novo Progresso/PA, notadamente a pecuária extensiva.
+
+Portanto, é devida a reparação do dano ambiental apontado, por parte da ré. No tocante à indenização pelo dano material, o Ministério Público Federal valeu-se da metodologia anexada à petição inicial, em conformidade com a NOT. TEC.
+
+02001.000483/2016-33 DBFLO/IBAMA (Id. 233818391, fls. 60-66), a qual concluiu:
+
+Nesse contexto, foram considerados valores medianos para os referidos custos, ocasião em que descartaram-se os extremos (outlines) a exemplo de R$600,00 (seiscentos reais) por hectare empregados para o simples plantio de espécies pioneiras e não-pioneiras em área desmatada, assim como, o valor de R$40.000,00 (quarenta mil reais) por hectare empregados com o plantio de mudas nativas para uma recuperação de área degradada pela atividade petrolífera. Portanto, como observado,
+
+devidamente considerada a variação de valores na composição dos custos, dada em função da técnica empregada e suas atividades correlatas, chegou-se ao valor mediano de R$10.742,00 (dez mil, setecentos e quarenta e dois reais) por hectare para procedimentos de recuperação oriundos de simples desmatamento. Objetivou-se, com o presente trabalho, proceder-se à atualização da Nota Técnica 15/09 – DBFLO acerca de custos de implantação e manutenção de Projeto de Recuperação de Área Degradada (PRAD) e, em um primeiro momento, mais especificamente para os estados da Amazônia Legal.
+
+De acordo com tais critérios, assim restou distribuídos os valores para cada réu: JOAO CARVALHO DE CAMPOS no montante de R$ 21.484,00, JOAO LEANDRO COSTA no montante de R$ 8.185.404,00, e, OZIRIS ANTONIO PAPINI no montante de R$ 21.484,00. Importante frisar que, a despeito de o cálculo apresentado pelo autor ter sido produzido unilateralmente, pois confeccionado sem intervenção da parte ré, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+O Ministério Público Federal pretende ainda a condenação dos réus em danos morais coletivos impingidos à sociedade, decorrentes, segundo o autor, da lesão ao meio ambiente, na esteira do que vem decidindo o Superior Tribunal de Justiça.
+
+De fato, o Superior Tribunal de Justiça tem o entendimento de que o reflexo danoso da atividade poluidora (desmatamento) não se restringe à recuperação da área de mata original, possibilitando alguma perspectiva de retorno ao alto índice de biodiversidade anteriormente existente. Entretanto, para justificar a responsabilização do poluidor, deve haver prova de que o dano ultrapassou os limites do tolerável e atingiu, efetivamente, valores coletivos. No caso em análise, o Ministério Público Federal não se desincumbiu de comprovar que as condutas dos réus lesionaram de maneira irrazoável e com alto grau de reprovabilidade a esfera extrapatrimonial da sociedade onde ocorreu o dano.
+
+Aceitar a tese sustentada pelo MPF seria reconhecer de forma automática o ressarcimento pelos danos morais coletivos, sem levar em consideração os aspectos concretos de cada ação civil pública manejada neste juízo.
+
+Ademais, admitir o contrário estar-se-ia transformando a compensação por dano moral coletivo (por presunção) em um instituto exclusivamente de punição, à guisa do punitive damages, destoando de sua natureza eminentemente compensatória.
+
+Ainda que a jurisprudência trilhe por esta consequência sancionatória, tal qual o excerto do voto do Ministro Celso de Mello, in verbis: “a orientação que a jurisprudência dos Tribunais tem consagrado no exame do tema, notadamente no ponto em que o magistério jurisprudencial, pondo em destaque a dupla função inerente à indenização civil por danos morais, enfatiza, quanto a tal aspecto, a necessária correlação entre o caráter punitivo da obrigação de indenizar (‘punitive damages’), de um lado, e a natureza compensatória referente ao dever de proceder à reparação patrimonial, de outro”. (AI 455846, Relator(a): Min. CELSO DE MELLO, julgado em 11/10/2004, publicado em DJ 21/10/2004, p. 160-163), não se pode dar ao dano moral natureza punitiva.
+
+A propósito, o Superior Tribunal de Justiça legitimou a imputação de
+
+responsabilidade civil por dano moral coletivo ambiental, mas aduz condicionante:
+
+“ADMINISTRATIVO E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DANO AMBIENTAL.
+
+CONDENAÇÃO A DANO EXTRAPATRIMONIAL OU A DANO MORAL COLETIVO.
+
+VERIFICAÇÃO. ÓBICE DA SÚMULA 7 DO STJ. 1. Trata-se de ação civil pública proposta pelo Ministério Público Federal com o objetivo de condenar o réu na obrigação de recuperar área de preservação permanente degradada, bem como a proibição de novos desmatamentos, ao pagamento de multa e, por fim, ao pagamento de indenização pelos danos ambientais morais e materiais. 2. Quanto ao pedido de condenação ao dano moral extrapatrimonial ou dano moral coletivo, insta salientar que este é cabível quando o dano ultrapassa os limites do tolerável e atinge, efetivamente, valores coletivos, o que não foi constatado pela corte de origem. 3. Modificar o acórdão recorrido, como pretende o recorrente, no sentido de verificar a existência do dano moral ambiental, demandaria o reexame de todo o contexto fático-probatório dos autos, o que é defeso a esta Corte em vista do óbice da Súmula 7/STJ. Agravo regimental improvido. (AgRg no REsp 1513156/CE - Ministro Humberto Martins, Segunda Turma, DJE: 25/08/2015 – Destaquei)
+
+Portanto, não evidencio no caso vertente que a conduta da demandada violou gravemente os valores fundamentais daquele círculo social.
+
+Posto isso, extingo o processo com resolução de mérito (art. 487, inciso I, do CPC) e julgo PROCEDENTE, em parte, os pedidos, a fim de CONDENAR os réus JOAO CARVALHO DE CAMPOS, JOAO LEANDRO COSTA e OZIRIS ANTONIO PAPINI, já qualificados nos autos, de forma solidária, a:
+
+a) recuperar a área total de 766,3 hectares, situada no município de Novo Progresso/PA, nas coordenadas de latitude -7.35563270379 e longitude -55.7127999024 no centróide da área desmatada e apresentar o Plano de Recuperação de Áreas Degradadas (PRAD) à autoridade competente, para fins de aprovação e implementação;
+
+b) pagar indenização por dano material, decorrente do desmatamento ilegal, assim distribuídos por requerido: JOAO CARVALHO DE CAMPOS no montante de R$ 21.484,00, JOAO LEANDRO COSTA no montante de R$ 8.185.404,00, e, OZIRIS ANTONIO PAPINI no montante de R$ 21.484,00, a ser corrigido pelos índices oficiais, na forma das Súmulas 43 e 54 do STJ;
+
+Sem custas e sem honorários (art. 18 da Lei n. 7.347/1985).
+
+Sentença sujeita a reexame necessário (art. 19 da Lei n. 4.717/1965).
+
+Publicada e registrada eletronicamente.
+
+Intimem-se as partes.
+
+De Brasília/DF para Itaituba/PA, 03 de abril de 2025.
+
+FERNANDO EDUARDO HACK
+
+Juiz Federal Substituto, em auxílio à Vara Única da SSJ Itaituba/PA
+
+Assinado eletronicamente por: FERNANDO EDUARDO HACK - 03/04/2025

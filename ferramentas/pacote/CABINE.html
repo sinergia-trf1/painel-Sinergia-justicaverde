@@ -316,7 +316,7 @@ $('#sel-exp').onclick=async()=>{EXP_SEL=new Set(SELS);try{await $('#exportar').o
 ['#pv-fecha'].forEach(q=>$(q).onclick=()=>{$('#pv-ov').style.display='none';});
 // modelos
 let MODS=[],MODI=-1;
-async function carregaModelos(){MODS=[];const ler=async(dir,origem)=>{if(!dir)return;for await (const [n,h] of dir.entries()){if(h.kind==='file'&&/\.(txt|md)$/i.test(n)&&!/^(LEIA-ME|COMO_USAR)/i.test(n)){const f=await h.getFile();MODS.push({n,origem,t:await f.text()});}}};
+async function carregaModelos(){MODS=[];const ler=async(dir,origem)=>{if(!dir)return;for await (const [n,h] of dir.entries()){if(h.kind==='file'&&/\.(txt|md)$/i.test(n)&&!/^(LEIA-ME|COMO_USAR|INDICE)/i.test(n)){const f=await h.getFile();const t=(await f.text()).split(String.fromCharCode(13)).join('');if(/^={10,} JV-/m.test(t)){t.split(/^(?==+ JV-)/m).filter(x=>x.trim()).forEach(b=>{const m=/^=+ (JV-[^\n]*?) =+\n/.exec(b);MODS.push({n:m?m[1]:n,origem,t:m?b.slice(m[0].length):b});});}else MODS.push({n,origem,t});}}};
  const mt=await sub(RAIZ,'meu_trabalho');await ler(mt&&await sub(mt,'meus_modelos'),'Meus modelos');const si=await sub(RAIZ,'sistema');await ler(si&&(await sub(si,'sentencas_de_referencia')||await sub(si,'modelos')),'Sentenças de referência do projeto');}
 function desenhaModelos(){const q=norm($('#md-busca').value.trim());const l=MODS.map((m,i)=>[m,i]).filter(([m])=>!q||norm(m.n+' '+m.t).includes(q));
  $('#md-lista').innerHTML=l.length?l.map(([m,i])=>'<a data-md="'+i+'" class="'+(i===MODI?'on':'')+'">'+esc(m.n.replace(/\.(txt|md)$/i,'').replace(/_/g,' '))+'<small>'+esc(m.origem)+'</small></a>').join(''):'<div class="dica">'+(MODS.length?'Nenhum modelo com este termo.':'Nenhum modelo na pasta. Coloque os seus em meu_trabalho/meus_modelos, em .txt.')+'</div>';

@@ -1,0 +1,188 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-129
+Ação civil pública · APP e reserva legal · Procedência
+Processo: 1000564-40.2023.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença tipo A · Data: 09/04/2025
+Resultado: Procedência
+Temas: APP e reserva legal; Dano ambiental e responsabilidade civil; Dano moral coletivo; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Dano moral coletivo; Responsabilidade objetiva e risco integral; Obrigação propter rem; Cadastro Ambiental Rural (CAR)
+Municípios citados: Araguaiana
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000564-40.2023.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:THIAGO DE RESENDE FLEURY
+
+REPRESENTANTES POLO PASSIVO: PAULO EDUARDO AQUINO DOURADO - MT24082/O e MARCUS VINICIUS DOURADO DE ARAUJO - MT12653/O
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de ação civil pública ambiental ajuizada pelo Ministério Público Federal em face de Thiago de Resende Fleury, na qual se busca a responsabilização por edificações irregulares em Área de Preservação Permanente – APP, localizada no Lote 8-A do Rancho Escorrega Macaco, no Projeto de Assentamento Volta Grande, município de Araguaiana/MT, às margens do rio Araguaia, corpo hídrico de domínio federal.
+
+Segundo a inicial, o réu ocupou e utilizou de forma indevida cerca de 1.773 m² de um total de 1.800 m² do lote, integralmente inserido em APP, promovendo construções sem a devida licença ambiental e com supressão de vegetação nativa. A pretensão autoral fundamenta-se na responsabilidade objetiva e na presunção do dano ambiental (in re ipsa), requerendo, com base em legislação federal e estadual, a demolição das edificações, a recomposição da vegetação nativa e o pagamento de indenização por danos materiais e morais coletivos.
+
+O réu apresentou contestação (ID 1869154654), alegando, preliminarmente, vício de origem da ação por suposta incompetência funcional da Procuradoria da República em Cáceres/MT. No mérito, sustentou que adquiriu o imóvel em 2014, não tendo realizado novas construções desde então. Alegou desconhecimento sobre a localização em APP e manifestou intenção de regularizar a situação ambiental por meio de inscrição no CAR, adesão ao PRA e elaboração de PRADA, conforme legislação superveniente. Defendeu a desproporcionalidade da medida de demolição e a inexistência de dano moral coletivo, requerendo a extinção do processo sem resolução de mérito ou, alternativamente, a improcedência dos pedidos.
+
+Em réplica (ID 2127536737), o Ministério Público Federal rebateu todos os argumentos defensivos, reafirmando a responsabilidade propter rem do atual possuidor do imóvel, conforme entendimento pacificado no STJ (Tema 1.024 e Súmula 623), e a inaplicabilidade da teoria do fato consumado ao direito ambiental (Súmula 613/STJ). Destacou que apenas uma das edificações remonta a período anterior a 2008, e que, mesmo nesse caso, a ausência de inscrição no CAR e de adesão ao PRA impede qualquer tentativa de regularização. Ressaltou que a demolição constitui medida necessária à regeneração ambiental e que o dano moral coletivo se presume diante da violação a valores fundamentais da coletividade.
+
+O requerido apresentou manifestação extemporânea acerca das provas que pretende produzir (ID 2144438699).
+
+É o relatório.
+
+Passo a decidir.
+
+II. FUNDAMENTAÇÃO
+
+As questões em debate envolvem a construção e manutenção de edificações dentro de Área de Preservação Permanente (APP), às margens do rio Araguaia, sem qualquer respaldo legal, técnico ou administrativo. A controvérsia central gira em torno da responsabilidade ambiental do atual proprietário, da proporcionalidade da demolição como medida de recomposição ambiental, e da existência de dano moral coletivo.
+
+1. Questões preliminares
+
+1.1. Julgamento conforme o estado do processo
+
+Inicialmente, destaco que, diante dos elementos de prova existentes, com destaque para o parecer técnico do IBAMA (ID 1543892868), entendo estar o processo suficientemente instruído, motivo pelo qual passo ao julgamento antecipado do mérito, como autoriza o art. 355, I, do Código de Processo Civil – CPC.
+
+2.1. Alegação de incompetência funcional do MPF
+
+A parte requerida sustenta, como preliminar, vício de origem da ação civil pública, por suposta incompetência funcional da Procuradoria da República em Cáceres/MT, ao argumento de que já existia inquérito civil instaurado por outro Procurador da República (Barra do Garças/MT). Tal alegação não merece prosperar.
+
+Ainda que houvesse notícia de procedimento anterior, não há irregularidade processual na atuação da unidade do MPF em Cáceres, sendo esta dotada de atribuição legítima
+
+para promoção de ações civis públicas em defesa do meio ambiente em toda a região. Eventual duplicidade de atuação interna não compromete a legitimidade ativa do órgão ministerial, tampouco contamina a ação ajuizada.
+
+A atuação do Ministério Público Federal obedece ao princípio da unidade institucional, conforme disposto no artigo 127, parágrafo único, da Constituição Federal, segundo o qual “o Ministério Público é uno e indivisível”.
+
+Trata-se de órgão com legitimidade constitucional para a tutela de direitos transindividuais, inclusive os de natureza difusa, como é o caso do meio ambiente, nos termos do art. 129, inciso III, da Constituição Federal, e do art. 5º, caput, da Lei nº 7.347/85. O local do dano situa-se em margem de rio federal (Rio Araguaia), o que reforça a atribuição da instância federal do Parquet, possuindo a unidade de Cáceres plena atribuição para atuar no caso.
+
+Não há, portanto, qualquer vício de ilegitimidade a macular o feito, motivo pelo qual rejeito a preliminar.
+
+2. Mérito
+
+2.1 Ocupação e Construções em APP – Infringência ao Código Florestal
+
+O pelo Relatório de Vistoria nº 18/2020 e o Relatório de Fiscalização do IBAMA (ID 1543892868) atestam com clareza a existência de diversas construções localizadas na APP do Rio Araguaia, em área rural de assentamento. O Relatório de Vistoria não deixa dúvidas quanto à localização do lote de propriedade do requerido em APP, conforme se lê: “O lote 08A está todo inserido em área de preservação permanente”.
+
+Segundo o artigo 4º da Lei nº 12.651/2012 (Código Florestal), as faixas marginais de qualquer curso d’água natural são consideradas APPs, independentemente de estarem ou não cobertas por vegetação nativa. As intervenções são admitidas apenas em hipóteses excepcionais, com autorização do órgão ambiental competente, o que não se verifica no caso.
+
+Nesse ponto, é preciso ressaltar a natureza “propter rem” das obrigações ambientais, motivo pelo qual o argumento do réu de que teria adquirido a propriedade já com as edificações concluídas não afasta sua responsabilidade.
+
+A suposta anterioridade das construções não tem o condão de legalizá-las, tampouco afastar a necessidade de regularização via inscrição no Cadastro Ambiental Rural (CAR) e adesão ao Programa de Regularização Ambiental (PRA), nos termos dos arts. 29 a 59 do Código Florestal. A ausência dessas providências inviabiliza qualquer alegação de suspensão de sanção, inclusive com base no art. 59 da Lei nº 12.651/2012, com a redação da Lei nº 14.595/2023.
+
+Nesse ponto, cumpre chamar a atenção para o teor da Súmula nº 613 do E. STJ, segundo a qual “não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental”.
+
+Assim, constatada a existência de construção e corte de vegetação irregulares, em
+
+área de especial proteção ambiental, há de se aplicar o regime da responsabilidade civil ambiental.
+
+2.2 Princípio da Função Socioambiental da Propriedade e a Responsabilidade Propter Rem
+
+Nos termos do art. 5º, XXIII, e do art. 225, §1º, III, da Constituição Federal, a propriedade deve cumprir sua função social e ambiental. Isso significa que a fruição do bem imóvel pelo particular está subordinada à proteção dos bens ambientais difusos e ao interesse coletivo na preservação dos ecossistemas.
+
+A ocupação irregular de APP às margens de rio federal atenta contra a função socioambiental da propriedade, pois compromete a integridade ecológica da área protegida, com impacto sobre o regime hídrico, a fauna, a flora e a qualidade do meio ambiente como um todo.
+
+A responsabilidade do réu, atual proprietário e possuidor do imóvel, é objetiva e decorre diretamente da sua condição dominial. Como reconhecido pelo E. STJ no Tema 1.024 e consolidado na Súmula 623, "as obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credor".
+
+Trata-se de responsabilidade objetiva, orientada pela teoria do risco integral, dissociada da presença de culpa ou dolo, e que se transmite com a propriedade, como decorrência lógica do princípio da continuidade da tutela ambiental. O alegado desconhecimento da existência de APP não afasta a obrigação de reparar ou compensar o dano ambiental, dada a presunção legal de conhecimento da lei (art. 3º da LINDB) e o dever de diligência que se impõe ao adquirente de imóvel rural.
+
+2.3. Da Demolição como Medida de Recomposição Ambiental
+
+A pretensão deduzida pelo Ministério Público Federal quanto à demolição das edificações construídas em Área de Preservação Permanente (APP) não se configura como medida meramente punitiva ou de rigor excessivo, mas sim como instrumento de tutela restaurativa do meio ambiente ecologicamente equilibrado, conforme assegurado pelo art. 225 da Constituição Federal.
+
+A APP, por sua própria definição legal (art. 3º, II, da Lei nº 12.651/2012), constitui espaço territorial especialmente protegido, dotado de funções ambientais fundamentais — como a preservação dos recursos hídricos, da biodiversidade e da estabilidade geológica. No caso concreto, as intervenções promovidas no imóvel objeto da lide afetaram diretamente a faixa marginal do Rio Araguaia, curso d’água de domínio da União, o que qualifica a lesão como de relevância acentuada.
+
+Segundo os relatórios técnicos carreados aos autos, em especial o Relatório de Vistoria nº 18/2020, as intervenções ocupam, de forma consolidada, aproximadamente 1.773,00 m² de uma área total de 1.800,00 m², evidenciando o grau de comprometimento da função ecológica do local.
+
+A jurisprudência ambiental brasileira firmou-se no sentido de que a reparação in natura é prioritária no regime de responsabilidade civil ambiental. Em outras palavras, a restauração do meio ambiente à sua condição original — sempre que técnica e materialmente possível — deve ser o padrão de resposta estatal à degradação, nos moldes do art. 14, §1º, da Lei nº 6.938/81.
+
+A demolição, portanto, não representa medida extrema ou de exceção, mas sim consequência lógica e necessária da obrigação de fazer ambiental imposta ao degradador. A ideia de que construções consolidadas devem ser preservadas por razões de segurança jurídica ou interesse social não encontra respaldo no ordenamento vigente, sobretudo quando se constata que as intervenções foram realizadas sem qualquer autorização dos órgãos ambientais competentes e estão integralmente situadas em APP, cuja destinação legal é de proteção e não de ocupação humana.
+
+Permitir a manutenção de construções ilegais sobre área protegida configuraria estímulo a ocupação clandestina de áreas ambientalmente sensíveis, comprometendo a efetividade da legislação de proteção ecológica e gerando um gravíssimo efeito multiplicador da degradação.
+
+Por fim, cabe destacar que o direito de propriedade, mesmo sob a égide do art. 5º, XXII, da Constituição Federal, não é absoluto. Seu exercício deve observar, dentre outros, o princípio constitucional da função socioambiental da propriedade. O desrespeito às regras que tutelam o meio ambiente autoriza a intervenção estatal, legitimando a demolição como medida de recomposição dos ecossistemas.
+
+Portanto, a procedência do pedido de demolição é medida que se impõe, eis que se trata de instrumento indispensável à restauração do equilíbrio ecológico e de proteção ao bem jurídico ambiental.
+
+2.4 Dano Moral Coletivo – Presunção e Dever de Reparação
+
+No caso dos autos, o MPF requerer, adicionalmente às obrigações de fazer, a indenização por danos morais coletivos. Conforme o entendimento firmado pelo E. STJ no REsp n.º 1269494/MG, o dano moral coletivo é caracterizado pela violação de direitos de personalidade de uma coletividade. Trata-se de dano aferível “in re ipsa”, sendo dispensada a demonstração de prejuízos concretos e de aspectos de ordem subjetiva, bastando a constatação da degradação ambiental.
+
+Conforme vêm decidindo as Cortes do país, a quantificação dos danos coletivos deve considerar o tempo durante o qual a degradação persistirá, bem como o grau de proteção jurídica atribuído ao bem ambiental lesado, sempre à luz dos princípios da razoabilidade e da proporcionalidade.
+
+No presente caso, a ausência de quantificação dos danos ambientais materiais exige a fixação dos danos morais coletivos com base nos parâmetros acima mencionado. Nesse sentido:
+
+ADMINISTRATIVO. AÇÃO CIVIL PÚBLICA. REMESSA NECESSÁRIA. DANO
+
+AMBIENTAL . DEGRADAÇÃO DE ÁREA DE PRESERVAÇÃO PERMANENTE.
+
+EXTRAÇÃO IRREGULAR DE AREIA PARA EXTRAÇÃO MINERAL.
+
+RESPONSABILIDADE OBJETIVA. TEORIA DO RISCO INTEGRAL . OBRIGAÇÃO
+
+DE REPARAR O DANO PELO ENTE MUNICIPAL. INDENIZAÇÃO POR DANOS
+
+MORAIS COLETIVOS. CRITÉRIOS DE FIXAÇÃO. ALTERAÇÃO DO VALOR
+
+FIXADO EM SENTENÇA,A TÍTULO DE DANO MORAL . CRITÉRIOS DE
+
+PROPORCIONALIDADE E RAZOABILIDADE. REMESSA OFICIAL
+
+PARCIALMENTE PROVIDA. 1. Remessa oficial em face de sentença que julgou procedentes os pedidos do autor da ação civil pública, o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA, para condenar o réu a dar cumprimento ao Projeto Técnico de Recomposição de Área de Preservação Permanente e pagar o valor de R$ 100 .000,00 (cem mil reais) a título de ressarcimento de danos morais coletivos, devidamente corrigido. 2. O Município réu foi autuado pela extração ilegal de areia em área de preservação permanente, e tendo quitado a multa, deixou de promover a recuperação da área degradada, descumprindo termo de compromisso firmado entre o autor e o réu. Ajuizada a ação civil pública, o réu deixou transcorrer em branco o prazo para adoção das medidas necessárias à realização da perícia por ele requerida . Neste caminho, foram reputados como legítimos os laudos do processo administrativo do IBAMA, que gozam de presunção de legitimidade e de idoneidade. 3. Na hipótese, a sentença condenou o réu a dar cumprimento ao Projeto Técnico de recomposição da área degradada e em indenização de ressarcimento dos danos morais coletivos no valor de R$ 100.000,00 (cem mil reais), devidamente corrigida . 4. "O Ibama tem legitimidade para propor Ação Civil Pública que busca reparar danos ao meio ambiente, sobretudo quando afetem bem da União. A legitimação ativa resulta do disposto no art. 5º, IV, da Lei 7 .347/1985, com redação dada pela Lei 11.448/2007, que conferiu, expressamente, às autarquias, empresas públicas, fundações e sociedades de economia mista atribuição jurídica para ajuizar Ação Civil Pública"(REsp n. 1.793 .931/CE, relator Ministro Herman Benjamin, Segunda Turma, julgado em 9/2/2021, DJe de 17/12/2021.). 5. O STJ, em julgamento submetido ao rito do recurso repetitivo - Tema Repetitivo 707 -, firmou entendimento no sentido de que a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato, sendo descabida a invocação, pela parte responsável pelo dano ambiental, de excludentes de responsabilidade civil para afastar sua obrigação de indenizar . 6. A responsabilidade objetiva pelo dano ambiental tem previsão no art. 14, § 1º, da Lei n. 6 .938/1981, recepcionado pelo art. 225, §§ 2º e 3º, da Constituição Federal, impondo ao empreendedor a obrigação de prevenir os riscos à saúde e ao meio ambiente (princípio da precaução) e à recuperação integral das condições ambientais do local degradado (princípios do poluidor-pagador e da reparação in integrum). Precedentes deste tribunal. 7 . Como assentado na sentença, foi comprovada a exploração irregular de recursos minerais pelo município réu, sendo correta a condenação em cumprir a recomposição da área degradada, repise-se, conforme acordado na via administrativa, em face de descumprimento dessa medida. 8. Em relação à imposição de indenização por danos morais coletivos, a responsabilidade objetiva ambientall justificadora do dever de indenizar encontra-se pautada em três requisitos essenciais, quais sejam, a ação/omissão, o nexo causal e o dano. Observa-se, neste caso, a presença de tais requisitos a embasar a fixação da referida indenização . 9. Para quantificação do dano moral coletivo, inexistindo parâmetro legal, vez que não há dados sobre o montante necessário para recompor a área, devem ser consideradas critérios de
+
+proporcionalidade e a razoabilidade, levando-se em conta que os danos ambientais em questão decorreram de conduta ilícita da parte ré, pela prática de supressão de vegetação de área de 2000 m2 (dois mil metros quadrados) com o propósito de extração ilegal de areia. 10. No caso concreto, revela-se desproporcional e não razoável a fixação de indenização por danos morais coletivos no valor de R$ 100 .000,00 (cem mil reais), tendo em vista o tamanho da área atingida pelo ato lesivo e a possibilidade de recomposição integral da área degradada. 11. Este Tribunal Reional tem fixado o valor da indenização por danos morais em percentual referente ao valor estimado dos danos materiais (AC 0000192-29.2005 .4.01.3900, DESEMBARGADOR FEDERAL JAMIL ROSA DE JESUS OLIVEIRA, TRF1 - SEXTA
+
+TURMA, PJe 01/03/2023 PAG.) . No caso em tela, não houve a quantificação dos danos materiais, impedindo-se a utilização de tal critério para fixação da indenização em comento. 12. Dessa forma, reputa-se razoável, na espécie, a fixação do valor da indenização por danos morais coletivos no montante de R$ 20.000,00 (vinte mil reais), a ser destinado conforme estabelecido na sentença . 13. Remessa Oficial parcialmente provida.
+
+(TRF-1 - (REO): 00239196720164013500, Relatora: DESEMBARGADORA FEDERAL ROSANA NOYA ALVES WEIBEL KAUFMANN, Data de Julgamento:
+
+02/08/2024, DÉCIMA-SEGUNDA TURMA, Data de Publicação: PJe 02/08/2024 PAG PJe 02/08/2024 PAG)
+
+Na hipótese dos autos, considerando se tratar de dano em APP, com área total de 1.800,00 m², fixo os danos morais coletivos em R$ 5.000,00 (cinco mil reais), a serem destinados ao Fundo de Defesa dos Direitos Difusos, como determina o art. 13 da Lei nº 7.347/1985.
+
+III - DISPOSITIVO
+
+Com base da fundamentação exposta, julgo PROCEDENTES os pedidos da parte autora, na forma do art. 487, inc. I, do Código de Processo Civil, para:
+
+a) condenar Thiago de Resende Fleury a demolir as edificações apontadas no Relatório de Vistoria nº 18/2020 do IBAMA (Id 1543892868), bem como a retirar os materiais e entulhos delas decorrentes, no prazo de 30 (trinta) dias, contados da intimação desta sentença;
+
+b) condenar Thiago de Resende Fleury a promover a recuperação integral da área degradada, observando as seguintes medidas:
+
+i. Elaboração e apresentação de Programa de Regularização Ambiental – PRA ao IBAMA ou ICMBio, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+ii. O programa de regularização deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que o IBAMA e/ou ICMBio e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença. O IBAMA terá o prazo de 60 (sessenta) dias para aprovar o referido PRA, desde que de acordo com as normas ambientais; e
+
+iii. O requerido deve comunicar, por escrito, o Ministério Público Federal (MPF), com atribuição na área, da submissão do projeto de recuperação da área desmatada ao IBAMA, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+d) condenar Thiago de Resende Fleury ao pagamento de indenização, a título de danos morais coletivos, no valor de R$ 5.000,00 (cinco mil reais), destinado ao Fundo de Defesa dos Direitos Difusos, no prazo de 30 (trinta) dias, contados da intimação desta sentença.
+
+O descumprimento e o atraso injustificado no cumprimento das obrigações acima dispostas serão penalizados com multa diária de R$ 500,00 (quinhentos reais).
+
+Condeno a parte requerida em custas processuais, nos termos do art. 82 do Código de Processo Civil. Deixo de condená-la em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ - RESP 201202166746, RESP 201101142055).
+
+Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Brasília/DF, na data da assinatura.
+
+Letícia Alves Bueno Pereira
+
+Juíza Federal Substituta em auxílio
+
+Assinado eletronicamente por: LETICIA ALVES BUENO PEREIRA - 09/04/2025

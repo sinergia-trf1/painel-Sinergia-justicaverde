@@ -1,0 +1,186 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-203
+Ação penal · Insignificância e tipicidade · Condenação parcial
+Processo: 1001598-27.2020.4.01.3000
+Juízo: não identificado (Rio Branco/AC)
+Tipo: Sentença tipo D · Data: não identificada
+Resultado: Condenação parcial
+Temas: Insignificância e tipicidade; Desmatamento, flora e madeira; Prescrição e extinção da punibilidade
+Pontos enfrentados: Dosimetria da pena; Art. 38 a 50-A da Lei 9.605 (flora); Terra pública e Terra Legal; Prescrição
+Municípios citados: Manoel Urbano
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Acre
+
+1a Vara Federal Cível e Criminal da SJAC
+
+SENTENÇA TIPO "D"
+
+PROCESSO: 1001598-27.2020.4.01.3000
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:DEOCLEBER RAMALHO
+
+REPRESENTANTES POLO PASSIVO: MICHAEL HENRIQUE SHIRABAYASHI DA SILVA - R08293
+
+SENTENÇA
+
+I - RELATÓRIO
+
+Trata-se de ação penal em que se imputa a DEOCLEBER RAMALHO a prática dos crimes previstos nos arts. 48 e 50-A, c/c o art. 53, II, alínea "d", da Lei n.0 9.605/1998 - Lei de Crimes Ambientais e art. 20 da Lei n.0 4.947/1966, na forma do art. 70 do CP, sob a alegação de que o réu, no período de 29 de setembro de 2017 a 17 de setembro de 2019, desmatou 380,6 hectares de floresta nativa do bioma amazônico, em terras de domínio público da União, localizadas na Gleba Afluente, no município de Manoel Urbano/AC, sem autorização do órgão competente (ID 413847407).
+
+O MPF não ofertou proposta acordo de não persecução penal ou de suspensão processual (ID 413847407).
+
+A denúncia foi recebida em 17/03/2021 (id 473684937).
+
+Citado no dia 17/06/2021 (id 1207555788), o acusado apresentou defesa escrita (id 1226235746), na qual alegou que "não há substrato mínimo nas acusações formuladas na inicial, porquanto o Parquet Federal não traz indícios suficientes de autoria dos delitos imputadoS'. Durante a instrução processual, foi ouvida a testemunha arrolada pela acusação Antônio C/ebson da Silveira Lima. Em continuidade o MPF desistiu da oitiva da testemunha Jailson Valdemiro de Almeida (id 1750319585). Por fim, foi realizado o interrogatório do réu.
+
+O Ministério Público Federal, em alegações finais, requereu a condenação do acusado, alegando terem sido comprovadas a autoria e a materialidade do crime (id 1 803177844). O acusado, a seu turno, sustentou, no mérito, atipicidade da conduta do art. 20 da Lei n.0 4.947/1966, estado de necessidade e do erro de proibição escusável e inaplicabilidade da causa de aumento prevista no art. 53, inciso II, alínea "d", da Lei no 9.605/1998. (id 2135229425). Passo à fundamentação (art. 93, IX, da Constituição Federal).
+
+II - FUNDAMENTAÇÃO
+
+De início, saliento que a inicial acusatória não padece de qualquer defeito, pois todos os requisitos do art. 41 do CPP foram preenchidos. O fato criminoso foi exposto de maneira clara, não existindo qualquer prejuízo para a defesa do acusado, que a exerceu plenamente. Também não há que se falar em ausência de justa causa, pois a narrativa inicial veio acompanhada de lastro probatório mínimo, consubstanciado no Relatório de Apuração de Infrações Administrativas Ambientais (id 192053376).
+
+Passo à análise do mérito.
+
+DO CRIME DE IMPEDIMENTO DE REGENERAÇÃO NATURAL DE FLORESTA - ART. 48 DA LEI N.0 9.605/1998
+
+Quanto ao delito tipificado no art. 48 da Lei 9.605/98, cuja pena de detenção varia de seis meses a um ano, ressalto ser desnecessária a análise do mérito, visto que fulminada a pretensão punitiva pelo decurso do tempo, impondo-se o reconhecimento da prescrição. Isso porque o curso do prazo prescricional, interrompido com o recebimento da denúncia em 17.03.2021, consumou-se em 17.03.2025, ou seja, 04 anos depois (art. 109, V, CP), sem que tenha sido publicada eventual sentença condenatória.
+
+DO CRIME DE INVASÃO, COM INTENÇÃO DE OCUPAR, DE TERRAS PÚBLICAS DA UNIÃO - ART. 20 DA LEI N.0 4.947/1966
+
+Segundo a acusação, em junho de 201 8, DEOCLEBER Uinvadiu" terra pública da União, situada na Gleba Federal Afluente, no município de Manoel Urbano/AC, com intenção de ocupá-la. No entanto, conforme se depreende da própria denúncia, o réu apresentou "contrato particular de compra e venda" celebrado com Vanderlei Moreira de Souza e Claudete Araújo Teobaldo de Souza, por meio do qual adquiriu a posse de 673 hectares de terra no município de Manoel Urbano, não havendo notícia de uso da força para que fosse realizada a invasão. A imputação baseia-se exclusivamente na ocupação de área pertencente à União, mas sem qualquer indicação de ato invasivo em sentido penal, tampouco de dolo específico quanto à natureza pública do bem. A própria denúncia reconhece que o acusado apresentou documentação particular referente à aquisição da gleba, o que afasta, de modo categórico, o dolo exigido pelo tipo.
+
+Nesse mesmo sentido é o entendimento do TRFI :
+
+PROCESSUAL PENAL E PENAL. INVASÃO DE TERRAS DESTINADAS À
+
+REFORMA AGRÁRIA. NECESSIDADE DE USO DA FORÇA
+
+PARA CONFIGURAÇÃO DO CRIME.ATIPICIDADE DA CONDUTA. APELAÇÃO
+
+PROVIDA. 1. Trata-se de apelação interposta pela defesa contra a sentença que julgou procedente a pretensão punitiva estatal para condenar o Réu pela prática do crime descrito no art. 20, parágrafo único, da Lei 4.947/1966. 2. A ação tipificada no art. 20 da Lei 4.947/1966 consiste em invadir, entrar à força para fins de ocuparterra pertencente à União. A mera ocupação de área pertencente à União não constitui ilícito penal.
+
+Precedentes
+
+deste Tribunal:
+
+0003477-70.2018.4.01.3804,
+
+RSE
+
+Desembargadora Federal Monica Sifuentes, e-DJFI 31/01/2020; RSE 0000948- 78.2018.4.01.3804, Desembargador Federal Cândido Ribeiro, e- DJFI 28/10/2019; RSE 1000472-64.2020.4.01.3606, Juiz Federal BRUNO APOLINÁRIO, PJe 23/06/2022.3. In casu, na esteira da imputação constante na denúncia, que não faz menção-ao-empr.ego-de-yio.lêncja para entrada na área, as provas produzidas em juízo, consubstanciadas na oitiva de testemunhas e no interrogatório do acusado, confirmaram os indícios de ocupação irregular pela empresa do Réu, não havendo, contudo, mínima
+
+menção ao emprego de força para a entrada na área do assentamento. 4.
+
+A absoluta carência de elementos comprobatórios do uso de força, indispensável à caracterização do crime atribuído ao Acusado (invasão), revela a atipicidade da conduta, pondo em xeque até mesmo a justa causa para a persecução penal. Imperiosa, portanto, a absolvição do Réu. 5.
+
+Apelação provida para absolver o Réu, considerando inclusive a ampla devolutividade do recurso. (TRF-I - ACR 0002403-51.2013.4.01.3902, JUÍZA FEDERAL OLÍVIA MÉRLIN SILVA (CONV.), TRFI - TERCEIRA TURMA, PJe 13/05/2024) (grifamos).
+
+Diante disso, com fundamento no art. 386, inciso III, do Código de Processo Penal, absolve-se o réu DEOCLEBER RAMALHO da imputação relativa ao art. 20 da Lei n.0 4.947/1966. DO CRIME DE DESMATE DE FLORESTA EM TERRAS DE DOMÍNIO PÚBLICO, SEM AUTORIZAÇÃO DO ÓRGÃO COMPETENTE - ART. 50-A DA LEI N.0 9.605/1998
+
+Narra a denúncia que no período entre 29 de setembro de 2017 e 17 de setembro de 2019,DEOCLEBER RAMALHO desmatou 380,6 hectares de floresta nativa do bioma amazônico, em terras de domínio público da União, localizadas na Gleba Afluente, no município de Manoel Urbano/AC, sem autorização do órgão competente. E, ainda, que:
+
+O desmatamento foi efetuado mediante uso de motosserras, com o objetivo de converter áreas de vegetação nativa em pastagens exóticas para criação de gado e no período de seca, o que agrava o crime ambiental (art. 15, II, alínea "a" e art. 53, II, "d", da Lei n. 9.605/98).
+
+O delito irrogado ao denunciado exibe a seguinte redação típica:
+
+Art. 50-A. Desmatar, explorar economicamente ou degradar floresta, plantada ou nativa, em terras de domínio público ou devolutas, sem autorização do órgão competente:
+
+(Incluído pela Lei no 11 .284, de 2006)
+
+(https://www.planalto.gov.br/ccivil_03/_At02004- 2006/2006/Lei/L11284.htm#art82)
+
+Pena - reclusão de 2 (dois) a 4 (quatro) anos e multa.
+
+(Incluído pela Lei
+
+no 1 1 .284, de 2006) (https://www.planalto.gov.br/ccivil_03/_At02004- 2006/2006/Lei/L11284.htm#art82)
+
+A materialidade delitiva está provada pelos seguintes documentos: (i) Auto de Infração e Relatório de Fiscalização, lavrado pelo IBAMA (fls. 5/27 do IP); (ii) Laudo de Pericial Criminal n.0 210/2020 (fls. 51 / 70 do IP); (iii) Termo de depoimentos de fl. 78 do IP; (iv) prova testemunhal e interrogatório em juízo.
+
+Durante a fase inquisitorial, o réu confessou ter contratado trabalhadores para realizar a supressão de vegetação nativa na área denominada "Colocação Machadão", afirmando ter pago pelo serviço de derrubada de mata em valor equivalente a R$ 1.200,00 por alqueire. Essa confissão foi reiterada durante o interrogatório judicial, em que o acusado confirmou a prática do desmate com a finalidade de utilizar a área para criação de gado.
+
+A conduta confessa encontra respaldo direto nos elementos materiais do processo, especialmente o Laudo de Perícia Criminal Federal n.0 210/2020, que demonstrou a supressão de 387,78 hectares de floresta nativa entre 2017 e 2019, mediante substituição por pastagem exótica.
+
+Ademais, os agentes do IBAMA que fiscalizaram a área identificaram o acusado como responsável direto pela propriedade, sendo confirmada a ausência de qualquer tipo de autorização ambiental para a intervenção realizada. O uso do imóvel para atividade pecuária restou confirmado inclusive
+
+com a declaração do próprio réu de que mantém rebanho bovino no local, o que evidencia o fim econômico da conduta, afastando eventual alegação de subsistência como justificativa. Nesse sentido, cito trechos do Laudo de Perícia Criminal Federal n. 210/2020, que delineiam a materialidade delitiva (grifei):
+
+Depreende-se da análise das imagens no Mapa 3 que:
+
+c) Entre 02/09/2017 e 17/1 0/2018 (Quadro O, observa-se que o desmatamento de floresta nativa passou para um total de 387,19 hectares (57,53% da área total da propriedade). Ou seja, foram desmatados cerca de 379,46 hectares neste período. Nessa imagem, as regiões com coloração verde mais escuro representam a vegetação não desmatada (floresta nativa), já as de verde mais claro indicam áreas com a possível colonização de forrageiras típicas de pastagem;
+
+d) Entre as datas de 17/10/2018 e 17/09/2019 (Quadro D), observa-se que houve um desmatamento de 0,6 hectares na área examinada. Chegando a um total de 387,78 hectares desmatados de floresta nativa até essa última data (57,61% da área total da propriedade).
+
+Além disso, a alegação defensiva de estado de necessidade, segundo a qual o réu desmatou para garantir o sustento familiar, não encontra amparo suficiente nos autos. A extensão da área degradada, a contratação de terceiros para a execução da atividade e a destinação econômica da propriedade indicam uma finalidade empresarial ou comercial, e não de mera sobrevivência. No mais, o réu deixou claro em audiência que a conduta tinha por fim incrementar o seu patrimônio. O dolo, entendido como a vontade livre e consciente de praticar a conduta descrita no tipo penal, resta configurado pela ação deliberada do acusado ao promover, com pleno conhecimento da ilicitude, o desmatamento de floresta em terra pública federal, sem qualquer respaldo legal. Por fim, não há nos autos qualquer indicativo de que o réu tenha incorrido em erro de proibição escusável. Ao contrário, o conhecimento das normas mínimas exigíveis de qualquer possuidor ou ocupante de terras rurais, aliado ao fato de que o acusado não buscou qualquer processo formal de regularização junto ao órgão competente, reforça a reprovabilidade da conduta. Portanto, comprovadas a materialidade, a autoria e o dolo, impõe-se a condenação de DEOCLEBER RAMALHO pela prática do crime previsto no art. 50-A da Lei n.0 9.605/1998. III - DA DOSIMETRIA DAS PENAS
+
+Na forma do art. 59, do CP e do art. 60, da L9.605/98, passo ao exame das circunstâncias judiciais. No que concerne à culpabilidade, é normal à espécie. Não possui registro de maus antecedentes (artigo 60, II, da Lei 9.605/98); conduta social aparentemente dentro da normalidade; a personalidade não pode ser aquilatada pelos elementos constantes dos autos; os motivos do crime são inerentes; as circunstâncias são desfavoráveis considerando que desmatamento ocorreu na Amazônia, cuja floresta é vital para o equilíbrio ecológico, precedente STJ - AgRg no AgRg no AREsp: 1814644 PA: as consequências do crime merecem ser negativadas, porquanto foram vulnerados 380,6 hectares de vegetação nativa, não podendo ser censurado com o mesmo rigor aquele que desmata 1 hectare e aquele que desmata 380,6; não há falar no caso em comportamento da vítima.
+
+Sabe-se que as circunstâncias judiciais possuem um quantum indeterminado pela legislação, situando-se no campo da discricionariedade fundamentada do magistrado. Porém, buscando estabelecer uma parametrização (contribuindo para a segurança jurídica), inclino-me em acolher, como regra, os padrões adotados pelo STJ para o trato de casos similares.
+
+Aplico, portanto, o critério para atribuir o peso de 1/8 para o intervalo entre a pena mínima e a pena máxima abstratamente cominadas. Nesse sentido:
+
+DIREITO PENAL. AGRAVO EM RECURSO ESPECIAL. DOSIMETRIA DA PENA.
+
+TRÁFICO DE DROGAS E ASSOCIAÇÃO. PORTE ILEGAL DE ARMA.
+
+CIRCUNSTÂNCIAS VALORADAS NEGATIVAMENTE EM RAZÃO DA
+
+QUANTIDADE E VARIEDADE DE DROGAS APREENDIDAS. FUNDAMENTAÇÃO
+
+IDÔNEA. AUMENTO DE 1/8 SOBRE O INTERVALO ENTRE AS PENAS MÍNIMA
+
+E MÁXIMA. POSSIBILIDADE. AGRAVO CONHECIDO. RECURSO ESPECIAL
+
+NÃO PROVIDO. l. Caso em exame 1. Agravo em recurso especial interposto contra decisão que inadmitiu recurso especial, no qual se alega erro na dosimetria da pena em ação de revisão criminal, especificamente na valoração negativa da quantidade e qualidade das drogas apreendidas e na majoração da pena. 2. O Tribunal de Justiça julgou parcialmente procedente a revisão criminal, mantendo a valoração negativa das circunstâncias do crime de tráfico devido à quantidade e variedade de drogas apreendidas.ll. Questão em discussão 3. A questão em discussão consiste em saber se a valoração negativa das circunstâncias judiciais e a majoração da pena na dosimetria foram adequadamente fundamentadas e se respeitaram os princípios da razoabilidade e proporcionalidade. III.
+
+Razões de decidir 4. A fundamentação utilizada para a valoração negativa das circunstâncias judiciais foi considerada idônea, uma vez que a quantidade e variedade de drogas apreendidas justificam a reprimenda mais acentuada.5. A jurisprudência do Superior Tribunal de Justiça permite certa discricionariedade ao julgador na dosimetria da pena, desde que observados os critérios de razoabilidade e proporcionalidade, o que foi respeitado no caso concreto .6. Não se constatou flagrante ilegalidade ou teratologia na decisão do Tribunal de Justiça, que seguiu a jurisprudência consolidada desta Corte Superior, inclusive no que se refere ao critério utilizado para majoração da pena, 1/8 sobre o intervalo entre as penas mínima e máxima cominadas ao delito. IV. Dispositivo 7. Recurso não provido. (STJ - AREsp: 2466661 AL 2023/0336815-3, Relator.: Ministra DANIELA TEIXEIRA, Data de Julgamento: 17/1 2/2024, T5 - QUINTA TURMA, Data de Publicação: DJe 27/12/2024) Copiar ementa A partir dessa análise, fixo a pena-base em 2 anos e 9 meses de reclusão e 13 dias-multa. Na segunda fase da dosimetria da pena, entendo presente a atenuante da confissão, que, quando "for utilizada para a formação do convencimento do julgador, o réu fará jus à atenuante prevista no art. 65, III, d, do Código Penal" (Súm. 545, STJ).
+
+Assim, a pena intermediária fica fixada em 2 anos, 3 meses e 15 dias de reclusão e 11 dias-multa. Na terceira fase, entendo não aplicável a causa de aumento do art. 53, II, alínea "d", da Lei n.0 9.605/1998, uma vez que não ficou comprovado que o crime foi cometido em época de seca ou inundação.
+
+Em via de consequência, à míngua de causas de aumento e ou diminuição, portanto, torno definitiva a pena em 2 (dois) anos, 3 meses e 15 dias de reclusão e 11 dias-multa. Quanto à multa, fixo em R$365,93, em razão da adoção dos seguintes parâmetros: i) 11 dias-multa, considerando à pena privativa de liberdade fixada; ii) o valor do salário-mínimo à época dos fatos (R$ 998,00; iii) a situação econômica da pessoa imputada numa escala de 1/30 a 5 salários-mínimos, a qual defino em 1/30, tendo em vista ausência de informações acerca da situação econômica do réu.
+
+Ante 0 exposto, JULGO PARCIALMENTE PROCEDENTE 0 pedido veiculado na denúncia para: a)Declarar EXTINTA A PUNIBILIDADE do réu DEOCLEBER RAMALHO em relação à imputação do crime do art. 48 da Lei n.0 9.605/1998, uma vez que foi alcançado pela prescrição, nos termos do art. 107, IV, do Q;
+
+b)ABSOLVER o réu DEOCLEBER RAMALHO da imputação do crime do art. 20 da Lei n.0 4.947/1966, nos termos do art. 386, III, do CPP;
+
+c) CONDENAR 0 réu DEOCLEBER RAMALHO à pena de 2 (dois) anos, 3 meses e 15 dias de reclusão e 11 dias-multa, cada dia-multa fixado em 1/30 do salário-mínimo vigente ao tempo do fato, a teor do art. 49, S 10 do Código Penal, pela prática do delito previsto no art. 50-A da Lei 9.605/98. O regime inicial será o aberto, nos termos do art. 33, 520 "c" do CP.
+
+Em face do disposto no art. 44, incisos I e III, e S 20, segunda parte, c/c o art. 45, S 10, e art. 46, todos do Código Penal, e ainda considerando os motivos que levaram à fixação da pena, preenchendo o réu os requisitos do art. 44 do CP, não havendo motivo suficiente para deixar de proceder à substituição, concedo-lhe esse benefício, substituindo a pena privativa de liberdade por duas restritivas de direito:
+
+a) prestação pecuniária, que, tendo em vista a condição econômica do apenado e, principalmente, a área desmatada, fixo o valor em R$ 30.000,00 (trinta mil reais), a ser depositado em conta única do juízo.
+
+b) prestação de serviços à comunidade, correspondente a uma hora de tarefa por dia de condenação, na forma do artigo 46, S 30, do CP, em local a ser indicado pelo juízo da execução penal.
+
+Deixo de conceder a suspensão condicional da pena em razão da substituição realizada (art. 77, III, do Código Penal).
+
+Fixo valor mínimo à guisa de reparação de danos (CPP, art. 387, IV c/c L9605/98, art. 20), no importe de R$ 3.382.897,03, a ser devidamente acrescido de juros de mora e indexação monetária desde a data do evento danoso (201 9), conforme Manual de Cálculos da Justiça Federal.
+
+Com fundamento no art. 804 do Código de Processo Penal e no art. 6.0 da Lei n. 9.289/1996, condeno o réu ao pagamento das custas e despesas processuais.
+
+Após o trânsito em julgado: Expeça a guia de recolhimento definitiva e encaminhem-se os autos para distribuição no SEEU.
+
+No SEEU: a) comunique-se à autoridade policial e ao Tribunal Regional Eleitoral, para os fins do artigo 15, III, da Constituição Federal; b) oficie-se ao órgão de estatística, para os fins do artigo 809 do CPP.
+
+Publique-se. Registre-se. Intimem-se.
+
+MAÍRA MICAELE DE GODOI CAMPOS
+
+Juíza Federal Substituta em auxílio
+
+ID do documento:
+
+IMPRIMIR
+
+2504221542526350000C
+
+GERAR PDF

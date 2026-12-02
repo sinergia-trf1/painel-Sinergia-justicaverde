@@ -1,0 +1,228 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-325
+Ação civil pública · Desmatamento, flora e madeira · Improcedência
+Processo: 1006895-60.2021.4.01.3200
+Juízo: não identificado (Manaus/AM)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Improcedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Prova, perícia e imagens de satélite; Obrigação de fazer e recuperação da área
+Pontos enfrentados: Cadastro Ambiental Rural (CAR); Nexo causal; Imagens de satélite (PRODES/DETER); Obrigação propter rem; Dano moral coletivo; Recuperação da área e PRAD; Responsabilidade objetiva e risco integral; Projeto Amazônia Protege
+Municípios citados: Lábrea, Pauini
+Texto integral como publicado no PJe (lido por OCR de cópia digitalizada; confira no PJe antes de transcrever). Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária do Amazonas
+
+7 a Vara Federal Ambiental e Agrária da SJAM
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1006895-60.2021.4.01.3200
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:MANASA MADEIREIRA NACIONAL SA
+
+REPRESENTANTES POLO PASSIVO: ANDRE LUIS DE SA CARLOS PORTELA - PE29068 e ANTONIO SYLVIO NOVAES DOURADO JUNIOR - PE29343 SENTENÇA
+
+l. RELATÓRIO
+
+O Ministério Público Federal ajuizou Ação Civil Pública por dano ambiental em face de MANASA Madeireira Nacional S.A., com a finalidade de responsabilização pelo desmatamento ilegal de área de floresta primária no município de Lábrea/AM. O autor alega, em resumo, a ocorrência de desmatamento ilegal de 149 hectares de floresta nativa na Amazônia, identificado no ano de 2018, sem autorização do órgão ambiental competente. A área afetada está situada no município de Lábrea, Estado do Amazonas, com coordenadas aproximadas de latitude -8.73710614665 e longitude -66.7346402372, inserida em região de floresta primária. O Ministério Público Federal requereu a condenação da ré à reparação integral dos danos ambientais identificados. Requereu ainda a recuperação da área desmatada ilegalmente, por meio de medidas de recomposição florestal, e a responsabilização objetiva da empresa requerida, nos termos da Política Nacional do Meio Ambiente (Lei no 6.938/81) e da jurisprudência consolidada dos Tribunais Superiores.
+
+Em 21/11/2022 foi indeferido o pedido liminar de inversão do ônus da prova (id 1396812769), ressalvando que a matéria será oportunamente examinada na fase de saneamento do feito, garantindo-se o contraditório e a manifestação da parte adversa. Determinou-se, ainda, a inclusão formal do IBAMA no polo ativo, na qualidade de assistente simples do Ministério Público Federal, com a consequente retificação da autuação processual. A audiência de conciliação foi expressamente dispensada e foi determinada a citação da requerida, MANASA Madeireira Nacional S.A.
+
+A parte requerida, MANASA Madeireira Nacional S.A., apresentou contestação (id 2085447647). Em sede preliminar, suscitou a ilegitimidade passiva ad causam, sob a alegação de que a empresa encerrara suas atividades na região amazônica há mais de 30 anos, não possuindo qualquer vínculo atual com a área mencionada na inicial. Sustenta que não mantém funcionários, filiais, receitas operacionais ou qualquer operação no Estado do Amazonas desde o início da década de 1990. Anexou documentação fiscal e societária comprobatória, bem como citou provas testemunhais produzidas em outros processos judiciais (autos no 1003028-98.2017.4.01.3200 e no 1002035-84.2019.4.01.3200), nos quais se teria reconhecido o encerramento das atividades da empresa na Amazônia. No mérito, relatou seu histórico institucional, informando que foi fundada em 1940 e que atualmente desenvolve atividade florestal apenas na região Sul do Brasil, com o cultivo de Pinus taeda e Pinus elliottii, possuindo, inclusive, certificação do Forest Stewardship Council (FSC). Ressaltou que o projeto "Castanheiras", último de sua atuação na Amazônia, foi encerrado no início dos anos 1990, não tendo mais qualquer operação na área ou responsabilidade sobre esta. Requer a improcedência total dos pedidos.
+
+A parte ré juntou depoimentos colhidos em outras ações (id 2141385542, 2141385566, 2141385587 e 2141385603).
+
+O magistrado deferiu o compartilhamento de prova testemunhal emprestada proveniente dos autos no 1003028- 98.2017.4.01.3200 e no 1002035-84.2019.4.01.3200, relativas às testemunhas Francisco das Chagas Alves, Paulo de Carvalho Lacombe e Jonas Bezerra Lima (id 2153928957).
+
+O Ministério Público Federal apresentou alegações finais, reiterando os fundamentos jurídicos e fáticos da ação civil pública ajuizada para responsabilização da empresa MANASA Madeireira Nacional S.A. pelo desmatamento ilegal de 149 hectares de floresta nativa, localizado no município de Lábrea/AM, com base em imagens de satélite do Projeto PRODES
+
+dados
+
+extraídos
+
+do Cadastro Ambiental Rural
+
+CAR n
+
+o 1302405—
+
+A6F760C244FF4EC096AD9D8859B6FEBF. Diante do conjunto probatório, o Ministério Público Federal reiterou seus pedidos iniciais, requerendo a condenação da requerida à restauração da área degradada, correspondente a 149 hectares de floresta nativa. Subsidiariamente, o pagamento do valor equivalente à recomposição ambiental, fixado em R$ 10.742,00 por hectare, com base na Nota Técnica do IBAMA. Pediu ainda a indenização por danos morais coletivos, em valor a ser arbitrado judicialmente.
+
+A requerida, MANASA Madeireira Nacional S.A., apresentou razões finais reafirmando sua ilegitimidade passiva ad causam. Impugnou a cumulação de pedidos de obrigação de fazer (recuperação da área) com pedido subsidiário de indenização pecuniária de igual valor, alegando tratar-se de hipótese de bis in idem. Quanto ao pedido de indenização por dano moral coletivo, sustentou sua inexistência no caso concreto, por ausência de repercussão significativa no tecido social. E o relatório.
+
+II. FUNDAMENTAÇÃO
+
+1. Inicialmente, observa-se que, contra o requerido existem mais de 100 (cem) outras ações civis públicas tramitando somente nesta Vara, do Projeto Amazônia Protege, ajuizada pelo MPF e pelo IBAMA, em que figura no polo passivo, ora sozinha, ora com outros requeridos.
+
+Contudo, em vez de ajuizar diversas ações contra a mesma pessoa, os autores poderiam identificar os desmatamentos perpetrados por cada um e ajuizar a ação correspondente em um mesmo processo, a fim de evitar questões como, por exemplo, litispendência, entre outros.
+
+Há que se destacar que, para fins de reunião de vários desmatamentos em uma mesma ação civil pública contra um mesmo responsável (providência recomendável para fins de economia processual, concentração de mesmas teses em uma única ação, e eliminação do risco de decisões conflitantes em uma mesma situação fático-jurídica), bastaria aos autores identificar que se tratava de clarões de desmatamento de uma mesma área contígua (mesma fazenda ou mesma chave eletrônica CAR, ou mesma gleba pleiteada em regularização fundiária, ou mesma matrícula imobiliária), mesmo lapso temporal (mesmo ano de detecção do desmatamento) e mesmo responsável pela área, o que não foi feito pelos autores. A litigância estratégica não se confunde com a litigância predatória, essa última capaz de inviabilizar a tempestiva prestação jurisdicional, mormente em matéria ambiental, cujo decurso do tempo pode agravar o dano ambiental ou perenizar seus efeitos deletérios. Feitas essas considerações, passo à análise do mérito.
+
+2. Como dito acima, trata-se de ação civil pública que discute responsabilidade por dano ambiental, provocado por desmatamento ilegal em gleba federal localizada em Lábrea/AM, em uma área de 149 hectares de Floresta Amazônica, consoante mapas e coordenadas geográficas que instruem a inicial (id 505201900).
+
+3. Das pretensões à responsabilidade civil por dano ambiental
+
+O meio ambiente ecologicamente equilibrado é direito fundamental que impõe ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações, nos termos do art. 225 da CF/88. Esse direito/dever fundamental é reconhecidamente atrelado ao direito humano à vida e à dignidade da pessoa humana, este último enquanto fundamento da República Federativa do Brasil (artigo 10, III da CF/88).
+
+A estatura constitucional do dever de preservar o meio ambiente ecologicamente sadio e equilibrado torna igualmente necessária uma sistemática jurídica capaz de transformar em realidade o preceito constitucional, razão pela qual as atividades consideradas lesivas ao meio ambiente sujeitam o infrator a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados, consoante o S 30 do citado artigo 225 da CF/88. Logo, todo aquele que causa dano ao meio ambiente, direta ou indiretamente, fica sujeito à tríplice responsabilidade. A lide versa sobre danos ambientais ocasionados pelo desmatamento de 149 hectares de Floresta Amazônica, sem autorização da autoridade competente, no município de Lábrea/AM, cuja autoria foi atribuída ao requerido. Em verdade a gleba recai diretamente sobre área que, há praticamente duas décadas, faz parte do Projeto de Assentamento Monte, no sul do Amazonas.
+
+O desmatamento e respectivo dano ambiental estão comprovados. A constatação do desmatamento em apreço fez parte do Projeto Amazônia Protege, para tornar públicos os dados de áreas ilegalmente desmatadas, com vistas a evitar a sua utilização econômica; bem como evitar a sua regularização fundiária.
+
+A área desmatada foi visualizada a partir de imagens obtidas pelo projeto PRODES/INPE, mediante o monitoramento por satélite do desmatamento por corte raso na Amazônia Legal, com utilização de "tecnologia geoespacial em que se pode identificar com precisão cirúrgica a área desmatada e sua extensão". Os demonstrativos de alteração na cobertura vegetal (id 505201900) corroboram a constatação de supressão de cobertura vegetal (materialidade do ilícito), com indicação da quantidade de área desmatada, bem como mediante comparativo de imagens de evolução do desmatamento. Está provada a conduta ilícita consistente em desmatamento ilegal e não autorizado (vide mapas, demonstrativos de cobertura florestal, imagens de satélite e demais dados constantes dos documentos id 505201900), que causou dano ambiental, afetando o equilíbrio do ecossistema amazônico, a adequada preservação de sua biodiversidade, com riscos aos recursos hídricos e ao ciclo hidrológico, além da possibilidade de alteração drástica e irreversível do clima do planeta, com incidência direta em Gleba Federal, que hoje está afetada ao Projeto de Assentamento Monte. Assim, está comprovada a conduta ilícita e o dano ambiental correlato, consistentes em desmatamento ilegal de Floresta Amazônica, com degradação da floresta, sem autorização da autoridade competente.
+
+A autoria da degradação teria sido apurada por consultas a cadastros públicos (tais como Cadastro Ambiental Rural — CAR, SIGEF — INCRA, SNCI — INCRA, e Terra Legal), a despeito da ausência de apresentação desses documentos e resultados de consulta pelos autores.
+
+Ao prestar informações, o IPAAM relatou que não expediu autorização para a prática de desmatamento na área em apreço. Informou que tal constatação foi fruto de pesquisa em seu sistema de autorizações expedidas para empreendimentos nos municípios de Apuí, Boca do Acre, Canutama, Lábrea, Manicoré, Novo Aripuanã e Pauiní, e arquivos de controle de entrada e saída de processos das gerências que emitem Licenças de Supressão Vegetal Única (LAU), cujos resultados foram cruzados com os dados do desmatamento em tela, "não sendo evidenciado nenhum polígono autorizado que justapõem aos fiscalizados pelo IBAMA".
+
+Quanto à regularidade da atividade que envolva o meio ambiente, destaque-se que o art. 26 da Lei n.
+
+12.651/2012 (Código Florestal) prevê a necessidade prévia de autorização do órgão ambiental competente para a prática de desmatamento, in verbis:
+
+Art. 26 A supressão de vegetação nativa para uso alternativo do solo, tanto de domínio público como de domínio privado, dependerá do cadastro do imóvel no CAR, de que trata o art. 29, e de prévia autorização do órgão estadual competente do Sisnama. Assim, a área desmatada foi visualizada a partir de imagens obtidas pelo projeto PRODES/INPE, mediante o monitoramento por satélite do desmatamento por corte raso na Amazônia Legal, com utilização de "tecnologia geoespacial em que se pode identificar com precisão cirúrgica a área desmatada e sua extensão".
+
+O Demonstrativo de Alteração na Cobertura Vegetal corroborou a constatação de supressão de cobertura vegetal (materialidade do ilícito), com indicação da quantidade de área desmatada no período de 11/07/2017 a 27/04/2019, bem como mediante comparativo de imagens de evolução do desmatamento. Logo, está provado o desmatamento de Floresta Amazônica, com os danos ambientais daí decorrentes.
+
+Quanto à imputação do evento danoso, consoante fundamentação acima, observa-se que foram lavrados contra terceiro (Manoel Assunção Bonifácio da Silva) o Auto de Infração n. 9086347-E (id 505201900 - p. 22), de 2014, por destruir 86 hectares de floresta sem autorização do órgão ambiental, com aplicação de multa de R$ 430.000,00. Na mesma data foi lavrado contra o terceiro o Termo de Embargo n. 634492-E (id 505201900 - p. 23). Por outro lado, observa-se o CAR n. AM- 1302405-A6F760C244FF4EC096AD9D8859B6FEBF em nome da requerida (id 505201900, p. 3). Quanto a essa informação, a requerida apenas alegou estar fora da região há mais de duas décadas, e que o CAR possui informações
+
+meramente declaratórias, não podendo servir de base para a responsabilização ambiental. Ademais, limitou-se a negar a autoria do desmatamento, imputando o efetivo desmatamento a terceiros posseiros do próprio projeto de assentamento Monte.
+
+Como dito, a Manasa nega a autoria do desmatamento, expondo que a área desmatada pertenceria à União/lNCRA. Aqui é preciso pontuar algumas premissas.
+
+Primeiro, a responsabilidade civil ambiental não se confunde com a responsabilidade administrativa ambiental, sendo dela independente, consoante leitura conjunta do art. 225, S30 da CRFB e art. 30 da Lei n. 9.605/98. Nesse sentido, desnecessária a aplicação de sanção administrativa ambiental para fins de possibilitar a discussão acerca da responsabilidade civil ambiental. Aliás, tratam-se de regimes distintos de responsabilidade (enquanto a responsabilidade civil é objetiva e regida pela teoria do risco, a responsabilidade administrativa possui viés subjetivo, de acordo com jurisprudência predominante, vide EREsp 1.318.051/RJ, Rel. Ministro Mauro Campbell Marques, Primeira Seção, julgado em 08/05/2019, DJe 12/06/2019).
+
+Em segundo lugar, a responsabilidade civil ambiental por desmatamento não está condicionada apenas à condição jurídica de proprietário/possuidor do respectivo imóvel. Aliás, grande parte do desmatamento verificado no estado do Amazonas recai sobre áreas públicas federais. Para fazer surgir o dever de reparar basta ter concorrido para o dano ambiental, direta ou indiretamente.
+
+4. Resta saber do vínculo da requerida com a área desmatada, ou com o desmatamento em si, para fins de identificação de nexo causal e delimitação de eventual responsabilidade.
+
+Apesar de a requerida atribuir a culpa a terceiros, a empresa declarou-se proprietária/possuidora da área quando do cadastro no CAR. Essa área foi desmatada sem as licenças necessárias para a atividade.
+
+Há nos autos indicativos de que a empresa não exerce a posse efetiva da área, há anos afetada pelo INCRA à reforma agrária.
+
+Ainda que o CAR não seja o documento hábil para provar a autoria e, tampouco, a propriedade de imóvel rural (enquanto direito real), trata-se de registro público autodeclaratório no qual o declarante deixa patente o seu interesse em ocupar, explorar economicamente, possuir elou adquirir a propriedade de determinado imóvel rural, o que o pode transformá- 10 em presumível interessado no desmatamento e exploração econômica, bem como interessado na consolidação futura do direito de propriedade.
+
+A testemunha Francisco das Chagas Alves, cujo depoimento colhido em outra ação foi anexado pela Manasa e aceito como prova emprestada (id 2153928957 e 2141385566), declarou que, atualmente, não possui qualquer vínculo com a empresa, e que trabalhou nela por doze anos, de 1977 a 1989, e que foi o penúltimo funcionário da empresa no Amazonas. Que, depois de, aproximadamente, seis meses, saiu o último funcionário da empresa no Amazonas. Que a atividade da empresa era a castanha, reflorestamento, e não madeira. Que o projeto da Manasa na região era o reflorestamento, e não havia derrubada. Afirmou que a floresta ficava intacta. Que plantaram cerca de um milhão e duzentas mil mudas de castanhas. Que, depois que a empresa saiu da região, ela não contratou ninguém nem praticou qualquer atividade na área. Que a sede da Manasa ficava no Rio Seruni, distante cerca de 22 km do Município de Pauini/AM. Que, pelo rio, o caminho fica mais distante. Que, após a saída da empresa, apareceram invasores na área e efetuaram desmatamento. Afirmou que a empresa não autorizou nem praticou o desmatamento. Que, depois de 32 anos, recentemente apareceu uma comitiva da Manasa no local.
+
+A Manasa também juntou o depoimento de Paulo Lacombe, diretor-presidente da empresa, que foi ouvido como informante do juízo em outra ação (id 2141385587 e 2141385603). Este declarou que, atualmente, a empresa não possui atividade, nem faturamento, nem funcionários, sendo apenas detentora dos imóveis de matrícula n. 436, registrado no cartório do Município de Pauini/AM, e n. 317, registrado no cartório de Lábrea/AM. Informou que a empresa iniciou os investimentos no Amazonas em 1974, quando adquiriu o imóvel de matrícula n. 317. Essa matrícula n. 317 englobava a matrícula n. 436. Afirmou que houve um desmembramento, sendo criada a matrícula n. 436 e que esse desmembramento aconteceu por volta do ano de 2012. Afirmou que a empresa possuía interesse na produção de castanhas; que a empresa havia descoberto uma genética para produzir a castanha em apenas 25 anos, ao invés de 50 anos, que seria a produção normal. Que a empresa investiu na região de 1975 a 1984, empregando cerca de 250 funcionários. Afirmou que a Manasa possui 9 acionistas no total, sendo 8 acionistas pessoas físicas e um acionista que é o espólio da genitora do informante. Que a empresa encerrou suas operações de fato na amazônia por volta dos anos de 1984 a 1987, retirando-se da área e abandonando os investimentos que havia feito, onde foram plantados cerca de três milhões de castanheiras, retornando à atividade original, que é o reflorestamento de pinus, no Estado do Paraná. Que a empresa possuía atividade no Amazonas, Bahia, Santa Catarina e Paraná, chegando a possuir cerca de 20 ou 30 filiais pelo Brasil. Afirmou que a empresa não opera desde 2010 a 2012. Que a empresa é, basicamente, detentora de ativos, e que esses ativos estão para ser vendidos. Que a extinção/baixa das filiais na amazônia ocorreu há cerca de dois anos, porém, as operações no Amazonas encerraram-se por volta de 1987. Afirmou que, por volta dos anos 2000, houve a CPI da Grilagem, que cancelou alguns títulos de registro imobiliário, tendo os registros imobiliários da empresa Manasa sido cancelados. Então a empresa ajuizou ações, por volta do ano de 2010, a fim de revalidar o registro dos imóveis. Afirmou que as matrículas foram reconhecidas como injustamente canceladas e foram revalidadas. Que, durante o período em que as matrículas foram canceladas, o INCRA fez um assentamento (PA Monte) sobrepondo a matrícula n. 317. Que essa área possui, aproximadamente, 100 mil hectares e que a maioria das ações civis públicas em trâmite nesta vara está no assentamento PA Monte, do INCRA, na FLONA do lquiri e na
+
+RESEX do Médio Purus. Que, durante o período em que a empresa saiu da região, não houve tentativa de arrendamento das terras e que o foco estava no saneamento da empresa. Informou que existem áreas indígenas sobrepondo a área da Manasa, que foram demarcadas após 1974 e que a empresa ainda não buscou judicialmente resolver essas questões de desapropriação. Que a FLONA do lquiri originou-se de um decreto da segunda metade dos anos 90, assim como a demarcação de terras indígenas. Essas sobreposições aconteceram posteriormente à compra da área pelo então proprietário da Manasa, Sr. Lupattelli.
+
+A Manasa sustentou que a empresa encerrou suas atividades na Amazônia no início dos anos 90. Não obstante, a narrativa das inúmeras ações judiciais por ela iniciadas, discutindo a reativação de matrícula dos imóveis, reversão de cancelamento de matrículas imobiliárias, validade da aquisição do imóvel entre particulares, dentre outras circunstâncias, deixa patente o interesse da Manasa em tornar-se proprietária de áreas que hoje estão sobre franco ataque de grilagem e desmatamento.
+
+Como já reiterado nos autos, as áreas desmatadas pertencem à União, consoante farta documentação dos autos, porquanto o desmatamento ocorreu no interior do Projeto de Assentamento Monte.
+
+Há nos autos prova de que o CAR da Manasa, incidente sobre área federal, estaria suspenso (não cancelado) (id 2085447652). Nas imagens de satélite, observa-se a evolução da destruição da área desmatada (id 505201900). A insistência da Manasa em reaver o imóvel que, segundo sua declaração junto ao CAR (Num. 39518561), possui área de 1.301.531 ,9760 ha (um milhão, trezentos e um mil, quinhentos e trinta e um hectares, noventa e sete ares e sessenta centiares), de registro CAR AM-1302405-A6F7.60C2.44FF.4ECO.96AD.9D88.59B6.FEBF, conduz à conclusão de que, logrando êxito, deverá assumir o passivo ambiental existente na integralidade da área, dada a natureza propter remdo dever de recuperação do dano ambiental.
+
+Acerca da natureza propter rem da obrigação de reparar dano ambiental, é a jurisprudência do STJ, hoje materializada na Súmula 623, segundo a qual "As obrigações ambientais possuem natureza propter rem, sendo admissível cobrá-las do proprietário ou possuidor atual e/ou dos anteriores, à escolha do credoE'. Vide entendimento consolidado, verbis:
+
+"As obrigações ambientais ostentam caráter propter rem, isto é, são de natureza ambulante, ao aderirem ao bem, e não a seu eventual titular. Daí a irrelevância da identidade do dono — ontem, hoje ou amanhã —, exceto para fins de imposição de sanção administrativa e penal" (EResp 218.781/PR, Rel. Herman Benjamin; RESP 1.090.968/SP, Rel. Luiz Fux,• RESP 926.750/MG, Rel. Castro Meira; RESP 1.179.316/SP, Rel. Teori Zavascki; RESP 343.741/PR, Rel. Franciulli Netto,• RESP 264.173/PR, Rel. José Delgado; RESP 282.781/PR, Rel. Eliana Calmon).
+
+O fato que é a empresa declarou, por meio do CAR, o interesse em possuir elou que é proprietária de diversas áreas no Estado do Amazonas, áreas estas que vêm sofrendo forte desmatamento e degradação ambiental, passivos ambientais que deverão ser assumidos por quem quer que assuma a posse ou propriedade desses imóveis, ou que pretenda reaver indenizações por desapropriação indireta.
+
+Dito isso, o que se observa em relação à empresa Manasa é que, desde o início da década de 1990 e até a presente data, a empresa não exerce posse nem propriedade da área, embora reivindique esses direitos, conforme as informações acima mencionadas sobre ações judiciais. Além disso, a sobreposição de CAR juntada no ID 310910894, a certidão de propriedade da área de ID 5826439, além da comprovação de assentamento do INCRA no local (ID 5826446) confirmam os argumentos da MANASA de ausência de responsabilidade pelo desmatamento da área.
+
+Seria desarrazoada a imputação de nexo de causalidade do desmatamento à MANASA, se a empresa não exerce a relação fática de posse e se nunca exerceu a relação de direito de propriedade (eis que são terras federais); além de estar ausente da região em que houve o desmatamento há quase 30 anos.
+
+Observo que aqui não se está discutindo dolo ou culpa, mas tão somente a ausência de nexo de causalidade entre o dano e a conduta da empresa, já que este último requisito da responsabilidade é inexistente no presente caso, seja por ação ou omissão do dever de agir:
+
+RECURSO ESPECIAL REPETITIVO. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. NÃO OCORRÊNCIA. RESPONSABILIDADE
+
+CIVIL AMBIENTAL. AÇÃO INDENIZATÓRIA. DANOS EXTRAPATRIMONIAIS. ACIDENTE AMBIENTAL. EXPLOSÃO DO NAVIO
+
+VICUÑA. PORTO DE PARANAGUÁ. PESCADORES PROFISSIONAIS. PROIBIÇÃO DE TEMPORÁRIA DE PESCA. EMPRESAS
+
+ADQUIRENTES DA CARGA TRANSPORTADA. AUSÊNCIA DE RESPONSABILIDADE. NEXO DE CAUSALIDADE NÃO
+
+CONFIGURADO.
+
+3. Consoante a jurisprudência pacífica desta Corte, sedimentada inclusive no julgamento de recursos submetidos à sistemática dos processos representativos de controvérsia (arts. 543-C do CPC/1973 e 1.036 e 1.037 do CPC/2015), "a responsabilidade por dano ambiental é objetiva, informada pela teoria do risco integral, sendo o nexo de causalidade o fator aglutinante que permite que o risco se integre na unidade do ato" (RESP no 1.374.284/MG).
+
+4. Em que pese a responsabilidade por dano ambiental seja objetiva (e lastreada pela teoria do risco integral), faz-se imprescindível, para a configuração do dever de indenizar, a demonstração da existência de nexo de causalidade apto a vincular o resultado lesivo efetivamente verificado ao comportamento (comissivo ou omissivo) daquele a quem se repute a condição de agente causador.
+
+[...](REsp n. 1.596.081/PR, relator Ministro Ricardo Villas Bôas Cueva, Segunda Seção, julgado em 25/10/2017, DJe de 22/11/2017.)
+
+Diante disso, no presente momento e na época do desmatamento, não há relação jurídica que comprove que a MANASA tenha posse ou propriedade sobre a área, não sendo possível atribuir-lhe responsabilidade pela reparação dos danos. Isso não significa que, caso eventualmente a MANASA obtenha o título da área ou a posse, ela não terá responsabilidade pela reparação dos danos ao local, uma vez que essas situações são diferentes.
+
+Explico melhor. Não estando na região Amazônica desde o início da década de 1990 e não possuindo registro de propriedade da área, a MANASA não pode ser responsabilizada por eventos pretéritos, pois não é e não era, na época dos fatos, _ possuidora do local desmatado, bem como não lhe era atribuído dever legal de proteção que teria sido descumprido por omissão. Por outro lado, caso venha a adquirira osse ou ro riedade da área em face da obri ação propter rem (que acompanha o bem
+
+desmatado será da empresa:
+
+PROCESSUAL CIVIL E AMBIENTAL. AÇÃO CIVIL PÚBLICA. DESMATAMENTO NA AMAZÔNIA. ESTADO DO PARÁ.
+
+RESPONSABILIDADE CIVIL PELA DEGRADAÇÃO AMBIENTAL. ILEGITIMIDADE PASSIVA AD CAUSAM EXISTÊNCIA DO DANO. IMPOSSIBILIDADE DE REVISÃO DE DOCUMENTOS PÚBLICOS. MAPAS E IMAGENS DE SATÉLITE. ART. 405 DO CÓDIGO DE PROCESSO CIVIL DE 2015. SÚMULA 7 DO STJ.
+
+1. O Tribunal de origem afirma que a jurisprudência do STJ atribui, sob o influxo da teoria do risco integral, natureza objetiva, ilimitada, solidária, propter rem e imprescritível à responsabilidade civil ambiental. Nesse sentido: RESP 1.644.195/SC, Relator Ministro Herman Benjamin, Segunda Turma, DJe 8/5/2017; e AgRg no RESP 1421163/SP, Rel. Ministro Humberto Martins, Segunda Turma, DJe 17/11/2014. Transcreve precedente da Segunda Turma: "a obrigação civil de reparar o dano ambiental é do tipo propter rem, porque, na verdade, a própria lei já define como poluidor todo aquele que seja responsável pela degradação ambiental - e aquele que, adquirindo a propriedade, não reverte o dano ambiental, ainda que não causado por ele, já seria um responsável indireto por degradação ambiental (poluidor, pois)" (RESP 1.251.697/PR, Rel. Ministro Mauro Campbell Marques, Segunda Turma, DJe 17/4/2012).
+
+2. Segundo o acórdão recorrido, inexiste direito adquirido à degradação. O novo proprietário assume o ônus de manter a integridade do ecossistema protegido, tornando-se responsável pela recuperação, mesmo que não tenha contribuído para o desmatamento ou destruição. Precedentes do STJ.
+
+3. Quanto aos documentos apontados no recurso, forçoso concluir que analisar as questões trazidas pela parte recorrente implica o revolvimento do conteúdo fático-probatório dos autos, o que é vedado nesta estreita via, ate a incidência da Súmula 7 do STJ: "A pretensão de simples reexame de prova não enseja recurso especial. "
+
+4. Acrescente-se que, consoante o art. 405 do CPC/2015, laudo, vistoria, relatório técnico, auto de infração, certidão, fotografia, vídeo, mapa, imagem de satélite, declaração e outros atos elaborados por agentes de qualquer órgão do Estado possuem presunção (relativa) de legalidade, legitimidade e veracidade, por se enquadrarem no conceito geral de documento público. Tal qualidade jurídica inverte o ônus da prova, sem impedir, por óbvio, a mais ampla sindicância judicial. Por outro lado, documento público ambiental, sobretudo auto de infração, não pode ser desconstituído por prova judicial inconclusiva, dúbia, hesitante ou vaga, mais ainda quando realizada muito tempo após a ocorrência do comportamento de degradação do meio ambiente.
+
+5. Em época de grandes avanços tecnológicos, configuraria despropósito ou formalismo supérfluo negar validade plena a imagens de satélite e mapas elaborados a partir delas. Ou, em casos de desmatamento apontados por essas ferramentas altamente confiáveis,
+
+exigir a realização de prova testemunhal ou pericial para corroborar a degradação ambiental.
+
+6. Recurso Especial parcialmente conhecido e, nessa parte, não provido. (RESP n. 1.778.729/PA, relator Ministro Herman Benjamin, Segunda Turma, julgado em 10/9/2019, DJe de 11/9/2020.)
+
+Nesse ponto, ressalto que o reconhecimento da ausência de responsabilidade da empresa pelo desmatamento não afasta eventual dever de recuperação da área, caso a requerida venha a obter a posse ou a propriedade do bem futuramente, em razão da notícia de ações judiciais em que pleiteia esse direito.
+
+Quanto ao pedido de indenização por danos morais coletivos ambientais, é relevante o estudo jurídico apresentado pelo doutrinado Délton Winter de Carvalho:
+
+"O dano ambiental extrapatrimonial ou moral, por sua vez, consiste nos prejuízos de natureza não patrimonial (valores de ordem espiritual, ideal e moral) ocasionados ao indivíduo (aspecto subjetivo) ou à sociedade (aspecto objetivo), em razão dos danos 16
+
+ocasionados ao meio ambiente . Tratando-se o dano moral de uma espécie de lesão a direito personalíssimo, como lesão a direito fundamental (quer individual quer coletivo), a sua relação com o meio ambiente é cristalina17. Assim, quando a ofensa ao meio ambiente acarreta transtornos imateriais, pode haver a configuração de um dano moral ambiental. O dano moral por degradação ambiental pode apresentar uma dupla caracterização, seja como dano moral individual, seja como dano moral coletivo. Em síntese, a doutrina leciona que dano moral ambiental consiste em 'todo o prejuízo não patrimonial ocasionado à sociedade ou ao indivíduo, em virtude da lesão ao meio ambiente
+
+Assim, quando uma agressão ao patrimônio ambiental acarreta a desvalorização imaterial do meio ambiente ecologicamente equilibrado ou a perda da qualidade de vida das presentes e futuras gerações, tem-se o dano ambiental extrapatrimonial coletivo ou transindividual, decorrente do sentimento negativo sentido por uma coletividade em razão da violação de valores imateriais coletivos [...], este consiste naqueles danos ambientais que comprometem os interesses não patrimoniais de uma comunidade, tais como a lesão a um monumento histórico, danos à paisagem ambiental ou a um monumento natural de relevância local, danos ambientais em cidades de vocação (eco)turística etc.".
+
+Logo, o dano moral não se restringe à dor, sofrimento ou tristeza, devendo ser analisada a gravidade da violação jurídica, seja no tocante à percepção individualizada de cada vítima ou em relação à carga de valores que envolvem determinado grupo, de ordem social, econômica e cultural, possuindo, por isso, caráter reparatório.
+
+Outrossim, o dano moral deve ser compreendido como a lesão injusta e intolerável a interesses ou direitos cuja titularidade pertença a toda a sociedade, considerada em seu todo ou em qualquer de suas expressões — grupos, classes ou categoria de pessoas. Nesse sentido é o posicionamento recente do TRF da 1 a Região: Apelação 00328735320124013400,
+
+Des. Federal Kassio Nunes Marques, Sexta Turma, e-DJFI data: 12/02/2016; Apelação, Juiz Federal Evaldo de Oliveira Fernandes, Quinta Turma, e-DJFI data: 25/02/2016; Apelação 00328735320124013400, Des. Federal Kassio Nunes Marques, Sexta Turma, e-DJFI data: 12/02/2016.
+
+No presente caso, a requerida, não obstante possuir a pretensão jurídica sobre a área, não teria concorrido diretamente para o desmatamento ilícito. Se não contribuiu diretamente para a devastação (a corte raso) de 149 hectares de floresta, não há indicativos de que tenha sido beneficiada pela conduta ilícita, ainda que mantenha interesse futuro e eventual sobre a área. Por este motivo, o pedido de indenização por dano moral coletivo deverá ser indeferido. Nessa linha: PROCESSUAL CIVIL E ADMINISTRATIVO. AÇÃO CIVIL PÚBLICA. "PROJETO AMAZÔNIA PROTEGE". MPF E IBAMA.
+
+DEGRADAÇÃO AMBIENTAL. PROJETO DE ASSENTAMENTO INSTITUÍDO PELO INCRA NA ÁREA DEGRADADA NA DÉCADA DE
+
+1990. PROVA DA INEXISTÊNCIA DE NEXO DE CAUSALIDADE. EMPRESA COM ATIVIDADES ENCERRADAS HÁ MAIS DE 30
+
+ANOS NA REGIÃO. FATOS ATRIBUÍVEIS AO INCRA E A ALGUMAS PESSOAS FÍSICAS. APELAÇÃO E REMESSA NECESSÁRIA DESPROVIDAS. 1. Trata-se de apelação interposta pelo MPF e remessa necessária em face de sentença que, em ação civil pública, julgou improcedente o pedido para condenar a requerida em obrigação de fazer, consistente em recompor a área degradada e em apresentar PRAD em face de desmatamento não autorizado em área de floresta nativa, bem como em indenização por danos materiais e danos morais coletivos. 2. A sentença julgou improcedente o pedido da inicial, ao fundamento de que não havia relação jurídica comprovando que a requerida tivesse a posse ou propriedade sobre a área, desde a época do desmatamento até o presente momento, considerando que não mais exercia as suas atividades na região desde a década de 1990 e nem possui registro da terra. 3. Os documentos que instruem a exordial, especificamente o Demonstrativo de Alteração na Cobertura Vegetal, com os registros de autos de infração e os termos de embargos da área relacionada a desmatamentos em datas diversas, não consta, em nenhum deles, o nome da requerida Manasa Madeiras S.A. como autuada por infração ambiental, constando, entretanto, os nomes de outras pessoas físicas. Na relação de supostos infratores ambientais apresentada pela parte autora não está elencado o nome da requerida (ID 403729116). 4. Embora tenha sido comprovado o desmatamento ilegal na área no ano de 2016, o fato é que restou provado nos autos que a apelada não foi a responsável pelos atos que resultaram nos danos ambientais registrados, ainda que ela tenha tido a intenção de reaver a propriedade décadas após o encerramento das suas atividades ao que se depreende dos autos, até agora infrutífera, com eventual registro no CAR em nome da referida empresa, para fins de afirmação de pretensão de natureza dominial, em superposição com outros alegados proprietários. 5. A Teoria do Risco Integral, embora aplicável à responsabilidade por dano ambiental, não é um passe incondicional e livre para que se responsabilize quaisquer demandados por danos ambientais, sendo aplicada em consonância com a existência do nexo causal como elemento indispensável à responsabilização do indicado poluidor, tal como definido pelo STJ no Tema Repetitivo no. 681. 6. É de se ressaltar que, na espécie, não se trata de quebra do vínculo de causalidade com base na excludente de responsabilidade civil por fato de terceiro com aplicação bem restrita na seara ambiental , mas, sim, em razão da absoluta inexistência de qualquer vínculo que permitiria à demandada o exercício fático de quaisquer dos poderes de domínio sob a área degradada, considerando a existência dos assentamentos lá criados e estabelecidos há décadas pelo INCRA, em faixa de terra da União, após o encerramento das atividades da requerida. 7. Apelação e remessa necessária desprovidas. Sentença mantida.
+
+(AC 1002078-21.2019.4.01.3200, JUÍZA FEDERAL JAQUELINE CONESUQUE GURGEL DO AMARAL, TRFI - DÉCIMA-SEGUNDA TURMA, PJe 31/08/2024 PAG.)
+
+PROCESSUAL CIVIL E ADMINISTRATIVO. AÇÃO CIVIL PÚBLICA. "PROJETO AMAZÔNIA PROTEGE". MPF E IBAMA.
+
+DEGRADAÇÃO AMBIENTAL. PROJETO DE ASSENTAMENTO INSTITUÍDO PELO INCRA NA ÁREA DEGRADADA NA DÉCADA DE
+
+1990. PROVA DA INEXISTÊNCIA DE NEXO DE CAUSALIDADE. EMPRESA COM ATIVIDADES ENCERRADAS HÁ MAIS DE 30
+
+ANOS NA REGIÃO. FATOS ATRIBUÍVEIS AO INCRA E A ALGUMAS PESSOAS FÍSICAS. APELAÇÃO E REMESSA NECESSÁRIA DESPROVIDAS. 1. Trata-se de apelação interposta pelo MPF e remessa necessária em face de sentença que, em ação civil pública, julgou improcedente o pedido para condenar a requerida em obrigação de fazer, consistente em recompor a área degradada e em apresentar PRAD em face de desmatamento não autorizado em área de floresta nativa, bem como em indenização por danos materiais e danos morais coletivos. 2. A sentença julgou improcedente o pedido da inicial, ao fundamento de que não havia relação jurídica comprovando que a requerida tivesse a posse ou propriedade sobre a área, desde a época do desmatamento até o presente momento, considerando que não mais exercia as suas atividades na região desde a década de 1990 e nem possui registro da terra. 3. Nos documentos que instruem a exordial, especificamente o Demonstrativo de Alteração na Cobertura Vegetal, com os registros de autos de infração e os termos de embargos da área relacionada a desmatamentos em datas diversas, não consta, em nenhum deles, o nome da requerida Manasa Madeiras S.A. como autuada por infração ambiental, constando, entretanto, os nomes de cinco pessoas físicas. Na relação de supostos infratores ambientais apresentada pela parte autora não está elencado o nome da requerida (ID 403729116). 4. Embora tenha sido comprovado o desmatamento ilegal na área no ano de 2016, o fato é que restou provado nos autos que a apelada não foi a responsável pelos atos que resultaram nos danos ambientais registrados, ainda que ela tenha tido a intenção de reaver a propriedade décadas após o encerramento das suas atividades ao que se depreende dos autos, até agora infrutífera, com eventual registro no CAR em nome da referida empresa, para fins de afirmação de pretensão de natureza dominial, em superposição com outros alegados proprietários. 5. A Teoria do Risco Integral, embora aplicável à responsabilidade por dano ambiental, não é um passe incondicional e livre para que se responsabilize quaisquer demandados por danos ambientais, sendo aplicada em consonância com a existência do nexo causal como elemento indispensável à responsabilização do indicado poluidor, tal como definido pelo STJ no Tema Repetitivo no. 681. 6. É de se ressaltar que, na espécie, não se trata de quebra do vínculo de causalidade com base na excludente de responsabilidade civil por fato de terceiro com aplicação bem restrita na seara ambiental mas, sim, em razão da absoluta inexistência de qualquer vínculo que permitiria à demandada o exercício fático de quaisquer dos poderes de domínio sob a área degradada, considerando a existência dos assentamentos lá criados e estabelecidos há décadas pelo INCRA, em faixa de terra da União, após o encerramento das atividades da requerida. 7. Apelação e remessa necessária desprovidas. Sentença mantida.
+
+(AC 1003035-90.2017.4.01.3200, DESEMBARGADOR FEDERAL ALEXANDRE JORGE FONTES LARANJEIRA, TRFI - DÉCIMA- SEGUNDA TURMA, PJe 02/09/2024 PAG.)
+
+III. DISPOSITIVO
+
+Ante o exposto, JULGO IMPROCEDENTES os pedidos contidos na inicial, resolvendo o mérito (art. 487, I do CPC). Nesse ponto, ressalto que o reconhecimento da improcedência neste processo não afasta o dever legal de recuperação da área, caso a empresa venha a obter a posse ou a propriedade do imóvel.
+
+Sem condenação em honorários (STF, RE 428.324/DF; STJ, EREsp. 895.530/PR; STJ, Agint no RESP 1531504/CE; STJ, Agint no AREsp 996.192/SP; STJ, Agint no AREsp 432.956/RJ; STJ, Agint no RESP 1.531.578/CE; STJ, AgRg noAREsp n. 272107/RJ).
+
+Intimem-se.
+
+Cristina Lazzari Souza
+
+Juíza Federal Substituta em Auxílio à 7 a Vara Federal da SJAM MANAUS, 7 de abril de 2025.
+
+ID do documento:
+
+IMPRIMIR
+
+25040717125867000000020755447
+
+GERAR PDF

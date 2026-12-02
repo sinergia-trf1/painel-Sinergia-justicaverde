@@ -1,0 +1,180 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-100
+Ação civil pública · Desmatamento, flora e madeira · Procedência parcial
+Processo: 1000134-91.2019.4.01.3908
+Juízo: Vara Federal Cível e Criminal da SSJ de Itaituba-PA (Itaituba/PA)
+Tipo: Sentença tipo A · Data: 08/04/2025
+Resultado: Procedência parcial
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Nexo causal; Cadastro Ambiental Rural (CAR); Obrigação propter rem; Imagens de satélite (PRODES/DETER)
+Municípios citados: Trairão
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Itaituba-PA
+
+Vara Federal Cível e Criminal da SSJ de Itaituba-PA
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000134-91.2019.4.01.3908
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria) e outros POLO PASSIVO:SEBASTIAO RODRIGUES DE OLIVEIRA
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de Ação Civil Pública proposta pelo Ministério Público Federal - MPF em face de SEBASTIAO RODRIGUES DE OLIVEIRA com a finalidade de atribuir-lhe responsabilidade por danos morais e patrimoniais ao meio ambiente.
+
+Narra a exordial que conforme laudo pericial elaborado pelo IBAMA e/ou pelo MPF em 2018 houve desmatamento ilegal de floresta primária na região amazônica abrangendo um total de 135,51 hectares situado no Município de Trairão/PA, com as coordenadas de latitude -4,71696165038 e longitude -55,6627289522 no centróide da área desmatada, detectado pelo PRODES/2018.
+
+Alega que o demandado SEBASTIAO RODRIGUES DE OLIVEIRA é responsável pelo desmatamento de 80,22 hectares segundo dados do CAR.
+
+A presente ação utilizou como metodologia o parecer técnico nº 885/2017 - SEAP/PGR, que avaliou os dados publicados pelo Instituto de Pesquisas Espaciais - INPE, por meio do Projeto PRODES, que consiste no monitoramento por satélite do desmatamento por corte raso na Amazônia Legal ocorridos após o ano de 2017, por meio desse projeto foi identificado o desmatamento de 51135, hectares, desse total 80,22 hectares estão cadastradas em nome do réu, segundo dados do CAR.
+
+Ao final, requereu: a) que seja o requerido condenado ao cumprimento da obrigação de pagar quantia certa, correspondente ao dano material derivado do desmatamento no montante de R$ 861.723,24; b) que seja condenado ao pagamento de indenização por dano moral coletivo difuso no montante de R$ 430.861,62; c) que seja
+
+condenado a obrigação de fazer, consistente em recompor a área degradada (80,22 hectares) mediante sua não utilização para que seja propiciada a regeneração natural, bem como apresentação de PRAD perante a autoridade administrativa competente.
+
+Juntou documentos.
+
+Em decisão de id. 42178468, foi determinada a intimação do MPF e do IBAMA para emendar a inicial e apresentar documentos produzidos pelo corpo técnico do IBAMA e do MPF, bem como para indicar, de forma detalhada, a área objeto do pedido de obrigação de fazer consistente na recomposição. O MPF apresentou manifestação (id. 53044952), assim como o IBAMA (id. 58834054).
+
+Em decisão de id. 77299075, a inicial foi recebida e determina a citação dos réus para apresentarem contestação, bem como especificar as provas que pretendem produzir.
+
+O réu foi citado (ID 2128116065), mas não apresentou contestação, motivo pelo qual decretada a sua revelia (ID 2145029269).
+
+Na sequência, o MPF informou que não possui interesse em produção de outras provas e requereu julgamento antecipado da lide (ID 2148852865), assim como o IBAMA (ID 2148984131). O réu não apresentou manifestação.
+
+É o relatório.
+
+II. FUNDAMENTAÇÃO
+
+2.1. O MEIO AMBIENTE E SUA PROTEÇÃO. DEVER DE RECOMPOSIÇÃO
+
+DA ÁREA DEGRADADA.
+
+A Constituição Federal preceitua, no art. 225, caput, que todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+
+O meio ambiente equilibrado é um bem difuso e está inserido entre os chamados direitos humanos de terceira geração. É constitucionalmente definido como de uso comum do povo e, portanto, diverso dos bens que o integram, adquirindo natureza própria. Assim, uma pessoa poderá ser eventualmente proprietária de um imóvel e sua cobertura vegetal, mas toda a coletividade terá o direito ao uso sustentável daqueles recursos naturais, segundo a legislação ambiental. O final do dispositivo impõe a todos o dever de defendê-lo, estabelecendo um pacto intergeracional, o qual se deve respeitar.
+
+O dano ambiental, por sua vez, pode ser descrito como um prejuízo causado ao meio ambiente por uma ação ou omissão humana, que afeta de modo negativo o direito fundamental ao meio ambiente ecologicamente equilibrado, e por consequência atinge, também de modo negativo, todas as pessoas, de maneira direta ou indireta.
+
+Quanto à obrigação de reparar o dano causado, a própria Constituição Federal em seu art. 225, § 3º, estabeleceu que as condutas e atividades consideradas
+
+lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados; e, textualmente, resguardou especial tratamento à Floresta Amazônica, senão vejamos:
+
+Art. 225. (...)
+
+§ 4º - A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+
+Note-se que a responsabilidade pela reparação dos danos ambientais adere à propriedade, como obrigação propter rem, sendo possível cobrar do atual proprietário/possuidor condutas derivadas de danos provocados pelos proprietários antigos ou terceiros. Portanto, o dever fundamental de recomposição e recuperação ambiental pode ser exigido de qualquer pessoa.
+
+No caso em análise, está comprovado que o réu é o proprietários/possuidor d o i m ó v e l r u r a l , c o n f o r m e r e g i s t r o d o C A R - P A - 1 5 0 8 0 5 0 - AFA61C88531A433CBD9B254E5273FB6E (id. 32589138 - Pág. 1), local onde ocorreu a destruição de 80,22 hectares de floresta, sem autorização do órgão ambiental competente.
+
+A obrigação de reparar os danos ambientais é propter rem, ou seja, seguem a propriedade. Desse modo, a alegação do requerido de que não foi responsável pelo desmatamento não ilide sua responsabilidade sobre o ilícito ambiental.
+
+De acordo com o Superior Tribunal de Justiça (RECURSO ESPECIAL Nº 1.953.359 – SP), as obrigações ambientais possuem natureza propter rem, sendo possível exigi-las, à escolha do credor, do proprietário ou possuidor atual, de qualquer dos anteriores, ou de ambos, ficando isento de responsabilidade o alienante cujo direito real tenha cessado antes da causação do dano, desde que para ele não tenha concorrido, direta ou indiretamente. Portanto, de acordo com a tese firmada pelo STJ, o anterior titular de direito real, que causou o dano, também se sujeita à obrigação ambiental.
+
+Ademais, o dano ambiental, destruição de 80,22 hectares de floresta primária no interior da Amazônia, está amplamente comprovado por meio do demonstrativo de alteração da cobertura vegetal (id. 32589138).
+
+Desse modo, a reparação do dano ambiental se impõe em relação ao réu (80,22 hectares de floresta primária no interior da Amazônia), conforme as coordenadas dos vértices da área desmatada – PRODES 625172 (id. 32589138), devendo ele elaborar projeto de reflorestamento da área desmatada.
+
+Cumpre realçar que não há nos autos elementos que demonstrem que a restauração in natura da área (art. 2º, XIV, Lei nº 9.985/00) não seja viável.
+
+O projeto de reflorestamento deve ser elaborado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença, o qual deve
+
+ser submetido à imediata aprovação do IBAMA/ICMBio, que deverá analisá-lo e aprová-lo no prazo de 60 (sessenta) dias, mediante concomitante comunicação ao Ministério Público Federal (MPF), em Santarém/PA.
+
+O referido projeto deve conter cronograma, com etapas definidas – não superior a 1 (um) ano - para a restauração ambiental, a fim de que o IBAMA/ICMBio e/ou o MPF verifique(m) o efetivo cumprimento do projeto.
+
+RESPONSABILIDADE CIVIL PELO DANO AMBIENTAL
+
+A ocorrência e a extensão do dano ambiental são incontroversos.
+
+A responsabilidade civil pelo dano ambiental é, nos termos do art. 225, § 3º, da CF/88 c/c art. 14, § 1º, da Lei n.º 6.938/81, objetiva e solidária.
+
+A responsabilidade civil objetiva caracteriza-se pelo fato de que, para fins de cominação da sanção civil de indenização, basta, tão somente, a comprovação da conduta do autor, do dano ambiental e do nexo de causalidade entre a conduta do autor e o dano ambiental, mostrando-se, então, irrelevante o elemento subjetivo do dolo ou da culpa por parte do poluidor.
+
+Por outro turno, a responsabilidade civil solidária caracteriza-se pelo fato de que a sanção civil da indenização pode ser imputada, em pé de igualdade e de forma integral, a todos aqueles que, de qualquer forma, tenham contribuído para a consumação do dano ambiental, pouco importando, aqui, a maior ou a menor participação do poluidor para o ato lesivo, bem como a maior ou menor instrução do poluidor a respeito de sua atividade predatória do meio-ambiente. Enfim, estando comprovada a autoria da lesão ao meio-ambiente, quem quer que seja o poluidor, sempre, tem o dever legal e constitucional de arcar com a responsabilidade civil ambiental em sua inteireza.
+
+Pois bem. No caso em questão, não há prova de que o réu praticou a conduta (art. 70 da lei nº 9.605/98) que resultou no dano ambiental objeto dos presentes autos e nem do nexo causal entre suposta conduta e o dano ambiental apontado.
+
+Observe-se que o dano foi imputado a ele tão somente em razão de ser o proprietário/possuidor da área em questão. Além disso, não houve quaisquer diligências complementares no sentido de evidenciar a conduta cometida pelo réu e o nexo causal deste com o dano ambiental apontado.
+
+Cabe ressaltar que a revelia tem efeito de confissão fática. Todavia, os fatos devem ser apresentados e provados, o que não ocorreu no presente caso.
+
+É certo que o ato administrativo tem presunção de legitimidade, mas essa presunção se coaduna com o direito administrativo, no qual há prevalência do interesse público sobre o privado, não podendo o autor aproveitar dessa presunção para efeito de prova no âmbito civil e penal.
+
+O autor deve comprovar através de provas (documentos, perícias e testemunhas) todos os elementos da responsabilidade civil ambiental, quais sejam, conduta comissiva ou omissiva, o dano e nexo de causalidade, sendo desnecessária a
+
+prova do dolo ou culpa, em razão da responsabilidade objetiva.
+
+Assim, deve o juiz sopesar as provas efetivamente apresentadas nos autos com parcimônia, evitando responsabilização civil sem o liame causal entre conduta e dano e, no caso dos autos, não restaram comprovadas qual a conduta cometida pelo réu (art. 70 da lei nº 9.605/98) e como seu deu o nexo causal entre a conduta e o dano ambiental indicado.
+
+A imputação de fato omissivo ao proprietário ou posseiro (dever originário de preservação - art. 225, da CF/88 c/c art. 2º, §2º da Lei nº 12.651/12) da ausência de manutenção ou proteção do meio ambiente em seu terreno exaure-se na responsabilidade civil de ordem de fazer na recomposição, restauração e recuperação ambientais (dever secundário).
+
+Lado outro, a imputação de fato comissivo de destruir, danificar, desmatar, degradar (art. 40, 49, 50, 50-A, da Lei nº 9.605/98) exige a comprovação de sua existência em efetivo lastro probatório nos autos, sendo certo que esta é conduta (comissiva) autônoma e independente da anterior (omissiva), cuja consequência geraria a imputação da responsabilidade civil ambiental de indenização por danos materiais e morais.
+
+Assim, a mera condição de proprietário/possuidor não induz à comprovação do fato cometido, ou seja, da conduta ilegal (art. 186, do CC) alegadamente tomada, afastando-se a imputação de responsabilidade pelos danos.
+
+Desse modo, tendo em vista a ausência de comprovação da conduta e nexo de causalidade desta com o dano ambiental apontado, não é devida qualquer indenização a título de danos materiais e/ou morais.
+
+Por outro lado, a responsabilidade civil ambiental deve ser compreendida o mais amplamente possível, de modo que o afastamento da condenação ao pagamento da indenização não prejudica a determinação de recuperação da área degradada.
+
+Assim, o requerido deverá promover a recuperação ativa da área (elaboração de Plano de Recuperação de Áreas Degradadas – PRAD, cercamento da área, monitoramento, dentre outras medidas que compõem a pretensão de condenação em obrigação de fazer).
+
+No que se refere à obrigação de recuperação integral da área danificada, não há nos autos elementos que demonstrem que a restauração in natura da área (art. 2º, XIV, Lei nº 9.985/00) não seja viável, de tal sorte que é dever da parte ré promover o integral reflorestamento da área atingida ou área semelhante.
+
+O projeto de reflorestamento deve ser elaborado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença, o qual deve ser submetido à imediata aprovação do ICMBio ou do IBAMA, que deverá analisá-lo e aprová-lo no prazo de 60 (sessenta) dias, mediante concomitante comunicação ao Ministério Público Federal (MPF). O referido projeto deve conter cronograma, com etapas definidas – não superior a 1 (um) ano - para a restauração ambiental, a fim de que o ICMBIO/IBAMA e/ou o MPF verifique(m) o efetivo cumprimento do projeto.
+
+Nas hipóteses de descumprimento de obrigação de fazer de recuperação da área degradada é possível converter esta obrigação de fazer em seu equivalente pecuniário (art. 499 do Código de Processo Civil), valor que deve ser liquidado a partir da NOTA TÉCNICA n. 2001.000483/2016-33 DBFLO/IBAMA que apresenta metodologia de cálculo que toma por referência o custo de recuperação da área, custo de cercamento, custo de plantio de mudas/semeadura direta, custo de manutenção e monitoramento.
+
+O estudo realizado na referida nota técnica fixou R$ 10.742,00 (dez mil setecentos e quarenta e dois reais) como parâmetro do valor indenizável para cada hectare desmatado na Amazônia.
+
+Para a adequada recomposição da área, no caso de mora, o requerido não deverá usar a área degradada ilegalmente, com a recuperação passiva da área (regeneração que ocorre pelas dinâmicas próprias da natureza e sem intervenção humana).
+
+III. DISPOSITIVO
+
+Ante o exposto, JULGO PARCIALMENTE PROCEDENTE o pedido, nos termos do art. 487, inciso I, do Código de Processo Civil, para condenar SEBASTIAO RODRIGUES DE OLIVEIRA:
+
+i) Na obrigação específica de fazer, consistente na recomposição e restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área desmatada, medindo 80,22 hectares, indicada no auto de infração e embargos ambientais apresentados na inicial;
+
+ii) referida obrigação será cumprida mediante a tomada das seguintes medidas:
+
+a) A elaboração e a apresentação de projeto de reflorestamento ao IBAMA ou ICMbio, realizado por profissional habilitado, no prazo de 90 (noventa) dias, contado da intimação da presente sentença;
+
+b) o projeto deve conter cronograma, com etapas definidas – não superiores a 1 (um) ano - para a recuperação ambiental, a fim de que o IBAMA e/ou ICMbio e/ou MPF verifique(m) o efetivo cumprimento do projeto, nos termos da sentença, cujo atraso injustificado sofrerá sob pena de multa diária de R$ 500,00 (quinhentos reais), em caso de descumprimento das obrigações acima enumeradas pelo requerido;
+
+c) o IBAMA terá o prazo de 60 (sessenta) dias para aprovar o referido PRAD, desde que de acordo com as normas ambientais, sob pena de crime de desobediência; e
+
+d) o requerido deve comunicar, por escrito, o Ministério Público Federal (MPF), em Santarém/PA, da submissão do projeto de recuperação da área desmatada ao IBAMA, para fiscalização, a fim deste controlar os prazos e aplicação da multa diária ora estipulada;
+
+iii) Na hipótese que o réu já não mais seja proprietário ou posseiro da área desmatada, condeno-o ao cumprimento de obrigação de fazer com resultado prático equivalente, consistente na recomposição ou restauração florestal (art. 2º, XIV, Lei nº 9.985/00) da área desmatada equivalente a 80,22 hectares, em local a ser indicado pelo IBAMA ou ICMBio, devendo ser cumprido nos mesmos prazos e forma indicadas no item ii), sendo admissível a recuperação ambiental (art. 2º, XIII, Lei nº 9.985/00) alternativa dessa mesma área, caso a restauração seja impossível;
+
+iv) Considerando que o PRAD é um dos instrumentos do Programa de Regularização Ambiental (PRA), e a adesão a tal programa é feita por meio da inscrição do imóvel no CAR, após o trânsito em julgado da presente sentença, determino o cancelamento da suspensão do CAR a fim de que o réu inicie o procedimento de recuperação ambiental com a apresentação do PRAD ao órgão ambiental competente, devendo a parte ré apresentar nos presentes autos o comprovante do protocolo, no prazo de 90 (noventa) dias, ficando, desde já, advertida que a ausência resultará em nova suspensão da totalidade do CAR. Oportunamente, EXPEÇA-SE ofício à Secretaria de Estado de Meio Ambiente e Sustentabilidade – SEMAS para o cumprimento da presente decisão.
+
+Como forma de garantir o cumprimento da tutela específica ou alternativa, assim como forma educacional de promoção aos deveres fundamentais ao meio ambiente, concedo TUTELA ANTECIPADA DE OFÍCIO, com fundamento no art. 139, IV c/c art. 300 e art. 536, do CPC e art. 11, da Lei nº 7347/85, para DETERMINAR a imediata proibição de plantação, comércio de produtos agrícolas, madeiras ou bovinos pelo réu, até a apresentação do PRAD ao IBAMA ou ICMBio, bem como a aplicação de multa diária de R$ 500,00 (quinhentos reais) ao dia, em caso de descumprimento do prazo de apresentação do PRAD ou atraso no cumprimento em cada etapa do projeto ambiental aprovado.
+
+Uma via desta decisão valerá como ofício à SEMA, à ADEPARÁ e ao IBAMA para o fim de dar cumprimento à tutela antecipada.
+
+Condeno o requerido em custas processuais, nos termos do art. 82 do Código de Processo Civil. Deixo de condená-lo em honorários advocatícios, na forma do art. 18, Lei nº 7.347/1985 (STJ RESP 201202166746/RESP 201101142055).
+
+Com o trânsito em julgado, arquivem-se os autos.
+
+Intimem-se. Cumpra-se.
+
+Itaituba, 8 de abril de 2025.
+
+ENEIAS ALEXANDRE GONÇALVES TORRES
+
+Juiz Federal Substituto em auxílio à Vara Federal da SSJ de Itaituba/PA
+
+Assinado eletronicamente por: ENEIAS ALEXANDRE GONCALVES TORRES - 08/04/2025

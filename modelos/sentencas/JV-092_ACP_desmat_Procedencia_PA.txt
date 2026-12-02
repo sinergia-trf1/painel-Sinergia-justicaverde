@@ -1,0 +1,130 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-092
+Ação civil pública · Desmatamento, flora e madeira · Procedência
+Processo: 1000101-13.2019.4.01.3905
+Juízo: Vara Federal Cível e Criminal da SSJ de Redenção-PA (Redenção/PA)
+Tipo: Sentença tipo A · Data: 07/04/2025
+Resultado: Procedência
+Temas: Desmatamento, flora e madeira; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Prova, perícia e imagens de satélite
+Pontos enfrentados: Recuperação da área e PRAD; Cadastro Ambiental Rural (CAR); Dano moral coletivo; Prescrição; Nexo causal; Imagens de satélite (PRODES/DETER)
+Municípios citados: São Félix do Xingu
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Redenção-PA
+
+Vara Federal Cível e Criminal da SSJ de Redenção-PA
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1000101-13.2019.4.01.3905
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+AUTOR: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: NERCEZ FERREIRA DE MIRANDA
+
+Advogado do(a) REU: DANIELA STEFANNI REGIS DO AMARAL - PA27325
+
+SENTENÇA
+
+I – Relatório
+
+Trata-se de ação civil pública por dano ambiental, ajuizada pelo Ministério Público Federal, inicialmente em litisconsórcio ativo com o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, posteriormente excluído do feito (ID 202739847), em desfavor de Nercez Ferreira de Miranda, objetivando sua responsabilização civil pela supressão de vegetação nativa em área de floresta primária amazônica, sem prévia autorização ambiental, no Município de São Félix do Xingu/PA.
+
+A ação tem por fundamento principal a supressão irregular de vegetação, com área mensurada em 86,595 hectares, conforme captado por imagens do sistema PRODES/INPE (Programa de Monitoramento da Floresta Amazônica Brasileira por Satélite), referente ao ano-base 2017, conforme laudo técnico constante do ID 74418130. A área degradada foi sobreposta, mediante cruzamento geoespacial, ao imóvel cadastrado sob o CAR n. PA-1507300-EA0AF0AF390A4B57B745A24C0B382471, em nome da ré (ID 74418140), o que permitiu a individualização da conduta e atribuição do ilícito ambiental à parte demandada.
+
+Segundo a inicial, tal conduta violaria o disposto no art. 26 da Lei n. 12.651/2012 (Código Florestal), que exige autorização do órgão competente para supressão de vegetação, bem como o art. 14, §1º da Lei n. 6.938/1981, que estabelece a responsabilidade objetiva por danos ambientais. O MPF pleiteia a condenação da ré às seguintes obrigações: (i) obrigação de fazer consistente na recuperação integral da área degradada, com apresentação e execução de Plano de Recuperação de Área Degradada – PRAD; (ii) indenização por danos morais coletivos ambientais; e (iii) imposição de multa cominatória para o caso de inadimplemento.
+
+Determinada a emenda da inicial (ID 57064561), o autor corrigiu a área imputada à ré (de 1,38 ha para 86,595 ha – ID 74418128), juntando provas documentais e técnicas, incluindo dados do CAR (IDs 74418137 e 74418140), relatório da ADEPARÁ (ID 74418144) com registro de atividade agropecuária vinculada à ré, laudo de alteração da cobertura vegetal e parecer técnico de identificação geoespacial (ID 74418130). A SEMAS/PA, por sua vez, confirmou, por meio de ofícios (IDs 93199874 a 93204856), a inexistência de autorização válida para supressão de vegetação na área correspondente.
+
+Regularmente citado por edital (ID 448250901), diante da frustração de citação pessoal (ID 144344348), o polo passivo foi representado por curadora especial (ID 988173180), que apresentou contestação por negativa geral (ID 1070786256), fundamentada no art. 341, parágrafo único, do CPC. O MPF apresentou réplica (ID 1095361763), requerendo julgamento antecipado do mérito e inversão do ônus da prova, o que foi acolhido por decisão interlocutória (ID 1578105861), com fixação dos pontos controvertidos da demanda.
+
+Em seguida, o MPF reiterou a suficiência da prova documental já produzida (ID 1622678356) e apresentou proposta de acordo judicial (ID 1682984464), contendo cláusulas técnicas de recomposição ambiental e proposta de indenização. A curadora especial, entretanto, manifestou-se impossibilitada de celebrar o acordo por ausência de poderes voluntários e contato com a ré (ID 1784585092). Determinada a busca de novos meios de localização da parte (ID 2129643704), o MPF apresentou números telefônicos vinculados à ré e a seus familiares (ID 2131522759), sem que houvesse retorno ou manifestação posterior.
+
+Vieram os autos conclusos.
+
+II – Fundamentação
+
+1. Comprovação do dano e do nexo causal
+
+A prova documental produzida pelo MPF é contundente quanto à ocorrência de desmatamento ilegal na área indicada. Os laudos técnicos baseados em imagens de satélite do PRODES/INPE (ID 47812536) comprovam a supressão de 86,595 hectares de vegetação nativa no Município de São Félix do Xingu/PA, no ano de 2017.
+
+Quanto ao nexo causal, restou demonstrado o vínculo entre a ré e a área desmatada por meios dos seguintes elementos:
+
+O CAR n. PA-1507300-EA0AF0AF390A4B57B745A24C0B382471 (ID 74418140), em nome da ré, apresenta sobreposição integral com o polígono identificado como degradado. Trata-se de instrumento público e autodeclaratório de regularização ambiental, com valor probatório relevante para identificação do responsável ambiental.
+
+Além disso, os dados da ADEPARÁ (ID 74418144) demonstram a manutenção de atividade agropecuária no imóvel entre 2012 e 2018, com emissão de Guias de Trânsito Animal (GTA) para movimentação de gado bovino em nome da ré. O conjunto probatório revela ocupação efetiva e exploração econômica direta da área.
+
+A ausência de autorização ambiental para o desmatamento foi confirmada pelas respostas da SEMAS/PA aos ofícios do MPF (IDs 93199874 a 93204856), que não identificaram qualquer licença ou permissão em nome da ré para supressão vegetal na área em questão.
+
+Desse modo, estão suficientemente demonstrados o dano ambiental, o nexo causal e a responsabilidade da ré, incidindo a presunção de veracidade dos fatos articulados na inicial, reforçada pela inversão do ônus da prova deferida em decisão de ID 1578105861, com fundamento no art. 373, §1º do CPC e na Súmula 618 do STJ.
+
+2. Da responsabiliade objetiva
+
+A reparação do dano ambiental, na ordem jurídica brasileira, está fundada na responsabilidade civil objetiva, nos termos do art. 14, §1º, da Lei n.º 6.938/81, que dispõe: “Sem obstar a aplicação das penalidades previstas neste artigo, o poluidor é obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos
+
+causados ao meio ambiente.” Com base nesse dispositivo, aliado ao art. 225, §3º e §4º da Constituição Federal, é certo que o réu responde civilmente pelos danos ambientais causados, independentemente de dolo ou culpa, bastando a demonstração: do ato lesivo (supressão não autorizada de vegetação nativa), do dano (perda de cobertura vegetal em APP), e do nexo com a área de sua posse e domínio.
+
+A responsabilidade se confirma inclusive em caráter propter rem, nos termos da jurisprudência consolidada do Superior Tribunal de Justiça (Tema 1.204 e Súmula 623).
+
+3. Dever de Reparação In Natura e Imprescritibilidade
+
+O Ministério Público Federal pleiteia a condenação da parte ré à reparação in natura, mediante apresentação e execução de PRAD – Plano de Recuperação da Área Degradada. Trata-se de pedido juridicamente viável e tecnicamente adequado, conforme as orientações do IBAMA e o previsto na legislação ambiental.
+
+Além disso, tal obrigação não se sujeita à prescrição, como já assentado pela jurisprudência do Supremo Tribunal Federal, no julgamento do Tema 999 de Repercussão Geral. A imprescritibilidade da reparação decorre da natureza difusa do direito ao meio ambiente equilibrado, cuja lesão projeta efeitos permanentes sobre o equilíbrio ecológico e a coletividade.
+
+Portanto, diante da comprovação da degradação ambiental, está clara a necessidade de reparação integral da área degradada. O princípio da precaução, que impõe ao empreendedor o dever de prevenir danos ambientais, e o princípio do poluidor-pagador, que estabelece a obrigação de arcar com os custos da reparação, são plenamente aplicáveis ao presente caso. A ré deverá promover a recuperação integral da área, mediante plano de recuperação ambiental a ser aprovado pelos órgãos ambientais competentes.
+
+4. Indenização por Danos Materiais
+
+Conforme explanado acima, o dano ambiental narrado na inicial encontra-se devidamente comprovado, não havendo dúvida da supressão florestal de 86,595 hectares de vegetação nativa no Município de São Félix do Xingu/PA, no ano de 2017 floresta nativa, sem autorização da autoridade ambiental competente, assim como não subsiste controvérsia acerca da responsabilidade pelo dano.
+
+No tocante a quantificação do dano material, a Nota Técnica 02001.000483/2016- 33 DBFLO/IBAMA dispõe para cada hectare de área desmatada o valor a ser indenizado é de R$ 10.742,00 (dez mil e setecentos e quarenta e dois reais). Sendo assim, considerar tal valor (86,595 ha x R$ 10.742,00 = R$ 930.203,49), é razoável para recuperação da área degradada. Importante frisar que, a despeito de o cálculo apresentado pelo Parquet ter sido produzido unilateralmente, pois confeccionado sem intervenção do réu, não há nos autos provas que rechacem a veracidade das informações existentes na inicial.
+
+Desta feita, acolho o pedido do MPF para que multiplicação da área desmatada pelo valor de R$ 10.742,00 seja utilizada como parâmetro para quantificação do dano ambiental de responsabilidade da parte demandada.
+
+A jurisprudência do TRF1 APELAÇÃO CÍVEL 1000400-93.2019.4.01.3903 já admitiu os parâmetros dados pela Nota Técnica n.º 02001.000483/2016-33 DBFLO/IBAMA para fixação do dano material (AC 1000010- 60.2018.4.01.3903, Des. Federal DANIELE MARANHÃO COSTA, Quinta Turma, PJe25/06/2020), bem como já estabeleceu, também, que "o quantum indenizatório pelos danos materiais ambientais deve ser fixado por arbitramento, na fase de liquidação da sentença, nos termos do art. 523 do CPC de 2015" (AC 1000206- 64.2017.4.01.3903, Des. Federal JAMIL ROSA DE JESUS OLIVEIRA, Sexta Turma, PJe 08/03/2023).
+
+5. Indenização por Danos morais coletivos
+
+Inicialmente destaco que a jurisprudência do Superior Tribunal de Justiça (STJ) reconhece a possibilidade de cumulação de indenização por danos materiais e morais em decorrência do mesmo fato, como previsto na Súmula 629.
+
+O dano moral coletivo, conforme entendimento firmado pelo STJ no REsp n.º 1269494/MG, é caracterizado pela violação de direitos de personalidade de uma coletividade. No caso dos danos ambientais, essa violação é evidente, pois a degradação da floresta amazônica afeta a todos, dada a natureza difusa dos bens ambientais.
+
+Na ausência de critério legal, a fixação o valor indenizatório deve ser embasado na razoabilidade e na proporcionalidade, levando-se em consideração a gravidade do dano ambiental. Desse modo, fixo o valor de R$ 46.510,1745 para a indenização por danos morais coletivos, correspondente a 5% do valor dos danos materiais conforme parâmetros jurisprudenciais (AC 0025802- 3.2010.4.01.3900 - 6ª Turma do TRF da 1ª Região. Relator: Jamil
+
+Rosa de Jesus Oliveira - Data do julgamento: 10/04/2023).
+
+III. Dispositivo
+
+Ante o exposto, JULGO PROCEDENTE o pedido formulado na inicial, com resolução do mérito, nos termos do art. 487, inciso I, do CPC, para:
+
+1. Condenar a ré NERCEZ FERREIRA DE MIRANDA ao pagamento de indenização por danos materiais no valor de R$ 930.203,49, a ser atualizado (correção monetária e juros) com a aplicação dos índices do Manual de Cálculos da Justiça Federal, desde o evento danoso (data do auto de infração), mediante depósito em favor do fundo de que trata o art. 13 da Lei nº 7.347/85 (Lei da Ação Civil Pública), sendo a responsabilidade do INCRA de execução subsidiária, nos termos da Súmula nº 652 do STJ;
+
+2. Condenar a ré ao pagamento de indenização por danos morais no valor de R$ 46.510,1745, correspondente a 5% (cinco por cento) da condenação por danos materiais, com correção monetária e juros, segundo os índices do Manual de Cálculos da Justiça Federal. A correção monetária deve incidir desde a data da assinatura desta sentença (Súmula n. 362 do STJ) e os juros devem ser aplicados desde o evento danoso (Art. 398, do Código Civil e Súmulas nº 43 e n. 54 do STJ), mediante depósito em favor do fundo de que trata o art. 13 da Lei n. 7.347, de 24 de julho de 1985 (Lei da Ação Civil Pública), observando-se que a responsabilidade do INCRA é de execução subsidiária, conforme a Súmula nº 652 do STJ;
+
+3. Condenar a parte ré à recomposição da área degradada indicada na inicial (86,595 ha). A demandada deverá apresentar, no prazo de 01 (um) ano, projeto de recuperação ambiental da área (PRAD), que será aprovado e fiscalizado pelo IBAMA, sob pena de execução específica ou de imposição de multa diária a ser definida caso descumprida a obrigação (art. 11 da Lei nº 7.347/1985);
+
+4. Determinar a averbação da condenação de recomposição da área destruída na matrícula do imóvel degradado, se houver registro imobiliário (art. 495 do CPC), e a suspensão ou manutenção da suspensão do Cadastro Ambiental Rural (CAR) da área até a recuperação integral do dano;
+
+5. Autorizar a todos os órgãos de controle e fiscalização a imediata apreensão, retirada e destruição de qualquer bem móvel ou imóvel existentes na área que estejam impedindo a regeneração natural da floresta ilegalmente desmatada;
+
+6. Manutenção do embargo: Fica mantido em definitivo o embargo das atividades de supressão da vegetação e demais agressões ao ecossistema local na área danificada, até a recuperação integral;
+
+7. Fixo multa diária de R$ 10.000,00 (dez mil reais) em caso de descumprimento da obrigação de recuperação ambiental, a ser revertida ao fundo público ambiental competente, com base no princípio da reparação integral do dano ambiental.
+
+Havendo recurso voluntário de qualquer das partes, intime-se a parte adversa para apresentar contrarrazões no prazo de 15 (quinze) dias (art. 1.010, § 1º, CPC) e, após, remetam-se os autos ao TRF da 1ª Região independentemente de juízo de admissibilidade recursal.
+
+Sem condenação em honorários e custas, conforme entendimento do STJ (EAREsp 962.250/SP).
+
+Publique-se. Registre-se. Intime-se.
+
+Local, data e assinatura registrados eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 07/04/2025

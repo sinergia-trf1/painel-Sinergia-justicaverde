@@ -1,0 +1,176 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-322
+Ação penal · Desmatamento, flora e madeira · Condenação parcial
+Processo: 1006702-27.2022.4.01.4100
+Juízo: 7ª Vara Federal Criminal da SJRO (Porto Velho/RO)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Condenação parcial
+Temas: Desmatamento, flora e madeira
+Pontos enfrentados: Dosimetria da pena; Suspensão condicional e acordo (ANPP, transação); Art. 38 a 50-A da Lei 9.605 (flora)
+Municípios citados: Guajará-Mirim
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Seção Judiciária de Rondônia
+
+7ª Vara Federal Criminal da SJRO
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1006702-27.2022.4.01.4100
+
+CLASSE: AÇÃO PENAL - PROCEDIMENTO ORDINÁRIO (283)
+
+AUTORIDADE: MINISTÉRIO PÚBLICO FEDERAL (PROCURADORIA)
+
+REU: FERNANDO RAMOS ANDERSON
+
+Advogado do(a) REU: DEIVID CRISPIM DE OLIVEIRA - RO6913
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+O MINISTÉRIO PÚBLICO FEDERAL ofereceu denúncia em face de FERNANDO RAMOS ANDERSON, qualificado nos autos, imputando-lhe a prática dos crimes previstos nos artigos 50-A e 46, parágrafo único, da Lei nº 9.605/98, narrados como ocorridos no interior da Reserva Extrativista Rio Ouro Preto, no município de Guajará-Mirim/RO, em data próxima e anterior a 04/03/2022.
+
+Narra a denúncia que o acusado teria (i) destruído floresta nativa mediante abertura de carreador sem autorização do órgão ambiental competente, no interior de uma unidade de conservação federal; e (ii) mantido em depósito madeira de origem irregular, sem a devida licença do órgão competente.
+
+A denúncia foi recebida em 22/11/2022 (ID 1404237270).
+
+Regularmente citado, o réu apresentou resposta à acusação (ID 1908158149), alegando, em síntese, que os fatos não ocorreram como descritos pelo Ministério Público, requerendo a absolvição. Preliminarmente, pleiteou os benefícios da gratuidade de justiça e o direito subjetivo ao Acordo de Não Persecução Penal (ANPP).
+
+O Ministério Público Federal aditou a denúncia para incluir proposta de ANPP (ID 2130497935), com as condições de confissão formal, prestação de serviços à comunidade por 6 meses e prestação pecuniária de 2 salários mínimos.
+
+Em audiência de instrução realizada em 15/08/2024 (ID 2143155898), foram ouvidas as testemunhas arroladas pela defesa e interrogado o réu. As testemunhas da acusação foram indeferidas em decisão anterior (ID 2129745960).
+
+Em alegações finais orais, o Ministério Público Federal requereu a absolvição quanto ao delito do art. 50-A da Lei nº 9.605/98 (abertura de carreador) por ausência de prova quanto à autoria. Manteve, contudo, o pedido de condenação pelo crime do art. 46, parágrafo único, da Lei nº 9.605/98 (depósito de madeira sem documentação legal).
+
+A defesa, por sua vez, postulou a absolvição integral, sustentando que o réu não praticou nenhum dos crimes denunciados, tendo apenas adquirido as benfeitorias de Pedro da Silva, que já incluíam a madeira encontrada no local, a qual havia sido extraída pelo próprio Pedro com autorização da associação local e do ICMBio.
+
+É o relatório. Decido.
+
+II - Fundamentação
+
+1. Do crime previsto no art. 50-A da Lei nº 9.605/98
+
+Quanto ao delito de destruição de floresta mediante abertura de carreador, verifico que o próprio Ministério Público Federal, titular da ação penal, reconheceu em alegações finais a ausência de provas suficientes quanto à autoria da conduta imputada ao réu.
+
+Com efeito, as testemunhas ouvidas em juízo foram unânimes em afirmar que o carreador já existia muito antes da chegada do réu à localidade. Sebastião Pereira, morador há mais de 30 anos na área, atestou que o carreador "já existia bem antes". Pedro da Silva, antigo morador, confirmou que o caminho já estava aberto quando adquiriu a área. Edson Pereira da Silva corroborou tais declarações.
+
+O depoimento do acusado, coerente com as testemunhas, negou qualquer intervenção na abertura ou ampliação do carreador.
+
+A prova técnica juntada aos autos (relatório de fiscalização e imagens) não estabelece com precisão o momento da abertura do carreador, tampouco comprova que o réu tenha sido o autor de tal intervenção.
+
+Assim, diante da insuficiência probatória quanto à autoria, imperativa a absolvição do réu quanto a esta imputação, nos termos do art. 386, VII, do Código de Processo Penal.
+
+2. Do crime previsto no art. 46, parágrafo único, da Lei nº 9.605/98
+
+2.1. Da tipificação penal
+
+O delito previsto no art. 46, parágrafo único, da Lei nº 9.605/98 possui a seguinte redação:
+
+"Art. 46. Receber ou adquirir, para fins comerciais ou industriais, madeira, lenha, carvão e outros produtos de origem vegetal, sem exigir a exibição de licença do vendedor, outorgada pela autoridade competente, e sem munir-se da via que deverá acompanhar o produto até final beneficiamento: Pena - detenção, de seis meses a um ano, e multa.
+
+Parágrafo único. Incorre nas mesmas penas quem vende, expõe à venda, tem em depósito, transporta ou guarda madeira, lenha, carvão e outros produtos de origem vegetal, sem licença válida para todo o tempo da viagem ou do armazenamento, outorgada pela autoridade competente."
+
+Trata-se de tipo penal que tutela o controle administrativo da produção e circulação de produtos florestais, criminalizando especificamente, no parágrafo único, a conduta de quem "tem em depósito" tais produtos sem a devida licença válida. É classificado como crime de mera conduta, que se consuma independentemente de qualquer resultado naturalístico, bastando a configuração objetiva da situação de depósito irregular.
+
+O bem jurídico protegido é o meio ambiente, na modalidade de controle da exploração florestal sustentável, mediante instrumentos de registro e rastreamento da origem dos produtos florestais. A exigência de documentação válida constitui elemento normativo do tipo, cuja ausência integra o próprio núcleo da conduta criminalizada.
+
+2.2. Da materialidade
+
+A materialidade delitiva encontra-se devidamente comprovada pelos seguintes elementos de prova:
+
+a) Auto de infração do ICMBio (ID 1071201275, p. 4), que documenta a apreensão das estacas de madeira na propriedade ocupada pelo réu;
+
+b) Relatório de fiscalização do ICMBio (ID 1071201279, pp. 2-7), detalhando as circunstâncias da apreensão e o estado de armazenamento da madeira;
+
+c) Imagens fotográficas do material apreendido (ID 1071201283), que documentam visualmente a existência física do produto florestal sob guarda do acusado;
+
+d) Ausência de documentação regular comprobatória da origem legal do produto florestal, tanto no momento da fiscalização quanto durante a instrução processual.
+
+O conjunto probatório material demonstra, de forma inequívoca, a existência física das estacas de madeira mantidas em depósito no local ocupado pelo réu, sem a respectiva documentação legal exigida pela legislação ambiental.
+
+2.3. Da autoria
+
+Quanto à autoria, esta resta configurada pelos seguintes elementos:
+
+a) O próprio réu, em seu interrogatório judicial, admitiu a posse e guarda do material apreendido, limitando-se a alegar que já se encontrava no local quando adquiriu as benfeitorias de Pedro da Silva;
+
+b) As testemunhas confirmaram que o réu residia no local onde a madeira foi encontrada, exercendo posse direta sobre a área e, consequentemente, sobre todos os materiais ali existentes;
+
+c) O auto de infração individualiza o réu como responsável pelo depósito irregular do material, tendo em vista sua condição de possuidor da área;
+
+d) Não foi apresentada qualquer documentação formal que legitimasse a posse e depósito do produto florestal, mesmo após a instauração do procedimento administrativo e posterior ação penal.
+
+2.4. Das teses defensivas
+
+A defesa sustenta que o réu não deve ser responsabilizado pela posse da madeira encontrada em sua propriedade, argumentando, em síntese, que: (i) a madeira foi adquirida junto com as benfeitorias, como parte integrante da compra realizada com Pedro da Silva; (ii) o material lenhoso teria sido extraído pelo antigo proprietário com autorização da associação comunitária e do ICMBio; (iii) o réu agiu de boa-fé, desconhecendo qualquer irregularidade quanto à documentação; e (iv) parte da madeira destinava-se à construção de uma casa pastoral na comunidade.
+
+Não obstante as alegações defensivas, estas não são suficientes para afastar a tipicidade da conduta prevista no art. 46, parágrafo único, da Lei 9.605/98.
+
+Isso porque o tipo penal em questão criminaliza o simples fato de ter em depósito produto florestal sem licença válida, independentemente da forma como foi adquirido. A transferência da posse, ainda que de boa-fé, transfere também a responsabilidade legal pela regularização documental dos produtos florestais sob guarda do
+
+novo possuidor.
+
+A legislação ambiental exige documentação formal (Documento de Origem Florestal - DOF ou equivalente) para comprovar a legalidade da extração, transporte e depósito de produtos florestais, não bastando meras autorizações verbais ou acordos informais, conforme mencionado pelas testemunhas.
+
+Quanto à alegação de boa-fé, embora relevante para a avaliação da culpabilidade e dosimetria da pena, não constitui causa excludente de tipicidade para o crime em questão, que é de mera conduta. O tipo penal do art. 46, parágrafo único, da Lei 9.605/98, exige apenas o dolo genérico, consistente na vontade livre e consciente de manter em depósito o produto florestal, sendo prescindível a demonstração de finalidade específica.
+
+As testemunhas de defesa, embora tenham relatado a prévia existência da madeira no local, não comprovaram a regularidade documental do material, nem apresentaram qualquer licença válida que legitimasse seu depósito. Pedro da Silva mencionou uma autorização da associação e do ICMBio, mas tal documento não foi apresentado nos autos, não se desincumbindo a defesa do ônus de comprovar a existência de causa excludente de ilicitude ou de culpabilidade.
+
+No entanto, o contexto em que os fatos ocorreram, a finalidade não comercial da madeira e a condição pessoal do réu como professor são circunstâncias que, embora não afastem a tipicidade da conduta, serão devidamente consideradas na dosimetria da pena.
+
+Portanto, comprovadas a materialidade e a autoria delitivas, e ausentes causas excludentes de ilicitude ou culpabilidade, impõe-se a condenação do réu pela prática do crime previsto no art. 46, parágrafo único, da Lei nº 9.605/98.
+
+III - Dispositivo
+
+Ante o exposto:
+
+a) ABSOLVO o réu FERNANDO RAMOS ANDERSON da imputação do crime previsto no art. 50-A da Lei nº 9.605/98, com fundamento no art. 386, VII, do Código de Processo Penal, por não existir prova suficiente para a condenação;
+
+b) CONDENO o réu FERNANDO RAMOS ANDERSON como incurso nas penas do art. 46, parágrafo único, da Lei nº 9.605/98.
+
+Passo à dosimetria da pena, conforme o sistema trifásico:
+
+Analisando as circunstâncias do art. 59 do Código Penal, verifico que o réu é primário e não registra antecedentes.
+
+Sua conduta social e personalidade não apresentam desabonos, conforme depoimentos testemunhais.
+
+As circunstâncias e consequências do crime não transcenderam o normal à espécie.
+
+Os motivos do crime relacionam-se à manutenção de material adquirido junto com as benfeitorias, sem finalidade comercial aparente. Não há que se falar em comportamento da vítima.
+
+Assim, fixo a pena-base no mínimo legal, ou seja, 6 (seis) meses de detenção e 10 (dez) dias-multa.
+
+Não há agravantes. Presente a atenuante da confissão (parcial), que não surte efeitos práticos devido à fixação da pena no mínimo legal.
+
+Não há causas de aumento ou diminuição a considerar.
+
+Torno definitiva a pena de 6 (seis) meses de detenção e 10 (dez) dias-multa, cada um no valor de 1/30 (um
+
+trigésimo) do salário mínimo vigente à época dos fatos.
+
+Fixo o regime aberto para o início do cumprimento da pena, nos termos do art. 33, §2º, "c", do Código Penal.
+
+Presentes os requisitos do art. 44 do Código Penal, substituo a pena privativa de liberdade por duas restritivas de direitos, consistentes em: a) Prestação de serviços à comunidade, pelo mesmo período da pena substituída, em entidade ambiental a ser designada pelo juízo da execução; b) Prestação pecuniária no valor de 2 (dois) salários mínimos, a ser destinada a entidade ambiental indicada pelo juízo da execução.
+
+O réu poderá recorrer em liberdade, visto que nessa condição respondeu ao processo.
+
+Custas pelo réu (art. 804 do CPP).
+
+Providências finais:
+
+Após o trânsito em julgado: a) Lance-se o nome do réu no rol dos culpados; b) Comunique-se à Justiça Eleitoral para os fins do art. 15, III, da Constituição Federal; c) Expeça-se guia de execução à Vara competente.
+
+Publique-se. Registre-se. Intimem-se.
+
+Local, data e assinatura registradas eletronicamente.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

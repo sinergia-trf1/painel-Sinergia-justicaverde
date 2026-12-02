@@ -7,7 +7,7 @@ A base está em `sistema/base/`: STJ e TRF1, um arquivo por tema e período, e `
 2. Procure nos arquivos por palavras da questão (busca de texto em toda a pasta `sistema/base/`), com variações de grafia e sinônimos. Não dependa só do nome do tema.
 3. Abra e leia por inteiro os trechos em que a busca achou resultado. Leia o texto bruto. Não resuma antes de ler.
 4. Verifique também `TEMAS_REPETITIVOS_STJ.txt`.
-4-A. Procure também em `sistema/sentencas_de_referencia/`, que traz sentenças de primeiro grau da Justiça Federal da 1ª Região em texto integral. Servem para ver como a questão foi decidida em primeiro grau e para achar trechos e precedentes já usados em sentença. Julgado transcrito numa dessas sentenças é pista: só cite depois de conferi-lo na base ou na fonte oficial. Cite a sentença pela linha de origem do arquivo.
+4-A. Procure também em `sistema/sentencas_de_referencia/`, que traz sentenças e decisões de primeiro grau do Projeto Justiça Verde em texto integral, agrupadas por classe e tema (o `INDICE.txt` da pasta diz onde está cada uma, e a parte 5 do índice agrupa as peças pelos pontos enfrentados, como revelia, dano interino, propter rem e prescrição). Servem para ver como a questão foi decidida em primeiro grau e para achar trechos e precedentes já usados em sentença. Julgado transcrito numa dessas sentenças é pista: só cite depois de conferi-lo na base ou na fonte oficial. Cite a sentença pelo processo, pelo juízo e pela data que estão no cabeçalho da peça.
 5. Prefira o julgado mais recente e o de maior hierarquia (repetitivo, Seção, Turma do STJ; depois TRF1). Sinalize divergência.
 
 ## Regras

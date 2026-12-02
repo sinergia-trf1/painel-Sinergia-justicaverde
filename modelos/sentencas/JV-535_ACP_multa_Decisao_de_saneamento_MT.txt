@@ -1,0 +1,438 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-535
+Decisão · Ação civil pública · Auto de infração, multa e embargo
+Processo: 1004496-42.2023.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Decisão · Data: 04/04/2025
+Resultado: Decisão de saneamento
+Temas: Auto de infração, multa e embargo; Desmatamento, flora e madeira; Prova, perícia e imagens de satélite; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Embargo da área; Imagens de satélite (PRODES/DETER); Projeto Amazônia Protege; Cadastro Ambiental Rural (CAR); Dano moral coletivo; Terra pública e Terra Legal; Responsabilidade objetiva e risco integral; Princípio da insignificância
+Municípios citados: Feliz Natal
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1004496-42.2023.4.01.3603
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:DRYELLI FERREIRA OBADOWSKI
+
+REPRESENTANTES POLO PASSIVO: ADRIANA VANDERLEI POMMER - MT14810/O
+
+DECISÃO DE SANEAMENTO E ORGANIZAÇÃO DO PROCESSO
+
+(art. 357, §3º, do CPC)
+
+I – RELATÓRIO
+
+O Ministério Público Federal ajuizou ação civil pública em face de Ademar Feldhaus, Dryelli Ferreira Obadowski, Gilvanete Ferreira Obadowski, Nilso José Vigolo e Paulo Roberto Dorr , requerendo a responsabilização pelos danos ambientais decorrentes do desmatamento ilegal de floresta nativa no bioma Amazônia, localizado no Município de Feliz Natal/MT. Alega, em síntese:
+
+(a) Que a demanda integra o escopo do Projeto Amazônia Protege, coordenado pelo MPF com apoio técnico do INPE, IBAMA, ICMBio e outros órgãos, voltado à responsabilização por desmatamentos identificados por sensoriamento remoto e cruzamento de bases públicas como PRODES/INPE, CAR, SIGEF, SNCI e Termos de Embargo do IBAMA;
+
+(b) Que o desmatamento de 461,37 ha foi detectado por imagens de satélite geradas pelo sistema PRODES (ID 255643), no período de 22/07/2015 a 27/07/2017, sendo que a referida área não possui autorização ambiental para supressão de vegetação nativa;
+
+(c) Que o imóvel identificado como Lote 04-A, Quadra 01 – Gleba Rio Ferro, com área de 254,6 ha, de propriedade de Dryelli Ferreira Obadowski, apresenta sobreposição de 2,88 ha com a área desmatada, conforme documentos do CAR e embargos do IBAMA (DOCs 03.5 e 03.6 da contestação);
+
+(d) Que houve lavratura do Termo de Embargo IBAMA nº 747046 em nome da referida ré, atestando a ilegalidade da intervenção;
+
+(e) Que o PARECER TÉCNICO Nº 885/2017 – SEAP (ID 1754695580 - Pág. 60) e o Demonstrativo de Alteração da Cobertura Vegetal (Pág. 76) comprovam o corte raso da floresta primária, sem regeneração natural, indicando a necessidade de reparação ecológica integral;
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+(f) Que a responsabilidade civil ambiental é objetiva, conforme o art. 14, §1º, da Lei nº 6.938/81, aplicando-se a teoria do risco integral e a obrigação propter rem, cabendo ao proprietário responder pela degradação ambiental ocorrida no imóvel, ainda que não tenha sido o autor direto da conduta;
+
+(g) Que a metodologia de cálculo da indenização foi descrita em anexo técnico (Pág. 68), utilizando como base o custo de recomposição florestal estipulado em R$ 10.742,00/ha, totalizando R$ 30.936,96 no caso da ré Dryelli, além de R$ 15.468,48 a título de dano moral coletivo.
+
+Com base nesses fundamentos, requereu:
+
+(a) A inversão do ônus da prova (art. 373, §1º, CPC), com base nos princípios da precaução, prevenção e na dificuldade de obtenção de prova pelo autor;
+
+(b) A condenação em obrigação de não fazer, com cessação de qualquer intervenção irregular na área;
+
+(c) A condenação em obrigação de fazer, com recuperação ecológica da área degradada;
+
+(d) O pagamento de indenização por dano material ambiental (R$ 30.936,96);
+
+(e) O pagamento de indenização por dano moral coletivo (R$ 15.468,48);
+
+(f) A autorização para apreensão ou destruição de bens na área embargada;
+
+(g) A destinação dos valores a órgãos ambientais públicos;
+
+(h) A produção de provas documental, pericial, testemunhal e inspeção judicial;
+
+(i) A dispensa do pagamento de custas e a concessão de efeito difuso à sentença.
+
+Foi proferida decisão determinando que o MPF emendasse a inicial para apresentar os endereços dos réus (ID 1754695580 - Pág. 88). A emenda foi apresentada (Pág. 91).
+
+Os réus foram citados. Gilvanete Ferreira Obadowski, Dryelli Ferreira Obadowski, Nilso José Vigolo e Paulo Roberto Dorr apresentaram contestação conjunta (ID 1754695580 - Pág. 104), argumentando, em síntese:
+
+(a) Ilegitimidade passiva de Nilso José Vigolo, por ausência de sobreposição relevante (0,06 ha), e por se tratar de área sem vestígios de desmatamento, conforme imagens de satélite e registros do SIMCAR (DOC. 03.6);
+
+(b) Coisa julgada em relação à Dryelli e Gilvanete, por já terem firmado acordos em ações civis públicas estaduais, com comprovação de cumprimento integral e trânsito em julgado (DOCs 03.2 a 03.4);
+
+(c) Ausência de nexo causal e de conduta ilícita: sustentam que os danos foram causados por incêndios oriundos de terceiros, conforme boletins de ocorrência (DOC. 06), e que houve apenas limpeza para regeneração (DOC. 03.7);
+
+(d) Que a área de Dryelli encontra-se em regeneração natural e possui reserva legal devidamente averbada, sendo explorada de forma compatível com a função social da propriedade;
+
+(e) Princípio da insignificância, especialmente para Nilso (0,06 ha) e Dryelli (2,88 ha), com base
+
+na jurisprudência que afasta responsabilização por áreas inferiores a 6,25 ha;
+
+(f) Inexistência de interesse de agir do MPF, por se tratar de bem jurídico local, já objeto de tutela do MP estadual;
+
+(g) Ilegitimidade ativa do MPF e ausência de competência da Justiça Federal, já que não há bem federal diretamente afetado;
+
+(h) Inviabilidade da cumulação de obrigações de fazer e indenização pecuniária pela mesma causa, sob pena de enriquecimento sem causa;
+
+(i) Impugnação do valor da indenização, considerado desproporcional em comparação com os valores de mercado da terra na região (DOCs 09 e 10 – Tabela do INCRA e IMEA);
+
+(j) Nulidade do processo por ausência de designação de audiência de conciliação (art. 334 do CPC);
+
+(k) Ao final, requereram a improcedência da ação, subsidiariamente a exclusão de réus e a minoração dos valores, com condenação do autor ao pagamento de honorários e concessão de justiça gratuita.
+
+Ademar Feldhaus apresentou contestação autônoma com teses similares (ID 1754695583 - Pág. 46).
+
+O MPF apresentou réplica (ID 1754695584 - Pág. 12), refutando os argumentos dos réus e reiterando os pedidos iniciais.
+
+Foi proferida decisão determinando ao MPF que justificasse o litisconsórcio passivo e individualizasse os imóveis e as áreas desmatadas (ID 1754695584 - Pág. 30).
+
+O MPF apresentou manifestação (ID 1754695584 - Pág. 35), defendendo a afinidade fática entre os réus, mas não acolheu as exigências de individualização.
+
+O Juízo proferiu decisão de desmembramento do feito (ID 1754695584 - Pág. 38), mantendo Ademar no processo original e determinando autuação de ações individuais contra os demais réus.
+
+Foi interposto agravo de instrumento pelo MPF (ID 1754695584 - Págs. 49–66), mas o Juízo de 1º grau manteve a decisão agravada.
+
+Após o desmembramento, foi lançado ato ordinatório (ID 1761009586) intimando o MPF a emendar a inicial no processo individualizado de Dryelli Ferreira Obadowski, com dados fundiários e coordenadas geográficas.
+
+O MPF apresentou manifestação (ID 1761583590), reiterando que os dados do CAR e da propriedade já estavam nos autos, e que exigências adicionais inviabilizam a atuação institucional, mas se comprometeu a apresentar laudo complementar.
+
+Posteriormente, apresentou nova manifestação (ID 2135906046), juntando laudo pericial técnico com:
+
+(a) Confirmação da área de 2,88 ha desmatada na propriedade de Dryelli (Lote 04-A, matrícula nº 532 – Cartório de Feliz Natal/MT);
+
+(b) Apontamento da sobreposição da área desmatada ao Termo de Embargo IBAMA nº 747046;
+
+(c) Apresentação de coordenadas geográficas precisas, mapas e documentos fundiários conforme exigido;
+
+(d) Reiteração do pedido de recebimento da emenda e regular prosseguimento do feito.
+
+14. É o relatório.
+
+II – QUESTÕES PROCESSUAIS PENDENTES
+
+1. INCOMPETÊNCIA DA JUSTIÇA FEDERAL
+
+A ré sustenta que a causa deveria tramitar perante a Justiça Estadual, por não haver bem, interesse ou órgão federal diretamente envolvido. O autor, por sua vez, afirma que há interesse da União, considerando: i) a atuação do IBAMA, que lavrou Termo de Embargo; ii) a tutela de bioma amazônico, de interesse nacional; iii) o desenvolvimento de projeto institucional federal (Amazônia Protege).
+
+A preliminar de incompetência da Justiça Federal suscitada pela parte ré não merece acolhimento.
+
+A Constituição Federal prevê:
+
+Art. 109. Aos juízes federais compete processar e julgar:
+
+I - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral e à Justiça do Trabalho;
+
+No presente caso há interesse da União, decorrente da atuação de órgão federal (IBAMA) no caso concreto. Com efeito, consta nos autos o Termo de Embargo nº 747046, lavrado pelo IBAMA em desfavor da ré Dryelli Ferreira Obadowski, documento que evidencia a atuação de ente federal no exercício do poder de polícia ambiental sobre a área objeto da lide.
+
+Além disso, a área degradada está situada em bioma amazônico, cuja proteção constitucional transcende o interesse local ou estadual, inserindo-se no contexto de patrimônio ambiental nacional (art. 225, §4º, da Constituição Federal), com repercussões em políticas públicas federais e compromissos internacionais assumidos pelo Brasil, como o Acordo de Paris e os compromissos firmados no âmbito da Convenção da Biodiversidade (CDB/ONU).
+
+A jurisprudência consolidada do Tribunal Regional Federal da 1ªRegião reconhece que, havendo atuação de órgão ou ente federal no processo, configura-se a competência da Justiça Federal, nos termos do art. 109, I, da Constituição Federal:
+
+AGRAVO DE INSTRUMENTO. PROCESSUAL CIVIL. AÇÃO CIVIL
+
+PÚBLICA. "AMAZÔNIA PROTEGE". COMPETÊNCIA. JUSTIÇA FEDERAL.
+
+LEGITIMIDADE ATIVA. COMPETÊNCIA CONCORRENTE. IBAMA.
+
+AGRAVO DE INSTRUMENTO PROVIDO. 1. Conforme entendimento do Supremo Tribunal Federal, "a simples circunstância de se tratar de ação civil pública proposta pelo Ministério Público Federal é suficiente para fixar a competência da Justiça Federal" (STF: ARE nº 859 .405 AgR Relator Ministro Teori Zavascki DJe de 10.08.2016). 2 . A orientação do Superior Tribunal de Justiça é no sentido de que, "por se tratar de órgão da União, o ajuizamento da ação pelo Ministério Público Federal é suficiente para determinar a competência da Justiça Federal (art. 109, I,
+
+G
+
+G
+
+G
+
+G
+
+da Constituição), o que não afasta a necessidade de verificação, pelo juiz, da legitimidade ad causam" (REsp nº 1.060.759 Relator Ministro Herman Benjamin DJe de 31 .08.2009). 3. O Superior Tribunal de Justiça, ao analisar a problemática relacionada à legitimidade de atuação do IBAMA, consignou que, em se tratando de proteção ambiental, inexiste competência exclusiva de um ente da federação para promover medidas de salvaguarda, impondo-se um amplo aparato de fiscalização, independentemente do local onde a ameaça ou o dano estejam ocorrendo, do que decorre que a atividade fiscalizatória de condutas nocivas ao meio ambiente confere ao IBAMA interesse jurídico suficiente para exercer seu poder-dever de polícia administrativa (AREsp n . 1.423.613/RJ, relator Ministro Francisco Falcão, Segunda Turma, julgado em 12/9/2023, DJe de 15/9/2023). 4 . É importante destacar a iniciativa do MPF, do IBAMA e do ICMBio ao instituir o "Projeto Amazônia Protege", porque reflete a preocupação quanto à necessidade de adoção de medidas que visem a preservar esse bioma que vem sendo alvo de constantes degradações, sendo medida inarredável se pretendemos um futuro sadio para a humanidade. 5. Agravo de instrumento provido.
+
+(TRF-1 - (AG): 10245314120184010000, Relator.: DESEMBARGADOR FEDERAL NEWTON RAMOS, Data de Julgamento: 10/06/2024, DÉCIMA- PRIMEIRA TURMA, Data de Publicação: PJe 10/06/2024 PAG PJe 10/06/2024 PAG)
+
+Portanto, considerando: i) a presença de órgão federal vinculado ao fato gerador do dano ambiental; ii) a existência de interesse da União na proteção de bem ambiental de escala nacional; iii) a dimensão federativa e internacional do bioma Amazônia, rejeito a preliminar de incompetência da Justiça Federal, afirmando a competência deste juízo para o processamento e julgamento da presente ação civil pública.
+
+2. COISA JULGADA MATERIAL
+
+A parte ré sustenta a ocorrência de coisa julgada material, sob o argumento de que os mesmos fatos que fundamentam a presente ação civil pública já foram objeto de ação civil pública proposta pelo Ministério Público Estadual, na qual foi firmado acordo homologado judicialmente e, posteriormente, reconhecido o cumprimento integral da obrigação ajustada, com o consequente trânsito em julgado da sentença.
+
+A preliminar, contudo, não pode ser acolhida.
+
+É certo que, nos termos do art. 337, §2º do CPC, a ocorrência de coisa julgada demanda a verificação cumulativa da identidade de partes, causa de pedir e pedido. No presente caso, a parte ré juntou aos autos documentos que comprovam:
+
+a existência de ação civil pública estadual anterior;
+
+a celebração de acordo judicial;
+
+e o trânsito em julgado da sentença homologatória (DOCs 03.1 a 03.4).
+
+Entretanto, tais documentos, embora constituam indícios de similaridade entre as demandas, não são suficientes para afirmar com segurança a identidade de objeto entre as ações.
+
+A presente ação, proposta pelo Ministério Público Federal, possui objeto mais amplo, incluindo:
+
+indenização por dano moral coletivo, que não consta nos documentos da ACP estadual;
+
+G
+
+G
+
+G
+
+G
+
+e a aplicação de metodologia técnica específica para quantificação do dano ambiental, com base em parâmetros distintos daqueles eventualmente utilizados na outra demanda.
+
+Ademais, não há prova cabal de que os fatos ambientais discutidos nas duas ações são idênticos quanto à área atingida, extensão do dano, conduta imputada e período da degradação. A mera proximidade temporal ou geográfica, por si só, não autoriza a declaração de coisa julgada, especialmente em se tratando de ações ambientais, cujo objeto é difuso, contínuo e de tutela complexa.
+
+Portanto, ausente comprovação inequívoca da tríplice identidade exigida pelo art. 337, §2º do CPC, rejeito a preliminar de coisa julgada, sem prejuízo de reapreciação da matéria à luz das provas produzidas no decorrer da instrução.
+
+3. ILEGITIMIDADE ATIVA DO MINISTÉRIO PÚBLICO FEDERAL
+
+A ré sustenta que a legitimidade para a propositura da presente ação civil pública seria do Ministério Público Estadual, por se tratar de intervenção ambiental em imóvel rural privado, sem, segundo alega, a presença de bens ou interesses federais. Contudo, tal argumentação não se sustenta diante da jurisprudência dominante e das circunstâncias específicas do caso concreto.
+
+Em primeiro lugar, o art. 129, III, da Constituição Federal confere ao Ministério Público, inclusive ao Ministério Público Federal, a função institucional de promover o inquérito civil e a ação civil pública para a proteção do meio ambiente e de outros interesses difusos e coletivos.
+
+No caso concreto, observa-se que:
+
+o dano ambiental ocorreu no bioma Amazônia, cuja proteção é reconhecida como de interesse nacional (art. 225, §4º, da CF), e está inserida em contexto de compromissos internacionais firmados pelo Brasil;
+
+houve atuação direta do IBAMA, órgão da administração pública federal, que lavrou Termo de Embargo nº 747046 contra a ré, indicando o exercício de poder de polícia ambiental federal sobre a área em questão;
+
+a ação foi ajuizada no âmbito do Projeto Amazônia Protege, coordenado nacionalmente pela Procuradoria-Geral da República, com base em metodologia técnica federal (PRODES/INPE), o que reforça o interesse institucional do MPF na tutela coletiva do patrimônio ambiental da União.
+
+Além disso, é pacífico o entendimento do Tribunal Regional Federal da 1ª Região de que o Ministério Público Federal possui legitimidade ativa concorrente para a defesa de direitos difusos e coletivos, especialmente quando envolvidos bens de interesse nacional ou a atuação de entes federais:
+
+AMBIENTAL E PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. REPARAÇÃO
+
+DE DANO AMBIENTAL. RECOMPOSIÇÃO E INDENIZAÇÃO . DANO
+
+MORAL COLETIVO. LEGITIMIDADE ATIVA AD CAUSAM DO MPF.
+
+INDEFERIMENTO DA INICIAL.COMPETÊNCIA COMUM AOS ENTES DA
+
+FEDERAÇÃO PARA FISCALIZAÇÃO DO MEIO AMBIENTE . APELAÇÃO
+
+PROVIDA. SENTENÇA ANULADA. RETORNO DOS AUTOS À ORIGEM. 1
+
+. Trata-se de recurso de apelação interposto pelo Ministério Público Federal MPF, contra a sentença que, reconhecendo a sua ilegitimidade ativa, indeferiu a petição inicial da ação civil pública sustentada em fiscalização do IBAMA. 2. Extrai-se do art. 23, V, e do art . 225, ambos da Constituição que
+
+G
+
+G
+
+G
+
+a defesa e a fiscalização ambiental concerne a todas as pessoas de Direito Público da Federação, de forma não excludente, de maneira que, diante de uma infração ambiental, os agentes de fiscalização ambiental federal, estadual ou municipal terão o poder-dever de agir imediatamente e sem exclusividade, em defesa do direito fundamental ao meio ambiente ecologicamente equilibrado. 3. Precedentes do Superior Tribunal de Justiça no sentido de que o amplo aparato de fiscalização a ser exercido pelos entes federados independe do local onde a ameaça ou o dano estejam ocorrendo e da competência para o licenciamento. 4 . Ademais, verifica-se do acervo documental anexado à inicial que a iniciativa ministerial se baseou em auto de infração e termo de embargo que resultaram de fiscalização realizada pelo IBAMA, bem como de relatório de análise da autarquia ambiental federal acerca do descumprimento do embargo anteriormente imposto por desmatamento. 5. A legitimidade ativa para o ajuizamento de ação civil pública por danos ambientais não é exclusiva do IBAMA, na medida em que o Ministério Público também detém competência para promover ação civil pública em defesa do meio ambiente, nos termos do art. 129, III, do Constituição Federal, do art . 6º, VII e XIX, da Lei Complementar n. 75/1993 (que dispõe sobre as atribuições do Ministério Pública da União) e do art. 5º, I, da Lei n. 7 .347/85. 6. Recurso de apelação do MPF que se dá provimento para anular a sentença de indeferimento da inicial e determinar o retorno dos autos à origem para o regular processamento do feito.
+
+(TRF-1 - APELAÇÃO CIVEL: 10019919720184014300, Relator:
+
+DESEMBARGADORA FEDERAL ANA CAROLINA ROMAN, Data de Julgamento: 30/11/2023, DÉCIMA-SEGUNDA TURMA, Data de Publicação:
+
+PJe 30/11/2023)
+
+Dessa forma, considerando os elementos já presentes nos autos e a natureza transindividual e federativa do bem tutelado, rejeito a preliminar de ilegitimidade ativa do Ministério Público Federal, mantendo-o como parte legítima para a propositura da presente ação civil pública.
+
+4. ILEGITIMIDADE DE INTERESSE DE AGIR.
+
+A parte ré alega preliminarmente a inexistência de interesse processual (interesse de agir) por parte do Ministério Público Federal, sob o fundamento de que:
+
+(i) não haveria dano ambiental atual ou persistente, já que a área se encontraria em regeneração natural;
+
+(ii) o fato já teria sido objeto de acordo judicial em ação anterior, promovida pelo Ministério Público Estadual;
+
+(iii) e não haveria demonstração de afetação a bem jurídico de natureza federal, afastando a pertinência da atuação do MPF.
+
+A preliminar, contudo, não encontra respaldo.
+
+A configuração do interesse de agir exige, conforme doutrina e jurisprudência consolidadas, a presença de três elementos básicos: a necessidade da tutela jurisdicional, a utilidade da prestação jurisdicional e a adequação da via eleita. Tais elementos estão plenamente caracterizados na presente demanda, conforme se verifica:
+
+(a) A pretensão do MPF visa à reparação civil integral de dano ambiental em área de floresta
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+amazônica primária, bioma protegido pela Constituição Federal (art. 225, §4º), sendo o meio ambiente um bem de uso comum do povo e de interesse de toda a coletividade, de natureza difusa.
+
+(b) A alegação de que a área estaria em regeneração não descaracteriza a existência do dano , nem retira a necessidade de apuração judicial da responsabilidade, tampouco da definição das medidas técnicas de reparação ambiental, especialmente quando há controvérsia quanto à origem, extensão e suficiência da regeneração.
+
+(c) A atuação do Ministério Público Federal está legitimada pela presença de órgão federal no contexto fático (IBAMA), pela inserção do caso em projeto institucional nacional (Amazônia Protege) e pela evidente relevância supraestadual da proteção ao bioma amazônico.
+
+(d) A suposta existência de acordo anterior firmado em sede estadual — ainda que homologado judicialmente — não exclui, por si só, o interesse de agir do MPF, tampouco inviabiliza o ajuizamento de ação própria com objeto mais amplo, como a presente, que inclui pedido de indenização por dano moral coletivo e aplicação de metodologia técnica distinta.
+
+Dessa forma, reconhecida a existência de pretensão resistida, controvérsia fática e jurídica relevante e interesse público na proteção do meio ambiente, rejeito a preliminar de ausência de interesse de agir do Ministério Público Federal.
+
+5. REGULARIDADE DA PETIÇÃO INICIAL. DEFERIMENTO DA EMENDA.
+
+Em cumprimento ao despacho que determinou a apresentação de informações específicas sobre o imóvel e a área degradada atribuída à ré Dryelli Ferreira Obadowski, o Ministério Público Federal apresentou manifestação acompanhada de laudo técnico complementar (ID 2135906046), que atende adequadamente à exigência processual de delimitação do objeto da lide.
+
+Do referido laudo constam:
+
+a identificação precisa da propriedade rural (Lote 04-A, Quadra 01 – Gleba Rio Ferro), com matrícula nº 532 no Cartório de Registro de Imóveis de Feliz Natal/MT; a inscrição no Sistema Nacional de Cadastro Rural (SNCR) e no Sistema de Gestão Fundiária (SIGEF/INCRA);
+
+a indicação da área total do imóvel (254,6003 ha) e da área desmatada atribuída à ré (2,88 ha);
+
+a sobreposição da área com o polígono de desmatamento PRODES ID 255643, bem como com o Termo de Embargo nº 747046 lavrado pelo IBAMA;
+
+a apresentação de coordenadas geográficas completas e mapas da área, inclusive com diferenciação da porção efetivamente afetada;
+
+a afirmação de ausência de autorização de desmate emitida pela SEMA/MT.
+
+Essas informações, aliadas aos documentos fundiários e ambientais já constantes nos autos (inclusive trazidos pela própria defesa – DOCs 03.5 e 03.6 da Contestação), permitem a suficiente individualização da conduta, do imóvel e da extensão do suposto dano ambiental, viabilizando o exercício pleno do contraditório e da ampla defesa.
+
+Diante disso, defiro a emenda à petição inicial, nos termos da manifestação e dos documentos apresentados pelo MPF, considerando a petição inicial devidamente instruída e em ordem, para todos os efeitos legais.
+
+6. NULIDADE POR AUSÊNCIA DE AUDIÊNCIA DE CONCILIAÇÃO
+
+G
+
+G
+
+A parte ré argui preliminar de nulidade processual, sustentando que a ausência de designação de audiência de conciliação (art. 334 do CPC) teria violado os princípios do contraditório e da ampla defesa, tornando o processo nulo.
+
+A preliminar, contudo, não merece acolhimento.
+
+Em primeiro lugar, não há previsão legal que imponha, de forma absoluta, a obrigatoriedade de realização da audiência de conciliação como requisito de validade do processo. O art. 334 do CPC estabelece a realização da audiência como regra geral nos casos em que não se trata de direito indisponível, admitindo exceções nos casos em que:
+
+a ação versa sobre matéria que não admite autocomposição (como ocorre, em regra, nas ações civis públicas ambientais), ou;
+
+houver manifesta ausência de interesse das partes ou inviabilidade do acordo.
+
+Além disso, a própria legislação ambiental, especialmente a Lei nº 7.347/85 (Lei da Ação Civil Pública), não estabelece como requisito formal a designação de audiência preliminar, admitindo, ao contrário, a realização de acordos a qualquer momento, inclusive extrajudicialmente, por meio de Termo de Ajustamento de Conduta (TAC), conforme o art. 5º, §6º da referida norma.
+
+No presente caso, o Ministério Público Federal disponibilizou modelo de TAC público no âmbito do projeto Amazônia Protege, instrumento amplamente reconhecido como forma legítima de autocomposição extrajudicial em demandas dessa natureza. A parte ré, inclusive, teve acesso a esse modelo, mas optou por apresentar contestação diretamente.
+
+Ademais, não se verifica qualquer demonstração concreta de prejuízo processual sofrido pela ré em razão da ausência da audiência de conciliação. Como é cediço, nos termos do art. 277 do CPC e do princípio da instrumentalidade das formas, a nulidade só se declara quando houver prejuízo efetivo à parte, o que não foi sequer alegado de forma substanciada, tampouco demonstrado.
+
+Por fim, ressalta-se que o processo permanece apto à conciliação a qualquer momento, nos termos do art. 3º, §3º do CPC, não se encontrando, portanto, qualquer vício formal que justifique a nulidade pretendida.
+
+Dessa forma, rejeito a preliminar de nulidade por ausência de audiência de conciliação, por ausência de previsão legal para sua obrigatoriedade no caso concreto, inexistência de prejuízo e possibilidade de composição a qualquer tempo.
+
+III – QUESTÕES DE FATO E DE DIREITO RELEVANTES
+
+1. PONTOS CONTROVERTIDOS
+
+1.1. Ocorrência de desmatamento ilegal e sua autoria
+
+Controvérsia: se a ré realizou ou contribuiu para o desmatamento de 2,88 ha de floresta primária amazônica dentro do Lote 04-A; se a supressão se deu por ação humana ou causas naturais (incêndio externo); se houve regeneração espontânea da área.
+
+1.2. Aplicação da teoria da responsabilidade objetiva e obrigação propter rem
+
+Controvérsia: se a ré pode ser responsabilizada pelo simples fato de ser proprietária da área, ainda que não tenha dado causa direta ao dano, nos termos da legislação ambiental.
+
+1.3. Aplicação do princípio da insignificância ambiental
+
+G
+
+G
+
+Controvérsia: se a área de 2,88 ha desmatada seria irrelevante à luz do princípio da insignificância ambiental e jurisprudência associada ao limite de 6,25 ha.
+
+1.4. Validade e suficiência das provas técnicas apresentadas na inicial
+
+Controvérsia: se as imagens de satélite, os dados do CAR, o Termo de Embargo e o laudo pericial do MPF são suficientes para comprovar o nexo entre a área da ré e o polígono desmatado.
+
+1.5. Indenização por dano material e moral coletivo
+
+Controvérsia: se estão presentes os requisitos legais para caracterização do dever de indenizar por dano material e por dano moral coletivo; se o valor de R$ 10.742,00/ha é adequado; se há base técnica suficiente para fixação do dano moral coletivo; se a cumulação entre obrigação de fazer e indenização é admitida no caso concreto.
+
+1.6. Extensão da reparação ambiental devida
+
+Controvérsia: se é devida recuperação in natura da área de 2,88 ha, ou se a regeneração já está em curso; se cabe substituição da recomposição por indenização pecuniária; se a cumulação de ambos os pedidos é cabível.
+
+2. PONTOS INCONTROVERSOS
+
+2.1. Existência do polígono de desmatamento identificado no sistema PRODES/INPE (ID 255643), com supressão de vegetação nativa no bioma Amazônia, entre 2015 e 2017.
+
+2.2. Propriedade do Lote 04-A, Quadra 01 – Gleba Rio Ferro, por Dryelli Ferreira Obadowski, com matrícula e inscrição no CAR/SIGEF.
+
+2.3. Lavratura do Termo de Embargo pelo IBAMA em nome da ré, com fundamento em intervenção irregular em floresta amazônica.
+
+2.4. Adesão da ré ao CAR e existência de reserva legal registrada no imóvel.
+
+IV – ÔNUS DA PROVA. INVERSÃO.
+
+Nos termos do art. 373, §1º, do Código de Processo Civil, o juiz pode atribuir o ônus da prova de modo diverso do previsto no caput quando, por peculiaridades da causa relacionadas à impossibilidade ou excessiva dificuldade de cumprir o encargo ou à maior facilidade da parte contrária em produzi-la, houver justificativa suficiente.
+
+Na presente ação civil pública ambiental, a controvérsia central diz respeito à ocorrência de desmatamento ilegal em imóvel rural situado no bioma amazônico, vinculado à ré, cuja responsabilidade está sendo imputada com base na teoria da obrigação propter rem e na responsabilidade objetiva ambiental (art. 14, §1º, da Lei nº 6.938/81).
+
+Considerando:
+
+que o Ministério Público Federal apresenta laudo técnico fundado em sensoriamento remoto e análise geoespacial (PRODES/INPE), bem como cruzamento com dados públicos (CAR, SIGEF, Termo de Embargo do IBAMA), indicando o nexo entre a área desmatada e o imóvel da ré;
+
+que, por sua vez, a parte ré é proprietária da área e detentora das informações e documentos referentes ao uso da terra, intervenções realizadas, estado da vegetação e
+
+G
+
+G
+
+G
+
+G
+
+licenciamento ambiental;
+
+que se trata de matéria afetada por assimetria informacional, sendo o réu quem detém condições técnicas, históricas e documentais para produzir a prova da inexistência de nexo causal, autorização legal ou regeneração suficiente da área;
+
+Impõe-se o reconhecimento da maior aptidão probatória da parte demandada, o que autoriza a inversão do ônus da prova em favor do autor.
+
+Tal medida é especialmente recomendável nas ações ambientais, diante dos princípios da prevenção e da precaução, ambos dotados de densidade normativa constitucional (art. 225 da CF) e aplicáveis em situações de incerteza científica ou risco potencial ao meio ambiente.
+
+Nesse sentido:
+
+Súmula 618 do STJ - A inversão do ônus da prova aplica-se às ações de degradação ambiental.
+
+Diante do exposto, com fundamento no art. 373, §1º do CPC, e à luz dos princípios da precaução e da prevenção, inverto o ônus da prova em favor do autor, atribuindo à ré a responsabilidade de demonstrar:
+
+(i) que não realizou ou não contribuiu para o desmatamento da área de 2,88 ha indicada nos autos;
+
+(ii) que eventual intervenção tenha sido regular, autorizada e conforme a legislação ambiental vigente à época dos fatos;
+
+(iii) ou que a área atingida esteja em efetivo processo de regeneração natural suficiente, afastando a necessidade de recuperação forçada.
+
+V – DISPOSITIVO
+
+Ante o exposto:
+
+Intimem-se as partes para, no prazo comum de 5 (cinco) dias, solicitarem esclarecimentos ou ajustes, sob pena de estabilização desta decisão, nos seus exatos termos.
+
+Intimem-se as partes para, no prazo comum de 15 (quinze) dias, especificarem as provas que pretendem produzir, justificando sua pertinência, inclusive quanto ao ponto controvertido específico, sob pena de indeferimento.
+
+Após, conclusos.
+
+Publique-se. Cumpra-se.
+
+Brasília/DF, data do sistema.
+
+Rick Leal Frazão
+
+Juiz Federal Substituto
+
+Em auxílio à 2ª Vara Federal de Sinop
+
+Assinado eletronicamente por: RICK LEAL FRAZAO - 04/04/2025

@@ -1,0 +1,120 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-130
+Ação civil pública · APP e reserva legal · Procedência
+Processo: 1000564-40.2023.4.01.3605
+Juízo: Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT (Barra do Garças/MT)
+Tipo: Sentença · Data: não identificada
+Resultado: Procedência
+Temas: APP e reserva legal; Dano ambiental e responsabilidade civil; Obrigação de fazer e recuperação da área; Desmatamento, flora e madeira
+Pontos enfrentados: Recuperação da área e PRAD
+Municípios citados: São Luís
+Texto integral como publicado no PJe. Arquivo de minuta entregue pela equipe, sem a folha de assinatura do PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Barra do Garças-MT
+
+Vara Federal Cível e Criminal da SSJ de Barra do Garças-MT
+
+SENTENÇA TIPO "A"
+
+PROCESSO: 1000564-40.2023.4.01.3605
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:THIAGO DE RESENDE FLEURY
+
+REPRESENTANTES POLO PASSIVO: PAULO EDUARDO AQUINO DOURADO -
+
+MT24082/O e MARCUS VINICIUS DOURADO DE ARAUJO - MT12653/O
+
+SENTENÇA
+
+I. RELATÓRIO
+
+Trata-se de Ação Civil Pública ajuizada pelo Ministério Público Federal em face do Município de São Luís e da empresa Difusora Incorporações e Construções LTDA, com ingresso posterior da União na qualidade de assistente simples do autor. A demanda versa sobre a ocupação irregular e degradação ambiental de área de manguezal situada no bairro Jaracaty, em São Luís/MA, caracterizada como de proteção permanente, na forma do art. 4º, inc. VII, da Lei nº 12.651/2012. O Ministério Público Federal - MPF sustenta, e sua petição inicial (ID 1310680750), que a área em questão possui cerca de 1.600 m² e se caracteriza como terreno de marinha e seus acrescidos, originalmente recoberto por vegetação de mangue, com presença de corpos hídricos como o Igarapé Jaracaty, afluente do Rio Anil. Aduz que a titular do domínio útil do terreno é a empresa Difusora Incorporações. Sustenta que o local vem sendo utilizado clandestinamente como estacionamento e lava-jato, com lançamento contínuo de entulhos, aterros não autorizados e supressão da vegetação nativa, sem qualquer processo de licenciamento ambiental. Indica a responsabilidade
+
+do ente municipal em virtude da omissão quanto ao controle urbanístico e ambiental da região, fator determinante para a continuidade dos danos.
+
+Diante desse cenário, o autor requereu, liminarmente, a imposição de obrigação de fazer ao Poder Público, para fazer cessar a exploração irregular e, a ordem para que a Difusora Incorporações instale barreiras físicas que impeçam o acesso de terceiros ao terreno sob seu domínio útil. Requereu que, ao final, fossem os réus condenados à recuperação ambiental da área degradada, sob supervisão da SEMMAN, bem como à interdição da área, de modo a evitar posteriores danos ambientais.
+
+O Município de São Luís apresentou resposta preliminar (ID 1321490246), sustentando sua ilegitimidade passiva, por se tratar de área sob domínio de particular, e destacando as medidas fiscalizatórias adotadas para prevenir o dano ambiental. O MPF manifestou-se nos autos (ID 1459677891), reiterando os argumentos pela responsabilidade do ente federado requerido.
+
+Em decisão interlocutória (ID 1476477890), foi reconhecida a legitimidade passiva do Município de São Luís e deferida a tutela de urgência, determinando-se ao ente público que adotasse as providências afetas ao poder de polícia para fazer cessar a atividade clandestina e, à empresa ré, que promovesse a colocação de barreiras para impedir o acesso de terceiros no terreno em questão.
+
+Os réus foram devidamente citados, mas não apresentaram contestação (ID 1504505385 e 1517912873).
+
+A União requereu o ingresso no feito (ID 1535471846).
+
+O ente municipal informou a interposição de Agravo de Instrumento (ID 1567829369). O Juízo manteve a decisão de concessão de tutela urgência e declarou a revelia das partes (ID 1857924654). Afastou os efeitos material e processual do instituto em relação ao Município de São Luís, dada a indisponibilidade dos interesses da Fazenda Pública e sua prévia manifestação nos autos.
+
+Após a solicitação de informações por parte do MPF (ID 2125384312), o Município de São Luís informou o cumprimento da ordem judicial (ID 2128480551).
+
+O autor da ação reiterou os termos da inicial (ID 2131283005), sustentando que a responsabilidade dos réus está devidamente caracterizada e que os elementos probatórios são suficientes para a instrução do feito. Com base nisso, requereu o julgamento antecipado da lide, com a procedência integral dos pedidos formulados na petição inicial.
+
+A União foi admitida como assistente simples do MPF e os autos vieram conclusos para sentença (ID 2156065746).
+
+É o relatório.
+
+Passo a decidir.
+
+II. FUNDAMENTAÇÃO
+
+Os autos encontram-se suficientemente instruídos e estão aptos a julgamento, na forma do art. 355, inc. I, do Código de Processo Civil – CPC.
+
+As questões debatidas concentram-se na ocorrência de dano ambiental em área de preservação permanente – APP de manguezal, situada em terreno de marinha de titularidade da União, no bairro Jaracaty, em São Luís/MA, e na consequente responsabilidade civil ambiental dos réus: o Município de São Luís e a empresa Difusora Incorporações e Construções LTDA, titular do domínio útil da área. A ação foi ajuizada pelo Ministério Público Federal, com fulcro na Lei nº 7.347/1985, nos arts. 127 e 129 da Constituição Federal e na Lei Complementar nº 75/1993, sendo posteriormente admitida a intervenção da União Federal como assistente simples, nos termos do art. 119 do CPC (ID 2156065746), por se tratar de bem público federal.
+
+II.I Questão preliminar de ilegitimidade passiva do Município A questão preliminar suscitada em sede de resposta preliminar já foi devidamente afastada em decisão de ID 1476477890. Remeto-me à fundamentação exarada em tal provimento jurisdicional para reforçar a legitimidade passiva do Município, especialmente em virtude do poder de polícia a cargo deste requerido, o que acarreta sua responsabilidade na fiscalização e prevenção de danos ambientais. Além disso, o debate aprofundado acerca das medidas adotadas pela municipalidade confundem-se com o mérito do caso. Em se tratando de ação civil pública ambiental, o juízo da admissibilidade quanto à legitimidade passiva deve ser feito à luz da teoria da asserção, segundo a qual as condições da ação devem ser analisadas conforme os fatos narrados na inicial.
+
+Diante da presença de omissão relevante imputada ao Município de São Luís, rejeito a preliminar, nos termos da decisão interlocutória de ID 1476477890.
+
+II.II Mérito
+
+Os documentos anexados aos autos demonstram de forma incontroversa a ocorrência de danos ambientais na área de manguezal situada no Loteamento Jaracaty, no município de São Luís/MA, em razão da implantação de estruturas irregulares para estacionamento de veículos e lava-jato, sem a devida autorização dos órgãos competentes. O laudo técnico da SEMMAM (Id. 1459677892), aliado às demais provas produzidas, demonstra que parte expressiva da vegetação foi suprimida, incidindo sobre áreas de preservação permanente, conforme delimitação do zoneamento ambiental e da legislação municipal.
+
+De acordo com o referido laudo, identificou-se a existência de estacionamento irregular em diversos lotes das Quadras 074 e 08, todos sob titularidade da empresa Rádio Difusora do Maranhão S/A. A análise técnica confirmou o desmatamento de três
+
+porções do manguezal, com áreas respectivas de 1.950 m², 480 m² e 306 m², totalizando 2.736 m² de área degradada. Além disso, o mapa de macrozoneamento ambiental indicou tratar-se de área inundável, inserida em zona de proteção integral, o que veda expressamente qualquer tipo de ocupação ou exploração econômica. Os danos foram corroborados por registros fotográficos anexados ao laudo, os quais evidenciam tanto a utilização indevida do espaço quanto o início de edificações no local. Constatou-se, ainda, a existência de denúncias de particulares ao Ministério Público Federal (Id. 2125384314), relatando disputas possessórias e intervenções irregulares no meio ambiente, com a remoção contínua da vegetação nativa para fins lucrativos.
+
+A soma desses elementos demonstra, de forma inequívoca, a existência de dano ambiental relevante, decorrente de ocupação ilícita e supressão de vegetação em área classificada como de preservação permanente, em violação direta ao art. 4º, VII, da Lei nº 12.651/2012 (Código Florestal) e ao art. 3º da Resolução CONAMA 303/2002. No tocante à responsabilidade, verifica-se a coexistência de duas modalidades distintas, mas complementares, de imputação: a responsabilidade objetiva da empresa proprietária do imóvel e a responsabilidade por omissão do ente público municipal. A empresa Difusora Incorporação e Construção Ltda. é titular do domínio útil dos terrenos, os quais, originariamente, pertencem à União, tendo sido transferidos mediante cessão pela extinta SURCAP. Trata-se de típico caso de responsabilidade civil ambiental de natureza propter rem, vinculada ao bem e transmitida com a sua titularidade, nos termos da jurisprudência consolidada do STJ. Ainda que não tenha promovido diretamente os atos danosos, a empresa responde pela reparação do dano, nos termos do art. 14, §1º, da Lei nº 6.938/1981.
+
+Por outro lado, o Município de São Luís também é responsável pelos prejuízos ambientais, por omissão no exercício de seu dever constitucional de controle do uso e ocupação do solo urbano, conforme estabelece o art. 30, VIII e IX, da Constituição Federal, e o art. 2º da Lei nº 10.257/2001 (Estatuto da Cidade). Ainda que alegue a adoção de medidas desde 2019, é incontroverso que tais providências foram insuficientes para conter o avanço da ocupação irregular.
+
+A atuação municipal revelou-se ineficaz e tardia, como demonstrado pela continuidade das intervenções no ecossistema local, situação agravada pelo fato de a região estar inserida em área estratégica da Zona Costeira, bem jurídico de natureza constitucionalmente protegida (art. 225, §4º, da CF/88).
+
+A jurisprudência do Superior Tribunal de Justiça já pacificou que a responsabilidade civil por omissão do Poder Público em matéria ambiental é solidária com a dos demais poluidores, ainda que a execução da obrigação de reparar seja subsidiária, conforme prevê a Súmula 652 do STJ:
+
+“A responsabilidade civil da Administração Pública por danos ao meio ambiente, decorrente de sua omissão no dever de fiscalização, é de caráter solidário, mas de execução subsidiária.”
+
+Ademais, as medidas pontuais adotadas pelo Município, conforme documentos de Id. 2128480726, somente ocorreram após determinação judicial, o que reforça o caráter reativo e não preventivo da atuação administrativa, incompatível com o princípio da precaução que rege a proteção ambiental.
+
+Diante de todo o arcabouço fático e jurídico delineado, impõe-se o acolhimento integral dos pedidos formulados na presente Ação Civil Pública, com a consequente confirmação dos efeitos da tutela liminar anteriormente concedida. Tal medida revela-se não apenas juridicamente adequada, mas indispensável à reparação do dano ambiental configurado e à prevenção de novas agressões à área de preservação permanente.
+
+A atuação do Município de São Luís deve ser determinada com o objetivo de compelir a Administração Pública local a adotar todas as providências administrativas cabíveis, no prazo que vier a ser fixado judicialmente, para a cessação imediata das atividades irregulares na área atingida. Trata-se da imposição de dever concreto de exercício do poder de polícia ambiental, com vistas à interrupção da exploração clandestina do imóvel e à adoção de mecanismos eficazes de fiscalização que impeçam novas ocupações, aterros, desmatamentos ou edificações em área de manguezal. No que se refere à empresa ré, titular do domínio útil da área afetada, é necessário reconhecer-lhe o dever de impedir o acesso de terceiros ao imóvel, devendo apresentar e implementar, em tempo hábil, solução técnica eficaz — previamente submetida à aprovação da Secretaria Municipal de Meio Ambiente (SEMMAM) — que assegure a inviolabilidade da área e coíba a continuidade das intervenções ilícitas. Além disso, mostra-se imprescindível a condenação de ambos os réus à obrigação de promover a recuperação integral da área degradada. Essa obrigação deve ser cumprida mediante a elaboração e execução de Projeto de Recuperação de Área Degradada (PRAD), o qual deverá ser elaborado conforme as diretrizes técnicas fixadas pelo órgão ambiental municipal, com posterior acompanhamento e fiscalização pela SEMMAM, garantindo-se a restauração ecológica da vegetação de mangue suprimida e a recomposição das funções ambientais do ecossistema local. Por fim, impõe-se o reconhecimento da responsabilidade subsidiária do Município de São Luís, conforme entendimento consolidado na jurisprudência do Superior Tribunal de Justiça, sem prejuízo da imposição de obrigações primárias voltadas à fiscalização contínua da área e à adoção de medidas de proteção ambiental permanentes, em consonância com os princípios constitucionais da prevenção, da precaução e da função ambiental da propriedade pública e privada.
+
+III. DISPOSITIVO
+
+Com base na fundamentação acima, julgo PROCEDENTES os pedidos formulados na petição inicial, na forma do art. 487, inc. I, do CPC, para:
+
+1. Confirmar a tutela de urgência anteriormente concedida, tornando-a definitiva, com força de título executivo judicial.
+
+2. Condenar o Município de São Luís à obrigação de fazer, para que promova a imediata cessação da exploração irregular da área objeto da demanda, no prazo de 60 (sessenta) dias, localizada no Loteamento Jaracaty, impedindo qualquer forma de ocupação, supressão de vegetação ou edificação, inclusive por meio da adoção de medidas administrativas no exercício do poder de polícia ambiental, sob pena de multa diária no valor de R$ 500,00 (quinhentos reais), limitada inicialmente ao montante de R$ 100.000,00 (cem mil reais), sem prejuízo de outras sanções legais. 3. Condenar a empresa ré, Difusora Incorporação e Construção Ltda., à obrigação de fazer, para que, no prazo de até 30 (trinta) dias após a desocupação da área, providencie a instalação de barreiras físicas ou outros meios eficazes que impeçam o acesso de terceiros ao imóvel de seu domínio útil, conforme solução técnica a ser previamente aprovada pela Secretaria Municipal de Meio Ambiente – SEMMAM, sob pena de multa diária de R$ 500,00 (quinhentos reais), limitada inicialmente a R$ 100.000,00 (cem mil reais).
+
+4. Condenar solidariamente os réus à obrigação de fazer, consistente na recuperação da área degradada, reconhecendo a execução subsidiária quanto ao Município de São Luís, na forma da Súmula 652 do E. STJ, mediante a apresentação, no prazo de 90 (noventa) dias, de Projeto de Recuperação de Área Degradada (PRAD), a ser submetido à aprovação da SEMMAM, devendo a execução ocorrer conforme cronograma aprovado e sob fiscalização do referido órgão, sob pena de multa diária de R$ 500,00 (quinhentos reais), limitada inicialmente a R$ 100.000,00 (cem mil reais).
+
+Custas processuais e honorários sucumbenciais ficam afastados, por se tratar de ação civil pública ambiental proposta pelo Ministério Público Federal.
+
+Publique-se. Registre-se. Intimem-se.
+
+Após o trânsito em julgado, certifique-se o trânsito em julgado e arquivem-se os autos.
+
+Brasília/DF, na data da assinatura eletrônica.
+
+Letícia Alves Bueno Pereira
+
+Juíza Federal Substituta em auxílio

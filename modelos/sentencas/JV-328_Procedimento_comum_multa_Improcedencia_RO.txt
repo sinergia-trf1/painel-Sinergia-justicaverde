@@ -1,0 +1,130 @@
+SENTENÇA DO PROJETO JUSTIÇA VERDE · JV-328
+Procedimento comum (anulatória e outras) · Auto de infração, multa e embargo · Improcedência
+Processo: 1007162-74.2023.4.01.4101
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO (Ji-Paraná/RO)
+Tipo: Sentença tipo A · Data: 22/04/2025
+Resultado: Improcedência
+Temas: Auto de infração, multa e embargo; Prescrição na esfera cível; Obrigação de fazer e recuperação da área; Desmatamento, flora e madeira
+Pontos enfrentados: Prescrição; Embargo da área; Tutela de urgência na sentença
+Municípios citados: Pimenta Bueno
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Ji-Paraná-RO
+
+2ª Vara Federal Cível e Criminal da SSJ de Ji-Paraná-RO
+
+Projeto de Priorização da Jurisdição Ambiental - TRF1
+
+PROCESSO: 1007162-74.2023.4.01.4101
+
+CLASSE: PROCEDIMENTO COMUM CÍVEL (7)
+
+AUTOR: WALNEY MARCOS SPADA
+
+Advogado do(a) AUTOR: ANTONIO JADSON OLIVEIRA ROCHA - RO12645
+
+REU: INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA
+
+SENTENÇA EM MUTIRÃO
+
+(Nos termos da Portaria Coger 15/2025)
+
+I - Relatório
+
+Trata-se de ação anulatória com pedido de tutela provisória de urgência ajuizada por WALNEY MARCOS SPADA contra o INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA, objetivando a anulação do Termo de Embargo nº 443331, lavrado em 11/04/2007.
+
+Narra o autor que adquiriu imóvel rural situado no Lote 58, Kapa 72, Setor Ribeirão Grande, município de Pimenta Bueno/RO, com área total de 39,42 hectares, sobre o qual recai embargo ambiental decorrente do Auto de Infração nº 540500, lavrado originalmente contra o proprietário anterior, Reinoldo Reichel, por suposto desmatamento de 1,80 hectares de mata nativa.
+
+Alega que o processo administrativo nº 02502.000411/2007-54 foi encerrado, com reconhecimento da prescrição pelo próprio IBAMA em 2013, e que vistoria realizada pelo órgão ambiental no mesmo ano constatou que a área embargada já se encontrava isolada e em processo de regeneração natural.
+
+Sustenta que a manutenção do embargo por mais de 16 anos, mesmo após o reconhecimento da prescrição e da regeneração da área, tem impedido o autor de obter financiamentos bancários,
+
+comercializar sua produção e manter sua subsistência, configurando medida desproporcional e ilegal.
+
+A petição inicial veio instruída com documentos comprobatórios da aquisição da propriedade, do embargo, do processo administrativo, da decisão que reconheceu a prescrição, do Cadastro Ambiental Rural e do relatório de vistoria de 2013 (IDs 1965914687 a 1965942647).
+
+Em despacho (ID 1983492176), foi determinada a emenda à inicial para retificação do valor da causa, recolhimento das custas e comprovação de residência, providências atendidas pelo autor (IDs 1993144647 a 1993144649).
+
+A tutela de urgência foi deferida parcialmente (ID 2038908170) para determinar a suspensão do Termo de Embargo nº 443331, no prazo de 30 dias, sob pena de multa diária.
+
+O IBAMA informou o cumprimento da decisão liminar, com a expedição de certidão de desembargo em 29/02/2024 (IDs 2084748183 a 2084748185).
+
+Em contestação (ID 2121987885), o IBAMA sustentou que, embora prescrita a multa administrativa, o embargo possui natureza cautelar e perdura até a efetiva recuperação da área. Alegou ainda que parte do embargo incide sobre área fora do imóvel atual e que o CAR da propriedade estaria em nome de terceiro. Apresentou reconvenção requerendo a responsabilização do autor pelos danos ambientais, com pedidos de indenização de R$ 40.959,45, suspensão de benefícios fiscais, indisponibilidade de bens e outras medidas restritivas.
+
+O IBAMA também comunicou a interposição de agravo de instrumento (AI 1012068- 57.2024.4.01.0000) contra a decisão liminar (ID 2121988617).
+
+Em réplica (ID 2137461265), o autor impugnou a contestação e a reconvenção, arguindo a inépcia desta última por ausência de conexão com o pedido principal. Defendeu a manutenção da liminar, sustentando a ilegalidade da reconvenção e a desproporcionalidade das sanções requeridas.
+
+É o relatório. Decido.
+
+II – Fundamentação
+
+1. Da Prescrição da Pretensão Punitiva e da Autonomia do Embargo Ambiental
+
+É incontroverso nos autos que o Auto de Infração nº 540500 foi declarado prescrito administrativamente pelo próprio IBAMA em 2013, com base no art. 1º da Lei nº 9.873/99 (ID 1965914694). Tal prescrição refere-se à pretensão punitiva da Administração, fundada em sanções administrativas pecuniárias.
+
+Contudo, o ponto central da controvérsia reside em saber se a prescrição do auto de infração implica a nulidade automática do Termo de Embargo nº 443331, ou se o embargo pode subsistir independentemente da sanção administrativa.
+
+Neste ponto, é essencial distinguir a natureza jurídica das medidas aplicadas no exercício do poder de polícia ambiental. Enquanto o auto de infração tem natureza punitiva, sujeita aos prazos prescricionais fixados pela legislação (Lei nº 9.873/99), o termo de embargo ambiental possui finalidade distinta, vinculada à proteção, cessação do dano e restauração do meio ambiente.
+
+Conforme se extrai da orientação firmada no âmbito da I Jornada de Justiça Climática e Transformação Ecológica, por meio do Enunciado nº 30, que expressamente dispõe:
+
+“O termo de embargo ambiental é imprescritível, em razão de sua natura precaucional e reparatória, vinculada à cessação da atividade lesiva e à mitigação dos impactos ao meio ambiente”
+
+Essa orientação reflete a jurisprudência consolidada do Supremo Tribunal Federal, notadamente no julgamento do Tema 999, segundo o qual "é imprescritível a pretensão de reparação civil de dano ambiental", dada a natureza difusa do direito tutelado (CF, art. 225, §3º).
+
+O embargo, nesse contexto, não constitui penalidade, mas sim instrumento administrativo de tutela ambiental, voltado à cessação imediata da atividade degradadora e à garantia da recomposição da área impactada.
+
+Assim, mesmo após o encerramento do processo administrativo sancionador, o embargo pode e deve ser mantido enquanto não verificada a efetiva recuperação da área degradada, conforme laudo técnico atualizado.
+
+No caso dos autos, a única vistoria apresentada pelo autor é datada de 2013 (ID 1965914695), quando se constatou regeneração incipiente e isolamento da área, mas sem atestação conclusiva de recuperação integral da vegetação nativa. Não há nos autos prova técnica recente que demonstre de forma clara e objetiva que a finalidade restauradora da medida foi integralmente cumprida.
+
+A decorrência temporal, por si só, não é suficiente para invalidar o embargo, pois o prazo necessário à recomposição ecológica varia conforme as condições edafoclimáticas e o bioma afetado, devendo ser aferido por meio de avaliação técnica atualizada e objetiva.
+
+Não cabe ao Judiciário substituir-se ao órgão ambiental quanto ao juízo técnico acerca da suficiência da regeneração natural ou das medidas mitigadoras implementadas, sob pena de afronta à separação de funções e à discricionariedade técnica da Administração, desde que exercida dentro dos limites legais.
+
+Dessa forma, ausente prova cabal de que cessaram os efeitos ambientais da infração, não há ilegalidade na manutenção do embargo, que permanece eficaz como medida precaucional autônoma e imprescritível.
+
+2. Da Reconvenção
+
+O IBAMA apresentou reconvenção pleiteando, entre outros, indenização por danos ambientais (R$ 40.959,45), suspensão de benefícios fiscais, indisponibilidade de bens e outras medidas restritivas (ID 2121987885). No entanto, a reconvenção não guarda conexão lógica com a ação anulatória ajuizada pelo autor, que trata exclusivamente da validade de ato administrativo ambiental.
+
+A reconvenção, conforme prevê o art. 343 do CPC, exige conexão com a ação principal ou com os fundamentos da defesa do réu.
+
+No caso em análise, a reconvenção busca a responsabilização civil do autor pela recomposição da área desmatada, enquanto a ação principal tem como objeto a anulação termo de embargo em decorrência da prescrição do auto de infração.
+
+Além disso, o IBAMA, ao propor a reconvenção, age em defesa de interesses difusos, o que caracteriza uma qualidade jurídica distinta daquela requerida na ação principal, em que defende apenas a validade dos atos administrativos já praticados. O pedido reconvencional, com características de ação civil pública, é incompatível com o pedido anulatório da ação principal,
+
+não havendo conexão suficiente entre as demandas.
+
+A jurisprudência do TRF1 já se manifestou nesse sentido:
+
+"Embora a compreensão seja de que, realmente, o IBAMA detém legitimidade para ajuizar ação civil pública, a utilização do instituto processual da reconvenção tem pressupostos específicos de admissibilidade. [...] Essa diversidade de sujeitos inviabiliza a via reconvencional" (AC 1000435-51.2017.4.01.3603, TRF1, 11ª Turma, Rel. Des. Fed. Pablo Zuniga Dourado, PJe 27/08/2024).
+
+A reconvenção proposta possui natureza típica de ação civil pública e não pode ser conhecida nos presentes autos, que tramitam sob rito ordinário e possuem escopo restrito à legalidade de embargo administrativo. A ausência de conexão processual e de identidade subjetiva impõe sua extinção sem resolução de mérito.
+
+3. Da Tutela Provisória e Ratificação
+
+A tutela antecipada foi deferida em 23/02/2024 (ID 2038908170) e cumprida integralmente pelo IBAMA (ID 2084748184), com suspensão do Termo de Embargo. Os fundamentos de fato e de direito continuam íntegros, não havendo fato novo a justificar sua revisão. Portanto, impõe-se a ratificação da decisão liminar, agora sob a forma de tutela definitiva.
+
+III - Dispositivo
+
+Ante o exposto, com fundamento no art. 487, I, do Código de Processo Civil, JULGO IMPROCEDENTE o pedido da demanda principal, mantendo a validade e eficácia do Termo de Embargo nº 443331 – Série C.
+
+Além disso, com base no art. 485, IV, do CPC, JULGO EXTINTA SEM RESOLUÇÃO DO MÉRITO a RECONVENÇÃO proposta pelo IBAMA, por ausência dos pressupostos legais de admissibilidade, sem prejuízo de eventual ajuizamento de ação autônoma, caso entenda cabível.
+
+Condeno o réu ao pagamento de honorários advocatícios, que fixo em 10% sobre o valor da causa atualizado, conforme art. 85, §3º, I, do CPC.
+
+Sem custas, em razão da isenção legal da Fazenda Pública.
+
+Publique-se. Registre-se. Intimem-se.
+
+Local, data e assinatura eletrônicas.
+
+Assinado eletronicamente por: WENDELSON PEREIRA PESSOA - 22/04/2025

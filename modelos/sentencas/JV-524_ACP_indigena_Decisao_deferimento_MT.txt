@@ -1,0 +1,995 @@
+DECISÃO DO PROJETO JUSTIÇA VERDE · JV-524
+Decisão · Ação civil pública · Povos indígenas e comunidades tradicionais
+Processo: 1002790-24.2023.4.01.3603
+Juízo: 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT (Sinop/MT)
+Tipo: Decisão · Data: 09/04/2025
+Resultado: Decisão: deferimento
+Temas: Povos indígenas e comunidades tradicionais; Desmatamento, flora e madeira; Auto de infração, multa e embargo; Dano ambiental e responsabilidade civil
+Pontos enfrentados: Tutela de urgência na sentença; Cadastro Ambiental Rural (CAR); Imagens de satélite (PRODES/DETER); Terra pública e Terra Legal; Prescrição
+Texto integral como publicado no PJe.
+Classificação de tema, resultado e pontos feita por vocabulário: confira na leitura.
+----------------------------------------------------------------
+
+PROCESSO: 1002790-24.2023.4.01.3603
+
+CLASSE: AÇÃO CIVIL PÚBLICA (65)
+
+POLO ATIVO: Ministério Público Federal (Procuradoria)
+
+POLO PASSIVO:Pessoas incertas e ainda não identificadas e outros
+
+DECISÃO
+
+I - RELATÓRIO
+
+O Ministério Público Federal ajuizou Ação Civil Pública com Pedido de Tutela de Urgência em face do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) e de Pessoas incertas e ainda não identificadas, que mantêm ilegalmente gado bovino e benfeitorias associadas à atividade pecuária no interior da Terra Indígena Kayabi. O autor alega, em resumo, o seguinte: (a) instalação e manutenção de pecuária extensiva de baixo custo, com utilização de fogo e estrutura física associada (barracos, cercas, cochos, pontes, bueiros, porteiras) no interior da Terra Indígena Kayabi; (b) supressão ilegal de vegetação nativa da Floresta Amazônica, com degradação contínua desde 2019 e impedimento da regeneração natural, atingindo áreas superiores a 955 ha (dados IBAMA) e chegando a 1.447 ha (dados atualizados); (c) esbulho possessório sobre terra pública federal de posse permanente indígena, com risco de consolidação das ocupações e de agravamento dos danos ambientais; (d) violação dos direitos territoriais dos povos Kayabi, Munduruku e Apiaká, além da legislação ambiental protetiva aplicável.
+
+Com base nesses fatos, requereu:
+
+(a) em sede de tutela de urgência, a apreensão do gado bovino ilegalmente mantido na Terra Indígena Kayabi e a subsequente alienação judicial antecipada, bem como a demolição de todas as benfeitorias associadas à atividade pecuária ilícita;
+
+(b) a confirmação da tutela provisória no mérito;
+
+(c) a citação do IBAMA e, quanto aos demais réus, a citação por edital, com comunicação pessoal àqueles posteriormente identificados;
+
+(d) a inversão do ônus da prova (art. 6º, VIII, CDC), com base na jurisprudência do STJ (Súmula 618);
+
+(e) a produção de todas as provas admitidas, inclusive pericial;
+
+PODER JUDICIÁRIO
+
+JUSTIÇA FEDERAL
+
+Subseção Judiciária de Sinop-MT
+
+2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+(f) a isenção de custas processuais (art. 18, LACP);
+
+(g) o não agendamento de audiência de conciliação, por desinteresse na autocomposição;
+
+(h) fixou o valor da causa em R$ 1.000.000,00.
+
+A petição inicial veio acompanhada de extensa documentação oriunda do Procedimento Preparatório.
+
+O Procedimento Preparatório nº 1.20.002.000151/2022-13 foi instaurado pelo Ministério Público Federal com o objetivo de apurar a ocorrência de desmatamento ilegal, implantação de atividade pecuária extensiva e ocupação indevida no interior da Terra Indígena Kayabi, localizada nos municípios de Apiacás/MT e Jacareacanga/PA. A investigação concentrou-se na identificação de infratores, delimitação da área afetada e caracterização dos impactos ambientais associados ao uso irregular do território indígena.
+
+O primeiro documento técnico juntado aos autos foi a Manifestação Técnica nº 94/2022, elaborada pela Unidade Técnica do IBAMA em Alta Floresta/MT (SEI nº 13711157), datada de 28 de setembro de 2022. Nessa manifestação, o IBAMA identificou a destruição de 955,332 hectares de floresta nativa no interior da Terra Indígena Kayabi, decorrente de práticas ilegais de desmatamento com uso de fogo, instalação de cercas, barracos, cochos, bueiros e outras estruturas associadas à criação de gado bovino. A análise indicou a existência de frentes de invasão em expansão desde 2019, com consolidação de ocupações por meio da introdução de rebanhos e documentos precários de posse. O IBAMA recomendou o ajuizamento de medidas judiciais, articulação com a FUNAI, atuação da SEMA/MT quanto à sobreposição de CARs e organização de força-tarefa para demolição de estruturas e apreensão do gado.
+
+Na mesma data, o IBAMA encaminhou ao Ministério Público Federal o Ofício nº 328/2022 (SEI nº 13746288), comunicando formalmente a lavratura de autos de infração e termos de embargo em face de diversos ocupantes, bem como reiterando os dados e conclusões da manifestação técnica. Em seguida, foram expedidos o Ofício nº 329/2022 à FUNAI, com o mesmo conteúdo, e o Ofício nº 330/2022 à SEMA/MT, recomendando a exclusão de cadastros rurais indevidamente validados no SIMCAR sobre áreas da Terra Indígena.
+
+No início de fevereiro de 2023, o Ministério Público Federal, por meio do Procurador da República Valdir Monteiro Oliveira Junior, emitiu o Despacho nº 177/2023, no qual foi determinado o desmembramento do procedimento em três novas Notícias de Fato para apuração individualizada da responsabilidade civil de cada autuado principal. Nesse despacho, manteve-se a Notícia de Fato originária com o foco na adoção de medidas judiciais e extrajudiciais destinadas à desintrusão da área e à cessação do esbulho possessório. Ainda no mês de fevereiro, o MPF expediu o Ofício nº 28/2023 – GAB 3 – Extrajudicial, solicitando ao IBAMA informações atualizadas sobre o processo de degradação ambiental na TI Kayabi, número de semoventes e identificação dos responsáveis.
+
+Em resposta, o IBAMA apresentou a Informação Técnica nº 15/2023 – DITEC-MT/SUPES-MT, datada de 17 de março de 2023. Esse documento atualizou os dados da manifestação anterior, estimando em 1.447,07 hectares a área total desmatada desde 2018. Informou também a presença de aproximadamente 17.024 cabeças de gado, vinculadas a sete ocupantes, segundo dados fornecidos pelo INDEA-MT. A informação técnica apontou dificuldades na apreensão administrativa de rebanhos, ausência de licenciamento ambiental e necessidade de operação conjunta com o Ministério Público, FUNAI, SEMA e demais órgãos para efetivação de medidas judiciais.
+
+Posteriormente, foi juntada a Informação Técnica nº 32/2023 – DITEC-MT/SUPES-MT, de 15 de
+
+agosto de 2023, contendo o relatório da Operação RIELI – Ferro e Fogo I, realizada entre os dias 10 e 14 de abril de 2023. Essa operação resultou na fiscalização de 13 imóveis sobrepostos à Terra Indígena Kayabi. Foram constatadas novas áreas desmatadas, exploração madeireira ilegal, criação extensiva de gado, manutenção de estruturas físicas e descumprimento de embargos ambientais. A equipe técnica propôs a lavratura de novos autos de infração, adoção de medidas para identificação dos responsáveis e solicitação ao Ministério Público para requerer judicialmente a exclusão dos cadastros rurais indevidos no SIMCAR/MT.
+
+Os autos do procedimento também reuniram diversos documentos complementares: relatórios fotográficos das fiscalizações realizadas em junho de 2021 e agosto de 2022, contendo registros de cercas, currais, gado bovino, retirada de madeira e marcas de rebanhos; mapas georreferenciados da evolução do desmatamento e da localização dos embargos aplicados; e tabelas com consolidação dos autos de infração e termos de embargo lavrados pelo IBAMA e pela SEMA/MT.
+
+Entre os documentos constantes nos autos, destaca-se o Relatório de Situação – Ministério do Meio Ambiente, datado de agosto de 2016, elaborado no âmbito do então Departamento de Políticas de Combate ao Desmatamento. O documento foi incluído no procedimento preparatório como referência histórica sobre a situação fundiária e ambiental da Terra Indígena Kayabi, tendo como base diagnósticos institucionais produzidos em parceria com o IBAMA, ICMBio, FUNAI e outras entidades públicas federais.
+
+O relatório registra a existência de ocupações não indígenas no interior da TI Kayabi, com menção à incidência de atividades agropecuárias irregulares e construção de infraestrutura associada. Indica, ainda, que a área enfrentava, à época, pressões fundiárias crescentes, inclusive a partir da sobreposição de registros no CAR (Cadastro Ambiental Rural), ausência de controle de acesso, e aumento das taxas de desmatamento identificadas por sistemas de monitoramento por satélite.
+
+O documento destaca a consolidação de rotas de entrada via ramais clandestinos, como a Estrada Maracatiara (também referida como Ramal “0800”), que permitiriam a penetração e subdivisão interna da área. Além disso, identifica a presença de cercas, currais e pontos de abastecimento, indicando o uso da terra para criação extensiva de gado.
+
+O relatório enfatiza a necessidade de atuação coordenada entre órgãos federais para contenção do avanço da ocupação, com destaque para a urgência na desativação de infraestruturas ilegais, interrupção de rotas de acesso e desmobilização de atividades produtivas instaladas irregularmente.
+
+Como encaminhamentos, o Ministério do Meio Ambiente recomendou: (i) o fortalecimento da fiscalização integrada na região; (ii) a suspensão de registros ambientais sobrepostos à TI Kayabi no SIMCAR/MT; (iii) a articulação com a AGU para medidas judiciais de proteção territorial; e (iv) o apoio à FUNAI na consolidação da gestão territorial da terra indígena.
+
+O conteúdo do relatório foi posteriormente referenciado em manifestações técnicas do IBAMA e em documentos da FUNAI que integram o mesmo procedimento, demonstrando sua importância como base de diagnóstico para a compreensão das dinâmicas de ocupação e uso irregular do território indígena em questão.
+
+Em 24 de janeiro de 2023, foi produzida uma Carta Imagem do SIMCAR demonstrando a existência de 35 cadastros requeridos e 2 cadastros validados sobrepostos à TI Kayabi. Tais informações foram complementadas por dados de registro imobiliário, escrituras públicas, matrículas de imóveis (como as de números 1153, 1412 e 11413) e análises de mapas e tipologias vegetais de áreas rurais incidentes sobre a terra indígena.
+
+G
+
+G
+
+G
+
+G
+
+Em paralelo, o IBAMA produziu uma série de despachos internos e comunicações administrativas, com destaque para as determinações à DITEC-MT e à PFE/IBAMA a respeito da ACO nº 2.224 (que trata da suspensão do registro da porção da TI Kayabi localizada no Mato Grosso), da Ação Ordinária nº 2008.14904-1 e da necessidade de operação conjunta para retirada do gado e desmonte das estruturas.
+
+No decorrer da instrução do procedimento, foram identificados os seguintes indivíduos como autores de infrações ambientais no interior da Terra Indígena Kayabi, com os respectivos dados:
+
+Edilson da Hora Silva (CPF 884.584.311-49): autuado por desmatamento de 117,413 hectares. Autos e termos: AI TYP4EBAI, TE QZYBJBZ5, TA EVP0SNRP. Processo vinculado: 02013.001352/2021-00.
+
+Joarisse Vilela da Silva (CPF 077.542.131-68): autuado por desmatamento de 313,719 hectares. Autos e termos: AI 4SQT6VKV, TE AHZQI9T3, AI RFG8ILVQ (descumprimento de embargo), TE 7RN72DKC. Processo vinculado: 02013.001355/2021-35.
+
+Marcos Roberto Bernardi (CPF 158.810.608-06): autuado por desmatamento de 524,20 hectares. Autos e termos: AI HB87EOUV, TE JHQA9LP7. Processo vinculado:
+
+02013.001819/2022-94.
+
+Agropastoril Madeireira e Colonizadora Sanhaço Ltda (CNPJ 55.718.613/0001-50): identificada como declarante do imóvel “Fazenda Sanhaço-B”, sobreposto à área embargada. Vinculada aos três autuados anteriores por meio do CAR MT227465/2022.
+
+Outros nomes de pessoas físicas foram citados em documentos de posse, registros cartoriais, cadastros ambientais e relatórios técnicos como potenciais ocupantes. São eles: Vanduilson Targino da Silva, Maria de Fátima da Silva, Nilton da Cruz, Sebastião Silva Trindade, Paulo César Cordoves, Manoel Cordovez Martinez, Moisés Prado dos Santos, Jeremias Prado dos Santos, Eugênio do Val Filho, Carlos José do Val, Luiz Felipe do Val, e membros do denominado Condomínio Família Da Riva.
+
+O total estimado de rebanho bovino presente na área é de 17.024 cabeças, conforme levantamento do INDEA-MT, distribuídas entre sete ocupantes, sendo citados alguns deles nas informações técnicas e na petição do Ministério Público Federal.
+
+Foi proferida decisão em 26/06/2024 (ID 2134448621) indeferindo o pedido de tutela de urgência, com os seguintes fundamentos:
+
+(a) incerteza sobre os limites geográficos da TI Kayabi, em razão da existência da ACO nº 2.224 em trâmite no STF;
+
+(b) possibilidade de regularização ambiental das propriedades e atividades via Cadastro Ambiental Rural (CAR), inclusive com validações realizadas pela SEMA-MT;
+
+(c) generalidade dos pedidos e dificuldade na delimitação da área e dos responsáveis no momento.
+
+O autor apresentou petição intercorrente (ID 2136772599) requerendo:
+
+(a) a reconsideração da decisão que indeferiu a tutela de urgência, argumentando que a ACO 2.224 não discute os limites geográficos da TI Kayabi e que estes permanecem válidos e devidamente homologados por decreto de 24/04/2013;
+
+(b) que os registros no CAR estadual sobrepostos à TI não legitimam ocupações nem substituem
+
+o licenciamento ambiental, citando documentação técnica do IBAMA;
+
+(c) a emenda à petição inicial para inclusão de 19 réus identificados nos relatórios técnicos e administrativos, com detalhamento individual de suas responsabilidades, propriedades e vínculos com as infrações apuradas;
+
+(d) a reiteração dos pedidos formulados inicialmente, inclusive os de tutela de urgência.
+
+Os autos vieram conclusos.
+
+É o relatório.
+
+II - FUNDAMENTAÇÃO
+
+Trata-se de Ação Civil Pública, com pedido de tutela de urgência, ajuizada pelo Ministério Público Federal em face de pessoas inicialmente incertas e não identificadas, bem como do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. A demanda versa sobre a alegada manutenção irregular de atividade pecuária e a degradação ambiental no interior da Terra Indígena Kayabi, com a pretensão de desintrusão da área, apreensão e alienação antecipada de rebanhos bovinos, demolição de benfeitorias e responsabilização dos ocupantes identificados.
+
+O Ministério Público Federal apresentou documentação técnica robusta, oriunda de inquérito civil e instruída com manifestações técnicas do IBAMA, relatórios da FUNAI, mapas georreferenciados, registros fotográficos e autos de infração ambiental. Posteriormente, foi promovida emenda à petição inicial com a identificação de 19 ocupantes vinculados aos ilícitos ambientais descritos, requerendo-se a inclusão desses como réus no polo passivo.
+
+A pretensão liminar foi indeferida em decisão anterior, sob os fundamentos de controvérsia acerca dos limites geográficos da Terra Indígena Kayabi (em razão da ACO nº 2.224 em trâmite no Supremo Tribunal Federal), da possibilidade de regularização ambiental das áreas ocupadas mediante validação de cadastros no SIMCAR-MT e da generalidade dos pedidos iniciais. Em petição intercorrente, o autor requereu a reconsideração da decisão, reafirmando a higidez da homologação da terra indígena e delimitando os pedidos com base em provas atualizadas e identificação de ocupantes.
+
+Passo à análise.
+
+1. COMPETÊNCIA DA JUSTIÇA FEDERAL DE 1º GRAU. DELIMITAÇÃO DO OBJETO DA ACP. DISTINÇÃO EM RELAÇÃO AO OBJETO DA ACO 2224 MC / DF. LIMITES DA LIMINAR CONCEDIDA PELO STF.
+
+Como se pode extrair da decisão monocrática do Min. Luiz Fux no bojo da ACO 2224 MC / DF:
+
+Cuidam os autos de Ação Cível Originária movida pelo Estado de Mato Grosso em face da União, com pedido de antecipação de tutela, para suspender os efeitos do Decreto Presidencial de 24/4/2013, que homologou a demarcação administrativa da Terra Indígena Kayabi, e determinar, assim, à Ré uma obrigação de não fazer, impedindo-a de registrar a área demarcada em território mato-grossense no cartório imobiliário competente, bem como de transferir a propriedade até o julgamento definitivo desta ação.
+
+No mérito, a parte autora requer seja reconhecida a nulidade do Decreto Presidencial de 24/4/2013, que homologou a demarcação administrativa da Terra Indígena Kayabi, na parte em que reconheceu à citada comunidade
+
+indígena parte do território mato-grossense e, caso já efetivado o registro da demarcação no cartório de imóveis, pede seja anulado, com o retorno dos títulos de propriedade a quem de direito.
+
+O autor narra que, em 1971, a Fundação Nacional do Índio – FUNAI iniciou o levantamento para a delimitação, medição e a demarcação da terra indígena Kayabi. Aduz que, naquela época, a área contava com uma estimativa de 31 (trinta e uma) famílias e de, aproximadamente, 200 (duzentos) índios, e que esse processo resultou na declaração de posse permanente daquele grupo indígena de uma superfície de 117.246 ha.
+
+Posteriormente, a demarcação foi homologada pelo Presidente da República através do Decreto nº 87.842, de 22/11/1982, e registrada no Cartório da Comarca de Itaituba, Estado do Pará em 28/4/1983.
+
+Relata que, diante da divergência entre a área concedida pelo Estado do Pará em 1945 (166.500 ha segundo dados atualizados) e a demarcação homologada em 1982 (117.246 ha), os índios Kayabi passaram a reivindicar uma área de aproximadamente 166 mil hectares, fato que levou a FUNAI a interditar uma área de 52.500 ha, denominada “Gleba Sul”. Todavia, no relatório elaborado pelo Grupo Técnico constituído pela Portaria nº 1137, de 12.11.1993, do Presidente da FUNAI, visando à identificação e à delimitação da Terra Indígena Kayabi, foi proposta uma surpreendente área de 1.408.000 ha de superfície e 900 km de perímetro.
+
+Essa área foi reduzida pelo Ministro da Justiça, bem como pela Presidenta da República, que homologou a demarcação administrativa da Terra Indígena Kayabi num total de 1.053.257 ha de superfície e de 733 km de perímetro.
+
+Aduz, assim, que a questão posta à apreciação nesta ação “é saber se os poucos índios identificados pelo Grupo de Trabalho no ano de 1993 possuem ou não os direitos originários sobre as terras objeto da demarcação, ou seja, é saber se em 05 de outubro de 1988 um quantitativo tão pequeno de índios (297) ocupavam tradicionalmente uma quantidade tão imensa de terras (1.053.257 ha) e nelas tinham sua habitação permanente”.
+
+Nesse contexto, a parte autora assevera que, em nenhum momento, os índios Kayabi reivindicaram a área que acabou homologada pelo segundo processo demarcatório, de 1.053.257 ha de superfície e de 733 km de perímetro; que a intenção dos Kayabi, quando da “reabertura” do processo de demarcação, nos idos de 1985, era “agregar” a chamada “Gleba Sul” e, com isso, atingir efetivamente a área concedida pelo Estado do Pará em 1945 (166.000 ha), acrescentando, para tanto, a área interditada pela FUNAI (52.500 ha) ao montante já reconhecido na primeira demarcação homologada em 1982 (117.246 ha).
+
+Sustenta, ademais, que o relatório elaborado pelo grupo técnico, ao propor a ampliação dos limites da Terra Indígena Kayabi para uma área nove vezes maior que a originalmente prevista, apoiou-se naquilo que esta Corte definiu como o conceito de posse imemorial antropológico, e não jurídico, e, para corroborar essa assertiva, transcreve-se o seguinte trecho do relatório [...]
+
+A ação, portanto, questiona a extensão e a delimitação territorial da terra indígena, bem como a
+
+validade da demarcação à luz da tese do marco temporal, no que concerne ao território do Estado do Mato Grosso e pleiteia a nulidade do registro de propriedade em favor da União.
+
+A Constituição Federal prevê:
+
+Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:
+
+I - processar e julgar, originariamente:
+
+f) as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive as respectivas entidades da administração indireta;
+
+O objeto da ACO 2224 MC / DF é um conflito interfederativo de competência originária do Supremo Tribunal Federal, motivo pelo qual este juízo não pode incursionar no conhecimento de qualquer matéria que verse sobre a caracterização ou não de território mato-grossense como terra indígena, bem como outras implicações jurídicas decorrentes dessa caracterização.
+
+A mesma restrição não se dá em relação à parte da terra indígena no território do Estado do Pará, já que não há notícia de que referido ente subnacional tenha ajuizado ação similar ou tenha ingressado como litisconsorte na ACO 2224 MC / DF.
+
+A análise da inicial desta ação civil pública revela a existência de dois fundamentos para os pedidos deduzidos: i) a necessidade de desintrusão da terra indígena e ii) a necessidade de prevenir e reprimir os múltiplos ilícitos ambientais detectados.
+
+O primeiro não pode ser ventilado nestes autos quanto ao território do Estado do Mato Grosso, sob pena de usurpação da competência do STF, mas o segundo é plenamente aplicável a todo o território questionado, seja terra indígena ou não.
+
+Isso porque o Min. Luiz Fux concedeu liminar na ACO 2224 MC / DF com os seguintes termos:
+
+Ex positis, DEFIRO a antecipação de tutela requerida, ad referendum do Plenário, nos termos do art. 21, V, do RISTF, a fim de que seja obstado o registro no cartório imobiliário e, por conseguinte, a transferência definitiva da propriedade até o julgamento final desta ação.
+
+Como se pode observar, não houve qualquer suspensão da legislação ambiental, interdição da competência do IBAMA e demais órgãos fiscalizadores ou mesmo permissão para atuar sem a respectiva licença.
+
+A Constituição Federal também prevê:
+
+Art. 109. Aos juízes federais compete processar e julgar:
+
+I - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral e à Justiça do Trabalho;
+
+No presente caso há interesse da União, decorrente da atuação de órgão federal (IBAMA) no caso concreto. Com efeito, consta nos autos uma multiplicidade de ações e documentos produzidos pelo IBAMA quanto a ilícitos ambientais perpetradas na referida área.
+
+Além disso, a área degradada está situada em bioma amazônico, cuja proteção constitucional transcende o interesse local ou estadual, inserindo-se no contexto de patrimônio ambiental nacional (art. 225, §4º, da Constituição Federal), com repercussões em políticas públicas federais e compromissos internacionais assumidos pelo Brasil, como o Acordo de Paris e os compromissos firmados no âmbito da Convenção da Biodiversidade (CDB/ONU).
+
+A jurisprudência consolidada do Tribunal Regional Federal da 1ª Região reconhece que, havendo atuação de órgão ou ente federal no processo, configura-se a competência da Justiça Federal, nos termos do art. 109, I, da Constituição Federal:
+
+AGRAVO DE INSTRUMENTO. PROCESSUAL CIVIL. AÇÃO CIVIL
+
+PÚBLICA. "AMAZÔNIA PROTEGE". COMPETÊNCIA. JUSTIÇA FEDERAL.
+
+LEGITIMIDADE ATIVA. COMPETÊNCIA CONCORRENTE. IBAMA.
+
+AGRAVO DE INSTRUMENTO PROVIDO. 1. Conforme entendimento do Supremo Tribunal Federal, "a simples circunstância de se tratar de ação civil pública proposta pelo Ministério Público Federal é suficiente para fixar a competência da Justiça Federal" (STF: ARE nº 859 .405 AgR Relator Ministro Teori Zavascki DJe de 10.08.2016). 2 . A orientação do Superior Tribunal de Justiça é no sentido de que, "por se tratar de órgão da União, o ajuizamento da ação pelo Ministério Público Federal é suficiente para determinar a competência da Justiça Federal (art. 109, I, da Constituição), o que não afasta a necessidade de verificação, pelo juiz, da legitimidade ad causam" (REsp nº 1.060.759 Relator Ministro Herman Benjamin DJe de 31 .08.2009). 3. O Superior Tribunal de Justiça, ao analisar a problemática relacionada à legitimidade de atuação do IBAMA, consignou que, em se tratando de proteção ambiental, inexiste competência exclusiva de um ente da federação para promover medidas de salvaguarda, impondo-se um amplo aparato de fiscalização, independentemente do local onde a ameaça ou o dano estejam ocorrendo, do que decorre que a atividade fiscalizatória de condutas nocivas ao meio ambiente confere ao IBAMA interesse jurídico suficiente para exercer seu poder-dever de polícia administrativa (AREsp n . 1.423.613/RJ, relator Ministro Francisco Falcão, Segunda Turma, julgado em 12/9/2023, DJe de 15/9/2023). 4 . É importante destacar a iniciativa do MPF, do IBAMA e do ICMBio ao instituir o "Projeto Amazônia Protege", porque reflete a preocupação quanto à necessidade de adoção de medidas que visem a preservar esse bioma que vem sendo alvo de constantes degradações, sendo medida inarredável se pretendemos um futuro sadio para a humanidade. 5. Agravo de instrumento provido.
+
+(TRF-1 - (AG): 10245314120184010000, Relator.: DESEMBARGADOR FEDERAL NEWTON RAMOS, Data de Julgamento: 10/06/2024, DÉCIMA- PRIMEIRA TURMA, Data de Publicação: PJe 10/06/2024 PAG PJe 10/06/2024 PAG)
+
+Portanto, considerando: i) a presença de órgão federal vinculado ao fato gerador do dano ambiental; ii) a existência de interesse da União na proteção de bem ambiental de escala nacional; iii) a dimensão federativa e internacional do bioma Amazônia; iv) a ausência de suspensão da legislação ambiental no respectivo território; v) a existência de distinção em relação ao objeto discutido na ACO 2224 MC / DF, reconheço a competência deste juízo para o processamento e julgamento da presente ação civil pública.
+
+2. REGIME JURÍDICO DAS TERRAS INDÍGENAS
+
+O art. 231 da Constituição Federal de 1988 assim dispõe:
+
+Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens.
+
+§ 1º São terras tradicionalmente ocupadas pelos índios as por eles habitadas em caráter permanente, as utilizadas para suas atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e as necessárias a sua reprodução física e cultural, segundo seus usos, costumes e tradições.
+
+§ 2º As terras tradicionalmente ocupadas pelos índios destinam-se a sua posse permanente, cabendo-lhes o usufruto exclusivo das riquezas do solo, dos rios e dos lagos nelas existentes.
+
+§ 3º O aproveitamento dos recursos hídricos, incluídos os potenciais energéticos, a pesquisa e a lavra das riquezas minerais em terras indígenas só podem ser efetivados com autorização do Congresso Nacional, ouvidas as comunidades afetadas, ficando-lhes assegurada participação nos resultados da lavra, na forma da lei.
+
+§ 4º As terras de que trata este artigo são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis.
+
+§ 5º É vedada a remoção dos grupos indígenas de suas terras, salvo, "ad referendum" do Congresso Nacional, em caso de catástrofe ou epidemia que ponha em risco sua população, ou no interesse da soberania do País, após deliberação do Congresso Nacional, garantido, em qualquer hipótese, o retorno imediato logo que cesse o risco.
+
+§ 6º São nulos e extintos, não produzindo efeitos jurídicos, os atos que tenham por objeto a ocupação, o domínio e a posse das terras a que se refere este artigo, ou a exploração das riquezas naturais do solo, dos rios e dos lagos nelas existentes, ressalvado relevante interesse público da União, segundo o que dispuser lei complementar, não gerando a nulidade e a extinção direito a indenização ou a ações contra a União, salvo, na forma da lei, quanto às benfeitorias derivadas da ocupação de boa fé.
+
+A norma constitucional confere às terras indígenas um regime jurídico próprio, de caráter protetivo e imprescritível, vinculado à preservação da identidade étnica, cultural e territorial dos povos originários.
+
+No plano internacional, a proteção territorial indígena é reforçada por tratados e documentos de softlaw.
+
+A Convenção nº 169 da OIT determina:
+
+Artigo 7º
+
+1. Os povos interessados deverão ter o direito de escolher suas, próprias prioridades no que diz respeito ao processo de desenvolvimento, na medida em que ele afete as suas vidas, crenças,
+
+instituições e bem-estar espiritual, bem como as terras que ocupam ou utilizam de alguma forma, e de controlar, na medida do possível, o seu próprio desenvolvimento econômico, social e cultural. Além disso, esses povos deverão participar da formulação, aplicação e avaliação dos planos e programas de desenvolvimento nacional e regional suscetíveis de afetá-los diretamente. [...]
+
+4. Os governos deverão adotar medidas em cooperação com os povos interessados para proteger e preservar o meio ambiente dos territórios que eles habitam. [...]
+
+Artigo 13
+
+1. Ao aplicarem as disposições desta parte da Convenção, os governos deverão respeitar a importância especial que para as culturas e valores espirituais dos povos interessados possui a sua relação com as terras ou territórios, ou com ambos, segundo os casos, que eles ocupam ou utilizam de alguma maneira e, particularmente, os aspectos coletivos dessa relação.
+
+2. A utilização do termo "terras" nos Artigos 15 e 16 deverá incluir o conceito de territórios, o que abrange a totalidade do habitat das regiões que os povos interessados ocupam ou utilizam de alguma outra forma.
+
+Artigo 14
+
+1. Dever-se-á reconhecer aos povos interessados os direitos de propriedade e de posse sobre as terras que tradicionalmente ocupam.
+
+Além disso, nos casos apropriados, deverão ser adotadas medidas para salvaguardar o direito dos povos interessados de utilizar terras que não estejam exclusivamente ocupadas por eles, mas às quais, tradicionalmente, tenham tido acesso para suas atividades tradicionais e de subsistência. Nesse particular, deverá ser dada especial atenção à situação dos povos nômades e dos agricultores itinerantes.
+
+2. Os governos deverão adotar as medidas que sejam necessárias para determinar as terras que os povos interessados ocupam tradicionalmente e garantir a proteção efetiva dos seus direitos de propriedade e posse.
+
+3. Deverão ser instituídos procedimentos adequados no âmbito do sistema jurídico nacional para solucionar as reivindicações de terras formuladas pelos povos interessados.
+
+Artigo 15
+
+1. Os direitos dos povos interessados aos recursos naturais existentes nas suas terras deverão ser especialmente protegidos. Esses direitos abrangem o direito desses povos a participarem da utilização, administração e conservação dos recursos mencionados.
+
+2. Em caso de pertencer ao Estado a propriedade dos minérios ou dos recursos do subsolo, ou de ter direitos sobre outros recursos, existentes nas terras, os governos deverão estabelecer ou manter
+
+procedimentos com vistas a consultar os povos interessados, a fim de se determinar se os interesses desses povos seriam prejudicados, e em que medida, antes de se empreender ou autorizar qualquer programa de prospecção ou exploração dos recursos existentes nas suas terras. Os povos interessados deverão participar sempre que for possível dos benefícios que essas atividades produzam, e receber indenização equitativa por qualquer dano que possam sofrer como resultado dessas atividades.
+
+Artigo 17
+
+3. Dever-se-á impedir que pessoas alheias a esses povos possam se aproveitar dos costumes dos mesmos ou do desconhecimento das leis por parte dos seus membros para se arrogarem a propriedade, a posse ou o uso das terras a eles pertencentes.
+
+Artigo 18
+
+A lei deverá prever sanções apropriadas contra toda intrusão não autorizada nas terras dos povos interessados ou contra todo uso não autorizado das mesmas por pessoas alheias a eles, e os governos deverão adotar medidas para impedirem tais infrações
+
+A Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas (ONU) prevê:
+
+Artigo 8
+
+2. Os Estados estabelecerão mecanismos eficazes para a prevenção e a reparação de: [...]
+
+b) Todo ato que tenha por objetivo ou conseqüência subtrair-lhes suas terras, territórios ou recursos.
+
+Artigo 25
+
+Os povos indígenas têm o direito de manter e de fortalecer sua própria relação espiritual com as terras, territórios, águas, mares costeiros e outros recursos que tradicionalmente possuam ou ocupem e utilizem, e de assumir as responsabilidades que a esse respeito incorrem em relação às gerações futuras.
+
+Artigo 26
+
+1. Os povos indígenas têm direito às terras, territórios e recursos que possuem e ocupam tradicionalmente ou que tenham de outra forma utilizado ou adquirido.
+
+2. Os povos indígenas têm o direito de possuir, utilizar, desenvolver e controlar as terras, territórios e recursos que possuem em razão da propriedade tradicional ou de outra forma tradicional de ocupação ou de utilização, assim como aqueles que de outra forma tenham adquirido.
+
+3. Os Estados assegurarão reconhecimento e proteção jurídicos a essas terras, territórios e recursos. Tal reconhecimento respeitará adequadamente
+
+os costumes, as tradições e os regimes de posse da terra dos povos indígenas a que se refiram.
+
+A Declaração Americana sobre os Direitos dos Povos Indígenas (OEA) estabelece:
+
+Artigo XIX
+
+Direito à proteção do meio ambiente sadio
+
+1. Os povos indígenas têm direito a viver em harmonia com a natureza e a um meio ambiente sadio, seguro e sustentável, condições essenciais para o pleno gozo do direito à vida, a sua espiritualidade e cosmovisão e ao bem-estar coletivo.
+
+2. Os povos indígenas têm direito a conservar, restaurar e proteger o meio ambiente e ao manejo sustentável de suas terras, territórios e recursos.
+
+3. Os povos indígenas têm direito a proteção contra a introdução, abandono, dispersão, trânsito, uso indiscriminado ou depósito de qualquer material perigoso que possa afetar negativamente as comunidades, terras, territórios e recursos indígenas.
+
+4. Os povos indígenas têm direito à conservação e proteção do meio ambiente e da capacidade produtiva de suas terras ou territórios e recursos. Os Estados deverão estabelecer e executar programas de assistência aos povos indígenas para assegurar essa conservação e proteção, sem discriminação.
+
+Artigo XXV
+
+Formas tradicionais de propriedade e sobrevivência cultural. Direito a terras, territórios e recursos
+
+1. Os povos indígenas têm direito a manter e fortalecer sua própria relação espiritual, cultural e material com suas terras, territórios e recursos, e a assumir suas responsabilidades para conservá-los para eles mesmos e para as gerações vindouras.
+
+2. Os povos indígenas têm direito às terras e territórios bem como aos recursos que tradicionalmente tenham ocupado, utilizado ou adquirido, ou de que tenham sido proprietários.
+
+3. Os povos indígenas têm direito à posse, utilização, desenvolvimento e controle das terras, territórios e recursos de que sejam proprietários, em razão da propriedade tradicional ou outro tipo tradicional de ocupação ou utilização, bem como àqueles que tenham adquirido de outra forma
+
+4. Os Estados assegurarão o reconhecimento e a proteção jurídica dessas terras, territórios e recursos. Esse reconhecimento respeitará devidamente os costumes, as tradições e os sistemas de posse da terra dos povos indígenas de que se trate.
+
+5. Os povos indígenas têm direito ao reconhecimento legal das
+
+modalidades e formas diversas e particulares de propriedade, posse ou domínio de suas terras, territórios e recursos, de acordo com o ordenamento jurídico de cada Estado e os instrumentos internacionais pertinentes. Os Estados estabelecerão os regimes especiais apropriados para esse reconhecimento e sua efetiva demarcação ou titulação.
+
+Com base no art. 21 (direito à propriedade privada) da Convenção Americana de Direitos Humanos (CADH), em interpretação evolutiva no julgamento do caso Povo Indígena Xucuru e seus Membros vs Brasil, a Corte Interamericana de Direitos Humanos (CIDH) reconheceu o direito dos povos indígenas à posse coletiva de suas terras tradicionais:
+
+115. A Corte recorda que o artigo 21 da Convenção Americana protege o estreito vínculo que os povos indígenas mantêm com suas terras bem como com seus recursos naturais e com os elementos incorporais que neles se originam. Entre os povos indígenas e tribais existe uma tradição comunitária sobre uma forma comunal da propriedade coletiva da terra, no sentido de que a posse desta não se centra em um indivíduo, mas no grupo e sua comunidade. Essas noções do domínio e da posse sobre as terras não necessariamente correspondem à concepção clássica de propriedade, mas a Corte estabeleceu que merecem igual proteção do artigo 21 da Convenção Americana.
+
+Desconhecer as versões específicas do direito ao uso e gozo dos bens, dadas pela cultura, usos, costumes e crenças de cada povo, equivaleria a afirmar que só existe uma forma de usar os bens, e deles dispor, o que, por sua vez, significaria tornar ilusória a proteção desses coletivos por meio dessa disposição. Ao se desconhecer o direito ancestral dos membros das comunidades indígenas sobre seus territórios, se poderia afetar outros direitos básicos, como o direito à identidade cultural e à própria sobrevivência das comunidades indígenas e seus membros.
+
+116. A jurisprudência desta Corte reconheceu reiteradamente o direito de propriedade dos povos indígenas sobre seus territórios tradicionais e o dever de proteção que emana do artigo 21 da Convenção Americana, à luz das normas da Convenção 169 da OIT e da Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas, bem como os direitos reconhecidos pelos Estados em suas leis internas ou em outros instrumentos e decisões internacionais, constituindo, desse modo, um corpus juris que define as obrigações dos Estados Partes na Convenção Americana, em relação à proteção dos direitos de propriedade indígena Portanto, ao analisar o conteúdo e alcance do artigo 21 da Convenção no presente caso, a Corte levará em conta, à luz das regras gerais de interpretação estabelecidas em seu artigo 29.b, e como fez anteriormente, a referida inter-relação especial da propriedade coletiva das terras para os povos indígenas, bem como as alegadas gestões que o Estado realizou para tornar plenamente efetivos esses direitos.
+
+117. Por outro lado, o Tribunal recorda sua jurisprudência a respeito da propriedade comunitária das terras indígenas, segundo a qual se dispõe inter alia que: 1) a posse tradicional dos indígenas sobre suas terras tem efeitos equivalentes aos do título de pleno domínio concedido pelo Estado; 2) a posse tradicional confere aos indígenas o direito de exigir o reconhecimento oficial de propriedade e seu registro; 3) os membros dos povos indígenas que, por causas alheias a sua
+
+vontade, tenham saído ou perdido a posse de suas terras tradicionais mantêm o direito de propriedade sobre elas, apesar da falta de título legal, salvo quando as terras tenham sido legitimamente transferidas a terceiros de boa-fé; 4) o Estado deve delimitar, demarcar e conceder título coletivo das terras aos membros das comunidades indígenas; 5) os membros dos povos indígenas que involuntariamente tenham perdido a posse de suas terras, e estas tenham sido trasladadas legitimamente a terceiros de boa-fé, têm o direito de recuperá-las ou a obter outras terras de igual extensão e qualidade; 6) o Estado deve garantir a propriedade efetiva dos povos indígenas e abster-se de realizar atos que possam levar a que os agentes do próprio Estado, ou terceiros que ajam com sua aquiescência ou sua tolerância, afetem a existência, o valor, o uso ou o gozo de seu território; 7) o Estado deve garantir o direito dos povos indígenas de controlar efetivamente seu território, e dele ser proprietários, sem nenhum tipo de interferência externa de terceiros; e 8) o Estado deve garantir o direito dos povos indígenas ao controle e uso de seu território e recursos naturais. Com relação ao exposto, a Corte afirmou que não se trata de um privilégio de usar a terra, o qual pode ser cassado pelo Estado ou superado por direitos à propriedade de terceiros, mas um direito dos integrantes de povos indígenas e tribais de obter a titulação de seu território, a fim de garantir o uso e gozo permanente dessa terra.
+
+118. No mesmo sentido, a Corte estabeleceu que a falta de uma delimitação e demarcação efetiva pelo Estado dos limites do território sobre os quais existe um direito de propriedade coletiva de um povo indígena pode criar um clima de incerteza permanente entre os membros dos referidos povos, porquanto não sabem com certeza até onde se estende geograficamente seu direito de propriedade coletiva e, consequentemente, desconhecem até onde podem usar os respectivos bens, e deles usufruir livremente.
+
+119. A Corte também estabeleceu que, em atenção ao princípio de segurança jurídica, é necessário materializar os direitos territoriais dos povos indígenas mediante a adoção de medidas legislativas e administrativas para criar um mecanismo efetivo de delimitação, demarcação e titulação, que reconheça esses direitos na prática, considerando que o reconhecimento dos direitos de propriedade coletiva indígena deve ser garantido por meio da concessão de um título de propriedade formal, ou outra forma similar de reconhecimento estatal, que ofereça segurança jurídica à posse indígena da terra frente à ação de terceiros ou dos agentes do próprio Estado. Um reconhecimento meramente abstrato ou jurídico das terras, territórios ou recursos indígenas carece de sentido caso não se estabeleça, delimite e demarque fisicamente a propriedade. Ao mesmo tempo, essa demarcação e titulação deve se traduzir no efetivo uso e gozo pacífico da propriedade coletiva.
+
+Ressalte-se que o Brasil foi condenado pela CIDH por não promover a desintrusão da terra indígena do Povo Xucuru:
+
+Estado deve garantir, de maneira imediata e efetiva, o direito de propriedade coletiva do Povo Indígena Xucuru sobre seu território, de modo que não sofram nenhuma invasão, interferência ou dano, por
+
+parte de terceiros ou agentes do Estado que possam depreciar a existência, o valor, o uso ou o gozo de seu território, nos termos do parágrafo 193 da presente Sentença.
+
+9. O Estado deve concluir o processo de desintrusão do território indígena Xucuru, com extrema diligência, efetuar os pagamentos das indenizações por benfeitorias de boa-fé pendentes e remover qualquer tipo de obstáculo ou interferência sobre o território em questão, de modo a garantir o domínio pleno e efetivo do povo Xucuru sobre seu território, em prazo não superior a 18 meses, nos termos dos parágrafos 194 a 196 da presente Sentença.
+
+Como se pode ver, há múltiplos diplomas normativos nacionais e internacionais que reconhecem o direito desses povos de manter suas terras e recursos, bem como o dever do Estado de assegurar sua incolumidade contra invasões e interferências de não indígenas.
+
+3. DEMARCAÇÃO DE TERRAS INDÍGENAS
+
+Demarcação é o processo administrativo declaratório do direito originário territorial à posse das terras ocupadas tradicionalmente por comunidade indígena
+
+O referido instituto está disciplinado, desde 1996, pelo Decreto nº 1.775/1996, que estabelece o rito para identificação, delimitação, demarcação física, homologação e registro das terras indígenas no Brasil. Tal regulamento exige a produção de estudos técnicos antropológicos, históricos, ambientais e fundiários, com participação da FUNAI, consulta a órgãos públicos e contraditório aos interessados, assegurando a regularidade e a publicidade do procedimento.
+
+A Lei nº 14.701/2023, que introduziu novos critérios sobre a caracterização das terras indígenas, incluindo o marco temporal da ocupação em 5 de outubro de 1988, não se aplica ao presente caso, porquanto a Terra Indígena Kayabi já se encontrava plenamente demarcada, homologada por decreto presidencial em 24 de abril de 2013 e regularmente registrada, nos termos do Decreto nº 1.775/1996. Trata-se, assim, de ato jurídico perfeito, consumado sob a égide da legislação anterior, cuja eficácia e validade devem ser preservadas, conforme os princípios constitucionais da segurança jurídica e da irretroatividade da lei (art. 5º, XXXVI, da CF).
+
+De toda sorte, o Supremo Tribunal Federal já havia proferido decisão sobre o tema em sede de Repercussão Geral no julgamento do Tema 1.031:
+
+I - A demarcação consiste em procedimento declaratório do direito originário territorial à posse das terras ocupadas tradicionalmente por comunidade indígena;
+
+II - A posse tradicional indígena é distinta da posse civil, consistindo na ocupação das terras habitadas em caráter permanente pelos indígenas, nas utilizadas para suas atividades produtivas, nas imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e nas necessárias a sua reprodução física e cultural, segundo seus usos, costumes e tradições, nos termos do § 1º do artigo 231 do texto constitucional;
+
+III - A proteção constitucional aos direitos originários sobre as terras que tradicionalmente ocupam independe da existência de um marco temporal em 05 de outubro de 1988 ou da configuração do renitente esbulho, como conflito físico ou controvérsia judicial persistente à data da promulgação da Constituição;
+
+IV - Existindo ocupação tradicional indígena ou renitente esbulho contemporâneo à promulgação da Constituição Federal, aplica-se o regime indenizatório relativo às benfeitorias úteis e necessárias, previsto no § 6º do art. 231 da CF/88;
+
+V - Ausente ocupação tradicional indígena ao tempo da promulgação da Constituição Federal ou renitente esbulho na data da promulgação da Constituição, são válidos e eficazes, produzindo todos os seus efeitos, os atos e negócios jurídicos perfeitos e a coisa julgada relativos a justo título ou posse de boa-fé das terras de ocupação tradicional indígena, assistindo ao particular direito à justa e prévia indenização das benfeitorias necessárias e úteis, pela União; e, quando inviável o reassentamento dos particulares, caberá a eles indenização pela União (com direito de regresso em face do ente federativo que titulou a área) correspondente ao valor da terra nua, paga em dinheiro ou em títulos da dívida agrária, se for do interesse do beneficiário, e processada em autos apartados do procedimento de demarcação, com pagamento imediato da parte incontroversa, garantido o direito de retenção até o pagamento do valor incontroverso, permitidos a autocomposição e o regime do § 6º do art. 37 da CF;
+
+VI - Descabe indenização em casos já pacificados, decorrentes de terras indígenas já reconhecidas e declaradas em procedimento demarcatório, ressalvados os casos judicializados e em andamento;
+
+VII - É dever da União efetivar o procedimento demarcatório das terras indígenas, sendo admitida a formação de áreas reservadas somente diante da absoluta impossibilidade de concretização da ordem constitucional de demarcação, devendo ser ouvida, em todo caso, a comunidade indígena, buscando-se, se necessário, a autocomposição entre os respectivos entes federativos para a identificação das terras necessárias à formação das áreas reservadas, tendo sempre em vista a busca do interesse público e a paz social, bem como a proporcional compensação às comunidades indígenas (art. 16.4 da Convenção 169 OIT);
+
+VIII - A instauração de procedimento de redimensionamento de terra indígena não é vedada em caso de descumprimento dos elementos contidos no artigo 231 da Constituição da República, por meio de pedido de revisão do procedimento demarcatório apresentado até o prazo de cinco anos da demarcação anterior, sendo necessário comprovar grave e insanável erro na condução do procedimento administrativo ou na definição dos limites da terra indígena, ressalvadas as ações judiciais em curso e os pedidos de revisão já instaurados até a data de conclusão deste julgamento;
+
+IX - O laudo antropológico realizado nos termos do Decreto nº 1.775/1996 é um dos elementos fundamentais para a demonstração da tradicionalidade da ocupação de comunidade indígena determinada, de acordo com seus usos, costumes e tradições, na forma do instrumento normativo citado;
+
+X - As terras de ocupação tradicional indígena são de posse permanente da comunidade, cabendo aos indígenas o usufruto exclusivo das riquezas do solo, dos rios e lagos nelas existentes;
+
+XI - As terras de ocupação tradicional indígena, na qualidade de terras públicas, são inalienáveis, indisponíveis e os direitos sobre elas
+
+imprescritíveis;
+
+XII - A ocupação tradicional das terras indígenas é compatível com a tutela constitucional do meio ambiente, sendo assegurado o exercício das atividades tradicionais dos povos indígenas;
+
+XIII - Os povos indígenas possuem capacidade civil e postulatória, sendo partes legítimas nos processos em que discutidos seus interesses, sem prejuízo, nos termos da lei, da legitimidade concorrente da FUNAI e da intervenção do Ministério Público como fiscal da lei.
+
+Ainda que fosse aplicável ao presente caso, a Lei nº 14.701/2023 por sua hierarquia legislativa (lei ordinária) já nasceu presumidamente inconstitucional naquilo que contraria o Tema 1.031, em especial no que concerne ao Marco Temporal.
+
+Por semelhante modo, no que concerne ao Marco Temporal, a supracitada norma também é inconvencional, pois, na sentença do caso Povo Indígena Xucuru e seus Membros vs Brasil, a Corte Interamericana de Direitos Humanos (CIDH) reafirmou sua jurisprudência reiterada, em obter dictum, adotando a Teoria do Indigenato para reconhecer o direito do povo Xucuru sobre as suas terras:
+
+127. Nesse sentido, a Corte constata que no Brasil a ponderação anteriormente descrita não é necessária, atendendo à Constituição Federal e sua interpretação por parte do Supremo Tribunal Federal, a qual confere preeminência ao direito à propriedade coletiva sobre o direito à propriedade privada, quando se estabelece a posse histórica e os laços tradicionais do povo indígena ou tradicional com o território, ou seja, os direitos dos povos indígenas ou originários prevalecem frente a terceiros de boa-fé e ocupantes não indígenas. Além disso, o Estado afirmou que tem o dever constitucional de proteger as terras indígenas.
+
+128. Também é importante destacar que a titulação de um território indígena no Brasil reveste caráter declaratório, e não constitutivo, do direito. Esse ato facilita a proteção do território e, por conseguinte, constitui etapa importante de garantia do direito à propriedade coletiva. Nas palavras do perito proposto pelo Estado, Carlos Frederico Marés de Souza Filho, “quando uma terra é ocupada por um povo indígena, o Poder Público tem a obrigação de protegê-la, fazer respeitar seus bens e demarcá-la […] Isso quer dizer que a terra não necessita estar demarcada para ser protegida, mas que ela deve ser demarcada como obrigação do Estado brasileiro. A demarcação é direito e garantia do próprio povo que a ocupa tradicionalmente”. A demarcação, portanto, seria um ato de proteção, e não de criação do direito de propriedade coletiva no Brasil, o qual é considerado originário dos povos indígenas e tribais.
+
+No caso concreto, não há qualquer controvérsia judicial ou administrativa pendente quanto à extensão ou validade da demarcação da Terra Indígena Kayabi, no que concerne à parte da terra indígena situada no Estado do Pará, o que autoriza o deferimento das medidas de desintrusão postuladas com fundamento no direito à incolumidade territorial dos povos indígenas.
+
+No que diz respeito à parte da terra indígena situada no território do Estado do Mato Grosso, há discussão pendente sobre o tema no bojo da ACO 2224 MC / DF ainda não julgada pelo STF, o que impede o deferimento das medidas a título de desintrusão, fundada em direitos
+
+dos povos indígenas.
+
+Entretanto, nada obsta a apreciação dessas medidas, sob a ótica da proteção ambiental, o que não foi proibido pelo STF.
+
+4. PROTEÇÃO AMBIENTAL. TERRITÓRIO ENCRAVADO NA AMAZÔNIA LEGAL.
+
+CABIMENTO DE MEDIDAS PREVENTIVAS E REPRESSIVAS.
+
+A Constituição Federal determina que:
+
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações.
+
+§ 1º Para assegurar a efetividade desse direito, incumbe ao Poder Público :
+
+I - preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas; [...]
+
+III - definir, em todas as unidades da Federação, espaços territoriais e seus componentes a serem especialmente protegidos, sendo a alteração e a supressão permitidas somente através de lei, vedada qualquer utilização que comprometa a integridade dos atributos que justifiquem sua proteção;
+
+IV - exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade;
+
+V - controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente; [...]
+
+VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade. [...]
+
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+§ 4º A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+
+O Acordo de Paris estabelece:
+
+Artigo 2º
+
+1. Este Acordo, ao reforçar a implementação da Convenção, incluindo seu
+
+objetivo, visa fortalecer a resposta global à ameaça da mudança do clima, no contexto do desenvolvimento sustentável e dos esforços de erradicação da pobreza, incluindo:
+
+(a) Manter o aumento da temperatura média global bem abaixo de 2ºC em relação aos níveis pré-industriais, e envidar esforços para limitar esse aumento da temperatura a 1,5ºC em relação aos níveis pré-industriais, reconhecendo que isso reduziria significativamente os riscos e os impactos da mudança do clima;
+
+A Convenção sobre Diversidade Biológica na mesma direção:
+
+Artigo 3
+
+Princípio
+
+Os Estados, em conformidade com a Carta das nações Unidas e com os princípios de Direito internacional, têm o direito soberano de explorar seus próprios recursos segundo suas políticas ambientais, e a responsabilidade de assegurar que atividades sob sua jurisdição ou controle não causem dano ao meio ambiente de outros Estados ou de áreas além dos limites da jurisdição nacional.
+
+Há ainda diversos outros instrumentos no sistema onusiando determinando o dever estatal de proteger o meio ambiente e combater as mudanças climáticas, tais como a Convenção de Ramsar sobre Zonas Úmidas, o Tratado de Cooperação Amazônica (TCA) firmado na COP 26, a ECO 92, dentre outros.
+
+Tais determinações fazem partes dos Objetivos de Desenvolvimento Sustentável (ODS) previstos na Agenda 2030 da Organização das Nações Unidas (ONU):
+
+Objetivo 13. Tomar medidas urgentes para combater a mudança climática e seus impactos
+
+Objetivo 15. Proteger, recuperar e promover o uso sustentável dos ecossistemas terrestres, gerir de forma sustentável as florestas, combater a desertificação, deter e reverter a degradação da terra e deter a perda de biodiversidade.
+
+15.1 Até 2020, assegurar a conservação, recuperação e uso sustentável de ecossistemas terrestres e de água doce interiores e seus serviços, em especial florestas, zonas úmidas, montanhas e terras áridas, em conformidade com as obrigações decorrentes dos acordos internacionais
+
+15.2 Até 2020, promover a implementação da gestão sustentável de todos os tipos de florestas, deter o desmatamento, restaurar florestas degradadas e aumentar substancialmente o florestamento e o reflorestamento globalmente
+
+15.3 Até 2030, combater a desertificação, restaurar a terra e o solo degradado, incluindo terrenos afetados pela desertificação, secas e inundações, e lutar para alcançar um mundo neutro em termos de degradação do solo [...]
+
+15.5 Tomar medidas urgentes e significativas para reduzir a
+
+degradação de habitat naturais, deter a perda de biodiversidade e, até 2020, proteger e evitar a extinção de espécies ameaçadas [...]
+
+15.7 Tomar medidas urgentes para acabar com a caça ilegal e o tráfico de espécies da flora e fauna protegidas e abordar tanto a demanda quanto a oferta de produtos ilegais da vida selvagem [...]
+
+Na Opinião Consultiva 23/2017 (OC 23/17), a Corte Interamericana de Direitos Humanos (CIDH) entendeu com base nos arts. 1.1 (obrigação de respeitar os direitos), 2 (dever de adotar disposições de direito interno), 4.1 (direito à vida), 5.1 (direito à integridade pessoal) da Convenção Americana de Direitos Humanos (CADH) que os Estados têm o dever de adotar medidas positivas para prevenir, mitigar e reparar danos ambientais que possam afetar os direitos humanos:
+
+Corte IDH. Meio ambiente e direitos humanos (Obrigações estatais em relação ao meio ambiente no âmbito da proteção e garantia dos direitos à vida e à integridade pessoal - Interpretação e alcance dos artigos 4.1 e 5.1, em relação aos artigos 1.1 e 2º da Convenção Americana sobre Direitos Humanos). Parecer consultivo OC-23/17, de 15 de novembro de 2017. Série A N o. 23
+
+5. Com o propósito de respeitar e garantir os direitos à vida e à integridade das pessoas sob sua jurisdição, os Estados têm a obrigação de prevenir danos ambientais significativos, dentro ou fora de seu território, para o que devem regulamentar, supervisionar e fiscalizar as atividades sob sua jurisdição que possam causar dano significativo ao meio ambiente; realizar estudos de impacto ambiental quando exista risco de dano considerável ao meio ambiente;
+
+estabelecer um plano de contingência, a fim de que se disponha de medidas de segurança e procedimentos para minimizar a possibilidade de grandes acidentes ambientais, e reduzir o dano ambiental significativo que tenha ocorrido, em conformidade com os parágrafos 127 a 174 deste Parecer.
+
+6. Os Estados devem agir conforme o princípio de precaução, para efeitos da proteção do direito à vida e à integridade pessoal, frente a possíveis danos graves ou irreversíveis a meio ambiente, mesmo na ausência de certeza científica, em conformidade com o parágrafo 180 deste Parecer.
+
+7. Com o propósito de respeitar e garantir os direitos à vida e à integridade das pessoas sob sua jurisdição, os Estados têm a obrigação de cooperar, de boa-fé, para a proteção contra danos transfronteiriços significativos ao meio ambiente. Para o cumprimento dessa obrigação, os Estados devem notificar os Estados potencialmente afetados, quando tenham conhecimento de que uma atividade planejada sob sua jurisdição poderia provocar um risco de danos significativos transfronteiriços e em casos de emergências ambientais, bem como consultar e negociar, de boa-fé, com os Estados potencialmente afetados por danos transfronteiriços significativos, em conformidade com os parágrafos 181 a 210 deste Parecer.
+
+8. Com o propósito de garantir os direitos à vida e à integridade das pessoas sob sua jurisdição, em relação à proteção do meio ambiente, os Estados têm a obrigação de garantir o direito de acesso à informação
+
+relacionada a possíveis danos ao meio ambiente; o direito à participação pública das pessoas sob sua jurisdição na tomada de decisões e políticas que podem afetar o meio ambiente, bem como o direito de acesso à justiça, em relação às obrigações ambientais estatais enunciadas neste Parecer, em conformidade com seus parágrafos 211 a 241.
+
+A Corte na mesma ocasião reconheceu que o direito a um meio ambiente saudável possui natureza autônoma, como direito fundamental em si mesmo, e também natureza instrumental, pois constitui condição necessária para o exercício de outros direitos humanos. Essas obrigações se estendem inclusive a situações extraterritoriais, quando ações ou omissões estatais geram impactos significativos fora de suas fronteiras. A Corte enfatizou o dever dos Estados de adotar uma postura ativa e preventiva, com base no princípio da precaução, exigindo a realização de estudos de impacto ambiental, o acesso à informação, a participação pública e o acesso à justiça. Tais medidas são essenciais para garantir a dignidade humana e proteger tanto as gerações presentes quanto as futuras.
+
+Também há precedentes da Corte determinando a observância do princípio da prevenção e reforçando a tomada de medidas preventivas e repressivas:
+
+Corte IDH. Caso Comunidades Indígenas Membros da Associação Lhaka Honhat (Nossa Terra) Vs. Argentina. Mérito, Reparações e Custas. Sentença de 6 de fevereiro de 2020. Série C No. 400
+
+208. Sem prejuízo do exposto, em matéria específica ambiental, deve-se destacar que o princípio de prevenção de danos ambientais faz parte do direito internacional consuetudinário, e implica a obrigação dos Estados de levar adiante as medidas que sejam necessárias ex ante a ocorrência do dano ambiental, levando em consideração que, devido a suas particularidades, frequentemente não será possível, depois de provocado esse dano, restaurar a situação antes existente. Em virtude do dever de prevenção, a Corte salientou que “ os Estados são obrigados a usar todos os meios a seu alcance para evitar que as atividades que se levem a cabo sob sua jurisdição causem danos significativos ao [...] meio ambiente”. Essa obrigação deve ser cumprida de acordo com uma norma de devida diligência, a qual deve ser apropriada e proporcional ao grado de risco de dano ambiental. Por outro lado, embora não seja possível apresentar uma enumeração detalhada de todas as medidas que os Estados poderiam tomar a fim de cumprir esse dever, algumas podem ser destacadas, relativas a atividades potencialmente prejudiciais: i) regulamentar; ii) supervisionar e fiscalizar; iii) solicitar e aprovar estudos de impacto ambiental; iv) estabelecer planos de contingência; e v) reduzir os efeitos, em casos de ocorrência de dano ambiental.
+
+Em âmbito interno, há diversos diplomas normativos que fundamentam a proteção do direito ao meio ambiente ecologicamente equilibrado, impondo ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações, tais como a Lei nº 6.938/1981 ( Política Nacional do Meio Ambiente), a Lei nº 12.651/2012 (Código Florestal), a Lei 11.284/06 (Lei do Serviço Florestal Brasileiro) e a Lei nº 9.605/1998 (Lei de Crimes Ambientais).
+
+No caso concreto, foram ventiladas as seguintes infrações à legislação ambiental:
+
+Desmatamento ilegal em área de floresta nativa da Amazônia Legal, sem autorização dos órgãos competentes
+
+Fundamento: Art. 225, §1º, III e §4º da CF/88; Art. 2º da Lei nº 6.938/81; Art. 38 da Lei nº 12.651/2012; Art. 50, §2º do Decreto nº 6.514/2008
+
+Uso de fogo para limpeza de área e manejo de vegetação, em desacordo com as normas ambientais
+
+Fundamento: Decreto nº 11.100/2022 (suspensão do uso do fogo); Art. 54 do Decreto nº 6.514/2008
+
+Instalação e manutenção de atividade pecuária extensiva sem licença ambiental válida
+
+Fundamento: Art. 10 da Lei nº 6.938/81; Art. 2º, §2º da Lei nº 12.651/2012; Resolução CONAMA nº 237/97, art. 4º, I
+
+Ausência de Autorização de Supressão de Vegetação (ASV) para abertura de áreas
+
+Fundamento: Art. 10 da Lei nº 6.938/81; Art. 2º e 38 da Lei nº 12.651/2012
+
+Exercício de atividade agropecuária em Terra Indígena por não indígenas, em desacordo com o regime jurídico de posse e uso
+
+Fundamento: Art. 231, §§ 1º e 2º da CF/88; Art. 22 da Lei nº 6.001/73;
+
+Pareceres PFE/FUNAI nº 44/2014 e PFE/IBAMA nº 40/2017
+
+Esbulho possessório de terra pública federal tradicionalmente ocupada por povos indígenas
+
+Fundamento: Art. 20, XI e Art. 231 da CF/88; Art. 25 da Lei nº 6.001/73; Art. 2º da Lei nº 6.938/81
+
+Impedimento da regeneração natural da vegetação nativa em áreas degradadas
+
+Fundamento: Art. 45 da Lei nº 9.784/1999; Art. 50, §2º e Art. 101, II do Decreto nº 6.514/2008
+
+Descumprimento de Termo de Embargo lavrado por autoridade ambiental federal
+
+Fundamento: Art. 101, II, §§ 1º e 4º do Decreto nº 6.514/2008
+
+Grilagem de terras públicas com ocupação, fracionamento e comercialização informal de áreas em Terra Indígena
+
+Fundamento: Art. 22 e 25 da Lei nº 6.001/73; Art. 11 e 97 da Lei nº 4.504/64; Art. 231 da CF/88
+
+Declaração indevida de imóveis no Cadastro Ambiental Rural (CAR)
+
+sobre áreas de domínio da União (TI)
+
+Fundamento: Decreto nº 6.514/2008; Resolução CONAMA nº 237/1997; Art.
+
+7º, XIV, c da LC nº 140/2011
+
+Atividade poluidora ou potencialmente poluidora sem licença
+
+ambiental
+
+Fundamento: Art. 10 da Lei nº 6.938/81; Art. 70 da Lei nº 9.605/98
+
+Exploração madeireira ilegal em área protegida (TI)
+
+Fundamento: Art. 50, §2º e Art. 55 do Decreto nº 6.514/2008; Art. 38 da Lei nº 12.651/2012
+
+Ações que resultam em degradação ambiental continuada, afetando bens de uso comum do povo
+
+Fundamento: Art. 225 da CF/88; Art. 2º da Lei nº 6.938/81; Art. 14, §1º da mesma lei
+
+Omissão de obrigação ambiental imposta por autoridade competente
+
+Fundamento: Art. 70 da Lei nº 9.605/98; Art. 101 do Decreto nº 6.514/2008
+
+Realização de transações de posse e contratos de arrendamento em Terra Indígena, sem validade jurídica
+
+Fundamento: Art. 231, §§ 2º e 4º da CF/88; Art. 22 e 25 da Lei nº 6.001/73
+
+Os elementos constantes nos autos do Procedimento Preparatório nº 1.20.002.000151/2022-13 demonstram, de forma documental e técnica, a prática das infrações ambientais listadas pelas autoridades responsáveis. A principal fonte probatória é constituída pelos documentos produzidos pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), incluindo manifestações técnicas, autos de infração, termos de embargo, despachos internos, ofícios e informações técnicas, complementadas por registros do Ministério Público Federal, FUNAI, SEMA/MT, INDEA-MT, além de imagens de satélite, croquis, registros fotográficos e mapas georreferenciados.
+
+A Manifestação Técnica nº 94/2022 – IBAMA/UT Alta Floresta (SEI 13711157) apresenta uma consolidação formal das infrações ambientais identificadas no interior da Terra Indígena Kayabi. Com base em análises temporais de imagens de satélite, fiscalizações de campo e dados geoespaciais, esse documento relata a supressão de 955,332 hectares de vegetação nativa da Amazônia Legal, com utilização de fogo, motosserras e tratores, associada à ocupação da área por pecuaristas. As fiscalizações confirmaram a presença de cercas, cochos, currais, pontes e estradas clandestinas (incluindo o Ramal “0800”), todas construídas sem licenciamento ambiental.
+
+As irregularidades foram formalmente registradas por meio de autos de infração e termos de embargo, lavrados em três processos administrativos distintos: 02013.001352/2021-00, 02013.001355/2021-35 e 02013.001819/2022-94. Esses processos foram instruídos com declarações dos ocupantes, croquis, imagens comparativas e documentos de posse apresentados pelos próprios autuados. Entre os autuados estão Edilson da Hora Silva, Joarisse Vilela da Silva e Marcos Roberto Bernardi. Os documentos trazidos por esses indivíduos, como contratos de compra e venda, cessões de posse e declarações informais, foram considerados inválidos pelo IBAMA, por não conferirem direito de posse sobre área indígena. As áreas ocupadas por esses três autuados totalizam aproximadamente 955 hectares desmatados.
+
+A Informação Técnica nº 15/2023 – DITEC-MT/SUPES-MT, elaborada em resposta a quesitos formulados pelo MPF, atualiza os dados da degradação, estimando a área total desmatada em 1.447,07 hectares entre os anos de 2018 e 2023. Esse documento também apresenta
+
+levantamento sobre a presença de rebanho bovino, apontando a existência de 17.024 cabeças, associadas a sete ocupantes, conforme dados do INDEA-MT. As informações constam organizadas por imóvel e coordenadas geográficas, cruzadas com os autos de infração e registros no SIMCAR/MT.
+
+A Informação Técnica nº 32/2023 – DITEC-MT/SUPES-MT detalha os resultados da Operação “RIELI – Ferro e Fogo I”, realizada entre os dias 10 e 14 de abril de 2023. A equipe técnica do IBAMA vistoriou 13 imóveis rurais sobrepostos à Terra Indígena Kayabi e identificou a manutenção de atividade pecuária, novas áreas desmatadas, presença de gado, estruturas físicas permanentes e ocorrência de exploração madeireira. Também foram colhidas entrevistas com ocupantes e registros fotográficos que comprovam o descumprimento de embargos ambientais anteriormente lavrados, demonstrando a continuidade das infrações.
+
+Essas constatações foram reforçadas por relatórios fotográficos, mapas históricos e imagens de alta resolução que ilustram a expansão do desmatamento e a manutenção da ocupação irregular ao longo do tempo. Foram incluídos registros de vistorias realizadas em junho de 2021 e agosto de 2022, que documentam currais, barracos, troncos de contenção de animais, estradas abertas, áreas queimadas e gado bovino solto nas áreas embargadas. Também constam marcas de gado identificadas durante a fiscalização.
+
+Além disso, os autos reúnem dados de registros imobiliários, como matrículas de imóveis, escrituras públicas e recibos de CARs sobrepostos à área da Terra Indígena. Essas informações demonstram a existência de declarações de posse e de imóveis rurais incidentes em terras de domínio público federal, sem respaldo jurídico, e em desacordo com o regime jurídico das terras indígenas. Os dados do CAR, extraídos do SIMCAR/MT, mostram a existência de mais de 35 cadastros requeridos e ao menos dois validados pela SEMA/MT em áreas sobrepostas à TI Kayabi, o que foi apontado pelo IBAMA como fator agravante da ocupação irregular.
+
+Por fim, os autos incluem comunicações institucionais entre IBAMA, MPF, FUNAI e SEMA/MT, tratando da atuação coordenada para enfrentamento das violações, da situação jurídica da ACO nº 2.224/STF e da articulação para a adoção de medidas judiciais destinadas à desintrusão, apreensão de rebanhos e demolição de estruturas ilegais. O conjunto probatório reunido no procedimento é composto, portanto, por documentos administrativos, imagens técnicas, mapas, dados de sistemas de controle ambiental, relatórios de campo e documentos apresentados pelos próprios ocupantes, os quais, em conjunto, descrevem com razoável precisão as condutas apontadas como infracionais e os danos ambientais correlatos.
+
+3. TUTELA DE URGÊNCIA ANTECIPADA EM CARÁTER INCIDENTAL
+
+Nos termos do art. 300 do Código de Processo Civil, a tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo.
+
+3.1. PROBABILIDADE DO DIREITO
+
+A probabilidade do direito diz respeito à perspectiva de acolhimento de uma tese jurídica, considerando a plausibilidade dos argumentos elencados e a comprovação dos elementos fáticos que lhe servem de esteio.
+
+A análise da probabilidade do direito perpassa pela avaliação do binômio fato-direito, de modo a quantificar as chances de procedência da demanda, levando em conta eventuais limitações de caráter probatório que possam afetar as partes envolvidas.
+
+No caso concreto, a matéria fática já se encontra razoavelmente demonstrada, conforme argumentado no item 2 desta decisão.
+
+Passo a analisar a viabilidade jurídica das medidas pleiteadas.
+
+Quanto à apreensão do gado e demais instrumentos vinculados aos ilícitos ambientais detectados, a Lei nº 9.605/1998 dispõe:
+
+Art. 25. Verificada a infração, serão apreendidos seus produtos e instrumentos, lavrando-se os respectivos autos. [...]
+
+§ 5º Os instrumentos utilizados na prática da infração serão vendidos, garantida a sua descaracterização por meio da reciclagem.
+
+Por sua vez, o Decreto nº 6.514/2008 regulamenta:
+
+Art. 103. Os animais domésticos e exóticos serão apreendidos quando: (Vide ADPF 640)
+
+I - forem encontrados no interior de unidade de conservação de proteção integral; ou
+
+II - forem encontrados em área de preservação permanente ou quando impedirem a regeneração natural de vegetação em área cujo corte não tenha sido autorizado, desde que, em todos os casos, tenha havido prévio embargo.
+
+§1º. Na hipótese prevista no inciso II, os proprietários deverão ser previamente notificados para que promovam a remoção dos animais do local no prazo assinalado pela autoridade competente.
+
+§2º. Não será adotado o procedimento previsto no § 1o quando não for possível identificar o proprietário dos animais apreendidos, seu preposto ou representante
+
+Art. 105. Os bens apreendidos deverão ficar sob a guarda do órgão ou entidade responsável pela fiscalização, podendo, excepcionalmente, ser confiados a fiel depositário, até o julgamento do processo administrativo.
+
+Parágrafo único. Nos casos de anulação, cancelamento ou revogação da apreensão, o órgão ou a entidade ambiental responsável pela apreensão restituirá o bem no estado em que se encontra ou, na impossibilidade de fazê-lo, indenizará o proprietário pelo valor de avaliação consignado no termo de apreensão.
+
+Art. 106. A critério da administração, o depósito de que trata o art. 105 poderá ser confiado:
+
+I - a órgãos e entidades de caráter ambiental, beneficente, científico, cultural, educacional, hospitalar, penal e militar; ou
+
+II - ao próprio autuado, desde que a posse dos bens ou animais não traga risco de utilização em novas infrações.
+
+§ 1o. Os órgãos e entidades públicas que se encontrarem sob a condição de depositário serão preferencialmente contemplados no caso da destinação final do bem ser a doação.
+
+§ 2o. Os bens confiados em depósito não poderão ser utilizados pelos depositários, salvo o uso lícito de veículos e embarcações pelo próprio autuado.
+
+§ 3o. A entidade fiscalizadora poderá celebrar convênios ou acordos com os órgãos e entidades públicas para garantir, após a destinação final, o repasse de verbas de ressarcimento relativas aos custos do depósito.
+
+Art. 107. Após a apreensão, a autoridade competente, levando-se em conta a natureza dos bens e animais apreendidos e considerando o risco de perecimento, procederá da seguinte forma:
+
+I - os animais da fauna silvestre serão libertados em seu hábitat ou entregues a jardins zoológicos, fundações, entidades de caráter cientifico, centros de triagem, criadouros regulares ou entidades assemelhadas, desde que fiquem sob a responsabilidade de técnicos habilitados, podendo ainda, respeitados os regulamentos vigentes, serem entregues em guarda doméstica provisória.
+
+II - os animais domésticos ou exóticos mencionados no art.103 poderão ser vendidos;
+
+III - os produtos perecíveis e as madeiras sob risco iminente de perecimento serão avaliados e doados.
+
+§ 1o. Os animais de que trata o inciso II, após avaliados, poderão ser doados, mediante decisão motivada da autoridade ambiental, sempre que sua guarda ou venda forem inviáveis econômica ou operacionalmente.
+
+§ 2o. A doação a que se refere o § 1o será feita às instituições mencionadas no art. 135.
+
+§ 3o. O órgão ou entidade ambiental deverá estabelecer mecanismos que assegurem a indenização ao proprietário dos animais vendidos ou doados, pelo valor de avaliação consignado no termo de apreensão, caso esta não seja confirmada na decisão do processo administrativo.
+
+§ 4o. Serão consideradas sob risco iminente de perecimento as madeiras que estejam acondicionadas a céu aberto ou que não puderem ser guardadas ou depositadas em locais próprios, sob vigilância, ou ainda quando inviável o transporte e guarda, atestados pelo agente autuante no documento de apreensão.
+
+§ 5o. A libertação dos animais da fauna silvestre em seu hábitat natural deverá observar os critérios técnicos previamente estabelecidos pelo órgão ou entidade ambiental competente.
+
+O STJ definiu sob o regime dos repetitivos no Tema 1036 que:
+
+A apreensão do instrumento utilizado na infração ambiental, fundada na atual redação do § 4º do art. 25 da Lei 9.605/1998, independe do uso específico, exclusivo ou habitual para a empreitada infracional
+
+A apreensão de bens móveis utilizados em infração ambiental (entre eles os semoventes em
+
+questão) encontra respaldo na Lei nº 9.605/1998, especialmente em seu art. 25, caput e §1º, que autoriza o Poder Público a apreender instrumentos, equipamentos ou produtos utilizados ou produzidos na infração, assegurando sua destinação adequada, inclusive mediante alienação antecipada, quando houver risco de perecimento ou inviabilidade de guarda. No mesmo sentido, o Decreto nº 6.514/2008, que regulamenta a Lei de Crimes Ambientais no âmbito administrativo, prevê em seu art. 105, §1º, a possibilidade de alienação dos bens apreendidos nos casos em que não for possível sua guarda ou houver risco de deterioração, devendo os valores apurados ser depositados em juízo até o julgamento final da ação.
+
+No presente caso, o conjunto probatório revela a presença de aproximadamente 17.024 cabeças de gado bovino em área de ocupação irregular no interior da Terra Indígena Kayabi. Trata-se de quantidade expressiva e de elevado custo de manutenção, cuja guarda, mesmo que atribuída a autoridade administrativa ou a eventual depositário fiel, não se mostra viável material ou economicamente, dadas as condições logísticas, a extensão territorial da área ocupada e o potencial agravamento dos danos ambientais com a permanência dos animais no local.
+
+A nomeação de depositário particular para essa magnitude de rebanho não apenas representaria risco à efetividade da tutela, como também poderia caracterizar indevida convalidação da posse ilícita da área, o que contraria o princípio da prevenção ambiental e o regime jurídico das terras indígenas. Da mesma forma, a guarda direta pelo Poder Público imporia ônus desproporcional, sem garantia de conservação adequada, podendo comprometer a integridade dos bens.
+
+Diante desse contexto, a avaliação e alienação judicial antecipada do rebanho apreendido mostram-se adequadas e proporcionais, constituindo medida necessária à preservação do resultado útil do processo e à proteção do meio ambiente e da ordem fundiária. O valor arrecadado com a venda dos animais deverá ser depositado em conta judicial vinculada a este feito, permanecendo à disposição do juízo até ulterior deliberação sobre sua destinação, em consonância com os princípios da precaução, da responsabilidade ambiental e da função social da propriedade.
+
+A jurisprudência do Tribunal Regional Federal da 1ª Região confirma o entendimento:
+
+Nos termos dos artigos 105 e 106 do Decreto 6.514/2008, os bens apreendidos em infrações ambientais devem ficar sob guarda da administração ou confiados, excepcionalmente, a fiel depositário, até o julgamento do processo administrativo, sendo permitida a venda ou a doação, quando tais medidas forem recomendáveis em face da natureza dos bens e animais apreendidos, considerando-se, ainda, o risco de perecimento
+
+(TRF-1 - (AMS): 10029108520194013901, Relator.: JUIZ FEDERAL EMMANUEL MASCENA DE MEDEIROS (CONV.), Data de Julgamento:
+
+17/10/2023, QUINTA TURMA, Data de Publicação: PJe 17/10/2023)
+
+Quanto à demolição das estruturas físicas associadas às atividades ilícitas, a Lei nº 9.605/1998 dispõe:
+
+Art. 72. As infrações administrativas são punidas com as seguintes sanções, observado o disposto no art. 6º: [...]
+
+VIII - demolição de obra;
+
+Por sua vez, a Instrução Normativa nº 19/2023 do IBAMA regulamenta:
+
+Art. 16. O Ibama, ao qual compete a tutela administrativa do meio ambiente, no exercício do seu poder de polícia ambiental, aplicará, em estrita observância aos preceitos desta Instrução Normativa e da legislação ambiental brasileira, as seguintes sanções e medidas administrativas cautelares: [...]
+
+VIII - demolição de obra;
+
+Art. 40. Constatada a infração ambiental, o agente ambiental federal, no exercício do poder de polícia ambiental, poderá aplicar as seguintes medidas: [...]
+
+IV - demolição.
+
+§ 1º As medidas de que trata este artigo são dotadas de autoexecutoriedade e têm como objetivo prevenir a ocorrência de novas infrações, resguardar a recuperação ambiental e garantir o resultado prático do processo administrativo.
+
+Art. 61. No ato da fiscalização ambiental, o agente ambiental federal poderá, excepcionalmente, aplicar medida administrativa cautelar de demolição de obra, edificação ou construção não habitada e utilizada diretamente para a infração ambiental, nos casos em que a ausência da demolição implique risco de agravamento do dano ambiental ou de graves riscos à saúde.
+
+§1º A demolição deverá ser:
+
+I - formalizada em formulário próprio, com a descrição detalhada da obra, edificação ou construção e a estimativa de seu custo;
+
+II - acompanhada de relatório que exponha as circunstâncias que justifiquem a demolição, subscrito por, no mínimo, dois servidores do Ibama;
+
+III - instruída com o registro fotográfico da obra, edificação ou construção e de sua demolição; e
+
+IV - executada pelo infrator, pelo Ibama ou por terceiro autorizado.
+
+§ 2º É vedada a demolição de edificações residenciais que sejam a única morada de seus habitantes.
+
+§ 3º As despesas para a realização da demolição correrão às custas do autuado, que deve efetuá-la.
+
+§ 4º O Ibama efetuará a demolição caso o autuado não o faça e o notificará para restituir os valores despendidos, devidamente atualizados, no prazo de vinte dias.
+
+§ 5º Os documentos comprobatórios das despesas de que trata o § 4º serão anexados à notificação.
+
+A demolição das estruturas físicas destinadas à manutenção da atividade pecuária irregular — tais como cercas, currais, cochos, barracos, pontes, dentre outros — configura medida
+
+juridicamente adequada para cessação de infração ambiental em curso e para a contenção da degradação contínua do ecossistema local. Essa providência encontra amparo no art. 25 da Lei nº 9.605/1998, que autoriza expressamente a adoção de medidas administrativas ou judiciais destinadas à restauração ambiental e à prevenção de novos danos.
+
+No plano infralegal, a Instrução Normativa nº 19/2023 do IBAMA regulamenta a atuação do órgão no exercício do poder de polícia ambiental e prevê, como medida cautelar autônoma, a demolição de obras, edificações ou construções não habitadas diretamente relacionadas à prática da infração ambiental (arts. 16, VIII; 40, IV; e 61). A finalidade da medida é resguardar a recuperação ambiental, impedir a continuidade da infração e assegurar o resultado prático do processo administrativo ou judicial.
+
+No caso dos autos, a documentação técnica e os registros fotográficos demonstram que as estruturas erigidas no local foram implantadas exclusivamente para viabilizar a atividade pecuária extensiva, em área de vegetação nativa suprimida, sem licenciamento ambiental ou autorização válida. Não se trata de edificações residenciais permanentes, mas sim de instalações precárias voltadas ao manejo e suporte logístico de criação de rebanhos bovinos, como reconhecido nos relatórios técnicos do IBAMA e nos autos de infração lavrados.
+
+A permanência dessas benfeitorias no local representa risco concreto de reiteração das condutas ilícitas, além de comprometer o processo de regeneração natural da vegetação e dificultar a recuperação das áreas degradadas. Trata-se, portanto, de elemento de continuidade do dano ambiental, cuja neutralização é essencial à eficácia da medida cautelar.
+
+Diante disso, a demolição imediata das estruturas físicas associadas à infração ambiental mostra-se medida adequada, proporcional e legalmente respaldada, devendo ser promovida pelo IBAMA ou por terceiro autorizado, na forma prevista nos §§1º a 5º do art. 61 da Instrução Normativa nº 19/2023, com posterior cobrança das despesas aos responsáveis.
+
+3.2. PERIGO DE DANO OU RISCO AO RESULTADO ÚTIL DO PROCESSO
+
+O perigo de dano ou risco ao resultado útil do processo, por sua vez, dizem respeito à impossibilidade de aguardar o regular andamento do processo, sob pena de risco ao direito vindicado.
+
+Na presente lide, verifica-se sua presença de forma clara e objetiva diante da continuidade da atividade pecuária e madeireira irregular e da manutenção de estruturas físicas em área de relevante interesse ambiental. A documentação constante nos autos demonstra que o desmatamento da vegetação nativa se intensifica desde 2019, tendo atingido extensão superior a 1.447 hectares, com a introdução contínua de rebanhos, uso de fogo e implantação de benfeitorias precárias, o que indica cenário de dano ambiental progressivo e não estancado.
+
+A permanência dos rebanhos bovinos em área degradada amplia o impacto sobre o solo e a cobertura vegetal, compromete a regeneração natural e acarreta risco concreto de consolidação da ocupação ilícita, dificultando a atuação futura do poder público e a efetividade das medidas de restauração ambiental. Além disso, a permanência de benfeitorias, como cercas, currais, cochos e pontos de apoio logístico, contribui diretamente para a manutenção da cadeia de abastecimento e incentivo à permanência da atividade irregular, sendo fator de perpetuação do ilícito.
+
+O risco de dano irreparável ou de difícil reparação ambiental está presente, ainda, pela possibilidade de dispersão dos semoventes, evasão de ocupantes e consequente inviabilização da apreensão, alienação e responsabilização posterior. O tempo é elemento crucial no controle de ilícitos ambientais desse porte, pois o retardo da medida judicial pode tornar irreversível a
+
+lesão ao meio ambiente, inclusive com perda da capacidade de recomposição natural das áreas já afetadas.
+
+Em situações como a presente, a jurisprudência tem reconhecido a urgência como decorrência da própria natureza do bem jurídico tutelado — o meio ambiente — cuja proteção é regida pelos princípios da prevenção e da precaução, os quais justificam a adoção de medidas antecipatórias para estancar o dano e preservar a integridade ecológica do território afetado.
+
+O princípio da razoável duração do processo insculpido no art. 5º, LXXVIII, da Constituição Federal e reproduzido no art. 4º do Código de Processo Civil, bem como o princípio da eficiência na prestação jurisdicional previsto no art. 37, caput, da Constituição Federal, fundamentam a concessão da tutela em caráter liminar, postergando-se o contraditório para o momento oportuno, nos termos do art. 9º, parágrafo-único, I do Código de Processo Civil.
+
+3.3. APLICABILIDADE DAS MEDIDAS CONFORME O TERRITÓRIO ATINGIDO
+
+Em relação à parte da Terra Indígena localizada no Estado do Pará, não há controvérsia judicial quanto à validade da demarcação, razão pela qual os pedidos liminares devem ser integralmente acolhidos, independentemente da identificação nominal dos ocupantes.
+
+Quanto à parte situada no Estado do Mato Grosso, diante da controvérsia pendente na ACO nº 2.224 e da ausência de individualização inicial, a tutela de urgência deve ser parcialmente deferida, limitando-se aos 19 ocupantes identificados na emenda à petição inicial, os quais constam em laudos e documentos administrativos, com vinculação clara às infrações apuradas. Eventuais novos réus poderão ser indicados nestes autos, mediante requerimento do autor e comprovação da vinculação aos ilícitos, à luz do princípio da efetividade e da continuidade do dano ambiental.
+
+5. EMENDA E DESMEMBRAMENTO
+
+Quanto à petição intercorrente que promoveu a emenda à petição inicial para inclusão de 19 réus identificados nos relatórios técnicos e administrativos, entendo que a medida deve ser homologada e tomada como aditamento, porquanto atende aos requisitos formais do art. 319 do Código de Processo Civil e contribui para a delimitação objetiva e subjetiva de parte das condutas ilícitas atribuídas na causa de pedir.
+
+A petição inicial, tal como apresentada originalmente, não se encontrava viciada ou incompleta , estando instruída com farta documentação probatória e alinhada à finalidade própria da ação civil pública ambiental, que é a tutela difusa e coletiva de bens jurídicos de alta relevância constitucional, tais como o meio ambiente ecologicamente equilibrado e os direitos territoriais dos povos indígenas. A identificação posterior de eventuais responsáveis não descaracteriza a legitimidade e a suficiência da demanda original, mas sim a complementa em sua dimensão subjetiva.
+
+No entanto, considerando a complexidade da matéria, a multiplicidade de agentes envolvidos e a necessidade de se assegurar a ampla defesa e o contraditório de maneira plena, a responsabilização civil de cada um dos réus individualmente indicados na emenda deverá ser processada em autos apartados, por meio de desmembramento formal dos feitos, a serem instaurados a partir de cópia integral destes autos principais, com os devidos registros e autuações.
+
+Tais autos individuais servirão à apuração detalhada da extensão da conduta atribuída a cada agente, da área por ele explorada e dos danos ambientais específicos eventualmente causados. O desmembramento também atende ao interesse processual da eficiência, evitando tumulto procedimental e sobrecarga da demanda matriz com questões probatórias individualizadas.
+
+1.
+
+2.
+
+3.
+
+4.
+
+1.
+
+H
+
+H
+
+Nos autos principais da presente ação civil pública, a lide deve seguir com a manutenção de réus indeterminados, pois o objeto central da demanda não é a responsabilização civil individualizada, mas sim a adoção de medidas concretas e imediatas, inclusive em caráter geral e contra pessoas incertas, voltadas à cessação do ilícito, à tutela do meio ambiente e à salvaguarda dos direitos territoriais indígenas ameaçados por conduta coletiva e difusa.
+
+Esta sistemática está em consonância com a jurisprudência consolidada sobre a natureza coletiva da ação civil pública ambiental, que permite a formulação de pedidos genéricos e medidas contra pessoas indeterminadas, especialmente quando a delimitação dos responsáveis ocorre de forma progressiva no curso da instrução, sem prejuízo da efetividade jurisdicional ou do contraditório.
+
+Diante disso, homologo a emenda à inicial e a tomo como aditamento para fins de inclusão dos 19 réus identificados, com a determinação de desmembramento dos feitos em autos próprios, e determino a continuidade da presente ação quanto aos réus indeterminados e ao IBAMA, nos moldes e finalidades coletivas que a regem.
+
+III - DISPOSITIVO
+
+Ante o exposto, com fundamento no art. 300 do Código de Processo Civil, DEFIRO PARCIALMENTE o pedido de tutela de urgência nos seguintes termos:
+
+A – Quanto à área da Terra Indígena Kayabi localizada no Estado do Pará:
+
+Determino a apreensão imediata de todo o rebanho bovino mantido de forma irregular por não indígenas na área da Terra Indígena Kayabi situada no Estado do Pará, independentemente da prévia identificação nominal dos ocupantes.
+
+Determino também a apreensão dos demais instrumentos vinculados a outros ilícitos ambientais mencionados nestes autos, tais como exploração madeireira, caça, pesca e garimpo sem as devidas licenças e autorizações.
+
+Determino a avaliação e a alienação judicial antecipada dos animais e instrumentos apreendidos, nos termos do art. 25, §5º da Lei nº 9.605/1998 e dos arts. 103 a 107 do Decreto nº 6.514/2008, devendo os valores apurados com a venda ser depositados em conta judicial vinculada a este feito, permanecendo à disposição deste Juízo. Determino a demolição de todas as estruturas físicas precárias ou permanentes (tais como currais, cochos, cercas, barracos, bueiros, pontes e similares), desde que não sejam residenciais e desde que estejam associadas às atividades ambientalmente ilícitas mencionadas neste feito, em especial a pecuária, a ser realizada pelo IBAMA ou por terceiro por ele autorizado, nos termos dos arts. 16, 40 e 61 da Instrução Normativa nº 19/2023 do IBAMA.
+
+B – Quanto à área da Terra Indígena Kayabi localizada no Estado do Mato Grosso:
+
+Determino a apreensão imediata do rebanho bovino apenas nos imóveis vinculados aos 19 ocupantes indicados na emenda da inicial e abaixo qualificados:
+
+EDILSON DA HORA SILVA, inscrito no CPF sob o nº 884.584.311-49, residente e domiciliado na Av. Brasil, nº 17, bairro Primavera I, CEP 78595-000, na cidade de Apiacás/MT;
+
+AGROPASTORIL MADEIREIRA E COLONIZADORA SANHACO LTDA, inscrita no CNPJ sob o nº 55.718.613/0001-50, localizada na Rua General Mario Tourinho, 1733, sala 907, condomínio MAI WORK ED, bairro Campina do Siqueira, CEP 80740000, na cidade de Curitiba/PR, ou através de seu representante legal, Sr. Eduardo Toledo,
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+inscrito no CPF sob o nº 597.289.818-72, residente e domiciliado na Rua Marcondesia, 272, casa 16, CEP 04645-040, bairro Chacara Monte Alegre, na cidade de São Paulo/SP;
+
+JOARISSE VILELA DA SILVA, inscrito no CPF sob o nº 077.542.131-68, residente e domiciliado na Estrada Maracatiara, Fazenda JL Vilela, CEP 78595-000, zona rural, na cidade de Apiacas/MT;
+
+MARCOS ROBERTO BERNARDI, inscrito no CPF sob o nº 158.810.608-06, residente e domiciliado na Avenida Ludovico da Riva Neto, nº 87, casa, bairro bom jesus, CEP 78595-000, na cidade de Apiacas/MT;
+
+MOISES PRADO DOS SANTOS, inscrito no CPF sob o nº 604.602.109-04, residente e domiciliado na Rua A 1, setor A, CEP 78580-000, na cidade de Alta Floresta/MT; JOAO DOS SANTOS LOPES CARRASCO, inscrito no CPF sob o nº 103.543.601-91, residente e domiciliado na Rua Manoel Bandeira, nº 189, caixa postal 174, bairro Setor J, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+JEREMIAS PRADO DOS SANTOS, inscrito no CPF sob o nº 589.341.389-04, residente e domiciliado na Rua J 2, nº 187, bairro Setor J, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+ERNESTO PEDRO DO COUTO, inscrito no CPF sob o nº 467.225.306-63, residente e domiciliado na Rua Prefeito Sebastião Januzzi, 119, centro. CEP 37775-000, na cidade de Santa Rita de Caldas/MG;
+
+JAIR ROBERTO SIMONATO, inscrito no CPF sob o nº 140.507.491-49, residente e domiciliado na Av. Porto Velho, nº 2811, ap. 102, centro, na cidade de Cacoal/RO; CELSO ROBERTO SELLA, inscrito no CPF sob o nº 046.396.618-00, residente e domiciliado na Av. Ariosto da Riva, 2699, caixa postal 450, bairro centro, CEP 78580- 000, na cidade de Alta Floresta/MT;
+
+CHARLES LEONEL PASSARINI, inscrito no CPF sob o nº 616.713.631-91, residente e domiciliado na Rua Manacas, nº 1609, bairro Industrial Sul, CEP 78557-478, na cidade de Sinop/MT;
+
+DELIO LUIZ PASSARINI, inscrito no CPF sob o nº 722.654.269-20, residente e domiciliado na Av. Principal, s/n, bairro Centro, CEP 78595-000, na cidade de Apiacás/MT;
+
+ARTUR LUAN PASSARINI, inscrito no CPF sob o nº 041.797.871-56, residente e domiciliado na Rua C 2, nº 242, bairro Setor C, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+MARIA RENILDA LEAL DOS SANTOS, inscrita no CPF sob o nº 327.008.811-68, residente e domiciliada na Rua C 2, nº 242, bairro Setor C, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+HILARIO PINTO, inscrito no CPF sob o nº 572.336.599-15, residente e domiciliado na Rua Umuarama, nº 89, casa, bairro Bom Jesus, CEP 78595-000, na cidade de Apiacas/MT;
+
+FRANCISCO LINO DE PAIVA, inscrito no CPF sob o nº 201.893.201-25, residente e domiciliado na Rua A-3, nº 315, casa, bairro Centro, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+AMAURI BOSCO, inscrito no CPF sob o nº 119.410.948-99, residente e domiciliado na Rua dos Pinheiros, nº 265, bairro Primavera, CEP 78595-000, na cidade de Apiacas/MT;
+
+MONTIVAL CARDOSO LEAL, inscrito no CPF sob o nº 287.965.862-49, residente e domiciliado na Rua D-7, nº 745, casa, bairro Centro, CEP 78580-000, na cidade de Alta
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+H
+
+Floresta/MT;
+
+PEDRO TEODORO ARANTES, inscrito no CPF sob o nº 048.120.771-68, residente e domiciliado na Rua Pernambuco, nº 717, bairro Centro, CEP 78285-000, na cidade de São José dos Quatro Marcos/MT;
+
+VALDIR HILDEBRAND, inscrito no CPF sob o nº 490.971.309-30, residente e domiciliado na Rua Prefeito Vaner Mechi, nº 4, bairro Bom Jesus II, CEP 78595-000, na cidade de Apiacas/MT;
+
+EDIO OTALIBIO ALVES, inscrito no CPF sob o nº 466.663.209-30, residente e domiciliado na Estrada terceira vicinal oeste, s/n, CEP 78590-000, na cidade de Paranaíta/MT;
+
+EDINALVA BARBOSA DOS REIS, inscrita no CPF sob o nº 027.146.101-29, residente e domiciliado na Comunidade S C Jesus, nº 1, zona rural, CEP 78590-000, na cidade de Paranaíta/MT;
+
+FRANCISCO EMILIO PROENCA, inscrito no CPF sob o nº 462.779.279-49, residente e domiciliado na Rua Lafaiete Rodrigues, nº 180, Jardim Vitapolis, CEP 06693-280, na cidade de Itapevi/SP;
+
+HILARIO BUFFON, inscrito no CPF sob o nº 488.114.919-91, residente e domiciliado na Rua João Biondaro, nº 734, bairro Centro, CEP 78535-000, na cidade de Marcelândia/MT;
+
+VALDIR MARGATTO, inscrito no CPF sob o nº 513.012.889-34, residente e domiciliado na Rua Nossa Senhora Aparecida, zona rural, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+JOSINALDO MARCOS DOS SANTOS, inscrito no CPF sob o nº 206.004.218-64, residente e domiciliado na Rua Marechal Deodoro da Fonseca, nº 364, CEP 64111-80, na cidade de Barueri/SP;
+
+JAIR DE FATIMA MICHELAN, inscrito no CPF sob o nº 301.345.289-72, residente e domiciliado na Rua Ariosto da Riva, nº 1461, bairro Centro, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+JOSE MARIA GUEDES, inscrito no CPF sob o nº 308.171.961-53, residente e domiciliado na Estrada primeira vicinal, leste, s/n, Chácara São José, zona rural, CEP 78590-000, na cidade de Paranaíta/MT;
+
+MANOEL NUNES DA SILVA, inscrito no CPF sob o nº 215.049.899-53, residente e domiciliado na Rua São Domingos, nº 216, bairro Boa Nova 2, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+VALDIR DE SOUZA MARIA, inscrito no CPF sob o nº 486.588.041-00, residente e domiciliado na Rua 105, nº 100, bairro Residencial Sul, CEP 78590-000, na cidade de Paranaíta/MT;
+
+FRANCISCO RODRIGUES ARAGON, inscrito no CPF sob o nº 298.987.141-15, residente e domiciliado na Av. Ariosto da Riva, nº 3381, bairro Centro, CEP 78580-000, na cidade de Alta Floresta/MT;
+
+LUIZ CARLOS ARAGON, inscrito no CPF sob o nº 340.183.281-68, residente e domiciliado na Rua 110, nº 29, setor Sul, CEP 78590-000, na cidade de Paranaíta/MT; ADRIANO COLODEL DE SOUZA, inscrito no CPF sob o nº 040.221.081-69, residente e domiciliado na Av. Governador Dante Martins de Oliveira, s/n, bairro Centro, CEP 78595-000, na cidade de Apiacas/MT;
+
+DENIVAL JACOB DE SOUZA, inscrito no CPF sob o nº 395.153.111-87, residente e domiciliado na Rua Cheiro da Amazônia, bairro Vicinal Leste CEP 78590-000, na cidade de Paranaíta/MT;
+
+2.
+
+3.
+
+4.
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+Determino também a apreensão dos demais instrumentos vinculados a outros ilícitos ambientais mencionados nestes autos, tais como exploração madeireira, caça, pesca e garimpo sem as devidas licenças e autorizações, nos imóveis vinculados aos 19 indivíduos acima qualificados.
+
+Determino a avaliação e alienação judicial antecipada desses animais e instrumentos, com depósito judicial do valor correspondente, conforme disciplinado no item A.3, considerando a inviabilidade de sua guarda administrativa e o risco de agravamento dos danos ambientais.
+
+Determino a demolição das estruturas físicas (como currais, cochos, cercas, barracos e similares) vinculadas aos referidos ocupantes identificados, desde que não sejam residenciais e desde que estejam associadas às atividades ambientalmente ilícitas mencionadas neste feito, em especial a pecuária, a ser executada pelo IBAMA ou por terceiro por ele autorizado, nos termos da Instrução Normativa nº 19/2023 do IBAMA.
+
+C – Disposições comuns e procedimentais:
+
+O órgão ambiental deverá tomar todas as cautelas previstas na legislação ambiental pertinente antes, durante e após a execução das medidas, em especial no que concerne aos respectivos registros, sob pena de responsabilidade administrativa, civil e penal.
+
+Autorizo a requisição da força policial, caso seja necessária para o cumprimento desta decisão.
+
+Autorizo a atuação conjunta e coordenada dos órgãos competentes ou mesmo a constituição de força tarefa, a critério do MPF e do IBAMA, para execução das medidas ora deferidas.
+
+Em até 120 dias, a contar da intimação desta decisão, a parte autora e o IBAMA deverão apresentar relatório único consolidado das ações tomadas com base na liminar deferida para fins de controle do juízo e, após a apresentação do primeiro relatório, novos relatórios deverão ser apresentados com a mesma periodicidade até determinação posterior em contrário.
+
+Homologo a emenda à petição inicial, apresentada pelo Ministério Público Federal, e recebo como aditamento, para inclusão dos 19 réus identificados, determinando o desmembramento do feito em autos apartados, um para cada réu, com cópia integral destes autos, para tramitação própria quanto à responsabilização individual. Determino a continuidade da presente ação nos autos principais em face de réus indeterminados e do IBAMA, voltada à adoção de medidas coletivas, preventivas e repressivas, em defesa do meio ambiente e dos direitos territoriais dos povos indígenas afetados.
+
+Cite-se o IBAMA pessoalmente.
+
+Citem-se as pessoas não identificadas por meio de edital.
+
+Expeça-se ofício à FUNAI para que diligencie junto às entidades representativas do Povo Indígena Kayabi, a fim de oportunizar sua oitiva e participação neste feito, nos termos do dever de consulta previsto na Convenção 169/89 da OIT.
+
+Dê-se ciência ao Ministério Público Federal, ao IBAMA e à FUNAI.
+
+Defiro a inversão do ônus da prova, nos termos do art. 6º, VIII, do CDC, aplicável às ações coletivas ambientais, conforme entendimento consagrado na Súmula 618 do STJ. Dispenso a designação de audiência de conciliação, diante da natureza do litígio e da expressa manifestação de desinteresse pela parte autora.
+
+13. Reconheço a isenção de custas processuais em favor do Ministério Público Federal, com fundamento no art. 18 da Lei nº 7.347/1985.
+
+Publique-se. Registre-se. Intimem-se. Cumpra-se.
+
+Rick Leal Frazão
+
+Juiz Federal Substituto
+
+Em auxílio à 2ª Vara Federal Cível e Criminal da SSJ de Sinop-MT
+
+Assinado eletronicamente por: RICK LEAL FRAZAO - 09/04/2025
