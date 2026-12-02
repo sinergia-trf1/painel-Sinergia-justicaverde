@@ -113,6 +113,22 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
 .como-funciona{display:flex;gap:10px;align-items:flex-start;max-width:640px;margin:14px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px;line-height:1.5;color:var(--txt)}.como-funciona .ic{flex:none;width:18px;height:18px;margin-top:2px;color:var(--g2)}.como-funciona b{color:var(--ink)}
 .lado-ver{display:block;margin:14px 12px 4px;padding:6px 10px;border:0;background:none;text-align:left;font:600 12px Inter,system-ui,sans-serif;color:var(--mute);cursor:pointer;border-radius:8px}.lado-ver:hover{background:var(--soft,#eef6f3);color:var(--ink)}
 #nov-lista h3{margin:14px 0 6px;font-size:15.5px}#nov-lista h3:first-child{margin-top:0}#nov-lista ul{margin:0;padding-left:20px}#nov-lista li{margin:0 0 6px;line-height:1.55}
+
+.md-barra{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between;margin:12px 0 8px}
+.md-vis{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.md-vis button{font:600 13.5px Inter,sans-serif;border:0;background:transparent;color:var(--mute);padding:7px 14px;cursor:pointer}
+.md-vis button.on{background:var(--soft);color:var(--ink)}
+.md-res{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.md-res button{font:500 13px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:999px;padding:5px 11px;cursor:pointer}
+.md-res button b{color:var(--ink);margin-left:4px}.md-res button.on{border-color:var(--g2);background:var(--soft)}
+.md-tab{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px}
+.md-tab th{text-align:left;font:600 12.5px Inter,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);padding:10px 12px;border-bottom:1px solid var(--line);background:var(--soft)}
+.md-tab td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.md-tab tr.lin{cursor:pointer}.md-tab tr.lin:hover td{background:var(--soft)}
+.md-tab .cod{font:600 13px Inter,sans-serif;color:var(--g3);white-space:nowrap}
+.md-tab .tt{color:var(--ink);font-weight:600}.md-tab .sub{color:var(--mute);font-size:13px}
+.md-tab{table-layout:fixed}.md-tab col.k1{width:78px}.md-tab col.k3{width:170px}.md-tab col.k4{width:150px}.md-tab col.k5{width:104px}.md-tab .rs{white-space:normal}.md-tab .dt{white-space:nowrap;color:var(--mute)}
+@media (max-width:700px){.md-tab{table-layout:auto}.md-tab colgroup{display:none}.md-tab thead{display:none}.md-tab tr.lin{display:block;padding:10px 12px;border-bottom:1px solid var(--line)}.md-tab td{display:inline;padding:0;border:0}.md-tab td.c2{display:block;margin:2px 0}.md-tab td.rs:after,.md-tab td.lc:after{content:' · '}}
 </style>
 </head>
 <body>
@@ -266,7 +282,8 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:6px 20px 0}
     <div class="linha"><input type="text" id="md-q" placeholder="ex.: dano interino, revelia, Lábrea, garimpo" autocomplete="off"><a class="btn" href="modelos/INDICE_SENTENCAS.txt" target="_blank" rel="noopener">Índice completo (.txt)</a></div>
     <div class="linha"><select id="md-tipo"></select><select id="md-classe"></select><select id="md-tema"></select><select id="md-res"></select><select id="md-uf"></select><select id="md-sede"></select></div>
   </div>
-  <div id="md-cont" class="dica" style="margin:10px 0"></div>
+  <div class="md-barra"><div id="md-cont" class="dica" style="margin:0"></div><div class="md-vis" role="group" aria-label="Visualização"><button data-vis="lista" class="on">Ver em lista</button><button data-vis="cartoes">Ver em cartões</button></div></div>
+  <div class="md-res" id="md-resumo"></div>
   <div id="md-lista"></div>
   <div class="pag" id="md-pag"></div>
   <div class="card" style="margin-top:18px;padding:14px 18px">
@@ -510,7 +527,8 @@ $$('[data-bib]').forEach(b=>b.onclick=()=>{ir('normas');$$('.lado button').forEa
 /* modelos do projeto: lista e leitor */
 const MODELOS=[{t:'Ação civil pública · desmatamento em terra pública federal',d:'Recuperação da área por PRAD, indenização por dano interino e residual por hectare e antecipação da tutela na sentença. Procedente.',tg:['Ação civil pública','Desmatamento','Amazonas'],o:'7ª Vara Federal Ambiental e Agrária da SJAM · Processo 0000223-97.2014.4.01.3200 · 19/09/2017',a:'modelos/ACP_desmatamento_terra_publica_Apui_AM.txt'}];
 /* catálogo das sentenças do projeto */
-let MDP=0,mdCarregado=false;const MDPOR=20;
+let MDP=0,mdCarregado=false,MDVIS='lista',MDRMAIS=false;try{MDVIS=localStorage.getItem('jv-md-vis')||'lista';}catch(e){}
+const mdPor=()=>MDVIS==='lista'?50:20;
 function mdOpc(id,rot,vals){const v=$(id).value;$(id).innerHTML='<option value="">'+rot+'</option>'+vals.map(x=>'<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>').join('');$(id).value=v;}
 function conta(l,f){const m={};l.forEach(x=>[].concat(f(x)).forEach(k=>{if(k)m[k]=(m[k]||0)+1;}));return Object.entries(m).sort((a,b)=>b[1]-a[1]);}
 function mdMontaFiltros(){const L=window.JV_SENT||[];
@@ -522,12 +540,24 @@ function mdMontaFiltros(){const L=window.JV_SENT||[];
  const uf=$('#md-uf').value;mdOpc('#md-sede','Todas as subseções',conta(L.filter(x=>!uf||x.un===uf),x=>x.s).map(e=>[e[0],e[0]+' ('+e[1]+')']));}
 function mdFiltra(){const L=window.JV_SENT||[];const q=norm($('#md-q').value).split(/\s+/).filter(w=>w.length>1),tp=$('#md-tipo').value,c=$('#md-classe').value,h=$('#md-tema').value,r=$('#md-res').value,uf=$('#md-uf').value,se=$('#md-sede').value;
  return L.filter(x=>(!tp||x.tp===tp)&&(!c||x.c===c)&&(!h||x.h.indexOf(h)>=0)&&(!r||x.r===r)&&(!uf||x.un===uf)&&(!se||x.s===se)&&(!q.length||(x._s||(x._s=norm([x.t,x.n,x.o,x.s,x.un,x.mu.join(' '),x.pt.join(' '),x.x,x.id].join(' '))))&&q.every(w=>x._s.indexOf(w)>=0)));}
-function mdDesenha(){const l=mdFiltra(),n=l.length,tp=Math.ceil(n/MDPOR);if(MDP>=tp)MDP=0;const ini=MDP*MDPOR;
- $('#md-cont').textContent=n?n.toLocaleString('pt-BR')+' peças'+(n>MDPOR?', exibindo '+(ini+1)+' a '+Math.min(n,ini+MDPOR):'')+'. Do mais recente para o mais antigo.':'Nenhuma peça com esses critérios.';
- const ref=MDP===0&&!$('#md-q').value&&!$('#md-tipo').value&&!$('#md-classe').value&&!$('#md-tema').value&&!$('#md-res').value&&!$('#md-uf').value?mdCartao({t:MODELOS[0].t,x:MODELOS[0].d,tg:MODELOS[0].tg,o:MODELOS[0].o,a:MODELOS[0].a,ref:1}):'';
- $('#md-lista').innerHTML=ref+l.slice(ini,ini+MDPOR).map(x=>mdCartao({t:x.id+' · '+x.t,x:x.x,tg:[x.c,x.un+(x.s?' · '+x.s:'')].concat(x.mu.length?['Municípios: '+x.mu.join(', ')]:[]).concat(x.pt.slice(0,4)),o:'Processo '+(x.n||'não identificado')+' · '+(x.o||'')+(x.j?' · '+x.j:'')+(x.ocr?' · lida por OCR':''),a:x.a})).join('');
+function mdDesenha(){const l=mdFiltra(),n=l.length,POR=mdPor(),tp=Math.ceil(n/POR);if(MDP>=tp)MDP=0;const ini=MDP*POR;
+ $$('[data-vis]').forEach(b=>b.classList.toggle('on',b.dataset.vis===MDVIS));
+ $('#md-cont').innerHTML=n?'<b style="color:var(--ink)">'+n.toLocaleString('pt-BR')+' peças</b>'+(n>POR?', exibindo '+(ini+1)+' a '+Math.min(n,ini+POR):'')+'. Da mais recente para a mais antiga.':'Nenhuma peça com esses critérios.';
+ const rsel=$('#md-res').value;const semRes=l.length&&!rsel?l:mdFiltraSem('r');const cr=conta(semRes,x=>x.r);
+ const vis=MDRMAIS?cr:cr.slice(0,8);$('#md-resumo').innerHTML=cr.length>1||rsel?vis.map(e=>'<button data-mdr="'+esc(e[0])+'" class="'+(rsel===e[0]?'on':'')+'">'+esc(e[0])+'<b>'+e[1]+'</b></button>').join('')+(cr.length>8?'<button data-mdmais="1">'+(MDRMAIS?'menos':'mais '+(cr.length-8))+'</button>':''):'';
+ const filtrado=$('#md-q').value||$('#md-tipo').value||$('#md-classe').value||$('#md-tema').value||rsel||$('#md-uf').value;
+ const pag=l.slice(ini,ini+POR);
+ if(MDVIS==='lista'){
+  $('#md-lista').innerHTML=n?'<table class="md-tab"><colgroup><col class="k1"><col><col class="k3"><col class="k4"><col class="k5"></colgroup><thead><tr><th>Código</th><th>Peça</th><th>Resultado</th><th>Local</th><th>Data</th></tr></thead><tbody>'+pag.map(x=>'<tr class="lin" data-mdt="'+esc(x.id+' · '+x.t)+'" data-mda="'+esc(x.a)+'" data-mds="1" title="Abrir"><td class="cod">'+esc(x.id)+'</td><td class="c2"><span class="tt">'+esc((x.tp==='Sentença'?'':x.tp+' · ')+x.c+(TEMA[x.h[0]]?' · '+TEMA[x.h[0]].nome:''))+'</span><br><span class="sub">'+esc(x.n||'')+(x.mu.length?' · '+esc(x.mu.slice(0,2).join(', ')):'')+'</span></td><td class="rs">'+esc(x.r)+'</td><td class="lc">'+esc((x.s||'')+(x.uf?'/'+x.uf:''))+'</td><td class="dt">'+esc(x.j||'')+'</td></tr>').join('')+'</tbody></table>'+(!filtrado&&MDP===0?'<p class="dica" style="margin-top:12px">Também está disponível o modelo de referência anonimizado: <a href="#" data-mdt="'+esc(MODELOS[0].t)+'" data-mda="'+esc(MODELOS[0].a)+'">'+esc(MODELOS[0].t)+'</a>.</p>':''):'';
+ }else{
+  const ref=MDP===0&&!filtrado?mdCartao({t:MODELOS[0].t,x:MODELOS[0].d,tg:MODELOS[0].tg,o:MODELOS[0].o,a:MODELOS[0].a,ref:1}):'';
+  $('#md-lista').innerHTML=ref+pag.map(x=>mdCartao({t:x.id+' · '+x.t,x:x.x,tg:[x.c,x.un+(x.s?' · '+x.s:'')].concat(x.mu.length?['Municípios: '+x.mu.join(', ')]:[]).concat(x.pt.slice(0,4)),o:'Processo '+(x.n||'não identificado')+' · '+(x.o||'')+(x.j?' · '+x.j:'')+(x.ocr?' · lida por OCR':''),a:x.a})).join('');
+ }
  $('#md-pag').innerHTML=tp>1?'<button class="btn sm" id="mpa" '+(MDP?'':'disabled')+'>Anterior</button><span class="meta">Página '+(MDP+1)+' de '+tp+'</span><button class="btn sm" id="mpp" '+(MDP<tp-1?'':'disabled')+'>Próxima</button>':'';
  if($('#mpa'))$('#mpa').onclick=()=>{MDP--;mdDesenha();$('#modelos').scrollIntoView();};if($('#mpp'))$('#mpp').onclick=()=>{MDP++;mdDesenha();$('#modelos').scrollIntoView();};}
+function mdFiltraSem(campo){const r=$('#md-res').value;$('#md-res').value='';const l=mdFiltra();$('#md-res').value=r;return l;}
+document.addEventListener('click',e=>{const v=e.target.closest('[data-vis]');if(v){MDVIS=v.dataset.vis;try{localStorage.setItem('jv-md-vis',MDVIS);}catch(x){}MDP=0;mdDesenha();return;}
+ if(e.target.closest('[data-mdmais]')){MDRMAIS=!MDRMAIS;mdDesenha();return;}const r=e.target.closest('[data-mdr]');if(r){$('#md-res').value=$('#md-res').value===r.dataset.mdr?'':r.dataset.mdr;MDP=0;mdDesenha();}});
 function mdCartao(m){return '<div class="card" style="margin-bottom:12px"><div class="mdc"><div class="cx"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><div style="flex:1;min-width:0">'+(m.ref?'<span class="tag">Modelo de referência, anonimizado</span> ':'')+'<b>'+esc(m.t)+'</b><div class="dica" style="margin-top:4px">'+esc(String(m.x||'').slice(0,340))+(String(m.x||'').length>340?' [...]':'')+'</div><div>'+m.tg.filter(Boolean).map(x=>'<span class="tg">'+esc(x)+'</span>').join('')+'</div><div class="dica" style="font-size:12.5px;margin-top:6px">'+esc(m.o)+'</div><div class="acoes" style="margin-top:10px"><button class="btn prim" data-mdt="'+esc(m.t)+'" data-mda="'+esc(m.a)+'"'+(m.ref?'':' data-mds="1"')+'>Abrir</button><a class="btn" href="'+esc(m.a)+'" download>Baixar .txt</a></div></div></div></div>';}
 function mdAbre(){if(mdCarregado){mdDesenha();return;}$('#md-cont').textContent='Carregando as sentenças do projeto.';const sc=document.createElement('script');sc.src='dados/sentencas_meta.js';sc.onload=()=>{mdCarregado=true;mdMontaFiltros();mdDesenha();};sc.onerror=()=>{$('#md-cont').textContent='Não foi possível carregar a lista de sentenças.';};document.body.appendChild(sc);}
 ['#md-tipo','#md-classe','#md-tema','#md-res','#md-sede'].forEach(i=>$(i).onchange=()=>{MDP=0;mdDesenha();});
@@ -540,7 +570,7 @@ async function abreModelo(i){return abreTexto(MODELOS[i]);}
 async function abreTexto(m){$('#ml-tit').textContent=m.t;$('#ml-baixar').href=m.a;$('#ml-rot').textContent=m.sent?'Sentença do projeto':'Modelo do projeto';$('#ml-dica').innerHTML=m.sent?'<b>Para usar como modelo:</b> no pacote do Assessor com IA ela já está em sistema/sentencas_de_referencia (o INDICE.txt da pasta diz o arquivo) e a IA a consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Nunca traga para a minuta fatos, nomes ou valores deste processo.':'<b>Para usar como modelo:</b> no pacote do Assessor com IA ele já está em sistema/sentencas_de_referencia e a IA o consulta sozinha. No chat, baixe o .txt, junte à conversa e peça: "use esta sentença como modelo de estrutura e de redação". Troque sempre os dados entre colchetes pelos do seu caso.';
  $('#ml-folha').innerHTML='<p class="m">Carregando...</p>';$('#md-leitor').style.display='flex';document.body.style.overflow='hidden';
  try{MDTXT=await (await fetch(m.a)).text();$('#ml-folha').innerHTML=mdHtml(MDTXT);$('#ml-folha').scrollTop=0;}catch(e){$('#ml-folha').innerHTML='<p class="m">Não foi possível abrir o texto. Use "Baixar .txt".</p>';}}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-md]');if(b)abreModelo(+b.dataset.md);const c=e.target.closest('[data-mda]');if(c)abreTexto({t:c.dataset.mdt,a:c.dataset.mda,sent:!!c.dataset.mds});});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-md]');if(b)abreModelo(+b.dataset.md);const c=e.target.closest('[data-mda]');if(c){e.preventDefault();}if(c)abreTexto({t:c.dataset.mdt,a:c.dataset.mda,sent:!!c.dataset.mds});});
 const fechaLeitor=()=>{$('#md-leitor').style.display='none';document.body.style.overflow='';};
 $('#ml-fechar').onclick=fechaLeitor;$('#md-leitor').addEventListener('click',e=>{if(e.target.id==='md-leitor')fechaLeitor();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#md-leitor').style.display!=='none')fechaLeitor();});
 $('#ml-copiar').onclick=()=>copiar(MDTXT.split('----------------------------------------------------------------').slice(-1)[0].replace(/^>\s?/gm,'').trim(),$('#ml-copiar'));
