@@ -9,9 +9,8 @@
    "data": "02/12/2026",
    "itens": [
     "Sentenças do projeto: 627 peças do Justiça Verde e do Curso de Formação em Sentenças Ambientais (456 sentenças, 131 decisões e 40 despachos), em texto integral, como publicadas no PJe.",
-    "Página Modelos com catálogo das sentenças, filtros por tipo, classe, tema, resultado, estado e subseção, busca por palavra e índice completo para baixar.",
+    "Página Modelos com catálogo das sentenças, filtros por tipo, classe, tema, resultado, estado e subseção, busca por palavra também no texto integral, com o trecho encontrado, e índice completo para baixar. As sentenças ficam só nos Modelos, separadas da jurisprudência do Buscador.",
     "Modelos em duas visualizações: em lista, uma linha por peça, com código, classe e tema, resultado, local e data; ou em cartões, com o resumo. Acima da lista, a contagem por resultado, que também filtra.",
-    "Buscador com a fonte Sentenças do projeto: a busca corre no texto integral e mostra o trecho em que as palavras aparecem; a opção Todas as fontes reúne STJ, TRF1 e sentenças.",
     "Pacote: as sentenças entram em sistema/sentencas_de_referencia, agrupadas por classe e tema, com índice; a cabine mostra cada sentença separadamente na aba Modelos.",
     "Guia da atualização, com o modo de usar as sentenças pela própria IA: novidades/sentencas-do-projeto.html, também ligado à página Modelos."
    ]
