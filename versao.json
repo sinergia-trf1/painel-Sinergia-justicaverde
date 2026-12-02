@@ -12,7 +12,8 @@
     "Página Modelos com catálogo das sentenças, filtros por tipo, classe, tema, resultado, estado e subseção, busca por palavra e índice completo para baixar.",
     "Modelos em duas visualizações: em lista, uma linha por peça, com código, classe e tema, resultado, local e data; ou em cartões, com o resumo. Acima da lista, a contagem por resultado, que também filtra.",
     "Buscador com a fonte Sentenças do projeto: a busca corre no texto integral e mostra o trecho em que as palavras aparecem; a opção Todas as fontes reúne STJ, TRF1 e sentenças.",
-    "Pacote: as sentenças entram em sistema/sentencas_de_referencia, agrupadas por classe e tema, com índice; a cabine mostra cada sentença separadamente na aba Modelos."
+    "Pacote: as sentenças entram em sistema/sentencas_de_referencia, agrupadas por classe e tema, com índice; a cabine mostra cada sentença separadamente na aba Modelos.",
+    "Guia da atualização, com o modo de usar as sentenças pela própria IA: novidades/sentencas-do-projeto.html, também ligado à página Modelos."
    ]
   },
   {
